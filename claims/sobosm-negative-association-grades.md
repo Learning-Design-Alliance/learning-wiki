@@ -46,7 +46,6 @@ Total-effect path estimate from the parallel mediation model (Fig. 2, panel A) o
 
 ## Related Claims
 - [SOBAS is indirectly linked to better grades and lower maladjustment through reduced social media addiction, not overall social media use](sobas-indirect-via-reduced-sma.md) — related
-- SOBAS is negatively associated with social media addiction but not with overall frequency of social media use — related
 - [SOBOSM is positively associated with social media addiction and social media use, mediating indirect negative effects on maladjustment](sobosm-positive-sma-use-indirect-maladjustment.md) — related
 - [Academic resilience mediates the negative association between smartphone addiction and academic achievement](academic-resilience-mediation-smartphone-achievement.md) — related
 - [Cognitive test anxiety mediates the negative association between smartphone addiction and academic achievement, and was the strongest mediator](cognitive-test-anxiety-mediation-smartphone-achievement.md) — related

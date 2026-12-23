@@ -52,4 +52,3 @@ Qualitative analysis of students who increased (+1) or maintained their quality 
 - [In one uncontrolled pre-post study, prospective physics teachers’ self-rated perceptions of ChatGPT’s answer quality shifted slightly toward more negative ratings after criterion-based evaluation; the shift was not statistically significant](criterion-evaluation-lowers-chatgpt-quality-ratings.md) — related
 - [Prospective physics teachers recognized ChatGPT’s failure to use measurable operational verbs in learning goals, but 38 of 39 missed its lack of context orientation](students-detect-operational-verbs-not-missing-context.md) — related
 - [Students did not consistently detect scientific errors in ChatGPT responses, and students with stronger prior knowledge evaluated AI responses more critically](prior-knowledge-supports-critical-ai-evaluation.md) — related
-- Three perspectives on further ChatGPT use emerged: extreme negative, extreme positive, and balanced — related

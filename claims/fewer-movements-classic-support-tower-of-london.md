@@ -49,5 +49,4 @@ Problems in the article itself, found on checking this page against it: Table 3'
 - [VR-based supports yield the greatest performance costs on Tower of London solving time for VR-naive apprentices](vr-supports-slowest-tower-of-london-times.md) — related
 - [On the time-to-movement ratio, tablet support is less demanding than all other supports in a Tower of London EF task](tablet-lowest-time-to-movement-ratio-tower-of-london.md) — related
 - [VR joystick and VR hand-tracking versions of the Tower of London do not differ significantly in solving time or time per movement](vr-joystick-hand-tracking-no-difference-tower-of-london.md) — related
-- Attrition under the one-minute completion criterion does not differ across the four media conditions — related
 - [Apprentices with no VR experience solve an executive-function planning task more slowly in VR than on a tablet or a physical version](vr-negative-effect-ef-naive-learners.md) — related

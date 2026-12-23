@@ -17,7 +17,7 @@ sources:
 # Implement e-service learning with self-paced lessons, clear expectations, milestone breakdown, and attention to digital divides
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (2 for, 4 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 4 claims (1 for, 3 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that instructors adopting e-service learning "invest time in designing blended or fully online courses through self-paced lessons and interactive activities to maintain the students' engagement and contact with community partners". It advises setting clear expectations upfront, demonstrating benefits of online versus face-to-face learning, breaking complex project outcomes into smaller achievable milestones, accommodating community partners' communication habits, and monitoring Internet infrastructure and digital literacy to avoid exacerbating inequalities. Nontraditional, process-based participation assessment (such as the Karma Participation point system) is recommended to stimulate engagement.
@@ -44,11 +44,9 @@ The article recommends that instructors adopting e-service learning "invest time
 
 ## Claims
 
-- [In Fall 2020, most students completed the self-paced lessons and online activities, achieving high forum scores and an average participation grade of 83 under the Karma Participation system](../claims/esl-fall2020-engagement-kp-metrics.md) [+W]
 - [Final-project grades varied across iterations: higher in the 2018 traditional than blended section, but higher in the 2019 and 2020 e-service learning iterations than the 2018 traditional section](../claims/esl-final-project-grade-mixed-pattern.md) [~W]
-- [Social marketing plans developed in the course were implemented by community partners beyond the classroom, regardless of delivery mode](../claims/esl-impact-beyond-classroom.md) [~W]
-- [Attainment of learning outcomes in the e-service learning social marketing course steadily increased from 3.8/5 in 2017 to 4.8/5 in 2020](../claims/esl-learning-outcome-attainment-increased.md) [+W]
-- [Participation-grade differences across the four course iterations were not statistically significant](../claims/esl-participation-grade-not-significant.md) [~W]
+- [Some social marketing plans developed in the course were implemented or carried forward by community partners, whatever the delivery mode](../claims/esl-impact-beyond-classroom.md) [~W]
+- [Students' course-evaluation ratings of learning-outcome attainment rose from 3.8/5 in 2017 to 4.8/5 in 2020 as a social marketing course moved online](../claims/esl-learning-outcome-attainment-increased.md) [+W]
 - [Qualitative feedback indicated instructor guidance and flexibility benefits of e-service learning, alongside reported challenges with workload, online interactivity, and remote communication for some students](../claims/esl-qualitative-feedback-benefits-challenges.md) [~W]
 
 ## Related Strategies

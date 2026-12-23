@@ -45,6 +45,5 @@ Historical analysis using the article's framework (figure 2): social-endeavor er
 
 
 ## Related Claims
-- Cold War era science education tended toward higher rigor than the decades directly preceding or following it — related
 - [Rigor is a continuum and multi-dimensional rather than a binary measure](rigor-continuum-multidimensional-not-binary.md) — related
 - [Sociopolitical views shape what is taught in US science education and the importance of cognitive demand and content depth](sociopolitical-views-shape-science-education-rigor.md) — a broader claim this one bears on

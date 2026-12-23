@@ -17,7 +17,7 @@ sources:
 # Use web-assisted activities and simulations in an integrated way with real experiments rather than as a replacement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (1 causal, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's discussion recommends that web-assisted activities and simulations be combined with traditional, hands-on teaching rather than substituting for it. Citing Hennessy et al. (2007), it notes that "by using simulations, teachers moved away from using 'real' experiments", and concludes integrated teaching techniques are preferable. It suggests such activities are most suitable when students have conceptual difficulties.
@@ -40,7 +40,6 @@ The article's discussion recommends that web-assisted activities and simulations
 
 - [A gain- and activity-based web-assisted virtual material produced significantly higher 6th-grade achievement on the 'Systems in our body' unit than usual teaching](../claims/web-assisted-virtual-material-achievement-gain.md) [+W]
 - [The virtual material did not significantly improve knowledge permanency three weeks after the unit, while the control group's scores declined significantly](../claims/virtual-material-no-permanency-advantage.md) [~W]
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
 
 ## Related Strategies
 

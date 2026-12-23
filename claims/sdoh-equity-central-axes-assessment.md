@@ -45,6 +45,5 @@ Narrative synthesis finding, the second dominant pattern. The review also states
 
 
 ## Related Claims
-- The evidence base on public health competency assessment in undergraduate medical education comprises 30 studies with marked methodological heterogeneity across designs — a broader claim this one bears on
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
 - [A progressive transition from knowledge-centred assessment towards performance-based and experiential assessment is evident across the included studies](transition-knowledge-to-performance-based-assessment.md) — related

@@ -48,6 +48,5 @@ Heterogeneity analysis accompanying the Bayesian meta-analysis of 26 effect size
 - [Heterogeneity across flipped-classroom studies was consistently high (I² > 90%) and was largely not explained by prespecified subgroup analyses, indicating context-dependent effects](flipped-classroom-high-heterogeneity-context-dependent.md) — related
 - [Effect sizes across included studies show high heterogeneity (all I² above 75%)](high-heterogeneity-er-burnout-effects.md) — a broader claim this one bears on
 - [Flipped classrooms are associated with higher theoretical knowledge scores than lecture-based teaching in medical education (pooled SMD = 1.26), with very high heterogeneity](flipped-classroom-theoretical-knowledge-medical-education.md) — related
-- [Study results are highly heterogeneous across flipped classroom studies (I2 = 75.6%)](flipped-classroom-studies-high-heterogeneity.md) — a narrower finding that bears on this claim
 - [Effect sizes across the included studies are highly heterogeneous (I² = 91.37%), indicating moderating factors](high-heterogeneity-innovative-models-critical-thinking.md) — a narrower finding that bears on this claim
 - [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — related

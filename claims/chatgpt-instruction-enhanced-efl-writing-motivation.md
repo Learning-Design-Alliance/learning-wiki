@@ -53,7 +53,6 @@ Independent-samples t-test comparing the ChatGPT-integrated experimental group w
 - [Teaching a ChatGPT agent improves students' self-regulated learning, specifically self-efficacy and use of cognitive strategies](chatgpt-teaching-self-efficacy-cognitive-strategies.md) — related
 - [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Using ChatGPT during technology learning produces significantly higher post-test learning outcomes than conventional learning in a quasi-experiment of two classes of 31 students](chatgpt-technology-learning-higher-outcomes.md) — related
-- Conversational AI shows moderate effectiveness in elementary STEM (d=0.45-0.70 where reported), but only 34% of studies report standardized effect sizes — related
 - [Automated NLP-based patient note feedback improved retrospective pre-post self-efficacy in note writing among third-year medical students](automated-note-feedback-improves-self-efficacy.md) — related
 - [ChatGPT-assisted learners report higher posttest learning motivation and self-efficacy than video-only learners](chatgpt-assisted-learning-raises-motivation-self-efficacy.md) — related
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — a broader claim this one bears on

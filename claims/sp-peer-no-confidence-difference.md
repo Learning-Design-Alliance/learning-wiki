@@ -47,7 +47,7 @@ Repeated-measures MANOVA on the 9-item self-confidence scale (t1 α = .94; t2 α
 ## Related Claims
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — a broader claim this one bears on
 - [A single 30-minute conversational placement raises speech pathology students' self-reported communication skill, knowledge and confidence regardless of whether the partner is a real patient, standardised patient or virtual patient](single-conversational-placement-raises-communication-self-efficacy.md) — related
-- [Direct comparisons find simulated patients as effective as real patients for CST outcomes](sp-equivalent-to-real-patients-cst.md) — related
+- [Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes](sp-equivalent-to-real-patients-cst.md) — related
 - [Second-year physiotherapy students in standardised patient scenario groups rated all ten self-efficacy and preparedness survey statements significantly higher after the workshop than before](sp-workshop-pre-post-self-efficacy-gains.md) — related
 - [Standardised-patient and peer-patient practice produce no group difference in clinical knowledge growth; both groups improve significantly](sp-peer-no-knowledge-difference.md) — related
 - [Standardised-patient practice does not increase motivation for lifelong learning more than peer practice; both groups improve significantly](sp-peer-no-motivation-difference.md) — related

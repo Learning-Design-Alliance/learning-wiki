@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Controlling for student attendance, flipped classroom had a significant positive direct effect on achievement (0.163 SDs, p = 0.023), while the indirect effect through attendance was negative
-description: Controlling for student attendance, flipped classroom had a significant positive direct effect on achievement (0.163 SDs, p = 0.023), while the indirect effect through attendance was negative
+title: "With attendance held constant, flipped classroom was associated with higher exam scores (0.163 SDs, p = 0.023), and the path through attendance was negative"
+description: "With attendance held constant, flipped classroom was associated with higher exam scores (0.163 SDs, p = 0.023), and the path through attendance was negative"
 id: fc-attendance-mediation-direct-effect-0-163-sd
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Controlling for student attendance, flipped classroom had a significant positive direct effect on achievement (0.163 SDs, p = 0.023), while the indirect effect through attendance was negative
+# With attendance held constant, flipped classroom was associated with higher exam scores (0.163 SDs, p = 0.023), and the path through attendance was negative
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i0` When the level of student attendance is held constant, flipped classroom has a positive, statistically significant direct effect on academic achievement (0.163 SDs, p = 0.023), while the indirect effect through attendance is negative (p = 0.009). [→ Julie Buhl-Wiggers 2023](#julie-buhl-wiggers-2023)
+`q3 i0` When the level of student attendance is held constant, flipped classroom is positively associated with academic achievement (0.163 SDs, p = 0.023), while the indirect path through attendance is negative (p = 0.009); the authors read both as associations, not causal effects. [→ Julie Buhl-Wiggers 2023](#julie-buhl-wiggers-2023)
 
 ## Evidence
 

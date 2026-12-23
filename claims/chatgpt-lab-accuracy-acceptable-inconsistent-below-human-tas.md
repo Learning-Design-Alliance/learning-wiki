@@ -81,10 +81,10 @@ Blinded repeated measures ANOVA comparison of SME accuracy ratings of AI- versus
 > "SME content accuracy ratings significantly differed between ChatGPT and human TA responses for 5 of the eight questions used in this study. For each of these questions, SMEs considered human TAs more accurate than ChatGPT."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right as printed: with the same degrees of freedom, F = 4.835 is given p = .001 (Q1) and F = 4.801 p = .411 (Q4), and F = 6.025 p = .501 (Q5). Table 5 prints identical SME and learner columns although the text gives different ranges, and a Shapiro-Wilk p = .01 is read as normal. The per-question accuracy tests are unreliable.
 
 ## Related Claims
-- [Human TAs demonstrated stronger instructor voice, understanding, and helpfulness than AI in responding to student laboratory questions](human-tas-stronger-teaching-effectiveness-than-chatgpt.md) — related
+- [SMEs and students rated human TA responses higher than ChatGPT's on instructor voice, understanding of the student and helpfulness for most laboratory questions](human-tas-stronger-teaching-effectiveness-than-chatgpt.md) — related
 - [Students rated human TA responses more favorably overall but preferred ChatGPT responses 40% of the time](students-prefer-human-ta-responses-but-40-percent-prefer-chatgpt.md) — related
 - [Students found ChatGPT responses useful but insufficient in depth and detail compared with TA responses](students-find-chatgpt-useful-but-lacking-depth.md) — related
 - [Students rate human teachers higher than ChatGPT on problem-solving proficiency and prefer dialogues with human teachers](students-prefer-human-teacher-dialogue.md) — related

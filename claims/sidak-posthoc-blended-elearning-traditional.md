@@ -42,12 +42,11 @@ Sidak post hoc analysis of mean performance scores in the same 85-student quasi-
 > "Table 4 revealed that, there was no significant difference between students taught using Blended Learning and E-Learning (P > 0.05). Furthermore, there was significant difference between Undergraduates’ taught using Blended Learning and Conventional Teaching Method (P < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article is inconsistent: the text gives the main effect as F(1, 81) = 10.641 while Table 3 prints F = 8.508 with 2 df, and the abstract says 30 students and a Scheffe test where the study reports 85 students and a Sidak test.
 
 ## Related Claims
 - [Undergraduates taught with blended learning significantly outperformed those taught with traditional teaching in an educational technology course](blended-learning-outperformed-traditional-teaching-nigerian-undergraduates.md) — related
 - [Both the Traditional and Reversed algorithm groups significantly outperform a single-tone Control group in soundscape recognition accuracy, without differing from each other](traditional-and-reversed-outperform-control-accuracy.md) — related
 - [Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other](active-training-best-for-problem-solving.md) — related
-- For both HLT and LLT students, the self-training methods (WSTTG and WSTT) each significantly outperformed traditional instruction, but did not differ significantly from each other — related
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related
 - [No significant between-group difference in objective-question scores](no-difference-objective-question-scores.md) — related

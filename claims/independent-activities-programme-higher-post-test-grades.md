@@ -45,10 +45,8 @@ Quasi-experimental pedagogical experiment comparing an experimental focus group 
 
 
 ## Related Claims
-- Pre-service teachers taught probability with the ABSL approach achieved significantly higher post-test scores than those taught with traditional methods — related
 - [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](webquest-improves-science-achievement-grade-7.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
 - [PBL produced no statistically significant post-test achievement difference compared with traditional instruction on the structure and properties of matter in seventh grade](pbl-no-significant-achievement-effect-structure-properties-matter.md) — related
-- Active learning students outperformed traditional-instruction students on each of the 14 individual writing and research skills, with an average 10.5-point higher score — related
 - [A vocational class taught wireframing with project-based blended learning scored higher than a conventionally taught class, but it already had higher wireframe scores beforehand](pjbl-improves-wireframe-learning-outcomes.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Life Kinetik training yields a large improvement in upper-limb coordination in adolescents with mild intellectual disability relative to regular physical education
-description: Life Kinetik training yields a large improvement in upper-limb coordination in adolescents with mild intellectual disability relative to regular physical education
+title: "Boys with mild intellectual disability who added Life Kinetik training gained more in upper-limb coordination than a non-randomised group with regular physical education only"
+description: "Boys with mild intellectual disability who added Life Kinetik training gained more in upper-limb coordination than a non-randomised group with regular physical education only"
 id: life-kinetik-upper-limb-coordination-mid
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# Life Kinetik training yields a large improvement in upper-limb coordination in adolescents with mild intellectual disability relative to regular physical education
+# Boys with mild intellectual disability who added Life Kinetik training gained more in upper-limb coordination than a non-randomised group with regular physical education only
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -35,12 +35,12 @@ Genç H, Karaoğlu B, Ceviz E, Bahadır Z, Yalçınkaya A, Türkmen M and Usuflu
 
 `q2 · i3` · `causal · r1`
 
-Repeated measures ANOVA on the BOT-2 upper-limb coordination subtest in the same quasi-experimental pretest–posttest study (EG n = 9, CG n = 8). The EG showed "a minor improvement" contrast group of only +5.6%; the article reports η2 = 0.557 as a very large effect.
+Repeated measures ANOVA on the BOT-2 upper-limb coordination subtest in the same quasi-experimental pretest–posttest study (EG n = 9, CG n = 8). The EG rose 33.2% while the CG showed "only a minor improvement" of 5.6%; the article reports η2 = 0.557 as a very large effect.
 
 > "For Upper-Limb Coordination, the EG increased from 12.11 ± 6.09 to 16.13 ± 6.76 (+33.2%), while the CG showed only a minor improvement (11.13 ± 5.11 to 11.75 ± 4.27, +5.6%). The Time × Group interaction was significant (F = 18.87, p = 0.001, η2 = 0.557)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The balance statistics cannot be right together: F = 0.78 with df 1,15 gives p of about .39 and η2 of about 0.05, not p = 0.727 and η2 = 0.128. Bilateral-coordination means of 10.25 and 13.75 are not possible for whole-number scores from 9 participants, and the limitations section says the study had no control group.
 
 ## Related Claims
-- [Eight weeks of Life Kinetik exercise produces greater bilateral coordination improvement in male adolescents with mild intellectual disability than regular physical education](life-kinetik-bilateral-coordination-mid-improvement.md) — related
+- [Boys with mild intellectual disability who added eight weeks of Life Kinetik to weekly physical education gained more in bilateral coordination than a non-randomised group with physical education only](life-kinetik-bilateral-coordination-mid-improvement.md) — related

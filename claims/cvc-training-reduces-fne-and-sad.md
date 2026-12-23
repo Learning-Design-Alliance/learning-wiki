@@ -40,11 +40,10 @@ Social avoidance and distress subscale of the SASC in the same randomized trial;
 > "Social Avoidance and Distress F(1, 78) = 61.35, p < 0.0001; partial eta squared = 0.440"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed main effects of Time cannot be right: with the means in Table 2 and equal groups, F for Time must be about 4 times the Group x Time F (about 280 for the SASC total), but the article prints F(1, 78) = 13.04 beside an interaction of 68.42; the two subscales show the same problem.
 
 ## Related Claims
 - [A 12-week collective volleyball cooperative tactical training program reduces total social anxiety in school-aged children more than standard physical education](cvc-training-reduces-total-social-anxiety.md) — a broader claim this one bears on
-- [Collective volleyball cooperative tactical training was safely delivered with no major side effects and no attrition over 12 weeks](cvc-training-safety-and-acceptability.md) — related
 - [Fear of embarrassment and lack of psychological safety reduce nursing students' participation and retention in active learning activities](psychological-safety-barrier-active-learning-nursing.md) — related
 - [Eight months of after-school small-sided volleyball is accompanied by a significant decrease in aggression compared to physical education classes only](ssv-reduces-adolescent-aggression.md) — related
-- [The intervention improved both task and social dimensions of group cohesion](tactical-team-building-improves-group-cohesion.md) — related
+- [Footballers whose team did team building within tactical training rated task and social cohesion more favorably by follow-up than a comparison team](tactical-team-building-improves-group-cohesion.md) — related

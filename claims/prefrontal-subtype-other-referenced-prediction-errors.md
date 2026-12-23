@@ -45,8 +45,4 @@ Review reports Suzuki et al.'s study on predicting which stimulus another person
 
 
 ## Related Claims
-- Mentalizing-network regions (TPJ, STS, dmPFC, MTG) signal social prediction errors beyond ToM tasks — related
-- Brain responds similarly to prediction errors for human and slot-machine partners' generosity — related
-- Striatum computes other-referenced prediction errors in social and economic games, including without added payoff — related
-- Anterior cingulate gyrus specializes in other-referenced social valuation and prediction errors, dissociable from the sulcus — related
 - [Prefrontal regions (VMPFC/OFC, DLPFC, DMPFC, sgACC) negatively mediate current cue effects on subjective pain, with no group moderation of mediation paths](prefrontal-negative-mediation-of-cue-effects-on-pain.md) — related

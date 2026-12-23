@@ -89,4 +89,4 @@ Platform III (Functions) pre–post analysis: "an average gain of 2.95 points (o
 - [A remote educational escape room for databases produced a statistically significant pre-to-post knowledge increase with a large effect size (r=0.69)](remote-escape-room-database-learning-gains.md) — related
 - [Students' averaged number of correct physics answers was statistically significantly higher at posttest than pretest after completing the Eurogame escape room in physics, in one uncontrolled pre-post study](eerp-significant-knowledge-increase.md) — related
 - [Statistically significant pre-to-post knowledge score gains were observed in both the escape room and traditional lecture groups](both-interventions-significant-learning-gains.md) — related
-- [Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment](escape-room-knowledge-gain-medical.md) — related
+- [Undergraduate medical students scored higher on a knowledge test after an interdisciplinary escape room than before it (Cohen's d = 1.29, one group, no comparison group)](escape-room-knowledge-gain-medical.md) — related

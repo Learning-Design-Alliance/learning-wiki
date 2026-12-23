@@ -42,7 +42,7 @@ Learning-outcome synthesis of the 37 primary studies. The review reports the cog
 > "Cognitive benefits are also substantial (24; 64.9%), with immersive environments supporting concrete, experiential processing of abstract content; however, several studies report mixed or non-significant cognitive effects when instructional design fails to manage task complexity or cognitive load."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review calls affective outcomes the most consistently reported benefit (18 of 37, 48.6%) while printing a higher count for cognitive benefits (24 of 37, 64.9%). It also says VR research is concentrated in higher education on 10 of 37 studies (27.0%), while describing its own corpus as predominantly school-oriented.
 
 ## Related Claims
 - [Desktop VR with scaffolded interaction and reflective self-explanation reduces extraneous and intrinsic cognitive load compared to traditional instruction](desktop-vr-scaffolded-self-explanation-cognitive-load.md) — a narrower finding that bears on this claim

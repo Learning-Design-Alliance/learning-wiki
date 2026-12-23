@@ -46,6 +46,4 @@ Findings from the La Virgen realist case study, based on thematic analysis of in
 
 ## Related Claims
 - [La Virgen team engaged staff in active IPV response, established coordination, internal learning processes and referral systems](la-virgen-four-ipv-outcomes.md) — related
-- La Virgen's model extended to regional policy through committed experts participating in inclusive design processes — related
-- Regional policy legitimated and recognised committed professionals' work rather than causing their IPV response — related
 - [A committed professional subgroup inspired less-motivated colleagues and triggered self-efficacy through shared learning spaces](committed-subgroup-inspires-colleagues.md) — related

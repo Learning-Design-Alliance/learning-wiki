@@ -42,7 +42,7 @@ Random-effects meta-analysis of 26 controlled studies (1 randomized trial, 25 no
 > "The meta-analysis revealed that in contrast to offline teaching, blended learning brought about significantly higher course-specific test performance (SMD = 1.30, 95% CI = 0.95–1.65, p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The restricted analysis prints SMD = 1.46, 95% CI 0.97 to 1.95 with p = 0.02; that interval implies p < 0.001. Satisfaction is OR = 4.88 (2.83 to 8.42) in the text and OR = 4.77 (2.75 to 8.26) in Table 3.
 
 ## Related Claims
 - [Blended learning is associated with higher student satisfaction than traditional face-to-face teaching in basic medical courses (OR = 4.88)](blended-learning-higher-satisfaction-basic-medical.md) — related

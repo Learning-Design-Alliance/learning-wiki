@@ -47,27 +47,14 @@ Three publication-bias tests were applied. Published studies had larger effect s
 ## Related Claims
 
 - [Parenting self-efficacy shows a small to medium positive correlation with parents' contributions to the home-school partnership among primary school families](pse-hsp-overall-correlation.md) — a broader claim this one bears on
-- [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — related
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related
 - [The pooled effect of writing instruction for US ELL students is robust to sensitivity analyses but funnel plot asymmetry suggests possible missing positive effect sizes](sensitivity-and-bias-checks-ell-writing-meta.md) — related
 - [Publication bias analyses suggest the negative correlation is robust but trim-and-fill adjusts it to r = −.227](publication-bias-trim-and-fill-adjustment.md) — related
 - [Publication bias is present in the embodied vocabulary learning literature, suggesting pooled effects may overestimate the true benefit](publication-bias-embodied-vocabulary-meta-analysis.md) — reports the opposite
-- Egger's test suggests publication bias may be present, with the selection-model adjusted mean effect falling to 0.36 — reports the opposite
 - [Evidence of publication bias exists, but the pooled video effects are robust to it](publication-bias-present-but-effects-robust.md) — related
-- Publication-bias tests (Egger's test and trim-and-fill) indicate absence of publication bias for the overall effect and moderators — related
 - [The pooled gamification effect is robust across dependence assumptions, quality thresholds, and model specifications, with no evidence of publication bias](gamification-mathematics-robustness-publication-bias.md) — related
-- Publication-bias checks indicate limited risk of publication bias in the extensive reading literature synthesized — related
-- No evidence of publication bias was detected in the pooled L2 gender-difference literature — related
 - [No evidence of publication bias was found for the overall effect of gamification on intrinsic motivation](gamification-meta-analysis-no-publication-bias.md) — related
-- Funnel plot asymmetry indicates publication bias, lowering the bias-adjusted effect size to 0.642 — reports the opposite
 - [Diagnostic analyses show the pooled effect sizes for achievement, attitude and retention are robust and not attributable to publication bias](learning-styles-meta-analysis-no-publication-bias.md) — related
-- Publication bias in the meta-analysis is low, as indicated by a fail-safe N of 4860 and funnel plot inspection. — related
-- Publication-bias analyses indicate a low, negligible risk of publication bias in the synthesized effect sizes — related
-- Publication-bias analysis indicates 51 unpublished studies would be needed to reverse the meta-analysis findings — related
-- Publication bias due to small study effects was limited, and sensitivity analyses supported Winsorizing an outlying effect size — related
-- No publication bias detected across included studies in the TBL-LBL meta-analysis — related
-- Funnel plots suggest potential publication bias across the meta-analysis outcomes — reports the opposite
-- Publication bias tests provide mixed evidence but overall suggest bias is unlikely — related
 - [The positive CT instruction effect is robust to publication bias: 1,833 null-effect studies would be needed to reduce the average effect to a trivial 0.10.](ct-effect-publication-bias-robust.md) — related
 - [Publication bias in the peer learning effect-size distribution is low](low-publication-bias-peer-learning-meta-analysis-turkiye.md) — related
 - [Study quality and publication status do not drive the pooled tutoring estimate; unpublished studies show slightly larger effects](no-publication-bias-in-tutoring-meta-analysis.md) — related

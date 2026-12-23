@@ -46,7 +46,7 @@ MANCOVA in a randomized controlled trial with 91 secondary technical/vocational 
 
 ## Related Claims
 - [Students reported higher perceived enjoyment in the minimalistic VR environment than in the authentic environment, with no difference in perceived value](minimalistic-vr-higher-enjoyment.md) — related
-- [Higher perceived presence and realism are associated with lower extraneous cognitive load, which in turn relates to more aid use and more time spent in VR training](sem-presence-realism-lower-extraneous-load.md) — related
+- [Higher perceived presence and realism are associated with lower extraneous cognitive load in VR training, and higher extraneous load with more aid use and more time spent](sem-presence-realism-lower-extraneous-load.md) — related
 - [No difference in extraneous cognitive load between modality conditions in VR, contrary to the modality principle](vr-modality-no-extraneous-load-difference.md) — related
 - [Learning gains did not differ significantly between the minimalistic and authentic VR environments, though scores improved after the intervention in both](vr-realism-no-learning-gain-difference.md) — related
 - [Having more realistic VR control devices does not necessarily guarantee a higher level of user experience](more-realism-not-guarantee-better-ux.md) — related

@@ -43,7 +43,7 @@ The contrasting finding of the qualitative meta-synthesis of PBL meta-analyses: 
 > "while traditional approaches were more effective for short-term retention as measured by standardized board exams"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [PBL is superior to conventional instruction for long-term retention, according to a meta-synthesis of meta-analyses](pbl-superior-long-term-retention.md) — related
@@ -54,4 +54,4 @@ The contrasting finding of the qualitative meta-synthesis of PBL meta-analyses: 
 - [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — related
 - [PBL students outperform traditional-curriculum students on long-term retention of core knowledge measured by progress tests](pbl-better-long-term-core-knowledge-retention.md) — reports the opposite
 - [Project-based learning improves learning attitudes, long-term retention, and skill development, often in interdisciplinary environments](pbl-improves-attitudes-retention-skills.md) — reports the opposite
-- [Most comparative studies report PBL superior or equal to traditional methods for learning and knowledge acquisition, with heterogeneous designs](pbl-academic-performance-mostly-favorable.md) — reports the opposite
+- [Most studies measuring learning and knowledge acquisition report PBL superior or equal to traditional methods, with heterogeneous designs](pbl-academic-performance-mostly-favorable.md) — reports the opposite

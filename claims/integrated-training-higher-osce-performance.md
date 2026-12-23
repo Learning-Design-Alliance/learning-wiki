@@ -45,7 +45,6 @@ Quasi-experimental study with non-equivalent groups (n = 40) comparing integrate
 
 
 ## Related Claims
-- Experimental group outperformed control group at specific individual OSCE stations — a narrower finding that bears on this claim
 - [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
 - [Medical students in an e-learning-based flipped classroom plus simulation training score significantly higher on a six-station emergency OSCE total score than students in classic classroom teaching with identical simulation training](flipped-classroom-higher-emergency-osce-total-score.md) — related
 - [Integrated micro-skills training-CPTM improves OSCE practical skill scores versus traditional teaching](microskills-cptm-higher-osce.md) — related

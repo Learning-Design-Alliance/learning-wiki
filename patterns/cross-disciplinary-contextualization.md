@@ -100,7 +100,7 @@ This pattern is scoped to a whole course organized around one partner discipline
 ## Further evidence, not yet read against this model
 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Students reported that interlinking physics, mathematics and computational content across modules helped them see connections and accelerated understanding of complex topics](../claims/cross-module-integration-accelerates-understanding.md) [+M]
+- [Students said interlinking physics, mathematics and computational content across modules helped them see connections between areas of physics; the authors, citing unquantified staff and student feedback, judged that it sped up understanding](../claims/cross-module-integration-accelerates-understanding.md) [+M]
 - [A biology major's relationship with physics shifted over a year-long interdisciplinary physics course, from hatred and avoidance toward identification, mixed affect, and more expert-like ways of knowing](../claims/violet-expanding-relationship-with-physics.md) [+M]
 - [Course-based research experience boundary objects support disciplinary integration and authentic research networks](../claims/course-based-research-experience-boundary-objects-support-disciplinary-integration-and-authentic-research-networks.md) [+M]
 - [Mixed-disciplinary teacher making supports transdisciplinary epistemic liberation](../claims/mixed-disciplinary-teacher-making-supports-transdisciplinary-epistemic-liberation.md) [+M]

@@ -13,7 +13,7 @@ generated:
 # Question Formulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 13 claims (9 for, 4 mixed) · 18 studies (5 review, 3 causal, 3 quant-synthesis, 3 design, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 3 of 18 report an effect size · 9 claims rest on one study
+> **Evidence** · 12 claims (9 for, 3 mixed) · 17 studies (5 review, 3 causal, 3 quant-synthesis, 3 design, 1 associational, 1 qualitative, 1 theoretical), `q2`–`q4` · 3 of 17 report an effect size · 8 claims rest on one study
 
 ## Description
 Question Formulation asks learners to generate, refine, and prioritize their own questions about a topic before or during inquiry, rather than responding only to instructor-posed questions. The questions learners produce become the driving agenda for research, discussion, or investigation, positioning them as owners of the inquiry process.
@@ -56,8 +56,7 @@ Generating questions forces learners to surface gaps in their own understanding,
 - [Teachers reported redesigning instruction toward learner question formulation, comparison, and inquiry when using AI](../claims/designing-for-learner-agency-dimension.md) [+W]
 - [Students rarely formulated questions specifying both knowledge component and scaffold type during chatbot problem-solving](../claims/students-rarely-ask-specific-questions.md) [~W]
 - [First-cycle underperformance was attributed to low-quality student-generated questions that failed to represent journal article patterns](../claims/question-quality-limited-first-cycle-outcomes.md) [~W]
-- [The PBL assumption that student-generated learning issues guide self-directed learning had never been empirically tested before this study](../claims/pbl-learning-issues-assumption-untested.md) [~W]
-- [Self-generation of learning issues improves studied materials, self-study time, and reporting time in PBL](../claims/self-generated-learning-issues-benefit-pbl.md) [+W]
+- [In one PBL experiment, students who generated their own learning issues studied more materials and spent more time on self-study and on reporting the literature](../claims/self-generated-learning-issues-benefit-pbl.md) [+W]
 - [Chatbot instruction appeared effective for participants lacking prior knowledge of posing questions for improvement (path J, n = 16)](../claims/path-j-chatbot-instruction-effective-questions.md) [~W]
 - [Student MCQ generation after a didactic lecture yields higher post-test scores than additional study time in dental restorative composites (Phase 1)](../claims/student-mcq-generation-higher-posttest-phase1.md) [+M] — attached 2026-12-23 from Pankaj Gupta et al. (2026), which proposed "Structured student MCQ-generation activity with faculty-moderated discussion"; tests this page's relationship.
 - [Gains are largest on application/analysis questions, with smaller but significant gains in comprehension and knowledge/recall](../claims/mcq-generation-largest-application-analysis-gains.md) [+M] — attached 2026-12-23 from Pankaj Gupta et al. (2026), which proposed "Structured student MCQ-generation activity with faculty-moderated discussion"; tests this page's relationship.

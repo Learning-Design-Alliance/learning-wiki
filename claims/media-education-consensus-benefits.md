@@ -48,4 +48,3 @@ Theoretical review claim: the author states these advantages come from decades o
 - [Academic and Critical Literacy](../learner-variables/academic-and-critical-literacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Masterman's seven reasons for media education remain valid and are strengthened in the techno-media society — related

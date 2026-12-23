@@ -46,4 +46,3 @@ Review synthesis of pre–post content-knowledge assessments in bridge programs.
 
 ## Related Claims
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related
-- Pre/post survey assessment of the MS CIS IT Project Management program was followed by curriculum changes including a new Agile Software Development course — related

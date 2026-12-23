@@ -42,13 +42,11 @@ Raw-data pre/post analysis of 25 first-semester veterinary medicine students usi
 > "Overall, the evaluations revealed a statistically (highly) significant increase in the averaged numbers of correct answers in the posttest and, therefore, after the students had completed the ERP and proved the success in their physics knowledge transfer by the developed eEERP."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article says 80% rated the room concept very important and that 40% rated it just moderately important; the two cannot both hold for a single-choice item. The claim that uses the 80% is marked for removal.
 
 ## Related Claims
 - [On the USA alternating-current frequency question, 16 players (72%) who did not know the answer pretest chose the correct 60 Hz after the escape room](eerp-60hz-question-gain.md) — a narrower finding that bears on this claim
-- [The normalized increase in quantified knowledge averaged ≈ 0.44 ± 0.15 and 0.47 ± 0.13 across physics disciplines (excluding the heat-engine efficiency question)](eerp-normalized-knowledge-increase-means.md) — related
-- [Students rated the Eurogame escape room concept positively: 80% rated the room concept very important, EPs and the VP system good (80%), motivating (87%), and felt significantly challenged (76%)](eerp-acceptance-ratings.md) — related
-- [Students earned on average ≈ 20.1 victory points per player in the eEERP, far below the maximum of 166 VP](eerp-vp-earned-per-player.md) — related
+- [After a physics escape room, on average about 0.44 ± 0.15 of the answers students had not known beforehand were correct at posttest (0.47 ± 0.13 without the heat-engine efficiency question)](eerp-normalized-knowledge-increase-means.md) — related
 - [A remote educational escape room for databases produced a statistically significant pre-to-post knowledge increase with a large effect size (r=0.69)](remote-escape-room-database-learning-gains.md) — related
 - [An immersive cinematic escape room approach improved nurses' disaster preparedness over time compared with traditional teaching](immersive-cinematic-escape-room-improved-preparedness.md) — related
 - [Participants who completed more levels and in-game quizzes achieved higher post-game scores](qubitquest-completion-linked-higher-scores.md) — related

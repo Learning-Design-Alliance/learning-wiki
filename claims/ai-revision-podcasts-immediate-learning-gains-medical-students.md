@@ -43,15 +43,14 @@ Paired within-participant t-tests among linked completers (Centre 1 n = 154, Cen
 > "Immediate learning gains from pre-test to post-test were observed at both centers, with mean differences of 3.9 at Centre 1 (dz 0.42, p < 0.001) and 7.3 at Centre 2 (dz 0.55, p = 0.002)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7 prints the adjusted Centre 2 coefficient (5.22, SE 1.82, 95% CI 1.62 to 8.82) with p = 0.005, but the text and discussion give p = 0.485 for it and build the mediation finding on that; the text's p value cannot be right.
 
 ## Related Claims
 - [Retention trajectories diverged by centre: Centre 1 retained gains at 30 days while Centre 2 showed significant post-to-delayed decay](podcast-retention-divergence-massed-vs-distributed.md) — related
-- [Podcast gains extend beyond recall to higher-order application and analysis items at both centres](podcast-gains-higher-order-domains.md) — a narrower finding that bears on this claim
-- [Higher episode completion (>50%) is independently associated with greater learning gain, and the centre effect on gain is mediated by engagement](podcast-dose-response-learning-gain.md) — related
+- [Medical students' scores on application and analysis items, as well as recall, rose from before to after AI revision podcasts at both centres, in a one-group pre-post study](podcast-gains-higher-order-domains.md) — a narrower finding that bears on this claim
+- [Medical students who reported listening to more than half of six AI revision podcasts gained more from pre-test to post-test, after adjusting for baseline score and centre](podcast-dose-response-learning-gain.md) — related
 - [Learners valued AI revision podcasts for portability and 'dead time' use but identified absent pauses and AI voice monotony as design barriers](podcast-design-barriers-pauses-voice-monotony.md) — related
 - [Topic-wise gains were heterogeneous, with some topics showing no meaningful change](podcast-topic-wise-gain-heterogeneity.md) — related
-- For within-subjects designs, the author recommends reporting Cohen's d_rm or Cohen's d_av rather than Cohen's dz — related
 - [Students show large immediate pre-to-post knowledge gains within a single LLM-supported learning session](large-immediate-gains-llm-supported-session.md) — related
 - [Students improved significantly from pre- to post-test in both topics, with a medium effect in experimental design and a small effect in graphing](pre-post-gains-inquiry-competencies.md) — related
 - [Experimental-group quiz scores rose significantly from before to after each PA-PBL session](pa-pbl-quiz-gains-pre-post.md) — related

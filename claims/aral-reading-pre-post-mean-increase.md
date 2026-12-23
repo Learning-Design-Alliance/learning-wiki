@@ -45,7 +45,5 @@ Quasi-experimental one-group pre-test–post-test study of 43 Grade 1 pupils at 
 
 
 ## Related Claims
-- Most Grade 1 pupils performed at low reading levels before the ARAL intervention — related
 - [Post-test reading scores did not differ significantly by age or gender among ARAL participants](aral-posttest-no-age-gender-differences.md) — related
-- The difference between ARAL pre-test and post-test scores was statistically significant (t = -5.952, p = 0.001) — possibly the same claim (merge candidate)
 - [No significant age effect on reading performance of pupils with hearing impairment taught with the embossed picture technique](no-age-effect-embossed-picture-reading.md) — related

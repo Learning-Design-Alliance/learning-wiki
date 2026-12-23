@@ -41,10 +41,10 @@ The article's practical implication is that AI literacy instruction address not 
 ## Claims
 
 - [Students in both question-chain groups earned significantly higher course grades than the free-form control group](../claims/question-chain-higher-achievement-genai-course.md) [+M]
-- [Both progressive and divergent question-chain groups showed significantly more learning-strategy and learning-monitoring behaviors in GenAI logs than a free-form questioning control group](../claims/question-chain-increases-srl-behaviors-genai-logs.md) [+M]
-- [Question-chain groups scored significantly higher than the control group on knowledge of cognition, with no difference between the two chain forms](../claims/question-chain-knowledge-of-cognition.md) [+M]
+- [GenAI logs of both question-chain groups contained more learning-strategy and learning-monitoring behaviors than a free-form questioning group's, and the mix of the two differed significantly across groups](../claims/question-chain-increases-srl-behaviors-genai-logs.md) [+M]
+- [Question-chain groups rated their own knowledge of cognition significantly higher than the control group did, with no significant difference between the two chain forms](../claims/question-chain-knowledge-of-cognition.md) [+M]
 - [Reflection data tentatively indicate chain groups described more deliberate human-AI collaboration strategies, but reflection prompts differed by condition](../claims/question-chain-reflection-collaboration-themes.md) [+W]
-- [Question-chain groups scored significantly higher than the control group on regulation of cognition, with no difference between the two chain forms](../claims/question-chain-regulation-of-cognition.md) [+M]
+- [Question-chain groups rated their own regulation of cognition significantly higher than the control group did, with no significant difference between the two chain forms](../claims/question-chain-regulation-of-cognition.md) [+M]
 
 ## Related Strategies
 

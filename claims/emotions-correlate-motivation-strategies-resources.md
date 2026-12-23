@@ -70,7 +70,6 @@ Same correlational dataset (N = 230 university students). The authors report rel
 
 ## Related Claims
 - [Pre-actional metacognitive, motivational, and positive-emotional components are positively associated with regulatory behavior in the actional phase, while anger and anxiety are negatively associated](pre-actional-components-predict-actional-regulation.md) — related
-- Academic emotions cluster into four groups by antecedents, with anxiety and hopelessness highly correlated (r > .70) yet kept as separate scales — related
 - [Emotions measured early in the semester longitudinally predict cumulative grades and exam scores, with negative deactivating emotions (hopelessness, boredom) showing stronger coefficients than activating negative emotions](emotions-longitudinally-predict-achievement.md) — related
 - [Academic emotions—enjoyment, anxiety, and boredom—mediate the association between perceived AI-adaptive environments and SRL, accounting for 54.8% of the total effect](academic-emotions-mediate-ai-environment-srl.md) — related
 - [Enjoyment correlates positively (r = .31), and boredom, mathematics anxiety and test anxiety negatively (r = −.23 to −.28), with mathematics achievement](achievement-emotions-and-anxiety-correlate-with-math-achievement.md) — related
@@ -80,7 +79,6 @@ Same correlational dataset (N = 230 university students). The authors report rel
 - [Medical students' positive emotions correlate with better diagnostic performance in a computer-based learning environment](positive-emotions-correlate-diagnostic-performance-medical-students.md) — a narrower finding that bears on this claim
 - [Cluster analysis of medical students' emotions after diagnostic tasks reveals three distinct emotion clusters](three-emotion-clusters-diagnostic-tasks.md) — related
 - [Feedback perceived as strongly negative can evoke emotional responses including anger and discouragement, and may have detrimental consequences such as decreased motivation and reduced performance](negative-feedback-emotional-responses-detrimental-consequences.md) — related
-- EDA learners showed enthusiasm for reading tasks and reported that emotional support reduced anxiety about performance — related
 - [Positive emotions and motivation are positively associated with medical students' academic achievement, while negative emotions show small negative correlations](positive-emotions-motivation-academic-achievement-medical-students.md) — related
 - [Physical activity engagement is negatively associated with academic anxiety and positively associated with critical thinking, self-regulation and time and study habits in adolescents](pa-anxiety-learning-strategies-correlations.md) — related
 - [Students' negative emotional responses to elearning are interpretable as negative achievement emotions associated with maladaptive, rote learning strategies](negative-achievement-emotions-elearning-rote-strategies.md) — related
@@ -90,4 +88,3 @@ Same correlational dataset (N = 230 university students). The authors report rel
 - [Achievement boredom relates positively to attention problems and negatively to intrinsic motivation, effort, and self-regulation of learning](boredom-attention-motivation-effort-selfregulation.md) — a narrower finding that bears on this claim
 - [Boredom is among the most frequently experienced negative emotions in academic situations, reported in 42.2% of episodes](boredom-frequent-negative-academic-emotion.md) — related
 - [Boredom relates negatively to students' academic performance, including perceived current progress and subsequent course grades](boredom-negatively-related-academic-performance.md) — related
-- [At baseline, motivational engagement was the strongest behavioral component while attention, persistence, and learning strategies were weaker; individual interest, persistence, and learning strategies were the most vulnerable components](baseline-engagement-motivation-strong-persistence-strategies-weak.md) — related

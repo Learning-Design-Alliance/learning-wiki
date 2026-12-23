@@ -47,7 +47,6 @@ The review reports a Pakistani 8-day TBA training where intervention-arm TBAs "s
 ## Related Claims
 - [Higher education level, experience with the health condition, fewer household duties and income dependence were associated with better CHW performance, while gender, residence, age, marital status and social class had mixed effects](chw-characteristics-performance-associations.md) — related
 - [Intervention designs with frequent supervision and continuous training led to better CHW performance in certain settings](frequent-supervision-continuous-training-better-chw-performance.md) — related
-- Longer service delivery time and more time spent on the job were associated with higher CHW performance — related
 - [Performance-based financial incentives sometimes led CHWs to neglect unpaid tasks](performance-based-incentives-neglect-unpaid-tasks.md) — related
 - [Community selection of CHWs positively influenced CHW motivation or performance in some studies, but effects were not uniform](community-selection-mixed-effect-chw-motivation.md) — related
 - [High workload and large populations to cover were associated with lower CHW motivation and performance](high-workload-lower-chw-motivation-performance.md) — related

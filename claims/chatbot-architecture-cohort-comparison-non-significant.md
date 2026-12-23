@@ -37,16 +37,15 @@ Smutny P and Schreiberova P (2026). From rules to language models: a comparative
 
 `q3 · i?` · `causal · r1`
 
-Independent-samples t-tests comparing temporally separated cohorts (2019–2022 vs. 2024). Descriptively, 73.7% of the 2024 cohort improved by 1–15 points versus 65.6% in 2019–2022; non-improvement was 18.9% versus 28.1%.
+Independent-samples t-tests comparing temporally separated cohorts (2019–2022 vs. 2024). The printed means show the larger gain in the 2019–2022 cohort (15.8 to 23.2, against 17.4 to 22.9 in 2024). The article's shares of students improving are left out because they fit the cohort sizes only if its labels are swapped.
 
 > "Similarly, the analysis of score differences between the pre-test and post-test did not reveal a significant difference (p = 0.1334). However, the medium effect size (Cohen's d = 0.4) may indicate a potentially meaningful difference that was not detected as statistically significant."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The shares of students improving are attached to the wrong cohorts: 73.7% and 18.9% are only possible for n = 95 (2019–2022) and 65.6% and 28.1% for n = 32 (2024), the reverse of the text. The questionnaire also has 36 respondents from a 2024 experimental group of 32, and the methods say both that students were randomly allocated and that they were not.
 
 ## Related Claims
 - [LLM-chatbot students reported higher engagement and conversational satisfaction but judged the system more critically on usability than decision-tree-chatbot students](llm-chatbot-engagement-critical-usability.md) — related
-- Students in both chatbot cohorts evaluated the chatbots positively, with over 90% recommending their use in other courses — related
 - [In the LLM-chatbot cohort, both experimental and control groups improved significantly over time, but post-test outcomes did not differ between groups](llm-chatbot-no-posttest-difference-both-groups-improved.md) — related
 - [Decision-tree chatbot support produced no statistically significant improvement in Excel test performance compared with traditional instruction](decision-tree-chatbot-no-significant-achievement-gain.md) — related
 - [The decision-tree and LLM chatbot cohorts did not differ significantly in post-test scores or in score improvement (Cohen's d = 0.4, not significant, with the larger mean gain in the decision-tree cohort)](chatbot-architecture-cohorts-no-significant-difference.md) — possibly the same claim (merge candidate)

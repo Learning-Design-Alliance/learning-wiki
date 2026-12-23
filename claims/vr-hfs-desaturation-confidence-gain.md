@@ -49,7 +49,6 @@ In the randomized controlled trial of 164 analyzed interns, the pre- to posttrai
 - [Focus group interviews at 1 and 5 months suggest perceived transfer of desaturation management learning to clinical practice, with rising self-rated ability](fgi-perceived-learning-transfer.md) — related
 - [VR and HFS did not differ significantly in their effect on interns' desaturation confidence change, though the trial was not powered as a noninferiority study](no-group-difference-confidence-change.md) — related
 - [Self-rated confidence in managing oxygen desaturation rose from pre-test to post-test more than self-rated confidence in unrelated emergency scenarios among novice physicians](targeted-confidence-gain-exceeds-nontargeted.md) — related
-- [Nursing students report high satisfaction and self-confidence after hybrid simulation training](high-satisfaction-self-confidence-hybrid-simulation-nursing.md) — related
 - [A renal biopsy simulation workshop significantly increased fifth-year medical students' self-perceived ability to perform renal biopsy](renal-biopsy-simulation-workshop-increased-student-confidence.md) — related
 - [VR training increased confidence on all 4 perceived competence scale items, while small group training increased only 2 of 4](vr-confidence-gains-all-pcs-items.md) — related
 - [Both VR simulation-based training and instructor-led instruction were followed by significant short-term increases in pharmacy interns' self-perceived spill-management outcomes](vr-and-instructor-led-increase-self-perceived-spill-outcomes.md) — related
@@ -66,7 +65,6 @@ In the randomized controlled trial of 164 analyzed interns, the pre- to posttrai
 - [A case-based simulation intervention increased EM residents' perceived importance of palliative care and self-reported confidence in implementing palliative care skills](em-resident-simulation-palliative-confidence-gains.md) — a narrower finding that bears on this claim
 - [Students' self-rated confidence in their physics answers rose from pre-test to post-test in both the VR and slideshow conditions, with no between-condition difference (one pre-post study)](confidence-increased-both-conditions.md) — related
 - [Head-of-bed monitor positioning reduces operators' self-reported effective use, ease of visualization, frequency of monitoring, and confidence in desaturation recognition](head-monitor-survey-worse-use-ease-confidence.md) — related
-- Baseline confidence in practice differed significantly among the three groups before the intervention, though baseline knowledge did not — related
 - [Among students in the intervention group, confidence in performing visual acuity measurement rose from pre-test to post-test after viewing the EME visual acuity video.](eme-video-confidence-increase.md) — a narrower finding that bears on this claim
 - [The workshop significantly improves theatre safety confidence among house officers (d = 0.78)](ipc-workshop-improves-theatre-safety-confidence.md) — related
 - [No significant difference in self-efficacy change between VR and textbook conditions, though both groups improved](no-self-efficacy-difference-vr-textbook.md) — related

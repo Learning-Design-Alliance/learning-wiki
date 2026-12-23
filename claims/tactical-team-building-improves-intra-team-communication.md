@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The intervention improved positive intra-team communication dimensions and reduced negative conflict, with distinctiveness as an exception
-description: The intervention improved positive intra-team communication dimensions and reduced negative conflict, with distinctiveness as an exception
+title: "Footballers whose team did team building within tactical training reported more accepting communication and less negative conflict by follow-up, relative to a comparison team"
+description: "Footballers whose team did team building within tactical training reported more accepting communication and less negative conflict by follow-up, relative to a comparison team"
 id: tactical-team-building-improves-intra-team-communication
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# The intervention improved positive intra-team communication dimensions and reduced negative conflict, with distinctiveness as an exception
+# Footballers whose team did team building within tactical training reported more accepting communication and less negative conflict by follow-up, relative to a comparison team
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
@@ -42,7 +42,7 @@ Tassi JM, López-Gajardo MA, Leo FM, Díaz-García J and García-Calvo T (2023) 
 
 `q2 · i?` · `causal · r1`
 
-Mixed repeated-measures ANOVA on the acceptance factor of intra-team communication; the interaction was significant, with "decreases in the control group from pretest to follow-up (p = 0.004)" and increases in the experimental group.
+Mixed repeated-measures ANOVA on the acceptance factor of intra-team communication, from players' own ratings (one under-17 team against one under-16 team, not randomised); the interaction was significant, with "decreases in the control group from pretest to follow-up (p = 0.004)" and increases in the experimental group.
 
 > "There was a significant Condition x Time interaction for acceptance (p < 0.001). Pairwise comparison showed decreases in the control group from pretest to follow-up (p = 0.004) and from posttest to follow-up (p < 0.001), whereas experimental group showed an increase from pretest to follow-up (p < 0.001)"
 
@@ -57,10 +57,10 @@ Mixed repeated-measures ANOVA on the negative conflict communication factor; the
 > "Finally, there was a significant Condition x Time interaction for negative conflict (p < 0.001). Pairwise comparison showed decreases in the experimental group from pretest to follow-up (p < 0.001) and from posttest to follow-up (p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 is wrong for credibility: the experimental means (6.76 ± 1.83, 7.75 ± 0.99, 7.70 ± 0.62) exceed the 1-5 scale and repeat the ATG-S row. The text also reports distinctiveness rising in the control group, while Table 3 shows it falling there (6.38 to 5.76) and rising in the experimental group.
 
 ## Related Claims
-- [The intervention improved both task and social dimensions of group cohesion](tactical-team-building-improves-group-cohesion.md) — related
-- [The intervention coincided with lower social conflict but no significant change in task conflict](tactical-team-building-social-conflict-not-task-conflict.md) — related
+- [Footballers whose team did team building within tactical training rated task and social cohesion more favorably by follow-up than a comparison team](tactical-team-building-improves-group-cohesion.md) — related
+- [Reported social conflict fell in the team-building team by the end of the program but rose again by follow-up, while it increased in the comparison team; task conflict did not change differently](tactical-team-building-social-conflict-not-task-conflict.md) — related
 - [Time constraints and intra-group conflicts were the major hindering factors reported in the collaborative writing activity](time-conflicts-hindered-collaborative-protocol-writing.md) — related
-- [Team-building strategies embedded in technical-tactical training tasks improved role clarity and team identification in young elite footballers](tactical-team-building-improves-role-clarity-and-identification.md) — related
+- [Young elite footballers whose team did team building within tactical training rated role clarity and team identification more favorably over time than a comparison team](tactical-team-building-improves-role-clarity-and-identification.md) — related

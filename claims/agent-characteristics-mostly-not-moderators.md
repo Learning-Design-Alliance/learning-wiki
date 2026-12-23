@@ -43,7 +43,7 @@ Meta-analytic moderator analyses across the 32 pooled effect sizes examined agen
 > "As predicted by the computers are social actors hypothesis, most of the agents' characteristics, including nonverbal communication, motion, and voice, appeared not to moderate their effectiveness."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Agent appearance (iconic vs realistic) shows no significant difference in retention, transfer, or interest](apa-appearance-null-effect.md) — a narrower finding that bears on this claim

@@ -45,6 +45,4 @@ Semi-structured interview with experimental-group learners only, conducted in th
 
 
 ## Related Claims
-- Experimental-group students held predominantly positive attitudes toward using the animated sitcom for grammar learning — related
-- Interview content analysis attributes animation-based learning gains to cognitive, metacognitive, affective, and behavioral components of student attitudes. — related
 - [All 24 students expressed positive attitudes towards specific aspects of RSA in completing extensive reading tasks](rsa-positive-student-perceptions.md) — related

@@ -46,7 +46,6 @@ This is the editors' own synthesis across the two special issues, not a single s
 
 
 ## Related Claims
-- The special issue on AIED in the Global South features 10 papers reviewed according to journal standards — related
 - [Coh-Metrix indices predicting college writing quality fail for low-skilled adults, for whom ten other indices are predictive](cohetrix-indices-low-skilled-adults-writing.md) — a narrower finding that bears on this claim
 - [Personalized and transparent automated guidance improved science learning mainly for low-prior-knowledge students, and two specific guidance types yielded similar gains](personalized-transparent-automated-guidance-science-learning.md) — a narrower finding that bears on this claim
 - [Special-issue evidence: a knowledge-graph-enriched legal-writing textbook led to better learning outcomes than baselines, and aggregated emoji annotations helped teachers identify challenging text](special-issue-textbook-enhancements-outcomes.md) — a narrower finding that bears on this claim

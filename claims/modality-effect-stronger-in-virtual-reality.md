@@ -60,6 +60,4 @@ Pairwise moderator comparisons of presentation modality (audio-tape, computer sc
 - [Immersive VR L2 vocabulary learning outperforms word-to-word association, especially for struggling learners, with manipulable-context words learned better](ivr-vocabulary-beats-association-strugglers-gain-more.md) — related
 - [Head-mounted display interventions improve anatomy recognition, spatial orientation, and learner confidence versus conventional instruction](hmd-improves-spatial-understanding-and-confidence.md) — related
 - [Virtual patient simulations were delivered via immersive systems (nine studies) or desktop-based platforms (ten studies), all as single-session interventions](vp-technology-modalities-single-session.md) — related
-- Screen reading is slower than reading from printed out material according to prior literature reviewed — related
-- [Consumer-technology headset displays can improve learners' immersion in virtual-world learning activities](consumer-headset-improves-vw-immersion.md) — a broader claim this one bears on
-- Later meta-analysis finds small positive effect of headset immersive VR versus non-immersive instruction, moderated by learner level and domain — related
+- [Adults rated Oculus Rift headset scenarios as more realistic, engaging and compelling than a Second Life scenario on a standard monitor](consumer-headset-improves-vw-immersion.md) — a broader claim this one bears on

@@ -51,4 +51,3 @@ Correlational analysis in the same toddler sample; irregular sleep was an actigr
 - [P3 amplitudes and sleep duration show no significant associations with sleep deficits or sustained attention in toddlers](null-p3-amplitude-sleep-duration-associations-toddlers.md) — related
 - [Longer target P3 latencies are associated with poorer sustained attention in toddlers](longer-p3-latency-poorer-toddler-sustained-attention.md) — related
 - [A P3-like ERP component can be elicited from toddlers as young as 30 months using an active auditory Oddball task](p3-like-component-elicited-toddlers-active-oddball.md) — related
-- Behavioral performance on the toddler Oddball task is uncorrelated with target P3 amplitudes and latencies — related

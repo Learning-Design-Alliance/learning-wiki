@@ -51,4 +51,3 @@ Cross-sectional online survey (convenience sample, Germany, May 2025) of 303 cli
 - [Knowledge of zeroing procedures was low, with 11%–16% correct answers](inpress-zeroing-knowledge-deficit.md) — a narrower finding that bears on this claim
 - [Phlebostatic axis knowledge was low, with 4%–33% correct answers across items](inpress-phlebostatic-axis-low-knowledge.md) — a narrower finding that bears on this claim
 - [Transducer reference-level knowledge showed the widest gaps, with only 2% correct on mounting height but 77% correct on height effects](inpress-transducer-level-gaps.md) — a narrower finding that bears on this claim
-- Item difficulty varied substantially across the questionnaire, from p = 0.02 to p ≈ 0.89 — a narrower finding that bears on this claim

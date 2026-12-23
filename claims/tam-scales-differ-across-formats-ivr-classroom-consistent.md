@@ -68,7 +68,6 @@ Dunn–Bonferroni pairwise comparisons among all 15 possible pairs per scale. Ad
 - [In exploratory analyses, three of five practice-oriented items differed significantly across conditions, most consistently favoring iVR classroom, but the items are not validated instruments](practice-oriented-items-three-of-five-significant-ivr-classroom.md) — related
 - [Between-session acceptance profiles were statistically indistinguishable across the three workshops](between-session-acceptance-indistinguishable.md) — related
 - [Interactive simulation scored higher on technology acceptance items covering learning, time, and clinical practice](cl-tam-items-learning-time-clinical-practice.md) — related
-- All six TAM/UTAUT construct scores were significantly above the neutral midpoint 3.0 with large effect sizes (r = 0.68 to 0.81) — related
 - [Immersive VR yields higher user experience, technology acceptance, and presence than desktop VR and slideshow controls in the RHOME-VR study](ivr-higher-ux-acceptance-presence-rhome-vr.md) — related
 - [IVR trainees rate the educational module higher than control trainees on enjoyment, ease of use, repetitivity, perceived improvement, and overall satisfaction](ivr-higher-perceived-benefits-ratings.md) — related
 - [In a real railway safety course, participants in all five digital training conditions had significantly higher odds of achieving the full score on the safety-critical exam item than training-as-usual participants](digital-add-ons-higher-odds-full-ssta-exam-score.md) — related

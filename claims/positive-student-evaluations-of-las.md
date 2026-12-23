@@ -51,8 +51,6 @@ End-of-semester anonymous student evaluations in the 2009-2010 LA-supported clas
 - [Buddies and Buddy Leaders evaluated the SBS scheme very positively, with all 28 survey respondents agreeing sessions were an effective way to learn in a non-threatening environment](sbs-evaluation-survey-overwhelmingly-positive.md) — related
 - [All six Practitioner Advisory Board members reported that engaging with Merlyn Mind was a valuable use of their time and that their feedback was taken seriously](pab-engagement-mutually-valued.md) — related
 - [After training, 85%–92% of nurses self-reported agreeing or strongly agreeing that the VR materials achieved their purpose and that they would recommend them](nurses-positive-responses-vr-materials-85-92-percent.md) — related
-- [Students report positive interprofessional attitudes after the TBL session, with majorities agreeing that viewpoints were respected and shared learning helps teamwork](ip-tbl-students-value-interprofessional-learning.md) — related
 - [Most students in a hybrid PA programme agreed that live online classes, questions, and breakout rooms encouraged engagement, but only half felt connected to other class members](hybrid-pa-survey-connection-engagement.md) — related
 - [Students reported that assigning certainty ratings to MCQ answers made them aware of what they know and do not know and assisted in identifying knowledge gaps](crmcq-student-survey-awareness-gaps.md) — related
 - [Pre-service teachers' science teaching efficacy beliefs improved on most STEBI items after instruction in LA-supported classes](stebi-gains-students-la-classes.md) — related
-- Students evaluated the CPS experience positively, most appreciating group discussion and knowledge sharing — related

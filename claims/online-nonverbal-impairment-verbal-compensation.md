@@ -45,6 +45,6 @@ Focus-group theme on communication from the qualitative study. Students reported
 
 
 ## Related Claims
-- [Perceived positive social interdependence improves significantly during team-based learning in both online and face-to-face environments, with no significant difference in overall gain between the two](ocl-non-inferior-social-interdependence-tbl.md) — related
+- [Perceived positive social interdependence rose from before to after team-based learning classes both online and face to face, with no significant difference in overall gain between the two](ocl-non-inferior-social-interdependence-tbl.md) — related
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](reduced-anxiety-voice-chat-rooms.md) — related
 - [EFL learners practicing via voice messages on WhatsApp significantly outperformed text-message peers on an oral post-test](whatsapp-voice-messages-outperform-text-verbal-interaction.md) — related

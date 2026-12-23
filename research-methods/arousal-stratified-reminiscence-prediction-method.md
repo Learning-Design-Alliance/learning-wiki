@@ -28,4 +28,4 @@ The article presents, as its methodological innovation, measuring arousal during
 -
 
 ## Key Sources
-- Lewis J. Kleinsmith and Stephen Kaplan. (1963). Paired-associate learning as a function of arousal and interpolated interval. Journal of Experimental Psychology, 65(2), 190-193. https://scholar.google.com/scholar?q=Kleinsmith+Kaplan+1963+paired-associate+arousal+interpolated+interval
+- Lewis J. Kleinsmith and Stephen Kaplan. (1963). Paired-associate learning as a function of arousal and interpolated interval. Journal of Experimental Psychology, 65(2), 190-193. [doi:10.1037/h0040288](https://doi.org/10.1037/h0040288)

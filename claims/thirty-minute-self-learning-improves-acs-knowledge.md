@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A single 30-minute self-learning session significantly improves high-risk ACS ECG interpretation and decision-making knowledge in both format groups
-description: A single 30-minute self-learning session significantly improves high-risk ACS ECG interpretation and decision-making knowledge in both format groups
+title: "Emergency care providers' scores on high-risk ACS ECG interpretation and decision-making items rose after a single 30-minute self-learning session in both format groups"
+description: "Emergency care providers' scores on high-risk ACS ECG interpretation and decision-making items rose after a single 30-minute self-learning session in both format groups"
 id: thirty-minute-self-learning-improves-acs-knowledge
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A single 30-minute self-learning session significantly improves high-risk ACS ECG interpretation and decision-making knowledge in both format groups
+# Emergency care providers' scores on high-risk ACS ECG interpretation and decision-making items rose after a single 30-minute self-learning session in both format groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -45,7 +45,7 @@ Result section statement of the trial's overall pre-post effect across both arms
 
 
 ## Related Claims
-- [Pretest knowledge gaps affect newer and established high-risk ACS ECG patterns equally, with STEMI mimics frequently misinterpreted by emergency care providers](ecg-gaps-newer-established-patterns-mimics.md) — related
+- [Emergency care providers' knowledge gaps affected newer and established high-risk ACS ECG patterns equally before and after a 30-minute session, and STEMI mimics were still often misread](ecg-gaps-newer-established-patterns-mimics.md) — related
 - [A 30-minute FOAMed self-learning session produces greater short-term gains in text-based ACS clinical decision-making than print-based materials among emergency care providers](foamed-greater-gains-acs-decision-making.md) — related
 - [A 30-minute self-learning session with curated FOAMed videos and podcast produces greater short-term gains in high-risk ACS ECG interpretation accuracy than print-based materials among emergency care providers](foamed-greater-gains-acs-ecg-interpretation.md) — related
 - [FOAMed participants report larger increases in confidence in high-risk ECG recognition and ACS treatment decisions than print-based participants](foamed-larger-confidence-gains.md) — related

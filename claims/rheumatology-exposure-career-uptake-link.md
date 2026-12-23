@@ -45,8 +45,6 @@ The review reports this association from its synthesis of included cross-section
 
 
 ## Related Claims
-- Factors identified for poor rheumatology exposure include lack of full-time rheumatologists, absent local specialty training, and emphasis on acute specialties — related
 - [Exposure to and student awareness of clinical rheumatology has markedly decreased over time](rheumatology-exposure-decreased-over-time.md) — related
 - [Undergraduate rheumatology teaching hours range widely from 4 to 120 hours per medical student across institutions](rheumatology-teaching-hours-4-120-range.md) — related
-- Reported rheumatology teaching methods include lectures, PBL, inpatient service, shadowing, electives and patient educators — related
 - [In the UK, rheumatology is taught in the latter years of study, whereas in the USA it is taught every year](uk-latter-years-usa-every-year-rheumatology.md) — related

@@ -45,7 +45,6 @@ Exploratory ANCOVA found lower adjusted post-intervention total CSI scores in th
 
 
 ## Related Claims
-- [The Kahoot-based formative assessment effects are attributed to the approach as a whole, not to gamification specifically, because the design cannot isolate individual components](kahoot-effect-attributed-to-whole-approach.md) — related
 - [Within-group changes differed between groups: the Kahoot group reduced test anxiety, state anxiety, trait anxiety, and total CSI scores, while the paper-based group reduced only test anxiety](kahoot-within-group-changes-versus-paper.md) — related
 - [Repeated Kahoot-based formative assessment produced lower baseline-adjusted test anxiety than paper-based formative quizzes in undergraduate physiotherapy students](kahoot-repeated-formative-lower-test-anxiety.md) — related
 - [Kahoot-based formative assessment was associated with nominally significant post-intervention differences in motivation, satisfaction, and self-reported perceived knowledge retention](kahoot-motivation-satisfaction-perceived-retention.md) — related

@@ -110,4 +110,4 @@ Observed reciprocity during free play was coded in the same RCT. The article rep
 - [Improvements in book-sharing carer behaviour, not toy-play behaviour, mediate intervention effects on infant language and attention](book-sharing-interactions-mediate-cognitive-gains.md) — related
 - [Book-sharing training improves carer sensitivity, elaborations and reciprocity during book-sharing with infants](book-sharing-training-improves-carer-interactions.md) — possibly the same claim (merge candidate)
 - [Book-sharing training generalises to a smaller improvement in carer sensitivity during toy play](book-sharing-training-toy-play-sensitivity-generalisation.md) — a narrower finding that bears on this claim
-- [Caregivers in the blended-delivery intervention group were more likely to praise their child when the child behaved well and to have made toys for their child](blended-reach-up-increased-praise-and-toy-making.md) — related
+- [Caregivers in the blended-delivery intervention group were more likely to report praising their child for behaving well and making toys for the child](blended-reach-up-increased-praise-and-toy-making.md) — related

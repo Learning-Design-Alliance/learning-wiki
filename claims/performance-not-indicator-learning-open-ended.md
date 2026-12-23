@@ -65,7 +65,6 @@ Theoretical framing: the article adopts impasse-driven theories of learning (pro
 
 
 ## Related Claims
-- [The manipulation worked as intended: I-PS students largely succeeded on the problem-solving sheets while PS-I students largely failed](ps-i-manipulation-check-problem-solving-sheets.md) — related
 - [The article argues spatial perspective-taking performance relates to academic problem solving and can indicate academic potential](perspective-taking-indicator-academic-success.md) — related
 - [Among 32 dyads in an open-ended collaborative tabletop task, three behavioral clusters split into two learning (gainer) profiles and one non-learning profile despite similar task performance](three-multimodal-collaborative-learning-profiles.md) — possibly the same claim (merge candidate)
 - [Current best learner performance models are severely biased outside the interval containing most of the data, hindering downstream adaptive policies and open learner models](learner-models-miscalibrated-outside-data-interval.md) — related
@@ -74,4 +73,3 @@ Theoretical framing: the article adopts impasse-driven theories of learning (pro
 - [Although the three learning approaches form a hierarchy of abstraction, there is no clear hierarchy in learning outcome as measured by success](abstraction-hierarchy-no-outcome-hierarchy.md) — related
 - [Normative assessment conflates performance with competence and marginalizes neurodivergent physics students](normative-assessment-conflates-performance-competence.md) — related
 - [Fully open-ended first-year laboratory activities left some students without enough structure, prompting introduction of a competency framework](open-ended-labs-needed-competency-framework.md) — related
-- Olympiad participants reliably solve the circuit problem but none solved the technical-application task, indicating a need to complement physics education — a narrower finding that bears on this claim

@@ -47,13 +47,10 @@ Vocabulary pre-test, immediate post-test, and 2-day delayed post-test (modeled a
 ## Related Claims
 - [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — related
 - [Keyword captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](keyword-captions-improve-listening-comprehension.md) — related
-- The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881) — related
 - [Full captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](full-captions-improve-listening-comprehension.md) — related
-- An audio-visual intervention program produces significantly higher post-test language development, listening comprehension and vocabulary in preschool children than no treatment — related
 - [Viewing instructional videos improves EFL learners' language proficiency regardless of whether captions are present.](video-viewing-improves-proficiency-regardless-captions.md) — related
 - [Captioning mode significantly affected listening comprehension, with full captions outperforming keyword captions and both outperforming no captions](caption-mode-anova-full-beats-keyword-beats-none.md) — related
 - [The keyword method group significantly outperformed the traditional group on a delayed recall posttest three weeks later](keyword-method-delayed-recall-advantage.md) — related
 - [Same-language (English) captions yield better second-language recall than native-language (Japanese) captions](same-language-captions-beat-native-language-captions-l2-recall.md) — related
 - [Eighth graders taught vocabulary with printed Instagram captions gained more on a vocabulary test than a traditionally taught group](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related
-- Vocabulary mastery of the grade eight students differed significantly before and after the Instagram-caption intervention — related
 - [Eighth graders who practised vocabulary with Instagram captions gained more on a vocabulary test than a class that did not](instagram-caption-improves-eighth-grade-vocabulary-mastery.md) — related

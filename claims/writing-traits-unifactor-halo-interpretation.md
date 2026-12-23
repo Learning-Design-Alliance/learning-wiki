@@ -81,7 +81,7 @@ A repeated-measures ANOVA across the six traits, each rated once by each of thre
 > "Computing effect sizes (standardized mean differences), Trait 3, voice, had a slightly higher mean than the overall (.235 and .146), and conventions mean was slightly lower than the overall (.115 and .152) for the 8th-grade sample."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says adjustment raised grade 8 and lowered grade 10 fail rates, but Tables 9 and 10 show the reverse (grade 8 52.2% to 42.6%, grade 10 44.5% to 50.5%); the text's conjunctive agreement figures (.699, .702, .706, .547) also do not match Table 10's proportions.
 
 ## Related Claims
 - [Total-score reliability and rater consistency were higher than trait-score values, favoring the compensatory strategy over conjunctive trait decisions](compensatory-total-score-reliability-advantage.md) — related

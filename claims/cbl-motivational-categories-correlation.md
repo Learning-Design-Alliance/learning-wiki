@@ -45,5 +45,4 @@ Pearson's correlation coefficient analysis of the motivational consequence quest
 
 
 ## Related Claims
-- ARPS scores are positively and significantly correlated with all four RIMMS motivation dimensions — related
 - [Virtual case-based learning sessions significantly increase medical students' motivation to learn basic sciences](virtual-cbl-increases-basic-science-motivation.md) — related

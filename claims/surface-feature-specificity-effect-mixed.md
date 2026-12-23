@@ -69,4 +69,4 @@ Study 2 version-level correlation analysis (Figure 17B): for the far transfer pa
 - [Think-aloud interviews show students sometimes deliberately chose surface or moderate categories like friction despite knowing the relevant physics principle](students-deliberate-moderate-categories.md) — related
 - [Introductory-level students did not perceive the quiz and midterm problems as similar, suggesting the midterm was a far rather than near transfer problem that may explain the poor overall performance](students-perceive-isomorphic-problems-as-different.md) — related
 - [Open-bank and transfer problems showed high item discrimination with no significant differences between them on either exam](open-bank-transfer-similar-discrimination.md) — related
-- [IA students transfer regulation skills to home settings, using them more often and perceiving them as more effective relative to controls](ia-skills-transfer-to-home-settings.md) — related
+- [Students taught the IA curriculum reported larger gains than controls on items about using and benefiting from regulation skills at home](ia-skills-transfer-to-home-settings.md) — related

@@ -46,7 +46,6 @@ MANCOVA on post-test IMMS domain scores (n = 60, 30 per group) controlling for p
 Problems in the article itself, found on checking this page against it: The effect sizes printed as Cohen's d (.371, .188, .118, .282, .137) and called small are the partial eta squared values of Tables 4 and 6; the overall means (3.58 ± .171 vs 3.29 ± .215) give d of about 1.5.
 
 ## Related Claims
-- The smallest group difference across IMMS domains was in attention (d = .118) and the largest in satisfaction (d = .282), with all four effects small — possibly the same claim (merge candidate)
 - [Undergraduate art students taught with the VirtuArt VR platform reported higher overall learning motivation at post-test than students taught with conventional instruction](virtuart-higher-overall-learning-motivation.md) — a broader claim this one bears on
 - [VRS teaching produced significantly higher posttest learning attention than traditional teaching, with no between-group differences in overall motivation or relevance and satisfaction](vrs-higher-learning-attention-posttest.md) — reports the opposite
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — reports the opposite

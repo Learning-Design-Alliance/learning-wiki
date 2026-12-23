@@ -38,10 +38,10 @@ A classroom strategy in which teachers schedule recycling of newly learned vocab
 
 ## Claims
 
-- [Repetition strategy type significantly affects form recall (spelling), with the oral+written group showing less attrition than the written group](../claims/form-recall-spelling-strategy-differences.md) [+W]
-- [Repetition strategy type significantly affects meaning recall at one-week and six-week delays, with the oral group showing meaning attrition](../claims/meaning-recall-strategy-differences.md) [+W]
+- [Form recall (spelling) differed significantly between oral, written and oral+written repetition groups, with the oral+written group showing less attrition than the written group](../claims/form-recall-spelling-strategy-differences.md) [+W]
+- [Meaning recall differed significantly between oral, written and oral+written repetition groups at one-week and six-week delays, with the oral group lowest](../claims/meaning-recall-strategy-differences.md) [+W]
 - [The oral+written repetition group achieved the highest delayed post-test scores while the oral group was least effective at six weeks](../claims/oral-written-superior-oral-least-effective.md) [+W]
-- [Oral, written, and oral+written repetition strategies each produce significant vocabulary retention at one-week and six-week delayed post-tests](../claims/repetition-strategies-significant-delayed-retention.md) [+W]
+- [Vocabulary retention at one week and six weeks differed significantly between groups using oral, written and oral+written repetition](../claims/repetition-strategies-significant-delayed-retention.md) [+W]
 
 ## Related Strategies
 - 

@@ -52,9 +52,7 @@ Qualitative findings from two 1-hour focus groups with youth ages 14-18, facilit
 - [School-based mindfulness interventions produce small-to-moderate significant pre-post improvements in youth mental health and well-being compared to control groups](school-mindfulness-small-moderate-effect-youth-mental-health.md) — related
 - [Mindfulness interventions consisting of combinations of various mindfulness activities show the largest effects on youth mental health and well-being](mindfulness-activity-combinations-largest-effects.md) — related
 - [Mindfulness interventions delivered during late adolescence (15–18) show the largest effects on youth mental health and well-being outcomes](mindfulness-late-adolescence-largest-effects.md) — related
-- Many students reported stress, anxiety and related wellbeing challenges while studying online, with over 50% of respondents naming stress or anxiety as key challenges — related
-- Research on childhood screen use falls into three distinct periods: pre-2016 focused on addiction and health, 2016–2020 on educational applications and the role of families, and post-2020 on negative repercussions for identity construction, health, well-being, and behaviour. — related
-- [63.9% of students experienced increased stress or anxiety from pre-class tests](pre-class-tests-increase-stress-anxiety.md) — related
+- [63.9% of surveyed neuroanatomy students reported increased stress or anxiety from pre-class tests](pre-class-tests-increase-stress-anxiety.md) — related
 - [Higher social media use and screen time are significantly associated with poorer mental health among tertiary students in Ghana](social-media-screen-time-poorer-mental-health-ghana-tertiary.md) — related
 - [Students reported decreased focus and motivation as the most significant negative effect of online classes, alongside mental-health concerns](online-focus-motivation-decline.md) — related
 - [Newspapers most frequently report health deterioration, led by dependence/addiction, from teenage smartphone use](newspapers-health-drawbacks-smartphone-teens.md) — related

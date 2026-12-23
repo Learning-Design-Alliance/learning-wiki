@@ -45,7 +45,5 @@ Retrospective comparison of 67 consecutive PUL patients at one tertiary center (
 
 
 ## Related Claims
-- PUL produces significant postoperative improvements in symptoms, quality of life, flow rate and post-void residual at a median 6-month follow-up — a broader claim this one bears on
 - [The article reports PUL has a more accessible learning curve than HoLEP, bipolar enucleation and Aquablation, which require 20–50 and 38 cases respectively](pul-learning-curve-shorter-than-enucleation-modalities.md) — related
 - [CUSUM analysis identifies a three-phase PUL learning curve for a naïve urologist, with proficiency reached after 5 to 8 cases](pul-cusum-three-phase-learning-curve-5-8-cases.md) — related
-- Operative time is independently associated with obstructive median lobe, number of implants, implant deployment failure, and early case number — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interaction modality significantly affects agency, with the assembly group highest among complex interaction conditions
-description: Interaction modality significantly affects agency, with the assembly group highest among complex interaction conditions
+title: "Students rated their sense of agency higher in every interactive VR condition than with no interaction, with no significant difference among rotating, dragging and assembling"
+description: "Students rated their sense of agency higher in every interactive VR condition than with no interaction, with no significant difference among rotating, dragging and assembling"
 id: vr-interaction-agency-anova
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Interaction modality significantly affects agency, with the assembly group highest among complex interaction conditions
+# Students rated their sense of agency higher in every interactive VR condition than with no interaction, with no significant difference among rotating, dragging and assembling
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Agency scores differed significantly among the interaction-modality groups, and the splicing group achieved the highest agency score. [→ Xiao Yao 2026](#xiao-yao-2026)
+`q3 i?` Self-rated agency differed significantly among the interaction-modality groups: click, rotation, dragging and assembly all scored above no interaction, while rotation, dragging and assembly did not differ significantly from one another. [→ Xiao Yao 2026](#xiao-yao-2026)
 
 ## Evidence
 
@@ -42,10 +42,9 @@ One-way ANOVA in the five-group VR anatomy experiment (N = 173) found "Significa
 > "Significant differences in agency scores were found among groups with different interaction modalities (F(4, 168) = 4.810, p = 0.001), validating Hypothesis 3."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics that cannot be right: embodied learning F(4, 168) = 4.978 is reported with p = 0.448 (that F gives p below 0.001), and β = 0.090 with p = 0.003 is called not significant. The claim resting on them is marked for removal.
 
 ## Related Claims
-- [Embodied learning does not significantly differ by interaction modality, and its paths in the SEM were not supported](embodied-learning-null-vr-medical-theory.md) — related
-- [More complex VR interaction modalities yield higher anatomy knowledge scores, but differences among the interaction groups themselves are not significant](vr-interaction-complexity-knowledge.md) — related
+- [Interacting with VR bone models in any way gave higher anatomy knowledge scores than passive viewing, with only minor differences among the interaction types](vr-interaction-complexity-knowledge.md) — related
 - [Interaction modality significantly affects intrinsic motivation, with scores increasing with interaction complexity](vr-interaction-intrinsic-motivation-anova.md) — related
 - [Interaction modality significantly affects physical presence, with complex interaction groups scoring higher than simple ones](vr-interaction-physical-presence-anova.md) — related

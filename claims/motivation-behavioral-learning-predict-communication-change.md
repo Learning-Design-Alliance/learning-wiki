@@ -46,6 +46,6 @@ Latent change score model estimated with lavaan on the complete-case sample of 3
 
 ## Related Claims
 - [Intrinsic motivation to experience stimulation significantly strengthens the achievement composition effect in L2 classrooms](im-experience-stimulation-moderates-ace.md) — related
-- [Design-based cross-domain STEM lessons produce significantly higher intrinsic motivation than reconstruction-based and biology-only lessons in lower secondary pupils](design-group-higher-intrinsic-motivation-than-reconstruction-biology.md) — related
+- [Lower secondary pupils in design-based cross-domain STEM lessons reported higher intrinsic motivation than pupils in reconstruction-based or biology-only lessons](design-group-higher-intrinsic-motivation-than-reconstruction-biology.md) — related
 - [Students' expectancy, intrinsic value, and utility value decline significantly while perceived psychological and effort costs increase during the first half of gateway math courses](first-half-semester-motivational-decline-gateway-math.md) — related
 - [Worse childhood global executive functioning predicted slower math growth over time, but did not predict initial childhood math scores](global-ef-predicts-math-growth-slope.md) — related

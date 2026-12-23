@@ -58,7 +58,7 @@ Adaptive mastery systems ensure that foundational gaps are closed before higher-
 - [Shortest remediation paths respecting attribute prerequisites are shorter than random and full-coverage baseline paths](../claims/remediation-path-efficiency-baselines.md) [+W] — attached 2026-10-10 from Feng Z et al. (2026), which proposed "Shortest remediation path algorithm converting diagnosed knowledge states into prerequisite-respecting learning sequences".
 - [In one quasi-experimental VR shooting study (n = 50), reported in a review, rule-based dynamic difficulty outperformed progressive difficulty](../claims/dda-adaptation-direction-determines-outcomes.md) [~W]
 - [Adaptive learning functions as the algorithmic engine that operationalizes personalized learning](../claims/adaptive-learning-engine-of-personalization.md) [+W]
-- [Learner engagement was strengthened when the AI tutor adapted to learners' pace and prior knowledge](../claims/ai-tutor-pace-adaptation-strengthened-engagement.md) [+W]
+- [Two K-12 beginners said an AI programming tutor kept them engaged because it adapted to their pace and prior knowledge](../claims/ai-tutor-pace-adaptation-strengthened-engagement.md) [+W]
 - [Adaptivity to individual learners is the primary bottleneck for LLMs in KC path planning](../claims/adaptivity-bottleneck-llm-path-planning.md) [~W]
 - [Learners using an adaptive diagnostic ITS with automated real-time feedback showed greater progression on a SOLO-based mathematics assessment than learners using the same system without it](../claims/real-time-feedback-its-solo-progression-advantage.md) [+W]
 - [Removing explicit mastery information from learner profiles mainly degrades Adaptivity](../claims/mastery-information-needed-for-adaptivity.md) [+W]
@@ -79,7 +79,7 @@ Adaptive mastery systems ensure that foundational gaps are closed before higher-
 
 - *Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
 - *Does adaptive instruction raise achievement over non-individualised instruction or the same content in a fixed sequence?* [Intelligent tutoring systems improve achievement over non-individualised instruction](../claims/adaptive-learning-improves-outcomes.md) [+S]
-- *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Mastery learning implementation did not reduce material covered or instructional pace, contradicting the Robin Hood contention](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [+M]
+- *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Teachers trained in mastery learning reported covering as much material as in prior years, contradicting the Robin Hood contention](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [+M]
 
 ## Related Elements
 - [Mastery Learning](mastery-learning.md) — the underlying model; adaptive systems automate its pacing and remediation decisions

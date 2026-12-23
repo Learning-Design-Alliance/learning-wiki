@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Active gamification improved social-skill subdomains in primary students, including appropriate social skills, impulsiveness, and overconfidence
-description: Active gamification improved social-skill subdomains in primary students, including appropriate social skills, impulsiveness, and overconfidence
+title: "Active gamification in physical education improved primary students' questionnaire scores for appropriate social skills, impulsiveness, and overconfidence compared with usual classes"
+description: "Active gamification in physical education improved primary students' questionnaire scores for appropriate social skills, impulsiveness, and overconfidence compared with usual classes"
 id: gamification-improves-social-skill-subdomains
 status: review
 generated:
@@ -36,16 +36,16 @@ sources:
     rigour: 2
 ---
 
-# Active gamification improved social-skill subdomains in primary students, including appropriate social skills, impulsiveness, and overconfidence
+# Active gamification in physical education improved primary students' questionnaire scores for appropriate social skills, impulsiveness, and overconfidence compared with usual classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i1`–`i2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` The training group improved significantly in appropriate social skills from pre- to post-measurement (Cohen's d = 0.31). [→ Carcelén-Fraile 2025](#carcelen-fraile-2025)
-`q3 i2` The training group showed significant pre-to-post changes in impulsiveness (Cohen's d = 0.66). [→ Carcelén-Fraile 2025 (2)](#carcelen-fraile-2025-2)
-`q3 i2` The training group improved significantly in overconfidence from pre- to post-measurement (Cohen's d = 0.61). [→ Carcelén-Fraile 2025 (3)](#carcelen-fraile-2025-3)
+`q3 i1` The training group improved significantly in appropriate social skills from pre- to post-measurement (Cohen's d = 0.31), and differed from the control group afterwards (d = 0.38). [→ Carcelén-Fraile 2025](#carcelen-fraile-2025)
+`q3 i2` The training group showed significant pre-to-post changes in impulsiveness (Cohen's d = 0.66), and differed from the control group afterwards (d = 0.93). [→ Carcelén-Fraile 2025 (2)](#carcelen-fraile-2025-2)
+`q3 i2` The training group's overconfidence scores changed significantly from pre- to post-measurement (Cohen's d = 0.61), which the author reads as improvement, and differed from the control group afterwards (d = 1.14). [→ Carcelén-Fraile 2025 (3)](#carcelen-fraile-2025-3)
 
 ## Evidence
 
@@ -80,7 +80,7 @@ In the same MESSY outcomes, the training group improved in overconfidence, with 
 > "In terms of overconfidence, significant differences were found in the training group between pre- and post-measurements (t(59) = 3.214, p = 0.002, Cohen's d = 0.61)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t values for the social-skills scales have inconsistent signs (impulsiveness runs opposite to overconfidence and inappropriate assertiveness, and appropriate social skills has the same sign as those problem scales), and the means are not in the text, so the direction of these changes rests on the author's word that they are improvements.
 
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied

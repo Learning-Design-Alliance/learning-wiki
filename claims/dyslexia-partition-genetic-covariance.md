@@ -49,7 +49,5 @@ GNOVA annotation-stratified genetic covariance analysis using GWAS summary stati
 - [The discordant dyslexia-EA genetic partition is associated with worse school performance across all subjects and higher rates of psychopathology](dyslexia-discordant-partition-worse-outcomes.md) — related
 - [Dyslexia and educational attainment show a negative genetic correlation with strong genetic overlap](dyslexia-ea-negative-genetic-correlation.md) — related
 - [The concordant dyslexia-EA genetic partition is associated with better mathematics performance only](dyslexia-concordant-partition-mathematics.md) — related
-- A common genetic factor captures shared genetic influences across four reading-related traits and ADHD, with ADHD loading negatively and reading traits positively — related
-- The common factor shows significant genetic correlations with six psychiatric disorders and six behavioral traits, strongest with PTSD (rg = -0.47) and educational attainment (rg = 0.74) — related
 - [The dyslexia-specific genetic component independent of EA is associated with poorer performance in language-related subjects but not mathematics](dyslexia-noea-language-specific-effect.md) — related
 - [No sex differences in the effect of dyslexia genetic liability on school performance](no-sex-difference-dyslexia-pgs-school-performance.md) — related

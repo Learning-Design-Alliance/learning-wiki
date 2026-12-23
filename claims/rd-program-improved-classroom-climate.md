@@ -42,12 +42,9 @@ Follow-up univariate test from the repeated measures MANCOVA in the quasi-experi
 > "Results indicated significant differences between treatment and control groups for awareness of others, F (1, 209) = 23.974, p  =.000, partial η = .08, respect for others, F  (1, 209) = 32.817, p  =.000, partial η = .13 and class climate F  (1, 209) = 42.411, p  =.000, partial η  = .13."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The teacher-rating effect sizes cannot be right: partial eta = .97 is printed for F(1, 209) = 3.9 (about .02), and .15, .10 and .11 for F = 5.15, 3.72 and 4.07.
 
 ## Related Claims
-- IYT produced significantly greater improvement in classroom Positive Climate than control over time in grades K-2 — related
-- Measured climate science knowledge significantly decreased pre- to post-intervention in all three groups, including controls — related
-- The Respecting Diversity program significantly increased students' self-respect, awareness of others, and respect for others, while control students decreased in these factors. — related
 - [A 12-session game-based learning program improves secondary students' perception of classroom climate in socially deprived communities, with post-test differences favoring both experimental groups over the control group](gbl-improves-classroom-climate-znts.md) — related
 - [Perceived drive classroom climate increased from pre-intervention to post-intervention and both follow-ups in the intervention group only](me-us-drive-increased-intervention-only.md) — a narrower finding that bears on this claim
 - [Perceived soothing classroom climate increased from pre-intervention to post-intervention and both follow-ups in the intervention group only](me-us-soothing-increased-intervention-only.md) — a narrower finding that bears on this claim

@@ -45,7 +45,6 @@ The review's central synthesis, stated in its abstract and developed throughout:
 
 
 ## Related Claims
-- The omission of reading comprehension impairment and spelling disorder from DSM-5 is a serious gap that should be remedied — related
 - [Reading disorders are dimensional rather than categorical, with continuous distributions of reading skills and no clear cut-off between dyslexia and unimpaired reading](reading-disorders-dimensional-spectrum.md) — related
 - [Reading comprehension impairment arises from weaknesses in a range of oral language skills including poor vocabulary, weak grammar and poor oral comprehension](reading-comprehension-impairment-oral-language-weakness.md) — a narrower finding that bears on this claim
 - [Dyslexia arises principally from a weakness in phonological skills and can be ameliorated by systematic phonic teaching combined with phonological awareness training](dyslexia-phonological-deficit-phonic-intervention.md) — a narrower finding that bears on this claim

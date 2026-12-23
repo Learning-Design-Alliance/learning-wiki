@@ -56,5 +56,5 @@ The review's own analysis (authors' interpretation, not a tested result) of how 
 - [Context-personalized GAI-generated math materials increased primary students' motivation, interest and performance](gai-context-personalized-math-materials-primary-school.md) — related
 - [Context-personalized AI-generated learning material increases primary students' intrinsic motivation and interest compared with standard material](gai-personalized-material-motivation-interest.md) — related
 - [Personalized learning experiences lead to increased student engagement, motivation, and deeper understanding of the material](personalized-learning-experiences-lead-to-increased-engagement-motivation-and-understanding.md) — related
-- [Wise interventions show larger or lasting effects only when the context is also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — related
+- [In two studies, a wise intervention had its main effect only when the context was also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — related
 - [Directly communicated utility value benefits students with well-developed interests, while self-generated utility value is more effective for students initially low in interest](direct-versus-self-generated-utility-value-moderation.md) — related

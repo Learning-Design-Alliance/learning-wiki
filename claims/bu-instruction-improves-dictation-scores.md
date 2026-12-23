@@ -65,6 +65,4 @@ Descriptive comparison of pretest-posttest mean gains on a 100-word dictation te
 
 ## Related Claims
 - [Explicit bottom-up listening instruction improves overall listening proficiency as measured by the CASEC listening test](bu-instruction-improves-listening-proficiency.md) — related
-- Treatment and contrast groups showed no significant differences in listening ability before instruction — related
 - [Learners hold positive perceptions of explicit bottom-up listening activities and report increased listening confidence](positive-learner-perceptions-bu-activities.md) — related
-- Iranian EFL learners at pre-intermediate proficiency level hold positive attitudes toward authentic listening materials — related

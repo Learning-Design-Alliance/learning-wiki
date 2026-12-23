@@ -51,4 +51,4 @@ Same three-arm training experiment (n=51), ANOVA on change in 24-hour delayed fr
 - [Six weeks of method-of-loci training improves 20-minute free recall more than active and passive control conditions](mnemonic-training-improves-20min-recall.md) — related
 - [Memory gains from method-of-loci training persist at four-month follow-up](mnemonic-training-gains-persist-4-months.md) — related
 - [Similarity with memory-athlete connectivity patterns predicts individual memory improvements up to four months after training](connectivity-similarity-predicts-memory-gains.md) — related
-- [The method of loci shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88)](mol-large-effect-immediate-serial-recall-adults.md) — related
+- [A meta-analysis found a large pooled effect of the method of loci on immediate serial recall compared with rehearsal in adults (d = 0.88), but with strong publication bias and small-study effects](mol-large-effect-immediate-serial-recall-adults.md) — related

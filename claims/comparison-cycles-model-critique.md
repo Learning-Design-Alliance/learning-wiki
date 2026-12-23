@@ -66,7 +66,7 @@ Analysis of student work on the third experiment of a different sophomore lab co
 
 
 ## Related Claims
-- [Comparison-cycle instruction raised the sophistication of students' written reasoning about data, with the group gap becoming most dramatic when the model was inadequate, though the sophomore-lab difference was not statistically significant](comparison-cycles-reflection-sophistication.md) — related
+- [Students taught with comparison cycles wrote more sophisticated reasoning about data than the previous year's cohort, with the gap most dramatic when the model was inadequate, though the sophomore-lab difference was not statistically significant](comparison-cycles-reflection-sophistication.md) — related
 - [After repeatedly instructed and graded comparison cycles in an introductory physics lab, over half of students kept proposing or making changes to their experimental methods once instructions were removed, against almost none in the previous year's cohort](comparison-cycles-sustained-method-changes.md) — related
 - [The sophomore-lab gains appear not to be selection effects: continuing students were not exceptional in first-year behaviours, and continuing experimental and control students did not differ significantly on MBT or BEMA](sophomore-gains-not-selection-effects.md) — related
 - [Students in a transformed electronics course whose lab guides explicitly prompted modeling identified the measurement-model discrepancy in a voltage-divider experiment more often than the previous year's traditional cohort](explicit-prompting-increases-discrepancy-identification.md) — related

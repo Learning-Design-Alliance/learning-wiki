@@ -45,7 +45,6 @@ Independent-samples t-test in the randomized controlled trial comparing the imme
 
 
 ## Related Claims
-- [Desktop VR participants had significantly more previous experience with their device than immersive VR participants](desktop-group-higher-previous-device-experience.md) — related
 - [Learning in immersive VR produces higher self-reported presence, agency, location, body ownership, and embodied learning than learning via a PC screen](vr-higher-presence-agency-embodied-learning-than-pc.md) — a broader claim this one bears on
 - [Viewing 360° scenarios through a head-mounted display generated high presence that elicited emotional awareness and engagement perceived as supporting learning](vr-hmd-presence-elicits-emotional-awareness-learning.md) — related
 - [Immersive VR yields higher user experience, technology acceptance, and presence than desktop VR and slideshow controls in the RHOME-VR study](ivr-higher-ux-acceptance-presence-rhome-vr.md) — a broader claim this one bears on

@@ -46,4 +46,4 @@ In the multilevel models, Shuttle Run score showed no association with time-on-t
 
 ## Related Claims
 - [The F&V intervention did not affect the time-on-task of SDC and non-SDC differently](fv-effect-not-different-for-sdc.md) — related
-- [Time-on-task of socially disadvantaged children was lower than that of non-SDC during regular classroom lessons at three of four observation moments](sdc-lower-time-on-task-than-nonsdc.md) — related
+- [Socially disadvantaged children were less on task than their peers in regular lessons in three of six observation sets, with no significant difference at the end of the programme](sdc-lower-time-on-task-than-nonsdc.md) — related

@@ -46,5 +46,5 @@ In the discussion, the review argues against relying on trainee evaluations of t
 
 
 ## Related Claims
-- [Knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](self-analysis-knowledge-drives-teacher-change.md) — related
+- [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](self-analysis-knowledge-drives-teacher-change.md) — related
 - [It is inappropriate to use KEA scores to evaluate teachers or preschool programs, hold children back from kindergarten, or diagnose learning disabilities](kea-inappropriate-uses-teacher-eval-retention-diagnosis.md) — related

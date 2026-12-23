@@ -41,7 +41,7 @@ This strategy directs simulation designers to deliver telehealth scenarios over 
 ## Claims
 
 - [Within one cohort of the same simulation curriculum, educators taught the telehealth scenario in three different modalities, affecting graduates' learning](../claims/three-teaching-modalities-telehealth-simulation.md) [+W]
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 - [VR communication training faces challenges of scenario realism, lack of clinical urgency in virtual characters, and language barriers](../claims/vr-communication-training-challenges-realism-urgency-language.md) [~W]
 
 ## Related Strategies

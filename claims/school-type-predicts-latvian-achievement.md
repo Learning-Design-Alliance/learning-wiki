@@ -46,7 +46,6 @@ Multiple linear regression analysis of 287 Latvian ninth-graders from gymnasiums
 
 ## Related Claims
 - [Level of anxiety was not associated with academic achievement in fully adjusted regression models at either time point](anxiety-not-predicting-achievement-latvia.md) — related
-- Parental education, school type, and school grades shape the educational pathway: vocational training, age at enrolment, and study financing — related
 - [Differential coaching effects across academic tracks were examined by sampling German Hauptschule and Gymnasium students](pisa-coaching-track-differential-hauptschule-gymnasium.md) — related
 - [Gymnasium students were more anxious than regular-school students at baseline, but this difference disappeared by follow-up](gymnasium-anxiety-baseline-disappears.md) — related
 - [Final-exam achievement was higher than semester achievement for Latvian and foreign language but lower for mathematics](semester-versus-exam-achievement-shift.md) — related

@@ -64,8 +64,8 @@ At the second posttest "all 25 children in the feedback condition who had improv
 
 
 ## Related Claims
-- [Working memory moderates feedback effects: higher working memory children gain more from tutoring feedback and no feedback, but gains in the multiple-try condition are unrelated to working memory](wm-moderates-feedback-effects-analogy.md) — related
-- [Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, especially with tutoring feedback](non-analogical-reasoners-gain-more-feedback.md) — related
+- [Working memory moderates feedback effects: children with higher working memory gain more with no feedback and, marginally, with tutoring feedback, but gains in the multiple-try condition are unrelated to working memory](wm-moderates-feedback-effects-analogy.md) — related
+- [Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, with a marginally larger difference under tutoring feedback](non-analogical-reasoners-gain-more-feedback.md) — related
 - [AI-mediated feedback in hands-on exhibits improves learning and engagement](ai-mediated-feedback-in-hands-on-exhibits-improves-learning-and-engagement.md) — related
 - [Math performance improved from pretest to posttest in all conditions, with no condition differences in progression](math-gains-all-conditions-no-condition-differences.md) — related
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — related

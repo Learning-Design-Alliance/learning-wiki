@@ -37,12 +37,12 @@ Chan K, Wan K and King V (2021). Performance Over Enjoyment? Effect of Game-Base
 
 `q3 · i2` · `causal · r2`
 
-Randomized controlled trial of game-based learning for undergraduate psychology at a Hong Kong university; two-way ANOVA on the post-session quiz showed the non-competitive WISC condition "attained higher assesement total scores than their counterparts in the competitive game-based learning group" (F(1,138) = 35.45, p = 0.01), with printed effect size η2 = 0.06.
+Randomized controlled trial of game-based learning for undergraduate psychology at a Hong Kong university; two-way ANOVA on the post-session quiz showed the non-competitive WISC condition "attained higher assesement total scores than their counterparts in the competitive game-based learning group" (F = 8.06, p = 0.01 in Table 4; the prose prints the sum of squares, 35.45, as F), with printed effect size η2 = 0.06. The two conditions used different games as well as different competitiveness.
 
 > "Participants in the non-competitive game-based learning condition with WISC games attained higher assesement total scores than their counterparts in the competitive game-based learning group [F (1,138) /equals 35.45, p /equals 0.01, η2 /equals 0.06]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The prose reports the competitiveness effect on test scores as F(1,138) = 35.45, p = 0.01; Table 4 shows 35.45 is the sum of squares and F is 8.06.
 
 ## Related Claims
 - [Single noncollaborative, noncompetitive play shows the largest learning effects; single competitive play shows no benefit relative to nongame conditions](single-noncompetitive-play-largest-effects.md) — related

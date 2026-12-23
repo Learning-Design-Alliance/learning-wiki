@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Local interactive simulation may yield higher technology acceptance and authenticity than remote delivery (exploratory)
-description: Local interactive simulation may yield higher technology acceptance and authenticity than remote delivery (exploratory)
+title: "Nursing students rated an interactive simulation higher on acceptance and authenticity when it was run locally than an earlier group did remotely (exploratory, procedures differed)"
+description: "Nursing students rated an interactive simulation higher on acceptance and authenticity when it was run locally than an earlier group did remotely (exploratory, procedures differed)"
 id: cl-local-int-simulation-higher-acceptance-authenticity
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Local interactive simulation may yield higher technology acceptance and authenticity than remote delivery (exploratory)
+# Nursing students rated an interactive simulation higher on acceptance and authenticity when it was run locally than an earlier group did remotely (exploratory, procedures differed)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1` small
@@ -46,7 +46,7 @@ Musa, D., Gonzalez, L., Penney, H., & Daher, S. (2023). Technology Acceptance an
 
 `q2 · i1` · `causal · r1`
 
-Exploratory Mann-Whitney U comparison of INT-condition TAM scores between the earlier remote study (n=35) and this local study (n=29): "The results were statistically significant for the TAM scores from studies 1 and 2 (P=.007)", effect size 0.39 favoring the local study.
+Exploratory Mann-Whitney U comparison of INT-condition TAM scores between the earlier remote study (n=35) and this local study (n=29): "The results were statistically significant for the TAM scores from studies 1 and 2 (P=.007)", effect size 0.39 favoring the local study. The local study also added an exemplar video and avoided the remote study's lagging video, so the difference cannot be put down to delivery mode alone.
 
 > "The mean TAM scores were 76.06 (SD 23.60) for study 1 and 89.72 (SD 11.76) for study 2. The results were statistically significant for the TAM scores from studies 1 and 2 (P=.007)."
 

@@ -48,7 +48,5 @@ Within-condition contrasts from the logistic mixed model in the Results section 
 - [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
 - [Both the ITS and human tutoring conditions outperformed classroom-only instruction on immediate and delayed tests](tutoring-beats-classroom-biology.md) — related
 - [Scientific reasoning gains (LCTSR) are equal between flipped and nonflipped active classrooms and significant within both](lctsr-reasoning-gains-equal-flipped-nonflipped.md) — related
-- Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students — related
-- The flat-screen visualization group matched the planetarium group's immediate gains but lost almost all of them by the delayed post-test — related
 - [Both groups improved greatly from pretest to posttest and maintained performance from posttest to delayed posttest](both-groups-gained-and-maintained-over-time.md) — related
 - [In the classroom study, students in all three tutor conditions made significant pretest-to-posttest learning gains](classroom-all-conditions-significant-learning-gains.md) — related

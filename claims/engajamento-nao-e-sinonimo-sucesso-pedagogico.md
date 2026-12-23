@@ -42,7 +42,7 @@ Conclusão da revisão sistemática: os achados "trazem um alerta para que não 
 > "trazem um alerta para que não se tome engajamento como sinônimo de sucesso pedagógico"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [A avaliação da aprendizagem em ambientes de Realidade Virtual na Educação Básica permanece pouco delimitada, havendo por vezes confusão entre engajamento e evidências de aprendizagem](avaliacao-aprendizagem-rv-pouco-delimitada.md) — possibly the same claim (merge candidate)

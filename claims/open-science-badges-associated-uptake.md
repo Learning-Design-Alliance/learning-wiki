@@ -47,5 +47,3 @@ Narrative review attributing this to Kidwell et al. (2016): the article reports 
 
 ## Related Claims
 
-- Registered reports were rated higher than typical papers on all nineteen evaluated quality criteria by 353 peer reviewers — related
-- The article includes an Open Practices Disclosure indicating eligibility for open data, materials, and preregistration badges — related

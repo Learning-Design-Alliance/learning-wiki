@@ -54,4 +54,3 @@ Post-course overall assessment on 5-point scales covering simulator effectivenes
 - [Participants report high satisfaction with simulation design, with feedback/reflection scoring highest](high-satisfaction-simulation-design-ed.md) — related
 - [Overall satisfaction with the shock simulation training was high in both leaders and followers](high-satisfaction-both-roles-shock-simulation.md) — related
 - [Medical students report high satisfaction, perceived helpfulness and relevance for an AI-based simulated patient exercise, with mean ratings above 5 on a 1–6 scale](ai-simulated-patient-high-feasibility-ratings.md) — related
-- Students reported high satisfaction with the simulated-patient bad-news training, rating feedback from simulated patients 4.88 ± 0.50 — related

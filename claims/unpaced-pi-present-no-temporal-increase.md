@@ -53,4 +53,3 @@ Same experiment: separation between conditions was greater on the delayed tests,
 - [First-list recovery depends on the method of testing recall, consistent with dissipation of set-produced interference](recovery-depends-on-recall-test-method.md) — related
 - [The priority of List-1 responses in recall output increases with the retention interval](output-order-shift-toward-first-list.md) — related
 - [Spontaneous recovery generalizes to paired-associate (A-B, A-C) learning: cued recall of first-list responses rose significantly from 2.0 to 3.3 items over 30 min while controls significantly forgot](spontaneous-recovery-paired-associates.md) — related
-- [No significant effect of story presentation order on cued recall in the within-subjects design](no-order-effect-story-presentation-recall.md) — related

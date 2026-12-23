@@ -48,8 +48,8 @@ The review's narrative synthesis of role play studies with medical and nursing s
 ## Related Claims
 - [Communication skills training programs improve clinician patient-centeredness, but training approaches are variable and long-term retention is untested](cst-programs-improve-patient-centeredness-short-term.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related
-- [Direct comparisons find simulated patients as effective as real patients for CST outcomes](sp-equivalent-to-real-patients-cst.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes](sp-equivalent-to-real-patients-cst.md) — related
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [Empathy and communication interventions show short-term gains but evidence on persistence over time is inconsistent](soft-skills-intervention-gains-not-sustained.md) — related
 - [Most role-play-group students report the activity improved their history-taking skills and confidence communicating with real patients](role-play-student-questionnaire-perceived-benefits.md) — related
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) — related
@@ -58,7 +58,6 @@ The review's narrative synthesis of role play studies with medical and nursing s
 - [Simulation-based role-play was associated with larger self-reported gains in empathy, understanding emotional responses, and responding to emotional cues than lecture-based training](simulation-larger-emotional-communication-gains.md) — a narrower finding that bears on this claim
 - [AI-simulated psychiatric patients provided a psychologically safe, controlled context for undergraduate nursing students to develop therapeutic communication and assessment skills, per the authors' first-year reflective account](ai-voice-simulated-patient-psych-safety.md) — related
 - [House officers attribute the effectiveness of psychiatric emergency simulation to realistic immersive scenarios, equipment practice, and peer learning in a safe environment](qualitative-realism-immersion-peer-learning-feedback.md) — related
-- All 37 respondents affirmed that OSCEai filled a gap in their medical training — related
 - [Stakeholders identified challenges of limited realism, SP recruitment and retention difficulties, scheduling disruptions, and confidentiality breaches in the SP programme](sp-programme-challenges-realism-recruitment.md) — related
 - [Scenario realism and interaction with standardized patients, rather than mannequins, generate immersion and emotional involvement in novice nursing students](sp-realism-drives-immersion-and-involvement.md) — related
 - [Clinical educators propose simulated patients in scenarios informed by real patient experiences as a way to prepare students for complex, unpredictable patient encounters.](sp-scenarios-complex-unpredictable-encounters.md) — related
@@ -91,5 +90,5 @@ The review's narrative synthesis of role play studies with medical and nursing s
 - [Experiential empathy training interventions show improvement across studies, with further evidence of effectiveness against humanistic educational strategies](experiential-empathy-training-improvement-health-students.md) — related
 - [SP scenarios with video reflection improve empathy and caring behaviors, but gaps persist between students' intended and observed behaviors](sp-empathy-caring-intent-observation-gap.md) — related
 - [The written format of the AI simulation is perceived as facilitating reflection while simultaneously reducing realism](written-format-reflection-realism-tradeoff.md) — related
-- [The role-play simulation module was judged more flexible and low-cost than mannequin simulation, with lower realism ratings from the mannequin group](role-play-flexibility-low-cost-mannequin-realism.md) — related
-- [Role-play training fostered empathy toward patients, with more favourable feedback on patient-perspective items than mannequin training](role-play-fostered-empathy-patient-perspective.md) — related
+- [The authors describe role-play simulation as flexible in cost and scenarios, and more role-play than mannequin students agreed the training felt realistic](role-play-flexibility-low-cost-mannequin-realism.md) — related
+- [More role-play than mannequin students agreed that they attended to patients' emotions and perspectives, which the authors read as greater empathy](role-play-fostered-empathy-patient-perspective.md) — related

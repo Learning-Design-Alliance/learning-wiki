@@ -56,6 +56,5 @@ Tolerability assessment using the Virtual Reality Sickness Questionnaire (oculom
 - [Ocular discomfort after EyeSi VR simulation is mild and infrequent](eyesi-vr-mild-ocular-discomfort.md) — related
 - [Virtual reality sickness remained low and unchanged across the MR session, indicating the MR application was well tolerated](mr-vrsq-low-well-tolerated.md) — related
 - [Simulation sickness scores did not differ between AR and manikin simulations](simulation-sickness-no-difference.md) — related
-- [Serious adverse events were comparable between the intensive and regular training groups](roleplay-training-serious-adverse-events-comparable.md) — related
 - [A minority of pupils permanently discontinued headset use because of discomfort in IVR lessons](ivr-discomfort-discontinuation.md) — reports the opposite
 - [No participant abandoned the 6-month VR program and no adverse events or discomfort were reported](vr-program-high-adherence-no-adverse-events.md) — related

@@ -45,7 +45,6 @@ Robustness check: a single-dataset ALE map was built from the 24 of 31 symbolic 
 
 
 ## Related Claims
-- Passive-viewing studies show fronto-parietal convergence for number processing in the absence of explicit task demands — related
 - [Nonsymbolic number processing activates a right-lateralized fronto-parietal network distinct from symbolic processing](nonsymbolic-greater-than-symbolic-right-frontoparietal-network.md) — possibly the same claim (merge candidate)
 - [Split-half reliability is lower for the nonsymbolic ALE map than for the symbolic map](split-half-reliability-nonsymbolic-map-lower.md) — related
 - [Symbolic and nonsymbolic number processing converge in bilateral inferior parietal lobules, precuneus, left superior parietal lobule and right superior frontal gyrus](conjunction-overlap-symbolic-nonsymbolic-parietal-frontal.md) — related

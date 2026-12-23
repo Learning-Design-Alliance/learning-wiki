@@ -68,7 +68,7 @@ Study 2 found no effect of the help-seeking support on domain learning during su
 ## Related Claims
 - [Help Tutor metacognitive instruction produced no domain-level geometry learning gains and no lasting help-seeking procedural knowledge](help-tutor-no-domain-learning-gains.md) — possibly the same claim (merge candidate)
 - [Feedback on help seeking produced a lasting improvement in how deliberately students used on-demand help, even after feedback was removed](help-tutor-feedback-lasting-help-seeking-improvement.md) — related
-- [After two units with a help-seeking tutor, students read hints longer and judged help-seeking dilemmas better once support ended, but their lower hint use was only marginal](help-seeking-transfer-after-extended-support.md) — related
+- [After two units with bundled help-seeking support, students in the supported classes read hints longer and judged help-seeking dilemmas better than comparison classes, but their lower hint use was only marginal](help-seeking-transfer-after-extended-support.md) — related
 - [Metacognitive feedback did not reduce help avoidance or improve performance on paper-based help-seeking measures in Study 1](help-tutor-no-effect-avoidance-paper-measures.md) — related
-- [Comprehensive help-seeking support in Study 2 reduced faulty hint requests and hint levels while in effect](study2-comprehensive-support-reduces-hint-errors.md) — related
+- [While comprehensive help-seeking support was in effect in Study 2, students in the supported classes made fewer faulty hint requests and asked for lower hint levels than comparison classes](study2-comprehensive-support-reduces-hint-errors.md) — related
 - [Immediate metacognitive feedback on help-seeking errors improves students' help-seeking behavior while learning with a tutoring system](metacognitive-feedback-improves-help-seeking-behavior.md) — related

@@ -46,9 +46,8 @@ The abstract states that the co-design of evaluation criteria and key findings a
 
 ## Related Claims
 - [A student-staff co-creation initiative explored generative AI technologies in the context of higher education assessments](co-creation-initiative-explored-generative-ai-assessments.md) — related
-- [A formative study with 12 clinical-year medical students produced four design-oriented themes for AI-SP consultation practice](formative-study-four-design-themes-ai-sp.md) — related
+- [Medical students in a formative study wanted AI standardized-patient practice to extend beyond dialogue, connect activities across the encounter and support post-session review](formative-study-four-design-themes-ai-sp.md) — related
 - [Students perceived AIvaluate assessments as reducing social pressure and offering flexible pacing and ease of use, but noted technical challenges and lack of dynamic human interaction](aivaluate-thematic-advantages-and-limitations.md) — related
 - [Core Teams identified communication challenges, school and district leadership turnover, and teacher burnout as barriers that influenced solution success](inclusive-innovation-implementation-barriers.md) — related
 - [The value of the student-staff collaboration was explored from student, staff, and institutional perspectives, with benefits, limitations, and recommendations presented](student-staff-collaboration-value-three-perspectives.md) — related
 - [After-school setting offered richer activity diversity, dialogue, and peer interaction than regular classrooms](after-school-richer-interaction-than-classroom.md) — related
-- A student-staff partnership evaluated ChatGPT-generated output in response to diverse coursework assessments on an undergraduate medical sciences programme — related

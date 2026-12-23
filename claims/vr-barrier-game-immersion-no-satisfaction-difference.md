@@ -48,5 +48,4 @@ Within-subjects study with 38 special education participants aged 9 to 13 compar
 ## Related Claims
 - [Immersive and non-immersive versions of a VR barrier game drew similar rates of information-exchange utterances (6.33 and 6.47 per minute) from special education students](vr-barrier-game-elicits-eoi-utterances-both-conditions.md) — related
 - [Immersive and non-immersive VR barrier game conditions did not differ significantly in perceived efficiency among special education students aged 9 to 13](vr-barrier-game-immersion-no-efficiency-difference.md) — related
-- The evaluated VR barrier game is potentially suitable for creating additional practice opportunities for exchange of information in special schools — related
 - [Playing a VR barrier game on a headset rather than a laptop did not significantly change special education students' self-rated enjoyment, so the authors do not see immersion as key to engagement](immersion-not-key-factor-engagement-vr-barrier-game.md) — related

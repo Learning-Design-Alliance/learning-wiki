@@ -46,6 +46,5 @@ Interview data in the case study: a teacher described a poorly handled classroom
 
 
 ## Related Claims
-- Leader competence in handling pastoral issues and student misbehaviour relieves teacher pressure and supports perceived management commitment — related
 - [Teachers seek leader support and voice concerns only when trust in the leader is strong](teacher-trust-gates-support-seeking.md) — related
 - [Physicians accept and use MSF only when raters are perceived as credible and familiar with their work](rater-credibility-familiarity-influences-msf-use.md) — a narrower finding that bears on this claim

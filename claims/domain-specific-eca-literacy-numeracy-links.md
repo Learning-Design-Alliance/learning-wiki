@@ -49,4 +49,3 @@ Supplementary mediation and latent change score models estimating literacy and n
 - [Sports and music/dance activities showed stronger effects on academic change than library activities](sports-music-stronger-than-library-academic-change.md) — related
 - [The cognitive-stimulation mediation pathway is domain-specific: the stimulation–achievement association held for literacy but not numeracy](stimulation-achievement-link-literacy-not-numeracy.md) — related
 - [The association between musical training and school performance appears general and non-specific across subjects, with no evidence for special links to single domains](music-school-association-non-specific-no-special-links.md) — reports the opposite
-- Family SES showed positive correlations with Grade 1 participation in music/dance, library and sports — related

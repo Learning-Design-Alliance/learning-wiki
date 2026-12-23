@@ -43,6 +43,7 @@ In the same N = 62 experiment on probability learning with multiple representati
 > "Conceptual knowledge was particularly fostered by assisting self-explanation prompts which was mediated by self-explanations on the rationale of a principle."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 

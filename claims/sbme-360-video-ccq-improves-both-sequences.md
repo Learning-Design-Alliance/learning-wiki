@@ -42,11 +42,11 @@ Per-protocol analysis of the randomized cross-over study, with 56 students (SIM-
 > "Irrespective of the group assignment, the mean CCQ scores increased from baseline (T1) across all five items in both SIM-first or CON-first group (Table 1) when assessed after the first teaching activity (T2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints an adjusted T2 difference of 0.492 for CCQ3 while Table 1 gives nearly equal T2 means (3.68 vs 3.74) from nearly equal baselines; the two are hard to reconcile and the direction is not stated.
 
 ## Related Claims
 - [Teaching sequence (simulation-first vs. conventional-first) was not associated with self-perceived endoscopy-related competence](endoscopy-sbme-sequence-not-associated-competence.md) — related
 - [Enjoyment of teaching increased across timepoints for the CON-first group but remained similar for the SIM-first group](enjoyment-increased-con-first-only.md) — related
-- [After baseline adjustment, the teaching method effect on CCQ at T2 was non-significant for most items except CCQ3, which favored the SIM-first group](t2-teaching-method-effect-nonsignificant-except-ccq3.md) — related
+- [After baseline adjustment, teaching method had no significant effect on self-rated competence at T2 for four of five CCQ items; only CCQ3 differed, and the article does not say in which direction](t2-teaching-method-effect-nonsignificant-except-ccq3.md) — related
 - [An 8-week deliberate practice and simulation project increased second-semester sophomore nursing students' self-reported clinical competence and confidence by 37.26% from pretest to posttest](simulation-deliberate-practice-ccq-gain-37-percent.md) — related
 - [The SIM-first group rated the pre-briefing subscale of the SET-M significantly higher than the CON-first group, with no other subscale or total-score differences](setm-prebriefing-higher-sim-first.md) — related

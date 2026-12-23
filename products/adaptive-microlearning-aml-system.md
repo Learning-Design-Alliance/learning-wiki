@@ -23,7 +23,7 @@ A mobile adaptive-microlearning application developed by Zhu et al. that uses re
 
 ### Claims
 - [In-service personnel using an adaptive microlearning system reported significantly lower cognitive load than those using a conventional microlearning system](../claims/aml-lower-cognitive-load-than-cml.md) [+M]
-- [In-service personnel using an adaptive microlearning system showed significantly greater learning adaptability than those using a conventional microlearning system](../claims/aml-greater-learning-adaptability-than-cml.md) [+M]
+- [In-service personnel using an adaptive microlearning system reported significantly greater learning adaptability than those using a conventional microlearning system](../claims/aml-greater-learning-adaptability-than-cml.md) [+M]
 
 ## Related Products and Programmes
 -

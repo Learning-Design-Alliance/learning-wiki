@@ -65,7 +65,6 @@ Same survey analysis: 19 of the 25 items showed no significant group differences
 
 ## Related Claims
 - [Speech-language pathology students who used the hearing screening simulator showed greater confidence than controls in explaining screening procedures to a child and in judging otoscopy results normal or abnormal](hss-simulator-confidence-gains-significant-items.md) — related
-- Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results — related
 - [Low-fidelity otoscopy simulation raises anatomical knowledge scores by 32% over control instruction](otoscopy-simulation-knowledge-gain.md) — related
 - [Students perceive SFH simulation as beneficial for understanding landmarks and building confidence in performing measurements](simulation-perceived-beneficial-sfh.md) — related
 - [Across all three screening component groupings, the test group showed higher posttest mean scores and greater percentage change than the control group](hss-higher-posttest-means-all-components.md) — related

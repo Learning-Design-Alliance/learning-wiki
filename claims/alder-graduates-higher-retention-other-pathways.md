@@ -45,9 +45,5 @@ Program-reported comparison of retention in partner LEAs as of 2023, contrasting
 
 
 ## Related Claims
-- Alder operates a continuous improvement cycle using multiple data sources documented in an Annual Data Cycle Calendar and public Annual Program Assessment Report — related
-- Residency graduates show high retention rates of roughly 80-90% after three years and 70-80% after five years — related
 - [Residency-prepared teachers remain in teaching and in their districts at higher rates than other novice teachers, typically 80–95% after 3 years](residency-graduates-higher-retention.md) — related
-- Kern Urban Teacher Residency graduates are retained at high rates in the partner district, with 92% of its 114 graduates continuing to work in BCSD — related
 - [Most Alder graduates are hired as full-time teachers and are rated more effective than other first-year teachers by their school leaders](alder-graduates-hiring-effectiveness-ratings.md) — related
-- Most residents from the first TRGP cohort were still teaching three years later — related

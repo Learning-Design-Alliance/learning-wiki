@@ -48,5 +48,4 @@ Twin study by Arvey, Rotundo, Johnson, and McGue with 118 identical and 93 frate
 - [Twin correlations indicate genetic influences on self-control, grit, and school performance, with cross-trait cross-twin correlations higher in MZ than DZ twins](mz-dz-twin-correlations-genetic-influences-traits.md) — related
 - [Genetic factors account for a substantial share of variation in educational outcomes and related behavioral traits](genetic-factors-substantial-share-educational-outcome-variation.md) — related
 - [Procrastination is highly prevalent, affecting the large majority of college students and roughly 15-20% of adults chronically](procrastination-prevalence-college-students-adults.md) — related
-- Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability — related
 - [Associations between the rearing environment and children's outcomes can be partly or fully due to genetic confounding rather than causal environmental transmission](genetic-confounding-rearing-environment-causal-claims.md) — related

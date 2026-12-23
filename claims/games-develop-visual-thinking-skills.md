@@ -46,7 +46,6 @@ Authors' interpretation from the Discussion section of their UTB course experien
 
 
 ## Related Claims
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [The authors of three case studies (roughly 28 students) argue that a place-based augmented reality game, Mad City Mystery, holds potential for engaging students in scientific argumentation](mad-city-mystery-ar-argumentation-cases.md) — related
 - [Specific game features scaffold scientific thinking in ways the authors claim are non-existent in most inquiry-based learning environments](ar-game-features-scaffold-argumentation.md) — related
 - [Immersion has a medium-sized effect on physical presence, with user tracking, stereoscopic visuals, and wider fields of view the most important features](immersion-medium-effect-physical-presence.md) — related

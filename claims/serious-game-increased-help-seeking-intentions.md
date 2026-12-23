@@ -46,5 +46,4 @@ Paired samples t-test on N = 489 public participants who completed pre- and post
 
 ## Related Claims
 - [Pre- to post-test gains in symptom awareness and help-seeking intentions did not differ significantly by previous knowledge or experience of pancreatic cancer, gender, or age group.](no-group-differences-in-game-awareness-gains.md) — related
-- [Participants evaluated the pancreatic cancer awareness game favourably, with a mean System Usability Scale score of 59.16 out of 70 and predominantly high star ratings.](participants-rated-pancreatic-game-favourably.md) — related
 - [Public symptom awareness scores rose from pre-test to post-test after playing a co-designed pancreatic cancer awareness serious game, in one single-group pre-post study with no comparison group; statistically significant, with a large effect size (d = 1.43).](serious-game-increased-pancreatic-symptom-awareness.md) — related

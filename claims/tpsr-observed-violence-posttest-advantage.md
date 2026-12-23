@@ -47,6 +47,5 @@ Group × time estimates from the repeated-measures MANOVA on the DSVQ observed-v
 ## Related Claims
 - [Control-group students showed a significant increase in antisocial behaviours over the intervention while TPSR students did not](control-group-antisocial-behaviour-increase.md) — related
 - [TPSR students started with significantly lower personal responsibility than controls but the gap disappeared by post-test](tpsr-personal-responsibility-gap-closed.md) — related
-- Parents' post-test suffered-violence scores differed significantly by group, with contradictory direction across analyses — related
 - [A 16-week TPSR-SEL program significantly raises students' emotional intelligence total scores relative to a control group](tpsr-sel-program-raises-emotional-intelligence.md) — related
 - [A social responsibility education program significantly improves the respect component among football sports school students](sr-program-improves-respect-sports-school.md) — related

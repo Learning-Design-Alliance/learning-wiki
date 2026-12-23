@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention"
-description: "Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention"
+title: "After debating via Zoom, secondary students outscored non-randomised comparison classes on every tested critical thinking dimension"
+description: "After debating via Zoom, secondary students outscored non-randomised comparison classes on every tested critical thinking dimension"
 id: dvz-improves-critical-thinking-post-test
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention
+# After debating via Zoom, secondary students outscored non-randomised comparison classes on every tested critical thinking dimension
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
@@ -61,12 +61,12 @@ Mann–Whitney pre-test comparison of the same quasi-experimental groups; "The p
 > "Table 2 shows pre- and post-test Mann–Whitney tests of critical thinking skills in experimental and control groups. The pre-test scores for all critical thinking skills did not differ statistically between groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The questionnaire item tables (5 to 9) carry the before-debate means of Table 13, though the text reports their p values as improvements. The text also swaps the group labels for evidence and tone scores (Table 4 has the experimental group higher on both), and Table 11 rejects the null at p = 0.057.
 
 ## Related Claims
-- [Debating via Zoom significantly improved students' argumentation (evidence-based) writing from pre-test to post-test, with the experimental group ahead on essay introduction](dvz-improves-argumentation-writing.md) — related
+- [Students in classes that debated via Zoom scored higher than non-randomised comparison classes on argumentation writing at post-test, including the essay introduction](dvz-improves-argumentation-writing.md) — related
 - [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](4c-critical-thinking-aspect-pattern.md) — related
-- [Debating via Zoom showed mixed effects on nonverbal communication skills, with the overall rating (weighted mean 57.4%) not reaching significance](dvz-nonverbal-communication-mixed.md) — related
+- [Students' self-reported ratings of how far debating via Zoom helps nonverbal communication did not change significantly from before to after the debates](dvz-nonverbal-communication-mixed.md) — related
 - [Structured AI feedback favored four of five critical thinking dimensions (Evaluation of Arguments, Interpretation, Recognition of Assumptions, Inference) while Deduction showed no significant difference](critical-thinking-dimension-differences-structured-ai-feedback.md) — related
 - [Secondary students in Lima who took the ten-session PIBIAC chatbot programme scored higher on evaluation of arguments than a non-randomised comparison class](pibiac-significant-argument-evaluation-improvement.md) — related
 - [Secondary students in Lima who took the ten-session PIBIAC chatbot programme scored higher on recognising assumptions than a non-randomised comparison class](pibiac-significant-assumption-improvement.md) — related

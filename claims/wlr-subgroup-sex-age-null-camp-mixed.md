@@ -51,7 +51,6 @@ Exploratory pre-registered mixed ANOVAs in the RCT tested treatment interactions
 - [Exploratory moderation analyses found no significant moderators (age, gender, SES, baseline self-control, baseline life events) of the life events–self-control relation](no-moderators-life-events-self-control.md) — related
 - [Demographic moderators (child gender, parent gender, ethnicity, sample type, socio-economic status) show limited moderating effects on the self-efficacy–partnership association](limited-demographic-moderators.md) — related
 - [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related
-- [ANOVA by demographic subgroups (sex, residence, year of study, monthly allowance, ethnicity, location) indicated significant group differences at post-test and follow-up](ree-stress-effects-across-demographic-subgroups.md) — related
 - [The intervention effect did not differ across sex, province, language, or urban/rural location of centres](hsds-no-subgroup-interaction-differences.md) — related
 - [No significant differences in students' learning or self-efficacy scores by gender, academic year, or age](no-gender-year-age-differences-learning-self-efficacy.md) — related
 - [After a five-day camp, participants' self-reported life skills and subjective wellbeing rose more than those of controls (significant Time × Group interaction)](camp-time-group-interaction-life-skills-wellbeing.md) — related

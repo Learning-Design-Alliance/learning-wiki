@@ -45,7 +45,7 @@ Narrative synthesis of non-combinable studies: Buzzi et al. (2016) piloted acces
 
 
 ## Related Claims
-- [AI-based educational interventions for students with Down syndrome show a large pooled effect on learning measures (g = 2.00), but the estimate is imprecise and exploratory](ai-ds-interventions-pooled-g-2-imprecise.md) — related
+- [The pooled estimate for AI-based educational interventions on learning in students with Down syndrome is large (g = 2.00) but not statistically significant (95% CI −0.89 to 4.90), so no effect is established](ai-ds-interventions-pooled-g-2-imprecise.md) — related
 - [Speech recognition accuracy is significantly lower for people with Down syndrome than for neurotypical users, with the best evaluated engine reaching 67% word accuracy](asr-down-syndrome-67-word-accuracy.md) — related
 - [Students with Down syndrome show high engagement with AI interventions but little evidence of autonomous transfer without support](ds-engagement-without-autonomous-transfer.md) — a narrower finding that bears on this claim
-- [Talkitt, an AI-based augmentative communication app, showed significant improvements in naming and adaptive behaviour in 23 students with Down syndrome over six months](talkitt-naming-adaptive-behaviour-gains.md) — related
+- [Naming and adaptive behaviour scores rose over six months of daily use of Talkitt, an AI-based augmentative communication app, in 23 children and young people with Down syndrome (no control group)](talkitt-naming-adaptive-behaviour-gains.md) — related

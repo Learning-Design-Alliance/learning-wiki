@@ -40,7 +40,7 @@ Paired pre-post analyses in the IFT group (n = 30) over the 14-week program. Gai
 > "In the IFT group, all six fitness components improved significantly from pre- to post-intervention (p < 0.001 for all outcomes; Table 5), with effect sizes ranging from large to very large (|d| = 0.76–2.23)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the baseline composite difference as p = 0.612, d = 0.13, but Table 2 gives p = 0.053, d = 0.503, so the groups were less comparable at baseline than the text says; the main result is adjusted for baseline.
 
 ## Related Claims
 - [A 14-week IFT program produced significantly greater improvement in the NPFS composite health-related fitness score than conventional PE in preschoolers](ift-npfs-composite-score-superior.md) — related

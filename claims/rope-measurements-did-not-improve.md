@@ -49,7 +49,7 @@ Friedman test comparison of repeated rope measurements across the three time poi
 - [A moulded rubber TEP box trainer programme produced higher composite operative scores (P = 0.01) and suggested transfer of skills to real operations](box-trainer-tep-transfer-operative-practice.md) — related
 - [Mixed-reality feedback condition did not significantly affect novices' visual attention or mental workload during laparoscopic training](mr-feedback-no-significant-effect-attention-workload.md) — related
 - [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
-- [Simulation-based training improves laparoscopic performance time in the operating room](simulation-training-improves-performance-time.md) — related
+- [Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model](simulation-training-improves-performance-time.md) — related
 - [Box-trainer training improved veterinary novices' scores on all box laparoscopic tasks from pretraining to post-training assessment](box-training-improved-all-box-task-scores.md) — reports the opposite
 - [Basic skills acquired on the box trainer transferred to the VR system, but VR skills did not transfer to the box system](box-skills-transferred-to-vr-not-vice-versa.md) — related
 - [Surgical residents who practiced sufficiently improved laparoscopic small bowel length measurement accuracy significantly in an ex vivo model](sufficient-exvivo-practice-improves-bowel-measurement-accuracy.md) — related

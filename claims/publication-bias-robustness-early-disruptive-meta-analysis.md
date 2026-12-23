@@ -49,8 +49,6 @@ Publication-bias analyses of the pooled overall effect across 36 trials: fail-sa
 - [The pooled self-efficacy–partnership correlation appears robust to the file-drawer problem](publication-bias-robustness.md) — related
 - [The pooled ToM training effect is robust to publication bias by fail-safe N and trim-and-fill analyses](tom-training-effect-robust-publication-bias.md) — related
 - [Publication bias analyses suggest the negative correlation is robust but trim-and-fill adjusts it to r = −.227](publication-bias-trim-and-fill-adjustment.md) — related
-- The meta-analytic effect of learning stations is resistant to publication bias — related
 - [The overall feedback effect is robust to publication bias and holds for delayed post-tests](feedback-effect-robustness-delayed-posttest.md) — related
 - [The pooled effect of multiple intelligence practices is resistant to publication bias](mi-effect-resistant-publication-bias.md) — related
 - [The positive CT instruction effect is robust to publication bias: 1,833 null-effect studies would be needed to reduce the average effect to a trivial 0.10.](ct-effect-publication-bias-robust.md) — related
-- [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — related

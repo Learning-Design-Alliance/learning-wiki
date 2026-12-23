@@ -17,7 +17,7 @@ sources:
 # Increase freedom, branching storylines, and collaborative elements in SimOL to raise enjoyment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (3 causal), `q1`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q1`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 To address enjoyment being the lowest-rated aspect, the authors recommend three refinements: "Increasing the degree of freedom could address this concern by enabling students to explore alternative pathways based on their decisions"; incorporating branching storylines to encourage critical thinking and autonomy; and "Introducing collaborative elements, where students interact with peers rather than solely with the game system," to foster teamwork, discussion, and higher enjoyment.
@@ -39,7 +39,6 @@ To address enjoyment being the lowest-rated aspect, the authors recommend three 
 ## Claims
 
 - [Dental students hold positive perceptions of SimOL, rating perceived usefulness highest and perceived enjoyment lowest](../claims/simol-user-satisfaction-usefulness-highest-enjoyment-lowest.md) [+W]
-- [Undergraduates rated perceived enjoyment most positively while postgraduates rated it least positive, with learning-process enjoyability the lowest-rated single item among postgraduates.](../claims/gvdc-enjoyment-divergence-ug-pg.md) [+W]
 - [Perceived choice and enjoying catching Mangomon were the lowest-rated motivation items, which the authors read as its RPG mechanics not yet fully serving learner autonomy](../claims/rpg-mechanics-not-yet-serve-autonomy.md) [+W]
 
 ## Related Strategies

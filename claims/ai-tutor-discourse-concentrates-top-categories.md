@@ -42,7 +42,7 @@ Observational analysis of 2,874 student turns from 221 completed sessions with a
 > "Out of 357 consolidated categories the LLM identified in the data, the top 25 cover roughly half of all student turns, and categories with five or more messages cover 86%."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's "roughly a third of all student turns in the top 20" for equation-handling does not match its own figures: the band it lists sums to about 26.5% of all turns, which is about 56% of the top-20 turns (47.2%). It also lists "Identifying Energy Conservation (1.6%)", which is not in Table I.
 
 ## Related Claims
 - [Meta-procedural requests are prominent in student discourse with a Socratic AI tutor: Next Step Guidance is the second-most common discourse move despite the tutor being designed not to direct students](meta-procedural-requests-socratic-ai-tutor.md) — a narrower finding that bears on this claim
@@ -50,4 +50,3 @@ Observational analysis of 2,874 student turns from 221 completed sessions with a
 - [The top of the student-discourse distribution contains essentially no categories of explicit conceptual reasoning, prediction, comparison to similar problems, or critical engagement with the tutor's suggestions](conceptual-reasoning-absent-from-discourse-head.md) — a narrower finding that bears on this claim
 - [The emergent LLM coding pipeline reaches substantial agreement with expert human coding (Cohen's κ = 0.78, raw agreement 84%) on a stratified 10% sample](llm-discourse-coding-kappa-078-expert-agreement.md) — related
 - [Student–AI interactions in authentic coursework concentrate in a small number of recurring patterns rather than idiosyncratic use](student-ai-interactions-concentrate-recurring-patterns.md) — related
-- Task-directed turns account for roughly half of interactions, with AI-output references about 30% and own-work references about 20% — related

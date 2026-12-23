@@ -45,14 +45,10 @@ The authors report that pupils "became more motivated to learn something new and
 
 
 ## Related Claims
-- Pupils felt safe when working in groups during CLIL activities. — related
 - [Pupils found CLIL mathematics activities interesting, challenging and enjoyable.](clil-maths-activities-interesting-challenging.md) — related
-- The CLIL group rated the mathematics teaching climate significantly better than the control group. — related
 - [Interviewed experimental students overwhelmingly reported liking formative evaluation and improved learning, and no longer feared tests](interviews-students-favor-formative-evaluation.md) — related
 - [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
 - [Speaking practice opportunities and teacher support reduced classroom anxiety and increased self-efficacy for one learner](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
-- Self-reported sympathy and interest toward mathematics on the paired interest/love items differed significantly from pre-test to post-test after Second Life-based instruction, with post-test scores favored in one uncontrolled pre-post study (z=3.01, p<.05) — related
-- [CLIL applications helped an initially disadvantaged experimental group become statistically similar to the control group in English test scores](clil-experimental-group-levels-with-control-posttest.md) — related
-- [Students responded very positively to project-based CLIL learning](clil-positive-student-perceptions.md) — related
+- [Nursing students taught with CLIL activities started behind a comparison group in English and no longer differed significantly from it at post-test, though both groups gained similar amounts](clil-experimental-group-levels-with-control-posttest.md) — related
 - [The article claims inquiry-based learning increases pupil motivation and develops practical and research skills](inquiry-learning-motivation-and-research-skills.md) — related
 - [Experimental-group students reported that error analysis-based learning reduced their fear of making errors and improved their attitudes toward learning mathematics](error-analysis-reduced-error-fear.md) — related

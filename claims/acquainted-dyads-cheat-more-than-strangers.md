@@ -45,5 +45,4 @@ Behavioral study summarized in the article's abstract: dyads of students worked 
 
 
 ## Related Claims
-- Valuing both dependable friendship (benevolence-dependability) and power and influence predicts acceptance of collective cheating — related
 - [The benevolence-driven moral disengagement effect is strongest for group collectively copying off out-group students compared with individual copying](group-copying-drives-benevolence-disengagement.md) — related

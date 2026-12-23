@@ -48,4 +48,3 @@ Secondary correlational analysis of curve-form frequencies against pretest score
 - [The plateau visual form of the moment-by-moment learning curve is significantly negatively associated with all four measures of robust learning in a college genetics tutor](plateau-curve-form-negatively-associated-robust-learning.md) — related
 - [Students learned significantly over the four lessons, and learning outcomes differed by curve form: immediate drop reflected high prior knowledge with low gain, while immediate peak showed the highest gain.](mbmlc-forms-learning-differences.md) — related
 - [Close multiple spikes suggest students unable to regulate accuracy on their own learned better once the ALT took over part of the regulation.](close-spikes-system-support-regulation.md) — related
-- Accuracy differs significantly across moment-by-moment learning curve forms, with immediate drop highest and a downward trend in attempt accuracy as curve complexity increases. — related

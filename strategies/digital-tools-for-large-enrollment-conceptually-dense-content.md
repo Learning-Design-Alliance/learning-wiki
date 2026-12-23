@@ -17,7 +17,7 @@ sources:
 # Integrate interactive digital tools into large-enrollment courses to teach conceptually demanding content where lab access is limited
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (1 causal, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The authors recommend integrating technology-enhanced, simulation-based approaches into cytogenetics education "particularly in contexts where traditional laboratory access is limited", and suggest the approach "offers a flexible model that may be extended to other areas of medical and health sciences education requiring visual interpretation and diagnostic reasoning". They also call for future research on long-term outcomes and objective performance measures.
@@ -45,7 +45,6 @@ The authors recommend integrating technology-enhanced, simulation-based approach
 - [Students' self-rated knowledge of karyogram construction rose significantly from before to after using an interactive digital karyotyping tool in both cohorts, in an uncontrolled pre–post study](../claims/digital-karyotyping-tool-increased-self-perceived-knowledge.md) [+M]
 - [The tool functioned comparably across small and large class sizes, with similar gains in both cohorts](../claims/digital-tool-comparable-across-class-sizes.md) [+M]
 - [Most students perceived the tool as useful and would recommend it to other students or universities](../claims/high-perceived-utility-and-recommendation-of-karyotyping-tool.md) [+M]
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
 
 ## Related Strategies
 

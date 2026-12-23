@@ -41,8 +41,8 @@ A set of six graph-based indicators the article uses to assess collaborative lea
 ### Claims
 
 - [Students perceived the knowledge graph-based assessment and feedback approach as improving group performance, promoting knowledge elaboration, and facilitating socially shared regulation](../claims/kg-feedback-student-perceptions.md) [+W]
-- [Knowledge graph-based automated assessment and feedback promoted knowledge elaboration in online collaborative learning](../claims/kg-feedback-knowledge-elaboration.md) [+W]
-- [Knowledge graph-based automated assessment and feedback improved college students' group performance on posttests and group artefacts in online collaborative learning](../claims/kg-feedback-group-performance-posttest-artefacts.md) [+W]
+- [Groups given knowledge graph-based automated assessment and feedback showed greater knowledge elaboration in their online discussions than groups without it](../claims/kg-feedback-knowledge-elaboration.md) [+W]
+- [College student groups given knowledge graph-based automated assessment and feedback scored higher on posttests and group artefacts than groups without it in online collaborative learning](../claims/kg-feedback-group-performance-posttest-artefacts.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

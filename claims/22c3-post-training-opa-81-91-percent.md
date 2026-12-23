@@ -48,4 +48,3 @@ Competence-test scoring by 15 pathologists on digital images of 22C3-stained NSC
 ## Related Claims
 - [After e-trainer-based training, board-certified pathologists' PD-L1 TC scoring of VENTANA SP263-stained NSCLC samples showed mean OPA of 85–95% across clinically relevant cut-offs](sp263-post-training-opa-85-95-percent.md) — related
 - [Post-training OPA values (85–95%) were comparable to light-microscope OPA values reported in other publications, suggesting digital and glass-slide scoring yield similar results](digital-opa-comparable-to-microscope-studies.md) — related
-- The authors report, from their experience, that variability in raw PD-L1 scores is more likely at higher categoric scoring thresholds — related

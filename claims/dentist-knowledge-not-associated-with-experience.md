@@ -45,5 +45,3 @@ Kruskal-Wallis between-group comparison of composite knowledge-and-confidence sc
 
 
 ## Related Claims
-- Dental professionals report moderate self-assessed knowledge and confidence regarding oral health in CKD and ESKD — related
-- Composite knowledge-and-confidence scores were lowest in South America and Africa, though regional differences were not statistically significant — related

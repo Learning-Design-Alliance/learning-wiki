@@ -74,7 +74,7 @@ Quasi-experimental t-test comparison; control (M = 3.08, SD = 0.75) "was compare
 > "For decision-making, the mean score of the control group (M = 3.08, SD = 0.75) was compared to the experimental group (M = 4.12, SD = 0.89). The t-value of 1.67 did not demonstrate a stat"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: with 49 experimental and 53 control students, the printed means and SDs give t of about 2.7 (critical thinking), 5.1 (problem-solving), 7.1 (creativity) and 6.4 (decision-making), not the printed 1.52, 2.86, 4.23 and 1.67; the 'non-significant' decision-making and critical-thinking results would be significant.
 
 ## Related Claims
 - [Students in a 15-week PBL geometry course rated their problem-solving gains significantly higher than students given traditional instruction](pbl-improves-problem-solving-geometric-construction.md) — related
@@ -83,6 +83,6 @@ Quasi-experimental t-test comparison; control (M = 3.08, SD = 0.75) "was compare
 - [SOM-PBL produces no significant improvement in procedural skills compared with traditional teaching](som-pbl-no-procedural-skills-gain.md) — related
 - [SOM-PBL improves monitoring technology application and adverse-event management subdomains but not clinical decision-making or aseptic technique](som-pbl-subdomain-mixed-results.md) — related
 - [PBL teaching significantly improves the critical thinking skills of analysis and interpretation in English-major sophomores](pbl-improves-analysis-interpretation-skills.md) — reports the opposite
-- [SEM showed significant positive interrelationships among the five cognitive skills, including a positive effect of creativity on problem-solving](sem-paths-among-cognitive-skills-pbl.md) — related
+- [In students' self-ratings, critical thinking, problem-solving, logical reasoning and creativity were positively related in a structural equation model](sem-paths-among-cognitive-skills-pbl.md) — related
 - [Students in a 15-week PBL geometry course rated their creativity gains significantly higher than students given traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
 - [The ARDESOS-DIAPROVE intervention significantly improved critical thinking skills, with higher PENCRISAL medians after intervention in the total score and all five factors](ardesos-diaprove-improves-pencrisal-scores.md) — reports the opposite

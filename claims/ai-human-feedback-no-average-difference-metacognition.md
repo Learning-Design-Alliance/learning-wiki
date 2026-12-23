@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI and dose-matched human process feedback show no average difference in metacognitive regulation, though the trial was underpowered so equivalence is not inferable
-description: AI and dose-matched human process feedback show no average difference in metacognitive regulation, though the trial was underpowered so equivalence is not inferable
+title: "AI and dose-matched human process feedback show no average difference in self-reported metacognitive regulation, though the trial was underpowered so equivalence is not inferable"
+description: "AI and dose-matched human process feedback show no average difference in self-reported metacognitive regulation, though the trial was underpowered so equivalence is not inferable"
 id: ai-human-feedback-no-average-difference-metacognition
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Shao, X., Liu, F., Wu, J., & Sanmugam, M. (2026). AI Versus Human Feedback in Gamified Color Education: A Four-Arm Cluster Randomized Controlled Trial. Behav. Sci. 2026, 16(7), 1247. https://doi.org/10.3390/bs16071247"
     author: "Shao, X., Liu, F., Wu, J., & Sanmugam, M."
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
 ---
 
-# AI and dose-matched human process feedback show no average difference in metacognitive regulation, though the trial was underpowered so equivalence is not inferable
+# AI and dose-matched human process feedback show no average difference in self-reported metacognitive regulation, though the trial was underpowered so equivalence is not inferable
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Arms A and B did not differ significantly on T3 metacognitive regulation (d = 0.07); the article states no average difference was detected within the available power, not equivalence. [→ Shao 2026](#shao-2026)
+`q3 i0` Arms A and B did not differ significantly on T3 self-reported metacognitive regulation (d = 0.07); the article states no average difference was detected within the available power, not equivalence. [→ Shao 2026](#shao-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Shao, X., Liu, F., Wu, J., & Sanmugam, M. (2026). AI Versus Human Feedback in Gamified Color Education: A Four-Arm Cluster Randomized Controlled Trial. Behav. Sci. 2026, 16(7), 1247. https://doi.org/10.3390/bs16071247
 
-`q3 · i?` · `causal · r2`
+`q3 · i0` · `causal · r2`
 
 Cluster-robust ANCOVA contrast comparing AI feedback (ERNIE 4.0, Arm A) with dose-matched human teaching-assistant feedback (Arm B) on T3 metacognitive regulation; feedback doses were matched on frequency, dimension count, word-count range, and timing. "Arm A (M_T3 = 3.97) and Arm B (M_T3 = 3.92) did not differ significantly"; actual power ≈ 0.50.
 
@@ -45,6 +45,6 @@ Cluster-robust ANCOVA contrast comparing AI feedback (ERNIE 4.0, Arm A) with dos
 
 
 ## Related Claims
-- [Adding process feedback to gamification yields a marginal, specification-sensitive increment over gamification alone](process-feedback-increment-over-gamification-marginal.md) — related
+- [Adding process feedback to gamification yields a marginal, specification-sensitive increment in self-reported metacognitive regulation over gamification alone](process-feedback-increment-over-gamification-marginal.md) — related
 - [Prior AI credibility belief moderates the AI-versus-human indirect effect on T3 motivation, with high-belief learners benefiting; achievement-path moderation does not reach significance](prior-ai-credibility-belief-moderates-ai-feedback-indirect-effect.md) — related
 - [No significant overall difference in Learner+AI task performance across guidance types or LLM prompting, though examples and metacognitive questioning paired with an unprompted LLM showed exploratory gains](no-overall-performance-difference-guidance-llm-type.md) — related

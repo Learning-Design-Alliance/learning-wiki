@@ -69,8 +69,8 @@ Pairwise interaction contrasts using model-estimated means from the random-effec
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](ac1-trained-skills-improvement.md) — possibly the same claim (merge candidate)
-- [The control group scored higher than the experimental group in sharing personal belongings, with a medium between-group effect size (d = 0.59) favoring the control group](ac1-sharing-personal-belongings-control-advantage.md) — reports the opposite
-- [AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)](ac1-externalizing-problems-reduction.md) — related
+- [Children in a preschool using AC1 scored higher than a comparison preschool on trained social-emotional skills, but had started higher, and gained significantly more only in communication and problem solving among these](ac1-trained-skills-improvement.md) — possibly the same claim (merge candidate)
+- [Across both time points the control group scored higher than the AC1 group on sharing personal belongings, although only the AC1 group improved significantly on it](ac1-sharing-personal-belongings-control-advantage.md) — reports the opposite
+- [Externalizing problems fell significantly in the preschool that used AC1 and not in the comparison preschool, but the difference between the groups was small (d = 0.24) and not significant in the pairwise contrast](ac1-externalizing-problems-reduction.md) — related
 - [Self-reported emotion regulation and social adaptability scores rose significantly within all three swimming teaching groups over 16 weeks, with significant time × group interaction effects](swimming-intervention-omnibus-time-group-interaction.md) — related
-- [AC1 transferred to untrained social skills, with a high effect on social interaction (d = 0.94) and medium effects on social cooperation (d = 0.68) and social independence (d = 0.73)](ac1-transfer-social-skills.md) — related
+- [After AC1, children in the program preschool showed more social interaction (d = 0.94) and social independence (d = 0.73) than a comparison preschool, while the group contrast for social cooperation was not significant](ac1-transfer-social-skills.md) — related

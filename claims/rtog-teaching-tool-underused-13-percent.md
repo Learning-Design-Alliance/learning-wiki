@@ -45,5 +45,4 @@ Analysis of teaching tool assessment forms returned with centrally reviewed slid
 
 
 ## Related Claims
-- Central pathology review found 95% of submitted DCIS cases correctly graded as grade 1 or 2 in RTOG 98-04 — related
 - [Documented teaching tool use did not guarantee accurate grading: one of the grade 3 cases recorded website use](tool-use-no-guarantee-of-accurate-grading.md) — related

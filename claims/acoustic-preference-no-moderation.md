@@ -42,7 +42,7 @@ A two-way ANOVA with treatment group and "acoustic preference as between-subject
 > "A two-way ANOVA with treatment group and acoustic preference as between-subjects factors failed to reveal significant interactions on the retention test, F(3, 67) = .36, MSE = 4.38, p = 0.55"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: In Experiment 2 the printed music means run opposite to the stated results: retention 3.57 with music against 2.76 without, and transfer 4.40 against 3.37, while the text says music lowered both. The labels look swapped; the follow-up tests support the text.
 
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — moderator: an effect differed by reported style in this study; matching to style is not supported overall

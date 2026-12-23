@@ -13,7 +13,7 @@ generated:
 # BeatHealth
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 BeatHealth is a wearable-sensor, smartphone, and cloud-based rhythmic auditory stimulation system developed to support gait training for people with Parkinson's disease.
@@ -23,11 +23,10 @@ BeatHealth is a wearable-sensor, smartphone, and cloud-based rhythmic auditory s
 
 ### Claims
 
-- [Final BeatHealth system rated 78.6 on SUS after three-month field trials with 37 PwPD](../claims/final-system-sus-78-6-field-trials.md) [+W]
 - [First mobile application iteration scored 59 on SUS with no participant succeeding at WiFi connection](../claims/first-iteration-sus-59-wifi-failure.md) [-W]
-- [Second mobile application iteration improved SUS rating from 59 to 75 after design simplification](../claims/second-iteration-sus-75-improvement.md) [+W]
+- [The simplified second iteration of the mobile application was rated 75 on SUS by four users, against 59 for the first iteration from four other users](../claims/second-iteration-sus-75-improvement.md) [+W]
 - [Most interviewed PwPD preferred independent use of the gait training system over clinical supervision](../claims/pwpd-prefer-independent-system-use.md) [+W]
-- [Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes](../claims/field-trial-satisfaction-recovery-difficulty.md) [~W]
+- [Field-trial participants were generally satisfied, but only 39% agreed they could easily and quickly correct a mistake](../claims/field-trial-satisfaction-recovery-difficulty.md) [~W]
 
 ## Related Products and Programmes
 -

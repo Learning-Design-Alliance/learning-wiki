@@ -63,10 +63,9 @@ Post hoc comparison after pretest control in the same quasi-experiment found the
 > "It can be concluded that the posttest score of the metacognitive skills of students applied with CirGI is higher than students who applied conventional learning after being controlled by a pretest."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 6 reports a significant monitoring difference (p = 0.049) on post-test means of 60.71 and 60.51 with 35 students per class, which cannot be right; class means also differ between Table 5 and the text (61.77 vs 62.07; 58.54 vs 56.97).
 
 ## Related Claims
-- [Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation](cirgi-mean-differences-all-metacognitive-indicators.md) — related
+- [CirGI students scored higher than conventionally taught students on planning and evaluation, while monitoring post-test means were almost the same (60.71 vs 60.51) despite a reported significant difference](cirgi-mean-differences-all-metacognitive-indicators.md) — related
 - [CirGI students' metacognitive skills increased on all indicators, with the largest gain in evaluation and the smallest in planning](cirgi-metacognitive-gains-evaluation-highest-planning-lowest.md) — related
-- [Pretest and posttest metacognitive scores correlated significantly (r = 0.359), supporting use of the pretest as covariate](pretest-posttest-correlation-metacognitive-covariate.md) — related
 - [Formative assessment instruction raised students' metacognitive awareness ratings compared with conventional teaching](formative-assessment-raises-metacognitive-awareness.md) — related

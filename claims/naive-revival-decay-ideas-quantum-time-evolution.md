@@ -46,7 +46,6 @@ Interpretive review of upper-undergraduate-level findings on the concept of time
 
 
 ## Related Claims
-- Teaching of complex quantum behavior — time dependence, superposition, and the measurement problem — is barely investigated at the secondary and lower undergraduate level — a broader claim this one bears on
 - [Documented student difficulties in upper-level quantum mechanics are dominated by measurement and time evolution and related procedures](qm-difficulty-review-measurement-time-evolution.md) — a broader claim this one bears on
 - [Approximately one-third of students from seven universities incorrectly evolve a non-stationary superposition state with a single overall phase factor e^{-iEt/ħ}](qm-overall-phase-factor-time-evolution-difficulty.md) — related
 - [48% of graduate students incorrectly claimed Ĥψ=Eψ is the most fundamental equation of QM and resisted verifying it explicitly for superposition states](schrodinger-equation-overgeneralization-graduates.md) — related

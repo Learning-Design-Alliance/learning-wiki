@@ -51,14 +51,12 @@ The review reports, citing an included study, that "girls exhibited higher behav
 ## Related Claims
 
 - [Included studies suggest engagement increases when adaptive platform activities are tailored to learners' personal needs and emotional state](adaptivity-emotional-tailoring-increases-engagement.md) — the general claim this finding bears on, with the studies behind it
-- Gender effects on self-regulated learning are mediated by culture, discipline, and age, with mixed direction across samples — related
 - [Gender findings on adolescent creativity are mixed and depend on the domain or topic of the creativity test](gender-creativity-mixed-domain-dependent.md) — related
 - [Evidence on gamification's effect on engagement in adaptive learning platforms is mixed, with claims of greatest impact alongside reports of minimal effect](gamification-engagement-mixed-evidence.md) — related
 - [Boys read for leisure and enjoy reading less than girls, but no sex differences appear in mental imagery](sex-differences-leisure-reading-enjoyment-not-imagery.md) — related
 - [Boys responded faster than girls on the test, but the response-time difference did not affect achievement](boys-faster-than-girls-no-achievement-difference.md) — related
 - [Studies reporting age and gender differences in student engagement unanimously show higher engagement for girls and younger students](girls-younger-students-higher-engagement.md) — reports the opposite
 - [Girls show higher reading enjoyment and lower math enjoyment than boys, with no science enjoyment difference, after controlling for achievement, SES, and age](gender-differences-enjoyment-reading-math.md) — related
-- Questionnaire responses from 3,598 pupils show boys' and girls' reading interests are far from identical, with some interests increasing or declining with age — related
 - [Gender differences in post-test motivation and willingness to continue programming appear only in the plugged-in condition](gendered-motivation-plugged-in-only.md) — related
 - [The intervention affected girls' intrinsic motivation but not boys'; girls reported significantly lower interest with computer-aided consolidation (CALC) than with teacher-assisted consolidation (CALT).](girls-intrinsic-motivation-affected-by-treatment.md) — a narrower finding that bears on this claim
 - [In the EinsteinMobil travelling exhibition, most or all participating students showed much interest regardless of age, gender, or general interest in physics](einsteinmobil-student-interest.md) — related

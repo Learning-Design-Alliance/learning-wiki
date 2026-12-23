@@ -48,7 +48,6 @@ Authors' report of the multinomial regression results in the Discussion, contras
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Unfit boys with obesity and unfit overweight girls have significantly lower odds of high academic achievement than fit, normal-weight peers — possibly the same claim (merge candidate)
 - [Fit, normal-weight boys have significantly higher odds of top academic achievement than unfit boys with obesity](fit-normal-boys-higher-odds-than-unfit-obese-boys.md) — possibly the same claim (merge candidate)
 - [Higher odds of better academic achievement were not significant for fit normal-weight girls compared with unfit girls with obesity](fit-normal-girls-vs-unfit-obese-girls-null.md) — related
 - [Fitness associations with academic achievement are attenuated or disappear after adjustment for BMI and cardiorespiratory fitness, indicating inter-dependence](fitness-academic-associations-interdependent-bmi-crf.md) — related

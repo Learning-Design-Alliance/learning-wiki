@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Podcast gains extend beyond recall to higher-order application and analysis items at both centres
-description: Podcast gains extend beyond recall to higher-order application and analysis items at both centres
+title: "Medical students' scores on application and analysis items, as well as recall, rose from before to after AI revision podcasts at both centres, in a one-group pre-post study"
+description: "Medical students' scores on application and analysis items, as well as recall, rose from before to after AI revision podcasts at both centres, in a one-group pre-post study"
 id: podcast-gains-higher-order-domains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Podcast gains extend beyond recall to higher-order application and analysis items at both centres
+# Medical students' scores on application and analysis items, as well as recall, rose from before to after AI revision podcasts at both centres, in a one-group pre-post study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -42,7 +42,7 @@ Exploratory domain-specific paired t-tests within pre–post completers (Centre 
 > "Higher-order gains were also evident (Centre 1 2.4, Holm-adjusted p < 0.001; Centre 2 4.0, Holm-adjusted p = 0.013), indicating improvement beyond simple recall."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7 prints the adjusted Centre 2 coefficient (5.22, SE 1.82, 95% CI 1.62 to 8.82) with p = 0.005, but the text and discussion give p = 0.485 for it and build the mediation finding on that; the text's p value cannot be right.
 
 ## Related Claims
 - [Medical students' MCQ scores rose significantly from pre-test to immediate post-test at both study centres after AI-generated revision podcasts, in a one-group pre-post study](ai-revision-podcasts-immediate-learning-gains-medical-students.md) — a broader claim this one bears on

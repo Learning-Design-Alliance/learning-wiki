@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teacher guidance strengthened confidence mainly for structured GenAI-supported design tasks but did not remove uncertainty in unpredictable teaching situations
-description: Teacher guidance strengthened confidence mainly for structured GenAI-supported design tasks but did not remove uncertainty in unpredictable teaching situations
+title: "In interviews, teacher-guided pre-service teachers reported confidence mainly in structured GenAI-supported design tasks and remained uncertain about unpredictable teaching situations"
+description: "In interviews, teacher-guided pre-service teachers reported confidence mainly in structured GenAI-supported design tasks and remained uncertain about unpredictable teaching situations"
 id: guided-confidence-task-specific
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Teacher guidance strengthened confidence mainly for structured GenAI-supported design tasks but did not remove uncertainty in unpredictable teaching situations
+# In interviews, teacher-guided pre-service teachers reported confidence mainly in structured GenAI-supported design tasks and remained uncertain about unpredictable teaching situations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

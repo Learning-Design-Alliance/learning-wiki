@@ -47,12 +47,11 @@ Longitudinal skills assessment in the cluster randomized controlled trial, repor
 ## Related Claims
 - [At 12 months post-training, the LDHF/m-mentoring arm had better scores for specific BEmONC skills including assisted normal birth, AMTSL, manual removal of placenta, bimanual and abdominal aortic compression, and PE/E management](ldhf-better-per-skill-scores-12-months.md) — related
 - [At 12 months post-training, skills improvement and retention was higher in the LDHF/m-mentoring arm (81.1%) than the TRAD arm (74.8%)](ldhf-mentoring-higher-skills-retention-12-months.md) — related
-- One month after simulation training for cardiac arrest, residents in the ACR group had scores that fell significantly from the initial assessment to the one-month assessment for all skill levels except defibrillation mastery, whose scores rose, in a within-group pre-post comparison — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Providers' hands-on resuscitation skills (OSCE B) scores declined significantly from immediately post-training to 4 and 9 months after training in one uncontrolled pre-post study](osce-b-skills-decline-after-training.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — a broader claim this one bears on
 - [Half of the attachment's diagnostic-accuracy effect disappears within 12 months, with accuracy dropping to 24%](diagnostic-gain-halved-after-twelve-months.md) — related
 - [Theoretical knowledge and practical skills scores improved significantly across pre-test, post-test and 2 months post-training (main effect of time) in both arms](pocus-scores-improved-main-effect-time.md) — related
-- [Overall intubation checklist scores rose significantly from baseline to post-training and 6–9-month follow-up within each training arm](overall-intubation-score-gains-within-arms.md) — related
+- [Overall ratings of intubation performance rose significantly from baseline to post-training and 6–9-month follow-up within each training arm](overall-intubation-score-gains-within-arms.md) — related
 - [Cardiac and selected image acquisition skills decline within weeks to months after training](cardiac-acquisition-declines-weeks-months.md) — a narrower finding that bears on this claim
 - [All participants showed significant knowledge and skill improvements immediately after the 5-day BEmONC-based workshop](bemonc-workshop-significant-knowledge-skill-gains.md) — related

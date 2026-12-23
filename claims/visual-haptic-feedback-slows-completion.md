@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Visual-haptic feedback slows task completion: the visual-haptic group performed the task significantly slower than the control and visual groups during training"
-description: "Visual-haptic feedback slows task completion: the visual-haptic group performed the task significantly slower than the control and visual groups during training"
+title: "The visual-haptic feedback group completed the VR task more slowly than the control and visual groups during training, a gap the authors trace mainly to a difference already present before training"
+description: "The visual-haptic feedback group completed the VR task more slowly than the control and visual groups during training, a gap the authors trace mainly to a difference already present before training"
 id: visual-haptic-feedback-slows-completion
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Visual-haptic feedback slows task completion: the visual-haptic group performed the task significantly slower than the control and visual groups during training
+# The visual-haptic feedback group completed the VR task more slowly than the control and visual groups during training, a gap the authors trace mainly to a difference already present before training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
@@ -66,7 +66,7 @@ Flavien Lebrun, Cassandre Simon, Assia Boukezzi, Samir Otmane, Amine Chellali. (
 ## Related Claims
 - [During VR training, feedback modality has a large main effect on trajectory quality and crossed obstacles, with feedback groups outperforming the control group throughout](feedback-modality-main-effect-training-performance.md) — related
 - [Expert-provided augmented feedback (visual or visual-haptic) during VR training improves tool trajectory quality from pre-test to post-test significantly more than no feedback](expert-augmented-feedback-improves-vr-trajectory-learning.md) — related
-- [Expert corrections decrease over training trials, indicating augmented feedback promotes independent performance](expert-corrections-decrease-over-training.md) — related
+- [Expert corrections decreased over ten VR training trials in both augmented-feedback groups](expert-corrections-decrease-over-training.md) — related
 - [Visual-haptic feedback lowers perceived workload on the physical demand, own performance, and effort dimensions of the NASA-TLX](visual-haptic-feedback-lowers-workload-dimensions.md) — related
 - [The haptic-feedback group showed a steeper learning slope in completion time across VR training sessions, despite remaining slower overall](haptic-group-steeper-learning-slope-completion-time.md) — related
 - [Both VR-trained groups significantly outperformed the no-training control group on physical-task completion time from pre-test to post-test and retention](vr-training-transfers-to-physical-task.md) — related

@@ -45,5 +45,4 @@ Classroom-culture items of the same pre–post survey: students indicated they h
 
 
 ## Related Claims
-- Participation in the Alkhimia curriculum shifted intervention students' identity perceptions and their dispositions toward scientific inquiry — related
 - [Group B showed a shift toward intrapersonal voices (I–you/I–we) during its later empirical evaluation, while group A remained interpersonal (I–it/I–me) even when investigating, with un-negotiated inputs](shift-toward-intrapersonal-voices-successful-group.md) — related

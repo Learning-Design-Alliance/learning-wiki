@@ -48,4 +48,3 @@ Timing was measured in seconds by video analysis of the same simulated ventricul
 - [RCDP-based emergency undocking training was followed by higher technical checklist scores in both interprofessional teams, though neither reached 70%](rcdp-raises-emergency-undocking-technical-scores.md) — related
 - [Non-technical TEAM performance improved in Team 1 but declined in Team 2 after RCDP training](rcdp-nontechnical-team-performance-divergent.md) — related
 - [Five checklist items received no positive post-intervention ratings in either team after RCDP training, in a pre-post study with no comparison group](residual-checklist-deficiencies-after-rcdp.md) — related
-- [Participants reported high satisfaction and self-confidence after RCDP-based training](high-satisfaction-self-confidence-rcdp-undocking.md) — related

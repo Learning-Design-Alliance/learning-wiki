@@ -45,7 +45,6 @@ Post-game evaluation by 60 participants using the validated game evaluation chec
 
 
 ## Related Claims
-- [Students rated the interdisciplinary escape room positively, with the highest ratings for recommendation to peers, fun, relevance, and learning atmosphere](escape-room-student-satisfaction.md) — related
 - [Motivation, participation, encouragement, fun and interest rated high during the intervention; critical thinking more modest](mbot-motivation-engagement-high.md) — related
 - [Gamification improves engagement and learning in diabetes education, with strongest results in board and escape games and smaller gains for digital games](gamification-board-escape-games-strongest.md) — related
 - [Teams' research competency performance in the escape room averaged 336 ± 137.1 raw, 38.8 ± 20.9 negative, and 298 ± 150.1 final scores](morad-escape-team-competency-scores.md) — related

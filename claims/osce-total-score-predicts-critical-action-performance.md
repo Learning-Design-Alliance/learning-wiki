@@ -42,9 +42,9 @@ Logistic regression analysis of OSCE performance data from third-year clerkship 
 > "For 7 of the 10 cases, the total OSCE score is a significant predictor of whether students performed critical actions correctly (P ⬍ .5), demonstrating that students who scored higher were more likely to accomplish the critical actions."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text calls 6% to 46% (and 2% to 28%) shares of above-median (and below-median) students, but in Table 4 the four cells for each case add to 100%, so they are shares of all students tested; the text also prints the significance level as P < .5.
 
 ## Related Claims
-- [6% to 46% of above-median OSCE students failed to perform critical actions correctly in 9 of 10 cases](above-median-osce-students-fail-critical-actions.md) — reports the opposite
-- [Below-median OSCE students sometimes performed critical actions correctly (2% to 28% in 6 of 10 cases)](below-median-osce-students-perform-critical-actions.md) — related
+- [In 9 of 10 OSCE cases, 6% to 46% of the students tested scored above the median overall yet failed to perform the critical actions correctly](above-median-osce-students-fail-critical-actions.md) — reports the opposite
+- [In 6 of 10 OSCE cases, 2% to 28% of the students tested scored below the median overall yet performed the critical actions correctly](below-median-osce-students-perform-critical-actions.md) — related
 - [Total OSCE score discriminates critical action performance imperfectly (blood pressure ROC area 0.688)](osce-total-score-imperfect-critical-action-discrimination.md) — related

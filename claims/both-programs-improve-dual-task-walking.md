@@ -47,7 +47,6 @@ Problems in the article itself, found on checking this page against it: Several 
 ## Related Claims
 - [After 4 weeks without training, SFV participants sustained dual-task walking gains while VR participants' performance declined toward baseline](sfv-sustains-twt-gains-vr-declines.md) — related
 - [Healthy adults had better processing speed, interference control and letter cancellation scores after eight weeks of either VR exergaming or matched stick-fight video training, with no untreated comparison group](vr-and-sfv-improve-stroop-processing-speed.md) — related
-- VR exergaming produced greater gains than video training on the Fitts3 pointing task, and VR responses were faster at retention — related
 - [VR exergaming was followed by greater Trail Making Test gains than matched video training among participants who completed the program, but not in the intention-to-treat analysis](vr-greater-tmt-gains-than-sfv.md) — related
 - [Four weeks after training ended, letter cancellation scores had kept rising in the video-training group but fallen back in the VR group, a pattern not confirmed by the intention-to-treat analysis](divergent-retention-patterns-rt-lct.md) — related
 - [Pre-to-post change in simple reaction time did not differ significantly between VR and video training (p = .054), and neither group became faster on average](rt-group-interaction-not-significant.md) — related

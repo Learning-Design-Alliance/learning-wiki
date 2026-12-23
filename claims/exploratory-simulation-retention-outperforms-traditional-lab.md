@@ -65,7 +65,7 @@ Study I, Task 1 (relationship v = λƒ): the same two-group delayed post-test co
 
 
 ## Related Claims
-- [Jigsaw cooperative learning produced better retention of knowledge after 11 weeks than traditional teaching](jigsaw-better-retention-eleven-weeks.md) — related
+- [Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class](jigsaw-better-retention-eleven-weeks.md) — related
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — related
 - [The keyword method group significantly outperformed the traditional group on a delayed recall posttest three weeks later](keyword-method-delayed-recall-advantage.md) — related
 - [Subtitled-video viewing outperformed traditional instruction on long-term vocabulary retention at a three-week delay](subtitled-videos-better-long-term-vocabulary-retention.md) — related

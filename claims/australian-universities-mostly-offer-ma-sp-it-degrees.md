@@ -45,8 +45,5 @@ Census of all 39 Australian IT-degree-offering universities, website data collec
 
 
 ## Related Claims
-- Universities of technology offer more MA-degrees and SP-degrees than comprehensive universities at both degree levels — related
 - [Metropolitan universities offer only slightly more MA-degrees and SP-degrees than regional universities (small to medium differences)](metropolitan-vs-regional-it-degree-small-difference.md) — related
 - [Australian universities offer a comparable number of bachelor's SP-degrees as master's SP-degrees despite the common expectation of more master's specialization](comparable-bachelors-masters-sp-degrees.md) — related
-- Go8 universities offer more master's MA- and SP-degrees than other universities, but at bachelor's level the pattern is mixed and sensitive to the University of Melbourne outlier — related
-- The most popular Australian IT specializations and majors are data science and analytics, cybersecurity, AI, and software engineering — related

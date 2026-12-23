@@ -46,4 +46,3 @@ Thematic mapping of open comments from the post-simulation evaluation to curricu
 
 ## Related Claims
 - [Students identified hands-on learning, debriefing and facilitator continuity as the key beneficial features of the pre-foundation simulation course](simulation-course-features-hands-on-debriefing-continuity.md) — related
-- Simulation is underused in preclinical basic science immunology education, with fewer than 10% of surveyed US medical schools using it for that content — related

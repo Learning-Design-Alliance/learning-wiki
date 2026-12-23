@@ -52,4 +52,3 @@ Two multiple linear regression models predicting gender stigma consciousness and
 - [Androgyny discrepancies are associated with heightened gender stigma consciousness but not with sense of belonging](androgyny-discrepancy-no-belonging-association.md) — related
 - [Students with positive masculinity or negative femininity discrepancies report lower sense of belonging and higher gender stigma consciousness](belonging-anova-masculinity-femininity-discrepancy.md) — related
 - [In an algebra-based introductory physics course where women are the majority, women score significantly lower than men on all measured physics beliefs and learning-environment perceptions](gender-gap-beliefs-women-majority-algebra-based-physics.md) — related
-- Gender stigma consciousness is positively correlated with all three directional discrepancy patterns — related

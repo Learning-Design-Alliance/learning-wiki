@@ -52,7 +52,5 @@ Descriptive statistics from the survey of 387 nurses (Table 2). Means printed: E
 - [Working as a clinical nurse and working in inpatient units negatively predict EBP competence and clinical decision-making](clinical-inpatient-roles-negative-predictors.md) — related
 - [Knowledge score correlated strongly and positively with skills total score](knowledge-skills-positive-correlation-burn-assessment.md) — related
 - [Knowledge, skill and experience domain scores rose significantly from pre-test to post-test, while attitude and value domain scores did not show a statistically significant change, in one self-rated uncontrolled pre-post study](iccn-domain-mixed-gains-attitude-value-null.md) — related
-- Graduating dental students showed satisfactory self-perceived preparedness overall, but evidence-based practice skills were weakest — related
-- School nurses hold positive attitudes toward EBP but believe EBP implementation would increase their workload — related
 - [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — related
 - [Very few publications on HLPs and EBPs for marginalized K-12 students examined the system conditions needed to adopt the practices, with effective professional learning the only common condition](system-conditions-professional-learning-rarely-examined.md) — related

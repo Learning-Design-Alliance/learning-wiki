@@ -37,7 +37,7 @@ Marco Bardus, Khawla Nasser AlDeen, Tamar Kabakian-Khasholian, Mayada Kanj, Alin
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental comparison of the social marketing plan grade across four course iterations. The article reports the grade "varied significantly across the iterations" with the 2018 traditional section outperforming the blended section, and later fully online iterations exceeding the 2018 traditional section. No test statistic or effect size is printed.
+Quasi-experimental comparison of the social marketing plan grade across four course iterations. The article reports the grade "varied significantly across the iterations" with the 2018 traditional section outperforming the blended section, and the 2019 (60% online) and 2020 (100% online) iterations exceeding the 2018 traditional section. No test statistic or effect size is printed.
 
 > "The final-project grade varied significantly across the iterations: in Spring 2018, the final-project grade was higher in the traditional compared with the blended section, but in the other two iterations, the final-grade project was higher than the 2018 traditional section."
 
@@ -45,6 +45,5 @@ Quasi-experimental comparison of the social marketing plan grade across four cou
 
 
 ## Related Claims
-- [Participation-grade differences across the four course iterations were not statistically significant](esl-participation-grade-not-significant.md) — related
 - [Qualitative feedback indicated instructor guidance and flexibility benefits of e-service learning, alongside reported challenges with workload, online interactivity, and remote communication for some students](esl-qualitative-feedback-benefits-challenges.md) — related
-- [Attainment of learning outcomes in the e-service learning social marketing course steadily increased from 3.8/5 in 2017 to 4.8/5 in 2020](esl-learning-outcome-attainment-increased.md) — related
+- [Students' course-evaluation ratings of learning-outcome attainment rose from 3.8/5 in 2017 to 4.8/5 in 2020 as a social marketing course moved online](esl-learning-outcome-attainment-increased.md) — related

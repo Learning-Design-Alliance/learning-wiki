@@ -45,7 +45,6 @@ Final anonymous student survey administered to first-year students as for all fi
 
 
 ## Related Claims
-- Students in the first transformed year reported favorable attitudes, indicating they saw the value of the learning activities — related
 - [Redesigned case study tutorials and practical classes received substantially more positive student feedback, including a 25% increase for tutorials and roughly 35% for practicals](case-study-tutorials-practicals-feedback-gains.md) — related
 - [A CBCL session on spinal infection was feasible and well accepted in a Brazilian radiology residency program](cbcl-feasible-accepted-brazilian-radiology-residency.md) — related
 - [Teachers qualitatively observed better retained experimental skills two to three years after the experiment-centered course, compared with students from classical tracks](qualitative-long-term-retention-experimental-skills.md) — related

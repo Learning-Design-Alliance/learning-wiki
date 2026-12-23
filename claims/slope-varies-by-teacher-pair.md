@@ -45,5 +45,4 @@ From the discussion of the multilevel models: random-slope models fit better tha
 
 
 ## Related Claims
-- Slopes of the student-level predictors do not vary significantly between schools in Taiwan — related
 - [The linear slope of the HSGPA–college graduation relationship does not vary significantly across high schools, so HSGPA provides a consistent signal across schools](hsgpa-slope-consistent-across-schools.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The cooperative learning with concept maps intervention produced a large post-test group effect on self-directed learning ability (partial η² = 0.529)
-description: The cooperative learning with concept maps intervention produced a large post-test group effect on self-directed learning ability (partial η² = 0.529)
+title: "Nursing students taught by cooperative learning with concept maps rated their self-directed learning higher at post-test than students given standard instruction (partial η² = 0.529)"
+description: "Nursing students taught by cooperative learning with concept maps rated their self-directed learning higher at post-test than students given standard instruction (partial η² = 0.529)"
 id: concept-map-cooperative-self-directed-learning-effect
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# The cooperative learning with concept maps intervention produced a large post-test group effect on self-directed learning ability (partial η² = 0.529)
+# Nursing students taught by cooperative learning with concept maps rated their self-directed learning higher at post-test than students given standard instruction (partial η² = 0.529)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` ANCOVA controlling for baseline showed a significant group effect on post-test self-directed learning scores (F(1,87) = 97.75, p < 0.001, partial η² = 0.529), favoring the intervention group (adjusted mean 4.79 ± 0.27 vs 3.95 ± 0.61). [→ Kahraman BB 2026](#kahraman-bb-2026)
+`q3 i3` ANCOVA controlling for baseline showed a significant group effect on post-test self-reported self-directed learning scores (F(1,87) = 97.75, p < 0.001, partial η² = 0.529), favoring the intervention group (adjusted mean 4.79 ± 0.27 vs 3.95 ± 0.61). [→ Kahraman BB 2026](#kahraman-bb-2026)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Kahraman BB, Acun A, Bilgiç S. (2026). The effect of cooperative learning appro
 
 `q3 · i3` · `causal · r3`
 
-ANCOVA on Self-Directed Learning Scale post-test scores with baseline as covariate in the RCT: "a statistically significant group effect on post-test scores (Scale 2)" with partial η² = 0.529; the model explained 53.5% of variance (R² = 0.535).
+ANCOVA on post-test scores of the self-report Self-Directed Learning Scale with baseline as covariate in the RCT: "a statistically significant group effect on post-test scores (Scale 2)" with partial η² = 0.529; the model explained 53.5% of variance (R² = 0.535).
 
 > "a statistically significant group effect on post-test scores (Scale 2) was observed (F(1,87) = 97.75, p < 0.001). The partial eta squared value for this effect was 0.529, indicating a large effect size of group membership on post-test scores."
 

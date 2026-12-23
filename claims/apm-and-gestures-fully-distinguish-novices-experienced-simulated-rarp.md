@@ -49,6 +49,5 @@ Consequences analysis comparing pass/fail levels from contrasting-groups' method
 ## Related Claims
 - [APM and surgical gesture scores disagree on the skill level of 3 of 10 novice surgeons, driven by increased instrument collisions in the urethrovesical anastomosis](apm-gestures-disagree-three-novices-instrument-collisions.md) — reports the opposite
 - [APM and surgical gesture assessment show moderate agreement in simulated RARP, with an overall ICC of 0.70 (95% CI 0.34–0.88)](apm-gestures-moderate-agreement-icc-070.md) — related
-- APM and surgical gesture assessment methods are, as of now, only available to a limited extent in the clinical setting — related
 - [Gesture usage correlates with DART technical skills scores, with retraction proportion negatively associated with total DART score](gestures-correlate-dart-scores.md) — related
 - [Very experienced RARP surgeons made 72% fewer procedure errors than novices in blinded video-based assessment](ves-fewer-errors-than-novices.md) — related

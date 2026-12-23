@@ -46,7 +46,5 @@ Pre-post Wilcoxon signed-rank comparison of acoustic parameters from medical stu
 
 
 ## Related Claims
-- Increased F0 variability and mean F0 are associated with perceived politeness in Thai interprofessional communication, particularly among medical and nursing students — related
 - [Nursing students spoke with significantly increased pitch and loudness after TeamSTEPPS virtual simulation training](cl-nursing-students-pitch-intensity-increase.md) — related
-- Pharmacy students showed only one significant acoustic change (minimum of intensity) after TeamSTEPPS training — related
 - [Medical technology and radiological technology students spoke with significantly lower pitch after TeamSTEPPS training](cl-support-team-lower-pitch-intensity.md) — reports the opposite

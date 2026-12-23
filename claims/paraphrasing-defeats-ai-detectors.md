@@ -68,7 +68,6 @@ The paper reports, citing Liang et al. (2023), two parallel experiments across s
 - [After humanization with Undetectable AI, fewer than 4% of AI-labeled rewrites remain detectable (FNR > 96%) for Pangram and GPTZero](humanization-drives-detection-below-4-percent.md) — possibly the same claim (merge candidate)
 - [Light AI-assisted edits to human-written abstracts are flagged by commercial detectors at 64–80% (Pangram) and 38–49% (GPTZero) rates](light-ai-edits-flagged-at-high-rates.md) — related
 - [Evidence types differ systematically in probative value: detection outputs cluster at weak inferential force while admissions, observed exam behaviour and fabricated references carry the strongest profiles](evidence-types-differ-in-probative-value.md) — related
-- AI-detection tool outputs as submitted evidence collapsed to 0.5% of items in 2025 after peaking at 8.8% in 2024 — related
 - [AI-generated-text detectors are reported as ineffective against current sophisticated language models, and students can alter text to evade detection](ai-text-detectors-ineffective.md) — a broader claim this one bears on
 - [Detection rates for ChatGPT-generated essays responding to US Common App college admission essay prompts fell to near zero from before to after a literary self-edit prompt, in one uncontrolled pre-post study](literary-self-edit-prompt-bypasses-gpt-detectors.md) — a narrower finding that bears on this claim
 - [Manual editing and machine paraphrasing of AI-generated text sharply reduce detection accuracy](obfuscation-worsens-ai-detection.md) — related

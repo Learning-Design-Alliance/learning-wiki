@@ -43,7 +43,7 @@ A concrete implementation of cognitive contiguity: break the narration and anima
 
 - [Concurrent presentation outperformed successive large-bites presentation on retention, transfer, and matching in two multimedia learning experiments](../claims/concurrent-outperforms-large-bites-multimedia.md) [+W]
 - [On the Experiment 2 matching test only the concurrent group was significantly higher; small bites did not significantly exceed large bites](../claims/exp2-matching-concurrent-only-higher.md) [~W]
-- [Successive small-bites presentation performed equivalently to concurrent presentation and better than successive large bites on most learning measures](../claims/small-bites-equivalent-to-concurrent-multimedia.md) [+W]
+- [Successive small-bites presentation did not differ significantly from concurrent presentation, and beat successive large bites, on most learning measures](../claims/small-bites-equivalent-to-concurrent-multimedia.md) [+W]
 - [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [+W]
 
 ## Related Strategies

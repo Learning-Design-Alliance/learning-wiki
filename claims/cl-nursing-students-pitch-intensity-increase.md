@@ -64,9 +64,7 @@ Median mean-intensity comparison across pre- and posttraining phases for nursing
 
 
 ## Related Claims
-- Increased F0 variability and mean F0 are associated with perceived politeness in Thai interprofessional communication, particularly among medical and nursing students — related
 - [Medical technology and radiological technology students spoke with significantly lower pitch after TeamSTEPPS training](cl-support-team-lower-pitch-intensity.md) — reports the opposite
 - [Medical students spoke with significantly higher and more variable pitch after TeamSTEPPS virtual simulation training](cl-medical-students-higher-pitch-post-teamstepps.md) — related
-- Pharmacy students showed only one significant acoustic change (minimum of intensity) after TeamSTEPPS training — related
 - [Teachers express prosody more strongly (higher energy and loudness) during negative feedback than positive feedback](stronger-prosody-negative-feedback.md) — related
 - [In speech-augmented demonstrations, mean pitch correlates with reward magnitude: higher-pitch \"yes\" utterances accompany higher returns and higher-pitch \"no\" utterances lower returns](pitch-correlates-reward-magnitude-demonstrations.md) — related

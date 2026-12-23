@@ -48,8 +48,8 @@ The editorial reports, citing Liu, Huang, and Xu, a study with 55 sixth graders 
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Situational comic play creation improved elementary students' English performance and expressed learning autonomy](comic-drama-creation-improved-english-autonomy.md) — related
-- [A mobile multimedia learning system improved EFL students' posttest performance, and cooperative tasks outperformed individual tasks](mmls-outperformed-conventional-efl.md) — related
+- [Fifth graders in classes that created situational comic plays outperformed a conventionally taught class in English and reported greater learning autonomy](comic-drama-creation-improved-english-autonomy.md) — related
+- [EFL students using a mobile multimedia learning system outperformed conventionally taught students at posttest, and students did better on cooperative than on individual tasks](mmls-outperformed-conventional-efl.md) — related
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — a broader claim this one bears on
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — a broader claim this one bears on
 - [Classroom activities and targeted interventions—peer collaboration, mind mapping, storytelling, and perspective-taking—improve children's divergent thinking](classroom-activities-interventions-improve-divergent-thinking.md) — related

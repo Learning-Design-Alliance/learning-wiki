@@ -46,5 +46,4 @@ Survey responses from the complete data sample (29 families) in the station stud
 
 ## Related Claims
 - [Nearly all participating families reported using the Splash and Bubbles for Parents app and found it helpful for supporting children's science learning](splash-bubbles-app-high-uptake-perceived-learning-support.md) — related
-- The Splash and Bubbles show was positively received, with most families reporting children enjoyed it and learned ocean science concepts — related
 - [Parents in the intervention condition tended to initiate more conversations before and after episode viewing than comparison parents, with no difference during viewing](second-screen-app-parent-initiations-before-after-viewing.md) — related

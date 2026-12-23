@@ -42,7 +42,7 @@ The article defines DPBL as a hybrid teaching approach: "The DPBL approach is a 
 - [Third-year Computer Networks students at an Indonesian university responded more positively to the DPBL teaching approach than to direct instruction](../claims/dpbl-more-positive-student-response-than-direct-instruction.md) [+M]
 - [Students perceive DPBL tasks as providing ownership, autonomy, and flexibility](../claims/dpbl-tasks-ownership-autonomy-flexibility.md) [+W]
 - [Students reported lower difficulty in the DPBL approach than in the direct instruction approach](../claims/dpbl-lower-student-difficulty-than-direct-instruction.md) [+M]
-- [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](../claims/dpbl-outperformed-direct-instruction-outcomes.md) [+M]
+- [DPBL students scored higher than direct instruction students on questionnaire measures of knowledge, creative thinking, and teamwork in a Computer Networks course](../claims/dpbl-outperformed-direct-instruction-outcomes.md) [+M]
 
 ## Patterns Used
 - [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): running its Computer Networks sequence as explicit direct teaching followed by small-group (4–6) problem-solving on an authentic problem, closing with evaluation

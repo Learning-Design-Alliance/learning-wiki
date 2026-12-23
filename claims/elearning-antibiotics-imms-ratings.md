@@ -47,7 +47,6 @@ Post-completion IMMS survey among 23 of the 28 residents (56% of participants) w
 ## Related Claims
 - [Students rated the program's ARCS confidence component significantly lower than attention, relevance, and satisfaction](arcs-confidence-lower-than-other-components.md) — reports the opposite
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — a broader claim this one bears on
-- Postgraduate health professionals rated blended online modules as an effective preparation for face-to-face meetings, with a 7.6 median overall rating — a broader claim this one bears on
 - [VRS teaching produced significantly higher posttest learning attention than traditional teaching, with no between-group differences in overall motivation or relevance and satisfaction](vrs-higher-learning-attention-posttest.md) — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
 - [Most students reacted positively to the VR experience and felt it contributed to their learning](vr-positive-student-reactions.md) — related

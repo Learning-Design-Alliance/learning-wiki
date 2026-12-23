@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Academic self-concept had a significant main effect on chemistry achievement across treatment conditions
-description: Academic self-concept had a significant main effect on chemistry achievement across treatment conditions
+title: "Chemistry achievement differed significantly between students with high and low academic self-concept, across teaching conditions"
+description: "Chemistry achievement differed significantly between students with high and low academic self-concept, across teaching conditions"
 id: academic-self-concept-influences-chemistry-performance
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Academic self-concept had a significant main effect on chemistry achievement across treatment conditions
+# Chemistry achievement differed significantly between students with high and low academic self-concept, across teaching conditions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -42,7 +42,7 @@ ANCOVA of post-test achievement in the 2 × 2 quasi-experiment, with academic se
 > "The result for academic self-concept was F (1,87) = 23.072, p = <0.05 it was significant."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: a ten-question test has group means of 13.71 and 10.81; in Table 7 the F values for self-concept (23.072) and the interaction (4.805) do not follow from their mean squares and the error mean square (118.865/6.443 = 18.4; 24.390/6.443 = 3.8), and model plus error sums of squares exceed the corrected total; self-concept rises from 23.37 to 66.37 on a 20-80 scale with n = 43 in a group of 42.
 
 ## Learner Variables
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — predictor: learners who differ on it differ in outcomes

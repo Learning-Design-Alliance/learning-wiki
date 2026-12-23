@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In the generalizability structure of expert ratings, person variance dominates, the Person x Task interaction is the largest error component, and rater stringency contributes about 3% of error"
-description: "In the generalizability structure of expert ratings, person variance dominates, the Person x Task interaction is the largest error component, and rater stringency contributes about 3% of error"
+title: "For ratings averaged over 16 tasks, differences between examinees dominate the variance, the Person x Task interaction is the largest source of error, and rater stringency adds about 3% of error"
+description: "For ratings averaged over 16 tasks, differences between examinees dominate the variance, the Person x Task interaction is the largest source of error, and rater stringency adds about 3% of error"
 id: clauser-1999-person-x-task-largest-error-component-in-ratings
 status: review
 generated:
@@ -37,7 +37,7 @@ sources:
     rigour: 2
 ---
 
-# In the generalizability structure of expert ratings, person variance dominates, the Person x Task interaction is the largest error component, and rater stringency contributes about 3% of error
+# For ratings averaged over 16 tasks, differences between examinees dominate the variance, the Person x Task interaction is the largest source of error, and rater stringency adds about 3% of error
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r2` · `q3`

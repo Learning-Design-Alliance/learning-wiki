@@ -46,19 +46,13 @@ Publication bias assessment (Figure 2 funnel plot plus Egger test) of the 20 inc
 
 ## Related Claims
 
-- Funnel plot analysis showed no publication bias among the 15 studies included in the AR meta-analysis — related
 - [The pooled burnout–dropout intentions effect appears robust to outliers and minimally influenced by publication bias](meta-analysis-robustness-burnout-dropout.md) — related
 - [Publication bias is present in the embodied vocabulary learning literature, suggesting pooled effects may overestimate the true benefit](publication-bias-embodied-vocabulary-meta-analysis.md) — related
 - [Smaller, underpowered studies report larger flipped classroom effect sizes, indicating small-study and publication bias](small-study-bias-inflates-flipped-classroom-effects.md) — reports the opposite
-- No evidence of publication bias was found in the flipped classroom literature, though dissertations showed a larger (non-significantly different) effect size than journal articles — possibly the same claim (merge candidate)
-- Publication bias tests and sensitivity analyses support the robustness of the pooled bilingual teaching effects — related
-- Funnel plots suggest low publication bias for score outcomes but possible small-sample bias for autonomous learning ability — related
 - [Publication bias is present in the flipped classroom meta-analysis evidence base](publication-bias-flipped-classroom-meta-analysis.md) — reports the opposite
-- Funnel plots suggest potential publication bias across the meta-analysis outcomes — reports the opposite
 - [No evidence for publication bias in the expertise reversal literature (Egger's tests non-significant)](no-publication-bias-expertise-reversal.md) — related
 - [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related
 - [Pooled FC effects on theoretical scores are robust in sensitivity analysis with only minor publication bias](fc-pooled-effects-robust-sensitivity-minor-publication-bias.md) — related
 - [Publication bias inflates flipped learning effects: smaller studies report larger effects](flipped-learning-publication-bias-overestimation.md) — reports the opposite
-- A funnel-plot analysis found no study selection bias inflating the online-in-person exam correlation — related
 - [High heterogeneity and publication bias were present, which may have influenced the reliability of the FC effect](heterogeneity-and-publication-bias-present.md) — reports the opposite
 - [The VLR effect size dataset is robust to publication bias and insensitive to changes in data quantity](vlr-effect-size-robust-publication-bias.md) — related

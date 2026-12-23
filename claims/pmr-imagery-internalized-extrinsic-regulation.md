@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The program shifted extrinsic regulation toward internalized forms: identified regulation rose and external regulation fell more in the experimental group"
-description: "The program shifted extrinsic regulation toward internalized forms: identified regulation rose and external regulation fell more in the experimental group"
+title: "Self-reported identified regulation rose more and external regulation fell more in a handball club given PMR plus mental imagery than in a comparison club"
+description: "Self-reported identified regulation rose more and external regulation fell more in a handball club given PMR plus mental imagery than in a comparison club"
 id: pmr-imagery-internalized-extrinsic-regulation
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# The program shifted extrinsic regulation toward internalized forms: identified regulation rose and external regulation fell more in the experimental group
+# Self-reported identified regulation rose more and external regulation fell more in a handball club given PMR plus mental imagery than in a comparison club
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2` · `i3` large
@@ -58,7 +58,7 @@ Mixed ANOVA on the SMS-28 external regulation subscale in the two-group study (N
 > "a signiﬁcant Time × Group interaction (p < 0.001, η2 p = 0.55, 95% CI [0.31, 0.70]), indicating a stronger reduction in the experimental group (16.78 ± 1.90–12.94 ± 1.59)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed statistics cannot be right. Y-Balance control post-test is 104.32 in Table 2 (a bigger gain than the experimental group's) but 101.49 in the text. For intrinsic motivation to experience stimulation, both groups' means rise, yet time is reported as non-significant (partial eta squared 0.06) beside a large interaction (0.35), which those means rule out. For introjected regulation, partial eta squared 0.02 with 36 players gives p near 0.4, not 0.02 (text) or < 0.001 (Table 2).
 
 ## Related Claims
-- [An 8-week PMR plus mental imagery program produced greater improvements in Y-Balance dynamic postural control than regular handball training alone in cadet female players](pmr-imagery-improves-ybt-lq-handball.md) — related
+- [Cadet female handball players in a club given an 8-week PMR plus mental imagery program improved more on Y-Balance dynamic postural control than players in a comparison club doing regular training only](pmr-imagery-improves-ybt-lq-handball.md) — related

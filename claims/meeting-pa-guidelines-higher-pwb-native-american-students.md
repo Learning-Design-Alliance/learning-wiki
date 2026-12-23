@@ -46,7 +46,6 @@ Same univariate GLM on the ACHA-NCHA secondary analysis sample; PA was the binar
 
 ## Related Claims
 - [Native American college students with good sleep duration (≥7 h) report higher psychological well-being than those with poor sleep](good-sleep-higher-pwb-native-american-students.md) — related
-- Biological sex is associated with meeting PA guidelines (more males than females), but not with sleep duration, PWB, or academic performance — related
 - [Higher psychological well-being is associated with increased odds of higher academic performance, but PWB does not moderate the sleep or PA associations](pwb-predicts-academic-performance-no-moderation.md) — related
 - [PA and sleep duration are independently associated with PWB, with no significant interaction between them](pa-sleep-independent-pwb-no-interaction.md) — related
 - [Physical activity appears to partially offset the adverse association between poor sleep and GPA](pa-offsets-sleep-gpa-association.md) — related

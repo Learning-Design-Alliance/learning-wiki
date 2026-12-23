@@ -45,7 +45,6 @@ Analysis of SLLEQ engagement ratings (20 items covering behavioural, affective a
 Problems in the article itself, found on checking this page against it: The article's abstract prints F(2, 296) = 17.82 with ηp² = .056 for engagement across proficiency tiers, but that F gives ηp² = .107; and adjusted means of 72.52 and 62.43 with standard errors of 0.42 would normally give an F near 289, not the printed 166.68.
 
 ## Related Claims
-- Engagement differences across proficiency tiers were confined to the GenAI-supported group and not reported for the conventionally taught control group — possibly the same claim (merge candidate)
 - [Trainees report high satisfaction with the tiered laparoscopic training, with no significant differences across junior, intermediate and senior cohorts on most satisfaction dimensions](tiered-laparoscopic-training-high-satisfaction-across-cohorts.md) — related
 - [Students in the generative AI-supported condition reported favorable perceptions of the instruction, with feedback for correcting mistakes rated highest](genai-geometry-favorable-perceptions.md) — related
 - [Nigerian secondary students taught with GenAI-chatbot-supported differentiated instruction scored higher on an adjusted English post-test than students given conventional differentiated instruction, in a quasi-experiment](genai-chatbot-support-raises-english-achievement.md) — related

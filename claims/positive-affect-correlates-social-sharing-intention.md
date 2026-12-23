@@ -49,4 +49,3 @@ Pearson correlation analysis of questionnaire data from the 100-student experime
 - [Lack of prior experience with 360° video technology did not significantly correlate with thematic interest in it as a training tool](no-experience-interest-correlation-360-video.md) — related
 - [Consuming sorrowful first-person media content lowers positive affect and heightens negative affect across article, 2D video, and VR formats](sorrowful-media-affect-change-all-formats.md) — related
 - [Social networking use relates to GPA differently by user profile: engaged users show higher GPA, addicted users lower](sns-user-profile-gpa-moderation-qatar.md) — related
-- Students express willingness to integrate GenAI in learning and future careers, and willingness correlates with knowledge and frequency of use — related

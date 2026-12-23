@@ -64,7 +64,6 @@ Authors' summary of the mean-level model misfit in the high relatedness group: "
 
 
 ## Related Claims
-- A correlated-strengths extension of the dual-memory model with correlation parameter ρ = .334 fits the high-relatedness mean and distribution data — related
 - [Cumulative distribution analysis shows the dual-memory model systematically overpredicts test performance at all restudy levels for high-relatedness pairs, ruling out a participant-level ceiling effect](cumulative-distribution-overprediction-high-relatedness.md) — related
 - [Item-level generalized linear mixed model finds no Testing Condition × Semantic Relatedness interaction, and item-level proportions correct show no pervasive ceiling effect](item-level-glimmix-no-relatedness-compression.md) — reports the opposite
 - [Retrieval practice with feedback improves 24-hour cued recall more than restudy, and high semantic relatedness raises overall accuracy, but the Training Task × Relatedness ANOVA interaction is non-significant](testing-effect-robust-relatedness-anova-interaction-null.md) — related

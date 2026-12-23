@@ -61,14 +61,12 @@ Moderation analysis recoding interest into dislike/neutral/like categories. The 
 > "Thus, a 2 (time [pre- vs. post-observation]) x 4 (condition [control, control game, LMPA game, MVPA game]) x 3 (situational interest category) RMANOVA on percentage TOT yielded a non-significant time by condition by interest interaction (F 6, 295 = 0.93, P > 0.10)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table and text are consistent, but the time main effect is printed as a negative F (F3,316 = −8.97), which is impossible; no claim rests on it.
 
 ## Learner Variables
 - [Interest](../learner-variables/interest.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The accelerometer manipulation check confirms physically active lesson conditions produced higher intensity than sedentary conditions, and MVPA exceeded LMPA](accelerometer-confirms-lesson-intensity-doses.md) — related
 - [Time on task decreases after a standard sedentary lesson, is unchanged after a sedentary competitive game, and increases after both low-moderate and moderate-vigorous physically active academic games in elementary children](active-academic-lessons-increase-time-on-task.md) — related
 - [Adding physical activity to competitive academic lessons yields a further benefit for time on task beyond the sedentary competitive game](physical-activity-benefit-beyond-enjoyable-break.md) — related
 - [Major downward difficulty adaptation increases situational interest in game-based math learning, while major upward adaptation decreases it and minor adaptation has no effect](difficulty-adaptation-strength-direction-situational-interest.md) — related
-- [The duration of TOT benefits after physically active lessons is unknown, and prior work suggests TOT declines substantially within 45 minutes in control groups](tot-benefit-duration-unknown.md) — related

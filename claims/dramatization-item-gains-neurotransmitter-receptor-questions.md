@@ -45,4 +45,4 @@ Logistic mixed-effect modeling of the probability of a correct answer per item a
 
 
 ## Related Claims
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — related
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related

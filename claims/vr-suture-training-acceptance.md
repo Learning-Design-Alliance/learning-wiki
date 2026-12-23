@@ -68,7 +68,5 @@ Overall acceptance item from the same post-training survey (Fig. 4 Likert plot):
 - [Interviewed students reported increased motivation and learning support from mobile learning, alongside technical problems](mobile-learning-student-views-motivation-technical-issues.md) — related
 - [Mobile devices make education more accessible anytime and anywhere, but this attractiveness comes with limitations for adoption and usage](mobile-access-anytime-anywhere-with-adoption-limits.md) — related
 - [Students valued desktop VE-based simulation for its accessibility, allowing them to log in anytime and anywhere and to stop and resume sessions](dvsim-accessible-repeatable-practice.md) — related
-- Students showed a high level of motivation and high acceptance when using the ALICE simulator — related
 - [Interviews indicated the e-Writing program improved writing skills, allowed study anytime and anywhere, and reinforced autonomous learning](ewriting-interview-autonomy-satisfaction-themes.md) — related
-- Residents reported high satisfaction with the virtual laboratory platform, with most agreeing the content was systematic, interest-stimulating, and supportive of autonomous learning — related
 - [Students value VR as a tool, with highest agreement on home access and lowest on items requiring extra unpaid work](vr-tool-value-perceptions.md) — related

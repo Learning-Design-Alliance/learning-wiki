@@ -47,7 +47,7 @@ Randomized comparison of 73 medical educators assigned to gamified vs standard M
 ## Related Claims
 - [Moodle activity-view rates did not differ between the gamified and standard course arms](gamification-no-activity-view-rate-difference.md) — related
 - [Gamification favored a student-focused teaching orientation on the ATI-CCSF subscale in medical educators](gamification-favored-ati-ccsf-orientation.md) — related
-- [Gamification shifted educators' relative teaching orientation toward student-focused over teacher-focused (CCSF−ITTF index)](gamification-shifted-orientation-index-ccsf-ittf.md) — related
+- [Gamification shifted educators' self-reported teaching orientation toward student-focused over teacher-focused (CCSF−ITTF index)](gamification-shifted-orientation-index-ccsf-ittf.md) — related
 - [Peer-rated microteaching performance showed no statistically significant difference between gamified and standard arms](gamification-no-microteaching-difference.md) — related
 - [Gamification did not change self-reported online engagement (OSE) in asynchronous faculty development](gamification-no-ose-engagement-difference.md) — related
-- [Both teaching self-efficacy and student-focused orientation increased over the course, but the curriculum's contribution could not be isolated](pre-post-gains-without-between-arm-isolation.md) — related
+- [Both self-reported teaching self-efficacy and student-focused orientation were higher after the course than before, but the curriculum's contribution could not be isolated](pre-post-gains-without-between-arm-isolation.md) — related

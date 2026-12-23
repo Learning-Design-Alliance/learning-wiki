@@ -48,6 +48,6 @@ Mixed-methods study of 62 undergraduates at a South Korean university examining 
 - [English-Learner Status](../learner-variables/english-learner-status.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Learners used products outside class despite infrastructure limits: 65% of surveyed students reported doing software work outside class while mobile access was largely unavailable](adult-ed-out-of-class-use-mobile-gap.md) — related
 - [Assertions led low prior proficiency students to complete the posttest significantly faster than Messages](assertions-low-proficiency-faster-posttest.md) — related

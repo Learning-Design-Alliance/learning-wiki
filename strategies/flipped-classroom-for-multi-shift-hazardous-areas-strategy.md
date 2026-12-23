@@ -17,7 +17,7 @@ sources:
 # Use flipped classrooms in hazardous areas or where multi-shift schooling reduces class time
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The study recommends "the use of the flipped classrooms approach in hazardous areas or areas where there is a need to adopt multi-shift schooling system". Because preparatory video work occurs before class and class time is freed for learning activities, the approach compensates for reduced class time and school days. Providing recordings students can watch repeatedly also reduces the need for repetitive instruction and addresses perceived teaching-time concerns.
@@ -42,7 +42,6 @@ The study recommends "the use of the flipped classrooms approach in hazardous ar
 
 - [Fifth-grade students taught with a flipped classroom approach achieved significantly higher English post-test scores than peers taught traditionally in a Saudi multi-shift border school](../claims/flipped-classroom-higher-english-achievement-border-schools.md) [+W]
 - [The flipped classroom approach showed a large effect size (2.27) on English achievement compared with traditional teaching](../claims/flipped-classroom-large-effect-size-english.md) [+W]
-- [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](../claims/pretest-equivalence-flipped-groups.md) [+W]
 
 ## Related Strategies
 

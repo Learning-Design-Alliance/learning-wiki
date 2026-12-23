@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Blended teaching shows a range effect: learners at intermediate proficiency and below benefit more, with the overall-effect curve falling below average beyond the 49th percentile"
-description: "Blended teaching shows a range effect: learners at intermediate proficiency and below benefit more, with the overall-effect curve falling below average beyond the 49th percentile"
+title: "The overall score advantage of blended over traditional teaching was above average for learners up to about the 49th percentile and below average beyond it"
+description: "The overall score advantage of blended over traditional teaching was above average for learners up to about the 49th percentile and below average beyond it"
 id: blended-teaching-range-effect-49th-percentile
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Blended teaching shows a range effect: learners at intermediate proficiency and below benefit more, with the overall-effect curve falling below average beyond the 49th percentile
+# The overall score advantage of blended over traditional teaching was above average for learners up to about the 49th percentile and below average beyond it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -45,5 +45,5 @@ For overall proficiency (Figure 2A), the fitted effect curve across the 5–95th
 
 
 ## Related Claims
-- [Blended teaching’s effect on writing is limited and irregular: significant at the 10th–50th percentiles but not at the 75th and 90th](blended-teaching-writing-effect-limited-high-proficiency.md) — related
-- [The effect of blended teaching diminishes as learners’ language proficiency increases, with the largest gains in the lowest quantile](blended-teaching-effect-declines-with-proficiency.md) — related
+- [The writing advantage of students in blended teaching was small and irregular: significant at the 10th–50th percentiles but not at the 75th and 90th](blended-teaching-writing-effect-limited-high-proficiency.md) — related
+- [The overall English score advantage of students in blended teaching over traditionally taught students was largest at the low end of the score distribution and smaller at higher quantiles](blended-teaching-effect-declines-with-proficiency.md) — related

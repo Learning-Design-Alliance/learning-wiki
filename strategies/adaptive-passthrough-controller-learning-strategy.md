@@ -39,7 +39,7 @@ For controller input learning with real, key-dense hardware in VR, the article r
 
 ## Claims
 
-- [Adaptive video passthrough enabled faster controller learning with fewer errors than animated virtual controllers](../claims/passthrough-faster-controller-learning-fewer-errors.md) [+W]
+- [Adaptive video passthrough let users enter controller commands faster and with fewer errors than animated virtual controllers](../claims/passthrough-faster-controller-learning-fewer-errors.md) [+W]
 
 ## Related Strategies
 - 

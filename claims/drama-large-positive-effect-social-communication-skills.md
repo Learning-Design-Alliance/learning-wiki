@@ -43,7 +43,7 @@ Meta-analysis of 24 studies (2 articles, 19 MA theses, 3 Ph.D. dissertations) us
 > "The effect size was 0.93, positive and large according to Cohen‟s (1992) classification, and therefore, it can be remarked that drama method had a positive effect on social communication skills."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the pooled effect's z of 6.022 a p of 0.50, which cannot be right for that z; Table 2 suggests 0.50 is the p value of the homogeneity test.
 
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it

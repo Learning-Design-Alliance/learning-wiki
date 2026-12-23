@@ -55,4 +55,3 @@ Review results section (RQ7) cataloguing challenges shown in Figure 14. The revi
 - [VR in nursing education presents inclusivity challenges for users who wear glasses, left-handed users, elderly users, and women](vr-inclusivity-challenges-glasses-handedness-age-sex.md) — a narrower finding that bears on this claim
 - [Qualitative feedback identified physical discomfort, logistical barriers and usability problems for immersive video, and content-quality and camera-angle concerns for non-immersive video](qualitative-modality-challenges-themes.md) — a narrower finding that bears on this claim
 - [Immersive VR was unfamiliar to most participating biology teachers and grade 10 students in the surveyed Hanoi schools](low-prior-vr-exposure-hanoi-secondary.md) — related
-- [VR intervention delivered through Sharecare YOU VR across four physiology practical sessions in dedicated ITEVR classrooms](sharecare-you-vr-physiology-session-setup.md) — related

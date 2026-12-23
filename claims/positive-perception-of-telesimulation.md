@@ -47,7 +47,6 @@ Six-item perception questionnaire with five-point Likert-like scales administere
 ## Related Claims
 - [Teachers reported gaining knowledge of project coordination, finding project topics suitable, and benefiting from opportunities to know their students better.](teacher-professional-benefits-project-coordination.md) — related
 - [Teachers perceived the differentiation-approach activities as creative, useful, and suitable to students' levels and intelligence domains.](teachers-perceive-differentiation-activities-creative-useful.md) — related
-- The TuThor porcine heart-lung trainer box was rated suitable and realistic by most participants at hands-on courses — related
 - [Participants report strong future engagement intentions and high enjoyment of the e-textile STEAM PD program](e-textile-pd-future-engagement-satisfaction.md) — related
 - [Medical students rated their telesimulation knowledge gain more favorably than neonatal nurses](students-rated-knowledge-gain-higher.md) — related
 - [Telesimulation for neonatal resuscitation significantly increases short-term resuscitation knowledge scores](telesimulation-increases-neonatal-resuscitation-knowledge.md) — related

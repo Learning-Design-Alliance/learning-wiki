@@ -45,7 +45,6 @@ Trend analysis of representative German large-scale assessment data comparing th
 
 
 ## Related Claims
-- The article concludes the negative cohort trends are likely in part attributable to pandemic-related schooling restrictions, while acknowledging attribution cannot be fully confirmed — a broader claim this one bears on
 - [In Grade 9, negative achievement trends emerged for non-SEN and SEN-L-R students in all domains, and SEN-L-R trends were always significantly more pronounced than for non-SEN peers](grade9-sen-l-r-steeper-negative-trends.md) — related
 - [Grade 4 pandemic learning conditions were significantly related to verbal achievement, with the teacher-rated functioning of distance learning relating more positively to achievement for non-SEN than SEN-L-S students](grade4-learning-conditions-achievement-relations.md) — related
 - [In Grade 9, fewer problems during distance learning were associated with better verbal achievement, summer school attendance was associated with lower reading and listening achievement, and learning-condition relations did not differ between student groups](grade9-distance-problems-summer-school-achievement.md) — related

@@ -64,6 +64,5 @@ GEE repeated-measures analysis of teamwork scores before and after the intervent
 
 
 ## Related Claims
-- Pre-test scores differed between groups: pre-clinical nurses scored higher on cognition and attitude, NPGY nurses higher on skills, self-efficacy and teamwork — related
 - [Cognition, attitude, skills, self-efficacy and teamwork scores rose from pre-test to post-test within the total sample of NPGY and pre-clinical nurses after high-realistic dyspnea simulation teaching](dyspnea-simulation-prepost-gains-all-five-outcomes.md) — related
 - [Skill gains after the dyspnea simulation program were significantly larger for NPGY nurses than for pre-clinical nurses](npgy-skill-gains-exceed-preclinical-gee.md) — related

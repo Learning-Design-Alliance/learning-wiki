@@ -17,7 +17,7 @@ sources:
 # Use VR as a procedural practice environment combined with lecture instruction and follow-up written reinforcement tasks
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (2 for, 3 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends a teaching sequence in which "Students may first receive conventional instruction on the relevant FIDIC clauses, then complete the VR scenario to experience the delayed-drawing workflow, and finally complete written reinforcement tasks such as notice drafting, claim sequencing, or short scenario-based exercises". This positions lecture-based teaching for clause structure and terminology and VR for applying knowledge within a project event involving roles, actions, and consequences.
@@ -40,11 +40,10 @@ The article recommends a teaching sequence in which "Students may first receive 
 
 ## Claims
 
-- [After adjusting for pre-test performance, VR-based instruction produced higher immediate post-test performance in FIDIC contract administration than traditional instruction](../claims/vr-immediate-posttest-advantage-fidic.md) [+W]
+- [After adjusting for pre-test performance, students in VR-based sections scored higher on an immediate FIDIC contract administration test than students in non-randomized traditional sections](../claims/vr-immediate-posttest-advantage-fidic.md) [+W]
 - [The VR group's four-week retention advantage over traditional instruction was smaller but statistically significant after baseline adjustment](../claims/vr-four-week-retention-advantage-fidic.md) [+W]
-- [The VR group entered the study with a statistically significantly higher pre-test score than the traditional group](../claims/vr-group-baseline-pretest-advantage-fidic.md) [~W]
 - [The instructional mode × assessment time interaction in the 2×3 mixed-design ANOVA was not statistically significant](../claims/vr-traditional-interaction-not-significant-fidic.md) [~W]
-- [Both instructional groups improved significantly from pre-test to immediate post-test and declined significantly by four weeks, with larger gains and larger decline in the VR group](../claims/within-group-score-trajectories-fidic-vr-traditional.md) [~W]
+- [Both instructional groups improved significantly from pre-test to immediate post-test and declined significantly by four weeks; the larger gain and larger decline in the VR group were descriptive only, as the interaction was not significant](../claims/within-group-score-trajectories-fidic-vr-traditional.md) [~W]
 
 ## Related Strategies
 

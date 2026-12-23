@@ -47,13 +47,9 @@ Descriptive results from the same cross-sectional survey of 363 trainees on perc
 
 ## Related Claims
 - [Infrastructure barriers — limited internet speed, connectivity problems and lack of technical support — hinder effective AI use in nursing education institutions](infrastructure-barriers-ai-use-nursing-education.md) — related
-- Technical problems with computers and networks are a downside of e-learning implementation — related
-- Missing facilities, infrastructure, and large class sizes impede PBL delivery — related
 - [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](ict-infrastructure-constraints-tertiary-colleges.md) — related
 - [Infrastructure and access constraints were reported in 18 of 54 studies (33%) as the second higher-order technical limitation category](infrastructure-access-constraints-ai-efl.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [Students reported technical difficulties with Edmodo more than financial ones, with the small mobile screen and slow internet the top challenges](edmodo-technical-and-financial-challenges.md) — related
 - [High connectivity cost was a potential implementation threat despite high smartphone utilization among Ghanaian health trainees](high-connectivity-cost-threat-e-learning-pilot-ghana.md) — related
 - [Low bandwidth and lack of seamless internet connectivity constrained health trainees' use of e-learning opportunities in Ghana](low-bandwidth-poor-connectivity-constrain-e-learning-ghana-trainees.md) — related
-- Physics capacity development in Africa is constrained by lack of research facilities, low doctoral enrolment and graduates, low publication output, and few research institutes and industry opportunities. — related
-- ICT equipment at the NPHS regional office in Ouagadougou is nonfunctional: none of the 23 initial computers works and internet access is impossible despite installed modems — related

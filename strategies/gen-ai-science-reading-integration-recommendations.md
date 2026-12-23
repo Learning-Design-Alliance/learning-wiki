@@ -43,8 +43,8 @@ Based on their findings, the authors offer four recommendations: explicitly fram
 
 ## Claims
 
-- [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](../claims/gen-ai-reading-sdt-needs-mechanisms.md) [+W]
-- [Gen-AI integrated science reading activity significantly improves primary school students’ intrinsic reading motivation more than traditional reading activity (ANCOVA η2 = 0.080)](../claims/gen-ai-reading-significant-motivation-ancova.md) [+W]
+- [Students and their teacher described more interest, understanding, and personalized guidance in Gen-AI integrated reading, which the authors interpret as support for autonomy, competence, and relatedness](../claims/gen-ai-reading-sdt-needs-mechanisms.md) [+W]
+- [Sixth-graders in a Gen-AI integrated science reading class reported higher intrinsic reading motivation than a traditional reading class after adjusting for pretest (η2 = 0.080)](../claims/gen-ai-reading-significant-motivation-ancova.md) [+W]
 
 ## Related Strategies
 

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: derman-et-al-2016
-    resource: "http://creativecommons.org/licenses/by/4.0/"
-    title: "Aysegul Derman, Elvan Sahin, Esme Hacieminoglu. (2016). Does Outdoor Education Make any Difference in Environmental Literacy of Pre-service Classroom Teachers? INTERNATIONAL JOURNAL OF ENVIRONMENTAL & SCIENCE EDUCATION, 11(15), 8491-8506. http://creativecommons.org/licenses/by/4.0/"
+    resource: "https://eric.ed.gov/?id=EJ1118368"
+    title: "Aysegul Derman, Elvan Sahin, Esme Hacieminoglu. (2016). Does Outdoor Education Make any Difference in Environmental Literacy of Pre-service Classroom Teachers? INTERNATIONAL JOURNAL OF ENVIRONMENTAL & SCIENCE EDUCATION, 11(15), 8491-8506. https://eric.ed.gov/?id=EJ1118368"
     author: Aysegul Derman, Elvan Sahin, Esme Hacieminoglu
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Derman et al. 2016
 
-Aysegul Derman, Elvan Sahin, Esme Hacieminoglu. (2016). Does Outdoor Education Make any Difference in Environmental Literacy of Pre-service Classroom Teachers? INTERNATIONAL JOURNAL OF ENVIRONMENTAL & SCIENCE EDUCATION, 11(15), 8491-8506. http://creativecommons.org/licenses/by/4.0/
+Aysegul Derman, Elvan Sahin, Esme Hacieminoglu. (2016). Does Outdoor Education Make any Difference in Environmental Literacy of Pre-service Classroom Teachers? INTERNATIONAL JOURNAL OF ENVIRONMENTAL & SCIENCE EDUCATION, 11(15), 8491-8506. https://eric.ed.gov/?id=EJ1118368
 
 `q3 · i?` · `causal · r1`
 
@@ -45,16 +45,9 @@ Independent samples t-tests on post-test scores of a true-experimental pretest-p
 
 
 ## Related Claims
-- Within the experimental group, pre-post gains were significant only for attitudes and uses, while the control group showed no significant change on any dimension — a narrower finding that bears on this claim
-- The experimental and control groups were equivalent on all four environmental literacy dimensions at pre-test — a narrower finding that bears on this claim
-- ANCOVA of post-test scores covarying pre-test scores confirms the ITS group outperformed the face-to-face group — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — reports the opposite
-- The experimental group reported richer and more frequent outcomes from the environmental education course than the control group — a narrower finding that bears on this claim
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
-- All pre-service teachers planned to teach environmental education, but only the experimental group specified concrete student-centered methods and outdoor activities — a narrower finding that bears on this claim
-- Groups were equivalent at pre-test but differed significantly at post-test — related
 - [Case-study-based teaching in 6th-grade social studies produces higher post-test environmental attitudes than existing-curriculum teaching](case-study-teaching-higher-environmental-attitudes.md) — related
-- Web-assisted instruction with emotional intelligence content produced higher post-test academic achievement, environmental attitudes and emotional intelligence than traditional lecture in 8th-grade energy-saving instruction — related
 - [Outdoor learning furthers deeper learning and demonstrates the practicality of taught skills, per the Rickinson et al. review](outdoor-classroom-deeper-learning.md) — a broader claim this one bears on
 - [Environmental attitude N-gain after Ethno-STEM learning does not differ significantly between any pair of achievement groups, and all groups' N-gain is low](ethno-stem-environmental-attitude-n-gain-group-null.md) — related
 - [VR game-based learning significantly improved environmental attitudes, with the VR group outperforming the Web group after pre-test adjustment](vr-dgbl-improves-environmental-attitudes.md) — related

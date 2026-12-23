@@ -45,6 +45,4 @@ The article reports, citing a large-sample study by the RAND cooperation, "a lar
 
 
 ## Related Claims
-- Effect size estimates for hands-on science interventions are highly heterogeneous across studies — related
-- Publication bias is present and may inflate the overall hands-on effect size estimate — related
 - [Hands-on activities are the school science activities meeting the highest degree of learner interest](hands-on-activities-highest-science-interest.md) — related

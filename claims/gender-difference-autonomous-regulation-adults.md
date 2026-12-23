@@ -49,7 +49,6 @@ Independent samples t tests on the 188-participant sample (Table 2): male M = 3.
 - [Learning strategies relate to test anxiety: persistence positively, environmental structuring negatively, time management not significantly, and women report higher test anxiety](learning-strategies-test-anxiety-effects.md) — related
 - [Adult learners score much higher in autonomous than controlled regulation, with autonomous regulation mean 3.44 versus controlled 2.42](adults-higher-autonomous-than-controlled-regulation.md) — related
 - [Adult learners below secondary education show higher controlled regulation and lower academic self-concept and learning strategies than those above it](educational-level-controlled-regulation-self-concept.md) — related
-- Women were less accurate than men on the opposites tests but were less mature and less advanced in scholarship — related
 - [In Study 1, women reported more epistemic conflict regulation than men](gender-difference-epistemic-conflict-regulation.md) — related
 - [Men report higher computer self-efficacy, domain identification, knowledge, and motivation than women](gender-gaps-computer-self-efficacy-knowledge-motivation.md) — related
 - [Women academics mentioned fewer external motivators and more resource management strategies than men](gender-differences-in-advice-content.md) — related
@@ -59,5 +58,4 @@ Independent samples t tests on the 188-participant sample (Table 2): male M = 3.
 - [Male students report higher commitment to active learning than female students, with no grade difference](gender-difference-commitment-active-learning.md) — related
 - [Male students reported greater persuasion and commitment to active learning than female students, with no gender difference in identification or self-regulated learning](gender-differences-in-buy-in-persuasion-commitment.md) — reports the opposite
 - [Male students reported higher self-efficacy than female students in both Studies 2 and 3, and self-efficacy mediated the gender effect on learning in Study 3](gender-self-efficacy-difference-mediation.md) — related
-- Resistance to change is greater among men than women and in public than subsidized centers — related
 - [Women show a more self-determined motivation profile than men in health professions education](women-more-self-determined-motivation-profile.md) — related

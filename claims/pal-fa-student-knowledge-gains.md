@@ -40,7 +40,7 @@ LMM pre–post analysis of a researcher-developed 10-item multiple-choice knowle
 > "Specifically, knowledge scores showed a large improvement among students taught by intervention-group tutors (F = 54.9, p < 0.001, partial η2 = 0.18)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed Cohen's d values for PES-TBL, Mini-CEX and DOPS (0.47, 0.42, 0.82) cannot come from the printed means, SDs and t(120) values, which give about 1.3, 1.7 and 2.0.
 
 ## Related Claims
 - [Peer tutors and non-tutor participants in PA-PBL showed no statistically significant difference in examination performance](pa-pbl-tutor-nontutor-no-difference.md) — related

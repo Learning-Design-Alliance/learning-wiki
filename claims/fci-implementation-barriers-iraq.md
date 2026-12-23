@@ -52,8 +52,6 @@ Inductive content analysis of the 10 interviews identified drawback themes: slow
 - [Trails were only partially successful technologically due to device and network problems](trails-partially-successful-technologically.md) — a broader claim this one bears on
 - [Student interviewees reported technical support availability as a significant gap for online students.](molh-student-interviews-technical-support-gap.md) — a broader claim this one bears on
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
-- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [Flipped classrooms depend on student participation and home technology access, limiting applicability](flipped-classroom-participation-and-access-barriers.md) — a broader claim this one bears on
-- Technical problems with computers and networks are a downside of e-learning implementation — related
 - [Students reported negative experiences when the flipped classroom lacked adequate infrastructure such as internet connection](flipped-classroom-internet-infrastructure-difficulty.md) — possibly the same claim (merge candidate)
 - [Students found the flipped classroom and DST technique difficult due to non-availability of tech gadgets and limited understanding of technology, and group work proved difficult](dst-flipped-implementation-difficulties.md) — related

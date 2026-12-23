@@ -47,5 +47,4 @@ Probit regression of the binary selection indicator, adjusted for the same covar
 ## Related Claims
 - [All-female committees rated male candidates approximately one point higher than female candidates in semi-structured medical school interviews, though the difference was not statistically significant](ff-committees-rated-male-candidates-one-point-higher.md) — related
 - [Male candidates in all-female committees achieved an average interview rank 43 places better than female candidates, significantly improving their ranking despite weaker high school grades](ff-committees-interview-rank-advantage-men.md) — related
-- For male candidates in all-female committees, admission probability remained around 20% even with lower Abitur grades, unlike the other five interviewer-interviewee pairs — related
 - [The interview-rating benefit of voluntary service was gender-specific and reversed by committee composition: all-male and mixed committees rewarded women's volunteer work, all-female committees men's](voluntary-service-valuation-gender-specific-by-committee.md) — related

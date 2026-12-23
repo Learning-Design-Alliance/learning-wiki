@@ -49,4 +49,3 @@ Group simple effects analysis of questionnaire scores in the two-group experimen
 - [Satisfaction was significantly higher in the STEAM teaching group at post-test](steam-shaolin-satisfaction-posttest.md) — related
 - [Independent learning intention rose across tests in the STEAM group and exceeded the conventional group at mid-test and post-test](steam-shaolin-independent-intention-higher.md) — related
 - [Disturbing emotions decreased faster in the STEAM group, with a significant between-group difference at post-test](steam-shaolin-disturbing-emotions-decline.md) — related
-- Interviewed STEAM-group students reported positive perceptions of the integrated curriculum — related

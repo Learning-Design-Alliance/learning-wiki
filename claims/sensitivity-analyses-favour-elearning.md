@@ -45,4 +45,3 @@ Three pre-specified sensitivity analyses in the randomized trial: excluding unsa
 
 
 ## Related Claims
-- [Pooled gamification effects remain stable when high-risk-of-bias studies are excluded and in leave-one-out and fixed-effect sensitivity analyses](gamification-sensitivity-analyses-stable-pooled-effects.md) — a broader claim this one bears on

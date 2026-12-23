@@ -47,7 +47,6 @@ Quasi-experimental pretest-posttest control group study with two intact eleventh
 Problems in the article itself, found on checking this page against it: The normalized gains do not fit the printed means: the chatbot class's learning independence went from 65.20 to 85.40, a normalized gain of about 0.58 and not 0.72, and the control class's from 64.80 to 72.15, about 0.21 and not 0.32; critical thinking differs in the same way. The abstract also pairs the 0.72 for learning independence with the control class's 0.38 for critical thinking.
 
 ## Related Claims
-- The AI chatbot group's N-Gain of 0.72 (high category) exceeded the control group's 0.38 (middle category) — related
 - [Third-level EFL students who practiced with AI chatbots scored significantly higher than control students on post-test oral expression across fluency, lexical variety, pronunciation, and communicative interaction](chatbot-raises-efl-oral-expression-posttest.md) — related
 - [Vocational students using a WhatsApp-integrated Meta AI chatbot scored significantly higher on critical thinking than students receiving conventional instruction](whatsapp-meta-ai-chatbot-raises-vocational-critical-thinking.md) — related
 - [Eleventh graders who learned with AI chatbots under Socratic prompting rules scored higher on a mathematical critical thinking test than a conventionally taught class (posttest M=82.67 vs 68.90)](ai-chatbots-increase-math-critical-thinking-grade-11.md) — related

@@ -46,6 +46,3 @@ Authors' discussion reporting in-class observation results: "the ratio of teachi
 
 ## Related Claims
 - [After the SSTP, teachers rewarded students' appropriate social behaviors, which they had not done before training](sstp-increases-rewarding-of-social-skills.md) — possibly the same claim (merge candidate)
-- A short-term social skills teaching program increases inclusive classroom teachers' knowledge of teaching social skills — related
-- The SSTP increased teachers' classroom use of social skills teaching techniques for students with and without special needs, and use persisted at follow-up — a broader claim this one bears on
-- The SSTP raised teachers' expectations: after training, 14 social skills were rated as very important/critical for students with special needs by more than 50% of experimental teachers, versus one skill before training — related

@@ -42,9 +42,8 @@ Narrative synthesis finding from the systematic review of 18 publications. The r
 > "Adaptive lab equipment, like 3D models and speech-activated gadgets, greatly enhances self-directed learning."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Traditional laboratory settings, because of students' dependence on visual cues, create difficulties and restrict full involvement for students with visual impairments](traditional-labs-restrict-involvement-visual-impairment.md) — related
-- [A systematic review of 18 research publications identifies accessibility solutions for science laboratories serving students with visual impairments](systematic-review-18-publications-lab-accessibility-solutions.md) — a broader claim this one bears on
 - [A giant 9:1 Arduino Uno replica with magnetic components lets students with visual impairments or motor skill difficulties participate actively in lectures](giant-arduino-replica-inclusive-handling.md) — a narrower finding that bears on this claim

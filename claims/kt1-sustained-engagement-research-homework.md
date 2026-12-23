@@ -45,6 +45,5 @@ Administrative course record analysis of the KT1 course: of 42 active coursework
 
 
 ## Related Claims
-- [Mastery learning sections had higher earned credit rates than comparable non-mastery sections in eight of nine course comparisons at the City Colleges of Chicago](mastery-learning-higher-earned-credit-rates.md) — related
-- Students in grades 4-8 were much more likely to receive no-credit grades during remote learning, with 41 percent receiving at least one Incomplete in spring 2020 — related
+- [At one of the City Colleges of Chicago, mastery learning sections had higher earned credit rates than non-mastery sections of the same course in eight of nine courses](mastery-learning-higher-earned-credit-rates.md) — related
 - [Student generative AI use expanded substantially within engineering mechanics coursework over the semester, from 37% to 51% using it at least weekly](mechanics-ai-use-expanded-over-semester.md) — related

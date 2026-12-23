@@ -67,10 +67,9 @@ One-way ANOVA on post-test TMT scores for the experimental and control classes r
 
 ## Related Claims
 - [Senior secondary students taught Further Mathematics with problem-based learning scored significantly higher on a post-test researcher-designed higher-order test than students taught with the traditional method](pbl-beats-traditional-method-rdt-further-mathematics.md) — related
-- Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — a broader claim this one bears on
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related
 - [PBL scored lower than non-PBL on stimulating students to carry on learning, though not statistically significantly](pbl-lower-stimulated-carry-on-learning-null.md) — related
-- [Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)](pbl-biotech-math-higher-scores.md) — related
+- [Biotechnology PBL groups earned higher total marks in mathematical functions than a traditionally taught group (p < 0.001), but 4 of the 10 marks came from a project for them and from a test for the control group](pbl-biotech-math-higher-scores.md) — related
 - [Year 6 students taught with the M-PBL method reported significantly higher motivation towards learning mathematics than students taught with conventional methods](mpbl-higher-motivation-year6-mathematics.md) — related
 - [Year 6 students taught with the M-PBL method achieved significantly higher post-test academic performance in mathematical problem-solving than students taught conventionally](mpbl-higher-problem-solving-performance-year6.md) — related
 - [Grade 11 students taught with STEM–PBL achieved significantly higher mathematical literacy outcomes than students receiving conventional instruction](stem-pbl-higher-mathematical-literacy-grade-11.md) — related

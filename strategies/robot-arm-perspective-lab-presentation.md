@@ -51,4 +51,4 @@ The article recommends that "Teachers can use the robot arm in a presentation fo
 -
 
 ## Key Sources
-- Sise O. (1995). A laboratory work: A teaching robot arm for mechanics and electronic circuits. https://scholar.google.com/scholar?q=A+laboratory+work+A+teaching+robot+arm+for+mechanics+and+electronic+circuits
+- Sise O. (1995). A laboratory work: A teaching robot arm for mechanics and electronic circuits. [doi:10.48550/arXiv.physics/0503179](https://doi.org/10.48550/arXiv.physics/0503179)

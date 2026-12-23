@@ -47,7 +47,6 @@ Random effects meta-analysis of 12 studies reporting arithmetic in standardised,
 
 ## Related Claims
 - [Academic difficulties of preterm children appear stable across development from early childhood to adolescence](preterm-academic-difficulties-stable-development.md) — related
-- Negative effects of prematurity on academic outcomes appear unchanged despite increased survival in the antenatal steroids and surfactant era — a broader claim this one bears on
 - [Children born preterm score significantly lower than term-born peers on aggregate standardized mathematics measures, with a larger pooled deficit than for reading](preterm-aggregate-mathematics-deficit.md) — related
 - [Mathematics impairments are more pronounced than reading deficits for extremely preterm children, and deficits appear across all gestational age strata including late preterm](preterm-deficits-gestational-age-strata.md) — related
 - [Preterm academic deficits persist across birth eras, with a substantial mathematics achievement gap in the most recent era (2001-2018)](preterm-deficits-birth-era-strata.md) — related

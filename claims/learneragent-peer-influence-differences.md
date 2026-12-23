@@ -48,5 +48,4 @@ Simulation of peer debates after monthly exams over 12 months, scored on Persuas
 - [In the LearnerAgent simulation, only the Deep Learner achieves sustained cognitive growth, and trap questions expose Surface Learner's brittle knowledge](learneragent-only-deep-learner-sustained-growth.md) — related
 - [An argument's named authoritative author increased mathematicians' persuasiveness ratings, but the authority effect vanished for deductive proofs](author-reputation-persuasiveness-rating.md) — related
 - [Prior knowledge and trust calibration moderate GenAI learning effects: fluent output is most persuasive when learners least can challenge it](prior-knowledge-trust-calibration-moderators.md) — related
-- Most interviewed mathematicians said the author of a deductive argument influences how they read it, and surveyed referees were split on trusting authoritative sources — related
 - [Simulated learners' behavioral and cognitive patterns align with their psychological profiles in strategy, reasoning length, and connector use](learneragent-profiles-align-behavior.md) — related

@@ -45,6 +45,6 @@ Notebook coding of the voltage divider activity found that despite high scaffold
 
 
 ## Related Claims
-- [Students' documented modeling completeness varied across three lab activities with differing degrees of scaffolding, with more scaffolded activities resulting in more thorough engagement with the modeling process](scaffolding-levels-affect-documented-modeling-completeness.md) — related
+- [Documented completion of a modeling cycle varied across three lab activities with differing scaffolding (74%, 53% and 68%), and in the least scaffolded one no student iterated on their model](scaffolding-levels-affect-documented-modeling-completeness.md) — related
 - [Students in a transformed electronics course whose lab guides explicitly prompted modeling identified the measurement-model discrepancy in a voltage-divider experiment more often than the previous year's traditional cohort](explicit-prompting-increases-discrepancy-identification.md) — related
 - [Students accepted the openBIS electronic lab notebook immediately and used it exclusively during the electronics practicum, even though its use was voluntary in the pilot phase.](eln-immediately-accepted-by-physics-students.md) — related

@@ -45,6 +45,5 @@ Classroom annotation activity in a mid-level mixed over/undergraduate Historical
 
 
 ## Related Claims
-- Parsing Old English with Modern English-trained parsers improves when annotated features (hyperlemma, gloss) replace raw forms as input — related
 - [Multilingual mBERT embeddings uniformly outperform monolingual ELECTRA embeddings when parsing Old English with Modern English-trained models](mbert-beats-electra-on-oe-parsing.md) — related
 - [Student annotation errors concentrate in specific dependency relations, most mislabeling nmod and most misapplying obj](student-deprel-confusion-nmod-obj.md) — related

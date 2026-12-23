@@ -48,4 +48,3 @@ Stability test of the tallied-count logistic regression model run for 10 iterati
 ## Related Claims
 - [Logistic regression on the first 60% of a student's design action sequence predicts zero-net-energy design success with greater than 60% accuracy](early-design-action-sequences-predict-cad-success.md) — related
 - [Linear regression on tallied design actions cannot accurately predict final net energy values](linear-regression-tallied-actions-inaccurate.md) — related
-- A final net energy range of -10,000 to +10,000 kWh was adopted as the criterion for a successful zero net energy design — related

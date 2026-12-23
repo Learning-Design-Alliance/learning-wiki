@@ -47,8 +47,6 @@ Realist synthesis of intervention studies addressing troublesome pharmacokinetic
 ## Related Claims
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — a broader claim this one bears on
 - [Students report that interactive visualizations in class were motivating and aided understanding of core concepts](student-survey-interactive-visualizations-motivating.md) — a broader claim this one bears on
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — a broader claim this one bears on
-- Learners in the experimental class reported that using computers in the classroom helped them better understand atomic structure, with 90.6% strongly agreeing — a broader claim this one bears on
 - [Computer-aided instruction in pharmacology practice: cited study reports 98.7% of students achieved their learning goals](computer-aided-instruction-pharmacology-98-7-percent-goals.md) — a narrower finding that bears on this claim
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on
 - [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related

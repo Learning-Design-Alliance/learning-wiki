@@ -46,6 +46,4 @@ RL fine-tuning experiments (Results, Table 1) fine-tuning Qwen2.5-3B and 7B with
 
 
 ## Related Claims
-- SEC-2D, with one arm per problem-type × difficulty combination, outperforms random curricula and stabilizes multi-task RL fine-tuning across three reasoning domains — possibly the same claim (merge candidate)
-- SEC's advantage over random curricula is smaller for stronger base models but re-emerges when task difficulty increases — related
 - [SEC remains effective when curriculum categories are automatically inferred from empirical success rates rather than manual difficulty labels](sec-works-with-inferred-curriculum-categories.md) — related

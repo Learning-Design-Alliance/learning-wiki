@@ -49,7 +49,5 @@ Cross-sectional stratified-sample survey of 315 students from medicine, dentistr
 - [After adjustment, dentistry students had higher odds of poor sleep quality than both midwifery/nursing and medicine students, and female students higher odds than male students](dentistry-female-higher-odds-poor-sleep.md) — related
 - [Poor sleep quality is highly prevalent (65.4%) among male university students in this Saudi cohort](poor-sleep-prevalence-male-saudi-students.md) — related
 - [Study time is negatively correlated with sleep duration, strengthening toward the exam day (r = −0.444), and higher study time is associated with poorer PSQI sleep quality](study-time-trades-off-against-sleep.md) — related
-- Poor sleep quality (PSQI > 5) was present in 85.7% of the sampled medical and dental students — related
 - [88.1% of surveyed healthcare students exhibited poor sleep quality, with a mean PSQI total score of 9.1](kku-students-88-percent-poor-sleep-quality.md) — related
-- 85.2% of the undergraduate sample rated their sleep quality as poor — related
 - [62.1% of university students in Lebanon surveyed reported poor sleep quality](poor-sleep-quality-62-percent-lebanese-university-students.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Video instruction between simulations improved SPE-2 total performance, driven by the HPI subcategory, while the video-prior cohort showed no significant change
-description: Video instruction between simulations improved SPE-2 total performance, driven by the HPI subcategory, while the video-prior cohort showed no significant change
+title: "The cohort shown a video between simulations scored higher in SPE-2 than in SPE-1, mainly in HPI, while the video-prior cohort did not change significantly and the two cohorts did not differ significantly in SPE-2"
+description: "The cohort shown a video between simulations scored higher in SPE-2 than in SPE-1, mainly in HPI, while the video-prior cohort did not change significantly and the two cohorts did not differ significantly in SPE-2"
 id: video-between-spe2-improvement-hpi
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Video instruction between simulations improved SPE-2 total performance, driven by the HPI subcategory, while the video-prior cohort showed no significant change
+# The cohort shown a video between simulations scored higher in SPE-2 than in SPE-1, mainly in HPI, while the video-prior cohort did not change significantly and the two cohorts did not differ significantly in SPE-2
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -46,7 +46,7 @@ Glosser LD, Lombardi CV, Hopper WA, Chen Y, Young AN, Oberneder E, Veria S, Talb
 
 `q3 · i?` · `causal · r2`
 
-Paired t-test analysis of the video-between arm's group totals across the two same-day encounters; the gain was "mainly attributed to a significant difference in the HPI sub-categorical score" (t(15)= 4.50, p =.001), with total-score t(15)= 3.06, p = .008.
+Paired t-test analysis of the video-between arm's group totals across the two same-day encounters; the gain was "mainly attributed to a significant difference in the HPI sub-categorical score" (t(15)= 4.50, p =.001), with total-score t(15)= 3.06, p = .008; in SPE-2 the two arms' total scores did not differ significantly (p = .134).
 
 > "A significant difference was seen between the SPE-1 and SPE-2 scores of the video between cohort (t(15)= 3.06, p = .008), mainly attributed to a significant difference in the HPI sub-categorical score (t(15)= 4.50, p =.001)."
 
@@ -64,7 +64,6 @@ Paired comparison within the video-prior arm across SPE-1 and SPE-2; "No signifi
 
 
 ## Related Claims
-- [No significant performance differences between the asthma and COPD scenarios, and no within-scenario change across the two encounters](asthma-copd-scenario-null-differences.md) — reports the opposite
 - [Video instruction before the first simulation improved total and HPI checklist performance relative to the video-between arm in SPE-1](video-prior-higher-spe1-performance.md) — related
 - [Both cohorts needed significantly fewer prompts in the second simulation than in the first](prompting-decreased-spe2-both-cohorts.md) — related
 - [MCQ scores improved from pre-test to post-test for the total cohort and for both intervention arms](mcq-prepost-gain-both-arms.md) — related

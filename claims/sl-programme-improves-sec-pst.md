@@ -44,14 +44,13 @@ Pre-experimental one-group pre-test/post-test study of a service-learning progra
 > "Then, pre-test/post-test comparisons were made to the test using the paired samples t-test. The results showed significant differences (p < 0.05) for the SECS overall, as well as for all feature categories (Table 2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Feature-level paired t-tests are printed as t(2) = -6.928 and t(1) = -35.000 for a sample of 98, so they cannot be tests on participants; Results also say the non-significant factors "influence the results of the scale", contradicting the discussion.
 
 ## Related Claims
-- [Service-learning significantly improved the SECS features ability to take risks and ability to learn and evolve](sl-improves-risk-taking-learn-evolve-features.md) — a narrower finding that bears on this claim
-- [Qualitative life histories of EGI students showed substantial development of all personal, social, and innovative SEC features, with more than 2,400 interview references to social entrepreneurship](sl-life-histories-substantial-sec-development.md) — related
-- [Significant social entrepreneurship competency gains from pre-test to post-test in both intervention groups of PETE students, in a pre-post study without a comparison group](sl-sec-significant-prepost-gains-both-groups.md) — possibly the same claim (merge candidate)
-- [Category-level pre-test to post-test SEC gains were significant only in EGI, which also recorded superior post-test results in all three categories and 16 of 17 features](sl-sec-category-gains-significant-only-egi.md) — reports the opposite
+- [After a service-learning programme with no control group, pre-service teachers rated their ability to take risks and ability to learn and evolve higher than before](sl-improves-risk-taking-learn-evolve-features.md) — a narrower finding that bears on this claim
+- [In life-history interviews, students in the longer service-learning group (EGI) described developing all personal, social, and innovative SEC features, with more than 2,400 references to social entrepreneurship](sl-life-histories-substantial-sec-development.md) — related
+- [Social entrepreneurship competency scale scores of PETE students rose significantly from pre-test to post-test in both service-learning groups, in a pre-post study without an untreated comparison group](sl-sec-significant-prepost-gains-both-groups.md) — possibly the same claim (merge candidate)
+- [Self-rated SEC category scores rose significantly from pre-test to post-test only in the longer service-learning group (EGI), whose higher post-test scores did not differ significantly from EGII's](sl-sec-category-gains-significant-only-egi.md) — reports the opposite
 - [Post-test SEC results did not differ significantly between the two service-learning intervention modalities despite EGI's higher descriptive results](sl-sec-no-posttest-difference-between-modalities.md) — related
 - [At feature level, goal-oriented motivation was the only feature with significant EGI pre-post improvement, and initiative showed the best pre-post improvement in both groups](sl-sec-feature-level-gains-goal-motivation-initiative.md) — reports the opposite
-- Fifteen of seventeen social entrepreneurship features improved descriptively from pre-test to post-test, with creativity unchanged and opportunity identification the exception — related
 - [Socio-demographic factors showed no significant association with pre-service teachers' social entrepreneurship competence development in service-learning](sociodemographic-factors-no-effect-sec-gains.md) — related

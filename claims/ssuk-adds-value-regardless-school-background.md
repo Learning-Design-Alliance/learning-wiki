@@ -65,6 +65,5 @@ Overall career-knowledge item from the alumni survey: '78% of total respondents 
 
 ## Related Claims
 - [Female alumni reported a more positive impact of SSUK on higher education, careers and skills than male alumni](ssuk-greater-impact-female-alumni.md) — related
-- SSUK strongly encouraged alumni to pursue physics-related degrees, with 61% of respondents studying physics-related subjects versus 4.1% of UK students nationally — related
 - [When conditioned on interest in physics outside school, male and female students' answers about wanting to be a scientist become very similar](masterclass-career-gap-conditional-on-physics-interest.md) — related
 - [SSUK alumni rate the programme 4.96 out of 5 when asked whether they would recommend it to young people interested in space](ssuk-alumni-recommend-4-96-out-of-5.md) — related

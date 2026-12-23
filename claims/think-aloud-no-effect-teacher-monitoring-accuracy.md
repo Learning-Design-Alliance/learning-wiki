@@ -51,4 +51,4 @@ Within the teacher-judgment experiment, teachers thought aloud for two randomly 
 - [Teachers' monitoring accuracy is higher in the name+diagram condition than in the diagram-only condition, opposite to the blinding hypothesis](teacher-monitoring-accuracy-higher-name-plus-diagram-than-diagram-only.md) — related
 - [Monitoring accuracy score does not moderate the effort–monitoring correlation](monitoring-accuracy-no-moderation.md) — related
 - [The monitoring condition showed no significant main effect on mental effort or performance](no-main-effect-monitoring-condition-effort-performance.md) — related
-- [Task complexity reduced self-assessment accuracy in the think-aloud condition only](task-complexity-reduces-self-assessment-accuracy.md) — related
+- [Think-aloud students judged their own performance less accurately on complex than on simple problems; accuracy was not measured in the control condition](task-complexity-reduces-self-assessment-accuracy.md) — related

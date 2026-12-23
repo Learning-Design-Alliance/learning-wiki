@@ -53,7 +53,6 @@ Descriptive within-cohort comparison of STAI-SA before and after the OSCE in bot
 - [OSCE results were not related to anxiety levels in either cohort](osce-results-unrelated-to-anxiety.md) — related
 - [Occupational therapy students assessed after the COVID-19 pandemic showed higher baseline trait anxiety than the prepandemic cohort](postpandemic-higher-trait-anxiety-osce.md) — related
 - [Simulation-based training reduces self-reported anxiety among novice neurology trainees measured by both a general VAS scale and the STAI-6](sbme-reduces-anxiety-neurology-trainees.md) — related
-- Logistic regression identified access score, final exam knowledge score, final skill score and OSCE score as associated with cohort, but not anxiety measures — related
 - [In one pre-post study, STAI-6 anxiety scores fell from pre-test to post-test in the medical sector but did not significantly change in the nursing sector; self-reported readiness to identify and manage neurological emergencies rose from pre-test to post-test in both sectors](sbme-anxiety-reduction-medical-not-nursing-sector.md) — related
 - [Prepandemic students significantly outperformed postpandemic students at OSCE station 1, associated by the authors with reduced in-person practical training](station1-osce-decline-postpandemic.md) — related
 - [Among medical students, anxiety-reduction scores rose from pre-training to post-training after VR anatomy training, in one single-group pre-post study](vr-anatomy-training-anxiety-reduction-post-scores.md) — related

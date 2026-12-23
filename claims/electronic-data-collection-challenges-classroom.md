@@ -48,4 +48,3 @@ Qualitative study-management outcome from structured field notes: participants r
 - [Tablet-based electronic data capture reduced OSCE preparation time, eliminated missing scores, and enabled immediate score availability](tablet-osce-administrative-efficiency-gains.md) — reports the opposite
 - [The final spring 2015 parent-survey pilot collected 253 parent responses across seven school-based and nine center-based Chicago preschool sites, in English and Spanish](parent-survey-pilot-253-responses.md) — related
 - [Browser focus data show most distraction events during online RBAs are brief and do not correlate with scores](online-rba-distraction-no-score-impact.md) — related
-- The Foodbot Factory classroom research protocol is feasible to implement with select modifications to recruitment and data collection procedures. — a broader claim this one bears on

@@ -48,7 +48,7 @@ Friedman's Two-way ANOVA on the individual learning group's pretest and posttest
 - [Processing Speed](../learner-variables/processing-speed.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Collaborative learning of geography in immersive virtual reality significantly increases test score but not solving speed](collaborative-ivr-learning-increases-score-not-speed.md) — related
+- [In students who learned geography collaboratively in immersive virtual reality, test scores rose from pre-test to post-test but solving speed did not change significantly](collaborative-ivr-learning-increases-score-not-speed.md) — related
 - [Collaborative and individual iVR learning show no statistically significant difference in learning gain or speed gain](no-significant-difference-collaborative-individual-ivr-gains.md) — related
-- [Collaborative iVR learning produces significantly higher use of cognitive resources than individual iVR learning](collaborative-ivr-higher-use-of-cognitive-resources.md) — related
+- [Students learning collaboratively in iVR reported higher use of cognitive resources than students learning individually in iVR](collaborative-ivr-higher-use-of-cognitive-resources.md) — related
 - [Collaborative learning in immersive VR produced significantly higher use of cognitive resources than individual learning in a geography study](collaborative-vr-higher-cognitive-resources.md) — related

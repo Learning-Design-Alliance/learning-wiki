@@ -47,7 +47,6 @@ Treatment integrity was checked via research-assistant observations of 25% of se
 ## Related Claims
 - [Tier 1 SRSD instruction delivered by general education teachers improves genre elements and quality of story and opinion essay writing for students with and without behavioral challenges](srsd-tier1-improves-writing-elements-quality.md) — related
 - [Tier 1 SRSD writing instruction produced no results for academic engaged time or overall level of behavioral problems](srsd-tier1-no-effects-engagement-problem-behavior.md) — related
-- Teachers and parents rated PTR-YC as socially valid, finding it acceptable, effective, and unlikely to produce negative side effects — related
 - [Teachers implemented the PACT components with generally high fidelity, and PACT elements appeared only at low rates in comparison classrooms](pact-implementation-fidelity-high-limited-bau-contamination.md) — related
 - [Treatment teachers implemented proportional problem solving instruction with substantially higher fidelity to SBI practices than control teachers](sbi-fidelity-implementation-differences.md) — related
 - [Fidelity checks confirmed program differentiation: SBI elements were implemented substantially more in treatment classrooms while general instructional quality was similar](sbi-fidelity-program-differentiation.md) — related

@@ -42,7 +42,7 @@ The review's own summary assertion, stated in its abstract without a printed eff
 > "Intelligent tutoring systems are highly interactive learning environments that have been shown to improve upon typical classroom instruction."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — possibly the same claim (merge candidate)
@@ -51,8 +51,7 @@ The review's own summary assertion, stated in its abstract without a printed eff
 - [Schools using the ASSISTment formative assessment platform significantly outperformed matched schools on the state mathematics test](assistment-schools-outperformed-matched-schools.md) — a narrower finding that bears on this claim
 - [Veenman's 2007 discussion addresses assessment and instruction of self-regulation in computer-based environments with attention to metacognitive skill measurement and intelligent tutoring systems](veenman-2007-discussion-self-regulation-computer-based.md) — related
 - [The survey reports, citing Long and Aleven, that students who used DragonBox enjoyed the experience more, while students who used the Lynnette intelligent tutoring system performed significantly better on the test.](intelligent-tutor-lynnette-outperformed-dragonbox-on-test.md) — a narrower finding that bears on this claim
-- [CTAT-built example-tracing tutors have been shown to be effective in helping students learn in real educational settings, often with large pre/post effect sizes.](example-tracing-tutors-effective-real-settings-large-effect-sizes.md) — a narrower finding that bears on this claim
+- [Students using CTAT-built example-tracing tutors in real educational settings often show large pretest-to-posttest gains](example-tracing-tutors-effective-real-settings-large-effect-sizes.md) — a narrower finding that bears on this claim
 - [The introduction reports that the PETAL recursive programming tutor was shown to be highly effective in a 6-week control group study](petal-effective-six-week-control-study.md) — a narrower finding that bears on this claim
-- Prior studies reported promise for cognitively-based dynamic learning environments in post-secondary mathematics — a narrower finding that bears on this claim
 - [Schools using Carnegie Learning's Cognitive Tutor report improved mathematics performance and increased enjoyment of a previously disliked subject](cognitive-tutor-improved-math-performance.md) — a narrower finding that bears on this claim
 - [Intelligent tutoring systems and simulations such as dynamic mathematical tools are significantly more beneficial than hypermedia systems](its-simulations-beat-hypermedia.md) — related

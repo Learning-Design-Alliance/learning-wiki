@@ -62,7 +62,7 @@ Pre-study Mann-Whitney comparison of the overall knowledge-test scores (Table 3)
 > "Overall, participants in the BRD group scored two points lower compared to the DDR group (cf. Table 3)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [In the main study, the DDR script induced far more talk-page discussion contributions and fewer article edits than the BRD script](ddr-script-more-discussions-fewer-edits.md) — related

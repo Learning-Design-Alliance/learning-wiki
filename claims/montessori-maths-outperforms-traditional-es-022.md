@@ -48,7 +48,6 @@ The article reports, citing Randolph et al. (2023), a systematic review synthesi
 - [Children admitted by random lottery to high-fidelity Montessori schools performed better or the same as waitlisted controls on academic, executive function, and social measures, never worse](montessori-lottery-studies-better-or-same-outcomes.md) — related
 - [Montessori-schooled children show shorter average shortest path length and lower modularity in their semantic networks than traditionally-schooled children](montessori-lower-aspl-modularity-semantic-network.md) — related
 - [Montessori students miss fewer trials but make more incorrect responses than traditionally-schooled students at equivalent accuracy](montessori-more-errors-fewer-misses.md) — related
-- Montessori- and traditionally-enrolled children in this sample were demographically matched on age, gender, fluid intelligence, and SES — related
 - [Montessori schoolchildren score higher than traditionally schooled peers on language and math at both kindergarten and elementary age](montessori-higher-language-math-both-ages.md) — related
 - [Montessori education outperforms traditional education on a composite of academic outcomes (g = 0.24)](montessori-academic-composite-positive-effect.md) — a broader claim this one bears on
 - [Montessori shows positive effects on specific academic outcomes: general academic ability (g = 0.26), mathematics (g = 0.22), and language (g = 0.17), with high-quality evidence](montessori-specific-academic-outcomes.md) — a broader claim this one bears on

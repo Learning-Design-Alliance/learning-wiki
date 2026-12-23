@@ -44,7 +44,7 @@ Second ANCOVA in the same quasi-experiment, using the 22-item engagement questio
 
 
 ## Related Claims
-- [Using Quizizz in the translation classroom significantly improves EFL learners' translation proficiency compared with traditional non-gamified instruction](quizizz-improves-translation-proficiency.md) — related
+- [EFL learners in a translation class that used Quizizz scored significantly higher on a translation posttest than a class given the same items without gamification, after adjusting for pretest scores](quizizz-improves-translation-proficiency.md) — related
 - [Quizizz-supported outside-classroom vocabulary practice produced no significant overall vocabulary test advantage over paper-based study](quizizz-overall-vocabulary-no-significant-difference.md) — related
 - [Quizizz-based gamification improved word memorization over traditional methods for intermediate learners](quizizz-gamification-better-memorization.md) — related
 - [Self-rated mastery of translation skills differed little between the flipped and traditional classes](flipped-translation-skills-mastery-small-difference.md) — related

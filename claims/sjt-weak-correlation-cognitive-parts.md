@@ -67,6 +67,4 @@ The authors' interpretation of the correlation pattern: SJT correlates only with
 ## Related Claims
 - [The SJT was the least discriminatory test part of the admission examination in most years](sjt-least-discriminatory-test-part.md) — related
 - [The three selection scores intercorrelate only weakly to moderately, with the highest correlation between EPM decile and SJT z-score](selection-measures-intercorrelations-rho-030.md) — related
-- Women consistently outperform men on the SJT part of the medical admission test with weak to moderate effect sizes — related
-- [Cognitive test scores show weak but significant criterion-validity correlations with secondary school biology grades at all three measurement times](ck-test-criterion-validity-biology-grades.md) — related
 - [The cognitive ability tests, CPST and SJT show significant positive inter-correlations, indicating overlapping constructs](gp-selection-tests-overlapping-constructs.md) — related

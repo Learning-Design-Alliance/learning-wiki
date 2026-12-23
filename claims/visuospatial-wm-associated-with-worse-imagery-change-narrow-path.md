@@ -48,7 +48,6 @@ Exploratory linear mixed-effects analysis of Δ|IP| in 30 participants, with WM,
 - [Spatial Ability](../learner-variables/spatial-ability.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Baseline walking durations showed movement-condition and path-width effects with no between-group differences — related
 - [Subjective ease of imagery improved across sessions and was harder on narrow paths, but did not correlate with accuracy](ease-of-imagery-improves-no-correlation-with-accuracy.md) — related
 - [Visuospatial WM was associated with changes in imagined walking time but not consistently with actual walking time](wm-associated-with-mwt-changes-not-awt.md) — related
 - [The WM–change association was substantially attenuated after adjusting for baseline absolute IP](wm-change-association-attenuated-by-baseline-adjustment.md) — related

@@ -47,10 +47,6 @@ The review-style article attributes this position to Peter Reason (1994) and his
 
 ## Related Claims
 - [A 1970 teacher self-analysis programme asserts, without reporting data, that questions referring to direct, concrete experiences are the most effective stimulators of pupil thinking](direct-experience-questions-stimulate-thinking.md) — related
-- A playful embodied pedagogy tends to make transformative learning affirming and may promote less catastrophic responses to disorientation — related
-- The nervous system is hypothesized to include an all-spreading nondirectional relational medium alongside directional connections — related
-- Changes in the constraints of activity (attention, object location, interaction patterns) provide opportunities for new locally stable patterns of thinking to take hold — related
-- Writing Program Administrators' responses to conflict are frequently somatic, with conflict becoming a physical trope expressed as illness — related
 - [Somatically informed dance teachers use six facilitation strategies to deepen movement sensation](somatically-informed-teachers-six-movement-awareness-strategies.md) — related
 - [Students who got stuck on the desk-scale number line proactively returned to the body-scale number line to validate their answers, achieving perspectival mutuality](returning-to-bnl-perspectival-mutuality.md) — a narrower finding that bears on this claim
 - [Concreteness fading provides embodied perceptual and physical experiences that can ground abstract thinking](fading-provides-embodied-grounding.md) — related

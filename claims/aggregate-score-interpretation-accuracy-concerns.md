@@ -46,12 +46,9 @@ The article's stated rationale: reliance on the assumption that aggregate-score 
 
 
 ## Related Claims
-- School officials regularly use school-aggregate test scores to monitor school performance and make policy decisions — related
-- No-credit rates during the pandemic varied considerably across elementary schools, including among schools serving similar student populations — a narrower finding that bears on this claim
 - [Changes in school composition over time during the COVID-19 pandemic may contaminate school-aggregate test scores and produce faulty comparisons with historical and proximal aggregate scores](covid-school-composition-changes-contaminate-aggregate-scores.md) — a narrower finding that bears on this claim
 - [An argument-based approach to test score effectiveness can be illustrated by contrasting effectiveness arguments for interim assessments based on a conventional test blueprint versus one augmented with learning progressions](effectiveness-arguments-interim-blueprint-contrast.md) — related
 - [School-level aggregated scores on the computer-based PISA-Based Test for Schools were highly stable despite considerable differential engagement among schools](school-means-stable-despite-differential-engagement.md) — related
 - [Disengaged test taking in international assessment programs threatens the validity of inferences about a country's educational attainment](disengaged-test-taking-invalidates-country-level-attainment-inferences.md) — related
 - [Officials raised equity concerns that closing low-performing charter schools may not better serve students when alternative district schools perform even worse](ri-charter-closure-equity-concern-no-better-alternatives.md) — related
-- The article argues that interpreting the meaning and significance of presented data is the important problem, and that current emphasis on reporting conditions minimizes interpretation — related
 - [A test score represents a pupil's performance under given conditions, not the pupil's ability, and conditions vary with the examiner and the pupil.](score-measures-performance-not-ability.md) — related

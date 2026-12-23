@@ -64,10 +64,6 @@ The review's analysis of statistical approaches used in the included studies. It
 
 
 ## Related Claims
-- AI-motivation research is geographically and educationally concentrated: over half of reviewed studies were conducted in China and most in higher education — related
-- General academic motivation, engagement, and self-efficacy are the most studied motivational factors in AI-supported learning research — related
-- Only 34 of 156 AI-motivation studies explicitly named a pedagogical approach; game-based learning was the most common — related
-- ITS evaluations in K-12 predominantly use short quasi-experimental designs concentrated in STEM, raising novelty-effect concerns — related
 - [Most gamification-in-English-education studies lasted between one and twelve weeks, with six weeks the most common duration.](gamification-elt-studies-duration-six-to-twelve-weeks.md) — related
 - [A novelty-biased AI tutor raises graduate coding grades relative to a default tutor, with the advantage concentrating in more demanding weeks](novelty-biased-tutor-raises-coding-grades.md) — related
 - [Gamification effects may be short-term novelty effects, and removing gamification can detrimentally affect users still engaged by it](gamification-novelty-effect-and-removal-detriment.md) — related

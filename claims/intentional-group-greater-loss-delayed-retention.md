@@ -46,7 +46,7 @@ Retention-rate analysis in the Summary of the Results section of the same study.
 
 ## Related Claims
 - [Delayed vocabulary retention did not differ significantly between incidental and intentional groups, with the incidental group slightly ahead](delayed-retention-no-significant-difference-incidental-ahead.md) — related
-- [Incidental vocabulary gains show retention problems, with losses over time moderated by feedback timing and topic interest](incidental-vocabulary-retention-problems.md) — a broader claim this one bears on
+- [Findings on how well incidental vocabulary gains last are mixed, with delayed feedback and interesting topics linked to better retention](incidental-vocabulary-retention-problems.md) — a broader claim this one bears on
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — related
 - [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — reports the opposite
 - [Intentional condition outperformed incidental condition on immediate vocabulary retention (25.89 vs 22.87 out of 38)](intentional-immediate-retention-advantage-hypertext-gloss.md) — related

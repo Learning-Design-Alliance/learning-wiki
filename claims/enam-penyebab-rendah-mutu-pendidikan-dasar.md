@@ -84,4 +84,3 @@ Klaim studi literatur, diatribusikan kepada Ridwan & Sumirat (2021). Artikel men
 
 
 ## Related Claims
-- Hasil Indonesia pada studi internasional PIRLS, PISA, dan TIMSS konsisten menempatkan negara pada peringkat nyaris terendah — related

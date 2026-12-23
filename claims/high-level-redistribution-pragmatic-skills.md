@@ -40,9 +40,9 @@ Comparison (Table 6) of the percentage of the 341 children placed at the high le
 > "An increase in pragmatic skills is observed, rising from 17.3% to 27.9%, with a difference of +10.6 percentage points."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed SDs of the paired differences (e.g. 13.819 for the global score, against 10.263 and 9.251 at the two tests) are what two uncorrelated samples would give, so the same 341 children's pre and post scores appear unrelated; pre and post records may not have been matched. Table 5's percentages are also divided by 682, not 341.
 
 ## Related Claims
-- [All six oral-language dimensions improved significantly, with the largest gains in verbal fluency, phonological development, pragmatic skills, and receptive and expressive vocabulary](oral-language-dimension-gains-significant.md) — related
+- [In one uncontrolled pre-post study, scores on all six oral-language dimensions were significantly higher after a rhymes, chants, and tongue twisters intervention, with the largest rises in verbal fluency, phonological development, pragmatic skills, and vocabulary](oral-language-dimension-gains-significant.md) — related
 - [Score dispersion decreased from pre-test to post-test among children in one uncontrolled pre-post study, with more homogeneous oral-language performance observed at post-test](oral-language-dispersion-reduction-homogeneity.md) — related
 - [Global oral language scores increased significantly from 41.50 to 46.01 after a systematic rhymes, chants, and tongue twisters intervention in children aged 3–5](oral-language-global-gain-rhymes-chants-tongue-twisters.md) — related

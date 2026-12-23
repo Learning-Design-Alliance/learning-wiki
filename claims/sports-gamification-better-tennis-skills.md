@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After the intervention, the experimental group significantly outperformed the control group on tennis skill tests, with the forehand and backhand drive differences most significant
-description: After the intervention, the experimental group significantly outperformed the control group on tennis skill tests, with the forehand and backhand drive differences most significant
+title: "After a term of tennis classes, the game-based group scored significantly higher than the control group on forehand drive, backhand drive and footwork, but lower on serve"
+description: "After a term of tennis classes, the game-based group scored significantly higher than the control group on forehand drive, backhand drive and footwork, but lower on serve"
 id: sports-gamification-better-tennis-skills
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# After the intervention, the experimental group significantly outperformed the control group on tennis skill tests, with the forehand and backhand drive differences most significant
+# After a term of tennis classes, the game-based group scored significantly higher than the control group on forehand drive, backhand drive and footwork, but lower on serve
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The game-based experimental group achieved significantly better tennis skill test results than the control group after teaching, with forehand and backhand drive the most significant differences. [→ Liu Taofeng 2021](#liu-taofeng-2021)
+`q2 i?` The game-based experimental group scored significantly higher than the control group on forehand drive, backhand drive and footwork after teaching, but significantly lower on serve (24.16 vs 25.12). [→ Liu Taofeng 2021](#liu-taofeng-2021)
 
 ## Evidence
 
@@ -37,16 +37,15 @@ Liu Taofeng, Lipowski Mariusz. (2021). Sports Gamification: Evaluation of Its Im
 
 `q2 · i?` · `causal · r1`
 
-Between-group comparison of post-teaching tennis skill tests (serve, forehand drive, backhand drive, footwork) for EG (n = 75) and CG (n = 75); the article reports "significant differences in learning tennis skills". No effect sizes are printed.
+Between-group comparison of post-teaching tennis skill tests (serve, forehand drive, backhand drive, footwork) for EG (n = 75) and CG (n = 75); the article reports "significant differences in learning tennis skills". No effect sizes are printed, and the t and p values printed for this comparison repeat those of the experimental group's pre-post table, so the significance tests are unreliable.
 
 > "After the experimental teaching, CG and EG have presented significant differences in learning tennis skills, as shown in Table 12 below."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: the t and p values of Table 12 (EG vs CG) are identical to those of Table 11 (EG pre-post); control-group footwork rises 15.36 to 18.62 with t = -0.06; external encouragement 7.66 vs 7.51 (SD 2.43, 3.26, n = 75 each) is given t = 2.46; Table 1 gives 110 control and 90 experimental students, which after the stated exclusions leaves 87 and 63, not 75 and 75.
 
 ## Related Claims
-- [Within the traditionally taught control group, only forehand and backhand drives improved significantly; serve and footwork did not change significantly](cg-skills-prepost-selective-improvement.md) — related
-- [Within the game-based group, all tested tennis skills improved significantly from pre- to post-test, with forehand and backhand drives very significant](eg-skills-prepost-improvement.md) — related
-- [After game-based tennis teaching, the experimental group showed significantly better motivation evaluation variables than the control group, with active input (introjected regulation) most significant](sports-gamification-eg-motivation-better-than-cg.md) — related
-- Before the intervention, the experimental and control groups were homogeneous, with no significant differences in motivation or skill measures — related
+- [In the traditionally taught control group, forehand and backhand drive scores rose significantly over the course, while serve and footwork were reported as not changing significantly](cg-skills-prepost-selective-improvement.md) — related
+- [In the game-based group, footwork and forehand and backhand drive scores rose significantly from pre- to post-test, while serve scores fell](eg-skills-prepost-improvement.md) — related
+- [After game-based tennis teaching, the experimental group reported higher motivation than the control group on a questionnaire, most clearly for active input (introjected regulation)](sports-gamification-eg-motivation-better-than-cg.md) — related
 - [After 20 lessons, high school students taught table tennis through the Sport Education Model performed significantly better than traditionally taught peers on all four skill indicators](sem-table-tennis-posttest-skill-advantage.md) — related

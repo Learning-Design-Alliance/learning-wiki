@@ -46,7 +46,6 @@ Post-test answer-choice distribution analysis (Table II) in the Results section;
 
 
 ## Related Claims
-- On a familiar analogous linear-motion problem (bullet embedding in a block), all five professors asked responded correctly, showing familiarity drives expert performance — related
 - [Q22, on ranking projectile speeds, is the most difficult EMCS question, answered correctly by only 29% of upper-level students, identical to the introductory percentage](emcs-q22-most-difficult-29-percent-both-levels.md) — related
 - [Upper-level students had normalized gains of 0.3 or larger on 7 EMCS questions while introductory students reached that threshold on 11 of 25 questions](emcs-normalized-gain-03-counts-intro-vs-upper.md) — related
 - [Students' most common unscaffolded mistake on the putty problem is omitting the collision step—treating mechanical energy as conserved through the inelastic collision and combining sub-problems into one](inelastic-collision-energy-conservation-misconception.md) — related

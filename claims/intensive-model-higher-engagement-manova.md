@@ -61,9 +61,9 @@ Univariate follow-up ANOVAs of the MANOVA on aggregated engagement (n = 66). Onl
 > "Follow-up univariate ANOVAs indicated that this overall difference was primarily driven by assignment submission rates, F(1, 64) = 7.29, p = 0.009, with the intensive cohort demonstrating significantly higher completion (M = 91.43%, SD = 14.28) than the traditional cohort (M = 81.23%, SD = 12.90)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The group effect on grades (p = 0.042) disappears in the authors' expanded model (F(1, 56) = 1.24, p = 0.271), which they acknowledge.
 
 ## Related Claims
-- [Class attendance and assignment submission strongly and positively predict final grades in engineering mathematics courses](engagement-predicts-math-grades.md) — related
+- [Class attendance and assignment submission correlate strongly with final grades in engineering mathematics courses whose grades themselves count attendance (10%) and assignments (20%)](engagement-predicts-math-grades.md) — related
 - [Cumulative engagement showed staircase growth with deadline-driven peaks of 348 events on April 4th and 205 events around April 9th](cumulative-engagement-staircase-deadline-peaks.md) — related
 - [Engineering students under an intensive learning model achieved significantly higher final grades in mathematics courses than students under the traditional parallel-course model](intensive-model-higher-final-grades.md) — related

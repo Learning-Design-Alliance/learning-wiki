@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The GenAI modality effect on CT dispositions is uneven across subdimensions, reaching Bonferroni-corrected significance only for openness and analytical thinking
-description: The GenAI modality effect on CT dispositions is uneven across subdimensions, reaching Bonferroni-corrected significance only for openness and analytical thinking
+title: "Across multimodal GenAI, text-based GenAI and no-GenAI classes, differences in self-reported CT dispositions were largest for openness and analytical thinking, with the multimodal class highest"
+description: "Across multimodal GenAI, text-based GenAI and no-GenAI classes, differences in self-reported CT dispositions were largest for openness and analytical thinking, with the multimodal class highest"
 id: ct-subdimension-multimodal-advantage-openness-analytical
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 2
 ---
 
-# The GenAI modality effect on CT dispositions is uneven across subdimensions, reaching Bonferroni-corrected significance only for openness and analytical thinking
+# Across multimodal GenAI, text-based GenAI and no-GenAI classes, differences in self-reported CT dispositions were largest for openness and analytical thinking, with the multimodal class highest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i3` large
@@ -33,7 +33,7 @@ sources:
 
 ## Subclaims
 `q2 i3` Openness (η2p = .242) and analytical thinking (η2p = .164) reached significance at the adjusted α = .01 threshold, with the multimodal group highest. [→ He Y 2026](#he-y-2026)
-`q2 i?` Systematic thinking and CT confidence were significant at α = .05 but did not survive Bonferroni correction; cognitive maturity was small and not significant at the adjusted threshold. [→ He Y 2026 (2)](#he-y-2026-2)
+`q2 i?` Systematic thinking and CT confidence were significant at α = .05 but, according to the text, did not survive Bonferroni correction, although Table 6 prints p = .001 and p = .007 against the .01 threshold; cognitive maturity was small and not significant at the adjusted threshold. [→ He Y 2026 (2)](#he-y-2026-2)
 
 ## Evidence
 
@@ -61,5 +61,5 @@ Subdimensional ANCOVAs for systematic thinking (η2p = .081), CT confidence (η2
 
 
 ## Related Claims
-- [Instructional condition significantly affects posttest CT dispositions in inquiry-based writing, with multimodal GenAI outperforming text-based GenAI and no-GenAI control](multimodal-genai-ct-dispositions-main-effect.md) — a broader claim this one bears on
-- [Instructional condition significantly affects posttest academic writing quality, with a larger modality effect for writing quality (d = 0.46) than for CT dispositions (d = 0.34)](multimodal-genai-writing-quality-main-effect.md) — related
+- [In inquiry-based writing, the class using multimodal GenAI had higher self-reported CT dispositions at posttest than the text-based GenAI and no-GenAI classes, adjusting for pretest](multimodal-genai-ct-dispositions-main-effect.md) — a broader claim this one bears on
+- [Posttest academic writing quality differed across multimodal GenAI, text-based GenAI and no-GenAI classes, with a larger multimodal-over-text difference for writing quality (d = 0.46) than for self-reported CT dispositions (d = 0.34)](multimodal-genai-writing-quality-main-effect.md) — related

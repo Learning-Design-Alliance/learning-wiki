@@ -65,6 +65,6 @@ Intention-to-treat comparison of leadership statements between randomized groups
 
 ## Related Claims
 - [Task-focusing stress-coping instruction did not significantly improve CPR performance measures](task-focusing-instruction-no-significant-performance-gain.md) — related
-- [A brief task-focusing stress-coping instruction significantly reduces perceived stress/overload during simulated CPR](task-focusing-instruction-reduces-cpr-stress.md) — related
-- [Exploratory subgroup analyses suggest males and the most-stressed quartile may benefit more from the stress-coping instruction, but no subgroup effect reached significance](subgroup-exploratory-benefit-stress-coping.md) — related
+- [A brief task-focusing stress-coping instruction slightly lowers self-reported stress/overload averaged across a simulated CPR scenario, but not at the resuscitation itself](task-focusing-instruction-reduces-cpr-stress.md) — related
+- [In exploratory analyses, a stress-coping instruction had no statistically significant effect on hands-on time in any subgroup, by sex or by stress level](subgroup-exploratory-benefit-stress-coping.md) — related
 - [Higher perceived stress/overload is associated with less hands-on time during simulated CPR](stress-overload-negatively-correlated-hands-on-time.md) — related

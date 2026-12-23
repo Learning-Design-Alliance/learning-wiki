@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The practice-with-process stage with interaction, reality, and activity principles led students to the originality aspect of creative thinking
-description: The practice-with-process stage with interaction, reality, and activity principles led students to the originality aspect of creative thinking
+title: "In the practice-with-process stage of a Treffinger-RME unit, most students gave correct answers using uncommon ideas, which the authors read as originality"
+description: "In the practice-with-process stage of a Treffinger-RME unit, most students gave correct answers using uncommon ideas, which the authors read as originality"
 id: practice-process-stage-originality-finding
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The practice-with-process stage with interaction, reality, and activity principles led students to the originality aspect of creative thinking
+# In the practice-with-process stage of a Treffinger-RME unit, most students gave correct answers using uncommon ideas, which the authors read as originality
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -49,6 +49,6 @@ Authors' interpretation of student work at the practice-with-process stage, wher
 - [Creativity](../learner-variables/creativity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The basic tools stage with reality and activity principles led students to the fluency aspect of creative thinking](basic-tools-stage-fluency-finding.md) — related
-- [The working-with-real-problems stage with guidance, networking, and gradation principles supported multiple correct solution paths](working-problems-stage-flexibility-finding.md) — related
+- [In the basic tools stage of a Treffinger-RME unit, most students gave more than one relevant idea per problem, which the authors read as fluency](basic-tools-stage-fluency-finding.md) — related
+- [In the working-with-real-problems stage of a Treffinger-RME unit, students solved problems correctly in more than one way, which the authors read as flexibility](working-problems-stage-flexibility-finding.md) — related
 - [Fifth graders taught mathematics through the Treffinger learning model with RME principles showed simultaneously better creative thinking skill and mathematics learning outcome than peers taught through the conventional learning model](treffinger-rme-better-creative-thinking-and-math-outcome-simultaneously.md) — related

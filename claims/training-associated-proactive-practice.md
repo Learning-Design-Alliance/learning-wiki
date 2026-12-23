@@ -64,7 +64,5 @@ Descriptive comparison of overall practice scores (maximum 18) between trained a
 
 
 ## Related Claims
-- Clinicians enquire about older patients' smoking status more often than they provide cessation support (90.0% vs 59.1%) — related
-- Nurses report significantly more proactive practice with older smokers than healthcare assistants across all six assessed activities — related
 - [Training attendance is associated with clinicians rejecting the belief that smoking is one of the few pleasures older people have](training-rejects-pleasure-belief.md) — related
 - [Attendance at smoking-related training was not significantly associated with clinician knowledge of tobacco dependence and its treatment](training-not-associated-knowledge.md) — related

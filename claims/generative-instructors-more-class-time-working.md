@@ -45,6 +45,5 @@ Comparison of two instructor groups (five generative, eight active) from a study
 
 
 ## Related Claims
-- Generative and active instructors did not differ in teaching experience — related
 - [Generative-instruction classes spend a significantly greater proportion of class time on higher-order cognitive skill questions than active-instruction classes](generative-instructors-more-time-on-hocs.md) — related
 - [Generative instructors drew on pedagogical knowledge to teach lessons focused on students generating reasoning, unlike active instructors](generative-instructors-pk-student-reasoning.md) — related

@@ -67,6 +67,6 @@ Randomized controlled trial of 164 second-year medical students, gender-matched 
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the health-records-management module](blended-beats-elearning-knowledge-records-module.md) — related
 - [The module improved medical students' health literacy communication skill confidence more than no treatment (0.35 points per question greater progress margin)](health-literacy-module-skill-gain.md) — related
 - [Self-assessed understanding of patient communication and confidence rose significantly after the communication lecture in both online and face-to-face groups](lecture-main-effect-understanding-confidence-gains.md) — related
-- [Teachers completing online self-training modules scored significantly higher after than before, meeting the 90/90 criterion as a group](teacher-self-training-modules-posttest-gains.md) — related
+- [Twelve teachers scored higher on a teamwork-knowledge test after one month of online self-training modules than before, meeting the 90/90 criterion](teacher-self-training-modules-posttest-gains.md) — related
 - [Blended learning CPR education produces significantly higher CPR knowledge scores than lecture-only education in nursing students](blended-cpr-higher-knowledge-than-lecture-only.md) — related
 - [Blended laboratory instruction raises student-reported engagement, self-regulated learning, and satisfaction on 5-point Likert questionnaires](blended-lab-instruction-raises-engagement-srl-satisfaction.md) — related

@@ -48,7 +48,7 @@ Linear Mixed Model for the intervention group (n = 18) on the Fresno Test, a per
 ## Related Claims
 - [The control group showed no statistically significant change in EBP competencies over the follow-up period](control-group-no-ebp-change.md) — related
 - [The EBP course significantly improved ACE test scores in the intervention group, with a 10.8% gain](ebp-course-improves-ace-scores.md) — related
-- [A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
+- [Medical students' Berlin questionnaire and Fresno test scores rose significantly over two and three years of a longitudinal multifaceted EBM curriculum](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
 - [The group-by-time interaction was significant for general EBP knowledge and Fresno Test scores but not for the ACE test](group-time-interaction-ebp-outcomes.md) — related
 - [The type of EBM knowledge test used substantially changes the estimated level of EBM knowledge in the same medical students](ebm-test-choice-affects-knowledge-estimation.md) — related
 - [Family medicine residents' EBP knowledge and skills measured by the Fresno test rose from 63.9 to 111.6 after a four half-day EBP short course, in one uncontrolled pre-post study](ebp-short-course-improves-resident-knowledge-fresno.md) — related

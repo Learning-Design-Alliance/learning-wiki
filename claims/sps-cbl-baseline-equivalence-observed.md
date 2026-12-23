@@ -56,8 +56,6 @@ Baseline comparison in the retrospective controlled study found "no significant 
 - [At 3 months, trait anxiety was lower in trained participants than controls but without reaching statistical significance](trait-anxiety-controls-vs-participants-3-months-not-significant.md) — related
 - [At baseline, control-group students scored higher on BBN process and communication skills while self-efficacy did not differ between groups](bbn-trial-baseline-imbalances.md) — related
 - [Smartphone-based video feedback did not improve general self-efficacy as measured by the GSE Scale](video-feedback-no-gse-self-efficacy-change.md) — related
-- The experimental and control groups differed significantly on pre-test scores before instruction — reports the opposite
-- Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension — related
 - [General self-efficacy (GSES) does not differ between teaching arms after the intervention](gses-null-between-teaching-arms.md) — related
 - [VR-based preoperative education lowers trait anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-trait-anxiety-hemodialysis.md) — related
 - [VR-based preoperative education lowers state anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-state-anxiety-hemodialysis.md) — related

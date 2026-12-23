@@ -87,4 +87,3 @@ Same model: "children’s literacy skill in Time 1 (beginning of Grade 1) was we
 - [English reading skill did not predict later Setswana literacy skill after accounting for other skills in the model](no-l2-english-to-l1-setswana-longitudinal-relation.md) — related
 - [Grade 1 Setswana literacy skill weakly predicted Grade 2 English reading skill in both instructional conditions](grade1-setswana-weakly-predicts-grade2-english.md) — related
 - [Setswana literacy skill strongly predicted English reading skill in both conditions at Times 3 and 4](setswana-strongly-predicts-concurrent-english-reading.md) — related
-- [Literacy skills within each assessment wave were moderately to very strongly related, with weak exceptions at Time 1](within-wave-literacy-skills-moderately-strongly-correlated.md) — related

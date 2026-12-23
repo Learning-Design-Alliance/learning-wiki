@@ -47,13 +47,13 @@ Experiment 1, a controlled incidental-learning experiment with 48 subjects in fo
 
 ## Related Claims
 - [Recall of between-lists repeated words matched two-independent-representations predictions at short retention intervals but exceeded independence after long retention intervals](independence-to-nonindependence-between-lists-recall.md) — related
-- [When the orienting task prevented interitem associations, the within-list lag effect was attenuated after long retention intervals and this attenuation was not a floor effect](lag-effect-eliminated-long-retention-no-associations.md) — related
+- [When the orienting task prevented interitem associations, the within-list lag effect was significant in immediate recall of the latest list and absent after a 1-day interval, though the interaction only approached significance; the absence was not a floor effect](lag-effect-eliminated-long-retention-no-associations.md) — related
 - [A within-list lag effect appeared in almost every list, at retention intervals up to 7 days, when the orienting task allowed interitem associations, contrary to what a context-only retrieval account predicts for that condition](within-list-lag-persists-with-interitem-associations.md) — related
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on
 - [Studying a word list in two different rooms yields about 40% more recall than studying it twice in the same room when tested in a new room](environmental-context-variability-improves-recall.md) — related
 - [In continuous recognition memory, the lag function is inverted U-shaped after a short retention interval and monotonically increasing after a long retention interval](spacing-lag-function-shape-depends-on-cue-bias-and-retention-interval.md) — related
 - [The spacing benefit holds even at very short retention intervals, contradicting the Peterson paradox](spacing-benefit-short-retention-no-peterson-paradox.md) — reports the opposite
-- [Shorter retention intervals predict higher quiz grades, and the spacing benefit holds even at short retention intervals](retention-interval-no-spacing-interaction.md) — reports the opposite
+- [Shorter retention intervals predict higher quiz grades, and the positive association between spacing and quiz grades did not vary significantly with retention interval](retention-interval-no-spacing-interaction.md) — reports the opposite
 - [Retention declined from 1 to 7 days and was significantly better after wider spacing of practice on delayed tests](retention-interval-and-spacing-main-effects.md) — related
 - [Environmental context effects are larger after retention intervals of one day to one week than after shorter intervals](long-retention-interval-larger-context-effects.md) — related
 - [Longer lags between feedback tests significantly improve recall on a delayed final test, given 1 day or 1 week later](longer-lags-improve-delayed-final-test-recall.md) — related

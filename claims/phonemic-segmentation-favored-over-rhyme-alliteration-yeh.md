@@ -78,8 +78,6 @@ Yeh (2003) print knowledge finding from a letter-sound matching measure; the ear
 - [Alphabetics improvement-index findings for Waterford Early Reading Program™ were inconsistent across outcomes, ranging from –26 to +37 percentile points](werp-alphabetics-effects-vary-by-outcome.md) — related
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) — related
 - [Early Reading First had positive, statistically significant impacts on children's print and letter knowledge](early-reading-first-positive-print-letter-knowledge-impacts.md) — related
-- Pre-K children receiving explicit nursery rhyme instruction significantly improved their phonological awareness (PALS-Pre-K) scores — related
-- Gains from nursery rhyme training were greatest in rhyme awareness and least in beginning sound awareness — related
 - [Reading and writing measures show moderate correlations, with stronger overlap in lower-level processes than higher-level processes](reading-writing-overlap-lower-level-processes.md) — related
 - [Effects of phonological-based instruction on rhyme awareness and letter knowledge are inconsistent across EFL comparisons, with only some significant](rhyme-letter-knowledge-effects-inconsistent-efl.md) — related
 - [Children assessed with the 4–5-year-old PELI book version scored significantly higher, by 41.26 points, than children administered the 3–4-year-old version](older-book-version-higher-peli-scores.md) — related

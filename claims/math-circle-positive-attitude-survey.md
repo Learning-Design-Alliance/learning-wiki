@@ -52,7 +52,7 @@ End-of-semester survey administered during the last month of circle meetings to 
 ## Related Claims
 - [Cignition group tutoring produced slightly higher math confidence and enjoyment than control in an RCT](cignition-tutoring-confidence-enjoyment-gains.md) — related
 - [Mastery learning has overall positive effects on student affect, with the exception of slightly lower grade expectations](mastery-positive-affective-effects.md) — a broader claim this one bears on
-- [Cognitive apprenticeship students became more anxious about mathematics but reported gains in self-confidence, rapport, and enjoyment](cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) — related
+- [Cognitive apprenticeship students' mathematics anxiety rose slightly while controls' fell, a difference that was not significant; interviews and teacher logs suggested they enjoyed the approach and grew in confidence](cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Most surveyed participants reported they had not enjoyed mathematics classes in the past](past-math-class-enjoyment-negative.md) — related
 - [Students who like writing report the highest writing self-efficacy across all studies examining writing attitude](writing-attitude-liking-predicts-self-efficacy.md) — related
@@ -62,4 +62,3 @@ End-of-semester survey administered during the last month of circle meetings to 
 - [Formative focus groups found 5th graders most liked choosing story locations, and nearly all felt they learned from the app](cityhacks-formative-focus-groups.md) — related
 - [Outreach participants reported increased interest in networks and mathematics, per surveys and discussions](outreach-increased-student-interest.md) — related
 - [Art-inclined participants reported growing interest and ability in solving mathematical problems after the course](art-inclined-students-gained-math-confidence.md) — related
-- Of 62 physics students surveyed, 29 reported increased confidence in choosing physics as a major after participating in outreach — related

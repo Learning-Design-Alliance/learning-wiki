@@ -45,5 +45,4 @@ Between-groups comparison in the same randomized pretest-posttest experiment. Th
 
 
 ## Related Claims
-- Urban-school students significantly outperformed rural-school students in reading comprehension between experimental and control groups — related
 - [Vocational students taught with JiTT through web technologies showed significantly higher writing ability than conventionally taught students at the .01 level](jitt-web-writing-ability-significant.md) — related

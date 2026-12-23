@@ -45,6 +45,5 @@ Paired pre-test/post-test comparison of the 15-student experimental group taught
 
 
 ## Related Claims
-- The experimental and control groups differed significantly in reading performance before the treatment — related
 - [The control group also improved from pre-test to post-test under conventional teaching, but less than the experimental group](control-group-also-improved-conventional-teaching.md) — related
 - [Students held strongly positive perceptions of picture story books in reading class](positive-student-perceptions-picture-story-books.md) — related

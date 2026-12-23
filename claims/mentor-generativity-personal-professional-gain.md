@@ -45,6 +45,5 @@ Individual interview finding from 8 mentors and 1 co-mentor. The discussion link
 
 
 ## Related Claims
-- Nearly 90% of participants reported sharing their program knowledge with others through formal training, workshops, or informal mentoring and case discussions — related
 - [Mentoring of late-career teachers is typically treated as a one-way relationship in which only the mentee learns, not a shared learning experience](mentoring-late-career-teachers-one-way.md) — related
 - [A mentoring group begins meaningful reflective discourse when a member dares to address a personally challenging topic, and an atmosphere of security and interest is a precondition for this pivotal point](pivotal-point-courage-security-reflective-groups.md) — related

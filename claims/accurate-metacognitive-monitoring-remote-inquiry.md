@@ -48,7 +48,7 @@ Exploratory analysis (RQ4) comparing judgement-of-learning bias (judgement × 10
 - [Metacognition](../learner-variables/metacognition.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Guided inquiry learning with virtual and video experiments during Covid-19 remote schooling significantly improves seventh-graders' conceptual understanding in physics](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
+- [Seventh-graders' conceptual understanding scores in physics rose from pre-test to post-test across a guided remote lesson with virtual and video experiments](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
 - [Accuracy of experimentation shows no condition differences but a small condition effect and correlates strongly with conceptual understanding at post-test](experimentation-accuracy-correlates-with-understanding.md) — related
 - [Learning gains from remote inquiry with virtual and video experiments remain relatively stable from post-test to eight-week follow-up, with a slight decline](remote-inquiry-gains-stable-at-follow-up.md) — related
 - [Students' subjective appraisals of the remote inquiry lesson are comparable across conditions, and perceived cognitive demands correlate negatively with test scores](subjective-appraisals-comparable-demands-negatively-correlated.md) — related

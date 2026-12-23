@@ -128,7 +128,7 @@ Learners, settings and outcomes differ across these claims (Chicago school staff
 
 Claims bearing on the topic that are not part of the model above, with how far each bears on this page.
 
-- [Sharing experiences in class discussion modifies learners' attitudes and interpretations](../claims/sharing-experiences-modifies-attitudes.md) [+W] — a philosophical argument quoted from Dewey in an essay on adult education (`q1`, no empirical test); it bears on why shared experience can change interpretations, not on how to protect learners who share.
+- [Sharing experiences in discussion is argued to modify learners' attitudes and interpretations (Dewey, quoted in an essay on adult education)](../claims/sharing-experiences-modifies-attitudes.md) [+W] — a philosophical argument quoted from Dewey in an essay on adult education (`q1`, no empirical test); it bears on why shared experience can change interpretations, not on how to protect learners who share.
 - [Intergroup contact in diverse schools reduces prejudice and increases positive cross-racial relationships, alongside improved critical thinking and civic outcomes](../claims/diverse-schools-social-and-civic-benefits.md) [+W] — a policy report's citation of a meta-analysis of intergroup contact and of research on diverse schools (`q2`, review); it bears on school composition and contact, not on discussion within a class.
 - [A pilot ethnic studies program in San Francisco high schools led to gains in attendance, grades, and credit accumulation](../claims/ethnic-studies-pilot-gains-attendance-grades.md) [+W] — a report citing a pilot (`q2`, qualitative); it bears on a whole course that names race and ethnicity, not on discussion as such, and the original evaluation is not recorded on the claim page.
 

@@ -46,4 +46,3 @@ POS tagging of the same six-student interview corpus, visualized as keyword netw
 
 ## Related Claims
 - [Opinion mining with cosine similarity captures differences in SRL-related terminology within and across individual learners](opinion-mining-captures-srl-variance.md) — related
-- Sentiment analysis shows interviewees overwhelmingly used positive emotions when describing their SRL strategies and the ALT feedback — related

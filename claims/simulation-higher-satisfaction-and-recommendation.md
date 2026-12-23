@@ -46,5 +46,4 @@ Post-training feedback questionnaire in the same cohort study: 70.9% of sixth-ye
 
 ## Related Claims
 - [Sixth-year simulation students reported higher post-training knowledge, competence, and comfort than fifth-year lecture students](simulation-cohort-higher-post-training-scores.md) — related
-- A DAA activity is rated significantly more motivating than a lecture on perceived sense of learning, enjoyment, and helpfulness — related
 - [Students perceived simulator-based cardiovascular physiology practicals very positively](positive-student-perception-simulator-practicals.md) — related

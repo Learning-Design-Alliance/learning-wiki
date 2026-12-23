@@ -48,4 +48,3 @@ Sub-theme 'racism and discrimination' from the manager interviews. One manager s
 ## Related Claims
 - [Uncertainty about overseas training quality and bias or mistrust of international qualifications are key barriers to IQN specialty skill transfer](uncertainty-and-bias-barriers-iqn-skill-transfer.md) — related
 - [Barriers to IQN skill alignment: staffing needs outrank skill match, communication differences complicate skill demonstration, and manager workload limits support](barriers-to-iqn-skill-alignment.md) — related
-- Recruiting managers' perspectives on IQN specialty skill transfer resolve into three themes: right person right opportunity, barriers to skill alignment, and advancing opportunities — a broader claim this one bears on

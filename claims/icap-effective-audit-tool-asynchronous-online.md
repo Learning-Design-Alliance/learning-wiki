@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The ICAP Framework was found effective for assessing potential for active learning in an asynchronous online environment and identifying where design improvements are needed
-description: The ICAP Framework was found effective for assessing potential for active learning in an asynchronous online environment and identifying where design improvements are needed
+title: "The authors of one course audit judged the ICAP Framework effective for assessing the potential for active learning in asynchronous online study and for showing where designs need improvement"
+description: "The authors of one course audit judged the ICAP Framework effective for assessing the potential for active learning in asynchronous online study and for showing where designs need improvement"
 id: icap-effective-audit-tool-asynchronous-online
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-23
 recheck_by: 2028
 sources:
   - id: pollard-2025
@@ -22,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# The ICAP Framework was found effective for assessing potential for active learning in an asynchronous online environment and identifying where design improvements are needed
+# The authors of one course audit judged the ICAP Framework effective for assessing the potential for active learning in asynchronous online study and for showing where designs need improvement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` The authors found the ICAP Framework very effective as a codified, objective way of assessing the level of active learning required by activities in the audited asynchronous online course. [→ Pollard 2025](#pollard-2025)
@@ -61,5 +60,4 @@ Authors' interpretation from the case-study audit addressing their first researc
 ## Related Claims
 - [Engagement modes were unevenly distributed across units, with some units rated Interactive and others entirely Passive](uneven-icap-mode-distribution-across-units.md) — related
 - [The authors argue formative feedback is critical for making student behaviour 'seen' in asynchronous online learning where the teacher is not physically present](feedback-makes-behaviour-seen-asynchronous.md) — related
-- Included AI literacy activities spanned all four ICAP modes, with passive modes in nine studies, active in five, constructive in seven, and interactive in eight — related
 - [Prior frameworks (SOI, ICAP) explain GLA benefits at the category level but cannot specify how distinct GLAs uniquely contribute to sense-making](prior-frameworks-category-level-limitation.md) — related

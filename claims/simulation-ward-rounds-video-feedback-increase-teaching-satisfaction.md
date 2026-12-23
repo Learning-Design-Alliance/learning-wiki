@@ -52,12 +52,8 @@ A self-constructed 25-item teaching satisfaction questionnaire (5-point Likert s
 - [Personalised video-assisted feedback does not significantly improve theoretical knowledge scores compared to structured self-debriefing](personalised-video-feedback-knowledge-not-significant.md) — related
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](scenario-simulation-improves-doctor-patient-communication.md) — related
 - [A competency-based multiactor emergency preparedness training curriculum improved cognitive knowledge, self-assessed skill, and scenario performance after video debriefing](competency-based-multiactor-ept-improved-performance.md) — related
-- [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
 - [Structured PEARLS debriefing is associated with higher critical thinking disposition across all seven CTDI-CV dimensions](debriefing-higher-critical-thinking-disposition.md) — related
 - [Most students in the electronic ward round cohort reported a subjective knowledge gain from the streamed bedside teaching](e-visite-subjective-knowledge-gain.md) — related
-- Training satisfaction was 96.30% in the simulated teaching group versus 58.49% in the traditional group — related
 - [Resident satisfaction with TEE training did not differ significantly among the three teaching methods](no-satisfaction-difference-among-tee-teaching-methods.md) — reports the opposite
 - [Students rate video-based feedback favourably: most in the VBF group wanted it extended to other wards and most controls regretted not receiving personalized debriefing](students-favour-vbf-perceptions.md) — related
-- CBL combined with scenario simulation showed favourable short-term acceptability among intervention-group interns — related
-- [Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge, critical-thinking disposition, or core competence](horos-cardiac-visualization-no-additional-longitudinal-effect.md) — related
-- Students in the debriefing-based simulation group report high satisfaction, particularly for learning interest and doctor–patient communication — related
+- [Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge or their questionnaire-rated critical-thinking disposition and core competence](horos-cardiac-visualization-no-additional-longitudinal-effect.md) — related

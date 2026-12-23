@@ -46,6 +46,5 @@ Narrative synthesis of multivariable results from 22 included studies that inves
 
 
 ## Related Claims
-- One study found a weak but significant positive association between depression at age 12 and A-level performance, not replicated for GCSE performance — related
 - [In multivariate-adjusted phenotypic models, all measured child/adolescent health conditions except migraine and asthma are associated with poorer GCSE attainment at 16 (ALSPAC cohort)](phenotypic-health-gcse-associations-alspac.md) — related
 - [Child and adolescent depression is associated with small but statistically significant lower subsequent educational attainment (pooled r = −0.19)](depression-lower-subsequent-attainment-pooled-r-0-19.md) — related

@@ -43,4 +43,4 @@ The article's interventions were prepared by teachers attending a five-day train
 -
 
 ## Key Sources
-- Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. https://scholar.google.com/scholar?q=Using+inquiry-based+interventions+to+improve+secondary+students+interest+in+science+and+technology
+- Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. [doi:10.30935/scimath/9510](https://doi.org/10.30935/scimath/9510)

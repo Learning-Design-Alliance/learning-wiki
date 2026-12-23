@@ -48,5 +48,5 @@ Same RCT, partial-absence outcome measured as instances of arriving late or leav
 - [No overall dose-response association between modules completed and attendance outcomes; exploratory analyses suggest the emotional-divorce-content theme relates to partial absence](ses-nxt-dose-response-null-exploratory.md) — related
 - [SES NXT reduces full-day school absence among school-age youth experiencing parental divorce relative to waitlist over 12 weeks](ses-nxt-reduces-full-day-school-absence.md) — related
 - [SES NXT reduces the proportion of youth meeting the school attendance problems threshold (>10% absence) at 12 weeks](ses-nxt-reduces-sap-prevalence.md) — related
-- [SES NXT reduces youth-reported difficulties going to and staying at school relative to waitlist (Cohen's d = 0.79)](ses-nxt-reduces-school-attendance-difficulties.md) — related
-- [Differences emerged progressively over follow-up (significant Group × Time effects) and were comparable across the three age-tailored intervention versions](ses-nxt-group-time-and-age-version-effects.md) — related
+- [SES NXT reduces parent- or youth-reported difficulties going to and staying at school relative to waitlist (Cohen's d = 0.79)](ses-nxt-reduces-school-attendance-difficulties.md) — related
+- [Attendance differences between SES NXT and waitlist youth emerged over follow-up (significant Group × Time effects), with no significant difference detected between the three age-tailored versions](ses-nxt-group-time-and-age-version-effects.md) — related

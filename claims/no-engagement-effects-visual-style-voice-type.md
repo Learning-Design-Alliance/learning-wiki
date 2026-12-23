@@ -83,7 +83,6 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 - [Realistic 3D and a background soundscape raised perceived presence in VR cultural heritage experiences, and an emotional voice did so only when no soundscape was playing](realistic-3d-emotional-voice-raise-presence.md) — related
-- Manipulation checks confirm the visual-style, voice-type, and soundscape manipulations operated as intended without altering intelligibility or naturalness — related
 - [In VR cultural heritage, a background soundscape lowered immediate knowledge scores, and an emotional voice raised them with stylized 3D but lowered them with realistic 3D plus soundscape](outcome-specific-immediate-learning-vr-heritage.md) — related
 - [Presence of an ambient background soundscape raises user engagement in VR cultural heritage experiences](soundscape-presence-raises-engagement-vr-heritage.md) — related
 - [Without a frame of reference, users rate the appearance of the photorealistic virtual human as significantly more realistic than the 3D virtual human](photorealistic-appearance-realism-higher.md) — related

@@ -51,7 +51,5 @@ Repeated measures ANOVA on 82 students (35 traditional, 47 professional developm
 ## Related Claims
 - [Observed communication skills were not related to medical students' patient-centred attitudes in year 1 or year 2](no-link-observed-communication-patient-centred-attitudes.md) — related
 - [Year 2 observed communication was related to confidence in knowing how to listen to patients and to lower nervousness, but not to general communication confidence](listening-confidence-and-nervousness-relate-to-communication.md) — related
-- Change in communication skills over time differed by cohort depending on the specific Interview Rating Scale item (three-way interaction) — related
-- Year 1 communication ratings inversely predicted year 5 OSCE performance for traditional curriculum students only — related
 - [Professional development curriculum students scored higher on use of silence and frequency of interruptions, and showed a large increase in keeping the discussion relevant](pd-cohort-higher-silence-interruptions-relevance.md) — related
 - [Medical students' self-rated communication confidence rose over time after in-person, VR and combined training, with no significant differences between groups](confidence-improved-all-groups-no-differences.md) — possibly the same claim (merge candidate)

@@ -46,6 +46,6 @@ POE test-score analysis of 21 freshman physics majors in a Predict-Observe-Expla
 
 ## Related Claims
 - [The inversion error persists through both observation of the demonstration and augmented-video instruction](inversion-error-persists-instruction.md) — related
-- [Distractor analysis reveals significant conceptual learning during observation of the demonstration and during augmented-video instruction despite low total scores](distractor-analysis-hidden-conceptual-learning.md) — reports the opposite
+- [In one uncontrolled study of 21 physics students, answer errors about rotating frames fell after watching a demonstration, although correct answers did not rise significantly, and fell further after instruction with text and augmented videos](distractor-analysis-hidden-conceptual-learning.md) — reports the opposite
 - [During the Predict task, unconfident physics students focus significantly longer on relevant task areas than confident students with comparable scores](eye-tracking-confidence-visit-duration-predict.md) — related
 - [Daily-life contexts for inertial forces and polar coordinates produced conceptual insights students valued](inertial-forces-contexts-conceptual-insights.md) — related

@@ -46,5 +46,4 @@ Cohort comparison (Table 6) across 2021 (n=49), 2022 (n=111), 2023 (n=116), 2024
 
 
 ## Related Claims
-- Within-community homogeneity holds for skill and usage efficacy and both AIGC literacy dimensions, but value efficacy diverges within communities 3 and 4 — related
 - [AIGC literacy (using and evaluating) differs significantly across communities, with science-dominant students outperforming humanities and social sciences peers](community-differences-aigc-literacy.md) — related

@@ -48,11 +48,7 @@ Quasi-experimental posttest-only study with control group; 18 sections cluster-r
 ## Related Claims
 - [Academic achievement in the CP course did not correlate with problem-solving perceptions](achievement-uncorrelated-with-psi.md) — related
 - [Well-structured PS instruction improved learners' PS perceptions on PSI total, Problem Solving Confidence and Approach-Avoidance Style, but not Personal Control](ps-instruction-improved-psi-perceptions.md) — related
-- Experimental-group students taught with the hybrid CFC-analogy-template approach scored significantly higher than control-group students on the overall posttest (ProKT) — related
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on
-- ANCOVA of post-test scores covarying pre-test scores confirms the ITS group outperformed the face-to-face group — a broader claim this one bears on
-- Computer-based science and technology instruction produces significantly higher corrected post-test problem solving skill scores than traditional teaching — related
 - [Online algorithm visualization treatment produced higher achievement-test scores than traditional instruction in an introduction to programming course](oav-higher-achievement-than-traditional.md) — related
-- Integrating the CPS strategy into a web-based cooperative learning environment produced significantly better problem-solving attitudes than web-based cooperative learning alone or traditional lecturing in an accounting course — related
 - [Problem solving performance of Grade 10 learners rose significantly from pre-test to post-test after CBPSI, in one uncontrolled pre-post study](cbpsi-improves-problem-solving-performance-grade-10.md) — related
-- [Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite
+- [Undergraduates taught with a scenario-based, Polya-integrated Go approach did not score significantly higher on a problem-solving posttest than those given conventional instruction](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite

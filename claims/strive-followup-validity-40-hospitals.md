@@ -47,5 +47,4 @@ Future-perspectives section (type e): the authors state the validity study is cu
 
 ## Related Claims
 - [A Delphi panel of 24 simulation center heads in China reached consensus on 24 evaluation items across six categories, forming the STRIVE model](delphi-consensus-24-items-strive-hsc.md) — related
-- The authors position STRIVE as a concise, center-level complement to international simulation frameworks that focus on course phases and accreditation processes — related
 - [The indicator system's predictive validity — whether scores correlate with clinical performance and patient outcomes — remains unverified and requires future multi-center testing](indicator-system-predictive-validity-unverified.md) — related

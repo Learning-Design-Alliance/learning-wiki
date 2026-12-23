@@ -17,7 +17,7 @@ sources:
 # Two-project cascade: teacher self-training modules followed by application of learning outcomes to student development
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A program-level design in which teacher learning and student learning are sequenced as two continuously operated projects. Teachers first learn through self-training modules, then the design works by "applying learning outcomes to a student development project, with 1 self-training module to be used as a guideline for teachers". In this article the cascade carried teamwork-skill development from twelve trained teachers to 300 students in the target group.

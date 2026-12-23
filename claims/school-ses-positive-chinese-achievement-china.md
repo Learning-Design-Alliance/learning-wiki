@@ -50,4 +50,3 @@ Step 1 of the multilevel mediation analysis for Chinese achievement in the NCSC 
 ## Related Claims
 - [Perceived Chinese teacher-student relationship is positively related to Chinese achievement even though it does not mediate school SES](chinese-tsr-positive-achievement-direct.md) — related
 - [School SES is positively related to middle school students’ math achievement in China after controlling for family SES and other covariates](school-ses-positive-math-achievement-china.md) — related
-- Urban, private, and larger schools tend to have higher SES and higher achievement in the Chinese sample — a broader claim this one bears on

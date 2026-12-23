@@ -43,7 +43,7 @@ Meta-analysis of 37 included studies (2,568 BOPPPS vs 2,481 LBL students) using 
 > "The pooled eﬀect of those studies (SMD 1.56, 95% CI: 1.24–1.89, Z = 9.94, P < 0.00001) showed that knowledge scores improved signiﬁcantly in BOPPPS teaching strategy with a large eﬀect compared to LBL teaching."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives 2,305 BOPPPS students in all 41 studies, yet the knowledge analysis alone pools 2,568; Table 1 sums to 2,823, so the stated totals (2,305 and 5,042) omit the 518 in Liu et al. (34).
 
 ## Related Claims
 - [BOPPPS teaching yields significantly higher teaching satisfaction than LBL (OR 3.64)](boppps-higher-teaching-satisfaction-vs-lbl.md) — related

@@ -41,7 +41,7 @@ To address participants' criticism of supervision and feedback quality in telesi
 
 - [Most participants judged telesimulation as offering fewer training opportunities than face-to-face instruction, citing technical difficulties most often](../claims/telesimulation-perceived-disadvantages.md) [+W]
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](../claims/motivation-and-lost-interaction-challenges-remote.md) [+W]
-- [Most simulation participants preferred high-tech video-assisted debriefing over lower-tech VAD and verbal debriefing, mainly for its better audio/video quality and focused review](../claims/participants-prefer-high-tech-vad-debriefing.md) [+W]
+- [The largest share of simulation participants (20 of 42) preferred high-tech video-assisted debriefing over lower-tech VAD and verbal debriefing, mainly for its better audio/video quality and focused review](../claims/participants-prefer-high-tech-vad-debriefing.md) [+W]
 
 ## Related Strategies
 

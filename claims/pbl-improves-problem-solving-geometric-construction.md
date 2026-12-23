@@ -41,7 +41,7 @@ Quasi-experimental t-test comparison after a 15-week PBL geometry course; the co
 > "Regarding problem-solving, the mean score of the control group (M = 3.12, SD = 0.76) was significantly lower compared to the experimental group (M = 3.98, SD = 0.92). The t-value of 2.86* indicated a statistically significant difference (p < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: with 49 experimental and 53 control students, the printed means and SDs give t of about 2.7 (critical thinking), 5.1 (problem-solving), 7.1 (creativity) and 6.4 (decision-making), not the printed 1.52, 2.86, 4.23 and 1.67; the 'non-significant' decision-making and critical-thinking results would be significant.
 
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied

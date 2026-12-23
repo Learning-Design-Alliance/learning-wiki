@@ -48,9 +48,7 @@ Robustness analyses of the overall effect: symmetric funnel plot, no studies imp
 - [Publication bias in the peer learning effect-size distribution is low](low-publication-bias-peer-learning-meta-analysis-turkiye.md) — related
 - [The pooled self-efficacy–partnership correlation appears robust to the file-drawer problem](publication-bias-robustness.md) — related
 - [Publication bias does not explain the significant positive outcomes of the 7E learning cycle in this meta-analysis](7e-meta-analysis-no-publication-bias.md) — related
-- [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — related
 - [The pooled effect of multiple intelligence practices is resistant to publication bias](mi-effect-resistant-publication-bias.md) — related
-- The meta-analytic effect of learning stations is resistant to publication bias — related
 - [No evidence of publication bias was found for the overall effect of gamification on intrinsic motivation](gamification-meta-analysis-no-publication-bias.md) — related
 - [The pooled effect of writing instruction for US ELL students is robust to sensitivity analyses but funnel plot asymmetry suggests possible missing positive effect sizes](sensitivity-and-bias-checks-ell-writing-meta.md) — related
 - [The pooled treatment effect is robust against publication bias (Fail-Safe N = 2,533; trim-and-fill adjusted CI overlaps observed CI)](publication-bias-robustness-early-disruptive-meta-analysis.md) — related

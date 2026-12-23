@@ -32,7 +32,7 @@ sources:
 # Problem-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 158 claims (70 for, 78 mixed, 10 against) · 95 studies (33 quant-synthesis, 25 causal, 13 review, 8 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 23 of 95 report an effect size · 153 claims rest on one study
+> **Evidence** · 146 claims (68 for, 68 mixed, 10 against) · 92 studies (32 quant-synthesis, 24 causal, 13 review, 8 qualitative, 7 associational, 6 theoretical, 2 design), `q1`–`q4` · 24 of 92 report an effect size · 141 claims rest on one study
 
 ## Conditional relationship
 
@@ -116,13 +116,9 @@ Each question below links a general claim that gathers the studies behind it int
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
 
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [~M] — read 2026-10-19: the one experiment is high-school writing revision, not problem-based work; it suggests framing a novice's goal for the problem as the investigative process rather than the finished solution, but nothing recorded tests that in PBL, so it does not change the model.
-- [Ways of dealing with anomalous data, and the conditions determining them, can be described during PBL problem analysis](../claims/anomalous-data-handling-conditions-pbl.md) [~W] — read 2026-10-19: the claim page records only that these could be described from stimulated recall, not what they were, so it gives the model nothing to act on.
-- [The PBL assumption that student-generated learning issues guide self-directed learning had never been empirically tested before this study](../claims/pbl-learning-issues-assumption-untested.md) [~W] — read 2026-10-19: a framing statement from Dolmans et al. (1994); the claim page does not record the study's result.
-- [Despite extensive research on PBL, there is heated debate about its effectiveness](../claims/heated-debate-pbl-effectiveness.md) [~W] — read 2026-10-19: the authors' motivating sentence, with no evidence of its own; the model already plans for a variable effect.
 - [PBL offers potential to help students develop flexible understanding and lifelong learning skills](../claims/pbl-potential-flexible-understanding-lifelong-learning.md) [~W] — read 2026-10-19: a review's statement of potential, not a measured effect.
 - [Learning through the experience of solving problems can build both content knowledge and thinking strategies](../claims/problem-experience-builds-content-and-thinking-strategies.md) [+W] — read 2026-10-19: the review's theoretical rationale for PBL, not a test of any configuration.
 - [Review synthesis: explicit teaching matters, but its advantage over other approaches varies by context and structure](../claims/explicit-instruction-context-dependent-synthesis.md) [~W] — read 2026-10-19 (not about this page): a narrative review of four studies of explicit grammar teaching for second-language learners; no problem-based condition.
-- [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](../claims/srl-meta-analysis-publication-bias-absent.md) [~W] — read 2026-10-19 (not about this page): the bias check of a meta-analysis of self-regulated learning strategies ([Ergen & Kanadli 2017](https://doi.org/10.14689/ejer.2017.69.4)), not of PBL; it says nothing about the PBL publication bias recorded above.
 
 On 2026-10-19 (wave 2) the other claims linked here were read and moved into the model: worked examples (already in the novice row), whole-task practice and teacher-guided inquiry (evidence and qualifications), the short- and long-term retention pair (the basic-knowledge row), the equivocal-evidence essay (the curriculum row), engagement and theory-building discussion (observation), the evidence-gaps review (by question), and the rows on group size, learning issues, lectures alongside PBL, groups working over several weeks, and AI tools.
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](../claims/spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) [+W]
@@ -148,7 +144,7 @@ On 2026-10-19 (wave 2) the other claims linked here were read and moved into the
 - [Prospective science teachers taught through problem-based learning scored slightly higher on a science process skills test than a traditionally taught class](../claims/pbl-significant-difference-science-process-skills.md) [+W] — attached 2026-12-05 from Ramis Bayrak (2020), which proposed "Use problem-based learning rather than traditional instruction when the goal is teaching chemistry concepts related to solids"; tests this page's relationship.
 - [Prospective science teachers taught through problem-based learning reported more positive attitudes towards chemistry than a traditionally taught class](../claims/pbl-significant-difference-attitudes-toward-chemistry.md) [+W] — attached 2026-12-05 from Ramis Bayrak (2020), which proposed "Use problem-based learning rather than traditional instruction when the goal is teaching chemistry concepts related to solids"; tests this page's relationship.
 - [The review identifies educator resistance and resource constraints as PBL implementation challenges in legal education, with advocacy and partnerships as countermeasures](../claims/pbl-legal-implementation-challenges-countermeasures.md) [~W] — attached 2026-12-12 from Pu Zhao (2025), which proposed "Design PBL problems for legal education with complexity, multidimensionality, and openness, drawn from real legal incidents".
-- [PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)](../claims/pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) [+W] — attached 2026-12-13 from Sayyah Mehdi et al. (2017), which proposed "Adopt PBL as an alternative to lecture-based learning in undergraduate medical education, with attention to evaluation methods targeting higher-level cognition"; tests this page's relationship.
+- [Students taught with PBL score higher on examinations than students taught by lecture in Iranian undergraduate medical courses (pooled SMD=0.80)](../claims/pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) [+W] — attached 2026-12-13 from Sayyah Mehdi et al. (2017), which proposed "Adopt PBL as an alternative to lecture-based learning in undergraduate medical education, with attention to evaluation methods targeting higher-level cognition"; tests this page's relationship.
 - [PBL used alone is more favorable than a mixed PBL+LBL model compared with LBL](../claims/pbl-alone-more-favorable-than-mixed-model.md) [+W] — attached 2026-12-13 from Sayyah Mehdi et al. (2017), which proposed "Adopt PBL as an alternative to lecture-based learning in undergraduate medical education, with attention to evaluation methods targeting higher-level cognition"; tests this page's relationship.
 
 ## Objective and learner-valued goal
@@ -171,16 +167,16 @@ At the curriculum level, the expectation of a small and variable average should 
 - [Scaffolding effects in PBL are higher in Engineering, Technology, and Mathematics than in Science, and relatively low in integrated STEM education](../claims/discipline-moderator-scaffolding-effects-bma.md) [~W]
 - [Metacognitive and strategic scaffolding show larger effects in PBL-STEM than conceptual scaffolding](../claims/scaffolding-intervention-type-moderator-bma.md) [~W]
 - [Scientific discipline does not significantly moderate PBL’s effect on secondary science achievement](../claims/pbl-discipline-moderator-no-significant-difference.md) [~W]
-- [Effect sizes of PBL on science achievement differ significantly by publication type, with conference proceedings showing a negative effect](../claims/pbl-effect-differs-by-publication-type.md) [~W]
+- [Effect sizes of PBL on science achievement differ significantly by publication type, with no gain shown in the two conference papers](../claims/pbl-effect-differs-by-publication-type.md) [~W]
 - [PBL effect sizes on science achievement do not differ significantly across educational levels](../claims/pbl-effect-similar-across-educational-levels.md) [~W]
 - [Grade level (JHS vs SHS) does not significantly moderate PBL’s effect on science achievement, though the SHS effect size is descriptively larger](../claims/pbl-grade-level-moderator-no-significant-difference.md) [~W]
 - [PBL effect sizes on science achievement do not differ significantly between studies conducted in Turkey and abroad](../claims/pbl-effect-similar-national-vs-international.md) [~W]
-- [PBL has a large and positive effect (ES = .871) on secondary students’ achievement in science compared with conventional teaching](../claims/pbl-large-positive-effect-secondary-science-achievement.md) [-W]
-- [PBL combined with virtual simulation improved theoretical knowledge and practical skills in clinical biochemistry](../claims/pbl-virtual-simulation-improves-theory-and-skills.md) [+W]
+- [Secondary students taught with PBL score higher in science achievement than conventionally taught students (pooled ES = .871, from quasi-experiments)](../claims/pbl-large-positive-effect-secondary-science-achievement.md) [-W]
+- [Students taught with PBL plus virtual simulation scored higher in clinical biochemistry theory and practical skills than a non-randomised group taught by lectures and traditional labs](../claims/pbl-virtual-simulation-improves-theory-and-skills.md) [+W]
 - [Problem-based learning in orthodontic postgraduate education enhances student engagement and understanding](../claims/problem-based-learning-enhances-orthodontic-engagement.md) [+W]
 - [3D + PBL improves communication ability in orthopedic education](../claims/3d-pbl-improves-communication-ability-orthopedics.md) [+W]
 - [3D + PBL improves passing rate of exams in orthopedic education](../claims/3d-pbl-improves-exam-passing-rate.md) [~W]
-- [PBL and active learning activities promote SDL while lectures and tests deter it, though evidence is inconsistent](../claims/pbl-promotes-sdl-lectures-deter.md) [~W]
+- [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](../claims/pbl-promotes-sdl-lectures-deter.md) [~W]
 - [AI-powered PBL/CBL shows favourable but heterogeneous effects on clinical reasoning capability that could not be statistically pooled](../claims/ai-pbl-cbl-clinical-reasoning.md) [~W]
 - [3D-PBL showed the greatest improvement in communication skills versus lecture-based learning, rated high-quality evidence](../claims/3d-pbl-greatest-communication-skills-gains.md) [+W]
 - [3D-PBL showed the greatest improvement in self-directed learning ability versus lecture-based learning, rated high-quality evidence](../claims/3d-pbl-greatest-self-directed-learning-gains.md) [+W]
@@ -191,13 +187,13 @@ At the curriculum level, the expectation of a small and variable average should 
 - [Pooled PBL-CBL versus LBL estimates for theoretical and practical scores show high heterogeneity and publication bias but remain robust in sensitivity and trim-and-fill analyses](../claims/pbl-cbl-meta-heterogeneity-publication-bias.md) [~W]
 - [Compared to lecture-based learning, PACS-CBL produced the greatest improvement in practical skills exam scores, with 3D-PBL and PBL-CBL next at high evidence quality](../claims/pacs-cbl-greatest-skills-exam-gains.md) [+W]
 - [PBL students reported significantly higher satisfaction and interest in the course than LBL students](../claims/pbl-higher-satisfaction-interest.md) [+W]
-- [PBL-CBL improves procedural skills: plaster immobilization, debridement proficiency, and aseptic awareness](../claims/pbl-cbl-procedural-skills-plaster-debridement-aseptic.md) [+W]
+- [PBL-CBL improves plaster immobilization skills, and subjective ratings of debridement proficiency and aseptic awareness, relative to LBL in orthopedic education](../claims/pbl-cbl-procedural-skills-plaster-debridement-aseptic.md) [+W]
 - [More PBL than LBL students report satisfaction with improved self-study ability (RR = 1.44)](../claims/pbl-satisfaction-self-study-ability.md) [+W]
-- [For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone](../claims/pbl-tbl-best-practical-skills-scores-tace.md) [~W]
+- [For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone, with PBL plus TBL tested in only one study](../claims/pbl-tbl-best-practical-skills-scores-tace.md) [~W]
 - [More PBL than LBL students report satisfaction with improved thinking ability (RR = 1.42)](../claims/pbl-satisfaction-thinking-ability.md) [+W]
 - [Pooled PBL-vs-LBL effects show strong heterogeneity (I2 = 89.7%) attributed to different teachers, similar or same examination papers, and student groups over 100](../claims/heterogeneity-sources-pbl-cell-biology-meta-analysis.md) [~W]
 - [In the clinical medicine subgroup, PBL students' total examination scores were significantly higher than controls (Hedges' g = 2.086)](../claims/pbl-clinical-medicine-subgroup-scores.md) [~W]
-- [PBL improves comprehensive question scores compared with LBL (pooled SMD 0.53)](../claims/pbl-comprehensive-question-scores-smd-053.md) [+W]
+- [Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)](../claims/pbl-comprehensive-question-scores-smd-053.md) [+W]
 - [After removing five outlying studies identified by Galbraith plot, the PBL advantage persisted with low heterogeneity (Hedges' g = 0.592, I2 = 26.807%)](../claims/pbl-advantage-persists-after-galbraith-removal.md) [+M]
 - [In the five-year school system subgroup, PBL students' total examination scores were significantly higher than controls (Hedges' g = 1.571)](../claims/pbl-five-year-system-subgroup-scores.md) [~W]
 - [Students report higher teaching interest and satisfaction in PBL than in traditional teaching in orthopaedics education](../claims/pbl-higher-interest-satisfaction-orthopaedics.md) [+W]
@@ -206,28 +202,24 @@ At the curriculum level, the expectation of a small and variable average should 
 - [PBL-based teaching shows no advantage over LBL on operational skills in diagnostic imaging](../claims/pbl-no-advantage-diagnostic-imaging-skills.md) [~W]
 - [PBL is not statistically superior to conventional teaching for problem-solving in first-year students (p = 0.47), with the pooled effect tending toward conventional teaching](../claims/pbl-not-superior-problem-solving.md) [+W]
 - [PBL shows no statistically significant advantage for self-directed learning in first-year students (p = 0.34), with the pooled fixed-effect estimate inclined toward the conventional method](../claims/pbl-no-advantage-self-directed-learning.md) [-W]
-- [No single study affected the statistically significant PBL advantage in sensitivity analysis](../claims/pbl-advantage-robust-to-single-study-removal.md) [~W]
 - [PBL significantly increases clinical practice scores compared with traditional teaching in Chinese gynecology and obstetrics education (SMD 2.17)](../claims/pbl-increases-clinical-practice-scores-china-obgyn.md) [+W]
 - [Subgroup analyses by intervention duration and region reduce heterogeneity only for interventions longer than six months and Western countries, without significant PBL differences in any subgroup](../claims/pbl-subgroup-duration-region-heterogeneity.md) [~W]
 - [PBL teaching yields higher total scores than traditional teaching in orthopaedics education](../claims/pbl-higher-total-scores-orthopaedics.md) [~W]
-- [Students were generally satisfied with the PBL approach across the included studies](../claims/pbl-medical-psychology-student-satisfaction.md) [+W]
 - [Applying PBL widely in Chinese pediatric medical education is constrained by time demands, student knowledge-structure difficulties, and faculty and financial resources](../claims/pbl-adoption-barriers-chinese-pediatric-education.md) [~W]
-- [PBL improves theoretical knowledge scores in Chinese radiology education compared with traditional teaching (pooled SMD = 1.20)](../claims/pbl-higher-theoretical-scores-chinese-radiology.md) [+W]
-- [The pooled PBL advantage on DREEM was robust in sensitivity analyses excluding the largest, heaviest, and smallest studies](../claims/pbl-dreem-sensitivity-analysis-robust.md) [+W]
+- [Chinese radiology students taught with PBL score higher on theoretical knowledge tests than traditionally taught students (pooled SMD = 1.20, non-randomised studies)](../claims/pbl-higher-theoretical-scores-chinese-radiology.md) [+W]
 - [PBL significantly increases theoretical knowledge scores compared with LBL in Chinese pediatric medical education (SMD 1.16)](../claims/pbl-increases-theoretical-knowledge-scores-pediatric-china.md) [~W]
 - [Evidence for PBL's DREEM advantage comes from six small Chinese RCTs with randomization and blinding weaknesses](../claims/pbl-dreem-evidence-limited-chinese-rcts.md) [~W]
 - [PBL significantly increases skill scores compared with LBL in Chinese pediatric medical education (SMD 1.56)](../claims/pbl-increases-skill-scores-pediatric-china.md) [+W]
-- [PBL improves radiology skill (film reading) scores more strongly than theoretical scores (pooled SMD = 2.10)](../claims/pbl-higher-skill-scores-chinese-radiology.md) [~W]
+- [Chinese radiology students taught with PBL score higher on film-reading skill tests than traditionally taught students (pooled SMD = 2.10, non-randomised studies)](../claims/pbl-higher-skill-scores-chinese-radiology.md) [~W]
 - [Included RCT evidence is of generally low methodologic quality with high heterogeneity, limiting confidence in the PBL advantage](../claims/pbl-pediatric-rct-evidence-low-quality-heterogeneous.md) [-W]
 - [Questionnaire surveys in most included studies indicate positive PBL effects on learning interest, scope of knowledge, team spirit, and oral expression](../claims/pbl-questionnaire-positive-outcomes-radiology.md) [+W]
 - [PBL significantly increases case analysis scores compared with LBL in Chinese pediatric medical education (SMD 1.54)](../claims/pbl-increases-case-analysis-scores-pediatric-china.md) [-W]
 - [PBL+LBL significantly increases comprehensive ability scores compared with LBL alone](../claims/pbl-lbl-increases-comprehensive-ability-scores.md) [~W]
-- [PBL is associated with higher overall DREEM medical educational environment scores than LBL in randomized trials](../claims/pbl-higher-dreem-than-lbl.md) [+W]
+- [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](../claims/pbl-higher-dreem-than-lbl.md) [+W]
 - [Hybrid PBL+LBL pedagogy yields significantly higher comprehensive ability scores than LBL alone](../claims/pbl-lbl-hybrid-better-comprehensive-ability.md) [~W]
 - [PBL yields higher course examination pass rates than LBL in introductory Chinese undergraduate medical courses](../claims/pbl-higher-pass-rates-chinese-medical-courses.md) [+W]
 - [PBL improves knowledge scores in Chinese physical diagnostics education compared with traditional teaching (SMD = 0.76)](../claims/pbl-knowledge-scores-chinese-physical-diagnostics-meta-analysis.md) [~W]
 - [PBL yields higher course examination excellence rates than LBL in introductory Chinese undergraduate medical courses](../claims/pbl-higher-excellence-rates-chinese-medical-courses.md) [+W]
-- [Included PBL studies show very high heterogeneity, limiting generalizability of pooled effect sizes](../claims/pbl-meta-analysis-high-heterogeneity-limits-generalizability.md) [~W]
 - [PBL+LBL combination does not produce a significantly higher pass rate than LBL alone](../claims/pbl-lbl-combination-no-significant-pass-rate-gain.md) [-W]
 - [PBL improves skill scores in Chinese physical diagnostics education compared with traditional teaching (SMD = 1.46)](../claims/pbl-skill-scores-chinese-physical-diagnostics-meta-analysis.md) [+W]
 - [PBL advantage on knowledge scores holds in the five-year school-system subgroup (SMD = 0.90)](../claims/pbl-knowledge-five-year-system-subgroup.md) [~W]
@@ -237,24 +229,20 @@ At the curriculum level, the expectation of a small and variable average should 
 - [The PBL advantage over the conventional method held for modules with more adjectives but not for the noun-heavy modules 3 and 5 on recall](../claims/pbl-recall-advantage-moderated-by-word-class.md) [~W]
 - [Both the VM-enriched ePBL group and the traditional PBL group showed statistically significant achievement gains from pre-test to post-test](../claims/both-pbl-groups-significant-achievement-gains.md) [+W]
 - [Attitudes toward mathematics did not differ significantly between the VM-enriched ePBL group and the traditional PBL group after the intervention](../claims/vm-enriched-pbl-no-attitude-difference.md) [~W]
-- [The review attributes to a meta-analysis that PBL pharmacy students performed better on midterm (OR = 1.46) and final examinations (OR = 1.60) than traditional-learning students, with no difference in subjective evaluations](../claims/meta-analysis-pbl-pharmacy-exam-performance-advantage.md) [+W]
-- [Two aspects of the clinical PBL course drew relatively lower satisfaction: the self-directed-learning role required of students and the appropriateness of practice sites](../claims/lower-satisfaction-self-directed-role-and-practice-site.md) [~W]
-- [Descriptive gains in algebra achievement were largest for the blended learning group, followed by PBL and then TLM](../claims/bl-largest-descriptive-gain-algebra.md) [~W]
-- [Interviewed about small-group PBL, six pre-service teachers mentioned being open to new ideas, handling problems from different angles and imagining various solutions](../claims/pbl-small-group-creativity.md) [+W]
+- [A pharmacy PBL course study cites a meta-analysis in which PBL students performed better on midterm (OR = 1.46) and final examinations (OR = 1.60) than traditional-learning students, with no difference in subjective evaluations](../claims/meta-analysis-pbl-pharmacy-exam-performance-advantage.md) [+W]
+- [PBL pre-service teachers reported being open to new ideas, handling problems from different angles and imagining various solutions, which the author links to small-group work](../claims/pbl-small-group-creativity.md) [+W]
 - [PBL group pre-service teachers report challenging, creative, cognitive, affective, and group-related positive learning keys](../claims/pbl-positive-learning-keys-qualitative.md) [+W]
 - [Among surveyed students, PBL students moderately out-performed non-PBL students on grade A achievement (chi-square p=0.065)](../claims/pbl-grade-a-chi-square-surveyed.md) [~W]
 - [PBL scored lower than non-PBL on stimulating students to carry on learning, though not statistically significantly](../claims/pbl-lower-stimulated-carry-on-learning-null.md) [-W]
 - [PBL participants used the synthesizing-subject-matter and searching-for-supporting-details strategies significantly better than non-PBL participants](../claims/pbl-improves-subm-sdet-strategies.md) [+W]
-- [PBL participants completed problem-solving tasks cooperatively, with after-class discussion the most frequent task and up to 89% extending learning after class](../claims/pbl-task-self-reports-cooperative-problem-solving.md) [~W]
 - [Reading comprehension was significantly positively correlated with active English learning attitudes in the PBL group but not in the non-PBL group](../claims/rc-attitude-correlation-pbl-only.md) [~W]
-- [PBL participants spent significantly more weekly time reading English texts than non-PBL participants during the treatment](../claims/pbl-increases-out-of-class-reading-time.md) [~W]
+- [PBL participants reported spending significantly more weekly time reading English texts than non-PBL participants during the treatment](../claims/pbl-increases-out-of-class-reading-time.md) [~W]
 - [Both PBL formats improve knowledge versus conventional teaching](../claims/pbl-improves-knowledge-versus-conventional-teaching.md) [+W]
 - [Video-assisted PBL enhances self-directed learning readiness more than traditional PBL](../claims/video-assisted-pbl-enhances-self-directed-learning-readiness.md) [~W]
 - [Video-assisted PBL enhances academic self-efficacy more than traditional PBL](../claims/video-assisted-pbl-enhances-academic-self-efficacy.md) [~W]
 - [Integrated PBL and medical humanities teaching produced no significant between-group difference in post-intervention theoretical examination scores compared with LBL](../claims/integrated-pbl-humanities-no-difference-theoretical-scores.md) [~W]
 - [Video-assisted PBL yields higher pediatric nursing knowledge than traditional PBL and conventional teaching](../claims/video-assisted-pbl-higher-pediatric-knowledge.md) [~W]
 - [PBL-DeepSeek students achieve higher theoretical examination scores than traditionally taught students in a glaucoma clerkship](../claims/deepseek-pbl-higher-theory-scores-glaucoma.md) [+W]
-- [Students in the PBL-DeepSeek group report high satisfaction and would continue using the approach, but a minority worry about AI accuracy](../claims/deepseek-pbl-satisfaction-and-accuracy-concerns.md) [~W]
 - [Year 2 PBL collaboration networks are denser, more transitive, and have shorter average path lengths than Year 1 networks](../claims/year2-pbl-networks-denser-more-transitive-shorter-paths.md) [~W]
 
 ## Related Principles

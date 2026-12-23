@@ -52,6 +52,5 @@ Narrative literature review of Facebook in higher education. The review reports 
 - [Student-created Facebook groups support self-directed design learning and sharing of expertise outside the formal curriculum](sns-groups-support-informal-design-learning.md) — a narrower finding that bears on this claim
 - [Student-generated Facebook groups constitute a hidden curriculum that supports learning outside the formal design studio](student-generated-hidden-curriculum-sns.md) — a narrower finding that bears on this claim
 - [Facebook usage in higher education carries potential problems ranging from educators' dominance to privacy concerns](facebook-educator-dominance-privacy-concerns.md) — related
-- Social media usage in higher education continues to grow, and future empirical research on its educational role is warranted — related
 - [Facebook acted as part of the 'social glue' helping first-year students settle into university life, though most students did not see it as crucial to overcoming loneliness.](facebook-social-glue-settling-in.md) — related
 - [Facebook group interaction was reported to promote more participatory and reflective interactions among students and between students and teachers](facebook-support-promoted-participatory-reflective-interaction.md) — possibly the same claim (merge candidate)

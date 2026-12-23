@@ -17,7 +17,7 @@ sources:
 # Integrated model of multidimensional empathy education: inclusive literature as cognitive stimulus, creative drama as pedagogical mechanism
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article proposes an integrated pedagogical framework in which empathy is "cognitively initiated through literature and experientially transformed into emotional and behavioral outcomes through drama". Grounded in Davis's multidimensional model of empathy and Vygotsky's sociocultural framework, the model positions inclusive children's literature as a cognitive stimulus and source of meaning, while creative drama functions as a pedagogical tool that concretizes this cognitive process at emotional and behavioral levels. Eight thematic categories of inclusive content and a preparation-enactment-evaluation session structure operationalize the sequence.

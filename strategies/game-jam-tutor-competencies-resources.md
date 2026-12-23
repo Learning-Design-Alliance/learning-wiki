@@ -40,7 +40,7 @@ The article recommends tutors familiarized with video-game development who hold 
 
 ## Claims
 
-- [Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify](../claims/game-jams-develop-4c-skills.md) [+W]
+- [Adolescents in three game jams reported stronger critical thinking, creativity, communication and collaboration, though the gains are difficult to verify](../claims/game-jams-develop-4c-skills.md) [+W]
 
 ## Related Strategies
 

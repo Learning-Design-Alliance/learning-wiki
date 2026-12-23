@@ -42,7 +42,7 @@ Subgroup contrast from a separate latent growth curve HLM in which tier (1, 2 or
 > "Tier 2 students in the Dynamic RTI condition had significantly higher reading outcomes scores compared to students initially eligible for Tier 2 in Typical RTI, who by design only received Tier 2 if they did not respond to Tier 1 over the first or second session."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [First graders assigned to Dynamic RTI scored significantly higher on spring reading outcomes than students assigned to Typical RTI, with a moderate effect size of .36](dynamic-rti-beats-typical-rti-spring-reading.md) — a broader claim this one bears on

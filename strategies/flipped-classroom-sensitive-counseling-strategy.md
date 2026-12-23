@@ -41,7 +41,7 @@ The strategy assigns pre-class preparation (recorded audio lectures distributed 
 
 ## Claims
 
-- [The flipped classroom produced significantly higher post-intervention scores than microlearning for attitude, perceived behavioral control, and behavioral intention regarding sexual counseling](../claims/flipped-beats-microlearning-tpb-midwifery.md) [+M]
+- [Midwifery students at a flipped-classroom campus reported higher post-intervention attitude, perceived behavioral control and behavioral intention toward sexual counseling than students at a microlearning campus](../claims/flipped-beats-microlearning-tpb-midwifery.md) [+M]
 - [Between-group differences in subjective norms after the TPB-based interventions were not statistically significant](../claims/subjective-norms-no-between-group-difference.md) [~M]
 - [Within the flipped classroom group, self-rated scores for all four TPB constructs rose significantly from pre-test to post-test; within the microlearning group, self-rated attitude and behavioral intention scores rose significantly](../claims/within-group-tpb-gains-flipped-vs-micro.md) [+M]
 

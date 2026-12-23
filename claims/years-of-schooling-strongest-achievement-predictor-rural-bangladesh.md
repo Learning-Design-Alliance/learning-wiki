@@ -45,9 +45,6 @@ Adjusted multiple linear regression on 372 children from a community-based follo
 
 
 ## Related Claims
-- Difficult behaviour was negatively associated with reading only, and anthropometry was largely null in adjusted models, with WAZ the sole remaining anthropometric predictor — related
-- Children's IQ predicts reading and spelling scores but not math computation in rural Bangladeshi children aged 8–10 years — related
 - [Children enrolled in private schools scored higher in reading and spelling than children in government schools in rural Bangladesh](private-school-advantage-reading-spelling-rural-bangladesh.md) — related
 - [Short-term memory (digit span backward) positively predicts reading, spelling and math computation in rural Bangladeshi children](short-term-memory-predicts-achievement-rural-bangladesh.md) — related
 - [Older children within the 8–10 year range scored lower on reading, spelling and math computation, and the gender difference disappeared after adjustment](younger-children-higher-achievement-scores-rural-bangladesh.md) — related
-- Mothers' education predicts spelling and fathers' education predicts reading, but not math, in the fully adjusted model — related

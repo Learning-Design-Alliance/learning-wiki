@@ -17,7 +17,7 @@ sources:
 # Implement blended active learning with short aligned pre-class materials, recall-to-application in-class questions, and microteaching reserved for difficult concepts
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's forward-looking implementation recommendation for the blended model: "this model may be most effective when pre-class materials are short, focused, and directly aligned with in-class activities; when in-class questions are structured from simple recall to application; and when microteaching is reserved for difficult concepts that require instructor clarification." It is offered for undergraduate dental education topics requiring conceptual understanding and engagement.
@@ -41,9 +41,8 @@ The article's forward-looking implementation recommendation for the blended mode
 ## Claims
 
 - [Subgroup-level comparison of blended versus traditional teaching favored the blended arm but was highly imprecise and not statistically conclusive (p = 0.247)](../claims/blended-model-subgroup-comparison-inconclusive.md) [+W]
-- [A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)](../claims/high-mcq-score-proportions-blended-arm.md) [+W]
+- [A larger share of blended-arm than traditional-arm dental students scored 4 or higher out of 5 (88.7% vs. 61.9%), in an exploratory comparison of non-randomized groups that ignores subgroup allocation](../claims/high-mcq-score-proportions-blended-arm.md) [+W]
 - [Intervention-group students rated the blended model significantly higher than the traditional model on paired 10-point retrospective ratings (p < 0.001)](../claims/paired-ratings-blended-over-traditional.md) [+W]
-- [Intervention-group students reported favorable perceptions: 90.9% found the blended model useful, 86.4% reported better engagement, and 78.4% preferred the question-based model](../claims/perceptions-favor-blended-dental-model.md) [+W]
 - [Student-level post-test scores were descriptively higher in the blended arm (Hedges' g = 0.64), but this exploratory result does not account for subgroup allocation](../claims/student-level-exploratory-score-advantage-blended.md) [+W]
 
 ## Related Strategies

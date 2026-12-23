@@ -45,9 +45,8 @@ Open-label, parallel-group randomized controlled trial of 36 RT students (VR n=1
 
 
 ## Related Claims
-- [Both VR and conventional instruction produced substantial pretest-to-posttest declarative knowledge gains in CECT brain procedural workflow](both-methods-substantial-knowledge-gains-cect.md) — related
+- [Declarative knowledge scores on CECT brain workflow rose substantially from pretest to posttest with both VR and conventional document-based instruction](both-methods-substantial-knowledge-gains-cect.md) — related
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — related
-- [Experts and VR students rated the module highly for technology acceptance and satisfaction, and the knowledge test received maximal content validity](high-acceptance-satisfaction-validity-vr-module.md) — related
 - [A randomized controlled trial found VR and conventional 2D approaches both improved orthognathic diagnosis and treatment planning understanding with no significant difference between groups](vr-versus-conventional-orthognathic-planning-no-difference.md) — related
-- [Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities](vr-lecture-declarative-no-difference.md) — related
+- [Declarative (conceptual) knowledge scores after instruction did not differ significantly between VR and lecture groups](vr-lecture-declarative-no-difference.md) — related
 - [VR-360 education did not produce greater RT knowledge gains than conventional nurse-led education when guideline-based structured education was already provided](vr360-education-no-knowledge-advantage-radiation-therapy.md) — related

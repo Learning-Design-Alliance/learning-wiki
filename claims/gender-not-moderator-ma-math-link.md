@@ -75,7 +75,6 @@ Gender moderator analysis restricted to the 7 studies providing transferable cor
 ## Related Claims
 
 - [The ADHD–depression association does not significantly differ by sex, though point estimates are slightly stronger in females](adhd-depression-association-sex-interaction-null.md) — related
-- Gender does not moderate the club participation–GPA relationship in math or science — related
 - [Gender moderation of the math anxiety–STEM outcome relations did not reach traditional significance, though effects were near threshold (d ≈ .28)](gender-moderation-anxiety-stem-nonsignificant.md) — possibly the same claim (merge candidate)
 - [The relationship between possible GAD and GPA is moderated by gender: anxious females have lower GPAs while males show no significant difference](gad-gpa-moderated-by-gender.md) — related
 - [Patient characteristics (gender, IQ, anxiety/depression comorbidity) did not moderate between-group RT variability differences](patient-characteristics-do-not-moderate-rt-variability.md) — related

@@ -45,4 +45,3 @@ Testing challenge encountered by both teams, especially the high school students
 
 
 ## Related Claims
-- In the Salford PKI pilot, a single failed administrator installation caused half the external examiners to drop out and one entire department to achieve no result — related

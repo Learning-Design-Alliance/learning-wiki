@@ -17,7 +17,7 @@ sources:
 # Six-hour unit instructional sequence: input and modeling, guided practice, performance-based practice, formative feedback and reflection
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Each 6-hour learning unit follows a consistent sequence. The article allocates approximately 60 minutes to "input and teacher modeling of key instructional language," 120 minutes to guided practice of instructional commands, explanations, and classroom routines, about 150 minutes to micro-teaching and simulated teaching in small groups, and 30 minutes to formative feedback, peer discussion, and rubric-aligned structured reflection. The pattern operationalizes constructive alignment within an outcome-based curriculum.
@@ -38,7 +38,6 @@ Each 6-hour learning unit follows a consistent sequence. The article allocates a
 - observable instructional English performance, including giving commands, explaining physical activities, and managing classroom routines
 
 ### Claims
-- [High Rubric Rated Instructional English Behaviors Post Intervention](../claims/high-rubric-rated-instructional-english-behaviors-post-intervention.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

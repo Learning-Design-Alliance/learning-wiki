@@ -45,7 +45,7 @@ In the preregistered between-subjects experiment, the pairwise test between Answ
 
 
 ## Related Claims
-- [Full reasoning traces impaired task performance relative to both answer-only and summary-trace conditions in AI-assisted LSAT reasoning](full-traces-impair-ai-assisted-reasoning-performance.md) — related
+- [In AI-assisted LSAT reasoning, participants shown full reasoning traces from an open-weight model scored lower than participants shown only answers or summary traces from GPT-5](full-traces-impair-ai-assisted-reasoning-performance.md) — related
 - [Reasoning-trace exposure raised trust and hedonic appeal without performance benefits, shifting subjective appraisal of the interaction](trace-exposure-raises-trust-and-hedonic-appeal.md) — related
 - [Participants substantially overestimated their performance in all trace conditions, with the largest overestimation under full traces](overestimation-largest-under-full-traces.md) — related
 - [Full reasoning traces worsened calibration bias and Brier scores relative to both other conditions](full-traces-worsen-calibration-and-brier-scores.md) — related

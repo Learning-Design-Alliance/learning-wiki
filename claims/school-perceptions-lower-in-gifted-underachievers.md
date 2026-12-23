@@ -47,5 +47,4 @@ Review synthesis of perceptions-of-school findings (§4.3.3), mostly using SAAS-
 
 ## Related Claims
 - [Emotional factors show inconsistent associations with gifted underachievement, depending on the aspect of emotion measured](emotion-findings-inconsistent-gifted-underachievement.md) — related
-- Research on gifted underachievement focuses mainly on individual factors, with structural school-related factors under-researched — related
 - [Gifted underachievers consistently report lower motivation than gifted achievers across reviewed studies](motivation-lower-in-gifted-underachievers.md) — related

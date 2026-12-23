@@ -42,7 +42,7 @@ Descriptive comparison across conditions in the N=92 fixed-time experiment: "the
 > "within the 60-minute practice session, the control condition completed roughly 3.5 times as many problems as the open-ended condition (58.9 vs. 16.9), yet both showed similar observed learning gains (+9.3% vs. +9.4%)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: the printed t=2.06 for the NEI explanation effect gives a two-tailed p of about .042, not the printed .030; still below .05, so the claim stands
 
 ## Related Claims
 - [Practicing with AI was less effortful than practicing alone, with participants spending less time and logging fewer keystrokes](ai-practice-less-effortful-fewer-keystrokes.md) — related

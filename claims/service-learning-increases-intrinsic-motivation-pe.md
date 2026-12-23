@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Service-Learning significantly increases intrinsic motivation toward Physical Education but only in the intention-to-treat analysis
-description: Service-Learning significantly increases intrinsic motivation toward Physical Education but only in the intention-to-treat analysis
+title: "Student teachers’ self-reported intrinsic motivation toward Physical Education was higher after a Service-Learning project than before it in the intention-to-treat analysis but not the per-protocol analysis, in one group with no comparison group"
+description: "Student teachers’ self-reported intrinsic motivation toward Physical Education was higher after a Service-Learning project than before it in the intention-to-treat analysis but not the per-protocol analysis, in one group with no comparison group"
 id: service-learning-increases-intrinsic-motivation-pe
 status: review
 generated:
@@ -27,7 +27,7 @@ sources:
     rigour: 1
 ---
 
-# Service-Learning significantly increases intrinsic motivation toward Physical Education but only in the intention-to-treat analysis
+# Student teachers’ self-reported intrinsic motivation toward Physical Education was higher after a Service-Learning project than before it in the intention-to-treat analysis but not the per-protocol analysis, in one group with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
@@ -45,7 +45,7 @@ Sánchez-Polán, M., Martín-Carrasquilla, O., Santaolalla, E. & Fernández-Riva
 
 `q3 · i?` · `causal · r1`
 
-Intention-to-treat pre–post comparison of PLOC1 (intrinsic motivation) in the Service-Learning quasi-experiment. Table 3 reports median 23 (IQR 3.75) before and 26 (IQR 5.75) after; the printed "(p = 0.046)" is the only inferential statistic, so no effect size is stated.
+Intention-to-treat pre–post comparison of PLOC1 (intrinsic motivation) in the Service-Learning study, which followed one group with no comparison group. Table 3 reports median 23 (IQR 3.75) before and 26 (IQR 5.75) after; the printed "(p = 0.046)" is the only inferential statistic, so no effect size is stated.
 
 > "Additionally, a significant increase was reported in the dimension of PLOC1 after intervention in the ITT analysis (p = 0.046)."
 
@@ -60,8 +60,8 @@ Per-protocol row of Table 3 for the same outcome: descriptive medians 23 before 
 > "PLOC1 23 (3.75) 26 (5.75) 0.046* 23 (3) 26 (6) 0.073"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract's Rho = -0.37 (overall motivation and social justice awareness) and the conclusion's negative link between external regulation and mathematics attitudes appear in no table; the printed matrices give positive correlations for the first and non-significant values (-0.11, +0.21) for the second.
 
 ## Related Claims
 - [Autonomous motivation toward PE is positively associated with student teachers' socioeducational commitment after the intervention](autonomous-motivation-associated-socioeducational-commitment.md) — related
-- [Service-Learning significantly increases student teachers' socioeducational commitment, including awareness of social justice and socioeducational action](service-learning-increases-socioeducational-commitment.md) — related
+- [Student teachers’ self-reported socioeducational commitment, including awareness of social justice and socioeducational action, was higher after a Service-Learning project than before it, in one group with no comparison group](service-learning-increases-socioeducational-commitment.md) — related

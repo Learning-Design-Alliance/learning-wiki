@@ -35,7 +35,7 @@ Merino C, Pacheco G, Arenas-Martija A, Becerra R and Solís-Pinilla J (2025) Con
 
 `q2 · i?` · `review · r2`
 
-Narrative review synthesis citing Heppt et al. (2022) and Bernard and Dudek-Różycki (2020): CPD programs "that extend beyond short-term interventions—such as follow-up sessions and embedded support—are more likely to impact teaching practices".
+Systematic review (PRISMA 2020, 81 articles) with a narrative synthesis of themes, here citing Heppt et al. (2022) and Bernard and Dudek-Różycki (2020): CPD programs "that extend beyond short-term interventions—such as follow-up sessions and embedded support—are more likely to impact teaching practices".
 
 > "Programs that extend beyond short-term interventions—such as follow-up sessions and embedded support—are more likely to impact teaching practices (Heppt et al., 2022; Bernard and Dudek-Różycki, 2020)."
 

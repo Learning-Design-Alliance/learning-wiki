@@ -61,7 +61,6 @@ Writing prompts leverage the "generation effect": producing explanations and arg
 - [Experimental research on free writing's effectiveness for improving writing is inconclusive](../claims/free-writing-experimental-evidence-inconclusive.md) [~W]
 - [For the low-difficult text, oral explaining, written explaining, and retrieval practice yield comparable learning outcomes](../claims/low-difficult-text-no-modality-differences.md) [~W]
 - [After 8 weeks, the AWT experimental group scored significantly higher than the control group on all five writing criteria, with lower error count](../claims/awt-posttest-outperforms-traditional-writing.md) [+W] — attached 2026-11-01 from Nazife Burcu TAKIL (2016), which proposed "“Ask, write, throw” (AWT) peer question-exchange writing technique"; tests this page's relationship.
-- A week of reflective writing after a general chemistry lab experiment produces a statistically significant posttest increase compared to a control group [+W] — attached 2026-11-02 from Ng Sook Han et al. (2012), which proposed "Reflective writing intervention with seven guided prompts after chemistry lab experiments"; tests this page's relationship.
 
 ## The evidence by question
 

@@ -148,6 +148,5 @@ The review's synthesis of reported limitations across VR studies, naming cybersi
 - [IVR's primary benefits in higher education include enhanced skill acquisition, experiences, and learning outcomes](ivr-enhanced-skill-acquisition-experiences-outcomes.md) — related
 - [The review finds VR and AR can substantially enhance the educational experience when implemented thoughtfully](vr-ar-enhance-experience-when-thoughtful.md) — related
 - [VR in pharmacy education remains limited for practical skills and faces standardization, technical, and accessibility constraints](vr-pharmacy-education-limitations.md) — related
-- [Healthcare studies show growing AR/VR applications in clinical visualization, medical education, and procedure support](arvr-healthcare-growing-applications.md) — a broader claim this one bears on
 - [IVR implementation in health sciences education faces challenges of cybersickness, limited haptic feedback, high costs and inconsistent outcome measures](ivr-implementation-challenges-cybersickness-cost-outcome-measures.md) — a narrower finding that bears on this claim
 - [Novices training in VR without haptic feedback outperform the haptic-feedback group on completion time across all nine training sessions on the bimanual Ring Transfer task](vr-training-nc-outperforms-hc-all-sessions.md) — a narrower finding that bears on this claim

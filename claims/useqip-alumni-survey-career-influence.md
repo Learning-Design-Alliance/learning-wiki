@@ -50,7 +50,5 @@ Survey sent in early 2026 to all 198 alumni from 2018-2025, receiving 36 respons
 - [The scGY program affirmed or strengthened most participants' intent to pursue a healthcare career, while helping a few rule the path out](scgy-career-affirmation-and-exploration.md) — related
 - [A majority of surveyed former IAYC participants report that the camp influenced their career choice in some way](iayc-survey-career-choice-influence.md) — related
 - [UAT alumni report increased research interest and self-knowledge, and 91% of alumni with known status pursue STEM careers](uat-alumni-outcomes-interest-and-stem-retention.md) — related
-- Career plans stated after Masterclasses roughly align with current professions, with pronounced peaks in IT and physics and some respondents converging into physics or IT from other plans — related
 - [Post-program surveys show most students felt more likely to pursue STEM, more comfortable in university labs, and found the program appropriately challenging](discovery-survey-attitudes-comfort-pursuit.md) — related
-- More than 50% of Indian Astronomy Olympiad medalists over the past 25 years pursued a PhD in sciences or engineering — related
 - [A graduate astronomy course can reverse brain drain into brain gain by attracting professionals to posts in the host region and preparing students for diverse career paths](astronomy-graduate-course-brain-gain.md) — related

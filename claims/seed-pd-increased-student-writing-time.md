@@ -45,7 +45,3 @@ HLM analysis of teacher survey reports from 307 teachers in 42 schools found a p
 
 
 ## Related Claims
-- SEED PD increased frequency of teaching argument writing strategies — related
-- SEED PD did not change time spent teaching writing or length of writing assignments — related
-- SEED PD had no impact on student writing quality — related
-- SEED PD provided substantially more writing PD hours than control schools — related

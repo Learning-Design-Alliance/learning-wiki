@@ -66,4 +66,3 @@ Participants reported whisper network warnings against them with no legitimate r
 ## Related Claims
 - [POC in PER report being denied collaboration and professional network development opportunities](poc-per-collaboration-network-denial.md) — related
 - [POC in PER experience a hyper-awareness burden of potential racist incidents that white counterparts may not share](poc-per-hyperawareness-burden.md) — related
-- POC conference attendees face racism from businesses, individuals, and authorities at multiple stages of conference travel — related

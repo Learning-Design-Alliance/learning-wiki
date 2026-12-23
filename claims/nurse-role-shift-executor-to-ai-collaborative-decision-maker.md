@@ -49,6 +49,4 @@ Theme 2 of the interview study: after introduction of AI triage systems, central
 
 ## Related Claims
 - [Human-machine collaboration raises the demand for emergency nurses' critical thinking in recognizing AI output information](critical-thinking-demand-for-ai-output-recognition.md) — related
-- Human-machine collaboration enhances the humanistic care role of emergency nurses — related
-- Emergency nurses report that human-machine collaboration reduces their work pressure and improves clinical work efficiency — related
 - [Emergency nurses hold a cautious acceptance attitude toward human-machine collaboration and manually verify AI outputs](nurses-cautious-acceptance-verify-ai-outputs.md) — related

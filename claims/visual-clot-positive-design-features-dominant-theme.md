@@ -50,4 +50,3 @@ In the template-based coding of 77 participants' interview statements, "Positive
 - [The most common criticism of Visual Clot was its lack of a quantitative component](visual-clot-lacks-quantitative-component-criticism.md) — related
 - [No difference between Visual Clot and ROTEM temograms in correct overall coagulation therapy](visual-clot-no-difference-overall-coagulation-therapy.md) — related
 - [Anesthesia personnel perceived Visual Clot as intuitive and easy to learn, with survey medians differing significantly from neutral](visual-clot-perceived-intuitive-easy-to-learn.md) — related
-- Positive and negative statements about Visual Clot did not differ by participants' specialty or level of experience — related

@@ -45,7 +45,6 @@ Contingency-table analysis of perceived barriers from the 148-clinician survey. 
 
 
 ## Related Claims
-- Obstetricians use episiotomy less often than midwives for multiparous women, and a practice–belief gap exists for this group — related
 - [The training interventions were accompanied by reduced episiotomy rates, higher intact-perineum proportions, and — among primiparous women — an increase in second-degree tears](secondary-perineal-outcomes-shifted-after-training.md) — related
 - [Education programmes including perineal tear prevention training are associated with reduced severe perineal tear rates.](prevention-inclusive-training-reduces-tear-rates.md) — related
 - [Hands-on training of birth attendants in bimanual perineal support significantly reduced episiotomy rates among primiparous women in intervention hospitals](hands-on-bpst-training-reduced-episiotomy-rates.md) — related

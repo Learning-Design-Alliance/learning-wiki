@@ -48,5 +48,4 @@ Paired t-test pooling Pre phase data across all three experiments (n = 218 analy
 
 - [Calmness against unexploitable opponents rises when they are played in the context of exploitable, but not exploiting, opponents](calmness-transfers-from-exploitable-context.md)
 - [Loss-restlessness is not observed even in structured environments, though restlessness is generally higher against exploiting opponents](no-loss-restlessness-structured-contexts.md)
-- In win maximization, performance is more consistent following wins than losses in both repetition- and alternation-exploitable opponents — related
 - [Students with higher desire to win strategically selected lower-rated opponents for an easy win](strategic-winners-select-lower-rated-opponents.md) — related

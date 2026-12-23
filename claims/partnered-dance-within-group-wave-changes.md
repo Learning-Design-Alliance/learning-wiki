@@ -66,6 +66,5 @@ Welch two-sample t tests for conventional Latin dance (n = 70/71) and football (
 
 ## Related Claims
 - [The interpersonal trust group-by-wave interaction across partnered Latin dance, conventional Latin dance, and football was statistically significant after Holm adjustment, with a small effect size](partnered-dance-its-interaction-significant.md) — related
-- [Baseline teamwork perceptions and stress differed significantly across the three self-selected course groups, with marked sex imbalance between partnered dance and football](baseline-imbalance-selection-bias.md) — related
 - [The overall multivariate group-by-wave interaction did not reach significance, and interactions for depression, anxiety, stress, and teamwork perceptions were not statistically significant](null-interactions-distress-teamwork.md) — reports the opposite
 - [Post-course interpersonal trust and teamwork perceptions were negatively correlated with psychological distress, and were weakly but significantly positively correlated with each other](trust-teamwork-distress-correlations.md) — related

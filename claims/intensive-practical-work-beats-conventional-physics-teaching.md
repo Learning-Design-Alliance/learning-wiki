@@ -45,15 +45,13 @@ Quasi-experimental pre-test/post-test non-equivalent group study in ten Kenyan s
 
 
 ## Related Claims
-- Boys outperformed girls on physics post-tests in both the practical-work and conventional groups, and the experimental group's improvement was larger for boys — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [The inverted classroom produced a significantly higher post-test mean than the traditional classroom on the Work, Energy & Power topic (Test 2) in pre-university physics](inverted-classroom-significant-post-test-work-energy-power.md) — related
-- Activity-based teaching produced significantly higher post-test achievement than traditional lecture instruction in a higher-secondary education course — related
 - [The proposed technique of active means and active learning methods increases the level of the motivational component of learners' cognitive activity in physics teaching](active-technique-increases-motivational-component-physics.md) — related
-- [The transfer model's effect on problem solving was topic-specific: significant for level of sound intensity and Doppler effect but not for sound intensity](transfer-math-gains-topic-specific-sound-wave.md) — related
+- [Classes taught with the mathematics-transfer model solved problems better than conventionally taught classes on level of sound intensity and the Doppler effect, but not on sound intensity](transfer-math-gains-topic-specific-sound-wave.md) — related
 - [PhET simulation-based learning of oscillations and waves promoted higher motivation and better academic performance than traditional active methods without simulations in Secondary Education](phet-simulations-secondary-physics-motivation-performance.md) — related
 - [Experimental-group students significantly outperformed control-group students on post-test academic achievement](integrated-strategies-post-test-achievement-advantage.md) — related

@@ -48,14 +48,9 @@ Publication-bias analysis using Egger's regression test and Duval & Tweedie's tr
 
 - [School level shows a marginal moderating effect on motivational outcomes, with secondary students experiencing a lower motivating effect than primary students](school-level-motivation-moderating-effect-marginal.md)
 - [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — related
-- The text generation research field shows a small-study effect suggesting publication bias — related
 - [Publication bias is detected in the cross-sectional data set, and bias-corrected estimates are highly heterogeneous](publication-bias-cross-sectional-avg-data.md) — related
-- Publication-bias tests (Egger's test and trim-and-fill) indicate absence of publication bias for the overall effect and moderators — related
 - [Flipped classroom interventions show no reliable average gain in student satisfaction after bias correction](flipped-classroom-no-satisfaction-gain.md) — related
-- Trim-and-fill analyses suggest publication bias affected three of the four meta-analyses, indicating true mean effects may be lower than originally reported. — related
-- Publication bias affects several blended BOPPPS outcome syntheses but trim-and-fill does not change significance — related
 - [Publication bias and sensitivity checks do not overturn the positive effect of refutation text, though trim-and-fill lowers the estimate](refutation-text-publication-bias-minimal.md) — related
 - [Game-based learning in STEM education has a moderately positive effect on cognition, motivation, and behaviour, with stronger outcomes for primary school students](game-based-learning-moderate-effect-stem.md) — related
 - [Trim-and-fill correction leaves the overall effect of psychological skills training for archery players largely unchanged (adjusted ES = 0.398)](pst-archery-publication-bias-trim-fill.md) — related
-- Controlling for peer ability levels leaves the treatment effect estimates and teacher rank results unchanged — related
 - [Flipped classroom shows a significant positive effect on higher education students' learning outcomes (g = 0.45; 0.37 after trim-and-fill adjustment)](flipped-classroom-positive-effect-second-order-meta-analysis.md) — related

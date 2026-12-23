@@ -79,7 +79,3 @@ Mixed quantitative–qualitative expert review with seven experts in teacher edu
 - [Iterative expert content validation produced strong content validity for QISCIT, with average CVI rising to 0.97 and expert accuracy to 91% in the final 31-item version](qiscit-content-validity-cvi-097.md) — related
 - [Face and content validity of the C-Scale-I reached perfect indices (S-FVI/Ave = 1.00; S-CVI/Ave = 1.00)](c-scale-i-face-content-validity-perfect-indices.md) — related
 - [Expert panels rated the questionnaire's content validity as good, with S-CVI of 0.98 (knowledge) and 0.93 (attitude)](content-validity-s-cvi-knowledge-attitude.md) — related
-- [Experts and VR students rated the module highly for technology acceptance and satisfaction, and the knowledge test received maximal content validity](high-acceptance-satisfaction-validity-vr-module.md) — related
-- [Key Feature examination items met validity criteria and showed acceptable internal consistency for assessing surgical nursing reasoning](kf-exam-validated-reasoning-measure.md) — related
-- [Content, media, and language experts rated the project-based e-book highly valid, with all percentages above the 81% threshold and minor-revision recommendations](expert-validation-project-based-ebok-high.md) — related
-- Expert-judge validation found the online module's content and appearance acceptable (CVI and Kappa), while the problem situation's relevance items fell below the ideal standard and a second validation round could not be held — related

@@ -81,6 +81,7 @@ The chapter describes Hanawalt's (1937) experiment with geometric line drawings 
 > "A second group of subjects repeatedly recalled the drawings at each retention interval. Fig. 2 shows that in this repeated retrieval condition, there was little or no forgetting over time."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it

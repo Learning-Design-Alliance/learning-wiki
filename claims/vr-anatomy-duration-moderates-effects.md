@@ -42,10 +42,10 @@ Subgroup analysis by intervention duration across the 15 trials, reported in Tab
 > "VR interventions for at least 1 day had moderately-to-large effects on scores (SMD = 0.71; 95% CI 0.42–1.10, p < 0.001), whereas those which were < 1 day had only a small effect (SMD = 0.35; 95% CI 0.18–0.52, p < 0.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 (meta-regression) prints confidence intervals that do not fit their coefficients and standard errors, e.g. year −0.12, SE 0.20, CI −3.06 to 0.67; intervention −0.33, SE 0.79, CI −0.53 to 0.27. The residents' upper limit is 1.01 in the text and 1.79 in Table 2.
 
 ## Related Claims
-- [TBL effects on theoretical knowledge and practical skills are larger in interventions lasting more than 4 weeks](tbl-effect-larger-interventions-over-four-weeks.md) — related
+- [TBL effects on practical skills are larger in interventions lasting more than 4 weeks, but effects on theoretical knowledge are about the same](tbl-effect-larger-interventions-over-four-weeks.md) — related
 - [Short-duration (<24 weeks) interventions positively impact reading comprehension (SMD = 0.24)](short-duration-interventions-improve-reading-comprehension.md) — related
 - [Program intensity is a significant moderator: high-duration gloss interventions yield larger effects (ES = 1.48) than low-duration ones (ES = 0.57)](program-intensity-moderates-gloss-effect.md) — related
 - [Interventions lasting ≥24 weeks show larger effects on mathematics and overall academic achievement than shorter interventions](longer-interventions-improve-mathematics-and-overall-achievement.md) — related

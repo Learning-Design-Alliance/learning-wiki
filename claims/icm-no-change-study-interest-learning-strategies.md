@@ -87,4 +87,4 @@ Within-group LIST-K change in the ICM group on the repetition/memorising item; t
 - [ICM students reported higher active participation and motivation, but frontal-teaching students scored higher on deepening content outside class](icm-active-participation-mixed-outside-class.md) — related
 - [ICM students rated collaborative learning significantly higher than frontal-teaching students, with large effects](icm-higher-collaborative-learning-ratings.md) — related
 - [ICM students reported significantly higher preparation ratings than frontal-teaching students, with large effects on the overall preparation score](icm-higher-preparation-ratings-dental.md) — related
-- [ICM students became more open to innovative and digital teaching methods and valued combining digital and face-to-face teaching](icm-openness-digital-teaching-methods.md) — related
+- [ICM students' ratings of the importance of in-person teaching changed over twelve weeks, which the authors read as growing openness to digital formats](icm-openness-digital-teaching-methods.md) — related

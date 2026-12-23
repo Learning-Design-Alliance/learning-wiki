@@ -46,4 +46,4 @@ Experiment 2 matching test with brake materials: ANOVA gave F(2, 59) = 5.48, p <
 
 ## Related Claims
 - [Concurrent presentation outperformed successive large-bites presentation on retention, transfer, and matching in two multimedia learning experiments](concurrent-outperforms-large-bites-multimedia.md) — related
-- [Successive small-bites presentation performed equivalently to concurrent presentation and better than successive large bites on most learning measures](small-bites-equivalent-to-concurrent-multimedia.md) — related
+- [Successive small-bites presentation did not differ significantly from concurrent presentation, and beat successive large bites, on most learning measures](small-bites-equivalent-to-concurrent-multimedia.md) — related

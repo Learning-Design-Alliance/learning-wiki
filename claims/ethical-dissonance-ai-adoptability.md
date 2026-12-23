@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Ethical concerns about AI did not reduce students' willingness to adopt AI-based learning despite students reporting strong ethical concerns"
-description: "Ethical concerns about AI did not reduce students' willingness to adopt AI-based learning despite students reporting strong ethical concerns"
+title: "Medical students' ethical concerns about AI were not associated with their willingness to adopt AI-based learning"
+description: "Medical students' ethical concerns about AI were not associated with their willingness to adopt AI-based learning"
 id: ethical-dissonance-ai-adoptability
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Ethical concerns about AI did not reduce students' willingness to adopt AI-based learning despite students reporting strong ethical concerns
+# Medical students' ethical concerns about AI were not associated with their willingness to adopt AI-based learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
@@ -61,7 +61,7 @@ Regression analysis of predictors of adoptability (Table 9); the printed row "Et
 > "Ethical Concerns −0.019 0.056 −0.016 0.740 −0.130–0.093"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The overall AI-group score is printed as 68.70% in the text and abstract but 70.60% in Table 3.
 
 ## Related Claims
 - [Reported benefits of AI integration were efficiency, personalization, and engagement, while challenges were equity, ethics, and academic integrity](ai-integration-benefits-and-challenges.md) — related

@@ -69,9 +69,6 @@ Multinomial logistic regression covariate analysis of the four-profile solution.
 
 ## Related Claims
 - [Ethnoracially minoritized youth were more likely than White youth to be in the low-support and moderate-devoid-critical profiles than in the high general, cultural, & critical support profile](minoritized-youth-less-likely-highest-support-profile.md) — related
-- Profile composition differs by grade (older youth overrepresented in lower-support profiles) but is distributionally similar across ethnoracial background — related
 - [Adolescents' experiences of culturally relevant school support fall into four latent profiles varying across teacher support, cultural competence promotion, and critical consciousness socialization](four-culturally-relevant-school-support-profiles.md) — related
-- Most adolescents (83%) experience moderate-to-high culturally relevant school support, with few experiencing very low or very high levels — related
-- The four support profiles are characterized by distinct relative levels: one profile is low on all dimensions, and one profile is high on all three dimensions — related
 - [Lower academic self-efficacy is associated with membership of three less engaged momentary-engagement profiles and lower peer support with two, while educational goals and family support do not differ across the four profiles tested](self-efficacy-peer-support-predict-profile-membership.md) — related
 - [Students' gender, race, maternal education level, and social-economic ranking predicted latent profile membership](demographics-predict-noncognitive-profiles.md) — related

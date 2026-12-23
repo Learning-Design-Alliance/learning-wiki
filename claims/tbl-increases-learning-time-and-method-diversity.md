@@ -71,4 +71,3 @@ Questionnaire survey on learning methods within the trial: TBL students "employe
 - [TBL students report significantly higher classroom engagement than LBL students across all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — related
 - [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](gamified-fc-increases-preparation-intensity.md) — related
 - [Team-based learning is associated with significantly higher student engagement than traditional didactic lectures in nursing and midwifery higher education](tbl-higher-student-engagement-than-lectures.md) — related
-- Students in the metaverse-enhanced group spent 41% more time on learning activities than the control group — related

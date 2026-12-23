@@ -17,7 +17,7 @@ sources:
 # Virtual museum of Badajoz built in Delightex with three themed rooms (History, Monuments, Historical Figures)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A virtual museum of the city of Badajoz created with the Delightex platform, structured into three themed rooms: History (nine 360° scenes of historical locations with narrated content and excavation-style activities), Monuments (nine pictographic representations leading to 360° views with explanations and complementary activities), and Historical Figures (a roller-coaster-like experience including male and female figures, ending in an interactive game). Delightex "makes it possible to structure the experience into scenes or thematic spaces in which audio explanations, representative visual objects, and 3D models can be inserted." Students accessed it via Meta Quest 2 headsets or 360° screen navigation on personal devices.
@@ -38,7 +38,6 @@ A virtual museum of the city of Badajoz created with the Delightex platform, str
 
 ### Claims
 - [Vr Local Heritage Knowledge Gain Primary](../claims/vr-local-heritage-knowledge-gain-primary.md) [+M]
-- [Positive Student Perceptions Vr Heritage](../claims/positive-student-perceptions-vr-heritage.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

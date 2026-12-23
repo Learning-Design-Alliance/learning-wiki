@@ -64,4 +64,3 @@ Descriptive analysis of the four vocabulary tests (Table 5, Figure 1) for the co
 - [Concept grouping accuracy declined over the first two retention intervals then leveled off above chance, and research-methods knowledge remained around 75% correct verification with no systematic decline.](grouping-research-methods-retention-patterns.md) — related
 - [Delayed post-test scores were slightly lower but statistically significant, indicating vocabulary gains may be lost without reinforcement](delayed-posttest-gains-loss-without-reinforcement.md) — related
 - [Memorization improved from pretest to posttest but declined significantly by the 7-day retention test](poem-recall-gain-then-decline.md) — related
-- The study evaluated whether ecology learning extended beyond immediate recall through observation accuracy, environmental attitude, and delayed retention measures — related

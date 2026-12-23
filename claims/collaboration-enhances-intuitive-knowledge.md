@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Collaborative learners outperform individuals on intuitive knowledge, indicating collaboration rather than representation construction drives the advantage
-description: Collaborative learners outperform individuals on intuitive knowledge, indicating collaboration rather than representation construction drives the advantage
+title: "Collaborative learners scored higher on intuitive knowledge than individual learners from a separate experiment, whether or not they constructed a representation"
+description: "Collaborative learners scored higher on intuitive knowledge than individual learners from a separate experiment, whether or not they constructed a representation"
 id: collaboration-enhances-intuitive-knowledge
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Collaborative learners outperform individuals on intuitive knowledge, indicating collaboration rather than representation construction drives the advantage
+# Collaborative learners scored higher on intuitive knowledge than individual learners from a separate experiment, whether or not they constructed a representation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -29,7 +29,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Students in the collaborative learning setting obtained higher intuitive knowledge scores than individuals. [→ Kolloffel 2011](#kolloffel-2011)
-`q3 i?` Intuitive knowledge is enhanced by collaborative learning and not by constructing representations per se. [→ Kolloffel 2011](#kolloffel-2011)
+`q3 i?` The authors infer that intuitive knowledge is enhanced by collaborative learning and not by constructing representations per se; students were not randomly assigned to work together or alone. [→ Kolloffel 2011](#kolloffel-2011)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Kolloffel, B., Eysink, T. H. S., & de Jong, T. (2011). Comparing the effects of 
 
 `q3 · i?` · `causal · r2`
 
-ANCOVA on intuitive conceptual knowledge (max 8, covariates math grade and time-on-task) showed a large setting effect, F(1,201)=70.46, p<.001, favoring dyads over individuals.
+ANCOVA on intuitive conceptual knowledge (max 8, covariates math grade and time-on-task) showed a significant setting effect, F(1,201)=70.46, p<.001, favoring students who had worked in dyads. The collaborative and individual groups came from two experiments run in different years, and no effect size is printed.
 
 > "The ANCOV A showed that students in the collaborative learning setting obtained higher scores with respect to intuitive knowledge (F (1,201)=70.46, p<.001)."
 
@@ -48,6 +48,6 @@ ANCOVA on intuitive conceptual knowledge (max 8, covariates math grade and time-
 
 ## Related Claims
 - [Situational knowledge is fostered by collaboration, tool format, and tool-use, with arithmetical format outperforming textual](situational-knowledge-setting-format-tooluse.md) — related
-- [Collaborative inquiry learners obtain significantly higher post-test overall scores than individual learners](collaborative-inquiry-outperforms-individual-overall.md) — related
+- [Collaborative inquiry learners had significantly higher overall post-test scores than individual learners from a separate experiment](collaborative-inquiry-outperforms-individual-overall.md) — related
 - [No evidence for a mapping between representational format and enhancement of a specific kind of understanding](no-format-knowledge-type-mapping.md) — related
 - [Tool-using individuals show advantages on conceptual knowledge while collaborative learners spend less time-on-task](conceptual-knowledge-interaction-and-time-on-task.md) — related

@@ -47,4 +47,3 @@ Evidence from the author's phone interview with the Omnifam lead designer, an em
 ## Related Claims
 
 - [Industry-produced Alias ARGs were redundant add-ons with one-way ties to the TV series, providing no new backstory](industry-args-redundant-add-ons-alias.md)
-- The article argues STEM research and pedagogy are shaped by constructs of property, sovereignty, and personhood through the Academic Industrial Complex — related

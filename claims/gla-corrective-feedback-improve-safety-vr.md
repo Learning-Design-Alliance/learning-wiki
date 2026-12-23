@@ -74,7 +74,7 @@ Same safety analysis in the VR pipetting experiment: the mixed ANOVA showed "no 
 - [Serial dilution accuracy showed a small significant increase over time, but post-hoc tests detected no significant improvement in either group](serial-dilution-accuracy-small-time-effect.md) — related
 - [Exploratory correlations suggest embodiment was specifically relevant in the re-experiencing group, correlating with written procedural knowledge and post-test self-efficacy](embodiment-correlations-re-experiencing-group.md) — related
 - [Self-explaining led to significantly higher written procedural knowledge than re-experiencing, opposite to the hypothesized direction](self-explaining-better-written-procedural-knowledge.md) — related
-- [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](no-difference-operational-skills-usability.md) — related
+- [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — related
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
 - [Across all modalities, training interventions improved either performance or safety outcomes](training-interventions-improve-performance-or-safety-across-modalities.md) — a broader claim this one bears on
 - [Students in the VR group reported more positive learning experiences than controls across all 11 feedback items](vr-acupuncture-positive-learning-experience.md) — related

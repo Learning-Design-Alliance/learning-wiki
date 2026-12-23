@@ -46,9 +46,7 @@ Two-way repeated-measures ANOVA on task correctness (manipulation check) across 
 
 
 ## Related Claims
-- [Difficulty adaptation significantly reduced the variance of task correctness and perceived difficulty across learners](adaptation-balances-outcome-variance-across-learners.md) — related
-- [Only participants receiving major difficulty adaptation reported significant changes in perceived difficulty](difficulty-adaptation-perceived-difficulty-changes.md) — related
-- [ICL ratings track the manipulated complexity sequence: increasing across units in the increasing condition and decreasing in the decreasing condition](icl-ratings-track-complexity-sequence.md) — related
+- [Task correctness and perceived difficulty varied less across learners in difficulty-adapted game levels than in the basic levels before them](adaptation-balances-outcome-variance-across-learners.md) — related
+- [Only learners given the largest difficulty adaptations reported significant changes in perceived difficulty, and the changes were small](difficulty-adaptation-perceived-difficulty-changes.md) — related
 - [Major downward difficulty adaptation increases situational interest in game-based math learning, while major upward adaptation decreases it and minor adaptation has no effect](difficulty-adaptation-strength-direction-situational-interest.md) — related
 - [There is a boundary condition for adaptive difficulty effects: adaptation strength must surpass a threshold to influence motivational outcomes](difficulty-adaptation-strength-threshold-boundary-condition.md) — related
-- The goal difficulty intervention significantly decreased students' perceived goal difficulty relative to control — related

@@ -44,7 +44,7 @@ Wilcoxon rank sum test in Results Table 4 comparing theory scores of 60 clinical
 Problems in the article itself, found on checking this page against it: In the gender and grade subgroup results the paired medians are labelled "Clinical Medicine" and "Nanshan" where the two genders or two grades belong, so those printed medians cannot be assigned to a group from the text; only the stated directions are usable.
 
 ## Related Claims
-- [SBL interns outperformed LBL interns on all three theoretical assessments (pre-class, post-class, final)](sbl-higher-theoretical-scores-ct-interns.md) — related
+- [Interns taught with structured blended learning (SBL) scored higher than lecture-taught (LBL) interns on pre-class and post-class theory tests, and were reported to score higher on the final exam](sbl-higher-theoretical-scores-ct-interns.md) — related
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — related
 - [Both PBL-CBL and traditional teaching groups improve theoretical and skills scores after the course](both-groups-improve-scores-after-course.md) — related
 - [Objective test scores were higher under hybrid teaching overall, but the highest objective score occurred in the Class of 2019 rather than the best-performing Class of 2020](objective-scores-mixed-pattern-hybrid.md) — related

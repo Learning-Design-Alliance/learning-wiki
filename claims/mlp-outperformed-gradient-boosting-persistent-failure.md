@@ -47,5 +47,4 @@ Paired bootstrap model comparison on the student-disjoint test set for persisten
 
 ## Related Claims
 - [Secondary outcomes differed in predictability: near-term related-task performance was hardest while 7–28-day performance showed a longitudinal signal](secondary-outcomes-varied-predictability.md) — related
-- Simple classifiers (Logistic Regression, Naive Bayes) outperformed tree-based models on this small dataset — related
 - [Current-submission evidence and prior traces predict near-term persistent failure with moderate discrimination under student-disjoint evaluation](persistent-failure-moderate-discrimination-student-disjoint.md) — related

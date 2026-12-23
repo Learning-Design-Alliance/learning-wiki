@@ -43,7 +43,7 @@ Peer-reviewed Psychometrika application: the proposed model was fitted to a larg
 > "An application to a large sample of data for twenty vocabulary items shows excellent fit of the model according to a chi-square criterion."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Multiple category scoring is substantially more precise than dichotomous scoring for subjects of less than median ability, and about equally precise above the median](multiple-scoring-more-precise-below-median-ability.md) — related

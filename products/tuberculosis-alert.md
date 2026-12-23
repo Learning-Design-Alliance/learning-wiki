@@ -13,7 +13,7 @@ generated:
 # Tuberculosis Alert
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Tuberculosis Alert is a facilitator-guided cooperative educational board game developed by the Experimental Tuberculosis Unit of the Germans Trias i Pujol Research Institute to teach adolescents and the general population about tuberculosis.
@@ -24,7 +24,6 @@ Tuberculosis Alert is a facilitator-guided cooperative educational board game de
 
 ### Claims
 - [Post-intervention TB knowledge scores rose across overall, basic, and specific domains, with correct take-home-message answers reaching 70%](../claims/tuberculosis-alert-post-knowledge-gains.md) [+M]
-- [The intervention was positively received, with 65.7% of responding students rating the game five out of five](../claims/tuberculosis-alert-high-satisfaction.md) [+M]
 
 ## Related Products and Programmes
 -

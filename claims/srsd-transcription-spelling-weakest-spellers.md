@@ -63,7 +63,7 @@ Johnson–Neyman decomposition of the interaction revealed that "among students 
 > "among students with spelling pretest scores of 12.38 or below (i.e., 46% of the sample), after the intervention, SRSD + transcription students produced less misspellings than students in the SRSD + attention, B = -0.92, t = -2.00, p = .05."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The direction of the executive-function result needs a check: the example CHEXI items are worded as difficulties (5 = strongly agree), so a higher score would mean worse functioning unless reversed, yet the adjusted means are higher in both SRSD groups than in the wait list and the article reads them as better. It does not mention reverse scoring.
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it

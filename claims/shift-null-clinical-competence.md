@@ -46,5 +46,4 @@ Cross-sectional comparison by shift among the 270 nurses, of whom 83% worked rot
 
 ## Related Claims
 - [Nurses' age correlates positively with total clinical competence and its situation management, diagnostic functions, and work role dimensions](age-positive-correlation-clinical-competence-dimensions.md) — related
-- Educational level shows no significant effect on total clinical competence except a higher ensuring-quality score among master's-degree nurses — related
 - [No statistically significant associations between overall VHV competency classification and any demographic or occupational variable examined](vhv-competency-not-differentiated-by-demographics.md) — related

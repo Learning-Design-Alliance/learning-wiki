@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Post-course knowledge quiz scores rose from pre-course to post-course in nuclear medicine residents after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study
-description: Post-course knowledge quiz scores rose from pre-course to post-course in nuclear medicine residents after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study
+title: "Knowledge quiz scores rose from pre-course to post-course in residents rotating through a nuclear medicine department after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study"
+description: "Knowledge quiz scores rose from pre-course to post-course in residents rotating through a nuclear medicine department after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study"
 id: flipped-classroom-cbl-improves-nuclear-medicine-resident-quiz-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Post-course knowledge quiz scores rose from pre-course to post-course in nuclear medicine residents after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study
+# Knowledge quiz scores rose from pre-course to post-course in residents rotating through a nuclear medicine department after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,17 +37,16 @@ Ji Y, Zhang X, Han X, Xiong G, Chen X, Lu Y, Zhang Q, Sui S, Yang Z, Yu S, Xu W,
 
 `q2 · i?` · `causal · r1`
 
-Retrospective single-group pre/post analysis of 40 nuclear medicine residents using a 20-question knowledge test. The median correct response rate rose from 45.00% to 69.45%, with a significant difference (P = 0.0265). No control group was included, so improvements cannot be definitively attributed to the intervention.
+Retrospective single-group pre/post analysis of 40 residents rotating through a nuclear medicine department (9 from nuclear medicine, 25 from radiology, 6 from ultrasound) using a 20-question knowledge test. The median correct response rate rose from 45.00% to 69.45%, with a significant difference (P = 0.0265). No control group was included, so improvements cannot be definitively attributed to the intervention.
 
 > "After the class, 36 participants (90%, 36/40) took the knowledge test, resulting in an average score of 14.5 ± 3.989 points. The median correct response rate rose to 69.45%. A significant difference in correct response rates between pre- and post-test was observed (P = 0.0265)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics that cannot be right: Likert SDs too small for their means (4.91 ± 0.08, 4.89 ± 0.09 and 4.38 ± 0.31 on whole-number ratings from 36 people), and 'all P < 0.001' in the text against Table 2, where 7 of 20 items are not significant.
 
 ## Related Claims
 - [Correct-response rates rose on most, but not all, concept and application items after a flipped classroom combined with CBL, in an uncontrolled pre-post comparison](flipped-classroom-cbl-improves-concept-and-application-questions.md) — related
 - [Lower-baseline residents show larger score gains after flipped classroom combined with CBL](flipped-classroom-cbl-larger-gains-lower-baseline-residents.md) — related
-- [On a pre-course test, residency trainees in a nuclear medicine course scored above 90% on some conceptual items but below 65% on several treatment-application items, with wide variation across items](pre-course-test-reveals-application-deficit-traditional-teaching.md) — related
 - [Trainees report high satisfaction with flipped classroom combined with CBL but flag pre-class time burden](flipped-classroom-cbl-satisfaction-pre-class-time-burden.md) — related
 - [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — a broader claim this one bears on
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — related

@@ -42,7 +42,7 @@ One-way between-group ANCOVA with pre-test scores as covariate, in the same rand
 > "After adjusting for pre-test scores, there was a significant difference between the groups on post-test transfer scores, with the ABM group outperforming significantly on the transfer problems compared to the visualization video group (F(1, 24) = 83.841, p =.007, partial η2 =.269; see Fig. 5)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit each other: F(1, 24) = 83.841 is given with p = .007 and partial eta squared = .269, which imply F of about 8.8 (a likely misplaced decimal point); several chi-square values for a 2 x 2 table with n = 27 are about 29.6, above the maximum of 27, and phi = 1 is given where the text says "a few" video students also made causal inferences.
 
 ## Related Claims
 - [Undergraduate students learning nanoscience with agent-based models show greater gains in explanatory knowledge than students learning with visualization videos](abm-greater-explanatory-knowledge-gains-nanoscience.md) — related

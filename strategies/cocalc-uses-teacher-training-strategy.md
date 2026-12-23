@@ -51,4 +51,4 @@ The article concludes that cloud services may be purposely used in science and m
 -
 
 ## Key Sources
-- Maiia Marienko and Kateryna Bezverbna. (2020). The Key Features of the CoCalc Cloud Service Use in the Process of Mathematics and Science Teachers Training. https://creativecommons.org/licenses/by/4.0/
+- Maiia Marienko and Kateryna Bezverbna. (2020). The Key Features of the CoCalc Cloud Service Use in the Process of Mathematics and Science Teachers Training. [doi:10.55056/ceur-ws.org/vol-2732/20201141.pdf](https://doi.org/10.55056/ceur-ws.org/vol-2732/20201141.pdf)

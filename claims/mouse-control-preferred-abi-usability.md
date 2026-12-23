@@ -57,7 +57,7 @@ Open-questionnaire preference responses analyzed with a chi-square test of indep
 > "90.0% of the patients reported a preference for mouse controls, 10% of the patients reported a preference of keyboard control and 0% of the patients did not have a clear preference"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right: r = -1.12 for the instruction comparison, and F(1,12) = 0.13 with p = 0.27 and partial eta squared = 0.10 for feedback timing (that p and eta squared fit F of about 1.3).
 
 ## Related Claims
 - [Cumulative versus delayed feedback timing does not affect performance or motivation in a navigation training game for acquired brain injury patients](feedback-timing-no-effect-navigation-game.md) — related

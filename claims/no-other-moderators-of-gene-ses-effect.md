@@ -47,6 +47,4 @@ Meta-regression moderator tests restricted to the childhood subsample (k = 36), 
 
 ## Related Claims
 - [The difference in G × SES effect magnitude between US and non-US studies is statistically significant](cross-national-difference-gene-ses-significant.md) — related
-- Composite SES indices predict phonological awareness more strongly than single SES indicators — related
-- Age moderates the vocabulary-to-reading paths (effects increase with age) but not the fluency model or any SES paths — related
 - [The relationship between socioeconomic resources and children's cognitive development strengthens from infancy to a peak around age 4–4½, then weakens slightly by kindergarten entry.](ses-cognitive-relationship-peaks-prekindergarten.md) — related

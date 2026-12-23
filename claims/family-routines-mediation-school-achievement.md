@@ -45,7 +45,6 @@ G-formula mediation analysis (Model 1) testing family routines in early and mid-
 
 
 ## Related Claims
-- Child intelligence partially mediates the association between parental education and child school achievement, accounting for about 42% of it — related
 - [Harsh parenting and corporal punishment did not mediate the association between parental education and child school achievement](no-harsh-parenting-mediation-achievement.md) — related
 - [No sequential (joint) mediation through early parenting and later child intelligence, or early intelligence and later parenting, was found](no-sequential-mediation-parenting-iq.md) — related
 - [Harsh parenting and corporal punishment were negatively associated with child intelligence, while family routines were not related to child IQ](harsh-parenting-lower-child-iq.md) — related

@@ -45,6 +45,6 @@ Informal skill assessment of a self-selected subgroup of 15 delegates who remain
 
 
 ## Related Claims
-- [Animations appear to pacify learners: static-picture groups navigated far more actively than the animation group](animations-pacify-learners-navigation-imbalance.md) — related
+- [Learners given static pictures made about four times as many navigation actions as learners given an animation, which the authors read as animations pacifying learners although the counts are not directly comparable](animations-pacify-learners-navigation-imbalance.md) — related
 - [Learner flow control over animations is rarely used, and the authors report no correlation between its use and knowledge-test results although the printed Spearman r is 0.464](flow-control-unused-no-learning-correlation.md) — related
 - [Knowledge of bronchoscopy rose among non-physician critical care staff from pre-test to post-test after a one-day simulation-based workshop in one uncontrolled pre-post study](one-day-bronchoscopy-workshop-nonmd-knowledge-gains.md) — related

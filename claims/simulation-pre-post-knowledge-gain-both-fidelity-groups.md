@@ -47,7 +47,7 @@ Assessor-blinded randomized controlled trial with 32 sixth-semester nursing stud
 ## Related Claims
 - [High-fidelity simulation did not outperform medium-fidelity simulation on clinical skills for pressure-injury management (p = 0.853; d = 0.076)](high-fidelity-no-skills-advantage-pressure-injury.md) — related
 - [No significant Group × Time interaction in theoretical knowledge: knowledge gains occurred similarly in high- and medium-fidelity groups](no-group-time-interaction-knowledge-fidelity.md) — related
-- [Simulation-based radiology training significantly improves procedural sequencing knowledge from pretest to posttest among medical technical assistant trainees](simulation-radiology-training-improves-procedural-sequencing.md) — related
+- [Medical technical assistant trainees ordered the steps of a radiology procedure more accurately after a computer simulation than before it, in one study without a control group](simulation-radiology-training-improves-procedural-sequencing.md) — related
 - [High-fidelity simulation improved pharmacology learning and retention compared to low-fidelity and sham groups](high-fidelity-simulation-improves-pharmacology-retention.md) — related
 - [Both E-book app and conventional lecture training significantly improved nurses' pressure-injury knowledge, attitudes, and confidence within groups](both-formats-improved-pi-outcomes.md) — related
 - [Theoretical knowledge and practical skills scores rose from pretest to posttest under both traditional teaching and debriefing-based simulation in bone marrow aspiration training](both-methods-improve-pre-post-bone-marrow.md) — related

@@ -42,7 +42,7 @@ Same quasi-experimental pre-post control group study with 80 learners in VR (n =
 > "and frustration (M = 30.4vs. 44.8, p < .001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Learner Variables
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — outcome: measured as an outcome of the instruction studied

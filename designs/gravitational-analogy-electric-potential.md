@@ -64,4 +64,4 @@ The article develops an analogy between a mass in a homogeneous gravitational fi
 -
 
 ## Key Sources
-- Bodensiek, O., Sonntag, D., Glawe, I., & Müller, R. (2006). 3D-Printable Height Models for DC Circuits. https://www.google.com/search?q=%223D-Printable+Height+Models+for+DC+Circuits%22
+- Bodensiek, O., Sonntag, D., Glawe, I., & Müller, R. (2006). 3D-Printable Height Models for DC Circuits. [doi:10.48550/arxiv.1805.02522](https://doi.org/10.48550/arxiv.1805.02522)

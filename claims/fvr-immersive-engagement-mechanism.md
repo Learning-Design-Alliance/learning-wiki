@@ -47,7 +47,5 @@ Authors' interpretation in the Discussion of why the experimental group outperfo
 
 ## Related Claims
 - [FVR-based cultural learning produces significantly higher cultural literacy than video learning media in elementary students](fvr-improves-cultural-literacy-vs-video.md) — related
-- Students report very high interest in cultural learning when using the FVR application — related
-- Students report very high satisfaction with the FVR application in cultural learning — related
 - [Learners' buy-in to a realistic, immersive educational experience ('being' rather than 'pretending') enables agentic engagement](being-not-pretending-enables-agentic-learning.md) — a broader claim this one bears on
 - [Realism of technology is a prominent enabler of critical thinking development in technologically supported SBL, mapped to the information quality dimension of the D&M IS Success Model](realism-enabler-critical-thinking-sbl.md) — a broader claim this one bears on

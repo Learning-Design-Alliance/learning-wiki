@@ -51,4 +51,3 @@ Scoping review of eight studies, all cross-sectional and mostly self-report, mos
 
 ## Related Claims
 - [PBL is associated with perceived improvements in critical thinking and communication skills among undergraduate medical students in both resource-limited and resource-rich settings](pbl-associated-perceived-critical-thinking-communication-improvements-medical-students.md) — a broader claim this one bears on
-- All eight included studies were cross-sectional, conducted in Asia, and most lacked a comparator — related

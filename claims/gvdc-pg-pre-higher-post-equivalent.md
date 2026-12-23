@@ -64,6 +64,5 @@ Same between-group analysis of score gains: the article reports improvements wer
 
 
 ## Related Claims
-- [Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).](gvdc-knowledge-gains-both-groups.md) — related
+- [Knowledge scores were significantly higher after than before completing a gamified virtual dental clinic in both undergraduate and postgraduate dental learners (P < 0.001), with no comparison group](gvdc-knowledge-gains-both-groups.md) — related
 - [Both undergraduate and postgraduate participants rated the GVDC positively on usefulness, ease of use, and enjoyment, with no statistically significant differences between groups (P > 0.05).](gvdc-positive-perceptions-no-group-differences.md) — related
-- [Undergraduates rated perceived enjoyment most positively while postgraduates rated it least positive, with learning-process enjoyability the lowest-rated single item among postgraduates.](gvdc-enjoyment-divergence-ug-pg.md) — related

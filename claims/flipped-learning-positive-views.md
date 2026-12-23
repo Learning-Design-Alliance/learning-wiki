@@ -53,4 +53,3 @@ Across the 80 studies, students and teachers reported positive views of flipped 
 - [OLM students reported self-paced viewing as beneficial for retention and motivation, and studied longer than the scheduled lecture time](olm-self-paced-benefits-and-study-time.md) — a narrower finding that bears on this claim
 - [Students most valued interaction with peers and educators and flexibility of digital resources, while long seminars and preparation load were the most common complaints](flipped-classroom-positive-negative-factors-physiotherapy.md) — related
 - [Students most often cited time management among the flipped classroom's effects on their self-directed learning readiness](sdlr-qualitative-themes-time-management-f41.md) — related
-- Pre-service teachers viewed the flipped IEP course as supporting permanence, understandability, enjoyable practice-based learning and increased classroom interaction — a narrower finding that bears on this claim

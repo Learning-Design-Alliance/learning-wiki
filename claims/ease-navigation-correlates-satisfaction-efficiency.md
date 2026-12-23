@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Ease of navigation correlates strongly with satisfaction about navigation design and efficiency of performing tasks
-description: Ease of navigation correlates strongly with satisfaction about navigation design and efficiency of performing tasks
+title: "Users who rate Moodle as easy to navigate also report more satisfaction with its navigation design and more efficient task performance"
+description: "Users who rate Moodle as easy to navigate also report more satisfaction with its navigation design and more efficient task performance"
 id: ease-navigation-correlates-satisfaction-efficiency
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Ease of navigation correlates strongly with satisfaction about navigation design and efficiency of performing tasks
+# Users who rate Moodle as easy to navigate also report more satisfaction with its navigation design and more efficient task performance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Ease of navigation has a significant positive relationship with satisfaction about navigation design (0.803) and efficiency of completing the task (0.989). [→ Raheela Arshad 2016](#raheela-arshad-2016)
+`q2 i?` Users' ratings of ease of navigation correlated positively with their ratings of satisfaction about navigation design (0.803) and of how far navigation helped them perform tasks efficiently (0.989). [→ Raheela Arshad 2016](#raheela-arshad-2016)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Pearson correlation analysis of survey responses from both universities collecti
 > "Results (TABLE XXI) indicate that ease of navigation has a significant relationship with satisfaction about navigation design i.e. 0.803 and efficiency of completing the task i.e. 0.989."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed tables are unreliable: Table XX, given as the 10 teachers' difficulty ratings, repeats the 140 students' ratings in Table XV figure for figure, so the claim teachers-quiz-creation-difficult rests on the text only; Table IX counts more respondents (for example 83 students at U1) than the 72 reported; and r = 0.989 between two single Likert items is implausibly high.
 
 ## Related Claims
 - [All seven navigation factors of the framework correlate positively with ease of navigation and satisfaction about navigation design](seven-navigation-factors-correlate-ease-satisfaction.md) — related

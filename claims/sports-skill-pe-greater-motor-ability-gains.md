@@ -44,7 +44,7 @@ ANCOVA of the 12-week cluster RCT (n = 62 junior high students in fitness, sport
 
 
 ## Related Claims
-- [PE intervention type did not significantly affect motor skill or motor cognition outcomes](pe-type-no-effect-ms-mc.md) — reports the opposite
+- [PE program type did not significantly affect motor skill, and results for motor cognition were mixed](pe-type-no-effect-ms-mc.md) — reports the opposite
 - [Sports skill instruction produced greater physical fitness gains, with a significant gender difference in physical fitness](sports-skill-pe-greater-physical-fitness-gains.md) — related
 - [Multisport enriched PE produces no differential improvement in sport-specific basketball and soccer skills beyond a time effect in both groups](multisport-enriched-pe-no-sport-specific-skill-effects.md) — reports the opposite
 - [A multisport enriched PE intervention improves fundamental motor skill competence in fifth graders while traditional PE shows deterioration](multisport-enriched-pe-improves-motor-competence-grade5.md) — related

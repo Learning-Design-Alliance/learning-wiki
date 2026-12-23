@@ -67,13 +67,7 @@ Drawing on the fourth national report (cycle 2006-2007), the article states that
 ## Related Claims
 - [The SEP Ciencias II work guide packs many expected learnings into few class hours (e.g., 5 learnings in 6 hours for Block 1 and 8 in 5 hours for Block 2), which teachers find hard to cover](ciencias-ii-guide-overloaded-sequences.md) — related
 - [Inexperienced teachers report having an insufficient repertoire of classroom management strategies for misbehaving students](inexperienced-teachers-insufficient-management-repertoire.md) — related
-- All three participant groups commonly recommend training teachers to use the computer to support their teaching — related
-- Unannounced SEP supervision visits led teachers and students to simulate reform-consistent classroom behavior, as documented in the fifth national report's observation records — related
-- The 2006 reform concentrated physics, previously taught across three secondary years, into a single second-grade course (Ciencias II) with 6 hours per week, raising teacher concern about fostering interest in one school cycle — related
 - [A threefold staff development plan of immersion, peer monitoring and review, and manual contribution supported instructors' implementation of cooperative learning structures](threefold-cooperative-learning-staff-development-plan.md) — related
 - [The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to implementing simulations in K-12](teacher-time-confidence-barriers-simulation-implementation.md) — related
 - [Las micro-credenciales apoyaron la práctica profesional de una educadora como desarrollo profesional a propio ritmo](microcredentials-self-paced-educator-pd-testimonial.md) — related
 - [Los estudiantes de secundaria tienen dificultades persistentes para reconocer los cambios observables en el movimiento aparente del Sol y los momentos singulares del año](students-difficulties-solar-movement-observable-changes.md) — related
-- [The expert-presenter model is the most prevalent staff development model, with most activities brief](expert-presenter-model-most-prevalent.md) — related
-- Directors of pupils' project and research works report that about 50% of school children lack skills to self-dependently propose hypotheses, plan activity, search and analyze information, and present results — related
-- Qualification program content covers organizational information, learning objectives, and didactic methods, with examiner training offered for the practical year — related

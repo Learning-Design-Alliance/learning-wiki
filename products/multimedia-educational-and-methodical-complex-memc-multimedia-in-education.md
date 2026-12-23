@@ -13,7 +13,7 @@ generated:
 # Multimedia educational and methodical complex (MEMC) “Multimedia in education”
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (3 causal), `q2`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A multimedia educational and methodical complex developed for Informatics teacher-training courses to support classroom instruction and students’ independent study of multimedia tools.
@@ -24,7 +24,6 @@ A multimedia educational and methodical complex developed for Informatics teache
 
 ### Claims
 - [The multimedia-based methodology produced a significantly higher share of students reaching high and medium levels of the integrative cognitive independence indicator than traditional teaching](../claims/multimedia-methodology-higher-integrative-cognitive-independence.md) [+W]
-- [The multimedia tool was reported to motivate students and support positive attitudes toward the course](../claims/mbio-motivates-and-positive-attitudes.md) [+W]
 - [In a quasi-experiment with navigation cadets taught with a diversified set of course materials, professional motivation was reported to grow more than cognitive and activity-based criteria](../claims/motivation-outpaces-cognitive-activity-criteria-diversified-emc.md) [+M]
 
 ## Related Products and Programmes

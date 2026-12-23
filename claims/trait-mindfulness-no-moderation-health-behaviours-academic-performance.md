@@ -49,4 +49,3 @@ Linear regression Model 2 (N = 540) including covariates, all health behaviours,
 - [Fruit and vegetable consumption is significantly associated with academic performance amongst university students when all predominant health behaviours are considered simultaneously](fruit-vegetable-consumption-associated-academic-performance-university-students.md) — related
 - [Moderate-to-vigorous physical activity shows no significant association with academic performance in this sample](physical-activity-no-association-academic-performance.md) — related
 - [Pharmacological neuroenhancement is significantly associated with lower academic performance in bivariate and step-3 analyses](pharmacological-neuroenhancement-lower-academic-performance.md) — related
-- No significant sex interactions were found between sex and any of the three movement behaviours in relation to academic performance, so analyses were performed on the entire sample — related

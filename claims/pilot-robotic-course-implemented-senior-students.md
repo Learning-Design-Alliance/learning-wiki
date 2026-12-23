@@ -52,4 +52,3 @@ Feasibility study at one institution using a loaned da Vinci Xi trainer for thre
 - [All 20 enrolled residents completed the full simulation-based mastery learning program for nasolacrimal duct probing](sbml-nasolacrimal-probing-feasibility-completion.md) — related
 - [Eye-tracking-based VR feedback with simulated ED interruptions was feasible to implement in a pilot trial](eye-tracking-vr-feedback-feasibility-pilot.md) — related
 - [After three days of intensive simulator training, most participants who attempted the final anastomosis completed it, but only a minority reached advanced analytic scores](anastomosis-success-after-three-day-course.md) — related
-- Trainee feedback on the programme was highly positive, with a median score of 5 (IQR 0.75) across questionnaire sections — related

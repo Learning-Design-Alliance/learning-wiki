@@ -45,8 +45,7 @@ Descriptive dropout analysis; the article states "The dropout sample was too sma
 
 
 ## Related Claims
-- [Technical confidence using digital learning tools is positively associated with lower distraction levels among online learners](technical-competency-associated-lower-distraction.md) — related
+- [Technical confidence using digital learning tools co-occurred with lower distraction among online learners, but the association was very weak and not significant (phi = −0.072, p = .098)](technical-competency-associated-lower-distraction.md) — related
 - [First-year medical students who completed an integrated blended-learning course scored higher on a video-based shoulder examination than students in a lecture-and-self-study control group](integrated-blended-learning-improves-shoulder-exam-performance.md) — related
-- T1 dropout was largely non-selective: gender, age and patient experience were not significantly associated with dropout, though T1 participants had slightly higher T0 self-assessments on three items — reports the opposite
 - [Students who dropped out before endline had lower baseline math scores than completers, though age and gender did not differ](rori-study-attrition-baseline-difference.md) — related
 - [Study attrition was correlated with lower achievement on the National Board of Medical Examiners subject exam](attrition-correlated-lower-nbme-achievement.md) — related

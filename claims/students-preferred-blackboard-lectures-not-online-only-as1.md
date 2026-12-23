@@ -46,7 +46,6 @@ Ex ante survey AS1 (n = 445 students) reported by the article: students "express
 
 ## Related Claims
 - [Only 18% of the 1011 students chose to follow lectures exclusively online in the binding ex ante survey AS2](eighteen-percent-students-chose-exclusively-online-as2.md) — related
-- 69% of professors opted for blended teaching and 91% agreed with the staggered timetable (AP1) — related
 - [Students at DICAM preferred synchronous online lectures with recordings available afterwards, expressed in the ex ante survey AS1](students-preferred-synchronous-lectures-with-recordings-as1.md) — related
 - [Students in a large analytical chemistry course preferred synchronous videoconference lectures over pre-recorded asynchronous lectures](students-prefer-synchronous-lectures-large-course.md) — related
 - [Nursing students during COVID-19 confinement clearly preferred face-to-face teaching over e-learning, while evaluating synchronous videoconferences as the best online methodology](nursing-students-prefer-face-to-face-videoconference-best.md) — related

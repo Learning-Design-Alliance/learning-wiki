@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Locally deployed AI-enhanced lecture videos produced significantly higher perceived educational clarity than standard faculty-recorded videos in pediatric surgery teaching (d = 1.24)
-description: Locally deployed AI-enhanced lecture videos produced significantly higher perceived educational clarity than standard faculty-recorded videos in pediatric surgery teaching (d = 1.24)
+title: "Trainees shown AI-enhanced lecture videos rated educational clarity higher than trainees shown standard faculty-recorded videos in pediatric surgery teaching (d = 1.24)"
+description: "Trainees shown AI-enhanced lecture videos rated educational clarity higher than trainees shown standard faculty-recorded videos in pediatric surgery teaching (d = 1.24)"
 id: ai-enhanced-videos-higher-educational-clarity
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Locally deployed AI-enhanced lecture videos produced significantly higher perceived educational clarity than standard faculty-recorded videos in pediatric surgery teaching (d = 1.24)
+# Trainees shown AI-enhanced lecture videos rated educational clarity higher than trainees shown standard faculty-recorded videos in pediatric surgery teaching (d = 1.24)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -42,11 +42,11 @@ Quasi-experimental post-test-only study of 240 participants (120 per condition) 
 > "Mean overall clarity was 4.52 (SD 0.46) AI-enhanced versus 3.88 (SD 0.58) standard, representing difference of 0.64 points (95% CI 0.51–0.77; t = 11.37, p < 0.001) and very large effect size (Cohen’s d = 1.24"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The clarity comparison prints t = 11.37, but its means, SDs and group sizes give about 9.5; the CI and d fit the lower value.
 
 ## Related Claims
 - [Locally deployed AI-enhanced video production reduced per-video costs by 72–94% relative to traditional professional studio production](ai-enhanced-video-production-72-94-percent-cost-reduction.md) — related
-- [AI-enhanced videos produced significantly higher short-term knowledge acquisition than standard faculty-recorded videos (7.3 percentage points, d = 0.76)](ai-enhanced-videos-higher-knowledge-acquisition.md) — related
-- [Educational benefits of AI-enhanced videos held across training levels, with no significant interaction between video condition and training level](ai-enhanced-benefits-consistent-across-training-levels.md) — related
+- [Trainees shown AI-enhanced videos scored higher on an immediate knowledge test than trainees shown standard faculty-recorded videos (7.3 percentage points, d = 0.76)](ai-enhanced-videos-higher-knowledge-acquisition.md) — related
+- [Higher clarity ratings and knowledge scores among viewers of AI-enhanced videos held across training levels, with no significant interaction between video condition and training level](ai-enhanced-benefits-consistent-across-training-levels.md) — related
 - [Secondary learner-experience outcomes (visual comfort, perceived professionalism, willingness to recommend, perceived superiority over textbook learning) consistently favored AI-enhanced videos](ai-enhanced-videos-secondary-outcomes-favored.md) — related
 - [Computing students rate short AI-generated Markdown videos favorably across quality, comprehension, and accuracy dimensions](students-rate-ai-markdown-videos-favorably.md) — related

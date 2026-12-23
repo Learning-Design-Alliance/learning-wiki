@@ -56,4 +56,4 @@ Retrospective cohort of 77 fourth-year students (WBLP n = 39, control n = 38) in
 - [Structured reflective sessions significantly improve procedural skills (DOPS) of operating room technology students](reflective-sessions-improve-dops-skills.md) — related
 - [Participants report that clinical competence assessment in Iranian medical education relies on written and multiple-choice exams rather than performance-based evaluation.](weak-performance-based-assessment-iran.md) — related
 - [DOPS-assessed nurses score higher on the PI theoretical examination than traditionally assessed nurses](dops-higher-pi-theoretical-scores.md) — related
-- [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related
+- [Nursing interns taught with the I3E program scored higher on comprehensive clinical assessment and theoretical examinations than an earlier cohort taught conventionally](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related

@@ -45,7 +45,6 @@ Within-group comparison in the SP group between the day of training and 2 weeks 
 
 
 ## Related Claims
-- SP-group students reported high satisfaction with the clinical reception training — related
 - [Clinical reception training with SPs and dental simulators yields superior history taking, physical examination, and doctor-patient communication performance versus traditional training](sp-dental-simulator-reception-training-improves-history-exam-communication.md) — a broader claim this one bears on
 - [AI-VSP teaching of history-taking skills achieves learning outcomes not significantly different from conventional SP in a randomized controlled trial](ai-vsp-non-inferior-to-sp-history-taking.md) — a broader claim this one bears on
 - [SEGUE-based simulation training with either AI-VSPs or traditional SPs: medical students' communication scores rose significantly from pre-test to post-test in within-group comparisons](segue-simulation-training-improves-communication-scores.md) — a broader claim this one bears on

@@ -65,15 +65,15 @@ Same thematic analysis of candidate responses; the article states the interventi
 
 ## Related Claims
 
-- [Training SRAE facilitators significantly increased their self-reported knowledge of self-regulation](srae-co-regulation-training-increases-self-regulation-knowledge.md) — related
+- [SRAE facilitators rated their own knowledge of self-regulation higher after an initial training than before it](srae-co-regulation-training-increases-self-regulation-knowledge.md) — related
 - [Faculty confidence in guiding student AI use rose markedly after the six-week institute, with high-confidence responses increasing from 0% to 60%](ubridge-confidence-gains-pre-post.md) — related
 - [Participants induced to hold high self-efficacy show greater improvement in visual discrimination sensitivity than participants induced to hold low self-efficacy](high-self-efficacy-improves-visual-discrimination-sensitivity.md) — related
 - [Educators reported the promotion policy increased parental concern about student progress](promotion-policy-increased-parental-concern.md) — related
 - [Teacher candidates moved from abstract inclusivity ideals to specific instructional and relational strategies after the simulation](simulation-shift-abstract-to-actionable-inclusivity.md) — related
 - [Peer and instructor discourse shaped how teacher candidates experienced classroom conversations about LGBTQ+ issues](instructor-peer-discourse-shapes-lgbtq-conversations.md)
 - [Single-group studies uniformly reported improvement after distance simulation training in self-assessment, knowledge, or skills](single-group-prepost-all-improved.md) — related
-- [Simulation-based MI training significantly improves CHW trainees' confidence in applying MI skills to promote health behavior change](simulation-mi-training-increases-chw-confidence-applying-mi-skills.md) — related
-- [Simulation-based MI training significantly improves CHW trainees' confidence in engaging in conversations with individuals holding differing opinions](simulation-mi-training-increases-chw-confidence-engaging-differing-opinions.md) — related
+- [CHW trainees rated their confidence in applying MI skills higher after a one-day MI lecture and simulation training than before it (single group, no comparison)](simulation-mi-training-increases-chw-confidence-applying-mi-skills.md) — related
+- [CHW trainees rated their confidence in talking with people who hold differing opinions higher after a one-day MI lecture and simulation training than before it (single group, no comparison)](simulation-mi-training-increases-chw-confidence-engaging-differing-opinions.md) — related
 - [Greater teaching experience correlated with less need to look up topic background and more confidence in class quality](fc-teacher-experience-confidence-correlation.md) — related
 - [Confidence in addressing sexual concerns rose from baseline to immediately after e-learning but did not change significantly by 4 weeks in one uncontrolled pre-post study](elearning-confidence-gain-not-maintained.md) — related
 - [The individualized learning design intervention positively affected teacher students' self-efficacy towards inclusive education (d = .356)](individualized-design-improves-self-efficacy-inclusive-education.md) — related

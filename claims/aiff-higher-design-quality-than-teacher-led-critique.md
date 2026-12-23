@@ -42,7 +42,7 @@ ANCOVA of posttest rubric scores for two intact third-year advertising design cl
 > "Group assignment remained significant after this adjustment, F(1, 74) = 9.87, p = 0.002, partial eta squared = .118. The AIFF group's adjusted posttest mean was 0.33 points higher than the TLC group's on the 1-5 scale."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA table does not fit the printed descriptives: for creative performance and self-efficacy the error mean squares (0.384, 1.247) imply residual SDs (0.62, 1.12) larger than the raw post-test SDs (0.54-0.59, 1.02-1.08), which a covariate can only reduce, and for design quality an adjusted difference of 0.33 with error 0.121 gives F of about 17, not 9.87. The printed d values do fit the means and SDs.
 
 ## Related Claims
 - [After controlling for pretest performance, AIFF students scored higher than TLC students on creative performance judged by independent raters](aiff-higher-creative-performance-cat.md) — related

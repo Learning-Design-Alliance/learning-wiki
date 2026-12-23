@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Post-intervention self-efficacy improved significantly across the De Noble domains, with the smallest change in initiating investor relationships (p = 0.012)
-description: Post-intervention self-efficacy improved significantly across the De Noble domains, with the smallest change in initiating investor relationships (p = 0.012)
+title: "Pharmacy students' self-ratings were higher after a gamified entrepreneurship program than before it in every De Noble self-efficacy domain, least so for initiating investor relationships (p = 0.012)"
+description: "Pharmacy students' self-ratings were higher after a gamified entrepreneurship program than before it in every De Noble self-efficacy domain, least so for initiating investor relationships (p = 0.012)"
 id: self-efficacy-domain-gains-de-noble-pharmacy
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Post-intervention self-efficacy improved significantly across the De Noble domains, with the smallest change in initiating investor relationships (p = 0.012)
+# Pharmacy students' self-ratings were higher after a gamified entrepreneurship program than before it in every De Noble self-efficacy domain, least so for initiating investor relationships (p = 0.012)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Each self-efficacy domain improved significantly, and the initiating investor relationships domain showed the smallest pre-post change (p = 0.012). [→ Keshmiri F 2025](#keshmiri-f-2025)
+`q2 i?` Self-ratings in each self-efficacy domain were significantly higher after the program than before it, with no comparison group, and the initiating investor relationships domain showed the smallest pre-post change (p = 0.012). [→ Keshmiri F 2025](#keshmiri-f-2025)
 
 ## Evidence
 
@@ -42,11 +42,10 @@ Paired t-test results reported in Table 2 for the De Noble domains; the initiati
 > "Initiating investor relationships 6.73 ± 1.79 7.34 ± 1.73 0.012 Coping with unexpected challenges 8.45 ± 2.50 11.54 ± 2.22 0.0001"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The total self-efficacy SDs (2.59 before, 2.04 after) are smaller than those of single domains that add up to the total (up to 4.50 before, 3.15 after), which is implausible unless the domains are strongly negatively related.
 
 ## Related Claims
-- [The gamified entrepreneurship and business program significantly increased pharmacy students' total entrepreneurial self-efficacy](gamified-program-raised-pharmacy-self-efficacy-total.md) — a broader claim this one bears on
-- Students' learning scores correlate with the self-efficacy domains of initiating investor relationships (negatively), coping with unexpected challenges, and developing new products and market opportunities — related
+- [Pharmacy students rated their entrepreneurial self-efficacy higher after a six-month gamified entrepreneurship program than before it, with no comparison group](gamified-program-raised-pharmacy-self-efficacy-total.md) — a broader claim this one bears on
 - [Clinical decision-making showed the largest self-efficacy gain from SBE yet remained the area of lowest confidence](sbe-largest-gain-clinical-decision-making-lowest-confidence.md) — related
 - [Domain- and task-specific self-efficacy measures predict outcomes better than global 'omnibus' measures](domain-specific-efficacy-measures-better-predictors.md) — related
 - [Self-rated self-efficacy scores rose from pre-session to post-session within each SBE scenario but did not change across the academic unit: pre-session scores returned to baseline at each new scenario in one group measured before and after](sbe-self-efficacy-does-not-transfer-between-clinical-areas.md) — related

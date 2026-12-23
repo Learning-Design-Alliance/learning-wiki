@@ -46,7 +46,6 @@ Same comparison of a chatbot group and a standard-instruction group formed from 
 
 ## Related Claims
 - [Grade 11 ABM students taught with an AI chatbot rated their behavioral and emotional engagement higher than students given standard instruction](ai-chatbots-increase-behavioral-emotional-engagement-abm.md) — related
-- AI chatbots foster active participation and motivation in entrepreneurship learning, acting as complementary tools alongside traditional instruction — related
 - [Chatbot access during mathematics practice improved practice performance but lowered subsequent unaided exam performance, and a hint-giving interface eliminated the penalty](chatbot-crutch-unaided-exam-penalty.md) — related
 - [As cited second-hand in an AI-literacy framework paper: ChatGPT use improved short-term essay scores but triggered metacognitive laziness with no significant knowledge-transfer gains](chatgpt-metacognitive-laziness-fan-2025.md) — related
 - [AI-equipped writing instruction improves behavioral engagement more than the same instruction without the AI tool at post-intervention](grammarly-ai-improves-behavioral-engagement.md) — related

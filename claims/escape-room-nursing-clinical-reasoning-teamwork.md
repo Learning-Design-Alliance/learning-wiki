@@ -50,5 +50,4 @@ The review reports a four-month quasi-experimental study of 160 fourth-year nurs
 ## Related Claims
 - [Educational escape rooms are reported to improve critical thinking, clinical reasoning, teamwork, communication, and soft skills in healthcare students](escape-rooms-improve-healthcare-student-outcomes.md) — a broader claim this one bears on
 - [SBL is associated with wider clinical performance benefits including self-confidence, self-efficacy, clinical reasoning and teamwork](sbl-wider-clinical-performance-benefits.md) — related
-- [A virtual escape room improved EM residents' knowledge more than a lecture, but motivation advantages varied by site](virtual-escape-room-versus-lecture-resident-knowledge.md) — related
-- A narrative review identifies four main outcome areas of VR, gamification, and escape rooms in medical and nursing education from 25 reviewed studies — a broader claim this one bears on
+- [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](virtual-escape-room-versus-lecture-resident-knowledge.md) — related

@@ -64,6 +64,5 @@ Same age-adjusted ANCOVA for social–emotional learning: the age-adjusted exper
 
 ## Related Claims
 - [Age did not significantly moderate the difference in changes between the experimental and control groups](age-did-not-moderate-group-differences.md) — related
-- [An 8-week chess training program significantly increased metacognitive awareness in children aged 9–12 relative to a passive control group](chess-training-increases-metacognitive-awareness.md) — related
+- [An 8-week chess training program increased self-reported metacognitive awareness in children aged 9–12 relative to a passive control group](chess-training-increases-metacognitive-awareness.md) — related
 - [Children aged 9–12 reported higher social–emotional learning after an 8-week chess training program than a passive control group did](chess-training-increases-social-emotional-learning.md) — related
-- [Changes in social–emotional learning scores were associated with participants' age (significant Time × Age interaction)](sel-change-associated-with-age.md) — related

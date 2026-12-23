@@ -58,9 +58,7 @@ Chi-square test of profile membership by gender in the clustered sample, with ad
 - [Teachers' SRL competence profiles do not differ by gender, age, or teaching experience](srl-profiles-no-demographic-differences.md) — reports the opposite
 - [Studies reporting age and gender differences in student engagement unanimously show higher engagement for girls and younger students](girls-younger-students-higher-engagement.md) — related
 - [Girls reported higher follow-up impact than boys on all items, and 14 of the 20 top-ranking participants were girls](girls-report-higher-privacy-impact-than-boys.md) — related
-- Demographic characteristics of young new farmers show significant distribution differences across gender, age, and education level. — related
 - [Girls were more likely than boys to belong to the Mixed or Negative profile relative to the Positive profile](girls-more-likely-mixed-negative-profiles.md) — related
 - [Girls show significantly higher academic competence than boys across most measures in the sample](girls-higher-academic-competence-than-boys.md) — related
 - [No significant associations were found between mathematics goal profile membership and developments in mathematics achievement](no-profile-math-achievement-association.md) — related
 - [Gender, ethnicity, international student status, and first-generation status are not associated with depressive symptom trajectory group membership among first-year students](sociodemographics-not-associated-trajectory-groups.md) — related
-- Gender differences: boys more often below grade in reading and non-eligible for higher education; girls show higher internalizing problems at age 20 — related

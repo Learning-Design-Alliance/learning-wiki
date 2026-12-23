@@ -48,5 +48,4 @@ The review's discussion synthesising included studies measuring non-GPA outcomes
 - [Food insecurity is negatively associated with academic performance among higher education students in 43 of 47 studies across nine countries](food-insecurity-negative-association-academic-performance.md) — a broader claim this one bears on
 - [A single longitudinal study shows a consistent negative association between food insecurity and GPA across multiple time points](longitudinal-food-insecurity-gpa-consistent.md) — related
 - [Near-term academic problems targeted include absenteeism, suspensions, poor grades, and low state-test performance](near-term-academic-problem-types-defined.md) — related
-- Four studies found no significant association between food insecurity and academic performance, plausibly explained by non-standard measurement tools and restricted sampling — related
 - [Food insecurity prevalence among higher education students averages 44.03% and consistently exceeds national estimates](food-insecurity-prevalence-44-percent-students.md) — related

@@ -49,7 +49,6 @@ Presurvey and postsurvey results across five semesters of an introductory astron
 - [Mindset](../learner-variables/mindset.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Pre- and postsurvey attitude and mindset scores are moderately correlated over one semester (ρ = 0.5–0.6) — related
 - [Nuanced mindset questions about classroom behaviors, interpretations, and self-assessment show significantly lower growth-mindset alignment than standard mindset belief statements](stated-beliefs-diverge-from-mindset-behaviors.md) — related
 - [During the COVID-19 shift to fully virtual learning, students' affinity for astronomy dropped, perceived competence decreased, and perceived difficulty increased, while mindset beliefs changed negligibly](covid-virtual-shift-changed-attitudes-not-mindset.md) — related
 - [Results are similar for general-intelligence and astronomy-specific mindset questions, unlike prior findings of domain-specific mindset decline in other STEM courses](no-general-specific-mindset-gap-in-astronomy.md) — related

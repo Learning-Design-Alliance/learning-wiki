@@ -46,7 +46,6 @@ Descriptive distribution of AQ categories (Table 10): MTPS very high 26.718%, hi
 
 
 ## Related Claims
-- Students' AQ indicators are highest on the control and reach dimensions, with origin, ownership, and endurance in the middle category — related
 - [Learning strategy significantly affects students' Adversity Quotient toward mathematics, with differences among MTPS, MTPQ, and CC groups](learning-strategy-affects-math-aq-anova.md) — a broader claim this one bears on
 - [MTPS yields the highest student AQ, followed by CC then MTPQ, with CC and MTPQ not significantly different](mtps-highest-aq-tukey-ordering.md) — related
 - [Learning strategy and school system interact in their effect on students' Adversity Quotient](strategy-school-system-interaction-aq.md) — related

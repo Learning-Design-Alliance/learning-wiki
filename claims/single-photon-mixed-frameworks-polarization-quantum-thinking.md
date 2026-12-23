@@ -45,6 +45,5 @@ The authors present this as an interpretive reading of their field-trial finding
 
 
 ## Related Claims
-- A cluster-randomized field trial involving 181 students compared three inquiry-based, two-state approaches to teaching quantum measurement in secondary school — related
 - [Students taught with photon polarization and double-well potential approaches significantly outperformed students taught with the which-path-encoded single-photon approach](polarization-double-well-outperform-single-photon-quantum-measurement.md) — possibly the same claim (merge candidate)
 - [The two-state context chosen to teach quantum measurement (single photon, polarization or double-well potential) influences secondary students' conceptual development](experimental-context-choice-influences-quantum-conceptual-development.md) — a broader claim this one bears on

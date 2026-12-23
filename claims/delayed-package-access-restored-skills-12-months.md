@@ -47,5 +47,5 @@ Between-cluster comparison at T4 after Cluster B received package components two
 
 ## Related Claims
 - [At 6 months, the cluster with facility-based simulation package access outperformed the delayed cluster on the aggregate OSCE](simulation-package-aggregate-osce-advantage-6-months.md) — related
-- [Skill decay by 6 months occurred in the cluster without package access, with score losses on ANC, ECEB and BAB OSCEs](skill-decay-without-package-access-6-months.md) — related
+- [By 6 months, mean skill scores had fallen on the ANC, BAB and HBB OSCEs in the cluster without package access, and were flat on ECEB](skill-decay-without-package-access-6-months.md) — related
 - [All participants showed significant knowledge and skill improvements immediately after the 5-day BEmONC-based workshop](bemonc-workshop-significant-knowledge-skill-gains.md) — related

@@ -52,7 +52,6 @@ Theoretical illustration plus simulation study by the authors showing conditions
 - [The Rothstein falsification test generates large and implausible future teacher effects even when students are randomly assigned to classrooms](rothstein-falsification-test-implausible-effects-random-assignment.md) — a narrower finding that bears on this claim
 - [Theoretically and in simulations, the Rothstein test often falsifies unbiased VAMs and fails to falsify biased VAMs](falsification-test-falsifies-unbiased-vams.md) — possibly the same claim (merge candidate)
 - [Detecting that students are tracked to teachers does not necessarily imply bias in teacher effectiveness estimates](tracking-detection-does-not-imply-vam-bias.md) — related
-- CDM-AIR declares four falsification conditions, including moderation nullity and context redundancy — a narrower finding that bears on this claim
 - [Tracking based on lagged student achievement is usually accounted for in value-added models, which is why the falsification test can mislead](lagged-achievement-tracking-accounted-for-in-vams.md) — a narrower finding that bears on this claim
 - [Under time-varying treatment-confounder feedback, outcome regression is biased while IPTW yields unbiased estimates](iptw-unbiased-under-treatment-confounder-feedback.md) — related
 - [Studies using the strongest research designs find that standard teacher value-added estimates are not meaningfully biased by student-teacher sorting](vam-strong-designs-little-bias.md) — related

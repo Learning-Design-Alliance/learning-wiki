@@ -37,7 +37,7 @@ Vaughn, S., Cirino, P. T., Wanzek, J., Wexler, J., Fletcher, J. M., Denton, C. D
 
 `q3 · i?` · `causal · r2`
 
-Discussion of a large-scale randomized trial in which 241 Tier 2 and 115 comparison struggling sixth-graders were compared after random assignment within school; the authors state gains were "small and were more apparent in particular subgroups of students."
+Discussion of a large-scale randomized trial in which 212 Tier 2 and 115 comparison struggling sixth-graders were compared after random assignment within school (29 further Tier 2 students did not receive the intervention); the authors state gains were "small and were more apparent in particular subgroups of students."
 
 > "As expected, students who received Tier 2 intervention outperformed those in the comparison condition on several measures, including word attack, spelling, comprehension, and phonemic decoding efficiency. In most cases, gains were small and were more apparent in particular subgroups of students"
 

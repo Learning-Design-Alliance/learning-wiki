@@ -69,23 +69,4 @@ This report narrates the prior i3-funded RCT by Jones & Christian (2020), which 
 
 ## Related Claims
 
-- A COVID-19-modified version of Future Forward yielded a non-significant but positive effect of +0.09 — related
-- One year of Future Forward participation raises regular-school-day attendance of lower-primary students relative to business-as-usual literacy instruction — a narrower finding that bears on this claim
-- A one-semester version of Future Forward showed significant reading gains on Star Reading and DIBELS — a narrower finding that bears on this claim
-- The attendance impact of Future Forward is larger for Black students, male students, and students with low baseline attendance — related
-- Black male students with low baseline attendance show the largest Future Forward attendance gains, though not statistically significant — related
-- The tutoring component of Future Forward scaled up successfully to 14 schools, with 89.7% of participants receiving the intended sessions — related
-- The family engagement component of Future Forward did not fully scale up, with only about 30% of families receiving intended contacts — related
-- Future Forward produces statistically significant gains in foundational literacy skills in a two-year RCT — related
-- A regression discontinuity study found a positive but non-significant effect of +0.16 on standardized literacy growth — related
-- FF's attendance impact was greatest for Black male students, and especially Black male students with low baseline attendance — related
-- Regression discontinuity impact estimates for two education interventions were not significantly different from experimental impact estimates, though point-estimate differences were sometimes nontrivial — related
-- The case study cannot distinguish which program elements caused the positive impacts — related
 - [The Kauffman School raised student attendance by approximately 1 percentage point relative to comparison students](kauffman-school-attendance-impact-one-percentage-point.md) — related
-- SPARK showed no statistically significant impact on regular school day attendance — related
-- The SPARK program produced a small but statistically significant positive impact on reading achievement of 0.12 standard deviations in a two-year RCT — possibly the same claim (merge candidate)
-- SPARK tutoring significantly improved early-grade reading achievement (MAP), with an overall effect of 2.8 RIT points (g = .23) — related
-- SPARK significantly improved early-grade literacy (PALS), with an overall effect of 5.7 scale points (g = .35) — related
-- SPARK significantly improved school attendance, with students averaging 5.8 fewer absences over two years (g = .25) — related
-- Switch-on Reading produces a small positive impact on reading (+0.24) for Year 7 weak readers in a waiting-list RCT — related
-- After one year of participation, SPARK/MCLP produced a significant 0.12 SD improvement in MAP/MPG reading scores for Cohort 2 — related

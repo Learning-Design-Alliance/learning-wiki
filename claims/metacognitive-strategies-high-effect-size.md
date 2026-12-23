@@ -45,6 +45,6 @@ Re-analysis of Hattie's (2009) synthesis on metacognitive strategies. The articl
 
 
 ## Related Claims
-- [Self-regulated learning strategies have a large pooled effect (d = 0.859) on academic achievement across 21 Turkish studies](srl-strategies-large-effect-academic-achievement.md) — related
+- [Self-regulated learning strategies show a large pooled association (d = 0.859) with academic achievement across 21 Turkish studies, 12 of them correlational](srl-strategies-large-effect-academic-achievement.md) — related
 - [Self-regulated learning ability significantly moderates Gen-AI's effect on HOT: high-SRL students show ES = 0.863 versus ES = 0.284 for low-SRL students](genai-srl-moderator.md) — related
 - [Purposely teaching for higher order thinking skills enhances high school students' critical thinking compared with traditional teaching](hots-teaching-enhances-critical-thinking.md) — related

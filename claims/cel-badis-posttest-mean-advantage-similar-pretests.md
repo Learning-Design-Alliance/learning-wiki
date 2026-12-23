@@ -77,4 +77,4 @@ Descriptive posttest results in the same study: the experimental-class mean of 8
 - [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related
 - [More experimental-class students reached the very good category for scientific work (72%) than control-class students (53%)](scientific-work-very-good-72-versus-53.md) — related
 - [University students taught with the CEL-BaDiS Up learning model reported higher SciPreneur skills on food biotechnology materials than a project-based learning class](celbadis-up-improves-scipreneur-skills.md) — related
-- [Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)](pbl-biotech-math-higher-scores.md) — related
+- [Biotechnology PBL groups earned higher total marks in mathematical functions than a traditionally taught group (p < 0.001), but 4 of the 10 marks came from a project for them and from a test for the control group](pbl-biotech-math-higher-scores.md) — related

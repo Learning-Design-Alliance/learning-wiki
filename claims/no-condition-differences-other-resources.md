@@ -47,6 +47,5 @@ Univariate ANCOVAs in the quasi-experimental study (45 students) on posttest sco
 ## Related Claims
 - [Neither approach produced short-term gains in mathematical argumentation and proof skills, with slightly negative longitudinal effect sizes in both conditions](map-no-short-term-gains.md) — related
 - [Descriptive longitudinal gains in methodological knowledge were larger in the sequential condition (gav = 0.90) than the concurrent condition (gav = 0.35), but the interaction was not significant](mk-sequential-descriptive-advantage.md) — related
-- [Supporting resources concurrently yielded significantly higher learning gains in mathematical strategic knowledge than the sequential approach](msk-concurrent-advantage.md) — related
-- [Both approaches produced pronounced pre–post learning gains on most resources, but problem-solving skills showed small to no gains](resource-gains-pss-null.md) — related
-- [Implementation checks confirmed that students in both conditions worked with the resource prompts and perceived resource separateness as intended](implementation-manipulation-check.md) — related
+- [Students taught the resources concurrently had significantly higher posttest mathematical strategic knowledge, adjusted for pretest, than students in a self-chosen sequential group](msk-concurrent-advantage.md) — related
+- [Students in both the sequential and concurrent conditions scored higher at posttest than pretest on most proof-related resources, but problem-solving skills showed small to no gains](resource-gains-pss-null.md) — related

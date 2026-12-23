@@ -49,7 +49,6 @@ Post-training UX questionnaire with 20 Likert-scale items adapted from the unifi
 - [VR-trained participants completed the unguided BESS shutdown procedure with more productive time efficiency than video-trained participants](vr-bess-faster-productive-execution.md) — related
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
 - [Students qualitatively preferred the VR experience over the traditional lecture as more engaging, tangible, and confidence-building](students-preferred-vr-immersive-career-exploration.md) — related
-- [Most VR-group students reported the tour as immersive, confidence-building, and helpful for visualising abstract concepts](vr-tour-qualitative-feedback-themes.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related

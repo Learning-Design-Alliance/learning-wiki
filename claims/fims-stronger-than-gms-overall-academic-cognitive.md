@@ -68,9 +68,7 @@ Discussion reports the pooled correlations: "FiMS showed an association of r = .
 - [The FiMS–GMS difference is larger for intelligence than for executive functions, where both motor skills show similar moderate links](intelligence-versus-executive-functions-motor-links.md) — related
 - [Fine motor skills show a significant moderate overall correlation (r = .329) with academic-cognitive skills in children and adolescents](fms-moderate-correlation-academic-cognitive.md) — a broader claim this one bears on
 - [FMS subdomain correlations vary within academic domains: nonword reading strongest, letter reading weakest, intelligence strongest among cognitive skills](fms-subdomain-differentiated-links.md) — related
-- Effect sizes were not moderated by publication year, age, or percentage of females, but were related to study quality; publication-bias tests gave mixed signals — related
 - [Early fine motor skills predict later arithmetic skills in most longitudinal studies, but not when executive functions are controlled](fms-predict-later-arithmetic.md) — related
-- Domain-specific ASQ gains favoured Montessori but were not statistically significant for communication, gross motor, fine motor, or problem solving — related
 - [Whole-body gross motor competence tasks are more consistently related to academic performance than more specific motor competence tasks, per the authors' interpretation](whole-body-motor-tasks-more-consistently-related-academic-performance.md) — reports the opposite
 - [Longitudinal observational evidence for domain-specific and global associations between motor competence and cognitive and social-emotional development is indeterminate](motor-competence-cognitive-observational-evidence-indeterminate.md) — related
 - [Improvements in motor competence correlated strongly with executive-function gains (r = 0.58–0.72) across intervention groups](motor-competence-ef-correlation-r58-72.md) — related

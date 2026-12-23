@@ -15,7 +15,7 @@ sources:
     title: "Jérôme Brender, Laila El-Hamamsy, Kim Uittenhove, Aitor Perez, Patrick Jermann, Francesco Mondada, and Engin Bumbacher. (2026). Reflective Dialogue or Prompt Refinement? Effects of Tutor Scaffolding on Students' Independent LLM Use for Programming. arXiv preprint. [doi:10.1007/978-3-032-29763-1_37](https://doi.org/10.1007/978-3-032-29763-1_37)"
     author: Jérôme Brender, Laila El-Hamamsy, Kim Uittenhove, Aitor Perez, Patrick Jermann, Francesco Mondada, and Engin Bumbacher
     q: 3
-    i: 3
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # By session 3, SG-tutor students achieved significantly greater pre-to-post learning gains than PR-tutor students despite lower pre-test scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` A significant time-by-condition interaction in session 3 showed SG students gained more from pre- to post-test than PR students (β = 0.72, p = 0.01), while SG students had significantly lower pre-test scores (β = −0.52, p = 0.02). [→ Jérôme Brender 2026](#jerome-brender-2026)
+`q3 i2` A significant time-by-condition interaction in session 3 showed SG students gained more from pre- to post-test than PR students (β = 0.72, p = 0.01), while SG students had significantly lower pre-test scores (β = −0.52, p = 0.02). [→ Jérôme Brender 2026](#jerome-brender-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Jérôme Brender, Laila El-Hamamsy, Kim Uittenhove, Aitor Perez, Patrick Jermann, Francesco Mondada, and Engin Bumbacher. (2026). Reflective Dialogue or Prompt Refinement? Effects of Tutor Scaffolding on Students' Independent LLM Use for Programming. arXiv preprint. [doi:10.1007/978-3-032-29763-1_37](https://doi.org/10.1007/978-3-032-29763-1_37)
 
-`q3 · i3` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
 Repeated-measures mixed-effects model of test scores (130 observations, 65 students) with time, condition, and their interaction; the interaction was significant (β = 0.72, p = 0.01) and the model's R² marginal was 0.041 / conditional 0.230. Sessions S1 and S2 showed no significant effects.
 

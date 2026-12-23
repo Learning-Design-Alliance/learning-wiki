@@ -46,4 +46,3 @@ Secondary-outcome analyses of the two randomized trials using national Danish-la
 
 ## Related Claims
 - [Positive class-level peer spillover effects on mathematics achievement fail to replicate once measurement error is controlled with doubly latent models](peer-spillover-disappears-doubly-latent-models.md) — related
-- Little evidence that Philadelphia charter schools help or harm achievement of students in nearby district schools — related

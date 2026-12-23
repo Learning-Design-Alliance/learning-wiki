@@ -47,7 +47,6 @@ Barriers section of the cross-sectional survey: the two most endorsed barrier it
 
 ## Related Claims
 - [Pharmacy students relied primarily on Google rather than specialized sources such as the Saudi Digital Library for self-study](google-over-sdl-self-study.md) — related
-- Most pharmacy students at a Saudi public university had not used the Saudi Digital Library in the year preceding the study — related
 - [Key barriers to SBE implementation are lack of knowledge or training, lack of awareness of resources, limited time and resources, and limited institutional support](sbe-barriers-knowledge-time-institutional-support.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Teachers who perceive the challenges and barriers of using AI as high (cost) may be less motivated to use it (theoretical argument).](teacher-perceived-cost-reduces-motivation-to-use-ai.md) — related

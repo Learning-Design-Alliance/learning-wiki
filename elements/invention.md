@@ -54,7 +54,7 @@ Invention tasks work by activating relevant prior knowledge and making learners 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Productive failure, problem-solving before instruction, shows a measured benefit of about d = 0.36 rising to about 0.58 at high design fidelity (as reported)](../claims/productive-failure-improves-conceptual-learning.md) [+W]
-- [Contrary to expectation, the worked-example group applied suboptimal criteria more often, and fewer suboptimal applications mediated inventing's transfer](../claims/suboptimal-criteria-application-worked-example-contrary-hypothesis.md) [~W]
+- [Contrary to expectation, the worked-example group applied suboptimal criteria more often, which offset part of its transfer advantage over inventing](../claims/suboptimal-criteria-application-worked-example-contrary-hypothesis.md) [~W]
 - [Solution quality correlates with conceptual knowledge and gap awareness only for individual problem solvers](../claims/pf-solution-quality-correlation-individual-only.md) [~W]
 - [PS-I sequence outperforms I-PS on conceptual knowledge only when instruction builds on student solutions](../claims/ps-i-superior-only-with-student-solutions.md) [~W]
 - [In PS-I, prompting students to generate multiple strategies during the initial phase generally outperformed inventing one strategy or I-PS](../claims/multiple-strategies-prompt-outperformed-other-conditions.md) [~W]

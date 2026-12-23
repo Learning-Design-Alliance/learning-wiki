@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Multimedia features improved story comprehension in dual-language e-books (marginal trend) but not in single-language e-books
-description: Multimedia features improved story comprehension in dual-language e-books (marginal trend) but not in single-language e-books
+title: "Multimedia features did not significantly change story comprehension: a marginal upward trend in dual-language e-books (p = .060) and no effect in single-language e-books"
+description: "Multimedia features did not significantly change story comprehension: a marginal upward trend in dual-language e-books (p = .060) and no effect in single-language e-books"
 id: comprehension-benefit-dual-language-only
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     title: "Yow, W. Q., & Priyashri, S. (2019). Computerized Electronic Features Direct Children's Attention to Print in Single- and Dual-Language e-Books. AERA Open. https://doi.org/10.1177/2332858419878126"
     author: "Yow, W. Q., & Priyashri, S."
     q: 3
-    i: 0
+    i: "?"
     kind: causal
     rigour: 1
   - id: yow-2019-2
@@ -23,15 +23,15 @@ sources:
     title: "Yow, W. Q., & Priyashri, S. (2019). Computerized Electronic Features Direct Children's Attention to Print in Single- and Dual-Language e-Books. AERA Open. https://doi.org/10.1177/2332858419878126"
     author: "Yow, W. Q., & Priyashri, S."
     q: 3
-    i: 0
+    i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Multimedia features improved story comprehension in dual-language e-books (marginal trend) but not in single-language e-books
+# Multimedia features did not significantly change story comprehension: a marginal upward trend in dual-language e-books (p = .060) and no effect in single-language e-books
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i0` negligible
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -44,7 +44,7 @@ sources:
 
 Yow, W. Q., & Priyashri, S. (2019). Computerized Electronic Features Direct Children's Attention to Print in Single- and Dual-Language e-Books. AERA Open. https://doi.org/10.1177/2332858419878126
 
-`q3 · i0` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
 Study 1 exploratory comprehension analysis: the Condition effect was only "marginally significant" (p = .060); enhanced-session scores (M = 1.78, SE = 0.07) trended above baseline (M = 1.58, SE = 0.10). Analysis was explicitly exploratory.
 
@@ -54,9 +54,9 @@ Study 1 exploratory comprehension analysis: the Condition effect was only "margi
 
 Yow, W. Q., & Priyashri, S. (2019). Computerized Electronic Features Direct Children's Attention to Print in Single- and Dual-Language e-Books. AERA Open. https://doi.org/10.1177/2332858419878126
 
-`q3 · i0` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
-Study 2 comprehension analysis of single-language books found "no significant main effects after controlling for differences in reading ability," so the comprehension benefit did not extend to single-language reading.
+Study 2 comprehension analysis of single-language books found "no significant main effects after controlling for differences in reading ability," so the marginal trend seen with dual-language books did not appear in single-language reading.
 
 > "a 2 (Condition: Baseline Single Language vs. Experimental Single Language) × 2 (Question Language: English vs. Mandarin) repeated-measures analy- sis of covariance (ANCOV A) with ReadDiff as a covariate revealed no significant main effects after controlling for dif- ferences in reading ability, Fs(1, 28) < .96, ps > .34, partial η2 < .032."
 
@@ -65,7 +65,7 @@ Study 2 comprehension analysis of single-language books found "no significant ma
 
 ## Related Claims
 - [Audio narration with finger-tracking animation directs bilingual preschoolers' attention to the target-language print in dual-language e-books, including the nondominant language](enhancing-features-direct-attention-dual-language-e-books.md) — related
-- [Multimedia enhancing features increase attention to print in single-language e-books in both English and Mandarin](enhancing-features-increase-attention-single-language-e-books.md) — related
+- [Preschoolers looked longer at pages of single-language e-books with narration and finger-tracking animation than at silent ones, in both English and Mandarin](enhancing-features-increase-attention-single-language-e-books.md) — related
 - [The attention-guiding effect of narration-plus-animation is phase-dependent: children look more at the other language's text once the animation ends, though the target text still draws more looking](animation-phase-dependent-attention-to-print.md) — related
 - [Without a competing language, bilingual preschoolers show no preference between English-only and Mandarin-only books during silent reading](no-language-preference-single-language-silent-reading.md) — related
 - [Bilingual preschoolers silently reading dual-language e-books attend more to their dominant language (English) than the nondominant language (Mandarin)](dominant-language-attention-bias-dual-language-e-books.md) — related

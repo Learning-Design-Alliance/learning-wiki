@@ -48,4 +48,3 @@ Item-level and overall benchmark comparison against a curved grading scale. Both
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
 - [The VR system received a mean System Usability Scale score of 76.68, indicating good usability](vr-als-system-sus-76-good-usability.md) — related
 - [The VR scenarios achieved above-average system usability, with a total SUS score of 74.25](vr-scenarios-sus-74-25.md) — related
-- System Usability Scale ratings for the browser-based 360 virtual environment were close to the average benchmark (SUS mean 65.20) — related

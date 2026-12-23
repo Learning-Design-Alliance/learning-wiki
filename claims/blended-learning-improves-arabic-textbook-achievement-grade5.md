@@ -46,7 +46,6 @@ Quasi-experiment with 49 fifth graders: Experimental Group (25) taught via blend
 
 ## Related Claims
 - [Blended learning develops fifth graders' verbal creative thinking more than traditional instruction](blended-learning-develops-verbal-creative-thinking.md) — related
-- The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test — related
 - [Blended learning improves the originality skill of verbal creative thinking](blended-learning-improves-originality-skill.md) — related
 - [Blended learning improves the flexibility skill of verbal creative thinking](blended-learning-improves-flexibility-skill.md) — related
 - [Blended learning improves the fluency skill of verbal creative thinking](blended-learning-improves-fluency-skill.md) — related

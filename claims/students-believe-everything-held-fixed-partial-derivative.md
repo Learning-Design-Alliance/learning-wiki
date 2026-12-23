@@ -46,4 +46,3 @@ The authors report from their classroom experience that "most students come into
 
 
 ## Related Claims
-- Twelfth-grade students held characteristic derivative misconceptions, including ignoring the function's domain when differentiating — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Rotating student groups at each interaction partly solved the influence of advanced students on average students in PI
-description: Rotating student groups at each interaction partly solved the influence of advanced students on average students in PI
+title: "The author credits rotating student groups at each interaction with partly solving advanced students' influence on average students in Peer Instruction, without measuring it"
+description: "The author credits rotating student groups at each interaction with partly solving advanced students' influence on average students in Peer Instruction, without measuring it"
 id: group-rotation-reduces-advanced-student-influence
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: paco-h-talero-l-2022
     resource: "https://doi.org/10.48550/arXiv.2206.01133"
@@ -21,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Rotating student groups at each interaction partly solved the influence of advanced students on average students in PI
+# The author credits rotating student groups at each interaction with partly solving advanced students' influence on average students in Peer Instruction, without measuring it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Group rotation during peer interaction was the design feature the authors credit with reducing advanced-student influence on average students' answers. [→ Paco H. Talero L 2022](#paco-h-talero-l-2022)
+`q2 i?` Group rotation during peer interaction was the design feature the author credits, without a direct measure, with partly reducing advanced-student influence on average students' answers. [→ Paco H. Talero L 2022](#paco-h-talero-l-2022)
 
 ## Evidence
 

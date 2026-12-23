@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Meta-analysis finds a large overall effect of STEM–PjBL in solar energy education on students' research and engineering activities (d = 1.75)"
-description: "Meta-analysis finds a large overall effect of STEM–PjBL in solar energy education on students' research and engineering activities (d = 1.75)"
+title: "Meta-analysis of 15 STEM project-based learning studies finds a large pooled effect (d = 1.75) on student outcomes, falling to 1.07 after adjustment for small-study effects"
+description: "Meta-analysis of 15 STEM project-based learning studies finds a large pooled effect (d = 1.75) on student outcomes, falling to 1.07 after adjustment for small-study effects"
 id: stem-pjbl-solar-energy-meta-analysis-large-effect
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Meta-analysis finds a large overall effect of STEM–PjBL in solar energy education on students' research and engineering activities (d = 1.75)
+# Meta-analysis of 15 STEM project-based learning studies finds a large pooled effect (d = 1.75) on student outcomes, falling to 1.07 after adjustment for small-study effects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Across 15 empirical studies, STEM Project-Based Learning in solar/renewable energy education shows a large, statistically significant pooled effect (d = 1.75; 95% CI [1.29, 2.22]; p < 0.001) on students' research, engineering, and applied skills. [→ Sherzod Ramankulov 2026](#sherzod-ramankulov-2026)
+`q3 i3` Across 15 empirical studies, STEM Project-Based Learning shows a large, statistically significant pooled effect (d = 1.75; 95% CI [1.29, 2.22]; p < 0.001; trim-and-fill estimate 1.07; prediction interval −0.09 to 3.60) on outcomes the authors group as research, engineering, and applied skills. [→ Sherzod Ramankulov 2026](#sherzod-ramankulov-2026)
 
 ## Evidence
 
@@ -37,13 +37,13 @@ Sherzod Ramankulov, Ali Coruh, Makpal Nurizinova, Mazhyn Skakov, Nurkozha Zhaksy
 
 `q3 · i3` · `quant-synthesis · r2`
 
-Random-effects meta-analysis of 15 empirical studies published 2015–2025, selected via PRISMA from Web of Science, Scopus, and Google Scholar. The pooled "mean effect size was d = 1.75, with a 95% confidence interval ranging from 1.29 to 2.22"; the Z-test (Z = 7.39; p < 0.001) rejected the null hypothesis.
+Random-effects meta-analysis of 15 empirical studies published 2015–2025, selected via PRISMA from Web of Science, Scopus, and Google Scholar. The pooled "mean effect size was d = 1.75, with a 95% confidence interval ranging from 1.29 to 2.22"; the Z-test (Z = 7.39; p < 0.001) rejected the null hypothesis. The Egger test suggested small-study effects and trim-and-fill lowered the estimate to 1.07. The authors describe the studies as solar energy education, but their table includes studies on the respiratory system, fluid statics, and self-regulated learning.
 
 > "The mean effect size was d = 1.75, with a 95% confidence interval ranging from 1.29 to 2.22. This indicates that the intervention demonstrates an above-average and statistically significant effect"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed overall I2 of 58% cannot follow from Q = 82.4 with df = 14 (that gives about 83%), and Table 4 prints Q = 186.86 and I2 = 92.51% for the same intercept-only model.
 
 ## Related Claims
-- [Study effects of STEM–PjBL in solar energy education are heterogeneous, with moderate overall I² but high residual heterogeneity](stem-pjbl-solar-studies-heterogeneity.md) — related
+- [Effects of STEM project-based learning vary widely across the 15 studies in a meta-analysis, with a prediction interval from −0.09 to 3.60](stem-pjbl-solar-studies-heterogeneity.md) — related
 - [Controlled experiment: STEM–PjBL and control groups did not differ at pre-test but did at post-test, with a large effect (d = 1.27)](stem-pjbl-solar-experiment-post-test-difference.md) — a narrower finding that bears on this claim

@@ -40,7 +40,7 @@ This strategy implements the article's full UCD workflow for improving an e-lear
 
 ## Claims
 
-- [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](../claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) [+M]
+- [A User Centered Design redesign of the MTsN 33 Jakarta e-learning website averaged 82.00 on the SUS, against 48.71 for the old site](../claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) [+M]
 - [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](../claims/ucd-redesign-significant-sus-improvement-ais.md) [+M]
 
 ## Related Strategies

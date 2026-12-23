@@ -46,6 +46,4 @@ A series of ordinal logistic regression models on belief agreement ratings from 
 
 ## Related Claims
 - [More extensive AI training is associated with more frequent use of AI for pronunciation teaching](ai-training-associated-with-more-frequent-pronunciation-ai-use.md) — related
-- EFL teachers agree more on AI's perceived effectiveness and their willingness to integrate it than on perceived drawbacks for pronunciation teaching — related
 - [Chatbot users held more positive attitudes and reported greater perceived knowledge gains than non-users](chatbot-users-more-positive-than-non-users.md) — related
-- Students express willingness to integrate GenAI in learning and future careers, and willingness correlates with knowledge and frequency of use — related

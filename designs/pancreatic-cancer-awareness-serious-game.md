@@ -17,7 +17,7 @@ sources:
 # A free, browser-based pancreatic cancer awareness serious game built around a 15-tile human anatomy diagram
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A digital serious game co-designed with 22 experts and developed with Focus Games Ltd as an HTML5 web application, hosted online with free access. "The interactive gameplay design presented players with a diagram of the human anatomy split into 15 tiles. Players selected tiles, answered questions, and progressed based on correct responses, fostering engagement and facilitating learning." After the game, users see a list of the most common pancreatic cancer symptoms to reinforce the educational content. Pre- and post-questionnaires were embedded in the game site.
@@ -44,7 +44,6 @@ A digital serious game co-designed with 22 experts and developed with Focus Game
 
 - [Serious Game Increased Pancreatic Symptom Awareness](../claims/serious-game-increased-pancreatic-symptom-awareness.md) [+M]
 - [Serious Game Increased Help Seeking Intentions](../claims/serious-game-increased-help-seeking-intentions.md) [+M]
-- [Participants Rated Pancreatic Game Favourably](../claims/participants-rated-pancreatic-game-favourably.md) [+M]
 - [Pre- to post-test gains in symptom awareness and help-seeking intentions did not differ significantly by previous knowledge or experience of pancreatic cancer, gender, or age group.](../claims/no-group-differences-in-game-awareness-gains.md) [+W]
 
 ## Sequence

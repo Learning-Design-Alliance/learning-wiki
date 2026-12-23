@@ -46,5 +46,4 @@ A two factor repeated measures ANOVA on the ratings of the 37 participants acros
 
 ## Related Claims
 - [Students tolerate higher cultural density for semantically contextualised content (descriptions, images), peaking at 40%, than for linguistically modified hints and feedback, peaking at 20%](density-peaks-vary-by-content-type.md) — related
-- Students rate culturally contextualised educational content positively overall, with the 'Liked' category receiving the largest share of ratings — related
 - [Student ratings of hint and feedback content trend negatively at 60% cultural density, likely linked to informal dialect](negative-ratings-60-percent-density-hints-feedback.md) — related

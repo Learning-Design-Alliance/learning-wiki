@@ -45,5 +45,4 @@ Self-report survey of Rayyan users (thus far, 66 respondents) conducted via a bu
 
 
 ## Related Claims
-- Around 75% of surveyed users named screening and labeling studies and collaborating on reviews as Rayyan's two most important features — related
 - [Rayyan's SVM-based prediction classifier achieves AUC = 0.87 and WSS@95 = 0.49 across 15 systematic review topics, saving about half the screening workload at 95% recall](rayyan-svm-classifier-auc-wss95.md) — related

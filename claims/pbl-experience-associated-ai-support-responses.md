@@ -46,6 +46,5 @@ Supplementary exploratory modified Poisson regression with robust sandwich stand
 
 ## Related Claims
 - [Most students were willing to participate in AI-assisted course activities and to continue the blended PBL teaching reform](student-support-ai-assisted-course-activities.md) — related
-- [Students in the PBL-DeepSeek group report high satisfaction and would continue using the approach, but a minority worry about AI accuracy](deepseek-pbl-satisfaction-and-accuracy-concerns.md) — related
 - [Students rate their ethical awareness of AI higher than instructors, while instructors report stronger willingness to experiment with AI tools and higher behavioural intention](students-higher-ethical-awareness-instructors-higher-intention.md) — related
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](boppps-rain-classroom-supplementary-questionnaire-perceptions.md) — related

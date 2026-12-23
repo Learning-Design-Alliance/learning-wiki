@@ -17,7 +17,7 @@ sources:
 # Implement AI-assisted PBL within a teacher-led framework with faculty review of AI-generated content
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article implements DeepSeek-assisted PBL inside a teacher-led structure: instructors reviewed AI-generated materials before class, joined discussions, and corrected misleading outputs in real time. Students were required to "critically cross-reference AI-generated information against standard ophthalmology textbooks" rather than treat AI answers as authoritative. The authors argue this mitigates risks from LLM hallucinations in clinically complex fields.
@@ -39,7 +39,6 @@ The article implements DeepSeek-assisted PBL inside a teacher-led structure: ins
 - critical evaluation of AI-generated medical information
 
 ### Claims
-- [Deepseek Pbl Satisfaction And Accuracy Concerns](../claims/deepseek-pbl-satisfaction-and-accuracy-concerns.md) [~M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

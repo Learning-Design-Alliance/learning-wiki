@@ -48,6 +48,5 @@ The article's abstract reports this finding from the empirical study of ninth gr
 - [Algebraic Thinking](../learner-variables/algebraic-thinking.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Learning is effective when it builds on children's existing knowledge in real-world contexts, and early fraction foundations matter because many older children struggle with rational numbers](early-fraction-foundations-given-rational-number-difficulty.md) — a broader claim this one bears on
 - [Understanding rational numbers is not indiscriminately difficult for students](rational-number-understanding-not-indiscriminately-difficult.md) — related
 - [The idea of discreteness is a fundamental presupposition that constrains students' understanding of the density of rational numbers](discreteness-presupposition-constrains-density-understanding.md) — related

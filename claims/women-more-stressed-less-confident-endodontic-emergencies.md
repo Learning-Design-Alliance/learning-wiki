@@ -69,4 +69,3 @@ Multivariable linear regression on the cumulative confidence score (Table 3, n =
 - [Male chiropractic students report higher confidence in performing SMT force–time characteristics than female students, especially at higher target forces](male-students-higher-smt-confidence.md) — related
 - [Clinical training environment is not associated with stress or confidence in managing endodontic emergencies](training-site-not-associated-stress-confidence-endodontic-emergencies.md) — related
 - [Women report significantly higher stress impact, anxiety and psychological support use than men during high-stakes examination preparation.](gender-differences-stress-anxiety-medical-students.md) — related
-- Male students were significantly more likely than female students to consider endodontics as a future specialty — related

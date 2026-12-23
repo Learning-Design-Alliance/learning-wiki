@@ -45,7 +45,7 @@ The authors recommend specific refinements to improve HBOPPPS efficiency while r
 - [Most students in the HBOPPPS cohort were satisfied, perceived improved learning ability, and preferred HBOPPPS over offline or online-only teaching](../claims/hboppps-student-satisfaction-and-preference.md) [+W]
 - [HBOPPPS raised subjective-question scores significantly, but objective-question scores did not improve over offline BOPPPS](../claims/hboppps-subjective-not-objective-score-gains.md) [~W]
 - [Students' online activity score on the mobile app showed a weak but significantly positive correlation with their final examination score](../claims/online-score-weak-positive-correlation-final-exam.md) [+W]
-- [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](../claims/boppps-higher-overall-course-scores.md) [+M]
+- [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](../claims/boppps-higher-overall-course-scores.md) [+M]
 
 ## Related Patterns
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out the whole pattern

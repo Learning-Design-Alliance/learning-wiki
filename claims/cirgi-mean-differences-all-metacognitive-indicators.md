@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation
-description: Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation
+title: "CirGI students scored higher than conventionally taught students on planning and evaluation, while monitoring post-test means were almost the same (60.71 vs 60.51) despite a reported significant difference"
+description: "CirGI students scored higher than conventionally taught students on planning and evaluation, while monitoring post-test means were almost the same (60.71 vs 60.51) despite a reported significant difference"
 id: cirgi-mean-differences-all-metacognitive-indicators
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation
+# CirGI students scored higher than conventionally taught students on planning and evaluation, while monitoring post-test means were almost the same (60.71 vs 60.51) despite a reported significant difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -38,12 +38,12 @@ Miarsyah, M., Ristanto, R. H., Lestari, P., & Rahayu, S. (2021). Metacognitive o
 
 `q2 · i?` · `causal · r2`
 
-Independent-sample t-tests in the quasi-experiment compared the CirGI and conventional classes on each metacognitive indicator; the article reports the t-test significance as "smaller than 0.05" and concludes "there are mean differences in each indicator of the metacognitive skills" between the integrated CIRC and guided inquiry classes and the conventional classes.
+Independent-sample t-tests in the quasi-experiment compared the CirGI and conventional classes on each metacognitive indicator; the article reports the t-test significance as "smaller than 0.05" (planning 0.008, monitoring 0.049, evaluation 0.039), although the monitoring post-test means were almost identical (60.71 vs 60.51), and concludes "there are mean differences in each indicator of the metacognitive skills" between the integrated CIRC and guided inquiry classes and the conventional classes.
 
 > "it can be concluded that there are mean differences in each indicator of the metacognitive skills of students in the class applied to the learning model of integrated learning CIRC and guided inquiry with classes applied by conventional learning models."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 6 reports a significant monitoring difference (p = 0.049) on post-test means of 60.71 and 60.51 with 35 students per class, which cannot be right; class means also differ between Table 5 and the text (61.77 vs 62.07; 58.54 vs 56.97).
 
 ## Related Claims
 - [CirGI students' metacognitive skills increased on all indicators, with the largest gain in evaluation and the smallest in planning](cirgi-metacognitive-gains-evaluation-highest-planning-lowest.md) — related

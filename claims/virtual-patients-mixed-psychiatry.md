@@ -83,14 +83,12 @@ Uncontrolled before-after study (RT-SIM) with 32 psychiatry residents completing
 
 
 ## Related Claims
-- Study design moderates reported effects: RCTs gave more conservative or mixed results while non-randomized and uncontrolled designs more consistently reported positive effects — a broader claim this one bears on
 - [Technology-based interventions in psychiatry education mostly show positive short-term effects on knowledge, skills, confidence, and empathy, but evidence of sustained learning is inconsistent](psychiatry-ed-tech-short-term-gains.md) — related
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — a broader claim this one bears on
 - [In the few trials comparing them, virtual patients showed no significant knowledge differences versus other digital education, and skills differences in only one of three studies](vp-vs-other-digital-no-difference.md) — related
 - [One RCT found AI-assisted simulation inferior to standardized patient simulation for breast self-examination skills](ai-simulation-inferior-bse-skills.md) — related
 - [AI-generated virtual patients in HPE are used mainly for teaching and learning communication skills, diagnostic reasoning and management reasoning, with assessment a minority use case](ai-virtual-patients-hpe-use-case-range.md) — related
 - [AI-powered simulations show short-term gains in communication confidence and structured knowledge in RCTs, with limited or inferior effects for tactile psychomotor skills](ai-simulation-short-term-gains-nursing.md) — a broader claim this one bears on
-- [AI-driven case simulations in ambulatory settings support diagnostic reasoning and anticipatory thinking in nursing education](ai-ambulatory-case-simulations-diagnostic-reasoning.md) — related
 - [VR/AR and metaverse-based approaches were more frequently associated with favorable findings than screen-based virtual patient approaches, which yielded mixed findings with no clear advantage over non-technology-based simulation](vr-ar-more-favorable-than-screen-based-vps-communication.md) — a broader claim this one bears on
 - [In anaesthesia education, e-learning shows no consistent benefit over traditional learning across trials](e-learning-no-consistent-benefit-anaesthesia.md) — related
 - [Virtual patient-based learning produces greater learning performance, self-efficacy and communication skills than conventional learning in a quasi-experimental study](vp-social-learning-quasi-experiment-communication.md) — related
@@ -108,7 +106,7 @@ Uncontrolled before-after study (RT-SIM) with 32 psychiatry residents completing
 - [Among pre-clerkship medical students, diagnostic accuracy scores rose for some, fell for others, and did not change for others from before to after AI chatbot access in a single-group pre-post study](ai-access-improves-diagnostic-accuracy-preclerkship.md) — related
 - [AI-SP training was associated with higher simulated clinical interview scores in information collection, communication, and diagnostic reasoning, but not empathy](ai-sp-interview-performance-empathy-null.md) — related
 - [Residents attributed CDM competency gains to the VP platform's structured design: systematic diagnostic reasoning, adaptive competence under uncertainty, and reflective learning](vp-structured-design-mechanisms-qualitative.md) — related
-- [Virtual patient simulations produced educational improvements equivalent to live standardized patient simulations](virtual-patients-equivalent-to-standardized-patients.md) — related
+- [Replacing half of the live standardized patient cases with virtual patients gave improvements not significantly different from live cases alone, in a randomized trial of 55 health care providers](virtual-patients-equivalent-to-standardized-patients.md) — related
 - [Use of the AI virtual patient tool was associated with improved self-perceived structured diagnostic approach, initial-diagnosis confidence, and patient-explanation confidence](ai-virtual-patient-structured-approach-gains.md) — related
 - [A Kolb-based VR simulation program produces significantly greater improvement in problem-solving ability than e-book-based case simulation among nursing students](vr-experiential-simulation-improves-dka-problem-solving.md) — related
 - [Diagnostic accuracy did not differ between the VR and standardized patient units despite lower subjective ratings for VR](diagnostic-accuracy-similar-vr-and-sp-units.md) — related
@@ -145,7 +143,7 @@ Uncontrolled before-after study (RT-SIM) with 32 psychiatry residents completing
 - [A 3-minute video instruction on Tukey Tri-Split improves student teachers' and in-service teachers' short-term predictive accuracy more than a text-based hint](video-tukey-tri-split-improves-prediction-accuracy.md) — related
 - [The short-term knowledge advantage of VR-based BLS training disappears at six-month follow-up](vr-bls-knowledge-advantage-disappears-six-months.md) — related
 - [The VP group showed a greater increase than the control group in ability to correctly diagnose the sub-diagnostic distress case, a difference that approached significance (P = .054)](vp-greater-subdiagnostic-distress-diagnosis-gain.md) — related
-- [Pre-post diagnostic ability was equivalent between groups for the acute stress disorder and bereavement cases, and neither group improved significantly on the PTSD case](vp-sp-equivalent-diagnostic-ability-live-cases.md) — related
+- [Swapping two of four live standardized patients for virtual ones made no significant difference to diagnostic gains on the two cases both groups saw live, and neither group improved on the PTSD case](vp-sp-equivalent-diagnostic-ability-live-cases.md) — related
 - [In a randomized CME workshop trial, pre-post changes in comfort, reluctance, and preparedness to respond and screen were similar between live-SP and mixed VP/SP groups, with preparedness to care approaching significance favoring the VP group](vp-sp-equivalent-prepost-attitude-change.md) — related
 - [Evidence for diagnostic accuracy is variable: only 1 of 3 studies (33%) favored AI, and one crossover study found no significant difference between ChatGPT-based simulation and real-patient interaction](ai-vp-diagnostic-accuracy-variable.md) — related
 - [Knowledge/retention outcomes favored AI-enhanced virtual patients in all studies measuring them (3/3), though based on few studies](ai-vp-knowledge-retention-favor-ai.md) — reports the opposite

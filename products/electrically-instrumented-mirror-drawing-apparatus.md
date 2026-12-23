@@ -30,4 +30,4 @@ A Wells (1915) psychological-laboratory apparatus that uses a mirrored star-trac
 - [Woodworth-Wells substitution test](woodworth-wells-substitution-test.md)
 
 ## Key Sources
-- Wells, G. R. (1915). An apparatus for the mirror-drawing test; Percentile norms for scaling data. Journal of Educational Psychology. https://www.google.com/search?q=%22An+Apparatus+for+the+Mirror-Drawing+Test%22
+- Wells, G. R. (1918). An apparatus for the mirror drawing test. *Journal of Educational Psychology, 9*(2), 99-101. [doi:10.1037/h0071187](https://doi.org/10.1037/h0071187)

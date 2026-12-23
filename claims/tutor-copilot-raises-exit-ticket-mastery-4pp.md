@@ -57,12 +57,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (5 entries) · 3 causal `r2`–`r3`, 1 review `r2` · `q2`–`q4`
-> **Currency** · newest study 2026 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Rose E. Wang 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
 
-`q4 i?` In a preregistered intent-to-treat analysis of the RCT, students working with treatment tutors were 4 p.p. more likely to pass exit tickets (62%→66%, p<0.01). [→ Rose E. Wang 2024](#rose-e-wang-2024)
+`q4 i?` In the intent-to-treat analysis of a preregistered RCT (session exit tickets took the place of the initial preregistered outcome, end-of-year MAP math scores, which showed no significant improvement), students working with treatment tutors were 4 p.p. more likely to pass exit tickets (62%→66%, p<0.01). [→ Rose E. Wang 2024](#rose-e-wang-2024)
 `q4 i?` Conditional on attempting, students were 3 p.p. more likely to pass the exit ticket (p<0.05); they were also 2 p.p. more likely to attempt it, a result not significant after the multiple-hypothesis correction. [→ Rose E. Wang 2025 (2)](#rose-e-wang-2025-2)
 `q4 i?` In a 2SLS analysis of tutors who actually used the tool, students were 14 p.p. more likely to pass exit tickets (p<0.01). [→ Rose E. Wang 2025 (3)](#rose-e-wang-2025-3)
 
@@ -78,7 +78,7 @@ Rose E. Wang, Ana T. Ribeiro, Carly D. Robinson, Susanna Loeb, and Dora Demszky.
 
 `q4 · i?` · `causal · r2`
 
-Preregistered intent-to-treat regression from the randomized controlled trial (900 tutors initially assigned; 4,136 sessions), with student covariates and school-by-grade fixed effects. The article reports a significant positive treatment effect: "4 percentage points (p.p.) more likely to pass their exit tickets (p< 0.01". No standardized effect size is printed.
+Intent-to-treat regression from the preregistered randomized controlled trial (900 tutors initially assigned, 783 with study sessions; 4,136 sessions), with student covariates and school-by-grade fixed effects. The article reports a significant positive treatment effect: "4 percentage points (p.p.) more likely to pass their exit tickets (p< 0.01". No standardized effect size is printed.
 
 > "Students working with treatment tutors were 4 percentage points (p.p.) more likely to pass their exit tickets (p< 0.01, 62%→ 66% student passing rate from control to treatment)."
 

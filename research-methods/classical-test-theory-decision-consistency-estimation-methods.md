@@ -33,8 +33,8 @@ The article organizes single-administration decision consistency estimation arou
 ### Claims
 - [The LL-DC, PS-DC, and W-DC methods produce similar decision consistency estimates (within 0.044) for normally or close to normally distributed datasets](../claims/dc-methods-similar-normal-distributions.md) [+M]
 - [For skewed datasets, W-DC and LL-DC produce similar and preferred estimates, while PS-DC diverges at high-frequency scores](../claims/dc-methods-skewed-data-w-dc-ll-dc-preferred.md) [+M]
-- [Cohen's kappa exhibits a paradox in which high observed agreement yields low kappa, making it unsuitable for pass/fail decision consistency](../claims/cohens-kappa-paradox-decision-consistency.md) [-W]
-- [The greatest differences among the three DC estimates occur when the cut score is set at the mode of a skewed score distribution](../claims/dc-estimate-differences-largest-at-mode.md) [+M]
+- [Cohen's kappa can be low even when observed agreement is high, one reason it is not commonly used for pass/fail decision consistency](../claims/cohens-kappa-paradox-decision-consistency.md) [-W]
+- [The greatest differences among the three DC estimates occur when the cut score is set at or near the mode of a skewed score distribution](../claims/dc-estimate-differences-largest-at-mode.md) [+M]
 - [DC estimates tend to be lowest when the cut score is set at the peak of the score distribution, where inconsistent decisions are most likely](../claims/dc-lowest-at-score-distribution-peak.md) [+W]
 - [In split-halves evaluations on four tests, the method's estimates of the percent consistently classified were within about one percentage point of actual values for most cut-points, with exceptions exceeding .02 on one test](../claims/classification-consistency-estimates-within-one-point.md) [+M]
 - [The estimated effective test length decreases greatly as the specified possible score range narrows, while the estimated accuracy and consistency percentages are almost completely unaffected](../claims/effective-length-range-sensitive-accuracy-not.md) [+M]
@@ -78,8 +78,8 @@ The article organizes single-administration decision consistency estimation arou
 
 - [Dc Methods Similar Normal Distributions](../claims/dc-methods-similar-normal-distributions.md) [+M]
 - [Dc Methods Skewed Data W Dc Ll Dc Preferred](../claims/dc-methods-skewed-data-w-dc-ll-dc-preferred.md) [+M]
-- [Cohen's kappa exhibits a paradox in which high observed agreement yields low kappa, making it unsuitable for pass/fail decision consistency](../claims/cohens-kappa-paradox-decision-consistency.md) [-W]
-- [The greatest differences among the three DC estimates occur when the cut score is set at the mode of a skewed score distribution](../claims/dc-estimate-differences-largest-at-mode.md) [+M]
+- [Cohen's kappa can be low even when observed agreement is high, one reason it is not commonly used for pass/fail decision consistency](../claims/cohens-kappa-paradox-decision-consistency.md) [-W]
+- [The greatest differences among the three DC estimates occur when the cut score is set at or near the mode of a skewed score distribution](../claims/dc-estimate-differences-largest-at-mode.md) [+M]
 - [DC estimates tend to be lowest when the cut score is set at the peak of the score distribution, where inconsistent decisions are most likely](../claims/dc-lowest-at-score-distribution-peak.md) [+W]
 
 ## Related Theories

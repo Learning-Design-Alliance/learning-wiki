@@ -46,7 +46,6 @@ Synthesis of 36 empirical studies in a scoping review. The review reports that r
 
 
 ## Related Claims
-- Research on transdisciplinary sustainability learning disproportionately examines students, with educational staff and societal partners underrepresented — related
 - [Interdisciplinary studio collaboration produced challenges including uneven workloads, vocabulary barriers, and difficulty giving cross-disciplinary feedback](interdisciplinary-collab-challenges-workload-vocabulary-feedback.md) — a narrower finding that bears on this claim
 - [Uncertainty is a central feature of challenges in transdisciplinary learning for sustainability, encompassing both emotional and cognitive dimensions](uncertainty-central-td-challenges.md) — related
 - [Three general challenges recur in transdisciplinary learning environments: navigating uneven relationships, managing high time demands, and adapting to unfamiliarity with transdisciplinarity](td-learning-general-challenges.md) — related

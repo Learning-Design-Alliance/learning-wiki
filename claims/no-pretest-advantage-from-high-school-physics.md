@@ -46,4 +46,3 @@ Pretest analysis at a large US university compared students with and without hig
 
 ## Related Claims
 - [Introductory students who engaged with a guided-inquiry tutorial on charging conductors and insulators greatly outperformed peers receiving traditional lecture-based instruction on the post-test](tutorial-outperformed-lecture-post-test.md) — related
-- [Prior to any college instruction, introductory physics students performed poorly on a pretest about charging conductors and insulators, scoring less than 60% on all questions](pretest-poor-performance-charging-conductors-insulators.md) — related

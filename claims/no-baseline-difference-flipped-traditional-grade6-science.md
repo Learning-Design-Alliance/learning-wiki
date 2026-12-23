@@ -46,5 +46,4 @@ Baseline independent t-test in the Findings section comparing the pre-test score
 
 ## Related Claims
 - [Flipped Instruction Higher Grade6 Science Posttest](flipped-instruction-higher-grade6-science-posttest.md)
-- The experimental and control groups were homogeneous in teaching methods achievement at the start of the experiment — possibly the same claim (merge candidate)
 - [Experimental and control groups showed no significant difference in pre-test vocabulary scores, supporting group equivalence at baseline](youtube-study-pretest-equivalence.md) — related

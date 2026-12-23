@@ -51,14 +51,11 @@ The author's documented exploratory audit of one manuscript (4,613–4,727 words
 - [In a paired exploratory comparison, extensive machine rewriting by a commercial humanizer materially degraded the manuscript while changing the detection score only slightly](humanizer-rewriting-small-score-change.md) — related
 - [Admissions officers can often discriminate AI-written from human-written essays, achieving an AUC of 0.70, well above chance but below commercial detectors](admissions-officers-detect-ai-essays-auc-070.md) — related
 - [AI language polishing alone can flip human-authored scholarly texts from human-classified to AI-classified](polishing-flips-detector-classification.md) — related
-- GPT detectors frequently misclassify non-native English writing as AI-generated, raising fairness concerns for AI policy — related
 - [AI-detection tools produce inequitable outcomes, disadvantaging non-native English speakers through false positives](ai-detection-tools-inequitable-false-positives.md) — related
 - [AI access raises unaided essay quality in both sessions, while AI-generated text detectable in Session One essays disappears by Session Two](genai-raises-unaided-essay-quality.md) — related
-- Of 100 human-audited claims, 39 are fully verifiable, 55 partially verifiable, and 6 not verifiable, with main responses showing stronger provenance than follow-ups — related
 - [AI text detectors can return high AI-detection scores for human-written academic text, raising fairness concerns about authenticity evaluation](ai-detectors-misscore-human-written-text.md) — related
 - [AI-content detection tools achieve only marginally higher success than human reviewers, around 80% versus 78.4%](ai-detection-only-marginally-better-than-humans.md) — related
 - [AI-generated text can pass as human-authored in up to 80% of cases, making reliable differentiation a significant challenge](ai-text-passes-as-human-up-to-80-percent.md) — related
-- Humanizer sites frame AI humanization as a rational, ethically defensible response to flawed surveillance and false positives — related
 - [All four detection tools classified 100% of fully human-written papers as true negatives, with false positives nearly absent](all-tools-accurate-on-human-written-papers.md) — reports the opposite
 - [Comparative studies report that AI detection tools do not reliably distinguish human-written from AI-generated text](ai-detection-tools-not-reliably-distinguishing.md) — a broader claim this one bears on
 - [AI-generated-text detectors are reported as ineffective against current sophisticated language models, and students can alter text to evade detection](ai-text-detectors-ineffective.md) — related
@@ -75,8 +72,8 @@ The author's documented exploratory audit of one manuscript (4,613–4,727 words
 - [GPTZero misclassified 8 of 50 human-written essays as AI, a 16% false positive rate](gptzero-false-positives-human-essays-16-percent.md) — related
 - [AI-text detectors are unreliable: none of 14 tested tools reached 80% accuracy, and OpenAI shut down its own classifier over a 26% true positive rate](ai-detectors-unreliable-bias-nonnative-writers.md) — related
 - [Markers cannot reliably distinguish AI-produced student work from student-authored work, even with authentic assessment formats](markers-cannot-detect-genai-assessments.md) — related
-- [False accusation risk varies widely across detection tools, from zero for half the tools to half of all positive classifications for GPT Zero](ai-detector-false-accusation-risk.md) — related
-- [Nearly all tested tools misclassify unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text](ai-detector-false-negatives-undetected-cases.md) — related
+- [False accusation risk varies widely across AI-text detection tools: eight of fourteen flagged no human-written documents, while GPT Zero flagged half of them](ai-detector-false-accusation-risk.md) — related
+- [Nearly all tested tools misclassify at least some unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text](ai-detector-false-negatives-undetected-cases.md) — related
 - [Detection tools return inconsistent results for the same document across repeated submissions](ai-detector-result-inconsistency.md) — related
 - [Detection tools for AI-generated text are neither accurate nor reliable, with all tested tools scoring below 80% accuracy](ai-text-detectors-below-80-percent-accuracy.md) — related
 - [Machine translation of human-written text lowers detection accuracy relative to original human-written text](machine-translation-reduces-ai-detector-accuracy.md) — related

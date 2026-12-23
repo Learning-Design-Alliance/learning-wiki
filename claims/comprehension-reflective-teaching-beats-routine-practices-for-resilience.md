@@ -48,5 +48,4 @@ Comparison of teaching-practice coefficients across the per-country PIRLS 2016 m
 - [Teacher participation in complementary training in reading theory, evaluation, and corrective reading is positively linked to student academic resilience](complementary-teacher-training-linked-to-resilience.md) — related
 - [A safe and orderly school environment is the teaching-related variable with the greatest predictive capacity for academic resilience, raising likelihood by up to 62 percentage points](safe-orderly-school-environment-raises-resilience-62-points.md) — related
 - [Qualitatively, Socratic prompts supported reflective monitoring while directive feedback was associated with overload and resistance](socratic-prompts-reflection-directive-overload-qualitative.md) — related
-- Proportions of academically resilient students vary greatly across EU countries, from 5.96% (Belgium French) to 42.22% (Poland) — related
 - [Teaching-context variables had less impact on the probability of resilience than student-context variables](teaching-variables-less-impact-on-resilience-than-student-variables.md) — related

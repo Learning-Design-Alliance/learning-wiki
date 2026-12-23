@@ -17,7 +17,7 @@ sources:
 # Deliver structured, play-based math activities at home with guided parental involvement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 review), `q1`–`q2` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q1`–`q2` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The article's results suggest that "structured, play-based mathematical activities implemented at home with parental involvement could contribute to the development of children's mathematical reasoning skills". The implementable recipe is: a professional visitor delivers standardized sessions in the family's home, provides low-cost easy-to-use materials, guides the mother through each activity, and holds an informational meeting beforehand. The study shows this guidance and financial support enabled parents to participate in their children's learning process, and the authors frame it as an alternative option for disadvantaged children or those with limited access to preschool education.
@@ -38,9 +38,8 @@ The article's results suggest that "structured, play-based mathematical activiti
 
 ## Claims
 
-- [The control group showed no statistically significant pre-test to post-test change in mathematical reasoning](../claims/hbmr-control-no-significant-change.md) [+W]
-- [The experimental group's post-test mathematical reasoning scores were significantly higher than the control group's](../claims/hbmr-experimental-beats-control-posttest.md) [+W]
-- [The HBMR program improved preschool children's measurement, data analysis, and overall mathematical reasoning scores from pre-test to post-test](../claims/hbmr-improves-preschool-mathematical-reasoning.md) [+M]
+- [In a 20-child pilot RCT, preschoolers in the home-based HBMR maths program scored higher on data analysis and total mathematical reasoning at post-test than control children](../claims/hbmr-experimental-beats-control-posttest.md) [+W]
+- [Ten preschoolers in the home-based HBMR program scored higher in measurement, data analysis, and overall mathematical reasoning at post-test than at pre-test](../claims/hbmr-improves-preschool-mathematical-reasoning.md) [+M]
 - [Parents play an important role in young children's math development](../claims/parents-role-early-math-development.md) [+W]
 
 ## Related Strategies

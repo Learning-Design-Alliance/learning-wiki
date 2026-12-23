@@ -47,7 +47,6 @@ Follow-up assessment completed by 174 of 190 participants (91.6%); the quote rep
 
 ## Related Claims
 - [AI-assisted peer teaching improves postintervention orthopedic knowledge scores](ai-assisted-peer-teaching-improves-knowledge.md) — related
-- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
 - [The immediate advantage of deep-processing prompts does not persist at a 5-month follow-up, with a Bayesian test confirming the null](deep-prompt-advantage-fades-at-follow-up.md) — related
 - [Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.](l2-fluency-gains-persist-weeks-without-practice.md) — related
@@ -60,4 +59,4 @@ Follow-up assessment completed by 174 of 190 participants (91.6%); the quote rep
 - [Retention-test scores do not differ significantly between short, medium, and long follow-up groups](retention-scores-similar-across-follow-up-intervals.md) — related
 - [The knowledge advantage of adaptive training persists at 6-week follow-up with no detectable decay](adaptive-training-knowledge-advantage-persists-six-weeks.md) — related
 - [The intervention group's advantage in answering intra- and intertextual inferential questions was maintained at follow-up two months after the intervention ended](inferential-question-advantage-maintained-two-month-followup.md) — related
-- [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](chatgpt-group-higher-orthopedics-test-score.md) — related
+- [Medical students who reviewed with ChatGPT for a week scored higher on an orthopedics examination than students who reviewed with the internet](chatgpt-group-higher-orthopedics-test-score.md) — related

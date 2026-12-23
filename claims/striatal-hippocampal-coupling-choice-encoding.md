@@ -61,7 +61,7 @@ Repeated-measures ANOVA on encoding-success connectivity with condition and late
 > "This analyses revealed a significant effect of condition (F(1) = 4.30, p = 0.05), no significant effect of laterality (F(1) = 2.57, p = 0.17), and a significant laterality × condition interaction (F(1) = 33.74, p = 0.04)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right: the laterality x condition interaction is given as F(1) = 33.74 with p = 0.04 (that F implies p < 0.001 with about 20 participants), and the eye-tracking study of 16 participants reports paired tests with 19 degrees of freedom, the same as the fMRI study.
 
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied

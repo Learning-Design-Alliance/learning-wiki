@@ -47,6 +47,4 @@ Same cross-sectional online survey of 299 Russian physicians; treatment choices 
 
 ## Related Claims
 - [Correct anaphylaxis diagnosis was strongly associated with choosing adrenalin as first-line treatment](diagnosis-associated-with-adrenalin-choice.md) — a broader claim this one bears on
-- Physicians in secondary/tertiary care diagnosed anaphylaxis significantly more often than primary care/private practice physicians — related
 - [Only 33% of surveyed Russian physicians diagnosed anaphylaxis in a clearly presented paediatric clinical scenario](russian-physicians-33-percent-diagnose-anaphylaxis.md) — related
-- Russian physicians showed little differentiation between sIgE and sIgG food-allergen testing, with majorities endorsing both — related

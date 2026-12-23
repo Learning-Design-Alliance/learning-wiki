@@ -65,9 +65,7 @@ Analytical argument in the article's section on inadequate selection criteria. F
 - [Retest reliability may be more appropriate than alpha for knowledge tests, but requires a testing interval without learning](retest-reliability-knowledge-tests.md) — related
 - [The Statistical Reasoning Assessment instrument showed acceptable internal consistency (Cronbach alpha .82) in a 30-subject pilot study](sra-instrument-cronbach-alpha-82-pilot.md) — related
 - [The basic science process skills test used showed a Cronbach's Alpha of 0.876 across 10 items](basic-science-process-skills-test-reliability-0876.md) — related
-- The self-assessment questionnaire measuring cognition, skill, and attitude showed good validity and reliability in this sample — related
 - [The level determination exam (DBS) used to check prior knowledge showed high internal consistency (0.822)](dbs-level-determination-exam-reliability.md) — related
-- The seven holistic leadership factors demonstrated high internal consistency across pre- and post-test administrations. — related
 - [The seven-item AR usability questionnaire showed high internal consistency (α = 0.97) that may reflect item redundancy](ar-usability-questionnaire-high-alpha-redundancy.md) — a narrower finding that bears on this claim
 - [The self-developed evaluation instrument showed high internal consistency across its three parts (Cronbach's α = 0.941, 0.973, 0.953)](self-developed-training-evaluation-instrument-reliability.md) — reports the opposite
 - [IAFEE-ECS® demonstrated high internal consistency with Cronbach's alpha of 0.993](iafee-ecs-cronbach-alpha-reliability.md) — related
@@ -82,4 +80,3 @@ Analytical argument in the article's section on inadequate selection criteria. F
 - [Acceptable alpha values (≥0.7) can be reported even when instruments have recognised problems such as multiple constructs, loosely related items, or poor factor loadings](acceptable-alpha-with-instrument-problems.md) — related
 - [Alpha is affected by test length, so a high alpha does not always mean high internal consistency](alpha-affected-by-test-length.md) — related
 - [A very high value of alpha may be undesirable when developing a test, as it can indicate inefficient redundancy of items](very-high-alpha-may-indicate-redundancy.md) — related
-- The researcher-developed reading tests showed acceptable reliability across pre-, post-, and delayed post-test administrations — related

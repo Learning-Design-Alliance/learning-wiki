@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "VR experience significantly increases foreign university students' interest in Chinese intangible cultural heritage (M=3.08 to M=4.04, p<0.05)"
-description: "VR experience significantly increases foreign university students' interest in Chinese intangible cultural heritage (M=3.08 to M=4.04, p<0.05)"
+title: "Foreign university students' self-rated interest in Chinese intangible cultural heritage was higher after a VR experience than before it, in one group with no comparison (M=3.08 to M=4.04, p<0.05)"
+description: "Foreign university students' self-rated interest in Chinese intangible cultural heritage was higher after a VR experience than before it, in one group with no comparison (M=3.08 to M=4.04, p<0.05)"
 id: vr-increases-foreign-student-interest-in-chinese-ich
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# VR experience significantly increases foreign university students' interest in Chinese intangible cultural heritage (M=3.08 to M=4.04, p<0.05)
+# Foreign university students' self-rated interest in Chinese intangible cultural heritage was higher after a VR experience than before it, in one group with no comparison (M=3.08 to M=4.04, p<0.05)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,17 +38,14 @@ Yangyi Zhu & Bin He. (2026). Using Virtual Reality to Enhance Foreigners' Intere
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental pre-test/post-test study of 50 international students from five universities experiencing the VR system; the article reports the mean interest increase with no effect size. The pre-test mean was "approximately 3.08" and 24% initially reported low interest.
+Quasi-experimental pre-test/post-test study of 50 international students from five universities experiencing the VR system; the article reports the mean interest increase with no effect size. There was no comparison group, and the abstract prints different means (3.57 to 4.53). The pre-test mean was "approximately 3.08" and 24% initially reported low interest.
 
 > "After the VR intervention, the mean interest score rose to 4.04. This represents a statistically significant increase (p < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract and the body disagree on the main results: interest 3.57 to 4.53 in the abstract against 3.08 to 4.04 in the results, and item naming 64% against 84%.
 
 ## Related Claims
 - [Interest gains appear across all five participating universities, including a sharp rise among European students with lower baseline interest](vr-interest-gains-consistent-across-universities.md) — a narrower finding that bears on this claim
-- [Most participants named new intangible cultural heritage items after the VR experience compared with before, in one single-group pre-post study (84% naming new items)](vr-knowledge-acquisition-ich-items.md) — related
+- [Most participants named more intangible cultural heritage items after a VR experience than before, in one single-group pre-post study that reports the share as both 84% and 64%](vr-knowledge-acquisition-ich-items.md) — related
 - [Self-reported willingness to actively learn more about Chinese culture rises from 28% pre-test to 60% post-test](active-learning-willingness-rise-28-to-60.md) — related
-- [Participants report cultural understanding gains, with 88% reporting deep or some understanding of cultural significance](vr-cultural-understanding-depth.md) — related
-- [VR engagement correlates with willingness to participate in offline cultural activities (78%) and to recommend the experience (86%)](vr-gateway-offline-participation-willingness.md) — related
-- Participants viewed the iVR experience as a strong starting point for renewed interest in the Jai-Alai as heritage, spectacle, and sport. — a narrower finding that bears on this claim

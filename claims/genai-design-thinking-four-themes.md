@@ -47,8 +47,7 @@ Qualitative thematic analysis of 112 student reflections from the 12-week course
 ## Related Claims
 
 - [Students remained cautious about relying on GenAI throughout the creative process, citing imperfect outputs and perceived loss of ownership](student-cautions-genai-ownership-and-output-quality.md) — a narrower finding that bears on this claim
-- Students raised ethical concerns about GenAI-assisted data comic creation, most frequently misinformation, bias, ownership, and reduced trustworthiness — a narrower finding that bears on this claim
-- [Experimental-group students detected AI errors and enacted verification and ethical self-regulation as routine practices](verification-routines-ethical-self-regulation.md) — a narrower finding that bears on this claim
+- [Experimental-group students reported detecting AI errors, checking AI claims against other sources and setting ethical limits on their AI use](verification-routines-ethical-self-regulation.md) — a narrower finding that bears on this claim
 - [Qualitative themes: efficiency and peer influence drive AI use, while confidence and rule ambiguity shape students' perceptions of dependence](qualitative-themes-ai-writing-motivation-dependence.md) — related
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related
 - [Nursing academics hold divergent attitudes toward GenAI, from scepticism to pragmatic acceptance, and worry it may replace rather than support student learning](divergent-academic-attitudes-genai-nursing.md) — related
@@ -70,7 +69,7 @@ Qualitative thematic analysis of 112 student reflections from the 12-week course
 - [Teachers transitioned from using AI for basic routine tasks to leveraging it as a tool for innovation](ai-use-transition-routine-to-innovation.md) — related
 - [Emergency nurses hold a cautious acceptance attitude toward human-machine collaboration and manually verify AI outputs](nurses-cautious-acceptance-verify-ai-outputs.md) — related
 - [Qualitative themes converged with the quantitative profile on usefulness and enthusiasm but diverged on output quality, surfacing a reliability-sceptical minority](qualitative-divergence-output-quality-reliability-sceptics.md) — related
-- [AI use raised ethical dilemmas about empathy and academic integrity while fostering metacognitive reflection through fact-checking](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
+- [Undergraduates using ChatGPT worried about lost human connection and unclear academic-integrity rules, and a few said checking its output made them more critical](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
 - [Interviews indicate GenAI use followed a stage-related cognitive-load pattern (initially higher effort, then reduced) and raised concerns about thinking depth and ownership](interviews-genai-load-pattern-ownership.md) — related
 - [Students reported three mechanisms by which AI-supported feedback fostered critical thinking: cognitive participatory evaluation, feedback-driven reflection, and scaffolded analytical reasoning](ai-feedback-mechanisms-three-themes.md) — related
 - [Students in the AI-assisted model reported anxiety about loss of epistemic authority, heightened cognitive load, and difficulty interpreting chatbot responses](chatbot-cognitive-epistemic-concerns.md) — related

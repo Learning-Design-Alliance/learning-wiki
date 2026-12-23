@@ -45,9 +45,7 @@ One of three themes the article draws from the FGD and informal interview excerp
 
 
 ## Related Claims
-- Students reported that the computer models enabled self-directed inquiry learning at a suitable pace — related
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Focus group students attributed the value of the EJS model to visualizing the 1st Law and questioned its connection to real-life situations](fgd-simulation-visualization-first-law-not-real-life.md) — related
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related
 - [Students reported that Tracker lessons supported fun, self-directed inquiry learning of physics](students-reported-fun-inquiry-tracker-lessons.md) — related

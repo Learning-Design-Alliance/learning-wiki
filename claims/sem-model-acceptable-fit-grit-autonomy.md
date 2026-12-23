@@ -45,4 +45,3 @@ Two-step CFA-then-SEM assessment using Mplus 7.4 with the MLR estimator. Fit ind
 
 
 ## Related Claims
-- The hypothesized structural model of environmental factors, psychological health, and GPA fit the data well — related

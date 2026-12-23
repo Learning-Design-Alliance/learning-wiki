@@ -48,6 +48,5 @@ Development study (ADDIE) of a WhatsApp auto-reply chatbot, MiClima, tried with 
 
 ## Related Claims
 - [The difference in normalized gain between students using a physics chatbot and a control group was large (d = 0.93), in groups that started 17 points apart](aiil-chatbot-cohens-d-093-learning-outcome.md) — related
-- [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related
-- [Guided inquiry learning produces a higher normalized gain in physics concept understanding than conventional learning among vocational high school students](guided-inquiry-higher-concept-understanding-gain-smk.md) — related
-- The AI chatbot group's N-Gain of 0.72 (high category) exceeded the control group's 0.38 (middle category) — related
+- [Normalized gain for the VR class was 0.5 (medium category) and was low for the conventional class, printed as 0.2 in the text and 0.02 in the table](vr-medium-n-gain-medium-vs-control-low.md) — related
+- [A vocational high school class taught by guided inquiry had a higher normalized gain in physics concept understanding than a conventionally taught class](guided-inquiry-higher-concept-understanding-gain-smk.md) — related

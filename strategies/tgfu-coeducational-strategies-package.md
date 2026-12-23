@@ -48,9 +48,9 @@ The article describes a concrete package of coeducational strategies layered ont
 ## Claims
 
 - [In the control group, game involvement decreased for girls while boys showed no changes](../claims/control-group-girls-game-involvement-declines.md) [+M]
-- [TGfU students outperform control students in intrinsic motivation, perceived equal treatment, decision-making, support, and game performance at post-test](../claims/tgfu-posttest-outperforms-control-psychosocial-game-performance.md) [+M]
-- [Perceived discrimination is lower in the TGfU group than the control group at post-test](../claims/tgfu-reduces-perceived-discrimination-versus-control.md) [+M]
-- [Within the TGfU group, only girls significantly improve intrinsic motivation, identified regulation, support, game performance, and game involvement, while both sexes improve equality perceptions](../claims/tgfu-sex-based-gains-girls-larger-than-boys.md) [+M]
+- [After a TGfU football unit that also taught gender equality, students reported higher intrinsic motivation and equal treatment and scored higher on decision-making, support and game performance than classes in the regular football unit](../claims/tgfu-posttest-outperforms-control-psychosocial-game-performance.md) [+M]
+- [After a TGfU football unit that also taught gender equality, students reported less discrimination than classes in the regular football unit](../claims/tgfu-reduces-perceived-discrimination-versus-control.md) [+M]
+- [During a TGfU football unit that also taught gender equality, girls but not boys showed significant pre-post gains in motivation, support, game performance and game involvement, while both reported more equal treatment](../claims/tgfu-sex-based-gains-girls-larger-than-boys.md) [+M]
 
 ## Related Strategies
 

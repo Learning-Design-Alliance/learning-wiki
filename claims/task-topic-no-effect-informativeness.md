@@ -47,4 +47,4 @@ Logistic regression analysis of the human Vantage conversations predicting binar
 ## Related Claims
 - [Telling subjects to focus on a skill had no significant effect on conversation informativeness in either protocol](subject-focus-instructions-no-effect.md) — related
 - [Task condition (decision-making vs. opinion-exchange) did not significantly moderate the amount of meaning negotiation](task-condition-did-not-moderate-meaning-negotiation.md) — related
-- [Unconstrained topic writing produces frivolous resolutions that perpetuate non-argumentative practices](unconstrained-topic-writing-yields-frivolous-resolutions.md) — related
+- [One debate educator argues that unregulated topic writing lets frivolous resolutions into parliamentary debate and perpetuates non-argumentative practices](unconstrained-topic-writing-yields-frivolous-resolutions.md) — related

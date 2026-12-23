@@ -46,4 +46,3 @@ Longitudinal GEE analysis of the Growing Up Today Study cohort (N = 12,288) regr
 
 ## Related Claims
 - [Religious schooling versus public schooling shows modest associations with later religious attendance, voting, overweight, sexual partners, and binge drinking that do not survive multiple-testing correction](religious-vs-public-modest-nonrobust-associations.md) — related
-- E-value analyses indicate homeschooling associations are moderately robust to unmeasured confounding, whereas private and religious school associations are fragile — related

@@ -47,10 +47,9 @@ The review reports, citing Vlassi and Karaliota (2012), a comparative study of g
 
 ## Related Claims
 - [Physics students taught with the Inquiry Training model based on JITT show higher problem-solving ability than students taught with cooperative learning in General Physics II](it-jitt-higher-problem-solving-than-cooperative.md) — related
-- [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — a narrower finding that bears on this claim
+- [DPBL students scored higher than direct instruction students on questionnaire measures of knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — a narrower finding that bears on this claim
 - [The application approach (which student-centred method or technique is used) significantly moderates the effect size, with Activities Based on Multiple Intelligences and Educational Games showing the largest effects](application-approach-significant-moderator-abmi-educational-games.md) — related
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — a narrower finding that bears on this claim
 - [AI-supported PBL students reported higher computational thinking on a self-report scale than traditional-lecture students, controlling for pretest scores](ai-pbl-higher-posttest-computational-thinking.md) — a narrower finding that bears on this claim
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — a narrower finding that bears on this claim
-- Students taught with the Target-Task Problem-Solving Model significantly outperformed lecture-method students on the Performance Test on Current Electricity — related
 - [Pre-service teachers showed higher self-efficacy with a traditional approach than with first-time use of Cooperative Learning, per Cohen and Zach (2012)](cl-pe-preservice-self-efficacy-lower.md) — related

@@ -46,8 +46,7 @@ Comparación de grupos (el resumen no dice si la asignación fue aleatoria) con 
 
 
 ## Related Claims
-- Los efectos cognitivos del entrenamiento en VR en el deporte han sido inconsistentes entre estudios, según las autoras — related
 - [No hay diferencias significativas en carga cognitiva entre el entrenamiento en VR y el entrenamiento tradicional](vr-training-no-cognitive-load-difference-basketball.md) — related
-- [VR-based training produces better decision-making outcomes than traditional scenario training in high-stress occupations](vr-training-outperforms-scenario-training-decision-skills.md) — related
-- [Ambas modalidades de realidad virtual (inmersiva y de escritorio) producen mejoras significativas en el rendimiento académico en objetos de aprendizaje](vr-learning-objects-significant-gains-both-modalities.md) — related
-- [El grupo de escritorio obtuvo puntuaciones de rendimiento superiores al grupo inmersivo, con tamaños del efecto moderados](desktop-vr-higher-performance-than-immersive.md) — related
+- [Trainees for high-stress occupations who trained in VR were rated higher on decision-making in scenarios than those given traditional scenario training](vr-training-outperforms-scenario-training-decision-skills.md) — related
+- [Los estudiantes puntuaron más alto en el postest que en el pretest tras usar un objeto de aprendizaje en realidad virtual, tanto en versión inmersiva como de escritorio](vr-learning-objects-significant-gains-both-modalities.md) — related
+- [El grupo de escritorio obtuvo puntuaciones de rendimiento superiores al grupo inmersivo, con un tamaño del efecto pequeño (r = 0,154)](desktop-vr-higher-performance-than-immersive.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The intervention improved collective efficacy and perceived team performance but not individual performance
-description: The intervention improved collective efficacy and perceived team performance but not individual performance
+title: "Footballers whose team did team building within tactical training rated collective efficacy and team performance more favorably over time than a comparison team, but not their individual performance"
+description: "Footballers whose team did team building within tactical training rated collective efficacy and team performance more favorably over time than a comparison team, but not their individual performance"
 id: tactical-team-building-improves-collective-efficacy-team-performance
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# The intervention improved collective efficacy and perceived team performance but not individual performance
+# Footballers whose team did team building within tactical training rated collective efficacy and team performance more favorably over time than a comparison team, but not their individual performance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
@@ -43,7 +43,7 @@ Tassi JM, López-Gajardo MA, Leo FM, Díaz-García J and García-Calvo T (2023) 
 
 `q2 · i?` · `causal · r1`
 
-Mixed repeated-measures ANOVA on collective efficacy; the interaction was significant, with "increases were observed from pretest to posttest (p = 0.020) and from posttest to follow-up (p = 0.03) in the experimental group".
+Mixed repeated-measures ANOVA on collective efficacy, from players' own ratings (one under-17 team against one under-16 team, not randomised); the interaction was significant, with "increases were observed from pretest to posttest (p = 0.020) and from posttest to follow-up (p = 0.03) in the experimental group".
 
 > "there was a significant Condition x Time interaction for collective efficacy (p = 0.021). Pairwise comparison showed a decrease from posttest to follow-up (p = 0.310) in the control group, whereas increases were observed from pretest to posttest (p = 0.020) and from posttest to follow-up (p = 0.03) in the experimental group."
 
@@ -58,11 +58,11 @@ Mixed repeated-measures ANOVA on single-item perceived performance measures; "th
 > "On the contrary, there was no significant Condition x Time interaction for individual performance (p = 0.092), but there was a significant Condition x Time interaction for team performance (p = 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 is wrong for credibility: the experimental means (6.76 ± 1.83, 7.75 ± 0.99, 7.70 ± 0.62) exceed the 1-5 scale and repeat the ATG-S row. The text also reports distinctiveness rising in the control group, while Table 3 shows it falling there (6.38 to 5.76) and rising in the experimental group.
 
 ## Related Claims
 - [Coaches trained in authentic leadership reported significant increases in perceived justice, general self-efficacy and collective efficacy, with no change in control coaches](coach-justice-selfefficacy-collective-efficacy-increase.md) — related
 - [Players' perceived justice, collective efficacy and satisfaction with the coach showed no significant group-by-time change, while perceived autonomy and competence need-support rose over time in both groups](player-justice-collective-efficacy-no-change.md) — reports the opposite
 - [Self-reported perceived collective efficacy for group learning rose significantly from pre-test to post-test after a TBL course, in one uncontrolled pre-post study](tbl-improves-perceived-collective-efficacy.md) — related
-- [The intervention improved transactive memory specialization and credibility but not coordination](tactical-team-building-improves-tms-specialization-credibility.md) — related
-- [Team-building strategies embedded in technical-tactical training tasks improved role clarity and team identification in young elite footballers](tactical-team-building-improves-role-clarity-and-identification.md) — related
+- [Footballers whose team did team building within tactical training rated transactive memory specialization more favorably over time than a comparison team, but not coordination](tactical-team-building-improves-tms-specialization-credibility.md) — related
+- [Young elite footballers whose team did team building within tactical training rated role clarity and team identification more favorably over time than a comparison team](tactical-team-building-improves-role-clarity-and-identification.md) — related

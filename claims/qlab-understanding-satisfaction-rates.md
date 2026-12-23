@@ -47,5 +47,3 @@ Descriptive survey analysis of Q1 responses (52, 14, and 16 respondents across t
 ## Related Claims
 - [A Bell test virtual laboratory activity enabled over 80% of surveyed general education students to report benefiting from the virtual laboratory (χ² test did not reject H02)](qlab-bell-test-over-80-percent-benefit.md) — related
 - [Students' answers to a survey question on a virtual quantum-information laboratory departed significantly from an even spread across its five options (χ²=50.71 in 2022–2023, χ²=43.43 in 2023–2024)](qlab-significant-impact-chi-square.md) — a broader claim this one bears on
-- Over two-thirds of about 30 EECS students in the course reported that the interactive tutorials deepened their understanding of color science — related
-- Majorities of surveyed students reported that interacting with ChatGPT deepened their understanding of physics concepts and were satisfied with its adaptation to their knowledge level — related

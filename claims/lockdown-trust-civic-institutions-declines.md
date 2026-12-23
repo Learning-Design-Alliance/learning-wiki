@@ -49,6 +49,4 @@ Comparison of standardized coefficients across outcomes in the same analysis. Th
 - [Civic Mindedness](../learner-variables/civic-mindedness.md) — outcome: instruction changes it
 
 ## Related Claims
-- Robustness of the lockdown-civic outcome associations varies by outcome, with legal protest and trust/closure results most consistent — related
-- Item-level declines in trust under lockdown stringency are driven by local government and parliament, with no significant relationship for trust in political parties — related
 - [Longer school closures are associated with greater declines in grade 8 civic knowledge](school-closure-duration-civic-knowledge-declines.md) — related

@@ -46,6 +46,6 @@ Eye-tracking analysis (Tobii Eye Tracker 4C, 90 Hz) across the total sample in t
 
 ## Related Claims
 - [VIST gains partially persisted after training ceased: experimental group outperformed control on saccades, visual figure, DNFT, and balance after a period of non-training, while smooth pursuit VR scores degraded](vist-retention-after-non-training.md) — related
-- [Six weeks of VIST produced significant pre-to-post training effects on seven of nine VR exercises in collegiate soccer athletes versus control](vist-training-effects-seven-of-nine-exercises.md) — related
+- [Collegiate soccer athletes given six weeks of VIST gained more than a non-randomised control group on seven of nine VR exercises](vist-training-effects-seven-of-nine-exercises.md) — related
 - [Higher smooth pursuit VR scores were associated with higher on-field game performance (InStat Index), but VIST did not reduce injury rate or improve overall on-field performance versus control](vist-smooth-pursuit-associated-with-instat-index.md) — related
 - [Eight days of immersive Beat Saber VR training significantly improves eye–hand coordination and its accuracy (TPED) in amateur e-athletes](vr-beat-saber-training-improves-ehc-tped-esports.md) — related

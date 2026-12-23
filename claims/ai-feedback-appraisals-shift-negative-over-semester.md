@@ -47,4 +47,4 @@ Over-time analysis of annotated appraisal themes across homework 1–13 in the s
 ## Related Claims
 - [Students found AI feedback helpful and actionable more often than not across a semester of reflective writing](students-find-ai-feedback-helpful-more-often-than-not.md) — related
 - [Most student essays remained at a descriptive reflection level despite repeated AI feedback](essays-remain-descriptive-despite-ai-feedback.md) — related
-- [Students' AI workflows shifted toward guided, step-by-step use and more sophisticated prompting and critical evaluation over the semester](ai-workflows-shifted-toward-guided-use.md) — related
+- [Students' written descriptions of their AI use mentioned guided step-by-step workflows, deliberate prompt constraints and skepticism about AI output more often at the end of the semester than at the start](ai-workflows-shifted-toward-guided-use.md) — related

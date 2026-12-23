@@ -64,5 +64,5 @@ Two outcomes showed no significant association: leadership practices were "not s
 
 
 ## Related Claims
-- [Mastery learning effects are smaller in science than in mathematics, social studies, and language arts, contrary to theory, partly due to grade-level confounding](mastery-science-smaller-effects.md) — related
+- [In one synthesis, mastery learning effects were smaller in science than in mathematics, social studies and language arts, contrary to theory, which the authors think may be due mainly to the higher grade levels of the science studies](mastery-science-smaller-effects.md) — related
 - [School leadership practices show a small but significant mean association with student outcomes (r = .14)](leadership-practices-small-mean-effect-r14-student-outcomes.md) — a broader claim this one bears on

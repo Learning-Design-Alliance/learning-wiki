@@ -48,9 +48,6 @@ In the Discussion, citing prior reviews, the authors report that "The majority o
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Experts rated websites and electronic media, ECEC launch events, direct mail outs and professional associations as the most effective methods for disseminating a physical activity policy to ECEC providers — related
-- Experts endorsed all 25 ECEC physical activity policy implementation strategies as acceptable, and all but two family-communication strategies as having strong influence — related
-- Experts identified workload, training and cost as key barriers, and funding, clear policy documents and regulatory requirements as key enablers, for implementing ECEC physical activity policy — related
 - [Experts reached consensus that ECEC services are responsible for having a physical activity policy and on the components such a policy should include](ecec-policy-responsibility-and-components-consensus.md) — related
 - [Seven implementation strategies were rated by experts as both easy to implement within one year and having a strong level of influence on policy implementation](seven-easy-influential-ecec-implementation-strategies.md) — related
 - [All seven key physical activity and sedentary behaviour statements and recommendations for infants, toddlers and pre-schoolers reached consensus acceptability among experts](seven-ecec-policy-statements-consensus-acceptable.md) — related

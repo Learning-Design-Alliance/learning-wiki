@@ -52,7 +52,6 @@ Paired-sample t-test on the experimental group (n=32) posting drafts and comment
 ## Related Claims
 - [Paper-and-pen peer comment activities significantly improve students' writing quality over a semester](paper-pen-peer-comments-improve-writing-quality.md) — related
 - [Facebook-based peer comments outperform paper-and-pen peer comments on post-test writing quality](facebook-peer-comments-outperform-paper-pen.md) — related
-- The two groups did not differ significantly in writing quality before the treatment — related
 - [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — a broader claim this one bears on
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — a broader claim this one bears on
 - [Inter-rater scoring of the writing tests showed good correlation-coefficient reliability](inter-rater-reliability-writing-scores.md) — related

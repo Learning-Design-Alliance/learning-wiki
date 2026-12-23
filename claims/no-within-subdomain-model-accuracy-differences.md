@@ -53,4 +53,3 @@ Thirteen within-subcategory chi-square tests in the cross-sectional evaluation; 
 - [Accuracy rates on pediatric dentistry DSE questions differ significantly among the seven evaluated LLMs, with Gemini Advanced 2.5 Experimental highest (93.7%) and Claude Pro lowest (82.8%)](llm-accuracy-varies-dse-pediatric-dentistry-models.md) — related
 - [Discipline-specific accuracy differences favor ChatGPT-4o in Prosthetic Dentistry and Dentomaxillofacial Radiology and Gemini Advanced in Pediatric Dentistry](discipline-specific-llm-accuracy-differences-dus.md) — related
 - [Gemini 2.5 Pro achieved the highest accuracy (92.44%) on pediatric dentistry DUS questions, significantly outperforming most other LLMs](gemini-2-5-pro-highest-accuracy-pediatric-dus.md) — related
-- Pearson chi-square tests indicated a statistically significant association between the answers of all four chatbots (P<.001 to P=.04) — related

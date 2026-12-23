@@ -50,7 +50,6 @@ The review's narrative account of barriers to integrating creativity into mainst
 
 ## Related Claims
 - [Explicit creativity training programs are effective in fostering creativity in formal schooling](explicit-creativity-training-programs-effective.md) — related
-- [Early training produces neural and physiological adaptations that can be misattributed to innate talent](early-training-adaptations-misread-as-talent.md) — related
+- [A review from the expert-performance perspective argues that early training produces neural and physiological adaptations that are mistaken for innate talent](early-training-adaptations-misread-as-talent.md) — related
 - [After training, better professional vision and reasoning are correlated with more learning-centered conception changes and fewer misconceptions](posttest-correlations-vision-conceptions.md) — related
 - [Historical increases in peak performance contradict fixed innate upper limits](historical-improvements-reject-immutable-limits.md) — related
-- Fixed degree structures struggle to keep pace with evolving knowledge, leading to program proliferation with marginal differentiation — related

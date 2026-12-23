@@ -47,4 +47,3 @@ Retrospective matched-cohort study of 49 NZMSJ student authors and 98 matched co
 ## Related Claims
 - [NZMSJ student authors had already published more in PubMed-indexed journals before graduation than matched controls (OR 5.38)](nzmsj-authors-more-pregraduation-publications.md) — related
 - [Publication in the Australian Medical Student Journal is associated with future PubMed-indexed publications (OR 3.43)](amsj-publication-associated-future-pubmed-publications.md) — related
-- The Australian findings replicate the New Zealand MSJ association for publications and higher degrees, but not for PhDs or faculty positions — related

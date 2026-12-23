@@ -45,10 +45,9 @@ Quasi-experimental pre-post study of 30 university midwifery educators in Kenya;
 
 
 ## Related Claims
-- Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop — related
 - [The workshop significantly improved educators' EmONC practical skills, with the largest gain in newborn resuscitation](emonc-workshop-improved-educator-skills.md) — related
 - [Educators' self-rated confidence in simulation, scenario teaching, and peer teaching and support rose from pre-test to post-test after the workshop, in one uncontrolled pre-post study](workshop-increased-confidence-participatory-pedagogies.md) — related
 - [Providers' hands-on resuscitation skills (OSCE B) scores declined significantly from immediately post-training to 4 and 9 months after training in one uncontrolled pre-post study](osce-b-skills-decline-after-training.md) — related
-- [Training on the updated EmONC-enhanced curriculum significantly improved midwifery educators' EmONC knowledge and confidence to teach EmONC](educator-training-improved-emonc-knowledge-confidence.md) — related
+- [Midwifery educators' EmONC knowledge and self-rated confidence to teach EmONC were significantly higher after training on the updated EmONC-enhanced curriculum than before it](educator-training-improved-emonc-knowledge-confidence.md) — related
 - [Before-and-after studies of labor and partograph training report significant skill gains, including competency rising from 0% to 77.2% and 0% to 55% in virtual-classroom interventions](partograph-labor-elearning-prepost-competency-gains.md) — related
 - [All participants showed significant knowledge and skill improvements immediately after the 5-day BEmONC-based workshop](bemonc-workshop-significant-knowledge-skill-gains.md) — related

@@ -48,5 +48,3 @@ Paired-sample t-test on pre/post CCI-21 self-report scores of 23 English-speakin
 - [Four of the five targeted competencies (critical thinking, communication, collaboration, curiosity) increased significantly, while ethics did not](targeted-competencies-four-significant-ethics-null.md) — a narrower finding that bears on this claim
 - [Students showed a significant pre-to-post increase in global citizenship (GC) scores after the program](be-global-citizen-gc-gain.md) — related
 - [Two non-targeted competencies, self-reported creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group](unexpected-creativity-leadership-gains.md) — a narrower finding that bears on this claim
-- Students' open-ended reports most frequently cited collaboration and teamwork, perseverance and intrinsic motivation, and community and global citizenship as program learnings — related
-- Using AI-CreWLi for eight weeks significantly improved creative-writing skills and strengthened 21st-century skills — related

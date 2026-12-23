@@ -47,7 +47,6 @@ Genetic model-fitting in the age-12 twin cohort. Although shared environmental i
 
 ## Related Claims
 - [At age 12, mathematics is more strongly correlated with reading comprehension than with word decoding at the phenotypic latent-factor level](mathematics-more-correlated-with-reading-comprehension-than-decoding.md) — related
-- Etiological links between reading skills and mathematics did not differ across the specific mathematics tests used — related
 - [A common genetic factor influences mathematics, word decoding, and reading comprehension, with substantial genetic overlap across all three domains](common-genetic-factor-across-math-and-reading-domains.md) — related
 - [Reading comprehension retains genetic and nonshared environmental influences independent of both mathematics and word decoding](reading-comprehension-genetic-influences-independent-of-decoding-and-math.md) — related
 - [Word decoding is significantly more heritable (.84) than mathematics (.60) and reading comprehension (.64) at age 12](word-decoding-more-heritable-than-math-and-comprehension.md) — related

@@ -66,5 +66,5 @@ Descriptive statistics from the post-test (Table 7) of the same randomised exper
 ## Related Claims
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related
 - [Blended learning produced higher overall post-test paragraph writing scores than traditional instruction among Saudi EFL students](blended-learning-higher-paragraph-writing-posttest.md) — related
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Tertiary EFL students whose instruction was supplemented with Facebook tasks showed almost double the average test improvement of a traditionally taught comparison group over one semester](facebook-supplemented-efl-larger-average-improvement.md) — related

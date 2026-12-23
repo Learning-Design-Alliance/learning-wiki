@@ -61,7 +61,7 @@ Experiment 2 conditional analysis of 1-week final-test performance by Test 1 out
 > "There was better performance on the final test for long lags (ⱖ16) as compared with shorter lags, regardless of success on either of these tests."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: For Experiment 2 errors of omission the article prints F(1, 34) = 2.93, p < .05, but that F gives about p = .10; the lag benefit after errors of commission (F = 18.83) is not affected.
 
 ## Related Claims
 - [Longer Lags Improve Delayed Final Test Recall](longer-lags-improve-delayed-final-test-recall.md)

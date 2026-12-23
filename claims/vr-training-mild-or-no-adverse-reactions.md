@@ -57,4 +57,4 @@ Post-intervention symptom survey of VR-group participants only, assessing dizzin
 - [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
 - [Most VR-group students reported cybersickness symptoms, most commonly dizziness and headaches](cybersickness-middle-school-vr.md) — reports the opposite
 - [Adverse but not positive reactions differ across experimental conditions in VR MVF training](vr-mvf-adverse-reactions-vary-by-condition.md) — related
-- [Perceived adverse effects of the VRADA dual-task VR training were minimal, indicating satisfactory tolerability](vrada-tolerability-minimal-adverse-effects.md) — a narrower finding that bears on this claim
+- [Nausea, dizziness or other physical symptoms during VRADA dual-task VR training were reported by 7% of older people with MCI but 38% of university students](vrada-tolerability-minimal-adverse-effects.md) — a narrower finding that bears on this claim

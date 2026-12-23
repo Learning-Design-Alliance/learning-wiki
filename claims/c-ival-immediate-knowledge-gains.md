@@ -48,4 +48,3 @@ Single-group pre-test/immediate post-test study of 65 medical students learning 
 ## Related Claims
 - [Anatomy knowledge acquired in C-IVAL is retained over two months, with no significant drop from immediate to delayed post-test](c-ival-two-month-retention.md) — related
 - [Delayed post-test scores remained significantly higher than pre-test scores after C-IVAL, in one group with no comparison group](c-ival-long-term-gains.md) — related
-- Post-session feedback on C-IVAL was predominantly positive, with 48 of 65 students expressing satisfaction and constructive feedback focused on technical issues — related

@@ -66,4 +66,4 @@ The review reports pediatric learning-curve results: "a success rate of 67% afte
 ## Related Claims
 - [Success rate after USG-PVC training does not differ significantly between nurses, physicians, and ED-technicians](no-success-rate-difference-nurses-physicians-technicians.md) — related
 - [Mastery learning is feasible for USG-PVC training without extra time, and overtraining beyond mastery criteria does not improve performance](mastery-learning-feasible-usg-pvc-no-extra-time.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related

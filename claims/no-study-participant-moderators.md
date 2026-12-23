@@ -55,8 +55,6 @@ Random-effects between-groups heterogeneity tests and meta-regression across the
 - [Technology-delivered literacy instruction produces a small, statistically significant positive effect on norm- or criterion-referenced literacy outcomes for K-5 students (g = 0.24)](tech-literacy-instruction-small-positive-effect-k5.md) — related
 - [No significant moderators of effects among research design features or intervention characteristics](integrated-instruction-no-significant-moderators.md) — related
 - [PND outcomes were not significantly affected by participant characteristics, device types/functions, intervention strategies, or target skill types](pnd-not-moderated-by-characteristics-device-strategy-skill.md) — related
-- No moderator variable (intervention type, group size, grade level, implementer, hours of intervention) significantly explained variance in intervention effects, though moderator analyses were underpowered. — related
-- Absolute score changes did not differ significantly by most participant characteristics or e-learning use parameters, though two subgroup differences were significant. — related
 - [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — related
 - [No moderator variable (intervention type, group size, grade level, implementer, or hours of intervention) significantly explained variance in Tier 2 intervention effects, though statistical power was limited](tier2-moderator-analyses-null-findings.md) — related
 - [None of the moderator subgroup comparisons (sample, intervention, outcome characteristics) reached statistical significance](awe-moderator-comparisons-non-significant.md) — related

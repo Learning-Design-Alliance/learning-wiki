@@ -54,7 +54,6 @@ A scoping review of simulation-based education (SBE) for delirium recognition. I
 - [Simulation-based education increases post-registration nurses' odds of satisfactory observed delirium-care practice at 6 weeks in a cluster RCT](sbe-delirium-odds-satisfactory-practice-rct.md) — related
 - [High-fidelity simulation training improves knowledge acquisition among practising registered nurses (moderate pooled effect)](hfs-knowledge-acquisition-practising-nurses.md) — related
 - [Delirium knowledge gains from simulation-based education were sustained over time in repeated-survey and delayed-assessment studies](sbe-delirium-knowledge-sustained-gains.md) — related
-- Study design moderates reported effects: RCTs gave more conservative or mixed results while non-randomized and uncontrolled designs more consistently reported positive effects — a broader claim this one bears on
 - [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
 - [Self-confidence gains from single-session simulation are often temporary, suggesting a dose–response effect](simulation-confidence-dose-response.md) — related
 - [Simulation-based education improves nursing students' clinical decision-making, judgment, and self-confidence](simulation-improves-nursing-decision-making-confidence.md) — related
@@ -75,7 +74,7 @@ A scoping review of simulation-based education (SBE) for delirium recognition. I
 - [SVVR training produces a larger immediate increase in nurses' confidence in delirium management than noninteractive video, but the between-group difference is not sustained at 1-month follow-up](svvr-immediate-confidence-gain-not-sustained.md) — related
 - [Both collaborative and individual simulation-based learning produce large pre-to-post gains in physical therapy students' clinical competence, with no statistically significant difference between modalities](collaborative-sbl-clinical-competence-gains-equivalent.md) — related
 - [A culturally informed online intervention improved the knowledge domain of cultural competence in emergencies but not attitudes or encounters](culturally-informed-online-intervention-knowledge-domain-only.md) — related
-- [VP simulation training increases clinical self-efficacy but not more than video training](vp-simulation-increases-clinical-self-efficacy.md) — related
+- [Clinical self-efficacy rose after VP simulation training, but no more than after video training](vp-simulation-increases-clinical-self-efficacy.md) — related
 - [Among ICU nurses, the proportion classified as high knowledge-based competence rose from pre-test to post-test after training, in one single-group pre-post study of VAP prevention](vap-competence-category-shift-after-training.md) — related
 - [Both video-based and simulation-based training produce similarly high practical skills post-training with no overall between-group difference](video-and-simulation-similar-practical-skills-post-training.md) — related
 - [Clinical self-efficacy improves within all training groups but shows no significant between-group differences](clinical-self-efficacy-improves-within-all-groups-no-between-group-difference.md) — related

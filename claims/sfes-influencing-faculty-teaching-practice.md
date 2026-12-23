@@ -59,10 +59,5 @@ Discussion-section analysis reports that 75% of SFES at PhD-granting institution
 
 
 ## Related Claims
-- Contributing to academic assessment is the fourth most prevalent SFES impact theme (20%), with institution-type patterning — related
-- Changing curriculum is the second most prevalent SFES impact theme in undergraduate science education (40%) — related
-- SFES impacts in undergraduate science education are dispersed across individuals, with most reporting at least two themes — related
-- Supporting teaching assistants is the third most prevalent SFES impact theme (26%), introducing TAs to effective pedagogy — related
-- Most interviewed U.S. SFES (82%) report professional impacts in undergraduate science education, more than in research in science education or K-12 science education — related
 - [Reported SFES impacts in undergraduate science education do not differ significantly by institution type](sfes-undergraduate-impact-no-institution-type-difference.md) — related
 - [PoTs who engage in DBER and generate peer-reviewed publications report greater influence on colleagues' teaching, while mentoring student researchers correlates negatively](scholarship-correlates-teaching-influence.md) — related

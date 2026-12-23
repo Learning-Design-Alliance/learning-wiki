@@ -49,4 +49,4 @@ Beyond instruction in a narrow sense, the essay recommends filling the adolescen
 -
 
 ## Key Sources
-- Foster, W. S. (1911). School Instruction in Matters of Sex. Journal of Educational Psychology. https://www.google.com/search?q=%22School+Instruction+in+Matters+of+Sex%22+Foster
+- Foster, W. S. (1911). School Instruction in Matters of Sex. Journal of Educational Psychology. [doi:10.1037/h0070689](https://doi.org/10.1037/h0070689)

@@ -65,11 +65,9 @@ Section 1.2 reports that school interest in Lab2Go@home "ha spinto i responsabil
 
 
 ## Related Claims
-- Lab2Go expanded from a physics-only project in Lazio to further scientific disciplines and to additional INFN sections with schools across Italy — related
 - [A fully open-inquiry, Arduino-based, flipped lab course continued through the COVID-19 campus closure with only minor instructional changes](maker-lab-pandemic-resilient-open-inquiry.md) — related
 - [COVID-19 school closures highlighted the need to understand promising remote learning strategies when no classroom alternatives exist](covid-closures-highlight-remote-learning-strategy-need.md) — related
 - [Home-based Arduino experiments with video-call support were found easier for supporting open inquiry than structured inquiry would have been, though some support types were less efficient remotely](video-call-support-open-inquiry-easier-than-cookbook.md) — related
-- Lab2Go was launched by Sapienza University of Roma and the INFN with the goal of spreading laboratory practice among high-school students and teachers, in response to laboratory practice being neglected at high school — related
 - [LA-CoNGA physics operated remote physics laboratories accessible over low-bandwidth home connections as a proof of concept during the pandemic](la-conga-remote-labs-low-bandwidth-proof-of-concept.md) — related
 - [Conducting physics laboratory courses remained a problem online, with teacher workarounds including virtual labs, low-cost equipment sent to homes, and data provided for analysis](online-physics-lab-instruction-workarounds.md) — a broader claim this one bears on
 - [A low-cost hybrid Modern Optics lab at the University of Georgia used under-$5 kits and student smartphones to run five remote core labs, with results consistently reliable especially for polarization and diffraction](uga-hybrid-optics-lab-five-dollar-kits.md) — related

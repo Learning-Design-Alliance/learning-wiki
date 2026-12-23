@@ -45,7 +45,4 @@ The article's framing statement about the state of the research literature: it r
 
 
 ## Related Claims
-- Online college courses are a rapidly expanding feature of higher education, with little prior research on their relative effects — related
-- No research yet addresses the three-way interaction of learner aptitudes, characteristics of the target forms, and practice modalities — related
 - [Coaching is more effective when it is job-embedded with frequent face-to-face interaction between coach and teacher](job-embedded-coaching-active-learning.md) — related
-- Dhingra highlights the relationship between online platform features and learning strategies and goals, from an inclusion perspective — a narrower finding that bears on this claim

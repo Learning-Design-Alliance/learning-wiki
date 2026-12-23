@@ -67,8 +67,4 @@ Category-level comparison of teacher and teacher-training student favorable resp
 - [No significant difference between Uruguayan teachers and teacher-training students in Confidence in problem solving](no-teacher-trainee-difference-problem-solving-confidence.md) — related
 - [Uruguayan physics teachers show higher expert agreement on CLASS than teacher-training students, with less dispersion across categories](uruguayan-physics-teachers-higher-class-expert-agreement-than-trainees.md) — related
 - [Aggregated Modeling Instruction CLASS self-rated favorable responses shifted significantly positively from pre-test to post-test in all survey categories in one uncontrolled pre-post study, with largest shifts in Applied Conceptual Understanding and Problem Solving Sophistication](class-category-shifts-modeling-instruction-all-categories.md) — related
-- No significant differences between Uruguayan physics teacher-training students and Physics/Mathematics or Engineering undergraduates, or between teachers and local researchers — related
-- Uruguayan and Thai physics teachers' CLASS responses differ significantly on only two of 42 questions, where Uruguayan teachers agree more with experts — related
-- Uruguayan physics teacher-training students' CLASS average (63.5%) is similar to thirteen university groups in Canada, the US and the UK (64.1%) — related
 - [Problem Solving - Sophistication shows the largest CLASS gap between life-science and physical-science students (effect size 1.1)](ps-sophistication-largest-class-gap.md) — related
-- Uruguayan physics teachers show more expert-like CLASS responses than future physics teachers (80% vs 67% average agreement with experts) — possibly the same claim (merge candidate)

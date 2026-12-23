@@ -51,8 +51,7 @@ Theoretical argument reviewing prior critiques (e.g. DeKeyser 1998; Krashen). Th
 
 - [Automatization of L2 skills requires extensive practice in a consistent environment, not repetition of grammar rules as in traditional exercises](automatization-requires-practice-consistent-environment.md) — the general claim this finding bears on, with the studies behind it
 
-- [In one experiment with 256 undergraduates, computer-based lesson versions that included practice produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
-- The review reports that behaviorism cannot deal with complex human behavior and fails to explain linguistic generativity — a broader claim this one bears on
+- [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Across repetition cycles, attention can shift from message meaning to linguistic form, enabling recycled language and self-correction](attention-shift-meaning-to-form-over-cycles.md) — related
 - [Task repetition can be used as a form of integrative planning in language learning and teaching](task-repetition-integrative-planning.md) — related
 - [Skill develops through engaging in the target activity itself; drill of isolated components serves only to perfect what is already in place](skill-develops-through-engagement-not-drill.md) — a broader claim this one bears on

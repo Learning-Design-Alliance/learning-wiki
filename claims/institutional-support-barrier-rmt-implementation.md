@@ -46,6 +46,6 @@ Thematic analysis of open-ended survey responses from national scale-up facilita
 
 ## Related Claims
 - [Educators report needing training, resources, and institutional support to introduce educational change](educators-need-training-resources-institutional-support-for-change.md) — a broader claim this one bears on
-- [Train-the-trainer workshops for research mentor training produce significant retrospective gains in facilitator confidence](train-the-trainer-confidence-gains-rmt.md) — related
-- [44% of train-the-trainer attendees reported implementing research mentor training at their institutions](rmt-implementation-forty-four-percent.md) — related
+- [Attendees at train-the-trainer workshops for research mentor training retrospectively rated their facilitation confidence higher after the workshop than before it](train-the-trainer-confidence-gains-rmt.md) — related
+- [After train-the-trainer workshops, 44% of attendees reported scheduled or actual implementation of research mentor training at their institutions (58% responding)](rmt-implementation-forty-four-percent.md) — related
 - [Summer Institute participants overwhelmingly value having a trained facilitator for group work](si-participants-value-trained-facilitators.md) — related

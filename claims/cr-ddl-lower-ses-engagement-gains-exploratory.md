@@ -44,6 +44,6 @@ Subgroup analysis comparing the lower-SES category (85 students, 33.7%) with the
 
 
 ## Related Claims
-- [CR-DDL courses showed a larger increase in total engagement than standard LMS-based courses over the semester](cr-ddl-larger-total-engagement-gain.md) — a broader claim this one bears on
+- [Self-reported total engagement rose more in CR-DDL courses than in standard LMS-based courses over the semester, in a non-randomised comparison](cr-ddl-larger-total-engagement-gain.md) — a broader claim this one bears on
 - [Greater LMS-based participation was observed in CR-DDL courses than in comparison courses](cr-ddl-greater-lms-participation.md) — related
 - [Descriptive analyses suggest game-based learning may be less beneficial for cognitive outcomes in low-SES students than high-SES students, but this is preliminary](ses-descriptive-lower-cognitive-benefit-low-ses.md) — related

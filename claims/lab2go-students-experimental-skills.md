@@ -45,5 +45,4 @@ Author-reported outcome in the Conclusioni: "gli studenti hanno imparato a reali
 
 
 ## Related Claims
-- Lab2Go was launched by Sapienza University of Roma and the INFN with the goal of spreading laboratory practice among high-school students and teachers, in response to laboratory practice being neglected at high school — a broader claim this one bears on
 - [Even motivated and talented high-school students showed serious gaps in fundamental topics, especially in collecting and correctly using experimental data](talented-students-data-collection-learning-problems-waves.md) — related

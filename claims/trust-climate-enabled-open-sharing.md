@@ -51,7 +51,7 @@ Participant testimony gathered by R15CC from members of the NDE More Rigorous In
 - [Teachers and principals in CHSRI small schools describe an environment marked by trust, commitment, and strong professional community in year two](chsri-small-schools-trust-professional-community.md) — related
 - [Honours community members perceive a safe and supportive environment that facilitates exploring new ideas](honours-community-safe-supportive-learning-environment.md) — related
 - [Co-regulation strategies were reported to create a safe, positive classroom climate and to help youth manage emotions](co-regulation-supports-climate-and-youth-emotion-regulation.md) — related
-- [Social engagement in gateway math courses builds confidence and deepens understanding, dependent on faculty fostering a supportive learning environment](social-engagement-builds-confidence-gateway-math.md) — related
+- [Gateway math faculty and students see social engagement as building confidence and deepening understanding, dependent on faculty fostering a supportive learning environment](social-engagement-builds-confidence-gateway-math.md) — related
 - [Community members reported that participating in a Community Socratic Circle helped them feel comfortable with teachers facilitating classroom racial discourse](community-socratic-circle-built-comfort-support.md) — related
 - [Positive classroom climate is associated with more frequent socially shared regulation of learning](positive-climate-promotes-shared-regulation.md) — related
 - [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
@@ -68,6 +68,5 @@ Participant testimony gathered by R15CC from members of the NDE More Rigorous In
 - [Portfolios do not work by themselves; they only work if conditions such as mentoring, open structure, a supporting learning environment and direct learning gain are fulfilled](portfolio-conditions-for-success-mentoring-open-structure.md) — related
 - [Mutual sharing of vulnerability by veteran and novice teachers helps build a safe space for taking risks](mutual-vulnerability-sharing-builds-safety.md) — related
 - [In informal desk critiques, architecture students struggle to evaluate peers' work impartially because social dynamics such as friendships and group hierarchies introduce bias](peer-critique-social-bias-challenge.md) — related
-- Communication skills and empathy are regarded as interpersonal skills that enable PSC implementation — related
 - [Expert teachers create positive, supportive learning environments and build close relationships marked by mutual respect and trust](expert-teachers-positive-relationships-trust.md) — related
 - [Students at both LiU and MU valued trusting and sharing in PBL tutorial groups as central to collective learning](pbl-trusting-sharing-collective-learning.md) — related

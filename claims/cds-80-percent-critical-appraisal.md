@@ -46,4 +46,3 @@ Anonymous survey of 20 pilot students, results shown in Figure 3(b) on developme
 
 ## Related Claims
 - [90% of surveyed students (18/20) identified the expert and non-expert interviews as helpful or very helpful methodological instruments](cds-90-percent-interviews-helpful.md) — related
-- In the CDS pilot, 85% of surveyed students (17/20) found the subject valuable or very valuable — related

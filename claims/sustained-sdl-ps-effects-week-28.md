@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SDL and PS improvements were sustained through the 28th week, with no significant difference between the intervention and waitlist control groups
-description: SDL and PS improvements were sustained through the 28th week, with no significant difference between the intervention and waitlist control groups
+title: "Self-reported self-directed learning and problem-solving gains were maintained through week 28, after both groups had received the online PBL intervention"
+description: "Self-reported self-directed learning and problem-solving gains were maintained through week 28, after both groups had received the online PBL intervention"
 id: sustained-sdl-ps-effects-week-28
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# SDL and PS improvements were sustained through the 28th week, with no significant difference between the intervention and waitlist control groups
+# Self-reported self-directed learning and problem-solving gains were maintained through week 28, after both groups had received the online PBL intervention
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Sustained effects on SDLRS and PSI were noted, with no significant difference between groups from the 16th to the 28th week. [→ Florence M. F. Wong and Crystal W. Y. Kan 2022](#florence-m-f-wong-and-crystal-w-y-kan-2022)
+`q3 i?` Sustained effects on SDLRS and PSI were noted, with no significant change from the 16th to the 28th week and no significant group difference at the 28th week. [→ Florence M. F. Wong and Crystal W. Y. Kan 2022](#florence-m-f-wong-and-crystal-w-y-kan-2022)
 `q3 i?` Waitlist control students' SDLRS subscale scores increased and PSI subscale performance improved from the 8th to the 16th week and into the 28th week after their crossover. [→ Florence M. F. Wong and Crystal W. Y. Kan 2022 (2)](#florence-m-f-wong-and-crystal-w-y-kan-2022-2)
 
 ## Evidence
@@ -64,6 +64,5 @@ Descriptive results for the waitlist control group after it received the same in
 
 
 ## Related Claims
-- [A structured online PBL intervention through small group work produced statistically significant improvement in all SDLRS and PSI subscales for the intervention group compared with waitlist controls at the 8th week](online-pbl-intervention-improves-sdl-week8.md) — related
-- [Repeated-measures ANOVA showed statistically significant change over time in the SDLRS and PSI subscales across the study periods (p < 0.001)](repeated-measures-anova-sdlrs-psi-significant.md) — related
+- [Nursing students randomised to a structured online PBL intervention reported better self-directed learning readiness and problem-solving than waitlist controls at week 8, on all SDLRS and PSI subscales](online-pbl-intervention-improves-sdl-week8.md) — related
 - [After the waitlist control group crossed over to the intervention, only the desire-for-learning and personal-control subscales differed significantly between groups at the 16th week](waitlist-delayed-sdl-ps-gains-week16.md) — reports the opposite

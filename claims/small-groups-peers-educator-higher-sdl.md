@@ -45,5 +45,5 @@ The review reports, citing Berkhout et al. (2015), Cadorin et al. (2015) and Lea
 
 
 ## Related Claims
-- [Tutorial group size moderates SDL gains in PBL: small and medium groups gained SDL, large groups declined](tutorial-group-size-moderates-sdl.md) — related
+- [In one study, scores on a self-directed learning readiness questionnaire rose over a PBL course in groups of three and six and fell in groups of nine](tutorial-group-size-moderates-sdl.md) — related
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — a broader claim this one bears on

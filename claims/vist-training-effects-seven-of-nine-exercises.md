@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Six weeks of VIST produced significant pre-to-post training effects on seven of nine VR exercises in collegiate soccer athletes versus control
-description: Six weeks of VIST produced significant pre-to-post training effects on seven of nine VR exercises in collegiate soccer athletes versus control
+title: "Collegiate soccer athletes given six weeks of VIST gained more than a non-randomised control group on seven of nine VR exercises"
+description: "Collegiate soccer athletes given six weeks of VIST gained more than a non-randomised control group on seven of nine VR exercises"
 id: vist-training-effects-seven-of-nine-exercises
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Six weeks of VIST produced significant pre-to-post training effects on seven of nine VR exercises in collegiate soccer athletes versus control
+# Collegiate soccer athletes given six weeks of VIST gained more than a non-randomised control group on seven of nine VR exercises
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -49,5 +49,5 @@ Regression analysis of score changes from baseline to post-test in a quasi-exper
 - [No significant pre-to-post differences between VIST and control on laboratory eye-tracking measures of smooth pursuit or saccades](vist-no-eye-tracking-changes.md) — related
 - [VIST gains partially persisted after training ceased: experimental group outperformed control on saccades, visual figure, DNFT, and balance after a period of non-training, while smooth pursuit VR scores degraded](vist-retention-after-non-training.md) — related
 - [Higher smooth pursuit VR scores were associated with higher on-field game performance (InStat Index), but VIST did not reduce injury rate or improve overall on-field performance versus control](vist-smooth-pursuit-associated-with-instat-index.md) — related
-- [VIST transferred to real-world clinical measures: significant improvements in cervical neuromotor control, endurance, isometric strength, standing balance, and inspection time versus control](vist-transfer-to-clinical-sensorimotor-measures.md) — related
+- [Collegiate soccer athletes given VIST gained more than a non-randomised control group in cervical neuromotor control, endurance, isometric strength, standing balance and inspection time](vist-transfer-to-clinical-sensorimotor-measures.md) — related
 - [Eight days of immersive Beat Saber VR training significantly improves eye–hand coordination and its accuracy (TPED) in amateur e-athletes](vr-beat-saber-training-improves-ehc-tped-esports.md) — related

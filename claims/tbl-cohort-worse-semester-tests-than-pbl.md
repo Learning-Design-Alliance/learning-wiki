@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The TBL cohort performed significantly worse than PBL cohorts on semester tests, with mixed results by assessment type.
-description: The TBL cohort performed significantly worse than PBL cohorts on semester tests, with mixed results by assessment type.
+title: "The TBL cohort scored significantly lower than both previous PBL cohorts on the Semester 2 test, while on the Semester 1 test it scored higher than one PBL cohort and lower than the other"
+description: "The TBL cohort scored significantly lower than both previous PBL cohorts on the Semester 2 test, while on the Semester 1 test it scored higher than one PBL cohort and lower than the other"
 id: tbl-cohort-worse-semester-tests-than-pbl
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The TBL cohort performed significantly worse than PBL cohorts on semester tests, with mixed results by assessment type.
+# The TBL cohort scored significantly lower than both previous PBL cohorts on the Semester 2 test, while on the Semester 1 test it scored higher than one PBL cohort and lower than the other
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`

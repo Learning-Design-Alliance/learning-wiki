@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The combination of music and sounds (Group NSM) was particularly detrimental to learning, with significant music-by-sounds interactions
-description: The combination of music and sounds (Group NSM) was particularly detrimental to learning, with significant music-by-sounds interactions
+title: "Combining music with environmental sounds was particularly detrimental to retention and transfer in Experiment 1, while in Experiment 2 narration alone beat every version with added sound on transfer"
+description: "Combining music with environmental sounds was particularly detrimental to retention and transfer in Experiment 1, while in Experiment 2 narration alone beat every version with added sound on transfer"
 id: music-sounds-combination-worst-group
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# The combination of music and sounds (Group NSM) was particularly detrimental to learning, with significant music-by-sounds interactions
+# Combining music with environmental sounds was particularly detrimental to retention and transfer in Experiment 1, while in Experiment 2 narration alone beat every version with added sound on transfer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -61,7 +61,7 @@ Experiment 2 transfer scores showed a significant music-by-sounds interaction, F
 > "in addition, there was a significant interaction between music and sounds, F(l, 71) = 7.61, MSE = 4.01, p < .01, in which Group N performed better than each of the other groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: In Experiment 2 the printed music means run opposite to the stated results: retention 3.57 with music against 2.76 without, and transfer 4.40 against 3.37, while the text says music lowered both. The labels look swapped; the follow-up tests support the text.
 
 ## Related Claims
 - [Groups did not differ significantly on the matching test in either experiment, which the authors attribute to a ceiling effect](matching-test-no-group-differences-ceiling.md) — related

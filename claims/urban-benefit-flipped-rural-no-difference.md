@@ -67,9 +67,9 @@ Same simple-effect analysis: for rural pre-service teachers, "no significant dif
 ## Related Claims
 - [Teaching Approach Background Interaction English Proficiency](teaching-approach-background-interaction-english-proficiency.md)
 - [Urban pre-service teachers achieved significantly higher English proficiency than rural peers overall](educational-background-main-effect-english-proficiency.md) — related
-- [Flipped classroom produced significantly higher English proficiency than traditional teacher-centered teaching in first-year Chinese pre-service teachers](flipped-classroom-main-effect-english-proficiency.md) — related
+- [First-year Chinese pre-service teachers in a flipped classroom scored significantly higher on an English proficiency post-test than those in a traditional teacher-centered classroom](flipped-classroom-main-effect-english-proficiency.md) — related
 - [Urban pre-service teachers significantly outperformed rural classmates in the flipped classroom, but no significant urban–rural difference emerged in the traditional classroom](urban-rural-gap-flipped-not-traditional.md) — related
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Second-year nursing students taught with blended learning combined with a flipped classroom design achieved significantly higher course grades than students taught by traditional teacher-centred learning](blended-flipped-learning-higher-nursing-course-grades.md) — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related

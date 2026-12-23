@@ -45,4 +45,3 @@ Anonymous end-of-course survey conducted in the absence of the course instructor
 
 
 ## Related Claims
-- 90% of students reported a positive impact of the course on their interest in becoming a teacher, and all but two said they will teach — related

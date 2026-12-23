@@ -76,9 +76,6 @@ SUS questionnaire administered after the one-hour lab session with 10 participan
 - [The tangible Engineering Toolkit was rated significantly more usable than Mixed Reality on the System Usability Scale, d = 1.58](et-higher-usability-than-mr.md) — related
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
-- CodeSaya's SUS rating corresponds to grade B (Good), indicating the site meets usability criteria — related
 - [Students who had used the CodeSaya programming site for two months rated its usability 72.1 on the SUS, and students who had used it for two weeks rated it 70](codesaya-sus-scores-familiar-unfamiliar.md) — related
 - [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
 - [System usability was above average in all cue conditions except the avatar condition, with volumetric playback rated highest](sus-above-average-except-avatar.md) — related
-- The educational game received an average System Usability Scale score of 64.4, described as functionally viable with high user independence — related
-- Student users rated the self-learning website as acceptable in usability (SUS = 67.70) — related

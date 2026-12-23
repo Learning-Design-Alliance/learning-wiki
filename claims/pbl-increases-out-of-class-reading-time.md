@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL participants spent significantly more weekly time reading English texts than non-PBL participants during the treatment
-description: PBL participants spent significantly more weekly time reading English texts than non-PBL participants during the treatment
+title: "PBL participants reported spending significantly more weekly time reading English texts than non-PBL participants during the treatment"
+description: "PBL participants reported spending significantly more weekly time reading English texts than non-PBL participants during the treatment"
 id: pbl-increases-out-of-class-reading-time
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# PBL participants spent significantly more weekly time reading English texts than non-PBL participants during the treatment
+# PBL participants reported spending significantly more weekly time reading English texts than non-PBL participants during the treatment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The PBL group averaged 4.92 hours (SD = 1.47) of weekly English reading versus the non-PBL group's 2.95 hours (SD = 2.55), a significant difference (t = -3.472, p = .001). [→ Lin 2017](#lin-2017)
+`q3 i?` The PBL group reported an average of 4.92 hours (SD = 1.47) of weekly English reading versus the non-PBL group's 2.95 hours (SD = 2.55), a significant difference (t = -3.472, p = .001). [→ Lin 2017](#lin-2017)
 
 ## Evidence
 

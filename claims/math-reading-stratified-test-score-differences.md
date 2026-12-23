@@ -45,6 +45,3 @@ Secondary exploratory analyses stratified by topic and grade in the same cohort,
 
 
 ## Related Claims
-- Offspring of mothers with type 1 diabetes were more likely to miss a school test than offspring of the background population and of fathers with type 1 diabetes — related
-- Offspring of mothers with type 1 diabetes achieved lower adjusted school test scores than offspring of the background population, with a small effect size — related
-- Adjusted test scores did not differ significantly between offspring of mothers and offspring of fathers with type 1 diabetes — related

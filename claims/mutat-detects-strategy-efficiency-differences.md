@@ -47,5 +47,4 @@ One-way ANOVA F-test on MuTAT completion times by strategy was significant (F = 
 
 ## Related Claims
 - [Trace data from MuTAT can detect arithmetic strategy selection, with place-value strategy use varying across questions](mutat-detects-strategy-selection-place-value.md) — related
-- Children completed MuTAT word problems quickly, averaging 38 seconds per question — related
 - [Strategies inferred from MuTAT trace data appear consistent with strategies used on paper for examined students](strategy-consistency-across-mutat-and-paper.md) — related

@@ -45,8 +45,6 @@ Table 1 reports technical skills' teaching methods by the 274 respondents, showi
 
 
 ## Related Claims
-- Italian paediatric residents receive very little simulation-based medical training, with 88% reporting under 5 hours in the 2015–2016 academic year — related
-- Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills — related
 - [Hands-on CPR, endotracheal intubation, and defibrillation operational scores rose significantly from pre-test to post-test in paediatric postgraduates after integrated simulation with TBL, in a single-group pre-post study](simulation-tbl-improves-paediatric-cpr-skill-scores.md) — related
 - [One-time pass rates for hands-on CPR, intubation, and defibrillation do not change significantly after integrated simulation with TBL](one-time-pass-rates-unchanged.md) — related
 - [Computer, mannequin, and combined simulation all significantly improve ACLS technical skills (megacode scores, CPR initiation time, defibrillation time) with no significant between-group differences](three-simulation-modes-equal-technical-acls-gains.md) — related

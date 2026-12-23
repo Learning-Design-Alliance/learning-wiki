@@ -47,4 +47,3 @@ Authors' own stated limitation in the Discussion. They note the learner "must re
 
 ## Related Claims
 - [The Hunter disease eClinic received consistently positive user feedback and sustained worldwide online usage](eclinic-positive-feedback-usage.md) — related
-- Pedagogical challenges inherent in distance and online learning must be considered in instructional design and software development — a broader claim this one bears on

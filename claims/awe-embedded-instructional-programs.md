@@ -47,7 +47,6 @@ Review synthesis of the Palermo and Thomson (2018) quasi-experimental study with
 ## Related Claims
 - [ITSs as core or supplementary components of instruction show positive learning gains in individual studies, including ALEKS, Writing Pal, and eDia platform deployments](its-individual-study-positive-gains.md) — related
 - [Tier 1 SRSD instruction delivered by general education teachers improves genre elements and quality of story and opinion essay writing for students with and without behavioral challenges](srsd-tier1-improves-writing-elements-quality.md) — related
-- Earlier research on writing-support technology centred on Automated Writing Evaluation, Automated Essay Scoring and rarer Intelligent Tutoring Systems, mainly for US secondary school essay writing — related
 - [AWE tools such as Grammarly, Quillbot and DeepL Write significantly improve writing precision, fluency and grammatical proficiency through immediate and customized feedback](awe-improve-precision-fluency-grammatical-proficiency.md) — a broader claim this one bears on
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — a broader claim this one bears on
 - [French fourth- and fifth-graders who received SRSD instruction produced higher-quality stories than matched peers who received regular writing instruction](srsd-improves-french-pupils-story-quality.md) — related

@@ -70,7 +70,6 @@ Replication RCT with 144 ninth-graders with emotional or behavioral disabilities
 - [Check & Connect shows no discernible effect on on-time high school completion](check-and-connect-no-effect-on-time-completion.md) — related
 - [Check & Connect increases the percentage still enrolled at end of fourth year (supplemental finding)](check-and-connect-still-enrolled-supplemental.md) — a narrower finding that bears on this claim
 - [ALAS increases the likelihood that high-risk students remain enrolled in school at the end of the intervention](alas-staying-in-school-positive-end-of-intervention.md) — related
-- BARR reduces ninth-grade chronic absenteeism in a large school-level randomized study — related
 - [Dropout prevention and intervention programs increase the odds of school completion, with an average odds ratio of 1.63](dropout-programs-or-163-completion.md) — a broader claim this one bears on
 - [Students show signs of dropout risk early in high school, and schools that reach out in the ninth-grade year can keep them on track to graduate](ninth-grade-early-outreach-keeps-students-on-track.md) — related
 - [Demopolis High School's Google Sheets-based student tracker was followed by a 7% drop in chronic absenteeism and over 3% change in graduation rate](dhs-sheets-tracker-absenteeism-graduation-gains.md) — related
@@ -79,6 +78,5 @@ Replication RCT with 144 ninth-graders with emotional or behavioral disabilities
 - [Academy graduates report feeling more empowered and staying on the job longer](academy-graduates-empowered-retention.md) — related
 - [Former students who dropped out want colleges to proactively invite them to return and explain how to return](noncompleters-want-proactive-return-outreach.md) — related
 - [Check & Connect mentoring had no detectable impact on engagement, academic progress, dropout, or graduation for at-risk general education high school students](check-connect-no-impact-general-education-at-risk.md) — related
-- Family Rewards reduced current poverty and hardship and increased receipt of preventive healthcare but did not improve school outcomes overall for elementary, middle, or high school students — related
 - [EWS-style programs (Check & Connect, ALAS) showed positive effects on staying in school in U.S. WWC reviews](check-connect-alas-positive-staying-in-school.md) — a broader claim this one bears on
 - [The Shaping the Social intervention reduced school dropout in vocational education over 2 years (36% vs 40%; OR = 0.86)](shaping-social-reduced-vocational-dropout.md) — related

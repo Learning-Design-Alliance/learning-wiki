@@ -46,7 +46,7 @@ The article describes a concrete peer role-play recipe: students work in groups 
 - [Post-intervention OSCE scores and smoking-knowledge scores do not differ significantly between the SP module and the peer role-play module](../claims/no-difference-between-sp-and-role-play-osce-knowledge.md) [~W]
 - [Transfer to a new scenario after the clerkship is significant in the role-play group (d = 0.62) but not in the SP group (d = 0.41)](../claims/post-clerkship-transfer-significant-role-play-only.md) [+W]
 - [History-taking and patient-education OSCE components improve after both modules, while patient-physician interaction improves only after the SP module](../claims/ppi-component-improves-only-after-sp-module.md) [~W]
-- [Student self-confidence is higher after the SP module than after the peer role-play module (d = 0.37)](../claims/sp-module-higher-self-confidence-than-role-play.md) [-W]
+- [Students' self-rated counseling confidence was higher in the SP group than in the peer role-play group after the modules (d = 0.37), but it had also been higher before them](../claims/sp-module-higher-self-confidence-than-role-play.md) [-W]
 
 ## Related Strategies
 

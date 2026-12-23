@@ -40,7 +40,7 @@ The authors describe a four-part departmental sustainability plan: a designated 
 
 ## Claims
 
-- [The association between the humanism-centered approach and higher humanistic competence remains significant after adjustment for baseline characteristics](../claims/adjusted-regression-humanism-hpas-hsp.md) [+W]
+- [The association between the humanism-centered approach and higher questionnaire-rated humanistic competence remains significant after adjustment for baseline characteristics](../claims/adjusted-regression-humanism-hpas-hsp.md) [+W]
 - [Humanism-centered training is associated with higher professionalism, physician–patient communication, and empathy scores than conventional training](../claims/humanism-curriculum-secondary-outcomes.md) [+W]
 
 ## Related Strategies

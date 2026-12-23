@@ -45,11 +45,7 @@ Descriptive distributional analysis of survey responses from 1845 students in al
 
 
 ## Related Claims
-- Negative femininity discrepancies appear among women and smaller-sample gender groups, and positive femininity discrepancies among men, with course-type variation — related
 - [Only five of 85 reviewed studies accounted for non-binary or other gender identities](non-binary-identities-rarely-accounted-in-surveys.md) — related
-- Positive androgyny discrepancies occur across all gender groups, strongest among students in smaller-sample gender identity groups — related
 - [All interviewed physics students drew on social stereotypes when defining gender terms, and most (17/26) defined androgyny as a blend of feminine and masculine characteristics](stereotype-based-gender-term-conceptions.md) — related
 - [Many physics students held nuanced gender conceptions: 17/26 articulated understandings beyond stereotypes, 20/26 saw masculinity and femininity as not mutually exclusive, and 15/26 expressed understanding of fluidity](nuanced-nonexclusive-gender-conceptions.md) — related
-- Women in introductory physics show positive masculinity discrepancies, perceiving themselves as more masculine than they believe others perceive them — related
-- At baseline, teachers in the training groups showed lower agreement with masculine-norm and violence-tolerance statements than control teachers — related
 - [Gender differences in writing motivation were rendered non-significant when femininity orientation beliefs were controlled](gender-stereotypic-beliefs-explain-writing-motivation-differences.md) — related

@@ -72,4 +72,3 @@ Reported impact statement for the asteroid search project, run with the Internat
 
 - [Asteroid search is the leading PACS e-Lab project with 90.7% participation](asteroid-search-leading-project-90-7-participation.md) — related
 - [PACS e-Lab's asteroid search campaign engaged about 595 citizen astronomers from 58 teams in 40 African countries](pacselab-595-citizen-scientists-40-countries.md) — related
-- PACS e-Lab has recruited 691 citizen scientists organized in 70 units across 45 African countries as of June 2024 — related

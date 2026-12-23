@@ -46,4 +46,3 @@ The multivariate logistic regression analysis of the 218-student cross-sectional
 
 ## Related Claims
 - [Burnout symptom prevalence does not differ significantly by hospital inpatient volume category](burnout-not-differ-by-inpatient-volume.md) — related
-- Higher GPA ratings are associated with lower odds of low self-esteem, though not at the highest GPA band — related

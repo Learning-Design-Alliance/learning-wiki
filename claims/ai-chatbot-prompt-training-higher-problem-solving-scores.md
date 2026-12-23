@@ -65,10 +65,9 @@ Same quasi-experimental pre-test/post-test study (N = 200); ANCOVA of post-test 
 
 
 ## Related Claims
-- The study examined relationships among students’ prompt-engineering skills, AI-related attitudes, and problem-solving performance using regression analysis. — related
-- [Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [Undergraduates taught with a scenario-based, Polya-integrated Go approach did not score significantly higher on a problem-solving posttest than those given conventional instruction](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Eleventh graders who learned with AI chatbots under Socratic prompting rules scored higher on a mathematical critical thinking test than a conventionally taught class (posttest M=82.67 vs 68.90)](ai-chatbots-increase-math-critical-thinking-grade-11.md) — related
 - [Vocational students using a WhatsApp-integrated Meta AI chatbot scored significantly higher on critical thinking than students receiving conventional instruction](whatsapp-meta-ai-chatbot-raises-vocational-critical-thinking.md) — related
 - [Second-year medical students who used AI chatbots improved more in Medical English vocabulary retention and contextual use than a conventionally taught control group](ai-chatbots-greater-vocabulary-retention-contextual-usage.md) — related

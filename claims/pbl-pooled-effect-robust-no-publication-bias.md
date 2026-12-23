@@ -45,11 +45,6 @@ Sensitivity analyses deleting one study at a time, plus Begg's funnel plot and E
 
 
 ## Related Claims
-- [No single study affected the statistically significant PBL advantage in sensitivity analysis](pbl-advantage-robust-to-single-study-removal.md) — related
-- [The pooled TBL effect on examination scores is robust to leave-one-out sensitivity analysis and model choice, and publication bias was not detected](tbl-effect-robustness-sensitivity.md) — related
-- [The pooled VR score effect is robust to study removal and shows no significant publication bias](vr-anatomy-effect-robust-no-publication-bias.md) — related
 - [The CBL exam-score advantage is robust to subgroup and leave-one-out sensitivity analyses but shows potential publication bias](cbl-exam-effect-robustness-publication-bias.md) — related
-- [Pooled gamification effects remain stable when high-risk-of-bias studies are excluded and in leave-one-out and fixed-effect sensitivity analyses](gamification-sensitivity-analyses-stable-pooled-effects.md) — related
 - [Publication bias could not be ruled out in the pooled teacher-student SEC estimate, though the association persisted across sensitivity analyses](sec-pooled-estimate-publication-bias-caution.md) — related
 - [No publication bias was detected and leave-one-out sensitivity analysis confirmed robustness of the pooled accuracy estimate](chatgpt-meta-no-publication-bias-robust.md) — related
-- [Sensitivity analysis and funnel plot indicate the pooled PBL effect is robust with no significant publication bias](pbl-meta-analysis-robust-no-publication-bias.md) — possibly the same claim (merge candidate)

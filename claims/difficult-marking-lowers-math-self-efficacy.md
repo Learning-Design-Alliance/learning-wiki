@@ -65,7 +65,5 @@ Descriptive comparison of medians and means in Table 2 for tasks A–C across Se
 
 ## Related Claims
 - [Difficult-level marking lowered self-efficacy significantly more than easy- and medium-level marking in pairwise comparisons](difficult-marking-pairwise-self-efficacy-comparisons.md) — a narrower finding that bears on this claim
-- [The self-efficacy gap between marked and unmarked versions of the same tasks expands with increasing difficulty markings](self-efficacy-gap-expands-with-difficulty-marking.md) — a broader claim this one bears on
+- [Level marking lowered students' self-efficacy most when tasks were marked difficult; the easy and medium markings did not differ significantly from each other](self-efficacy-gap-expands-with-difficulty-marking.md) — a broader claim this one bears on
 - [Easy- and medium-level marking of the same mathematics tasks did not significantly change students’ self-efficacy](no-effect-easy-medium-marking-math-self-efficacy.md) — related
-- [Re-presenting the same unmarked tasks did not significantly change students’ self-efficacy, supporting the design’s reliability](no-change-self-efficacy-unmarked-repeated-tasks.md) — related
-- Between 60% and 98% of tasks in the three most used Norwegian lower secondary mathematics textbooks are level-marked — related

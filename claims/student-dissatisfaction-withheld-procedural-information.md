@@ -47,4 +47,3 @@ Thematic coding of open-ended responses in the NMSU physics course. The authors 
 ## Related Claims
 - [Students often do not know which questions to ask about college until it is too late, and want colleges to anticipate their information needs](students-unknow-questions-until-too-late.md) — related
 - [Even high-performing students may master calculation techniques without knowing what they are for (author's observation)](calculation-skill-without-application-asian-paradox.md) — related
-- In the S0-54 tutoring episode, the learner reaches the correct posterior (1/6) yet the three Stage 2 evidence scopes yield different diagnoses, with full trajectory credit withheld because part of the interpretation remains tutor-owned — related

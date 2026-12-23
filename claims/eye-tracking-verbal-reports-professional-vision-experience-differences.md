@@ -49,5 +49,4 @@ The review reports Wyss et al.'s video-based study in which teacher educators' d
 ## Related Claims
 - [Only a minority of teacher educators interpreted a critical classroom-management incident as theoretically expected, despite marked eye-tracking differences](wyss-critical-incident-rarely-interpreted-as-expected.md) — related
 - [Expert teachers' classroom perception appears knowledge-driven while novices' appears image-driven, guided by salient visual features](knowledge-driven-vs-image-driven-classroom-perception.md) — related
-- Professional vision, particularly in complex inclusive scenarios, may not be entirely observable through gaze behavior alone — related
 - [The relationship between recognition performance and gaze behavior is inconsistent across video vignettes, appearing in only one of four videos](video-level-inconsistency-fixation-duration-recognition.md) — related

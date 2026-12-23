@@ -46,4 +46,3 @@ Baseline descriptive finding from daily-test records in class X IPA 5 at Public 
 
 
 ## Related Claims
-- In the PBL class all students reached the minimum standard score on statistics outcomes, while fewer than half did in the conventional class — related

@@ -91,4 +91,3 @@ Item-level and scale-level content validity indices computed after expert review
 - [Content validation reduced 44 candidate items to 14, with scale-level CVR of .89 and CVI of .92](bsec-content-validity-cvr-cvi.md) — related
 - [Face and content validity of the C-Scale-I reached perfect indices (S-FVI/Ave = 1.00; S-CVI/Ave = 1.00)](c-scale-i-face-content-validity-perfect-indices.md) — related
 - [Expert panels rated the questionnaire's content validity as good, with S-CVI of 0.98 (knowledge) and 0.93 (attitude)](content-validity-s-cvi-knowledge-attitude.md) — related
-- [Key Feature examination items met validity criteria and showed acceptable internal consistency for assessing surgical nursing reasoning](kf-exam-validated-reasoning-measure.md) — related

@@ -53,9 +53,6 @@ This is a rigorous single-case study, not a comparative or experimental design �
 
 ## Related Claims
 - (none yet linked)
-- In one narrative inquiry, boundary crossing collaboration between a mathematics education researcher and an informal educator created a space for a new understanding of mathematics as normal human practice — related
-- Teachers typically encounter the first three TEFA skill areas in order: technology operation, question design, then discourse orchestration — related
-- Serious talk about teaching in school-based meetings spans five types of intellectual work beyond classroom management — related
 - [Course-based research experience boundary objects support disciplinary integration and authentic research networks](course-based-research-experience-boundary-objects-support-disciplinary-integration-and-authentic-research-networks.md) — related
 - [Multivoiced boundary crossing supports holistic nature connection and ethical reflection](multivoiced-boundary-crossing-supports-holistic-nature-connection-and-ethical-reflection.md) — related
 - [PD support type and salience depends on a teacher team's current phase in the adaptive learning cycle](pd-support-salience-depends-on-adaptive-cycle-phase.md) — related
@@ -66,4 +63,3 @@ This is a rigorous single-case study, not a comparative or experimental design �
 - [Preservice teachers must critically reflect on both the potential and limitations of technology in education, with research tasks and digital identity emerging as reflective strategies](reflective-practice-digital-identity-preservice-teachers.md) — related
 - [A live meet-up where teachers visit each other's courses acts as a pivoting point in understanding the similarities between their open-inquiry courses](live-course-visits-pivoting-point.md) — related
 - [Identity and role development are sequentially misaligned: novice teachers' identity outpaces role performance, after which practical competencies develop faster than identity](irc-developmental-trajectory-novice-identity-leads-role.md) — related
-- Cross-domain identity-role conflict operates through three primary sources: neoliberal instrumentalism, utilitarian evaluation systems, and digital transformation — related

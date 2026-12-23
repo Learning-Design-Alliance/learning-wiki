@@ -47,5 +47,4 @@ Multilevel regression analysis (three-level random intercept models, one per top
 
 ## Related Claims
 - [LDA topics capture unique information not covered by Likert-scale SET questions](lda-topics-unique-information-beyond-likert.md) — related
-- Topic 4 (dissatisfaction with workload) contradicts thematic analysis and appears invalid — related
 - [LDA topic modelling of 6,087 written student feedback responses yields six SET-related topics](lda-six-topics-from-student-feedback.md) — related

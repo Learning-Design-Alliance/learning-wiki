@@ -45,7 +45,5 @@ The time-varying coefficient from the functional regression (Figs 3–4) traces 
 
 
 ## Related Claims
-- Academic major did not significantly influence average sleep duration, and sleep–GPA relationships were similar for STEM and non-STEM majors — related
 - [Sleep duration is positively associated with GPA throughout college, with each GPA point associated with 27.4 additional minutes of sleep on average](positive-sleep-gpa-association-throughout-college.md) — related
 - [College students' average sleep duration increases significantly across the four undergraduate years, with pronounced seasonal fluctuations tied to the academic calendar](sleep-duration-increases-across-college-years-seasonal-fluctuations.md) — related
-- Females showed a stronger average sleep–GPA association (41.8 minutes/GPA point) than males (22.6 minutes/GPA point), though the difference was not consistently significant over time — a broader claim this one bears on

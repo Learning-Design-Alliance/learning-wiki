@@ -67,4 +67,3 @@ Descriptive account of co-teaching in Section 3.1.3 of the review, drawn from th
 - [Networks and professional learning communities of practicing principals support sharing best practices and problem solving on the job](principal-networks-professional-learning-communities.md) — related
 - [Guiding dashboard support enabled teachers to perform more orchestration actions, more targeted interactions, and more class announcements than mirroring support](guiding-support-more-orchestration-actions-than-mirroring.md) — related
 - [Teacher guidance plays a significant mediating role in collaborative-learning classroom outcomes](teacher-guidance-mediation-cscl.md) — related
-- Second-generation community-perspective proposals allow six interpretations grouped into two main lines: schools at the service of the socio-educational community, and schools as an essential and integral part of community development — related

@@ -51,4 +51,4 @@ The article's implementable delivery model: in each classroom, the eight lowest-
 -
 
 ## Key Sources
-- Kidd, J. K., Gadzichowski, K. M., Gallington, D. A., Lopez, C., & Pasnak, R. (2013). A Teacher-Friendly Method of Improving Reading and Mathematics. SREE Spring 2013 Conference. https://www.google.com/search?q=%22A+Teacher-Friendly+Method+of+Improving+Reading+and+Mathematics%22+SREE
+- Kidd, J. K., Gadzichowski, K. M., Gallington, D. A., Lopez, C., & Pasnak, R. (2013). A Teacher-Friendly Method of Improving Reading and Mathematics. SREE Spring 2013 Conference. https://eric.ed.gov/?id=ED563042

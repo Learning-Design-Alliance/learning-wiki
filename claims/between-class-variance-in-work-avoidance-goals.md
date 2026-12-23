@@ -47,6 +47,5 @@ Unconditional multilevel model (Model 1) with T2 work avoidance as the outcome, 
 
 ## Related Claims
 - [Between-class variance accounts for roughly a quarter of variance in students' system-thinking performance measures](between-class-variance-system-thinking.md) — related
-- Teacher-level intraclass correlations indicated 11.7% of pre-test and 40.6% of post-test ability variance lay at the teacher level — related
 - [Hierarchical linear modeling shows 18% of variance in clinical practicum performance is attributable to differences between institutions (ICC = 0.18, p < 0.05)](hlm-institutional-variance-practicum.md) — related
 - [Classmates' Time 1 work avoidance goals predict a student's own Time 2 work avoidance goals (social contagion effect)](classmates-t1-work-avoidance-predict-t2-work-avoidance.md) — related

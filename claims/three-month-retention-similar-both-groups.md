@@ -51,4 +51,4 @@ Retention evaluation at 3 months (46 LoFi, 48 HiFi present) used repeat written 
 - [High-fidelity simulation training produced knowledge and skill gains in nursing students that persisted at three months](high-fidelity-simulation-cpr-gains-retained-3-months.md) — related
 - [Small post-test to follow-up declines in knowledge, skills, and overall competence are not statistically significant in either group](post-to-retention-declines-not-significant.md) — related
 - [Both high fidelity and low fidelity simulation groups showed significant within-group improvement in written exam and Megacode scores from pre-test to post-test](within-group-improvement-both-fidelity-groups.md) — related
-- [The role-play group scored higher than the mannequin group on the OSCE at post-test and at one-month follow-up](role-play-higher-osce-post-and-one-month.md) — related
+- [The role-play group scored higher than the mannequin group on the OSCE after training and again one month later](role-play-higher-osce-post-and-one-month.md) — related

@@ -43,7 +43,7 @@ Two multiple linear regressions (identical predictors: age, gender, first-genera
 > "Identifying as Asian or White was associated with higher post-learning performance compared to other racial groups. This suggests that racial background may be related to learning outcomes in VR environments."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's standard deviations for the declarative and procedural percentages (1.03% to 2.95%) cannot be SDs: the printed t of 2.0974 only follows if they are variances. The text says only pre-learning total score predicted a post-learning outcome, but Table 7 shows pre-learning declarative score also did (p < 0.01).
 
 ## Learner Variables
 - [Identity](../learner-variables/identity.md) — predictor: learners who differ on it differ in outcomes

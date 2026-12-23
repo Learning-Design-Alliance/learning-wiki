@@ -51,5 +51,3 @@ A theoretical proposition from the conceptual framework's validation agenda, off
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — the general claim this finding bears on, with the studies behind it
 - [AI introduced without pedagogical scaffolding can replace rather than reinforce learners' self-regulatory processes](unscaffolded-ai-replaces-self-regulation.md) — related
 - [AI intuition emphasizes epistemic judgment rather than output optimization, distinguishing it from prompt engineering](ai-intuition-epistemic-judgment-not-prompt-engineering.md) — related
-- Agentivism generates six empirically testable propositions linking delegation structure, verification, reconstruction, and reduced-support transfer to learning outcomes — related
-- [The proposed XR design guidelines are theoretically motivated design propositions not yet empirically validated](xr-guidelines-not-yet-empirically-validated.md) — related

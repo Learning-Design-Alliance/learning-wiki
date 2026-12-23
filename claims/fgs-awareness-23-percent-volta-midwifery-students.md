@@ -46,7 +46,6 @@ Cross-sectional survey of 193 randomly selected final-year students at all three
 
 ## Related Claims
 - [School/workshops were the commonest reported source of information on both FGS (59.1%) and urinary schistosomiasis (54.9%)](school-workshops-commonest-information-source.md) — related
-- School attended was associated with urinary schistosomiasis awareness (p = 0.002) but not with FGS awareness (p = 0.458) — related
 - [Among FGS-aware students, 91% wrongly selected antibiotics as FGS treatment while only 52.3% chose praziquantel](fgs-mistaken-antibiotic-treatment.md) — related
 - [About 93% of US-aware students correctly identified blood in urine as a symptom, but many held misconceptions about other symptoms, transmission and treatment](haematuria-symptom-recognition-us.md) — related
 - [Over half (54.6%) of FGS-aware students incorrectly believed FGS can be transmitted through unprotected sexual intercourse](fgs-sexual-transmission-misconception.md) — related

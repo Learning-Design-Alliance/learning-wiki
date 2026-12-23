@@ -12,7 +12,7 @@ newest_evidence: 1995
 sources:
   - id: ericsson-1993
     resource: "https://doi.org/10.1037/0033-295x.102.2.211"
-    title: "K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)"
+    title: "K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)"
     author: K. Anders Ericsson and Walter Kintsch
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ericsson 1993
 
-K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)
+K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)
 
 `q2 · i?` · `theoretical · r3`
 
@@ -46,5 +46,4 @@ The review reports, citing Chase & Ericsson (1982) and Staszewski (1988a), studi
 
 ## Related Claims
 - [With appropriate retrieval cues, selective retrieval from LTM after brief presentation can reach speeds comparable to retrieval from STM](ltm-retrieval-speed-comparable-to-stm.md) — related
-- Chunking via prior knowledge can massively increase the information processed in working memory — possibly the same claim (merge candidate)
-- [Deliberate practice can expand short-term memory capacity beyond the conventional seven-item limit](deliberate-practice-expands-memory-capacity.md) — a broader claim this one bears on
+- [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](deliberate-practice-expands-memory-capacity.md) — a broader claim this one bears on

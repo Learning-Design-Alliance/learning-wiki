@@ -46,8 +46,6 @@ The review reports Arnett's (2008) systematic analysis of six flagship APA journ
 
 
 ## Related Claims
-- AIED conference authorship is strongly WEIRD-imbalanced, with 90% of first authors from WEIRD institutions and no African first authors — a narrower finding that bears on this claim
 - [Samples used to investigate human features in AIED research are 94% WEIRD and 62% US, with no African samples](aied-weird-sample-imbalance.md) — a narrower finding that bears on this claim
 - [Cultural variations exist in emotion and other psychological topics of interest to AIED, so psychology research influencing AIED is likely WEIRD-imbalanced](cultural-variation-emotion-aied-topics.md) — a broader claim this one bears on
 - [Research on generative AI in secondary STEM education is concentrated in the Global North, with 73% of affiliations and the United States accounting for 30% of publications](global-north-concentration-generative-ai-stem-research.md) — related
-- Handbook authorship and AECT awards are markedly less internationally diverse than journal publication, suggesting a North American bias in those indicators — a narrower finding that bears on this claim

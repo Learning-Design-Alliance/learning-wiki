@@ -65,7 +65,4 @@ Inferential analyses in the same survey found "no statistically significant asso
 
 
 ## Related Claims
-- Dental professionals overwhelmingly rate oral health as important in CKD management and perceive oral-systemic connections as overlooked in interdisciplinary care — related
-- Dental professionals report moderate self-assessed knowledge and confidence regarding oral health in CKD and ESKD — related
-- Referrals from nephrologists and direct interdisciplinary communication were infrequent, with no statistically significant variation across practice settings — related
 - [No categorical demographic variable was significantly related to AMS opinion scores, and no participant scored Poor on any AMS measure](null-opinion-associations-no-poor-scorers-ams.md) — related

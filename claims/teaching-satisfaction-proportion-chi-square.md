@@ -51,4 +51,4 @@ Chi-square comparison of positive teaching-satisfaction ratings between the two 
 - [Medical imaging interns receiving the SPOC-based blended package report higher teaching satisfaction than controls, with a marked ceiling pattern in the experimental group](spoc-blended-package-higher-teaching-satisfaction.md) — related
 - [Simulation-platform trainees reported higher teaching satisfaction, enjoyment of learning, and proactive learning behavior than controls](simulation-platform-higher-engagement-subjective-assessments.md) — related
 - [Experimental-group students report high satisfaction with VSO but note limited emotional interaction and virtual-to-real transfer issues](vso-student-survey-feedback.md) — related
-- [A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)](high-mcq-score-proportions-blended-arm.md) — related
+- [A larger share of blended-arm than traditional-arm dental students scored 4 or higher out of 5 (88.7% vs. 61.9%), in an exploratory comparison of non-randomized groups that ignores subgroup allocation](high-mcq-score-proportions-blended-arm.md) — related

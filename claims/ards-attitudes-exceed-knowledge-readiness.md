@@ -46,7 +46,6 @@ Cross-sectional survey of 422 ICU physicians and nurses (142 physicians, 280 nur
 
 
 ## Related Claims
-- Perceived organizational readiness showed the largest adjusted association with self-reported ARDS practice, with each 10-point increase associated with a 2.54-point higher practice score — related
 - [ICU clinicians most often nominated safe proning, refractory hypoxemia/ECMO referral, and PEEP selection as training priorities, and preferred simulation-based training over lectures and online modules](ards-training-priorities-simulation-preferred.md) — related
 - [ICU clinicians' lowest correct-response rates concerned the SpO₂/FiO₂ ratio, higher PEEP without prolonged recruitment maneuvers, and lung ultrasonography](ards-knowledge-gaps-spo2-fio2-peep-ultrasound.md) — a narrower finding that bears on this claim
 - [ICU nurses held positive attitudes toward eye care, but positive attitudes did not fully translate into prioritising eye care in practice](positive-attitudes-not-translating-eye-care-practice.md) — a broader claim this one bears on

@@ -64,6 +64,6 @@ The same linear mixed models analysis for the nuclear energy question showed "me
 
 
 ## Related Claims
-- [Explicit instruction through video-modelling affected socio-scientific content learning indirectly, through learning of argument–counterargument integration processes](explicit-instruction-indirect-effect-via-integration.md) — related
+- [Explicit instruction through video-modelling without a guide, compared with no instructional aids, was linked to greater socio-scientific content learning only indirectly, through gains in argument–counterargument integration](explicit-instruction-indirect-effect-via-integration.md) — related
 - [Instructional program (explicit instruction, guide, or both) had no direct effect on socio-scientific content learning in either topic](no-direct-instructional-effect-content-learning.md) — related
 - [Greater learning gains in argument–counterargument integration were associated with greater socio-scientific content knowledge gains](integration-gains-relate-knowledge-gains.md) — related

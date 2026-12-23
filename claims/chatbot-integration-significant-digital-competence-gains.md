@@ -46,6 +46,5 @@ A pre-post experimental study comparing an experimental and a control group acro
 
 ## Related Claims
 - [Students taught with a chatbot-supported system that included a new distance course showed larger gains in digital-culture levels than a traditionally taught control group](chatbot-system-effective-digital-culture.md) — related
-- Control-group changes in digital competence indicators over the same period are not statistically significant — related
 - [The share of students at the high level on a digital-culture motivation questionnaire rose more in the chatbot group (12.1%) than in the control group (2.1%)](chatbot-motivational-component-gain-eg.md) — related
 - [In the experimental group, the share of students at a high graphic digital competence level rose to 40.9% while the low-level share declined to 9.1% after the intervention](cl-eg-level-redistribution.md) — related

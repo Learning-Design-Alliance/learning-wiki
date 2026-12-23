@@ -61,7 +61,7 @@ Publication-bias checks of the same 24-study corpus using funnel plots and trim-
 > "The funnel plot reveals more positive than negative effects and many significant effects. Figure 2 shows no indication of funnel plot asymmetry."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed heterogeneity statistics cannot be right: QB = 1376.40 on 5 df and QB = 675.88 on 3 df (74.81 in the text) are both given as p > 0.05 but would be p < 0.001. Effects labelled d have standard errors that fit Fisher's z (0.03 at N = 900), so the pooled 0.54 may be a z value, not a d.
 
 ## Related Claims
 - [Reduced efficacy shows the largest negative correlation with academic achievement (rc+ = −.39)](reduced-efficacy-largest-negative-achievement.md) — related

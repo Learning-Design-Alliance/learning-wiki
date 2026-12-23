@@ -48,5 +48,4 @@ The letter reports, citing Aycock et al. (2019) in Physical Review Physics Educa
 ## Related Claims
 - [Women of color in astronomy and planetary science experienced the highest rates of negative workplace experiences, per Clancy et al. (2017)](women-of-color-highest-negative-workplace-experiences.md) — related
 - [GSM physicists experience high rates of harassment, with gender minorities reporting the most adverse climate and GSM women experiencing exclusionary behavior at three times the rate of GSM men](gsm-physicists-adverse-climate-exclusionary-behavior.md) — related
-- Harassment is high in the Brazilian physics community and more pronounced among women — related
 - [Moral and sexual harassment incidence is higher in subgroups differing from the cisgender-heterosexual majority profile](higher-harassment-non-cisgender-non-heterosexual.md) — related

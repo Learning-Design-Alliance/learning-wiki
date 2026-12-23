@@ -46,8 +46,6 @@ In the 2014-15 cohort linked to CPS employment and evaluation data, "student tea
 
 
 ## Related Claims
-- Student teachers hired by CPS showed no differences in mentor ratings or feelings of preparation compared with those not hired — related
 - [Student teaching in higher- or lower-achieving CPS schools made no difference in teachers' first-year REACH ratings](cps-placement-school-characteristics-unrelated-first-year-effectiveness.md) — related
-- In CPS, student teachers were disproportionately placed in North Side schools and in more socioeconomically advantaged schools with stronger organizational ratings — related
 - [Mentor teachers' own evaluation ratings were positively related to their student teachers' first-year effectiveness as teachers-of-record](cps-mentor-evaluation-ratings-related-to-student-teachers-first-year-effectiveness.md) — related
 - [Student teachers who perceived their mentors modeled effective instruction and provided coaching, feedback, and job assistance felt better prepared, and domain-specific coaching was related to higher first-year REACH ratings](cps-mentor-coaching-and-modeling-associated-with-preparedness-and-effectiveness.md) — related

@@ -43,10 +43,10 @@ Repeated-measures ANOVA (2 times × 2 groups) in the parallel-group RCT, with n 
 > "Post-hoc comparisons revealed that the EG achieved substantially greater gains than the CG in both basic (p < 0.001, d = 2.02) and psychosomatic (p < 0.001, d = 2.83) domains."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints η²p = 123 for the swim-time interaction (evidently 0.123).
 
 ## Related Claims
-- [Cognitive mental skills improved more in the mindfulness group than controls after baseline-adjusted analysis, but controls also improved substantially](mindfulness-cognitive-skills-ancova-swimmers.md) — related
+- [Self-rated cognitive mental skills were higher in the mindfulness group than in controls after adjusting for a large baseline difference, but controls' ratings also rose substantially](mindfulness-cognitive-skills-ancova-swimmers.md) — related
 - [A three-week mindfulness intervention did not produce between-group differences in 400-m freestyle swim time or mean velocity in youth swimmers](mindfulness-no-short-term-400m-performance-gain.md) — related
 - [The mindfulness group showed higher mean HRpeak and RPE across training sessions but markedly lower intra-subject and inter-session variability than controls](mindfulness-lower-internal-load-variability-swimmers.md) — related
 - [School-based mindfulness interventions produce small-to-moderate significant pre-post improvements in youth mental health and well-being compared to control groups](school-mindfulness-small-moderate-effect-youth-mental-health.md) — a broader claim this one bears on

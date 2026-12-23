@@ -42,13 +42,12 @@ Multivariate analysis of variance conducted across the study's dependent variabl
 > "The results conﬁrmed that PBL had a signiﬁcant positive impact across these learning outcomes, with moderate eﬀect sizes observed."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree with each other: mean gains of 19.9 (SD 9.2) and 6.6 (SD 8.3) with n = 75 give paired t of about 18.7 and 6.9, not 12.35 and 4.56, and the MANOVA F values (4.50 to 6.89) are far too small for the printed effect sizes (0.12 to 0.20) with 150 students.
 
 ## Related Claims
 - [Multivariate analysis confirmed a significant overall group effect, and all outcome variables correlated positively in both groups](ai-ibi-multivariate-group-effect-positive-correlations.md) — a broader claim this one bears on
 - [Multivariate tests showed a statistically significant effect of instructional method on the combined FCI and CLASS outcomes for Group One, Group Two, and Overall](pbl-manova-omnibus-instructional-method-effect.md) — a broader claim this one bears on
 - [Instruction method had a significant multivariate effect on creative thinking across the four TTCT metrics](stem-treatment-omnibus-manova-creative-thinking.md) — related
-- A significant multivariate group effect emerged on post-test cognitive and affective variables after groups were confirmed equivalent at pre-test — a broader claim this one bears on
 - [Treatment condition had an overall multivariate effect on physics learning outcomes (MANOVA p=0.009)](manova-overall-treatment-effect-n-coding-study.md) — related
 - [The omnibus multivariate test showed an overall treatment effect across eight reading outcomes (Wilks's λ = 0.58)](manova-omnibus-treatment-effect-reading-outcomes.md) — related
 - [The PERMA-based positive education intervention produced a significant multivariate difference across learning-related boredom, class-related boredom, and intrinsic motivation combined](perma-pe-intervention-omnibus-manova-effect.md) — related

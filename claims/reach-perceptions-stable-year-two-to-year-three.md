@@ -74,7 +74,5 @@ Year 3 MVMS teacher survey and Consortium Administrator Survey items on expected
 - [Teachers report the REACH observation process encouraged reflection and that they used observation feedback to improve their teaching](reach-observation-process-reflection-and-feedback-use.md) — related
 - [Teachers and principals remain optimistic about REACH in year two, but teacher satisfaction with the evaluation process declined from year one](reach-year-two-optimism-declining-satisfaction.md) — related
 - [REACH observations consumed substantial administrator time—about six hours per observation cycle and roughly two to three full weeks per year](observation-workload-administrator-time.md) — related
-- Teacher satisfaction with REACH was moderate overall but varied widely across schools — related
 - [Most teachers judged their REACH evaluators fair and able to assess instruction accurately](teachers-view-evaluator-ratings-fair-accurate.md) — related
-- Teachers are more supportive of teacher perception surveys for evaluating administrators than of student perception surveys for evaluating teachers — related
 - [Perceived fairness of peer evaluation declined in year two (66.7% fair vs 76.0% in year one)](peer-eval-fairness-declined-year-two.md) — related

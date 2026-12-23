@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 1970 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Four- and five-year-olds in the study acquired all three set relations for the numbers three through six. [→ Edward Uprichard 1970](#edward-uprichard-1970)
+`q2 i?` One of the six sequence groups of four- and five-year-olds (EGL, four children) reached criterion on all three set relations for the numbers three through six; the other groups reached one or two. [→ Edward Uprichard 1970](#edward-uprichard-1970)
 
 ## Evidence
 

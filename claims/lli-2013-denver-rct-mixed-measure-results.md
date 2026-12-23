@@ -55,7 +55,4 @@ Randomized controlled trial of LLI in 13 urban elementary and K–8 schools in D
 - [In a 2010 RCT in Georgia and New York, LLI produced a statistically significant positive effect on general reading achievement (effect size 0.35, improvement index +14)](lli-2010-rct-positive-general-reading-achievement.md) — related
 - [In the 2013 RCT, subgroup findings for female students in grades 1–2 on the STAR Early Literacy Assessment were positive but not statistically significant, yet large enough to be considered substantively important](lli-star-female-subgroup-positive-nonsignificant.md) — possibly the same claim (merge candidate)
 - [In the 2010 RCT, LLI showed no discernible effects on alphabetics (domain average effect size 0.13, not statistically significant)](lli-no-discernible-alphabetics-effects.md) — related
-- LLI improves reading outcomes for struggling K-2 readers with an average effect size of +0.13 across two studies — related
-- In a Denver study, LLI showed very positive outcomes on the DRA2 in kindergarten but not in first or second grade, for an effect size of +0.10 — related
-- Teachers in the Gallagher (2010) evaluation responded positively to LLI, though some found the lesson design too fast-paced — related
 - [Leveled Literacy Intervention has positive effects on general reading achievement, potentially positive effects on reading fluency, and no discernible effects on alphabetics for beginning readers in grades K–2](lli-positive-effects-general-reading-achievement-k-2.md) — a broader claim this one bears on

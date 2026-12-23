@@ -50,4 +50,3 @@ Bootstrapped PLS-SEM hypothesis testing in the 175-student survey; Table 4 print
 ## Related Claims
 - [Entrepreneurial intention has no significant direct effect on student academic performance](ei-no-direct-effect-academic-performance.md) — related
 - [Personality traits significantly mediate the relationship between entrepreneurial intention and student academic performance among university students](personality-traits-mediate-ei-academic-performance.md) — related
-- The PLS-SEM model shows predictive relevance for personality traits and student academic performance, but not for entrepreneurial intention — related

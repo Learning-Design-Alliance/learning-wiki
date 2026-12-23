@@ -66,6 +66,5 @@ Same destination comparison: other-STEM uptake was consistent with national stat
 ## Related Claims
 - [PRiSE participation moderately increases physics aspirations and confirms or maintains already-high STEM aspirations, with 80 ± 8% of students reporting positive influence](prise-aspirations-physics-stem.md) — related
 - [Co-produced novel physics research from PRiSE projects powerfully affects student co-authors and students at other schools](prise-co-produced-research-impact.md) — related
-- Three years after participating, PRiSE students report lasting beneficial experiences they draw upon in subsequent education — related
 - [PRiSE students show lasting STEM confidence and skills effects and greater physics and STEM uptake at university three years later](prise-lasting-longitudinal-impacts.md) — a broader claim this one bears on
 - [After 6-month PRiSE projects, students' confidence in relevant scientific topics and methods substantially and statistically significantly increases](prise-student-confidence-increases.md) — related

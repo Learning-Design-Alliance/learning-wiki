@@ -61,6 +61,6 @@ Same questionnaire's lifestyle items: sedentary behaviour percentages as printed
 
 ## Related Claims
 - [A tailored user-centred motion graphics significantly increased university students' correct answers about obesity and nutrition from pre-test to post-test](motion-graphics-improves-obesity-information-accuracy.md) — related
-- [Classroom movement breaks increase physical activity and reduce sedentary behaviour during university classes](cmb-increases-class-physical-activity.md) — related
+- [University students walk or stand more in classes with movement breaks or sit-stand desks than in classes without them](cmb-increases-class-physical-activity.md) — related
 - [University students showed low prior knowledge of obesity facts and of fat, sugar and calorie content, but fairly good knowledge of healthy eating choices](low-pre-knowledge-obesity-nutrition-students.md) — related
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — related
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related

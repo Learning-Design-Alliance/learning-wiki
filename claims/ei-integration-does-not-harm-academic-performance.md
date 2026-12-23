@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Experimental-group students achieve significantly higher academic performance than controls, with a large effect size
-description: Experimental-group students achieve significantly higher academic performance than controls, with a large effect size
+title: "Trainee teachers whose course included an emotional intelligence programme scored higher on the course content test than those without it (d = 1.30)"
+description: "Trainee teachers whose course included an emotional intelligence programme scored higher on the course content test than those without it (d = 1.30)"
 id: ei-integration-does-not-harm-academic-performance
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Experimental-group students achieve significantly higher academic performance than controls, with a large effect size
+# Trainee teachers whose course included an emotional intelligence programme scored higher on the course content test than those without it (d = 1.30)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Gilar-Corbi 2018: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
-`q3 i3` Students in the experimental group scored significantly higher on the objective Educational Psychology performance test than controls (d = 1.30). [→ Gilar-Corbi 2018](#gilar-corbi-2018)
+`q3 i3` Students in classes given the emotional intelligence programme scored significantly higher on the objective Educational Psychology test than control classes (d = 1.30). [→ Gilar-Corbi 2018](#gilar-corbi-2018)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Gilar-Corbi, R., Pozo-Rico, T., Pertegal-Felices, M. L., & Sanchez, B. (2018). E
 
 `q3 · i3` · `causal · r2`
 
-Independent-samples t test comparing experimental and control groups on an objective 40-question course content test administered at the end of the semester. The quote prints "d = 1.30" with higher scores for the experimental group.
+Independent-samples t test comparing experimental and control groups on an objective 40-question course content test administered at the end of the semester; no pretest of course content is reported. The quote prints "d = 1.30" with higher scores for the experimental group.
 
 > "The results show significant differences in students’ performance and a big effect size, with higher scores for individuals in the experimental group (t = − 8.95, df = 170.88, p = .001, mean difference = − 1.05, 95% confidence interval − 1.29 to −.82, d = 1.30)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints paired effect sizes that cannot be right (d = .13 for t = -14.52 with n = 93; d = .12 for t = -9.83); no claim uses them.
 
 ## Related Claims
 - [Pre-service teachers who completed a 30-h online emotional intelligence training program achieved significantly higher academic achievement at the end of their bachelor's degree than control students](ei-training-improved-final-academic-achievement.md) — related

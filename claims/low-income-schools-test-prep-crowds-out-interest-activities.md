@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Low-income US schools focus most on testing and have the fewest resources for interest-driven activities
-description: Low-income US schools focus most on testing and have the fewest resources for interest-driven activities
+title: "A commentary argues that low-income US communities often have the schools that focus most on testing and have the fewest resources for interest-driven activities"
+description: "A commentary argues that low-income US communities often have the schools that focus most on testing and have the fewest resources for interest-driven activities"
 id: low-income-schools-test-prep-crowds-out-interest-activities
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Low-income US schools focus most on testing and have the fewest resources for interest-driven activities
+# A commentary argues that low-income US communities often have the schools that focus most on testing and have the fewest resources for interest-driven activities
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: baselines and conditions change
 
 ## Subclaims
-`q1 i?` In the USA, low-income schools focus the most on testing and have the fewest resources to sustain interest-driven activities, with most time, energy, and money going to test prep. [→ Roschelle 2019](#roschelle-2019)
+`q1 i?` The authors argue, without reporting data, that in the USA low-income communities often have the schools that focus the most on testing, and that these schools have the fewest resources to sustain interest-driven activities, with most time, energy, and money going to test prep. [→ Roschelle 2019](#roschelle-2019)
 
 ## Evidence
 

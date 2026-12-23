@@ -49,7 +49,5 @@ Repeated measures ANOVA across three universities, each using one implementation
 - [Content recall changed significantly over the four VFTs for both groups, with large repeated-measures effects (partial η² = 0.36 for G1; 0.60 for G2)](vft-content-recall-changes-over-time-large-effects.md) — related
 - [Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains](content-knowledge-gains-both-sections.md) — related
 - [The integrated approach produced significantly greater critical thinking skill improvement than the conventional method at both universities](integrated-approach-critical-thinking-improvement.md) — related
-- [Repeated-measures ANOVA shows significant time, group, and time × group interaction effects on emotional regulation and cognitive outcomes](time-group-interaction-picture-book-outcomes.md) — related
-- [Knowledge scores differ significantly across the four testing rounds over time](time-trend-knowledge-scores-testing-rounds.md) — related
 - [Student-teachers scored higher on a physical literacy quiz after using the ePhyLi e-book, platform and app than before, though only the group taught with them in weekly lectures gained significantly](ephyli-tools-improve-pl-knowledge.md) — related
 - [Primary-education student-teachers were less satisfied with the app than both Sport Science groups, and rated its usability and playfulness lower than one of them](primary-teachers-lower-app-usability-playfulness.md) — related

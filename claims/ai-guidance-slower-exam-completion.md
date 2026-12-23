@@ -50,4 +50,3 @@ Secondary outcome in the same randomized trial of 44 novices: the non-AI group c
 - [VSG students took longer on some procedures at post-test, which the authors interpret as more thorough execution rather than reduced performance](vsg-longer-procedure-times-thoroughness.md) — related
 - [Time to visualize the PLAX view is longer in the XR training group than the standard group](xr-training-slower-plax-acquisition.md) — related
 - [AI guidance improved handheld ultrasound acquisition, while unsupervised device provision did not improve proficiency](handheld-ultrasound-ai-guidance-unsupervised-practice.md) — related
-- [Heat maps suggest students who complete a task more slowly focus on different screen points for longer, indicating cognitive effort](eba-heatmap-slow-completers-focus-longer.md) — related

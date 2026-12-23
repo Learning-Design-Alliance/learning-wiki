@@ -40,8 +40,8 @@ The article operationalizes the distinction between AI-supported practice and in
 
 ## Claims
 
-- [The AI-integrated LMS pedagogical model produced greater pre-post improvement in overall independently assessed communicative performance than conventional LMS-supported instruction](../claims/ai-lms-model-greater-overall-communicative-gains.md) [+M]
-- [Differential improvements favoured the experimental group across all four communicative dimensions, most pronounced for communicative effectiveness and fluency](../claims/ai-lms-model-all-four-dimensions-improved.md) [+M]
+- [Pre-service language teachers taught with an AI-integrated LMS model showed greater pre-post gains in communicative performance, assessed without AI help, than groups given conventional LMS-supported instruction](../claims/ai-lms-model-greater-overall-communicative-gains.md) [+M]
+- [Pre-service language teachers taught with an AI-integrated LMS model gained more than a conventional-LMS group on all four communicative dimensions, most in communicative effectiveness and fluency](../claims/ai-lms-model-all-four-dimensions-improved.md) [+M]
 - [The experimental advantage in communicative effectiveness remained significant after adjustment for baseline performance](../claims/ai-lms-model-communicative-effectiveness-ancova.md) [+M]
 
 ## Related Strategies

@@ -14,7 +14,7 @@ grain_size: course
 # Guided-Inquiry Tutorial Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (18 for, 11 mixed, 1 against) · 25 studies (16 causal, 8 design, 1 qualitative), `q1`–`q3` · 3 of 25 report an effect size · 29 claims rest on one study
+> **Evidence** · 29 claims (18 for, 10 mixed, 1 against) · 25 studies (16 causal, 8 design, 1 qualitative), `q1`–`q3` · 3 of 25 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -100,11 +100,10 @@ This pattern is scoped to topics where a documented difficulty exists and worksh
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Pretest-to-posttest performance differences after the inquiry-based tutorial reflect learning beyond traditional lecture alone](../claims/pretest-posttest-gains-moi-tutorial.md) [+M]
+- [After an inquiry-based tutorial on the method of images, upper-level physics students did better than after lecture alone on some questions, but gains differed between classes](../claims/pretest-posttest-gains-moi-tutorial.md) [+M]
 - [Graduate students' identification of introductory students' alternate conceptions on the FCI rose from the individual task to group discussion in one group with no comparison group](../claims/group-discussion-improves-pck.md) [~M]
-- [Working in groups improved graduate students' FCI-related PCK performance, and discussions tended to converge on more common student alternate conceptions](../claims/group-discussion-improves-graduate-fci-pck.md) [~M]
+- [Graduate TAs identified students' common physics misconceptions better in groups than they had alone, and disagreements usually settled on the more common misconception](../claims/group-discussion-improves-graduate-fci-pck.md) [~M]
 - [Intervention 2 (solve the target problem first, then learn from the analogical solved problem) was among the most effective scaffolds in both courses, while intervention 1 was among the least effective](../claims/intervention-2-most-effective-scaffold.md) [~M]
-- [In guided inquiry classes students designed their own observational activities under teacher supervision, whereas in conventional learning the observation activities were designed by the teacher](../claims/guided-inquiry-student-designed-observations.md) [~M]
 - [Rubric-guided revisions measurably shifted the inquiry-level composition of the three targeted laboratory classes toward higher levels](../claims/rubric-guided-revision-shifts-inquiry-proportions.md) [~M]
 - [After repeatedly instructed and graded comparison cycles in an introductory physics lab, over half of students kept proposing or making changes to their experimental methods once instructions were removed, against almost none in the previous year's cohort](../claims/comparison-cycles-sustained-method-changes.md) [~M]
 - [A class given a preliminary engineering tutorial showed an engineering error ratio about 20% smaller than the two classes without a tutorial](../claims/engineering-tutorial-reduces-engineering-errors.md) [+M]

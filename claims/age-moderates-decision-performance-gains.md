@@ -42,7 +42,7 @@ Moderation analysis in the RCT (regressions on the final sample, n = 171). Table
 > "a significant interaction was found between age and type of intervention (β = − 0.278, p < 0.01), indicating that younger participants demonstrated greater sensitivity to individualized training in decision-making performance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on the statistics these claims rest on: Decision Latency Time × Group is F = 8.89, η² = 0.10 in the results but F = 6.73, η² = 0.08 in the conclusions; the same F values carry df (2,156) in the text and (2,340) in Table 3; the age moderation is β = −0.278 in Table 4 and −0.21 in the conclusions; 184 less 7 withdrawals is given as 171; ages are 18–25 but 18% of the sample is listed as 26–29.
 
 ## Related Claims
 - [GPs and younger physicians showed significantly greater score improvement from informed AI use than internists and older physicians](gps-and-younger-physicians-gain-more-from-informed-ai-use.md) — related

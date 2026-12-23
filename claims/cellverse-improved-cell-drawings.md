@@ -44,4 +44,4 @@ Quantitative study (Fall 2019) at two urban high schools with 153 students who c
 
 ## Related Claims
 - [Background knowledge in biology was associated with greater improvement in cell and translation drawings](background-knowledge-moderates-vr-learning.md) — related
-- [Pre-to-post gains in cooperative science learning occur for listing cell organelles (d = 0.70) but not for describing their functions](structure-gains-not-function-gains.md) — related
+- [After a short lecture and a cooperative model-building task, students listed more cell organelles than before (d = 0.70) but described their functions no better](structure-gains-not-function-gains.md) — related

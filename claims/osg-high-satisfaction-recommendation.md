@@ -48,6 +48,3 @@ Post-test-only self-report items in the 2012–2013 OSG web survey (29 responden
 - [Most participants in a geriatric psychiatry online study group reported improved self-efficacy for passing the certification exam](osg-improved-efficacy-beliefs.md) — related
 - [Most participants reported improved comfort with online learning after the OSG](osg-improved-comfort-online-learning.md) — related
 - [Fewer than half of OSG respondents reported improved perceived knowledge of geriatric psychiatry](osg-perceived-knowledge-mixed.md) — related
-- Most students endorse the service learning model and would recommend it for future students — related
-- Almost 100% of learners would recommend the modules to others and intended to take future UMC courses — related
-- 100% of participants found the clinical assessment tools useful and 90% would use them again — related

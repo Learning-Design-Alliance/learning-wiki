@@ -47,4 +47,3 @@ Kumwenda B, Cleland JA, Prescott GJ, Walker K, Johnston PW. (2018). Relationship
 
 ## Related Claims
 - [After adjusting for application score, no statistically significant effects on preferred allocation were observed for gender, income support or graduate entry](no-adjusted-effects-gender-income-graduate.md) — related
-- Female sex, white ethnicity, and higher UKCAT scores are significant predictors of FPAS SJT score among graduate entrants — related

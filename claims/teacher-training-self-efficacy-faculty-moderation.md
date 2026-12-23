@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The SRL teacher training program significantly improved overall teacher self-efficacy, with larger effects in the Health Sciences and Psychology faculties
-description: The SRL teacher training program significantly improved overall teacher self-efficacy, with larger effects in the Health Sciences and Psychology faculties
+title: "University teachers who chose to attend a self-regulated learning training gained more in overall self-efficacy than matched non-attenders, most of all in the Health Sciences and Psychology faculties"
+description: "University teachers who chose to attend a self-regulated learning training gained more in overall self-efficacy than matched non-attenders, most of all in the Health Sciences and Psychology faculties"
 id: teacher-training-self-efficacy-faculty-moderation
 status: review
 generated:
@@ -24,14 +24,14 @@ sources:
     rigour: 2
 ---
 
-# The SRL teacher training program significantly improved overall teacher self-efficacy, with larger effects in the Health Sciences and Psychology faculties
+# University teachers who chose to attend a self-regulated learning training gained more in overall self-efficacy than matched non-attenders, most of all in the Health Sciences and Psychology faculties
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The time × group interaction for overall teacher self-efficacy was significant, indicating the treatment changed self-efficacy. [→ Bruna D 2023](#bruna-d-2023)
+`q2 i?` The time × group interaction for overall teacher self-efficacy was significant in favour of the teachers who attended; attendance was voluntary, not randomised. [→ Bruna D 2023](#bruna-d-2023)
 `q2 i?` The self-efficacy treatment effect was moderated by faculty, being larger in Health Sciences and Psychology than in the other faculties. [→ Bruna D 2023 (2)](#bruna-d-2023-2)
 
 ## Evidence
@@ -42,7 +42,7 @@ Bruna D, Pérez MV, Bustos C and Villarroel V (2023) The impact of a university 
 
 `q2 · i?` · `causal · r2`
 
-HLM analysis of the teacher self-efficacy scale in the quasi-experimental pre/post design with matched experimental and control groups; the time × group interaction was significant, showing the treatment changed overall teacher self-efficacy.
+HLM analysis of the teacher self-efficacy scale in the quasi-experimental pre/post design with matched experimental and control groups; the time × group interaction was significant, with a larger gain among the teachers who attended; the authors read this as an effect of the treatment.
 
 > "The interaction between time and groups was significant. The treatment caused changes in teacher self-efficacy."
 
@@ -60,8 +60,8 @@ Likelihood-ratio test comparing multilevel models with and without a faculty-spe
 
 
 ## Related Claims
-- [Training effects on efficacy for classroom management were not significant overall but emerged for Health Sciences, Psychology, and Economics and Business teachers](classroom-management-efficacy-faculty-specific-gains.md) — related
-- [The training program significantly improved teacher self-efficacy for instructional strategies across all faculties](instructional-strategies-efficacy-all-faculties.md) — a narrower finding that bears on this claim
+- [Self-rated efficacy for classroom management did not rise more overall among university teachers who attended a self-regulated learning training than among non-attenders, but did in Health Sciences, Psychology, and Economics and Business](classroom-management-efficacy-faculty-specific-gains.md) — related
+- [University teachers who chose to attend a self-regulated learning training gained more in self-rated efficacy for instructional strategies than matched non-attenders, across all faculties](instructional-strategies-efficacy-all-faculties.md) — a narrower finding that bears on this claim
 - [A 21-h SRL teacher training program did not significantly change university teachers' knowledge about self-regulated learning](srl-teacher-training-no-knowledge-gain.md) — related
-- [Training effects on efficacy for involving students in learning were not significant overall but emerged for Health Sciences teachers](student-engagement-efficacy-health-sciences-gain.md) — related
-- [The training program significantly improved university teachers' practices for promoting self-regulated learning, with no faculty differences](teacher-training-improves-srl-promotion-practices.md) — related
+- [Self-rated efficacy for involving students in learning did not rise more overall among university teachers who attended a self-regulated learning training than among non-attenders, but did in Health Sciences](student-engagement-efficacy-health-sciences-gain.md) — related
+- [University teachers who chose to attend a self-regulated learning training reported a larger increase in practices that promote self-regulated learning than matched non-attenders, with no faculty differences](teacher-training-improves-srl-promotion-practices.md) — related

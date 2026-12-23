@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Meta-analytic effect sizes for cognitive-motivational techniques are substantial: multimedia d = 1.01 overall, elaborative feedback d = 0.71 recall, intrinsic integration d = 0.62"
-description: "Meta-analytic effect sizes for cognitive-motivational techniques are substantial: multimedia d = 1.01 overall, elaborative feedback d = 0.71 recall, intrinsic integration d = 0.62"
+title: "Meta-analytic effect sizes for cognitive-motivational techniques are substantial: multimedia d = 1.09 overall (1.01 on recall), elaborative feedback d = 0.71 recall, intrinsic integration d = 0.62"
+description: "Meta-analytic effect sizes for cognitive-motivational techniques are substantial: multimedia d = 1.09 overall (1.01 on recall), elaborative feedback d = 0.71 recall, intrinsic integration d = 0.62"
 id: cognitive-motivational-techniques-effect-sizes
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 3
 ---
 
-# Meta-analytic effect sizes for cognitive-motivational techniques are substantial: multimedia d = 1.01 overall, elaborative feedback d = 0.71 recall, intrinsic integration d = 0.62
+# Meta-analytic effect sizes for cognitive-motivational techniques are substantial: multimedia d = 1.09 overall (1.01 on recall), elaborative feedback d = 0.71 recall, intrinsic integration d = 0.62
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` The multimedia technique shows an overall meta-analytic effect size of d = 1.01 on learning outcomes (k = 6). [→ Eitel 2025](#eitel-2025)
+`q3 i3` The multimedia technique shows a meta-analytic effect size of d = 1.09 on learning outcomes overall (k = 11) and d = 1.01 on recall (k = 6), but a non-significant d = 0.10 on transfer (k = 5). [→ Eitel 2025](#eitel-2025)
 `q3 i2` Elaborative feedback (d = 0.71 recall, k = 155), guided inquiry (d = 0.50 overall, k = 37), and intrinsic integration (d = 0.62, k = 32) show moderate meta-analytic effects. [→ Eitel 2025 (2)](#eitel-2025-2)
 
 ## Evidence

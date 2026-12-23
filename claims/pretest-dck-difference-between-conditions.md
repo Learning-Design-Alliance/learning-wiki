@@ -49,5 +49,4 @@ Pre-test comparison of disciplinary content knowledge between the two conditions
 ## Related Claims
 - [Peer-group argumentative dialogue produces delayed gains in scientific content knowledge: fourth-graders in the argumentation intervention scored significantly higher than controls on a delayed post-test though not on an immediate post-test](delayed-dck-gains-argumentation-intervention.md) — related
 - [The three groups did not differ in prior achievement before the Force and Motion intervention](pretest-homogeneity-writing-groups.md) — reports the opposite
-- Experimental and control 7th-grade students did not differ significantly on achievement pre-test scores before the particulate nature of matter unit — reports the opposite
 - [The experimental group started with lower pre-test scores but achieved a higher average than the control group in the post-test](qmp-lower-pretest-higher-posttest-descriptive.md) — related

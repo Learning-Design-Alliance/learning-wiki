@@ -52,4 +52,4 @@ Two-way clickers with LCD displays let students both send and receive data, such
 -
 
 ## Key Sources
-- N. Lasry. (2004). Peer Instruction: Comparing Clickers to Flashcards. https://scholar.google.com/scholar?q=Peer+Instruction+Comparing+Clickers+to+Flashcards
+- N. Lasry. (2004). Peer Instruction: Comparing Clickers to Flashcards. [doi:10.48550/arXiv.physics/0702186](https://doi.org/10.48550/arXiv.physics/0702186)

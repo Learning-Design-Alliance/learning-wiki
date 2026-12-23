@@ -61,11 +61,11 @@ Scheffe post hoc comparison on cognitive load: "mixed text display types had the
 > "Based on the results of the Scheffe test it was found that mixed text display types had the best effect on cognitive load with a value of (F = 17.89, p = 0.00 <0.05, followed by dynamic text display types, and static text display types ."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: Table 1 gives a static total mean of 52.70 below all three of its cell means (60.09, 62.50, 56.53) and a standing total of 50.56 against cells of 62.50, 61.36 and 50.68; position and display have 3 df for three levels; F(3, 247) = 4.40 is printed with p = .052.
 
 ## Related Claims
 - [Reading position, but not text display type, affects application-question comprehension in mobile reading](position-not-display-application-questions.md) — related
 - [Neither reading position nor text display type significantly affects overall reading comprehension in mobile reading](no-effect-display-position-overall-reading-comprehension.md) — related
-- [Walking position and static display improve memory-question comprehension in mobile reading](walking-position-static-display-memory-questions.md) — related
+- [On memory questions, students scored higher when walking than when sitting, and with static than with mixed text, in mobile reading](walking-position-static-display-memory-questions.md) — related
 - [Static and dynamic text displays support sustained attention better than mixed text in mobile reading](static-dynamic-displays-beat-mixed-sustained-attention.md) — related
-- [Mixed text display with sitting position yields the best comprehension-question performance in mobile reading](mixed-text-sitting-best-comprehension-questions.md) — related
+- [With mixed text display, comprehension-question scores were lowest when students read while walking, compared with sitting or standing, in mobile reading](mixed-text-sitting-best-comprehension-questions.md) — related

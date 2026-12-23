@@ -45,9 +45,7 @@ Figure 1 learning-curve analysis of the first 50 embryo transfers by three consu
 
 
 ## Related Claims
-- Younger patient age and blastocyst-stage transfer are associated with significantly higher pregnancy rates, independent of clinician grade — related
 - [After stratifying for age, catheter type and embryo quality, pregnancy rates remain statistically indistinguishable between experienced clinicians and trainees](covariable-stratified-cpr-no-clinician-grade-difference.md) — related
 - [Learning curve estimates in robot-assisted surgery vary substantially between studies of the same procedure and are subject to considerable uncertainty](robotic-learning-curve-estimates-heterogeneous-uncertain.md) — related
 - [Learning curves showed proficiency gains with inflection points at session 6 (juniors) and session 4 (intermediates)](learning-curve-cusum-inflection-points.md) — related
 - [Cumulative pregnancy rates do not differ significantly between experienced clinicians and trainees naive to embryo transfer over their first and last 50 procedures under a supervised training culture](no-cpr-difference-experienced-vs-trainee-embryo-transfer.md) — related
-- Patients prefer an experienced clinician to perform embryo transfer even after being informed that clinician grade does not affect cycle outcome — related

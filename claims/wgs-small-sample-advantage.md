@@ -48,6 +48,5 @@ Comparison of metric applicability using the illustrative dataset (n=10), where 
 ## Related Claims
 - [Both WGS and RLG detect the same significant interaction between teaching format and learning disposition in the empirical dataset](wgs-rlg-same-interaction-effect.md) — related
 - [WGS and RLG correlate strongly in both empirical (r=0.93) and simulated (r=0.92) datasets, with correlations identical across µ-values](wgs-rlg-strong-correlation.md) — related
-- WGS demonstrates stable inferential behavior despite deviations from normality in both datasets — related
 - [No significant interaction between teaching format and learning disposition appears in the simulated dataset under either metric](simulated-dataset-null-interaction.md) — related
 - [Lower µ-values in the Weighted Gain Score produce larger learning gain estimates, while higher µ-values produce smaller estimates](wgs-mu-parameter-rescales-learning-gain.md) — related

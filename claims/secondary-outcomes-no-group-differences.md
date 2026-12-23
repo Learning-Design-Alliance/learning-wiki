@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Mean time to defibrillation decreased significantly from scenario 1 to scenario 3 in both groups (RCDP p<0.001; PSD p=0.008), then increased after washout, with no interaction or group effects. [→ Coelho Laila Pinto et al 2024](#coelho-laila-pinto-et-al-2024)
+`q3 i?` Mean time to defibrillation decreased significantly from scenario 1 to scenario 3 in both groups (RCDP p<0.001; PSD p=0.008), then increased after washout (significantly only in the RCDP group, p=0.001), with no interaction or group effects. [→ Coelho Laila Pinto et al 2024](#coelho-laila-pinto-et-al-2024)
 `q3 i?` No statistically significant between-group differences were observed in chest compression rate, depth, recoil, or chest compression fraction after intervention or washout. [→ Coelho Laila Pinto et al 2024 (2)](#coelho-laila-pinto-et-al-2024-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Coelho Laila Pinto et al. (2024). Rapid cycle deliberate practice versus postsim
 
 `q3 · i?` · `causal · r2`
 
-Secondary outcomes analysis in the same randomized study, from the Results section. The quote reports the significant pre-to-post decrease in time to defibrillation in both arms; the article adds these times increased after washout with no interaction or group effects. No effect size printed.
+Secondary outcomes analysis in the same randomized study, from the Results section. The quote reports the significant pre-to-post decrease in time to defibrillation in both arms; the article adds these times increased after washout (for defibrillation, not significantly in the PSD group) with no interaction or group effects. No effect size printed.
 
 > "The mean time to defibrillation, e.g., decreased from 160.1 seconds to 92.3 seconds in the RCDP Group (p<0.001), and it decreased from 152.2 seconds to 97.6 seconds in the PSD Group (p=0.008)."
 
@@ -69,7 +69,6 @@ Chest compression quality measures extracted from the SimPad SkillReporter in th
 - [Time to initiation of chest compressions decreased significantly from baseline to post-training in both RCDP and PSD groups](rcdp-psd-both-improve-time-to-chest-compressions.md) — related
 - [Computer, mannequin, and combined simulation all significantly improve ACLS technical skills (megacode scores, CPR initiation time, defibrillation time) with no significant between-group differences](three-simulation-modes-equal-technical-acls-gains.md) — related
 - [Time to first defibrillation is numerically shorter in the app group but not statistically significant](app-numerical-earlier-defibrillation-trend.md) — related
-- Other timed ACLS actions (first pulse check, compressions, defibrillation, epinephrine, antiarrhythmic) did not differ significantly between RCDP and IS groups, though trends favored RCDP — related
 - [RCDP-trained resident teams complete shorter pauses between chest compression cycles than IS-trained teams (6.20 vs 14.20 seconds)](rcdp-shortens-cpr-pause-duration-vs-is.md) — related
 - [Providers exposed to blended learning do not deliver electrical therapies faster than those exposed to face-to-face learning, and completion times deteriorate in both groups at 2 months](blended-learning-no-faster-electrical-therapies.md) — related
 - [Facilitators observed improved communication, teamwork, role delegation, and defibrillator use among residents after RCDP-based ACLS simulation](rcdp-acls-facilitator-observations.md) — related

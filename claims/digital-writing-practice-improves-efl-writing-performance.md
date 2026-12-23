@@ -46,5 +46,5 @@ Mixed ANOVA in a web-based randomized-controlled experiment with N = 338 eighth-
 
 ## Related Claims
 - [Developmental writing students' rubric-scored drafts improved significantly from first to revised draft across all feedback groups](drafts-improved-significantly-raters-scores.md) — possibly the same claim (merge candidate)
-- [Open AI collaboration yielded the highest supported writing quality, while bounded AI support yielded the highest independent no-AI Week 8 performance](genai-supported-performance-independent-divergence.md) — related
+- [Classes using open AI collaboration had the highest supported writing quality, while classes using bounded AI support had the highest independent no-AI Week 8 performance](genai-supported-performance-independent-divergence.md) — related
 - [No differential effect of feedback condition on writing performance: no significant time*group interaction](no-differential-feedback-type-effects-on-writing-performance.md) — possibly the same claim (merge candidate)

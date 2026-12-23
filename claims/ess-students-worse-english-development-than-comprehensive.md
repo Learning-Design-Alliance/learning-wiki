@@ -48,6 +48,5 @@ Post hoc two-group RM-ANOVAs comparing each ESS group individually with the comp
 - [The Additives Abitur (AA) support program showed no significant effect on English test development, although student-athletes with AA scored higher at both measurements](additives-abitur-no-significant-english-development-effect.md) — related
 - [Grade point development did not differ between ESS and non-student-athletes except worse development for student-athletes at ESS2/3](grade-point-development-ess-comprehensive-null.md) — related
 - [English test and grade point development did not differ significantly between student-athletes without AA and dropouts, but developed better for student-athletes at ESS1 and for dropouts at ESS2/3](student-athletes-vs-dropouts-english-development.md) — related
-- Development of English test results and grade points differed among the six student groups over the Abitur phase — a broader claim this one bears on
 - [Young elite athletes attain lower overall academic performance than control students from the same high school on both Baccalaureate GPA and University Entrance Examinations](elite-athletes-lower-academic-performance-than-controls.md) — related
 - [The lower academic performance of elite athletes is confirmed separately for both girls and boys](elite-athlete-academic-gap-both-sexes.md) — related

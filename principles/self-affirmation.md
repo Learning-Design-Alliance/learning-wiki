@@ -13,7 +13,7 @@ generated:
 # Self Affirmation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (11 for, 12 mixed, 2 against) · 20 studies (10 causal, 3 review, 3 design, 2 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 6 of 20 report an effect size · 21 claims rest on one study
+> **Evidence** · 24 claims (10 for, 12 mixed, 2 against) · 20 studies (10 causal, 3 review, 3 design, 2 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 6 of 20 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 
@@ -132,8 +132,7 @@ Grades in the targeted course, overall GPA, persistence, test anxiety and long-t
 - [Treated students showed high fidelity to the cognitive process of values affirmation, while student engagement varied regardless of condition assignment](../claims/high-fidelity-to-treatment-student-engagement-varies.md) [+W]
 - [A district-wide randomized trial of values affirmation in 7th grade produced significant but relatively modest impacts compared to prior studies](../claims/values-affirmation-district-trial-modest-impacts.md) [~W]
 - [A large-scale replication of self-affirmation writing exercises found no evidence of treatment benefits for potentially threatened students in the new cohort 2 study.](../claims/cohort-2-self-affirmation-null-replication.md) [-W]
-- [Cohort 1 self-affirmation students received significantly higher grades in 8th grade (d=0.152), supporting persistent benefits from the prior study.](../claims/cohort-1-grade8-persistent-benefit.md) [+W]
-- [Fidelity to self-affirmation treatment was high in both cohorts, with 98.0% of treatment students providing at least one self-affirming response.](../claims/high-fidelity-self-affirmation-implementation.md) [+W]
+- [In the first of two cohorts, African American and Hispanic students assigned to self-affirmation writing in grade 7 earned slightly higher grade 8 grades (d=0.152)](../claims/cohort-1-grade8-persistent-benefit.md) [+W]
 - [The article found no evidence of greater benefits for potentially threatened students or differential effectiveness by prior academic performance in cohort 2.](../claims/no-differential-benefit-threatened-or-prior-achievement.md) [-W]
 - [The article found no evidence that theorized moderators of self-affirmation effects (implementation, individual, or social-context differences) explained the difference between cohorts.](../claims/moderators-cannot-explain-difference.md) [~W]
 

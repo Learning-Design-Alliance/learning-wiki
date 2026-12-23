@@ -46,5 +46,4 @@ Follow-up ANOVA for FLE in the four-week quasi-experiment; FLE was a 12-item Edu
 ## Related Claims
 - [Technology proficiency moderated flow experience: the AIGC flow advantage was larger for high-TP students, and only within the AIGC condition did high-TP students report more flow](aigc-fle-moderated-by-technology-proficiency.md) — related
 - [In the pooled sample, heritage representation quality, flow experience, and engagement intention were intercorrelated, and technology proficiency correlated positively with HRQ and FLE but not with SHEI](pooled-correlations-hrq-fle-shei-tp.md) — related
-- [Learning mode and technology proficiency showed significant multivariate main and interaction effects on creative, experiential, and motivational outcomes](multivariate-mode-tp-effects.md) — a broader claim this one bears on
 - [AIGC-supported instruction was associated with stronger sustainable heritage engagement intention than traditional digital learning, while technology proficiency showed no significant main effect on SHEI](aigc-mode-stronger-heritage-engagement-intention.md) — related

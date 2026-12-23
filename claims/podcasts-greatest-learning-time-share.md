@@ -46,4 +46,4 @@ Self-reported percentage-of-time question in the same 226-resident survey; the a
 
 ## Related Claims
 - [Residents endorse podcasts as the most beneficial educational material (70.3%), above textbooks (54.3%), journals (36.5%), and Google (33.8%)](podcasts-most-beneficial-endorsed.md) — related
-- [Emergency care providers rate FOAMed videos and podcasts more favorably as learning materials than textbooks and guidelines](foamed-materials-rated-more-favorably.md) — related
+- [Emergency care providers rated FOAMed videos more favorably as learning materials than textbooks, a podcast, and guidelines](foamed-materials-rated-more-favorably.md) — related

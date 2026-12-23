@@ -14,7 +14,7 @@ grain_size: lesson
 # Worked Examples
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 42 claims (19 for, 21 mixed, 2 against) · 34 studies (18 causal, 6 review, 4 design, 4 theoretical, 2 quant-synthesis), `q1`–`q3` · 5 of 34 report an effect size · 38 claims rest on one study
+> **Evidence** · 42 claims (19 for, 21 mixed, 2 against) · 34 studies (18 causal, 6 review, 4 design, 4 theoretical, 2 quant-synthesis), `q1`–`q3` · 6 of 34 report an effect size · 38 claims rest on one study
 
 ## Description and scope
 
@@ -120,7 +120,7 @@ This pattern is scoped to selecting solution support for structured tasks. Open-
 
 - [Pedagogical-criterion breakdown shows worked examples in only about 42% of responses, the weakest criterion despite 312 practice problems in the knowledge base](../claims/algorag-worked-example-retrieval-42-percent.md) [-W]
 - [Prior knowledge and working memory capacity did not moderate the worked example effect](../claims/no-prior-knowledge-wmc-moderation-worked-examples.md) [~W]
-- [Worked examples improved the exchange of relevant information in the CDR process, driven by the initial-situation step](../claims/worked-examples-improve-information-exchange-process.md) [+W]
+- [Worked examples improved the exchange of relevant information in collaborative diagnostic reasoning more than problem solving did, in the initial-situation and hypothesis-generation steps, but not the diagnostic outcome](../claims/worked-examples-improve-information-exchange-process.md) [+W]
 - [Across two studies that differed in the duration of the initial problem-solving phase, the PS-I versus WS-I transfer advantage reversed](../claims/ps-phase-duration-reverses-ps-i-ws-i-transfer.md) [~W]
 - [Worked examples did not improve application of CDR strategy knowledge relative to problem-solving](../claims/worked-examples-no-improvement-knowledge-application.md) [-W]
 - [Alternating example-practice pairs produce faster and more accurate near-transfer solutions than blocked presentation of examples followed by practice](../claims/alternating-example-problem-pairs.md) [~W]

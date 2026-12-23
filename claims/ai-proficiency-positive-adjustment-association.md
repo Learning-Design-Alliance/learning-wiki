@@ -46,7 +46,4 @@ In the same 551-student cross-sectional survey, multiple regressions showed stan
 
 ## Related Claims
 - [AI proficiency moderates the association between course development satisfaction and academic adjustment, which is stronger among students with higher AI proficiency](ai-proficiency-moderates-course-satisfaction-academic-adjustment.md) — related
-- AI proficiency partially mediates the association between course development satisfaction and self-reported psychological adjustment (indirect effect = 0.124) — related
-- Course development satisfaction is positively associated with first-year students' emotional management, stress coping, and academic adjustment in cross-sectional self-report data — related
-- AI usage pressure attenuates the indirect association of course development satisfaction with psychological adjustment through AI proficiency (moderated mediation index = −0.051) — related
 - [Course development satisfaction and AI proficiency add incremental explained variance beyond demographics, with the largest contribution to academic adjustment (R2 = 0.240)](hierarchical-regression-incremental-variance-academic-adjustment.md) — related

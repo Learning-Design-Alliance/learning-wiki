@@ -45,7 +45,6 @@ Review synthesis of 13 RDT studies finds "encouraging results in the ability of 
 
 
 ## Related Claims
-- CHWs trained with rapid diagnostic tests treat according to results: 97.7% of RDT-positive patients received ACTs, while only 8.4% of RDT-negative patients did — a narrower finding that bears on this claim
 - [Community health workers trained for half a day with a job-aid maintained or improved correct performance of critical malaria RDT steps over 12 months of community practice](chws-retain-rdt-critical-step-skills-12-months.md) — related
 - [CHW interpretation of invalid RDT results improved over time, and the no-line versus test-line-only gap closed by 12 months](invalid-rdt-interpretation-improves-over-time.md) — related
 - [One-day RDT training produced sustained practical competence in lower-level health workers six weeks post-training](one-day-rdt-training-competence-six-weeks.md) — related

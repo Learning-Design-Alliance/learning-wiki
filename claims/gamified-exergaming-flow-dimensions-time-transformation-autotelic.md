@@ -84,7 +84,7 @@ Factorial ANOVA on total dispositional flow scores in the same natural experimen
 
 ## Related Claims
 - [Rhythmic motor skill academic performance is better after a gamified exergaming intervention than after traditional PE teaching](gamified-exergaming-better-rhythmic-motor-skill.md) — related
-- [Both groups reported overall flow significantly above the scale median, but the experimental group was significantly above the median in action-awareness merging and time distortion while the control group was not](flow-subdimensions-significant-only-in-game-group.md) — related
+- [Both groups reported overall flow above the scale midpoint and did not differ from each other; only the game group was significantly above it on action-awareness merging and time distortion](flow-subdimensions-significant-only-in-game-group.md) — related
 - [No significant between-group difference was found in overall flow status, flow antecedents, or flow experience](no-between-group-flow-difference.md) — related
 - [A gamified exergaming intervention improves basic psychological needs in primary-school PE compared with a traditional didactic intervention](gamified-exergaming-improves-basic-psychological-needs-pe.md) — related
 - [Gamified exergaming shows no intrinsic-motivation harm: intrinsic motivation and amotivation changed adversely only in the control group, and external regulation fell only in the experimental group](gamified-exergaming-motivation-sdt-outcomes.md) — related

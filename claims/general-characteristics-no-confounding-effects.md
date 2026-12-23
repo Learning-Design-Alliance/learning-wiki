@@ -48,9 +48,6 @@ Screening of general characteristics in the same cohort of 71-course participant
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — related
-- Motivation and attitude after HoloPatient simulation differ by age, major satisfaction, GPA, and gender (exploratory subgroup comparisons) — related
-- Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy — related
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
 - [Exploratory subgroup analyses find no statistically significant differences in SPICES improvement by field of study, gender, marital status, age group, or GPA](no-subgroup-differences-spices-improvement.md) — related
 - [Satisfaction with educational methods did not differ significantly by gender](no-gender-difference-in-method-satisfaction.md) — related

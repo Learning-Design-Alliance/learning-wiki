@@ -47,6 +47,6 @@ ANCOVA on post-test scientific creativity with pre-creativity as covariate for 6
 ## Related Claims
 - [The sequence of the two curriculum stages (Lock Science first vs STEAM-based first) shows no significant difference in final scientific creativity](course-sequence-no-significant-difference-scientific-creativity.md) — possibly the same claim (merge candidate)
 - [Junior high school students’ scientific creativity scores rose significantly from pre-test to post-test after the whole two-stage STEAM-based curriculum, in within-group pre-post comparisons regardless of stage sequence](steam-curriculum-improves-scientific-creativity.md) — related
-- [A two-stage project-based STEAM-based curriculum significantly improves elementary students' overall scientific creativity scores from pretest to posttest](steam-curriculum-improves-scientific-creativity-elementary.md) — related
-- [STEAM-based courses significantly improved scientific creativity whether taken as the first or the second stage](steam-stage-improves-creativity-either-sequence.md) — related
-- [Gear wheel science courses alone did not improve scientific creativity, but students who took STEAM courses first improved in both stages](gear-wheel-stage-no-gain-steam-first-persists.md) — related
+- [Elementary students’ scientific creativity scores rose significantly from before to after a two-stage project-based STEAM curriculum](steam-curriculum-improves-scientific-creativity-elementary.md) — related
+- [Scientific creativity scores were significantly higher after STEAM-based courses than before, whether the courses came first or second](steam-stage-improves-creativity-either-sequence.md) — related
+- [Scientific creativity scores did not rise after gear wheel science lessons taken first, but students who took STEAM lessons first scored higher after each of the two stages](gear-wheel-stage-no-gain-steam-first-persists.md) — related

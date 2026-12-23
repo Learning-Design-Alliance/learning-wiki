@@ -49,4 +49,3 @@ their own actions to student thinking."
 
 ## Related Claims
 - [Novice teachers shift from foregrounding moral and instrumental value toward highlighting intellectual value of student ideas](la-shift-toward-intellectual-valuing.md) — related
-- Novice teachers in the SPU LA Program instantiate all three ways of valuing student ideas — related

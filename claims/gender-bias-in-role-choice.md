@@ -48,4 +48,4 @@ Chi-square test of role choice among the 182 evaluated students, reported in the
 - [Males were more than 2.5 times as likely as females to make a STEM career choice in the TEDS sample](male-female-stem-choice-disparity-teds.md) — related
 - [Gender-interest stereotypes create a gender gap in interest in a computer science activity: girls, but not boys, show lower interest when the stereotype is present](stereotype-creates-gender-gap-cs-activity-study4.md) — related
 - [Even with skill-based qualifications, LLM team assignment remains gender-biased: when two teams are equally valid, models favor Core Development for male personas over Interface Design](llm-team-formation-gender-bias-skill-based.md) — related
-- [Girls cited altruism and boys enjoyment as reasons for choosing role models](altruism-enjoyment-role-model-choice-gender.md) — related
+- [Girls cited altruistic reasons for choosing a role model far more often than boys, though enjoyment was the most common reason for both](altruism-enjoyment-role-model-choice-gender.md) — related

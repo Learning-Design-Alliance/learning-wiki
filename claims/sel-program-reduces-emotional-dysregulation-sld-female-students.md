@@ -47,7 +47,6 @@ Problems in the article itself, found on checking this page against it: Table 4 
 
 ## Related Claims
 - [A 12-session school-based social-emotional learning program reduces psychological distress in female students with Specific Learning Disorders](sel-program-reduces-psychological-distress-sld-female-students.md) — related
-- Female students with Specific Learning Disorders show greater internalizing difficulties, motivating gender-targeted SEL intervention — related
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](iy-tcm-reduced-emotional-dysregulation.md) — related
 - [An SEL program with mindfulness training (MindUP) improved diurnal cortisol slopes and social-emotional, self-concept, and math outcomes versus an active control](mindup-cortisol-randomized-trial.md) — related
 - [A 16-week TPSR-SEL program significantly raises students' emotional intelligence total scores relative to a control group](tpsr-sel-program-raises-emotional-intelligence.md) — related

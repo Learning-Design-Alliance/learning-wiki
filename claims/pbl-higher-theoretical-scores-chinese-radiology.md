@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL improves theoretical knowledge scores in Chinese radiology education compared with traditional teaching (pooled SMD = 1.20)
-description: PBL improves theoretical knowledge scores in Chinese radiology education compared with traditional teaching (pooled SMD = 1.20)
+title: "Chinese radiology students taught with PBL score higher on theoretical knowledge tests than traditionally taught students (pooled SMD = 1.20, non-randomised studies)"
+description: "Chinese radiology students taught with PBL score higher on theoretical knowledge tests than traditionally taught students (pooled SMD = 1.20, non-randomised studies)"
 id: pbl-higher-theoretical-scores-chinese-radiology
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-05
 sources:
   - id: zhang-song-2018
     resource: "https://doi.org/10.1097/MD.0000000000010069"
@@ -21,11 +20,11 @@ sources:
     rigour: 3
 ---
 
-# PBL improves theoretical knowledge scores in Chinese radiology education compared with traditional teaching (pooled SMD = 1.20)
+# Chinese radiology students taught with PBL score higher on theoretical knowledge tests than traditionally taught students (pooled SMD = 1.20, non-randomised studies)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Pooled analysis of 16 studies (1455 students) showed a significant difference in knowledge scores in favor of PBL over traditional teaching (SMD = 1.20, 95% CI [0.68, 1.71]). [→ Zhang Song 2018](#zhang-song-2018)
@@ -38,7 +37,7 @@ Zhang Song, Xu Jiancheng, Wang Hongwei, Zhang Dong, Zhang Qichuan, Zou Liguang. 
 
 `q3 · i3` · `quant-synthesis · r3`
 
-Meta-analysis of 16 controlled studies involving 1455 medical students (PBL group = 727, control group = 728), pooled with a random-effects model because of high heterogeneity (I2 = 95%, P < .00001). The pooled estimate showed "a significant difference in knowledge scores" favoring PBL.
+Meta-analysis of 16 non-randomised controlled studies involving 1455 medical students (PBL group = 727, control group = 728), pooled with a random-effects model because of high heterogeneity (I2 = 95%, P < .00001). The pooled estimate showed "a significant difference in knowledge scores" favoring PBL.
 
 > "The analytical results showed a significant difference in knowledge scores (SMD = 1.20, 95% CI [0.68, 1.71]) in favor of PBL, compared with the traditional teaching"
 
@@ -46,7 +45,7 @@ Meta-analysis of 16 controlled studies involving 1455 medical students (PBL grou
 
 
 ## Related Claims
-- [PBL improves radiology skill (film reading) scores more strongly than theoretical scores (pooled SMD = 2.10)](pbl-higher-skill-scores-chinese-radiology.md) — related
+- [Chinese radiology students taught with PBL score higher on film-reading skill tests than traditionally taught students (pooled SMD = 2.10, non-randomised studies)](pbl-higher-skill-scores-chinese-radiology.md) — related
 - [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — related
 - [PBL significantly increases theoretical knowledge scores compared with traditional teaching in Chinese gynecology and obstetrics education (SMD 3.17)](pbl-increases-theoretical-knowledge-scores-china-obgyn.md) — related
 - [PBL significantly increases theoretical knowledge scores compared with LBL in Chinese pediatric medical education (SMD 1.16)](pbl-increases-theoretical-knowledge-scores-pediatric-china.md) — related

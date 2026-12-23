@@ -42,7 +42,7 @@ Secondary subgroup analysis in the questionnaire study comparing educational-tec
 > "According to Table 14, there are no significant differences between how students from different majors perceive the VR environment."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4's sample figures cannot be right: 36 female of 102 is printed as 69.58% and 66 male as 30.42%, and the majors sum to 108; Table 14 prints an SD of 9.835 on a 5-point item. The randomised test results are not affected.
 
 ## Related Claims
 - [Skill acquisition in the experimental group did not differ significantly by sex, academic year, or university major](no-demographic-differences-skill-acquisition.md) — related

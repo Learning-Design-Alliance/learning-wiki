@@ -41,9 +41,9 @@ The authors recommend adopting the BOPPPS-based blended model "in foundational n
 ## Claims
 
 - [Attendance does not differ significantly between BOPPPS-based blended and conventional lecture-based teaching groups](../claims/boppps-blended-attendance-no-difference.md) [~W]
-- [BOPPPS-based blended teaching yields higher academic self-efficacy than conventional lecture-based teaching, in both learning-ability and learning-behavior domains](../claims/boppps-blended-higher-academic-self-efficacy.md) [+W]
-- [BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration](../claims/boppps-blended-higher-learning-engagement.md) [+W]
-- [BOPPPS-based blended teaching yields higher total semester performance than conventional lecture-based teaching in undergraduate nursing students](../claims/boppps-blended-higher-semester-performance.md) [+W]
+- [Nursing students in BOPPPS-based blended classes reported higher academic self-efficacy than those in lecture-based classes, for both learning ability and learning behavior](../claims/boppps-blended-higher-academic-self-efficacy.md) [+W]
+- [Nursing students in BOPPPS-based blended classes reported higher learning engagement than those in lecture-based classes, across vigor, dedication and concentration](../claims/boppps-blended-higher-learning-engagement.md) [+W]
+- [Nursing students in BOPPPS-based blended classes had higher final exam grades than those in lecture-based classes (78.18 vs 73.09)](../claims/boppps-blended-higher-semester-performance.md) [+W]
 
 ## Related Strategies
 

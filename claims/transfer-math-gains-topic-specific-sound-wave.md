@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The transfer model's effect on problem solving was topic-specific: significant for level of sound intensity and Doppler effect but not for sound intensity"
-description: "The transfer model's effect on problem solving was topic-specific: significant for level of sound intensity and Doppler effect but not for sound intensity"
+title: "Classes taught with the mathematics-transfer model solved problems better than conventionally taught classes on level of sound intensity and the Doppler effect, but not on sound intensity"
+description: "Classes taught with the mathematics-transfer model solved problems better than conventionally taught classes on level of sound intensity and the Doppler effect, but not on sound intensity"
 id: transfer-math-gains-topic-specific-sound-wave
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The transfer model's effect on problem solving was topic-specific: significant for level of sound intensity and Doppler effect but not for sound intensity
+# Classes taught with the mathematics-transfer model solved problems better than conventionally taught classes on level of sound intensity and the Doppler effect, but not on sound intensity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -43,7 +43,7 @@ Per-topic independent-samples t-tests after the three interventions in the same 
 > "the post-test mean scores of the groups after the three times interventions for two topics e.g level of sound intensity and Doppler effect were significantly different, while for sound intensity topic was not significantly different"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t values do not follow from the printed means, SDs and group sizes (125 and 123): the physics post-test should give t of about 8, not 4.19; the mathematics test about 6, not 3.34; level of sound intensity about 15, not 3.07; and Doppler effect about 28, not 4.12.
 
 ## Related Claims
 - [For biochemistry students with relatively higher topic-specific prior knowledge, instruction-first (I-PS) outperformed problem-solving-first (PS-I) on a near-transfer test](i-ps-beats-ps-i-near-transfer-higher-prior-knowledge.md) — related

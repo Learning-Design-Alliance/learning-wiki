@@ -34,7 +34,7 @@ Mobl21 is a mobile learning platform that teachers use to create and manage mult
 -
 
 ## Key Sources
-- Wagner, M.-N. L., Donskaya, M. V., Kupriyanova, M. E., & Ovezova, U. A. (2016). Perspectives of Introduction of the Mobile-Assisted Language Learning (Mall) Technology. International Journal of Environmental & Science Education, 11(15), 8562-8571. http://creativecommons.org/licenses/by/4.0/
+- Wagner, M.-N. L., Donskaya, M. V., Kupriyanova, M. E., & Ovezova, U. A. (2016). Perspectives of Introduction of the Mobile-Assisted Language Learning (Mall) Technology. International Journal of Environmental & Science Education, 11(15), 8562-8571. https://eric.ed.gov/?id=EJ1117787
 
 <!-- merged 2026-10-10 from elements/mobl21-platform ("Mobl21 mobile-assisted learning platform"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 
@@ -71,5 +71,5 @@ Mobl21 is a mobile-assisted learning platform usable by teachers to create study
 - [Integrate pronunciation-focused technology such as language learning apps and mobile-assisted pronunciation training into the CLT curriculum](../strategies/technology-integrated-pronunciation-practice.md)
 
 ## Key Sources
-- Wagner, M.-N. L., Donskaya, M. V., Kupriyanova, M. E., & Ovezova, U. A. (2016). Perspectives of Introduction of the Mobile-Assisted Language Learning (Mall) Technology. International Journal of Environmental & Science Education, 11(15), 8562-8571. http://creativecommons.org/licenses/by/4.0/
+- Wagner, M.-N. L., Donskaya, M. V., Kupriyanova, M. E., & Ovezova, U. A. (2016). Perspectives of Introduction of the Mobile-Assisted Language Learning (Mall) Technology. International Journal of Environmental & Science Education, 11(15), 8562-8571. https://eric.ed.gov/?id=EJ1117787
 -->

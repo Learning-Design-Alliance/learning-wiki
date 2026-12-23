@@ -48,7 +48,6 @@ The review's synthesis of gender findings across studies: several studies found 
 - [The relationship between assessment stress or anxiety and performance is inconsistent across studies](assessment-stress-performance-relationship-inconsistent.md) — related
 - [Psychological distress, particularly depression, consistently predicted poorer academic outcomes among university students across the reviewed literature](distress-predicts-poorer-academic-outcomes-university-students.md) — related
 - [Female first-semester medical students tend to overestimate their performance while male students tend to underestimate theirs, with realistic self-assessment more common among women](gender-differences-over-underestimation-first-semester.md) — related
-- No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates — related
 - [Female participants reported worse self-assessments than male participants, and self-assessment–score consistency differed by sex only at one time point](gender-self-assessment-inconsistency.md) — related
 - [Female Ukrainian medical students reported significantly higher anxiety, stress, and PTSD symptoms than male students during the war](gender-disparity-war-mental-health-medical-students.md) — a narrower finding that bears on this claim
 - [Overall SCL-90 positive rate was 41.2%, with female students showing higher positive rates for depression and males higher for paranoid ideation and psychoticism](scl90-positive-rate-gender-differences.md) — related

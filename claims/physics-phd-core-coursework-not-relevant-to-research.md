@@ -45,7 +45,6 @@ Focus group theme on required coursework. A participant complained "noneof them 
 
 
 ## Related Claims
-- All five students described at least one graduate course in which they felt minimal learning occurred — related
 - [Graduate physics students place the highest value on course outcomes directly relevant to their dissertation research](students-value-research-relevant-outcomes.md) — related
 - [Students also valued coursework for exploring physics subfields and building general skills, while noting gaps in research preparation](coursework-subfield-exploration-general-skills.md) — related
 - [Students perceive prerequisites, core course requirements, and master schedule constraints as barriers to accessing courses that interest them](students-report-prerequisites-block-course-access.md) — related

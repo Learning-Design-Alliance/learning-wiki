@@ -13,7 +13,7 @@ generated:
 # Online Self-Training Program for Empowering Teachers' Learning to Strengthen Students' Teamwork Skills
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A researcher-developed online programme combining seven self-training modules for in-service teachers with a student-development module to strengthen students' teamwork skills, developed by Panida Kratumnok for dissemination in target schools.
@@ -22,8 +22,8 @@ A researcher-developed online programme combining seven self-training modules fo
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Teachers completing online self-training modules scored significantly higher after than before, meeting the 90/90 criterion as a group](../claims/teacher-self-training-modules-posttest-gains.md) [+M]
-- [Students in the target group obtained statistically significantly higher post-test than pre-test scores after the student development project](../claims/student-teamwork-posttest-gains-300.md) [+M]
+- [Twelve teachers scored higher on a teamwork-knowledge test after one month of online self-training modules than before, meeting the 90/90 criterion](../claims/teacher-self-training-modules-posttest-gains.md) [+M]
+- [Students rated their own teamwork skills higher after a two-month teacher-guided development project than before it](../claims/student-teamwork-posttest-gains-300.md) [+M]
 
 ## Related Products and Programmes
 -

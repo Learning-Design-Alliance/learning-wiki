@@ -56,7 +56,6 @@ Reliability analysis of simulation scoring reported in Results (Table 3), based 
 - [Trained SPs achieved moderate-to-substantial inter-rater reliability across history-taking subscales, with lowest agreement for Professionalism & Communication](sp-inter-rater-reliability-kappa.md) — related
 - [The questionnaire's internal consistency is confirmed with a Cronbach's alpha of 0.84 and PCA reveals two distinct dimensions](questionnaire-reliability-cronbach-alpha-084-two-dimensions.md) — related
 - [Internal consistency of ANTStr scores is high for both raters (Cronbach's alpha 0.83–0.94)](antstr-internal-consistency-cronbach-alpha.md) — related
-- Blinded independent radiographic assessment of implant alignment showed good or excellent interrater agreement, with ICC ranging from 0.77 to 0.96 — related
 - [The researcher-made Mini-CEX and Logbook checklists showed high inter-rater consistency (average measure ICC = 0.990)](mini-cex-logbook-checklist-icc-0-990.md) — related
 - [Blinded GOALS assessment of videotaped cholecystectomies has moderate reliability (ICC(A,3) = 0.84 for consensus ratings)](goals-video-assessment-moderate-reliability.md) — related
 - [Assessment reliability was high: intra-rater ICCs of 0.98 and 0.79 and inter-rater ICCs of 0.92 and 0.73](osats-assessor-reliability-iccs.md) — related
@@ -102,7 +101,6 @@ Reliability analysis of simulation scoring reported in Results (Table 3), based 
 - [Blinded dual assessment of shoulder examination performance showed strong inter-rater agreement (κ = .839)](strong-inter-rater-reliability-blinded-shoulder-assessment.md) — a narrower finding that bears on this claim
 - [Checklists showed superior interrater reliability to global rating scales in a high-fidelity pediatric simulation assessment](checklists-superior-interrater-reliability-global-ratings.md) — related
 - [High-fidelity human patient simulator assessments showed good reliability and validity but generalizability coefficients below 0.8, making them suitable for low-stakes rather than high-stakes examinations](high-fidelity-simulator-low-stakes-g-coefficients.md) — related
-- [Rater agreement on the performance test was moderate (ICC 0.69) and the two raters differed significantly on Reporter and Manager elements](rater-agreement-and-rater-differences-rime-elements.md) — related
 - [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related
 - [Agreement between trained near-peer examiners in the brief OSCE is moderate to good, but falls from good to moderate after organ means are subtracted](near-peer-examiner-agreement-moderate-to-good.md) — related
 - [The 17-item pharmacopuncture OSCE checklist shows excellent inter-rater reliability within each rater pair (ICC = 0.972 and 0.986)](pharmacopuncture-osce-checklist-excellent-icc.md) — a narrower finding that bears on this claim
@@ -110,8 +108,4 @@ Reliability analysis of simulation scoring reported in Results (Table 3), based 
 - [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related
 - [Blinded dual-rater scoring of assessments showed excellent inter-rater consistency (ICC = 0.938)](dual-rater-scoring-icc-0938.md) — related
 - [The adapted SPIKES-Based Performance Evaluation Checklist showed a reliability coefficient of 0.82, with positive correlations between the SPIKES subgroups and the measurement tool](spikes-checklist-reliability-alpha-082.md) — related
-- [Assessment instruments for value attitudes and achievement showed acceptable internal consistency and scoring reliability](geogebra-study-assessment-instrument-reliability.md) — related
-- [Graduation-project rubric assessment mapped four dimensions onto key sustainability competencies and achieved excellent interrater reliability (ICC = 0.87), though reviewers could not be blinded to cohort](graduation-rubric-assessment-icc-0-87.md) — a narrower finding that bears on this claim
-- [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related
-- ANTS and MHPTS show high inter-rater reliability for video-based CRM assessment of pediatric resuscitation simulations (ICC 0.83 and 0.79) — related
 - [Inter-rater agreement across the four practical v-OSCE stations is good to excellent (ICC 0.83–0.93)](vosce-inter-rater-agreement-practical-stations.md) — a narrower finding that bears on this claim

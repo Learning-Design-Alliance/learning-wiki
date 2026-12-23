@@ -45,7 +45,5 @@ Barriers section of the survey (Table 2: number of students per CBL session, 20 
 
 
 ## Related Claims
-- 65.5% of students agree that CBL improved their academic performance, but no controlled assessment tested this — related
 - [Faculty overwhelmingly value active learning but report structural barriers to implementing it.](active-learning-valued-but-barriers-exist.md) — related
-- Students largely agree that the moderator's approach and style affects the CBL session outcome (76.6% agreement) — related
 - [Faculty believe teaching can be improved even without smaller class sizes, though class size remains a major challenge.](class-size-challenge-but-improvement-possible.md) — related

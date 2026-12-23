@@ -42,11 +42,10 @@ Randomized crossover pilot with six undergraduates majoring in art-related disci
 > "The pilot study results demonstrated a signiﬁcant improvement in students' art history examination performance following DeepSeek-V3 assistance (Wilcoxon signed-rank test, one-sided, W = 21.0, n = 6, p = 0.0156, r = 0.879). The median accuracy rate increased from 43.3% to 93.3%, corresponding to a median paired gain of 42.3%"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 1 and 2 cannot both be right: accuracy on the two halves of the question set (DeepSeek-V3 94.2% and 88.5%; ChatGPT-4o 84.6% and 80.8%) averages well below the whole-set figures (96.2% and 92.6%).
 
 ## Related Claims
 - [LLM-assisted gains were nominally significant across all four AHTQS question domains](llm-assistance-gains-all-four-domains.md) — related
 - [DeepSeek-V3 assistance markedly reduced recurrent high-frequency errors in art history question answering](llm-assistance-reduces-high-frequency-errors.md) — related
-- [DeepSeek-V3 achieved the highest and most stable AHTQS accuracy among the three benchmarked LLMs](deepseek-v3-highest-stable-ahtqs-accuracy.md) — related
-- [Students rated LLM-generated explanations more favorably than instructors across all evaluation dimensions](students-rate-llm-explanations-favorably-instructors-cautious.md) — related
+- [DeepSeek-V3 answered 96.2% of 104 undergraduate art history questions correctly, just ahead of Qwen2.5-Plus (95.2%) and ChatGPT-4o (92.6%)](deepseek-v3-highest-stable-ahtqs-accuracy.md) — related
 - [All three LLMs achieved higher factual accuracy than two university instructors on the structured AHTQS benchmark](llms-exceed-teacher-factual-accuracy-ahtqs.md) — related

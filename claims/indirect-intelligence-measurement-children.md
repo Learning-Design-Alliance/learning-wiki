@@ -46,7 +46,5 @@ Theoretical argument from the lecture text, not a tested result. The author reas
 
 
 ## Related Claims
-- Mental development proceeds from the indistinct to the distinct and from the passive to the active, driven by environmental experience rather than spontaneity alone — related
 - [Meta-analyses establish that ADHD is associated with poorer performance on tasks measuring inhibition, working memory, planning, and vigilance in children, with overall similar impairment patterns in adults and a strong association with reaction time variability](adhd-cognitive-deficits-children-adults.md) — related
 - [In a cross-sectional model, attention problems relate to both non-verbal and verbal math performance only indirectly, through working memory (and, for MR, reading)](attention-problems-mediated-by-working-memory-math.md) — related
-- Delayed reactions reach different maxima across species, with raccoons requiring an ideational function stated in terms of habit for cats and dogs (Hunter) — related

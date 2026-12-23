@@ -41,10 +41,9 @@ Mixed ANOVA on the SMS-28 intrinsic motivation to know subscale in the two-group
 > "the Time × Group interaction was also significant (p = 0.043, η2 p = 0.12, 95% CI [0.00, 0.33]), although this interaction did not remain robust after Bonferroni correction."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed statistics cannot be right. Y-Balance control post-test is 104.32 in Table 2 (a bigger gain than the experimental group's) but 101.49 in the text. For intrinsic motivation to experience stimulation, both groups' means rise, yet time is reported as non-significant (partial eta squared 0.06) beside a large interaction (0.35), which those means rule out. For introjected regulation, partial eta squared 0.02 with 36 players gives p near 0.4, not 0.02 (text) or < 0.001 (Table 2).
 
 ## Related Claims
-- In Study 1, the omnibus test for occasion on cooperation was not significant, and the T2-vs-baseline contrast did not remain significant after Tukey correction. — a narrower finding that bears on this claim
 - [Waste management was the CFS subscale with the strongest intervention-related effect, with a significant Group × Time interaction (η2p = 0.125) surviving Bonferroni correction](pk-waste-management-subscale-gain.md) — related
-- [An 8-week PMR plus mental imagery program produced greater improvements in Y-Balance dynamic postural control than regular handball training alone in cadet female players](pmr-imagery-improves-ybt-lq-handball.md) — related
+- [Cadet female handball players in a club given an 8-week PMR plus mental imagery program improved more on Y-Balance dynamic postural control than players in a comparison club doing regular training only](pmr-imagery-improves-ybt-lq-handball.md) — related
 - [The interaction for introjected regulation was small and did not survive Bonferroni correction](pmr-imagery-introjected-not-significant.md) — related

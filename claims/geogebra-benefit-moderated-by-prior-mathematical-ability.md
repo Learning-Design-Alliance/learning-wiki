@@ -72,4 +72,4 @@ Mann-Whitney test for the low prior ability group (Table 7c reports Asymp. Sig. 
 - [Students at all IMA levels report that GeoGebra based teaching fosters independence and confidence through visualization and retrying tasks](geogebra-interview-student-responses-ima.md) — related
 - [GeoGebra based teaching improves self-regulated learning at high, medium, and low initial mathematical ability levels](geogebra-self-regulated-across-ima-levels.md) — related
 - [A significant group-by-ability interaction on mathematics learning motivation, with high-ability students reporting higher motivation than medium-ability students](kara-module-motivation-group-ability-interaction.md) — related
-- [GeoGebra-supported instruction shifted more students from lower to higher performance levels than conventional instruction](geogebra-level-shift-lower-to-higher.md) — related
+- [In non-randomised classes, the share of students at the low performance level fell more in the GeoGebra-supported group than in the conventional group](geogebra-level-shift-lower-to-higher.md) — related

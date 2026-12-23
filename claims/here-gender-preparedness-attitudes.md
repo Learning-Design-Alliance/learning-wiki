@@ -88,7 +88,6 @@ Multivariate linear regression of the Polish cohort; on the attitudes subscale, 
 - [Spain scored higher on clinical preparedness and attitudes while Poland scored higher on knowledge](here-subscale-pattern-knowledge-reversal.md) — related
 - [Multivariate regression identifies male gender, single marital status, minority ethnicity and 600 level as significant predictors of AMS knowledge, and male gender of opinions](regression-predictors-ams-scores-dental-students.md) — related
 - [Male students, students from minority ethnic groups, and Muslim students demonstrated higher AMS competencies in the southern Nigerian dental cohort](demographic-subgroups-higher-ams-competencies.md) — related
-- In the Spanish cohort, no analyzed variable significantly predicted knowledge scores — related
 - [In the Polish cohort, age was positively associated with clinical preparedness and physicians scored higher than nurses/midwives](here-poland-age-profession-predictors.md) — related
 - [Female students report significantly higher expectation and interest scores than male students before training, and higher expectation after training](gender-differences-obstetric-expectation-interest.md) — related
 - [Pre-post gains differ by country: British students led on attitudes and skills before the intervention, Spanish students after](enursus-country-differences-gains.md) — related

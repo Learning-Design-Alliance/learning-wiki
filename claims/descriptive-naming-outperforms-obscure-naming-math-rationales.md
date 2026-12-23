@@ -46,4 +46,3 @@ Instruction-tuning comparison holding comments and logic unchanged while varying
 
 ## Related Claims
 - [Combining concise comments, descriptive naming, and hardcoded solutions yields better math performance than combining all coding styles or their counterparts](beneficial-style-combination-ablation.md) — related
-- CoinMath outperforms MAmmoTH by an average improvement of 5.9% in accuracy on math evaluation datasets — related

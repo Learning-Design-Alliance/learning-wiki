@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All participants believed heritage learners perform better in classroom listening, but dialectal differences posed difficulties for HLLs that NHLLs did not notice
-description: All participants believed heritage learners perform better in classroom listening, but dialectal differences posed difficulties for HLLs that NHLLs did not notice
+title: "All participants believed heritage learners perform differently in classroom listening, generally better or faster, but some heritage learners reported trouble with unfamiliar dialects that non-heritage learners did not seem to notice"
+description: "All participants believed heritage learners perform differently in classroom listening, generally better or faster, but some heritage learners reported trouble with unfamiliar dialects that non-heritage learners did not seem to notice"
 id: perceived-hll-advantage-and-dialect-difficulty
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# All participants believed heritage learners perform better in classroom listening, but dialectal differences posed difficulties for HLLs that NHLLs did not notice
+# All participants believed heritage learners perform differently in classroom listening, generally better or faster, but some heritage learners reported trouble with unfamiliar dialects that non-heritage learners did not seem to notice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` All 23 participants answered that HLLs perform differently than NHLLs, citing better and/or faster performance due to early exposure to the language. [→ Denise Santos & Gláucia Silva 2015](#denise-santos-glaucia-silva-2015)
-`q2 i?` HLLs reported being confused by unfamiliar accents or dialects of Portuguese, while NHLLs believed HLLs had no difficulty with accents. [→ Denise Santos & Gláucia Silva 2015 (2)](#denise-santos-glaucia-silva-2015-2)
+`q2 i?` Three HLLs mentioned unfamiliar accents or dialects of Portuguese as a difficulty, while one NHLL wrote that HLLs "can understand every accent." [→ Denise Santos & Gláucia Silva 2015 (2)](#denise-santos-glaucia-silva-2015-2)
 
 ## Evidence
 
@@ -57,7 +57,7 @@ Denise Santos & Gláucia Silva. (2015). Exploring Portuguese Heritage and Non-He
 
 `q2 · i?` · `associational · r1`
 
-Qualitative questionnaire data on difficulties with listening activities. Other HLLs noted "the language may sound different coming from different people" and difficulty "except in another dialect or Brazilian", while NHLLs observed HLLs "can understand every accent."
+Qualitative questionnaire data on difficulties with listening activities. Other HLLs noted "the language may sound different coming from different people" and difficulty "except in another dialect or Brazilian", while one NHLL commented that HLLs "can understand every accent."
 
 > "One HLL commented on becoming "completely confused and lost" when an exercise involved an accent that was different from the one to which the learner was accustomed."
 

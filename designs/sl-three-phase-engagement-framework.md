@@ -17,7 +17,7 @@ sources:
 # Three-phase engagement framework for service learning (anticipation, familiarization, commitment)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's framework for structuring service learning so that students engage and reflect critically: the SL experience "should feature three phases: anticipation, familiarization, and commitment". True commitment is achieved when students understand that the beneficiaries of the service are real people with whom they should establish personal connections, which gives the process a high affective charge, transforms the students, favors awareness of their own learning, and motivates them to relate learning to their personal identity.
@@ -40,7 +40,6 @@ The article's framework for structuring service learning so that students engage
 
 ### Claims
 
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

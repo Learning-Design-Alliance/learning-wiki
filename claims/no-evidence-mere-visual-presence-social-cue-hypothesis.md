@@ -62,7 +62,7 @@ The review reports Domagk's (2008) finding that "likeable agents lead to a highe
 > "However, when taking the specific appearance and the resulting “likeability” into account, it was shown that likeable agents lead to a higher motivation and increased transfer performance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [The mere presence of another person with different knowledge slows egocentric judgements, unaffected by cognitive load](implicit-representation-of-others-knowledge-perspective.md) — related
@@ -72,7 +72,6 @@ The review reports Domagk's (2008) finding that "likeable agents lead to a highe
 - [Agent appearance (iconic vs realistic) shows no significant difference in retention, transfer, or interest](apa-appearance-null-effect.md) — a narrower finding that bears on this claim
 - [Manipulating anthropomorphism shows no clear causal effect on trust in controlled post-generative-AI studies, though long-term use and cue type condition its effects](anthropomorphism-no-clear-causal-effect-on-trust.md) — related
 - [Conversational narration style produces a large effect on learning from multimedia instruction, likely via social partnership](conversational-narration-style-large-learning-effect.md) — related
-- CASTLE's activation hypothesis states that social cues activate social schemata and trigger social processes — related
 - [The pedagogical agent cue reduced physical presence compared to no cueing and self-presence compared to both other conditions](pedagogical-agent-cue-reduces-presence.md) — related
 - [Personalized, conversational narration shows moderate-to-large effects on friendliness, cognitive processing, retention, and transfer](personalization-effect-sizes-multimedia.md) — related
 - [Prior meta-analytic evidence indicates pedagogical agents increase learning, with female agents, human voices, and STEM topics associated with larger effects](meta-analytic-pa-learning-moderators.md) — related

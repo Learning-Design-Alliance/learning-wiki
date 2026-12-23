@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "TBL develops more students' self-study ability than LBL according to student questionnaires"
-description: "TBL develops more students' self-study ability than LBL according to student questionnaires"
+title: "More TBL than LBL students report that their pedagogy greatly developed their self-study ability"
+description: "More TBL than LBL students report that their pedagogy greatly developed their self-study ability"
 id: tbl-increases-self-study-ability-questionnaires
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# TBL develops more students' self-study ability than LBL according to student questionnaires
+# More TBL than LBL students report that their pedagogy greatly developed their self-study ability
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
@@ -42,9 +42,9 @@ Meta-analysis of four studies with 567 students (288 receiving TBL) pooling ques
 > "The results from questionnaires indicated that the introduction of TBL pedagogy also developed more students' self-study ability compared to LBL (the ratio of students thinking the pedagogy method had great influence on developing self-study ability: 93.40% in TBL group vs 70.97% in LBL group, RR = 1.32 with 95% CI [1.21,1.43], p < 0.0001, I2 = 32%)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed p values do not fit their confidence intervals (e.g. SMD = 4.37, 95% CI [1.33, 7.40] is given p < 0.00001 but implies about .005; RR = 1.45 [1.04, 2.02] is given p < 0.0001 but implies about .03); the results stay significant.
 
 ## Related Claims
-- [TBL develops more students' learning enthusiasm than LBL according to student questionnaires](tbl-increases-learning-enthusiasm-questionnaires.md) — related
+- [More TBL than LBL students report that their pedagogy greatly developed their learning enthusiasm](tbl-increases-learning-enthusiasm-questionnaires.md) — related
 - [More PBL than LBL students report satisfaction with improved self-study ability (RR = 1.44)](pbl-satisfaction-self-study-ability.md) — related
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related

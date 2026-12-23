@@ -66,6 +66,6 @@ Same answer-checking analysis (N = 180): solve–instruct children "changed an i
 ## Related Claims
 - [Solving unfamiliar problems before explicit instruction improves children's conceptual knowledge of mathematical equivalence at posttest and 2-week retention](solve-before-instruct-better-conceptual-knowledge.md) — related
 - [Children in combined-instruction conditions were more likely to solve manipulation-check problems correctly immediately after instruction](combined-instruction-better-manipulation-check-performance.md) — related
-- [Instruct–practice children were much more likely to give a relational definition of the equal sign, with no instruction-type differences on intervention knowledge measures](relational-definition-order-effect-math-equivalence.md) — related
+- [During the lesson, children already taught about the equal sign (instruct–practice) were much more likely to define it relationally than children not yet taught (solve–instruct), and instruction type made no difference](relational-definition-order-effect-math-equivalence.md) — related
 - [Children given instruction first were far more likely to define the equal sign relationally at midtest, but exploration yielded better structural encoding](midtest-relational-definition-instruct-first.md) — related
 - [Exploration before instruction increased variety of incorrect strategies and improved encoding of problem structure at midtest](exploration-strategy-variability-encoding.md) — related

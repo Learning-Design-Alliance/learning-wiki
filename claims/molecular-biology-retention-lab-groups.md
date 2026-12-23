@@ -80,9 +80,9 @@ Regular teaching group at follow-up: "No significant difference was found in dec
 > "No significant difference was found in declarative knowledge of molecular biology between pre- and follow-up tests in the RT group (p Tukey = 0.291)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: One printed statistic cannot be right: the lab-safety ANCOVA treatment effect F(3, 224) = 17.23 implies a partial eta squared of about 0.19, not the printed 0.088 (which would need F of about 7.2).
 
 ## Related Claims
 - [Perceived authenticity correlated positively with molecular biology knowledge gain and six-week retention in the overall sample, but not with laboratory safety knowledge gain](authenticity-correlates-with-molecular-biology-gain.md) — related
-- [All four interventions raised laboratory safety knowledge from pre- to post-test with large effects, but regular teaching gains decayed to a small effect by follow-up](lab-safety-gains-decay-regular-teaching.md) — related
-- [Only the wet lab group significantly outperformed regular teaching in molecular biology knowledge at post-test](wet-lab-beats-regular-teaching-molecular-biology.md) — related
+- [Laboratory safety knowledge rose from pre- to post-test with large effects in all four lesson formats, but the regular-teaching gain had shrunk to a small effect by follow-up](lab-safety-gains-decay-regular-teaching.md) — related
+- [Only the wet lab group had significantly higher molecular biology knowledge than the regular teaching group in post hoc comparisons across the three test points](wet-lab-beats-regular-teaching-molecular-biology.md) — related

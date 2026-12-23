@@ -45,5 +45,4 @@ Authors' stated limitation in the Conclusions section, offered without additiona
 
 
 ## Related Claims
-- The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type. — related
 - [One year of PRIMR produced statistically significant gains in oral reading fluency in grade 1 formal and nonformal schools and grade 2 nonformal schools, in both English and Kiswahili, but not in grade 2 formal schools](primr-oral-reading-fluency-first-year-gains.md) — related

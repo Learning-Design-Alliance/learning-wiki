@@ -17,7 +17,7 @@ sources:
 # Use smartphones with low-cost Cardboard VR headsets to bring culturally grounded immersive learning to under-resourced Indigenous communities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 To counter the digital divide faced by Indigenous schools with limited ICT access and unstable connectivity, the study developed "a simple, user-friendly learning tool using smartphones combined with low-cost, portable Cardboard VR headsets", with interactive feedback enabling self-paced learning. This strategy targets communities where high equipment costs and connectivity requirements limit conventional VR use, and grounds content in the local culture and environment so learning is culturally relevant.
@@ -40,7 +40,6 @@ To counter the digital divide faced by Indigenous schools with limited ICT acces
 
 ## Claims
 
-- [Learning achievement varied more within the Indigenous group than within the non-Indigenous group, which the authors attribute to differences in prior knowledge, comprehension, cultural familiarity and engagement](../claims/vr360-greater-achievement-variability-indigenous-group.md) [+W]
 - [Both Indigenous and non-Indigenous elementary students showed learning gains after VR360 instruction, with the non-Indigenous group showing greater improvement](../claims/vr360-learning-gains-both-groups-non-indigenous-greater.md) [+W]
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](../claims/vr-ar-challenges-learners-teachers-schools.md) [~W]
 

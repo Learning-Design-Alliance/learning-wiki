@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Educational software should be tailored to the target community's needs, since a misaligned off-the-shelf tool failed to improve dental diagnostic skills"
-description: "Educational software should be tailored to the target community's needs, since a misaligned off-the-shelf tool failed to improve dental diagnostic skills"
+title: "Educational software should be tailored to the target community's needs: in one cited study a tool did not effectively improve dental students' diagnostic skills, possibly because its content did not match their exam materials"
+description: "Educational software should be tailored to the target community's needs: in one cited study a tool did not effectively improve dental students' diagnostic skills, possibly because its content did not match their exam materials"
 id: educational-software-must-match-target-community
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Educational software should be tailored to the target community's needs, since a misaligned off-the-shelf tool failed to improve dental diagnostic skills
+# Educational software should be tailored to the target community's needs: in one cited study a tool did not effectively improve dental students' diagnostic skills, possibly because its content did not match their exam materials
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` A cited study found educational software did not effectively improve dental students' diagnostic skills, attributed to misalignment between software content and the students' final exam materials. [→ Basirat M 2026](#basirat-m-2026)
+`q1 i?` A cited study found educational software did not effectively improve dental students' diagnostic skills, attributed to its use under professors from universities in another country, which may have misaligned the content with the students' final exam materials. [→ Basirat M 2026](#basirat-m-2026)
 
 ## Evidence
 

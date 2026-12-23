@@ -54,4 +54,4 @@ The authors recommend formal academic advisement so that students enroll in deve
 -
 
 ## Key Sources
-- Zachary Richards and Angela M. Kelly. (2022). Predicting Community College Astronomy Performance through Logistic Regression. https://scholar.google.com/scholar?q=Predicting+Community+College+Astronomy+Performance+through+Logistic+Regression
+- Zachary Richards and Angela M. Kelly. (2022). Predicting Community College Astronomy Performance through Logistic Regression. [doi:10.1103/physrevphyseducres.19.010119](https://doi.org/10.1103/physrevphyseducres.19.010119)

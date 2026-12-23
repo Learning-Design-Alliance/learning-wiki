@@ -61,9 +61,9 @@ The same t-test analysis for Challenge 2 (blinking traffic light). The article a
 > "despite the medium effect size of mean difference (MD = 0.157, d = 0.41), the discrepancy between the treatment and control group in Challenge 2 performance was statistically insignificant (p = 0.079)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: values printed as SD for the posttest differences (0.24, 0.33, 0.088, 0.057, 0.043) can only be standard errors given the printed mean differences and Cohen's d
 
 ## Related Claims
-- [Engagement in an IVR pedestrian safety experience significantly improves children's traffic knowledge and pedestrian behavior regardless of debriefing](ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior.md) — related
+- [Children's traffic knowledge and pedestrian behavior scores rose from before to after an IVR pedestrian safety session, with and without debriefing](ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior.md) — related
 - [Debriefing significantly moderates the effect of IVR experience on behavioral performance but not on knowledge acquisition](debriefing-moderates-ivr-behavior-not-knowledge.md) — a broader claim this one bears on
 - [Group effect sizes for learning gains are higher with debriefing, and the moderating effect on behavior is far greater than on knowledge](debriefing-moderating-effect-greater-on-behavior-than-knowledge.md) — related

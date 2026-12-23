@@ -73,4 +73,4 @@ Regarding Ribeiro de Oliveira et al. (2018), the review reports that "Although t
 - [Evidence for transfer of simulation training to operating-room outcomes was sparse in neuro-oncological simulation research](sparse-transfer-evidence-simulation-to-or.md) — related
 - [XR simulator training of residents improved live-patient surgical outcomes compared to residents not trained with XR](xr-training-transfers-to-live-patient-outcomes.md) — related
 - [VR-trained students outperformed control students in all three assessed competency modules in both assessment modes](vr-cataract-three-module-subscore-advantage.md) — related
-- [VR assessment predicts training transfer regardless of expertise level, though the expertise main effect itself was not significant](assessment-predicts-transfer-regardless-expertise.md) — related
+- [HMD VR assessment predicted training transfer in a combined sample of seven students and eight experts, with no significant effect of expertise level](assessment-predicts-transfer-regardless-expertise.md) — related

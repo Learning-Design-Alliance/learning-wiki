@@ -45,9 +45,8 @@ Scoping review of 58 articles on ISBTT programs; the review's charting of theore
 
 
 ## Related Claims
-- Only a small minority of ISBTT studies used the IPEC competencies to design programs or assess participants — related
 - [Most ISBTT programs are one-time events involving two or three professions, with debriefing nearly universal and psychological safety rarely addressed](isbtt-design-features-one-time-two-professions.md) — related
 - [Assessed collaborative behaviors in ISBTT rarely cover all four IPEC domains, with values and ethics almost never assessed](isbtt-outcomes-rarely-cover-all-ipec-domains.md) — related
-- [Educational programs incorporating realistic simulations, virtual technologies, and interprofessional exercises are most effective in improving technical skills, confidence, and crisis management](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — related
+- [A rapid review of 36 disaster-education studies judges programs combining realistic simulation, virtual technologies and interprofessional exercises most effective for technical skills, confidence and crisis management, while finding no single strategy universally superior](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — related
 - [Knowledge test scores rose from pre-test median 6 to post-test median 8 after RCDP-within-TeamSTEPPS interprofessional simulation, in one uncontrolled pre-post study](ipstar-mcq-knowledge-gain.md) — related
 - [Most translational simulation studies in anaesthesia do not engage a clear conceptual framework, and theory use centres on crisis resource management](ts-anaesthesia-weak-theory-engagement.md) — related

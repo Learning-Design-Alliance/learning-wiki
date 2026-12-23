@@ -48,7 +48,6 @@ Phase 1 timing-of-data-collection coding (Fig. 6) showed most groups collected d
 - [Lab groups that did not problematize a designed data-model inconsistency primarily framed the activity as confirming expected models or as jumping through hoops to finish quickly](non-problematizing-groups-confirmation-hoops-frames.md) — related
 - [The non-problematizing Quiet Group E spent over half the lab in silence and wrote the shortest lab notes of any group](quiet-group-silence-short-notes.md) — related
 - [TA interactions showed no clear pattern distinguishing lab groups that problematized the designed inconsistency from those that did not](minor-differences-ta-interactions-problematizing.md) — related
-- A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore — related
 - [A model-verifying frame causes students to ignore instructional hints and resist searching for contradictory evidence](model-verifying-frame-ignores-instructional-hints.md) — related
 - [Two non-targeted competencies, self-reported creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group](unexpected-creativity-leadership-gains.md) — related
 - [Students' eye-tracking experiment hypotheses were only partly verified, and the most creative phase was test preparation and discussion rather than data collection](student-hypotheses-partially-verified.md) — related

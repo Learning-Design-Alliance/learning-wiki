@@ -46,7 +46,7 @@ Thematic analysis of summative focus groups (Spring 2018), final ICE reports, an
 
 ## Related Claims
 - [Final-project grades varied across iterations: higher in the 2018 traditional than blended section, but higher in the 2019 and 2020 e-service learning iterations than the 2018 traditional section](esl-final-project-grade-mixed-pattern.md) — related
-- [Attainment of learning outcomes in the e-service learning social marketing course steadily increased from 3.8/5 in 2017 to 4.8/5 in 2020](esl-learning-outcome-attainment-increased.md) — related
+- [Students' course-evaluation ratings of learning-outcome attainment rose from 3.8/5 in 2017 to 4.8/5 in 2020 as a social marketing course moved online](esl-learning-outcome-attainment-increased.md) — related
 - [Online apprenticeship learning offers greater flexibility than in-person learning despite implementation challenges for hybrid or remote options](online-apprenticeship-learning-flexibility-tradeoffs.md) — a broader claim this one bears on
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related

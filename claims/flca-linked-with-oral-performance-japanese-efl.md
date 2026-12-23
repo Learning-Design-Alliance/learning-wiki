@@ -59,7 +59,6 @@ Qualitative case study of two Japanese adult EFL learners using reflective journ
 - [Speaking practice opportunities and teacher support reduced classroom anxiety and increased self-efficacy for one learner](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
 - [Lack of practice ranks fourth among speaking anxiety sources, which the authors suggest may be due to teacher-centered Iranian classrooms](lack-of-practice-teacher-centered-anxiety.md) — related
 - [Motivational SRL factors correlate with but do not directly predict Japanese EFL learners' proficiency](motivational-factors-correlate-not-predict-efl-proficiency.md) — related
-- Class mood and peer participation moderated one learner's willingness to speak in class — related
 - [Low- and high-proficiency EFL learners differ significantly in self-efficacy, intrinsic goal orientation, and test anxiety](proficiency-groups-differ-motivational-factors.md) — related
 - [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) — related
 - [Both learners perceived they were expected to talk more in American university English classes than in Japanese university classes](us-classes-expected-more-talk-than-japanese.md) — related
@@ -73,16 +72,12 @@ Qualitative case study of two Japanese adult EFL learners using reflective journ
 - [Extensive reading reduced Japanese EFL learners' anxiety about foreign-language reading (r = .34)](er-reduced-anxiety-efl-reading-attitude.md) — related
 - [Extensive reading produced no measurable change in the perceived Practical Value of foreign-language reading (r = .09)](er-no-change-practical-value-attitude.md) — related
 - [An intelligent affective tutoring system recognizing facial expressions reduced anxiety and improved Japanese learning](affective-tutoring-reduces-japanese-learning-anxiety.md) — related
-- EFL learners rank speaking as the skill most urgently needing improvement, with pragmatic routines the top speaking sub-skill — related
 - [Interviewed students reported reduced anxiety, more active participation, and improved listening and oral skills under CL](cl-interviews-anxiety-participation.md) — related
 - [Speaking proficiency and speaking anxiety were significantly negatively correlated at posttest](speaking-proficiency-anxiety-negative-correlation.md) — related
-- Students who failed the question-and-answer oral exam had higher FLCA than those who passed — related
-- Foreign language classroom anxiety correlates negatively with English exam performance among Thai secondary students — related
 - [Collaboration and private speech fostered a supportive classroom climate](sct-tblt-classroom-climate.md) — related
-- Students perceive discussion boards as lowering anxiety about expressing opinions in a second language — related
 - [Teaching mathematics in English using CLIL improved pupils' motivation and reduced fear of the subject.](clil-maths-motivation-fear-reduction.md) — related
 - [Proficiency-level mismatch in Lingua Franca telecollaboration debates increased anxiety of less proficient pupils, while more proficient pupils became less anxious and more confident](tila-proficiency-mismatch-increases-anxiety-less-proficient.md) — a narrower finding that bears on this claim
-- [63.9% of students experienced increased stress or anxiety from pre-class tests](pre-class-tests-increase-stress-anxiety.md) — related
+- [63.9% of surveyed neuroanatomy students reported increased stress or anxiety from pre-class tests](pre-class-tests-increase-stress-anxiety.md) — related
 - [English anxiety is negatively related to self-efficacy](english-anxiety-negatively-related-to-self-efficacy.md) — related
 - [Fear of delay increases doctoral students' stress levels but does not significantly improve their academic performance](fear-of-delay-raises-stress-not-performance.md) — related
 - [NITARP educators report feeling more comfortable talking with scientists and speaking the language of science because of the experience](nitarp-educators-comfortable-with-scientists.md) — related

@@ -48,7 +48,6 @@ Supplementary follow-up regressions replacing the H/E Index with overall COI Z-s
 - [NSSD diagnosis predicts lower executive function on performance-based and parent-rated measures](nssd-lower-executive-function-than-unaffected.md) — related
 - [All three childhood cognitive measures (global EF, processing speed, working memory) significantly predicted adult math scores, and these predictive relations were not moderated by ADHD diagnosis](childhood-cognitive-predictors-adult-math-regressions.md) — related
 - [Neighborhood health/environment advantage is associated with better working memory in youth with NSSD but not in unaffected youth](coi-he-working-memory-interaction-nssd.md) — reports the opposite
-- Maternal education predicts academic achievement but not executive function, with no diagnosis interactions — related
 - [Marginally significant diagnosis x H/E interactions for spelling and sentence comprehension show positive slopes in unaffected youth but flat slopes in NSSD youth](academic-interaction-flat-slope-nssd.md) — related
 - [Youth with NSSD show poorer academic achievement than unaffected youth across word reading, math, spelling, and sentence comprehension](nssd-poorer-academic-achievement-than-unaffected.md) — related
 - [Higher neighborhood health/environment Z-scores predict better spelling, with marginal prediction of sentence comprehension, but not math or word reading](coi-he-predicts-spelling-not-math-reading.md) — related

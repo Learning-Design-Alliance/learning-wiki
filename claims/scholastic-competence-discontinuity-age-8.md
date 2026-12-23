@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` At the baseline specification, the scholastic competence estimate (0.557, SE 0.180) carries the table's significance marker, while likes school, locus of control and self-esteem estimates do not. [→ Crawford Claire 2014](#crawford-claire-2014)
-`q2 i?` In placebo tests at the first day of each month, the September 1st scholastic competence estimate is flagged significant while the October, November and December estimates are not. [→ Crawford Claire 2014 (2)](#crawford-claire-2014-2)
+`q2 i?` In placebo tests at the first day of each month, the September 1st scholastic competence estimate is flagged significant, but so is the February 1st placebo estimate (0.846, SE 0.259); the other ten months are not. [→ Crawford Claire 2014 (2)](#crawford-claire-2014-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Crawford Claire, Dearden Lorraine, Greaves Ellen. (2014). The drivers of month-o
 
 `q2 · i?` · `causal · r2`
 
-Placebo tests with discontinuities at the first day of each month (Table 9): the September 1st estimate (0.557, SE 0.180) is flagged ‡, while the October (0.126), November (−0.253) and December (−0.153) estimates shown are not.
+Placebo tests with discontinuities at the first day of each month (Table 9): the September 1st estimate (0.557, SE 0.180) is flagged ‡, and so is the February 1st placebo (0.846, SE 0.259, N 514), which weakens the test; the other ten monthly estimates are not.
 
 > "September 1st 0.557‡ 0.180 982 October 1st 0.126 0.204 998 November 1st −0.253 0.198 972"
 
@@ -65,5 +65,4 @@ Placebo tests with discontinuities at the first day of each month (Table 9): the
 
 ## Related Claims
 - [No significant entry-age effect in PIRLS discontinuity samples when July or August cut-off instruments are used](no-significant-effect-discontinuity-samples-july-august-cutoffs.md) — related
-- [Children born just after the academic-year cut-off sit national achievement tests almost a year older, but show no significant difference in age at their age-8 IQ test](cut-off-raises-national-test-age-not-iq-test-age.md) — related
 - [Age of school entry effects are heterogeneous across the pupil population](school-entry-age-effects-heterogeneous-compliers.md) — related

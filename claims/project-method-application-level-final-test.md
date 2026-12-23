@@ -43,10 +43,9 @@ Covariance analysis of the final test's application section (Table 6: group F= 5
 > "there exists a statistically significant difference between the experimental and control group (p=0.000 on a significance scale of 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The sample counts do not add up: 150 learners at the start, 120 analysed, but only twenty described as excluded.
 
 ## Related Claims
 - [Project-method learners significantly outperformed control learners on the final test's reproduction-level questions](project-method-reproduction-level-final-test.md) — related
 - [Project-method learners significantly outperformed control learners on the final test's understanding-level questions](project-method-understanding-level-final-test.md) — related
 - [On the initial test's application section the experimental and control groups did not differ significantly](project-method-application-initial-null.md) — related
-- Seventh-grade students taught statistics through project-based learning achieved higher learning outcomes than students taught with conventional learning — a broader claim this one bears on

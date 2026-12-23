@@ -46,7 +46,6 @@ Descriptive statistics from Table 2 of the quasi-experiment: chatbot group mean 
 
 
 ## Related Claims
-- The AI chatbot group's N-Gain of 0.72 (high category) exceeded the control group's 0.38 (middle category) — related
 - [Chatbot use produces large gains in Ukrainian language competence, largest in grammar, versus traditional instruction](ai-chatbot-large-language-competence-gains.md) — possibly the same claim (merge candidate)
 - [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Chatbot-assisted groups showed larger descriptive score gains and more consistent posttest performance than conventional-instruction groups](chatbot-group-descriptive-gains-consistency.md) — related

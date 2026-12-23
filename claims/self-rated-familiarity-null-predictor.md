@@ -43,11 +43,11 @@ Multiple linear regression on 48 combined-group data points testing three self-r
 > "The first model with the total score (Table 4) explained only 1% of the variance in pre-learning total scores (R2=0.0098, adjusted R2=-0.0577), and was not statistically significant."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's standard deviations for the declarative and procedural percentages (1.03% to 2.95%) cannot be SDs: the printed t of 2.0974 only follows if they are variances. The text says only pre-learning total score predicted a post-learning outcome, but Table 7 shows pre-learning declarative score also did (p < 0.01).
 
 ## Related Claims
-- [Exploratory HDBSCAN clustering suggests integrated cross-domain familiarity, including conceptual PBF knowledge, characterizes the highest pre-learning performers](hdbscan-familiarity-profiles-prelearning.md) — reports the opposite
-- [Pre-learning total score significantly predicted post-learning declarative knowledge, but not procedural or total post-learning performance](prelearning-predicts-declarative-only.md) — related
+- [In an exploratory clustering of 48 students, the three with the broadest familiarity across manufacturing, 3D printing and powder bed fusion averaged the highest pre-learning scores](hdbscan-familiarity-profiles-prelearning.md) — reports the opposite
+- [Pre-learning scores predicted post-learning declarative knowledge, but not procedural or total post-learning performance](prelearning-predicts-declarative-only.md) — related
 - [Self-assessment does not statistically significantly predict performance in cybersecurity games](self-assessment-not-reliable-cybersecurity-game-predictor.md) — related
 - [A well-designed prerequisite test statistically significantly predicts game score and levels completed in cybersecurity game G1, and adding confidence assessment roughly doubles the model's R²](prerequisite-test-predicts-cybersecurity-game-performance.md) — related
 - [Prior knowledge was strongly inversely correlated with knowledge gain, with a more predictable prior-knowledge-to-gain relationship in the VR group than the lecture group](prior-knowledge-inverse-learning-gain.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use webuse to measure website interface design, and complement it with other usability testing methods in future interface planning research
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The article uses webuse, a website usability evaluation tool, to measure website interface design across dimensions such as content, navigation, user interface design, and performance. The authors state: "it is recommended that further research use other usability testing methods as a measuring tool for interface planning", because webuse alone was used in this study. This strategy pairs a structured usability survey with additional methods for future evaluations.
@@ -40,7 +40,6 @@ The article uses webuse, a website usability evaluation tool, to measure website
 
 - [An initial webuse survey of the Digilib Unsri website found user satisfaction of only 0.55 with moderate level of use](../claims/digilib-unsri-initial-webuse-satisfaction-055.md) [+W]
 - [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](../claims/digilib-unsri-redesign-satisfaction-085.md) [+W]
-- [The UMN library website had never previously been examined for usability, motivating new interface recommendations](../claims/umn-library-website-first-usability-examination.md) [+W]
 - [A redesigned user-interface prototype for the UMN library website was rated by students as easier to use and easier to understand than the old version](../claims/umn-library-prototype-easier-than-old-version.md) [+W]
 
 ## Related Strategies

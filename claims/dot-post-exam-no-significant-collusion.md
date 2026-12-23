@@ -66,7 +66,6 @@ Test of whether correctness increased in the latter half of the exam, where coll
 ## Related Claims
 - [In a real undergraduate final exam, the DOT optimized question assignment reduced the average collusion gain to 0.0073% from 19.23% under the conventional simultaneous common-question scenario.](dot-final-exam-collusion-gain-three-orders-reduction.md) — related
 - [Guidance, immediate feedback, and system-directed control showed unadjusted moderator signals that did not survive multiplicity adjustment, making them hypothesis-generating only](design-moderators-unadjusted-only-hypothesis-generating.md) — related
-- A post-exam survey found the DOT-format online exam well received: 76.9% of students rated time sufficiency 3 or above and 80.8% rated interface convenience 3 or above on 5-point scales. — related
 - [Numerical simulations over 500 instances show optimized DOT assignments reduce the mean average collusion gain by about three orders of magnitude, robust to noisy competence estimates and stable across class sizes from N = 20 to N = 500.](dot-simulation-robustness-class-sizes.md) — related
 - [No evidence of cheating was found in either online open book assessment by Turnitin collusion review, marking for irrelevant answers, or score-pattern analysis](no-cheating-evidence-online-open-book-radiologic-pathology.md) — related
 - [Response-revision indicators detect test collusion in e-exams, with wrong-to-right changes in the last revision (NC2) performing best](revision-indicators-detect-test-collusion.md) — related

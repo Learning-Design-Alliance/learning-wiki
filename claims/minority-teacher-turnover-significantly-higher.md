@@ -51,7 +51,3 @@ Longitudinal analysis of Teacher Follow-Up Survey migration and attrition data a
 
 ## Related Claims
 - [Less positive school organizational conditions account for the higher minority teacher turnover rate; once conditions are controlled, the minority-nonminority turnover difference becomes statistically insignificant](organizational-conditions-account-for-minority-turnover-gap.md) — related
-- Turnover is about 70% higher in schools serving the most students of color, with even larger gaps for math/science, special education, and alternatively certified teachers — related
-- From 1987 to 2012 the number of U.S. minority teachers more than doubled, growing faster than nonminority teachers and minority students — related
-- After controlling for teacher and school background, school demographic characteristics were not significantly related to minority teacher turnover — related
-- School organizational conditions—especially teacher classroom autonomy and faculty decision-making influence—are strongly related to minority teacher turnover — related

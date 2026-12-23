@@ -54,4 +54,4 @@ In its review of Clark and Mayer's e-learning guidance, the article recommends i
 -
 
 ## Key Sources
-- Ishan Shivansh Bangroo, Samia Amir. (2016). QUAVER: Quantum Unfoldment through Visual Engagement and Storytelling Resources. https://www.google.com/search?q=QUAVER+Quantum+Unfoldment+through+Visual+Engagement+and+Storytelling+Resources
+- Ishan Shivansh Bangroo, Samia Amir. (2016). QUAVER: Quantum Unfoldment through Visual Engagement and Storytelling Resources. [doi:10.48550/arXiv.2309.11511](https://doi.org/10.48550/arXiv.2309.11511)

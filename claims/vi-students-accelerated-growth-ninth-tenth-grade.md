@@ -51,7 +51,6 @@ The longitudinal comparison of 224 students with visual impairments against the 
 
 - [Math achievement of BVI students lags sighted peers and the gap widens with age](bvi-math-achievement-lags-and-gap-widens.md) — the general claim this finding bears on, with the studies behind it
 - [Reading achievement was analyzed from 224 students with visual impairments in grades 3–10 in four states over an eight-year period using MAP data](map-reading-growth-224-visually-impaired-students.md) — related
-- Little is known about growth in reading for students with visual impairments as they progress through school — related
 - [The study compared reading growth for students with visual impairments with a nationally normed group of students from the general population](vi-reading-growth-compared-national-norm-group.md) — related
 - [Reading growth trajectories of students with visual impairments trend upward at a steady pace while the gap with the national norm remains wide](vi-students-steady-upward-reading-growth-wide-gap.md) — related
 - [Students with visual impairments show lower initial reading achievement in third grade than the national norm](vi-students-lower-third-grade-reading-initial-status.md) — related

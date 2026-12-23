@@ -43,7 +43,6 @@ Qualitative and quantitative findings from the mixed-method module study: the LH
 
 
 ## Related Claims
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Students in courses with guided note-taking and other active learning activities reported less difficulty with motivation and engagement after the shift online](guided-note-taking-supported-remote-engagement.md) — related
 - [Among eligible students, Chicago Connected participation increased remote learning engagement for high pre-pandemic GPA students but decreased it for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-engagement-effects.md) — related
 - [Low attendance with high achievement was the largest category in the module cohort split, followed by high attendance with high achievement](lh-largest-category-cohort-split.md) — related

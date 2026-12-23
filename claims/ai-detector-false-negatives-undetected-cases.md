@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Nearly all tested tools misclassify unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text
-description: Nearly all tested tools misclassify unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text
+title: "Nearly all tested tools misclassify at least some unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text"
+description: "Nearly all tested tools misclassify at least some unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text"
 id: ai-detector-false-negatives-undetected-cases
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Nearly all tested tools misclassify unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text
+# Nearly all tested tools misclassify at least some unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Thirteen of fourteen tested tools produced false negatives for unmodified AI-generated documents; only Turnitin classified all of these documents correctly. [→ Weber-Wulff 2023](#weber-wulff-2023)
+`q2 i?` Thirteen of fourteen tested tools produced at least one full or partial false negative for unmodified AI-generated documents; only Turnitin classified all of these documents correctly. [→ Weber-Wulff 2023](#weber-wulff-2023)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ False-negative analysis over the AI-generated document classes of the 54-case te
 > "Figures 6, 7, and 8 above show that 13 out of the 14 tested tools produced false negatives or partially false negatives for documents 03-AI and 04-AI; only Turnitin correctly classified all documents in these classes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The prose says half of GPT Zero's positive classifications would be false accusations; Table 13's 50% is 9 of 18 human-written documents, and Table 12 gives 9 of 42 positives. The prose also says zero risk for half of the tools where Table 13 shows eight of 14.
 
 ## Related Claims
 - [On fully AI-generated papers produced with ChatGPT Deep Research, Pangram achieved 65% strict accuracy while Turnitin, GPTZero and Copyleaks classified essentially all papers as false negatives](pangram-outperforms-tools-fully-ai-generated-deep-research.md) — related

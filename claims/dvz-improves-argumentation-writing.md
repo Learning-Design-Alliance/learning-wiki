@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Debating via Zoom significantly improved students' argumentation (evidence-based) writing from pre-test to post-test, with the experimental group ahead on essay introduction"
-description: "Debating via Zoom significantly improved students' argumentation (evidence-based) writing from pre-test to post-test, with the experimental group ahead on essay introduction"
+title: "Students in classes that debated via Zoom scored higher than non-randomised comparison classes on argumentation writing at post-test, including the essay introduction"
+description: "Students in classes that debated via Zoom scored higher than non-randomised comparison classes on argumentation writing at post-test, including the essay introduction"
 id: dvz-improves-argumentation-writing
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Debating via Zoom significantly improved students' argumentation (evidence-based) writing from pre-test to post-test, with the experimental group ahead on essay introduction
+# Students in classes that debated via Zoom scored higher than non-randomised comparison classes on argumentation writing at post-test, including the essay introduction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -62,11 +62,11 @@ Between-group comparison of argumentation essay sections reported for Figure 1; 
 > "Figure 1 shows that the experimental group's introduction post-test mean was M = 10.95, up from 3.63 in the pre-test, while the control group's mean was M = 8.57."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The questionnaire item tables (5 to 9) carry the before-debate means of Table 13, though the text reports their p values as improvements. The text also swaps the group labels for evidence and tone scores (Table 4 has the experimental group higher on both), and Table 11 rejects the null at p = 0.057.
 
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
 - [Students' perceptions of debating via Zoom did not differ significantly by specialization or grade](dvz-attitudes-null-moderators.md) — related
-- [Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention](dvz-improves-critical-thinking-post-test.md) — related
+- [After debating via Zoom, secondary students outscored non-randomised comparison classes on every tested critical thinking dimension](dvz-improves-critical-thinking-post-test.md) — related

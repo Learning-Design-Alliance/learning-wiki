@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Global errors hinder communication while local errors affect only a single sentence element, informing which errors to correct
-description: Global errors hinder communication while local errors affect only a single sentence element, informing which errors to correct
+title: "Global errors hinder communication while local errors affect only a single sentence element, and error treatment should differ by error type"
+description: "Global errors hinder communication while local errors affect only a single sentence element, and error treatment should differ by error type"
 id: global-versus-local-errors-correction
 status: review
 generated:
@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2007
 sources:
   - id: xie-fang-2007
-    resource: "https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching"
-    title: "XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching"
+    resource: "https://eric.ed.gov/?id=ED502653"
+    title: "XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://eric.ed.gov/?id=ED502653"
     author: XIE Fang, JIANG Xue-mei
     q: 1
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Global errors hinder communication while local errors affect only a single sentence element, informing which errors to correct
+# Global errors hinder communication while local errors affect only a single sentence element, and error treatment should differ by error type
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
@@ -35,11 +35,11 @@ sources:
 
 ### XIE Fang 2007
 
-XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching
+XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://eric.ed.gov/?id=ED502653
 
 `q1 · i?` · `theoretical · r2`
 
-Theoretical review in §4.1 attributing the global/local distinction to Burt (1975) and correction guidance to Hendrickson (1980). The article reports that global errors "hinder communication" while local errors affect only a single element, and recommends differentiated treatment by error type. No data are reported.
+Theoretical review in §4.1 attributing the global/local distinction to Burt (1975) and correction guidance to Hendrickson (1980). The article reports that global errors "hinder communication" while local errors affect only a single element, and recommends differentiated treatment by error type. It also prints, citing Hendrickson, that "global errors need not be corrected", so it does not advise putting global errors first. No data are reported.
 
 > "Global errors hinder communication and they prevent the learner from comprehending some aspects of the message. Local errors only affect a single element of a sentence, but do not prevent a message from being heard."
 
@@ -47,7 +47,6 @@ Theoretical review in §4.1 attributing the global/local distinction to Burt (19
 
 
 ## Related Claims
-- Students agree with and list cognitive responses to unintelligible communications — related
 - [Learner errors arise from interlingual transfer, intralingual overgeneralization, cultural interference, and communicative strategies](error-sources-interlingual-intralingual-cultural.md) — related
 - [Skilled EFL writers apply procedural planning strategies of brainstorming, organizing, and outlining before writing, and revising strategies of pause-to-think, reviewing, and local plus global revision.](skilled-writers-planning-revising-strategies.md) — related
 - [Page writers corrected significantly more coherence errors than Scroll writers, while surface and cohesion corrections did not differ](page-revising-coherence-corrections.md) — related

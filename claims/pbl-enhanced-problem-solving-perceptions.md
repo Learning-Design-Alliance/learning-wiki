@@ -48,11 +48,9 @@ Summary feedback table (n = 29) reporting the combined percentage agreeing or st
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Lecturers rated DPBL activities as appropriate and effective for improving creative thinking and teamwork skills](lecturers-rated-dpbl-appropriate-and-effective.md) — related
 - [GPT feedback in VR markedly improved problem-solving and critical thinking but had limited impact on creativity](gpt-feedback-hots-problem-solving-critical-thinking-limited-creativity.md) — related
 - [Students using GCLA rated their higher-order thinking skills—critical thinking, problem-solving, and creativity—higher than students using traditional ChatGPT](gcla-improves-hots.md) — related
 - [Postgraduate immunology students report that small-group mind maps encouraged idea sharing (87% agree or strongly agree)](pbl-small-group-mind-maps-idea-sharing-immunology.md) — related
 - [Most staff and students doubt that every student is creative but agree creativity methods do not hinder problem solving](low-belief-every-student-creative.md) — related
 - [During the activity students improved group communication, exercised creativity in problem-solving, and took ownership of the collective investigative process.](nos-activity-communication-creativity-ownership.md) — related
 - [Students’ problem-solving skills and creative thinking skills are strongly positively correlated](problem-solving-creative-thinking-strong-correlation.md) — related
-- Focus groups reported AI helped decompose complex problems (80%) and think more creatively (70%), with critical thinking gains rated 4.0/5 — related

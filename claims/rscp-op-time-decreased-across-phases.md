@@ -46,5 +46,3 @@ One-way ANOVA comparison across the three CUSUM-defined phases in the 50-case re
 
 ## Related Claims
 - [An experienced gynecologist achieved proficiency in robot-assisted sacrocolpopexy after 9 cases and competency after 35 cases by CUSUM analysis of operative time](rscp-cusum-proficiency-9-competency-35.md) — possibly the same claim (merge candidate)
-- Baseline patient characteristics did not differ across the three learning-curve phases except for the Ba point of POP-Q, suggesting operative time in the competency phase is not affected by degree of prolapse — related
-- Prior studies of the robot-assisted sacrocolpopexy learning curve report considerably higher proficiency case numbers than this study, with heterogeneous analysis methods — related

@@ -46,11 +46,8 @@ Cross-cutting pattern analysis of the 24 priority scenarios in the results secti
 
 ## Related Claims
 - [Formal concept analysis identifies self-monitoring as the primary developmental gateway and multiple viable pathways to expertise](fca-self-monitoring-gateway-multiple-pathways.md) — related
-- Combinatorial enumeration yields 216 scenarios, filtered to 24 priority scenarios across three developmental tiers — related
 - [Three internal arrangements of Processes and Structures (P→S, S→P, P⇄S) form the basis of scenario differentiation](three-internal-arrangements-monitoring-control.md) — related
-- Experts attend selectively to atypical events, merging typical student information into a group picture, while novices and postulants study all student details — related
 - [AI literacy priorities manifest as developmentally distinct pedagogical patterns across educational phases](developmentally-distinct-ai-literacy-patterns-by-phase.md) — related
 - [Dimensions of historical thinking are conceptually decoupled: sophistication in one second-order concept does not imply sophistication in another](historical-thinking-dimensions-conceptually-decoupled.md) — related
-- Focal scenario analysis reveals that no existing theory explains coordination of multiple monitoring sources — related
 - [Experts employed productive interpretive strategies in making poems coherent — using structure, binary oppositions, wordplay, rhythm and rhyme as cues, and scanning to contextualize — which novices used minimally.](expert-poetry-interpretive-strategies.md) — related
 - [The form of automatically generated model-based feedback did not influence the type of representation](feedback-form-did-not-influence-representation-type.md) — related

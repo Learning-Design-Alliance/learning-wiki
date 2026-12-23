@@ -65,7 +65,7 @@ Same post-show questionnaire analysis comparing the two role model choice questi
 
 
 ## Related Claims
-- [Aspiration change after the role model show differed by gender, with the largest shift being girls moving from 'no' to 'maybe'](gendered-aspiration-shift-no-to-maybe.md) — related
+- [After a role model show, the most common change in STEM job aspirations was from 'no' to 'maybe', made by 53% of the girls and 46% of the boys who had said 'no'](gendered-aspiration-shift-no-to-maybe.md) — related
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](girls-confidence-interest-gap-self-concept-predicts-choices.md) — related
 - [Female students report higher job finding anxiety, AI anxiety, and negative AI attitudes than male students](female-students-higher-ai-and-job-anxiety.md) — related
 - [Primary students' self-reported STEM career aspirations rose from pre-test to post-test after a role model-based science show, in one single-group pre-post study](science-show-increased-stem-career-aspirations.md) — related

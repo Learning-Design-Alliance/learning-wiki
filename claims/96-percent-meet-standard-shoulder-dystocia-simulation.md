@@ -47,6 +47,6 @@ Prospective monocentric study of 160 final-year medical students and 14 midwifer
 ## Related Claims
 - [Every participant engaged with the e-learning before the birth course, with 95 completing it in full](e-learning-engagement-before-birth-course.md) — related
 - [Residents' theoretical knowledge scores for shoulder dystocia management rose from pre-test to post-test after simulation training, in a single-group pre-post study](simulation-improved-theoretical-knowledge-shoulder-dystocia.md) — related
-- [Prior evidence cited by the article shows simulation training improved shoulder dystocia delivery outcomes and reduced neonatal complications](prior-evidence-simulation-improves-outcomes.md) — related
+- [Prior studies cited by the article report more successful shoulder dystocia deliveries and fewer brachial plexus injuries after simulation training than before it](prior-evidence-simulation-improves-outcomes.md) — related
 - [NKLM learning objectives for shoulder dystocia were achieved by most participants, with recognition of the turtle phenomenon the weakest objective](nklm-objectives-achieved-turtle-phenomenon-weakest.md) — related
 - [Medical students and midwifery trainees did not differ significantly in simulation performance after e-learning](no-significant-difference-students-trainees-simulation.md) — related

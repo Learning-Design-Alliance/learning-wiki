@@ -56,8 +56,6 @@ Regression analysis of the full survey sample; 370 out of 749 respondents, or ne
 - [The 2019 pre/post surveys suggest ThaiPASS enhanced students' perceptions of the subject material, with post-school responses showing a higher proportion of top scores and overwhelmingly high interest in a STEM career.](thaipass-2019-pre-post-perception-gains.md) — related
 - [In a preliminary exploratory study across ten institutions, Skynet-based observing experiences were one of only two course components that led to a statistically significant improvement in STEM attitudes once expected grade and career plans were controlled for](skynet-observing-significant-stem-attitude-improvement.md) — related
 - [Interns reported enhanced skills toward a STEM career and a majority wanted to pursue particle physics research after their undergraduate degree](internship-enhanced-stem-skills-particle-physics-intent.md) — related
-- Annual student feedback reports at least 70% felt more confident and enthusiastic about pursuing a STEM career — related
 - [Tutor communication engagement correlated positively with students' motivation to pursue a STEM career](tutor-engagement-stem-motivation-correlation.md) — related
 - [70% of students in the undergraduate algebra-based physics class expected the subject to consume most of their out-of-class time without yielding good grades](physics-time-grade-expectations.md) — related
 - [Algebra-based physics students differ from calculus-based physics students in needs, motivation, and background](algebra-based-student-population-characteristics.md) — related
-- The least positive attitudes towards science appear at intermediate knowledge levels, which also show the highest confidence-to-knowledge ratios — related

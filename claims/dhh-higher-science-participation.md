@@ -47,4 +47,3 @@ Audience survey analysis of the Likert item on frequency of participation in sci
 ## Related Claims
 - [DHH students reported a statistically significantly higher how-much-I-learned-about-science rating than hearing students after AstroDance performances](dhh-higher-learned-science-ratings.md) — related
 - [The only DHH member of Group 2 initiated more on-topic than off-topic interactions but contributed less overall, suggesting DHH students may participate differently](dhh-student-participation-pattern.md) — related
-- AstroDance surveyed audiences were roughly evenly split by hearing status and gender, mostly aged 13–21, with 89% self-reporting ethnicity — related

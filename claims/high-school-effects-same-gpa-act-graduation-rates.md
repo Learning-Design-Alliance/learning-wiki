@@ -67,15 +67,13 @@ The study's overview reports its central finding: "students with the same HSGPA 
 
 ## Related Claims
 
-- [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — the general claim this finding bears on, with the studies behind it
+- [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](sat-underpredicts-girls-performance.md) — the general claim this finding bears on, with the studies behind it
 
 - [Adding ACT scores to models with HSGPA does not improve prediction of college graduation or reduce high-school variance](act-adds-little-beyond-hsgpa.md) — related
 - [ACT scores show significant subgroup misprediction by race, ethnicity, and gender that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA](act-subgroup-misprediction-and-school-variance.md) — related
 - [The review reports that equally qualified Chicago graduates' college persistence differed systematically depending on the institutional graduation rates of the colleges they attended](college-persistence-varies-by-institution-graduation-rate.md) — related
 - [CPS graduates' grades are fairly consistent across high schools for students with similar test scores, challenging the myth that an A means less at lower-performing schools](grades-consistent-across-cps-high-schools.md) — related
 - [Both HSGPA and ACT scores leave large high school effects on college graduation unexplained, which the study recommends measuring and publishing directly](high-school-effects-beyond-gpa-and-act.md) — possibly the same claim (merge candidate)
-- College graduation rates vary significantly across high schools among students with the same HSGPA, and about one-fourth of that school-level variation is induced by comparing students with similar HSGPAs — a narrower finding that bears on this claim
-- School average ACT scores predict college graduation for students with the same individual HSGPA and ACT score, reducing between-school variance by 42 percent, while school poverty is not significant once average ACT is included — related
 - [Combining ACT scores with HSGPAs reduces high school variance in college graduation rates relative to HSGPA-only models](act-plus-hsgpa-reduces-high-school-variance.md) — related
 - [School-average ACT scores strongly predict individual college graduation, doubling the odds per standard deviation](school-average-act-predicts-graduation.md) — related
 - [High school GPA is the strongest predictor of college admission, persistence, and graduation, more than ACT or SAT scores](hs-gpa-strongest-college-predictor.md) — related

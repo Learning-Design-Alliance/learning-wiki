@@ -46,8 +46,6 @@ Baseline structured observation (160 minutes) before the semester-long experimen
 
 ## Related Claims
 - [After critical reading instruction, the experimental group preferred reviewing over summarizing an ironical text while the control group did not](pcri-shifts-summarizing-to-reviewing.md) — related
-- The experimental and control groups were homogeneous in teaching methods achievement at the start of the experiment — a broader claim this one bears on
-- The three groups were equivalent in self-regulated and self-directed learning scores before treatment — a broader claim this one bears on
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — a broader claim this one bears on
 - [Both groups began the study with a positive attitude toward reading and maintained it, with no group difference](positive-reading-attitude-baseline.md) — related
 - [Working in a team changed significantly in the experimental groups, with learners who worked only individually within the team dropping sharply](working-in-team-changed-experimental-groups.md) — related

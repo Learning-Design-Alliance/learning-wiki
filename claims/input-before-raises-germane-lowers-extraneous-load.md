@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Presenting principles before case comparison yields higher germane load and lower extraneous load than presenting them after
-description: Presenting principles before case comparison yields higher germane load and lower extraneous load than presenting them after
+title: "Presenting principles before case comparison yields higher self-rated germane load and lower self-rated extraneous load than presenting them after"
+description: "Presenting principles before case comparison yields higher self-rated germane load and lower self-rated extraneous load than presenting them after"
 id: input-before-raises-germane-lowers-extraneous-load
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-05
 sources:
   - id: julia-kienzler-2023
     resource: "https://doi.org/10.1007/s11251-023-09627-7"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Presenting principles before case comparison yields higher germane load and lower extraneous load than presenting them after
+# Presenting principles before case comparison yields higher self-rated germane load and lower self-rated extraneous load than presenting them after
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Timing of input had a large main effect on cognitive load (ηp² = 0.26), with input before comparison producing higher germane load (ηp² = 0.61) and lower extraneous load (ηp² = 0.23). [→ Julia Kienzler 2023](#julia-kienzler-2023)
+`q3 i3` Timing of input had a large main effect on cognitive load (ηp² = 0.26), with input before comparison producing higher self-rated germane load (F(2, 169) = 32.73, p < .001) and lower self-rated extraneous load (ηp² = 0.23). [→ Julia Kienzler 2023](#julia-kienzler-2023)
 
 ## Evidence
 
@@ -38,12 +37,12 @@ Julia Kienzler, Thamar Voss, Jörg Wittwer. (2023). Student teachers' conceptual
 
 `q3 · i3` · `causal · r2`
 
-MANCOVA on self-report cognitive load (Leppink-adapted questionnaire) in the 2×2 experiment. Printed effect sizes: ηp² = 0.26 omnibus; univariate tests showed timing effects on "extraneous load, F(2, 169) = 49.29, p < .001, ηp2 = 0.23, and germane load, F(2, 169) = 32.73, p < .001, ηp2 = 0.61".
+MANCOVA on self-report cognitive load (Leppink-adapted questionnaire) in the 2×2 experiment. Printed effect sizes: ηp² = 0.26 omnibus (the ηp² of 0.61 printed for germane load does not fit its F value and is probably a misprint); univariate tests showed timing effects on "extraneous load, F(2, 169) = 49.29, p < .001, ηp2 = 0.23, and germane load, F(2, 169) = 32.73, p < .001, ηp2 = 0.61".
 
 > "We found a large and significant main effect of timing of input, F(2, 169) = 29.60, p < .001, ηp2 = 0.26, but no significant effect of provision of key features, F(2, 169) = 0.18, p = .834, ηp2 = 0.002"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The effect size printed for germane load (F(2, 169) = 32.73, ηp² = 0.61) cannot be right: that F gives at most about 0.28, and the group means (4.82 and 4.82 against 3.99 and 4.09) suggest about 0.16, so 0.61 is probably a misprint.
 
 ## Related Claims
 

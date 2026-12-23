@@ -45,11 +45,9 @@ The introduction attributes to the study by Yew, Chng, and Schmidt that it "prop
 
 
 ## Related Claims
-- A special-issue study applied a microanalytical approach to determine which tutor-related behaviors most affect students' knowledge construction and when during PBL — related
 - [Students' recalled concepts increased sharply after self-directed learning and only marginally after the reporting phase](concept-recall-increases-across-pbl-phases.md) — related
 - [Tutor social congruence has a significant effect on the number of concepts students recall at the end of each PBL phase](social-congruence-significant-effect-concept-recall-each-pbl-phase.md) — related
 - [No significant effects of tutor subject-matter expertise or cognitive congruence were found on concept recall at any PBL phase](no-significant-expertise-cognitive-congruence-effect-learning-phases.md) — related
 - [A special-issue study examined under which conditions students in PBL feel more autonomous and engage more cognitively](pbl-cognitive-engagement-autonomy-study.md) — related
 - [Social congruence, cognitive congruence and subject-matter expertise each have a significant effect on student achievement in PBL](all-tutor-behaviours-significant-effect-essay-achievement.md) — related
-- A special-issue study devised an item-level causal model testing how individual problem characteristics influence student learning and achievement in PBL — related
 - [A special-issue study correlated content-analyzed reflection-journal concept frequencies with PBL students' academic achievement](reflection-journal-concept-frequency-achievement-study.md) — related

@@ -45,6 +45,4 @@ Double-selection lasso regression at country level (N = 47) contrasting Cluster 
 
 
 ## Related Claims
-- Pandemic-related performance change was more positive in Cluster 2 than Cluster 3 countries across all domains, and more positive than Cluster 1 in reading and science — possibly the same claim (merge candidate)
-- Cluster 2 countries outperformed Cluster 1 countries in PISA 2022 only in science (about 20 PISA points, p = .002), with no significant differences in mathematics or reading — related
 - [Pandemic-era teaching and learning conditions across 47 countries fall into three clusters: Family-Supported Asynchronous Virtual Instruction, Accentuated Teacher-Led Synchronous Instruction, and Accentuated Instructional Disruption](three-clusters-pandemic-teaching-learning-conditions.md) — a broader claim this one bears on

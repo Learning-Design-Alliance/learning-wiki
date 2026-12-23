@@ -43,6 +43,7 @@ Authors' interpretive account offered as possible causes, hedged with "could ste
 > "The underuse of effective learning strategies by learners could stem from false beliefs about learning, lack of awareness of effective learning strategies or the counter-intuitive nature of these strategies."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — predictor: learners who differ on it differ in outcomes

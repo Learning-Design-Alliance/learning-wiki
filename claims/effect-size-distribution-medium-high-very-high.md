@@ -45,5 +45,5 @@ Forest-plot analysis (Figure 1) of the 31 individual effect sizes using a random
 
 
 ## Related Claims
-- [All ten multimedia treatment conditions produced significant pre-to-post achievement gains with medium or high effect sizes](all-treatments-produced-significant-gains.md) — related
+- [In all ten multimedia conditions, post-test electricity scores were higher than pre-test scores (d = .34 to .86); no untaught comparison group was included](all-treatments-produced-significant-gains.md) — related
 - [Innovative learning is more effective than conventional learning for junior high school students' mathematical problem-solving ability (summary effect 0.95, 95% CI 0.71–1.19)](innovative-learning-more-effective-problem-solving-meta-analysis.md) — related

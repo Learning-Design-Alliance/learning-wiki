@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The gamified ORDER anatomy program produced higher autonomy need satisfaction than conventional anatomy teaching
-description: The gamified ORDER anatomy program produced higher autonomy need satisfaction than conventional anatomy teaching
+title: "Students in a gamified ORDER (drawing-based) anatomy program reported higher autonomy satisfaction than students at another university taught conventionally"
+description: "Students in a gamified ORDER (drawing-based) anatomy program reported higher autonomy satisfaction than students at another university taught conventionally"
 id: gamified-order-raises-autonomy-satisfaction
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# The gamified ORDER anatomy program produced higher autonomy need satisfaction than conventional anatomy teaching
+# Students in a gamified ORDER (drawing-based) anatomy program reported higher autonomy satisfaction than students at another university taught conventionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
@@ -47,7 +47,7 @@ Latre-Navarro, L., Quintas-Hijós, A., & Sáez-Bondía, M.-J. (2023). The combin
 
 `q2 · i2` · `causal · r1`
 
-Post-intervention independent-samples t-test in the same natural experiment (116 completers) showed higher autonomy need satisfaction in the gamified ORDER group, "with a medium effect size (d = 0.64)".
+Post-intervention independent-samples t-test in the same non-randomised natural experiment (116 completers; one university, teacher and syllabus per condition) showed higher autonomy need satisfaction in the gamified ORDER group, "with a medium effect size (d = 0.64)".
 
 > "A post-intervention t-test for independent samples revealed a higher ANS in the experimental group than the control group (t(114) = 3.62, p = 0.000; MD = 1.62 [95% CI, 0.78–2.66]), with a medium effect size (d = 0.64)."
 
@@ -65,5 +65,5 @@ The factorial repeated-measures ANOVA 2 × 2 (time × treatment) in the same stu
 
 
 ## Related Claims
-- [The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching](gamified-order-raises-competence-satisfaction.md) — related
-- [A gamified ORDER anatomy program produced higher overall basic psychological needs satisfaction than a non-ORDER, non-gamified program among first-year sport sciences students](gamified-order-raises-bpns-sport-sciences.md) — a broader claim this one bears on
+- [Students in a gamified ORDER (drawing-based) anatomy program reported higher competence satisfaction than students at another university taught conventionally](gamified-order-raises-competence-satisfaction.md) — related
+- [First-year sport sciences students in a gamified ORDER (drawing-based) anatomy program reported higher basic psychological needs satisfaction than students at another university taught conventionally](gamified-order-raises-bpns-sport-sciences.md) — a broader claim this one bears on

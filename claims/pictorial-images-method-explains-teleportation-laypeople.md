@@ -45,8 +45,6 @@ Theoretical/argumentative claim from the introduction: the paper's stated object
 
 
 ## Related Claims
-- The image method generalizes: teleporting an n-sided quantum coin requires a maximally entangled state large enough to provide n images — a broader claim this one bears on
-- Shared entanglement provides parties with multiple 'images' of an unknown state, and independently manipulating these images is what enables teleportation — a narrower finding that bears on this claim
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — a broader claim this one bears on
 - [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — a broader claim this one bears on
 - [Bi-stable drawings help show that quantum teleportation transports no object, because the destination identity is present from channel preparation](bi-stable-drawings-teleportation-misconception.md) — related

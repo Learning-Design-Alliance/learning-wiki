@@ -46,5 +46,4 @@ Systematic observation of teacher didactic actions across 172 coded temporal uni
 
 ## Related Claims
 - [Teacher-led class-management time fell from 89.5% during traditional lessons to 8.8% during ESL lessons in one classroom observed before and after ESL lessons](esl-reduces-teacher-led-class-management.md) — related
-- Lesson observations confirmed that control school teaching was didactic and teacher-centred, with minimal learner interaction — related
 - [ESL lessons shift teacher proxemics toward addressing groups and occupying the central classroom space](esl-shifts-teacher-proxemics-toward-groups.md) — related

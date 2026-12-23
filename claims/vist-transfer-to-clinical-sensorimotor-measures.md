@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "VIST transferred to real-world clinical measures: significant improvements in cervical neuromotor control, endurance, isometric strength, standing balance, and inspection time versus control"
-description: "VIST transferred to real-world clinical measures: significant improvements in cervical neuromotor control, endurance, isometric strength, standing balance, and inspection time versus control"
+title: "Collegiate soccer athletes given VIST gained more than a non-randomised control group in cervical neuromotor control, endurance, isometric strength, standing balance and inspection time"
+description: "Collegiate soccer athletes given VIST gained more than a non-randomised control group in cervical neuromotor control, endurance, isometric strength, standing balance and inspection time"
 id: vist-transfer-to-clinical-sensorimotor-measures
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# VIST transferred to real-world clinical measures: significant improvements in cervical neuromotor control, endurance, isometric strength, standing balance, and inspection time versus control
+# Collegiate soccer athletes given VIST gained more than a non-randomised control group in cervical neuromotor control, endurance, isometric strength, standing balance and inspection time
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -38,7 +38,7 @@ Reneker Jennifer C., Pannell W. Cody, Babl Ryan M., Zhang Yunxi, Lirette Seth T.
 
 `q3 · i?` · `causal · r2`
 
-Regression analysis of clinical test score changes (baseline to post-test) in the same quasi-experimental trial, controlling for baseline scores and concussion history. The article reports significant improvements in cervical neuromotor control (CCFT3; p < 0.0001) and endurance (DNFT; p = 0.009), plus the isometric, balance, and inspection-time findings quoted; simple reaction time (p = 0.319) and impulse control (p = 0.257) were not significant.
+Regression analysis of clinical test score changes (baseline to post-test) in the same quasi-experimental trial of two universities, controlling for baseline scores and concussion history. The experimental university's athletes also did Iron-Neck neck strengthening, which the control university's did not, and the authors say it likely contributed to some outcomes. The article reports significant improvements in cervical neuromotor control (CCFT3; p < 0.0001) and endurance (DNFT; p = 0.009), plus the isometric, balance, and inspection-time findings quoted; simple reaction time (p = 0.319) and impulse control (p = 0.257) were not significant.
 
 > "Additionally, each isometric strength measurement, balance stances, and total balance score on the Sway produced a significant improvement in the experimental group compared to the control at post-testing (p-values between <0.0001 and 0.005). For inspection time, there was a significant improvement for the experimental group (p = 0.008) but a significant difference was not attained for simple reaction time or impulse control pre-to post-in the experimental group compared to the control."
 
@@ -47,7 +47,7 @@ Regression analysis of clinical test score changes (baseline to post-test) in th
 
 ## Related Claims
 - [VIST gains partially persisted after training ceased: experimental group outperformed control on saccades, visual figure, DNFT, and balance after a period of non-training, while smooth pursuit VR scores degraded](vist-retention-after-non-training.md) — related
-- [Six weeks of VIST produced significant pre-to-post training effects on seven of nine VR exercises in collegiate soccer athletes versus control](vist-training-effects-seven-of-nine-exercises.md) — related
+- [Collegiate soccer athletes given six weeks of VIST gained more than a non-randomised control group on seven of nine VR exercises](vist-training-effects-seven-of-nine-exercises.md) — related
 - [VIST endovascular simulator training transferred to real-world performance, with improved technical skill metrics on real patients (LoE 3/5)](vist-training-transfers-to-patients.md) — related
 - [Within the experimental group, simple and complex reaction time improved significantly from pre- to post-intervention with large effect sizes](vr-exergames-within-group-rt-improvements.md) — related
 - [Adding VR balance-perception training to standard training cut pilots' response time on a balance-perception test more than simulator training alone (p = 0.024)](vr-training-reaction-time-improvement-pilots.md) — related

@@ -42,7 +42,7 @@ This strategy specifies the adult-guided inquiry role the article assigns to the
 
 ## Claims
 
-- [Post-intervention, the experimental group showed positive changes across all key parameters, with the most pronounced growth in cognitive interest and learning-behavioral engagement and more moderate executive regulation dynamics](../claims/constructive-play-intervention-positive-changes-experimental-group.md) [+M]
+- [Preschoolers in a 12-week constructive-play programme had larger adult-rated gains in cognitive interest and learning behaviour than a non-randomised comparison group](../claims/constructive-play-intervention-positive-changes-experimental-group.md) [+M]
 
 ## Related Strategies
 

@@ -47,17 +47,11 @@ Device categorization of the reviewed studies (Fig. 5). The review reports 96 no
 ## Related Claims
 
 - [Immersive technologies are rarely adopted in robotics GBL/gamification but studies using them report heightened engagement, improved spatial reasoning, and enhanced perceived realism](immersive-tech-underused-positive-outcomes-robotics.md) — related
-- VR/AR-supported K-12 STEM research is unevenly distributed across subjects: science dominates, engineering has no studies — related
-- Most VR/AR-supported K-12 STEM studies targeted elementary students and used quantitative methods, with most samples under 100 participants — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related
 - [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related
-- Publications on VR/AR-supported K-12 STEM learning grew rapidly after 2017, with 2022 output four times the 2010 level — related
 - [Situated, task-based and game-based learning were the most used strategies in VR/AR-supported K-12 STEM learning](situated-task-game-based-top-vr-ar-strategies.md)
 - [The HTC Vive head-mounted devices were mostly used to conduct the experiments](htc-vive-most-used-device.md) — related
-- Participants used camera zoom and translation features but rarely tilt, with long shots dominating — related
 - [AR effect sizes differ significantly by display device, with the largest effect for mobile devices (0.686) and the smallest for webcam-based devices (0.159)](ar-effect-significant-by-display-device.md) — related
-- In a 2012-13 survey of 241 junior-level engineering students, 92% identified as visual learners and 93% owned a smartphone or tablet — related
 - [Learners rarely used the provided low-cost VR head-mounted displays, with discomfort and dizziness limiting immersive capability's role](low-cost-hmds-rarely-used-discomfort.md) — related
 - [Most reviewed immersive learning experiences used VR (57.1%), with AR next (33.3%) and MR rare (4.8%), concentrated in STEM fields](ile-review-vr-dominant-stem.md) — related
 - [Prior studies using PC-connected VR glasses limited students to roughly 5-10 minutes of grouped use, which the smartphone-connected device avoids](pc-vr-glasses-limited-usage-time-grouping.md) — related
-- Platforms not originally developed for education reduced learning effectiveness, especially in STEM — related

@@ -42,8 +42,6 @@ Pilot study assessment of a low-cost iVR digital reconstruction of the Manila Ja
 
 
 ## Related Claims
-- The iVR reconstruction validated explicit knowledge of the Jai-Alai among participants unfamiliar with the space. — related
-- Participants viewed the iVR experience as a strong starting point for renewed interest in the Jai-Alai as heritage, spectacle, and sport. — related
 - [The article reports environmental distractions, limits in realism, and potential memory distortion as challenges to iVR-based heritage reconstruction warranting further study.](ivr-heritage-challenges-memory-distortion-limits.md) — related
 - [Within IVR teaching, presence correlates with most CAMIL affective and cognitive factors while agency correlates only with interest and cognitive load](presence-agency-camil-correlations.md) — a broader claim this one bears on
 - [Olfactory stimulus in IVR significantly increased sense of presence relative to the non-olfactory control, with a large effect](olfactory-ivr-increased-presence.md) — a broader claim this one bears on

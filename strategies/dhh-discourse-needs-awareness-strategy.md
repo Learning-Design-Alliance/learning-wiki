@@ -50,4 +50,4 @@ To mitigate engagement barriers for DHH students, the article suggests raising "
 -
 
 ## Key Sources
-- Tong Wan, Juliette Pimbert, Reshawna L. Chapple, Ying Cao, Pierre-Philippe A. Ouimet. (2018). Characterizing Discourse Group Roles in Inquiry-based University Science Labs. https://www.google.com/search?q=%22Characterizing+Discourse+Group+Roles+in+Inquiry-based+University+Science+Labs%22
+- Tong Wan, Juliette Pimbert, Reshawna L. Chapple, Ying Cao, Pierre-Philippe A. Ouimet. (2018). Characterizing Discourse Group Roles in Inquiry-based University Science Labs. [doi:10.48550/arXiv.2405.15746](https://doi.org/10.48550/arXiv.2405.15746)

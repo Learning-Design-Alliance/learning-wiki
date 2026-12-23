@@ -48,4 +48,4 @@ Grade-level comparison (t-test or ANOVA) within the 274-student survey, reported
 - [Students at key universities show higher statistics utilization in research and better familiarity with advanced methods than non-key university students](key-nonkey-university-statistics-education-disparities.md) — related
 - [Chinese medical students show low interest and high anxiety toward statistics, with most spending under 3 hours per week studying it](medical-students-low-interest-statistics-anxiety.md) — related
 - [Postgraduates scored higher than undergraduates across outcomes but no between-group difference reached significance; undergraduates showed larger practical gains](vs-irrigation-subgroup-null-differences.md) — related
-- [3D-PBL is the most effective orthopedic teaching method across all measured outcomes in Chinese undergraduate and postgraduate education](3d-pbl-most-effective-orthopedic-teaching-china.md) — related
+- [3D-PBL outperformed lecture-based learning on all six measured outcomes in Chinese orthopedic education with high-quality evidence, but ranked first on only two of them](3d-pbl-most-effective-orthopedic-teaching-china.md) — related

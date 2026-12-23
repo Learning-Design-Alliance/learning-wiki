@@ -48,4 +48,4 @@ The data source for the study is an introductory physics course for undergraduat
 -
 
 ## Key Sources
-- Dreyfus, B. W., Gupta, A., and Redish, E. F. (2014). Applying Conceptual Blending to Model Coordinated Use of Multiple Ontological Metaphors. Department of Physics, University of Maryland. https://scholar.google.com. [doi:10.1080/09500693.2015.1025306](https://doi.org/10.1080/09500693.2015.1025306)
+- Dreyfus, B. W., Gupta, A., and Redish, E. F. (2014). Applying Conceptual Blending to Model Coordinated Use of Multiple Ontological Metaphors. Department of Physics, University of Maryland. [doi:10.1080/09500693.2015.1025306](https://doi.org/10.1080/09500693.2015.1025306)

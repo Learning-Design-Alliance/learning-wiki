@@ -104,7 +104,6 @@ This review examined 35 experimental research studies that taught self-questioni
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — a broader claim this one bears on
 - [Questioning Strategies Improve Learning](questioning-strategies-improve-learning.md) — related
 - [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — a broader claim this one bears on
-- Students typically receive little or no instruction in how to analyze, answer, and write answers to questions — related
 - [Teachers reported redesigning instruction toward learner question formulation, comparison, and inquiry when using AI](designing-for-learner-agency-dimension.md) — related
 - [Adjunct aids such as learning objectives and embedded questions show limited effects and may interfere with competent readers' natural strategies](adjunct-aids-limited-effects-interference.md) — related
 - [Comprehension instruction in resource rooms consisted mostly of teacher question-and-answer monitoring rather than explicit comprehension-strategy instruction](comprehension-monitoring-dominates-strategy-instruction-scarce.md) — related
@@ -118,8 +117,6 @@ This review examined 35 experimental research studies that taught self-questioni
 - [Pedagogical interventions and scaffolds increase learners' use of self-regulated reading strategies](pedagogy-increases-self-regulated-reading-strategies.md) — related
 - [Prior quasi-experimental evidence: metacognitive strategy instruction raised Dutch Grade 6 students' reading comprehension (review-reported)](houtveen-grift-metacognitive-instruction-dutch-students.md) — a narrower finding that bears on this claim
 - [The experiment group teacher credited small-group work, interaction, modelling and student question-writing for improved comprehension and recall](teacher-opinions-reciprocal-teaching-benefits.md) — a narrower finding that bears on this claim
-- A meta-analysis cited as background found reciprocal teaching effects of 0.32 SD on reading tests and 0.88 SD on experimenter-developed tests — related
-- Only the L1 discussion group showed higher-order processing such as comprehension monitoring, autobiographical connections, and questioning textual reliability — a narrower finding that bears on this claim
 - [The chase-problem context lets instructors raise why the fox's chase is inefficient and what happens in the long run before posing the main question](chase-problem-socratic-question-sequence.md) — a narrower finding that bears on this claim
 - [Contextualized heuristic instruction with metacognitive control yields dramatic problem-solving gains, and reciprocal teaching yields large reading gains with in-class transfer](contextualized-heuristic-instruction-yields-gains.md) — related
 - [Training that teaches conditional knowledge about strategy use improves strategy awareness and text comprehension](conditional-knowledge-training-improves-comprehension.md) — a broader claim this one bears on

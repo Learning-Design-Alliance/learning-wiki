@@ -48,6 +48,6 @@ Authors' interpretation offered in the discussion of the trial, not separately t
 - [Working Memory](../learner-variables/working-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The video-based 4-step Approach's short-term advantage is confined to the more complex subparts of both skills](video-4-step-complex-subparts-item-analysis.md) — related
+- [The video-based 4-step Approach's short-term advantage appeared in most subparts of both skills, including the more complex ones, but not in the extraoral examination or tamponade fixation](video-4-step-complex-subparts-item-analysis.md) — related
 - [The authors attribute the absent additive effect to possible cognitive overload of novice learners exposed to multiple complex modalities simultaneously](cognitive-overload-explanation-dual-modality.md) — related
 - [The authors interpret the graphic-novel advantage as arising from presenting idioms through both verbal and visual modalities within a storyline](graphic-novel-advantage-attributed-dual-modality-storyline.md) — related

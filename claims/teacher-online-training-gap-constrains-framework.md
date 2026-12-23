@@ -47,7 +47,6 @@ The commentary's Limitations and constraints section, citing Comas-Quinn (2011),
 ## Related Claims
 - [Tabor argues the Own it, Learn it, Share it framework can be applied immediately to support districts' rapid pivot to online learning](framework-immediate-application-pandemic-pivot.md) — related
 - [Teachers tend to exert more control online while students are underprepared for autonomy, per cited literature](teacher-control-versus-student-autonomy-online.md) — related
-- Few countries have defined teacher AI competencies or national AI training programmes for teachers — related
 - [Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — related
 - [The Philipsen et al. framework of TPD components for online and blended learning is biased toward higher education settings](philipsen-framework-higher-education-bias.md) — related
 - [Teachers who had been involved with the Online Self-Training Program evaluated it as effective in accordance with the established criteria](online-self-training-program-rated-effective-by-teachers.md) — related

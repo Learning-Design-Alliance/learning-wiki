@@ -42,8 +42,8 @@ Based on its findings, the article recommends that "teachers may consider adopti
 
 ## Claims
 
-- [The INSPIRE learning model produced higher posttest concept mastery of environmental change than discovery learning and guided inquiry among Grade 10 biology students (p < 0.05)](../claims/inspire-higher-concept-mastery-posttest.md) [+W]
-- [The INSPIRE learning model produced higher posttest problem-solving skills than discovery learning and guided inquiry among Grade 10 biology students (p < 0.05)](../claims/inspire-higher-problem-solving-posttest.md) [+W]
+- [Grade 10 biology students taught with the INSPIRE learning model had higher posttest concept mastery of environmental change scores than students taught with discovery learning or guided inquiry (p < 0.05)](../claims/inspire-higher-concept-mastery-posttest.md) [+W]
+- [Grade 10 biology students taught with the INSPIRE learning model had higher posttest problem-solving scores than students taught with discovery learning or guided inquiry (p < 0.05)](../claims/inspire-higher-problem-solving-posttest.md) [+W]
 
 ## Related Strategies
 - 

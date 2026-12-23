@@ -42,13 +42,12 @@ Quasi-experimental 8-week intervention with 60 PE-major juniors (n = 30 per grou
 > "independent-sample t-test results indicate that the experimental group achieves significantly better scores in the “scientificity” dimension of lesson plans than the control group (92.42 ± 3.15 vs. 78.64 ± 5.42, p < 0.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text cites Table 5 for a rise in safety compliance from 78.5% to 98.2% that Table 5 does not contain; it says a 0.4 load weight minimises prediction error, but Table 8 prints lower errors (2.15, 1.98) at 0.6 and 0.8; the study is called quasi-experimental although students were randomised.
 
 ## Related Claims
 - [MoE-Trans-MOPPO reduces lesson-plan preparation time and subjective cognitive load in pre-service PE teachers](moe-trans-moppo-reduces-preparation-time-cognitive-load.md) — related
 - [Structured AI training improved higher-order lesson planning (AI Technology Selection significant, Fit marginal), while both groups improved similarly on curriculum-goal alignment and instructional-strategy dimensions](lesson-plan-ai-technology-selection-gains.md) — related
 - [A 13-week TPACK-based course significantly improves pre-service preschool teachers' instructional design competence compared with traditional instruction](tpack-course-improves-preservice-preschool-idc.md) — related
 - [Lesson planning skills rose significantly from pre-test to post-test among pre-service teachers in the chatbot-pedagogy group, in a within-group pre-test–post-test comparison](chatbot-group-pre-post-lesson-planning-gain.md) — related
-- Teacher-education students taught with VR for one semester scored significantly higher on planning an interactive AR/VR lesson than students taught with traditional methods — related
 - [After controlling for pre-test scores, pre-service teachers taught with chatbot-integrated pedagogy scored much higher on lesson planning than those given conventional guidance (partial η² = .57)](ancova-large-effect-chatbot-pedagogy.md) — related
 - [Pre-service teachers taught with chatbot-integrated pedagogy scored higher on a lesson planning rubric at post-test than those given conventional guidance in a quasi-experiment](chatbot-pedagogy-better-post-test-lesson-planning.md) — related

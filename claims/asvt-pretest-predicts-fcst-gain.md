@@ -67,7 +67,6 @@ Same linear regression model predicting ΔFCST, shown in Fig 4. The printed unst
 - [Spatial Ability](../learner-variables/spatial-ability.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Pre- and post-test scores correlated strongly for apparel spatial visualization (r = 0.64) and moderately for fit correction skill (r = 0.42) — related
 - [A short PBL-VR training session significantly increased both apparel spatial visualization and fit correction skills](pbl-vr-improves-spatial-visualization-fit-correction.md) — related
 - [Gender and its interaction with prior fit correction skill did not significantly predict FCST post-test scores](gender-not-significant-fcst-improvement.md) — related
 - [Baseline visuospatial ability independently predicted final camera navigation and hand–eye coordination performance](baseline-visuospatial-ability-predicts-laparoscopic-performance.md) — a broader claim this one bears on

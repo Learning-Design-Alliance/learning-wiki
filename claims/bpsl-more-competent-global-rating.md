@@ -42,7 +42,7 @@ Two blinded video assessors also gave a six-point global rating; students rated 
 > "The single global item “Overall ability to perform the procedure” showed similarly, that the BPSL group was rated more often clinically competent than the TRAD group for both tested skills (NGT, IVC) at all times of assessment"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says the d values 1.32/1.36 and 1.57/1.64 hold 'after 3 and 6 months', but Table 2 gives them for the assessment immediately after teaching; the follow-up values are 1.59/2.87 and 2.64/2.07.
 
 ## Related Claims
 - [BPSL-trained students show significantly better skill retention than TRAD students at 6-month follow-up](bpsl-better-retention-6-months.md) — related

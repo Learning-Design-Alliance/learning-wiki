@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pre-service teachers who received hybrid AI and teacher feedback rated the feedback as more useful than those who received teacher feedback only
-description: Pre-service teachers who received hybrid AI and teacher feedback rated the feedback as more useful than those who received teacher feedback only
+title: "Nearly all pre-service teachers found the feedback on their writing useful, whether from the teacher only (36 of 41) or from AI plus the teacher (46 of 48)"
+description: "Nearly all pre-service teachers found the feedback on their writing useful, whether from the teacher only (36 of 41) or from AI plus the teacher (46 of 48)"
 id: hybrid-feedback-higher-perceived-usefulness
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Pre-service teachers who received hybrid AI and teacher feedback rated the feedback as more useful than those who received teacher feedback only
+# Nearly all pre-service teachers found the feedback on their writing useful, whether from the teacher only (36 of 41) or from AI plus the teacher (46 of 48)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` In the control group, 36 of 41 participants (87.8%) considered the teacher feedback useful and 5 (12.2%) did not. [→ Maria Navío-Inglés 2025](#maria-navio-ingles-2025)
-`q2 i?` In the experimental group, 46 of 48 participants (95.8%) found the hybrid feedback useful and only 2 (4.2%) did not. [→ Maria Navío-Inglés 2025 (2)](#maria-navio-ingles-2025-2)
+`q2 i?` In the experimental group, 46 of 48 participants (95.8%) found the hybrid feedback useful and only 2 (4.2%) did not; no significance test of the group difference is reported. [→ Maria Navío-Inglés 2025 (2)](#maria-navio-ingles-2025-2)
 
 ## Evidence
 

@@ -46,7 +46,6 @@ Paired-sample t-test in a before-after pilot study of 27 psychiatrists using the
 
 ## Related Claims
 - [In one uncontrolled pre-post study, psychiatrists' self-rated willingness to treat patients at suicide risk rose from pre-intervention to post-intervention after a GenAI simulator session.](genai-simulator-increases-willingness-to-treat-suicidal-patients.md) — related
-- Users rated the GenAI simulator positively for future utility, feedback quality and recommendation, while ratings for resemblance to human interaction were moderate — related
 - [Self-efficacy gains from GenAI simulator training were larger for clinicians with fewer years of experience, while willingness-to-treat gains were unrelated to experience](self-efficacy-gains-negatively-correlated-clinical-experience.md) — related
 - [Non-randomized and pre/post-test studies broadly support simulation training benefits for attitudes, skills, knowledge and behaviors, though subject to natural learning effects](simulation-nonrct-ppt-narrative-support.md) — a broader claim this one bears on
 - [Students’ prompt self-efficacy increased significantly after the scaffolded GenAI course (t = 3.729, p < .001)](prompt-self-efficacy-significant-increase.md) — related

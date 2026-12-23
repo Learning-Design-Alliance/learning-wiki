@@ -46,4 +46,3 @@ Omnibus interaction test in the N=57 2×2 between-subjects repeated-measures ANO
 
 ## Related Claims
 - [Aim Assist guidance in a VR shooting serious game significantly improves hits scored, and the effect persists into a guided-free testing phase](aim-assist-improves-hits-persists-testing.md) — related
-- [Experts also show significantly smaller minimum pellet distance than beginners, though with low observed power](expertise-effect-minimum-pellet-distance.md) — related

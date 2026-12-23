@@ -45,7 +45,6 @@ Findings from the follow-on study regarding teachers who declined participation.
 
 
 ## Related Claims
-- Teachers and stakeholders centred their views of ICT's role on first-order barriers of resources and students — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — a broader claim this one bears on
 - [Student disengagement in adaptive learning platforms is linked to technical problems, boredom with long or irrelevant content, insufficient challenge and feedback, and declining engagement over time](disengagement-factors-adaptive-platforms.md) — related
 - [Teachers with ownership adapted the VCL easily while teachers lacking ownership reduced the problem to a cookbook approach](vcl-ownership-versus-cookbook-approach.md) — related

@@ -47,5 +47,4 @@ Level-test comparison from the 30-minute multiple-choice mathematical competence
 ## Related Claims
 - [Students who returned the optional multiple-choice homework gained 0.13 points between level test and final grade, while non-participants lost 0.02](sst-homework-participants-gain-013-nonparticipants-002.md) — related
 - [Only 21 of 68 enrolled students chose to return the voluntary homework](sst-low-uptake-21-of-68.md) — related
-- Students who chose to join the marketing incubator started the semester with critical thinking scores about 10% higher than those who did not — possibly the same claim (merge candidate)
 - [The number of observed test scores depends on students' unobserved general achievement level, with higher-achieving students more likely to have complete data](observed-scores-depend-on-latent-achievement.md) — related

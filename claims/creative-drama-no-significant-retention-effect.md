@@ -46,8 +46,8 @@ Retention test administered five weeks after the post-test to the same 81 studen
 
 ## Related Claims
 - [Descriptively, the creative drama group's retention scores were higher than the control group's despite the non-significant test](creative-drama-descriptive-retention-advantage.md) — possibly the same claim (merge candidate)
-- [Creative drama instruction produces significantly more positive attitudes towards social studies than traditional instruction when pre-test attitudes are controlled](creative-drama-improves-attitude-towards-social-studies.md) — related
-- [Creative drama instruction produces significantly higher social studies achievement than traditional instruction when pre-test scores are controlled](creative-drama-improves-social-studies-achievement.md) — related
+- [Fourth graders taught with creative drama reported more positive attitudes towards social studies than traditionally taught classes, after adjusting for pre-test attitudes](creative-drama-improves-attitude-towards-social-studies.md) — related
+- [Fourth graders taught with creative drama scored higher on a social studies post-test than traditionally taught classes, after adjusting for pre-test scores](creative-drama-improves-social-studies-achievement.md) — related
 - [The drama approach has a strong positive effect on students' academic achievement in social studies courses compared with traditional teaching](drama-approach-strong-positive-effect-social-studies-achievement.md) — related
-- [Jigsaw cooperative learning produced better retention of knowledge after 11 weeks than traditional teaching](jigsaw-better-retention-eleven-weeks.md) — related
-- [In the creative drama group, students interacted more intensely, listened more diligently, and showed more harmonious and enthusiastic behavior than in the comparison groups](creative-drama-group-more-interaction-enthusiasm.md) — related
+- [Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class](jigsaw-better-retention-eleven-weeks.md) — related
+- [The author's impression was that students in the creative drama group interacted, listened and cooperated more, and with more enthusiasm, than the comparison groups; none of this was measured](creative-drama-group-more-interaction-enthusiasm.md) — related

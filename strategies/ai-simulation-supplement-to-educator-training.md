@@ -47,9 +47,9 @@ The article recommends that "Multimodal AI-supported simulation may be useful as
 
 ## Claims
 
-- [Multimodal AI-supported simulation produced higher baseline-adjusted communication self-efficacy than conventional role-play](../claims/ai-simulation-higher-communication-self-efficacy.md) [+W]
-- [Multimodal AI-supported simulation produced higher baseline-adjusted postintervention self-reported empathy than conventional role-play in undergraduate nursing students](../claims/ai-simulation-higher-empathy-nursing-students.md) [+W]
-- [The experimental group showed significant group effects on emotional, behavioral, and cognitive learning engagement](../claims/ai-simulation-higher-learning-engagement.md) [+W]
+- [Nursing students in multimodal AI-supported simulation reported higher baseline-adjusted communication self-efficacy than those in conventional role-play](../claims/ai-simulation-higher-communication-self-efficacy.md) [+W]
+- [Undergraduate nursing students in multimodal AI-supported simulation had higher baseline-adjusted self-reported empathy than those in conventional role-play](../claims/ai-simulation-higher-empathy-nursing-students.md) [+W]
+- [Nursing students in multimodal AI-supported simulation reported higher emotional, behavioral and cognitive engagement than those in conventional role-play](../claims/ai-simulation-higher-learning-engagement.md) [+W]
 - [Thematic analysis of student interviews identified five themes covering empathy awareness, emotional immersion, communication confidence, multimodal feedback, and adaptation to AI-mediated interaction](../claims/five-themes-ai-empathy-simulation-interviews.md) [+W]
 - [Heart rate variability showed greater descriptive variation across simulation phases in the experimental group, treated as exploratory](../claims/hrv-phase-variation-exploratory.md) [~W]
 - [Preliminary technical assessment: facial-expression classification 81.0% accuracy, verbal-expression classification 84.5%, and feedback score correlated 0.66 with expert ratings](../claims/multimodal-feedback-technical-assessment-accuracy.md) [+W]

@@ -47,9 +47,8 @@ The protocol asserts, citing prior studies, that "measures of brain structure an
 ## Related Claims
 - [Exercise Increases Hippocampal Volume](exercise-increases-hippocampal-volume.md) — a narrower finding that bears on this claim
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
-- [Early training produces neural and physiological adaptations that can be misattributed to innate talent](early-training-adaptations-misread-as-talent.md) — related
+- [A review from the expert-performance perspective argues that early training produces neural and physiological adaptations that are mistaken for innate talent](early-training-adaptations-misread-as-talent.md) — related
 - [Time of day and days since the first scan are robust predictors of within-person variance in grey matter and total cortex volume](time-of-day-and-scan-interval-predict-within-person-brain-volume-variance.md) — a narrower finding that bears on this claim
 - [Physical well-being — exercise, sleep, and nutrition — impacts learning](physical-wellbeing-impacts-learning.md) — related
 - [Menstrual cycle phase did not significantly moderate stress effects on cognitive flexibility](menstrual-phase-no-moderation-flexibility.md) — related
-- Physical exercise up-regulates neurotrophic factors and enhances neural structure and function in animals and human adults — related
 - [Time spent outdoors in the 24 hours before scanning is positively associated with grey matter volume in the right dorsolateral prefrontal cortex](outdoor-time-associated-with-right-dlpfc-grey-matter.md) — a narrower finding that bears on this claim

@@ -42,6 +42,7 @@ Longitudinal performance-progression analysis of grantees' screening benchmark s
 > "However, 40 percent of students who were at risk at BOY were able to meet benchmark by EOY, and students who got on track by the middle of the year (MOY) were significantly more likely to meet benchmark at EOY than those who were classified at risk at MOY."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The report contradicts itself: its key findings say 52 percent of students were ever at any risk and about 27 percent at the highest risk, while its results say 52 percent of scores were below benchmark, 64 percent of students were ever at risk, 30 percent of scores were in the highest risk category and 39 percent of students were ever at significant risk.
 
 ## Related Claims
 
@@ -49,7 +50,7 @@ Longitudinal performance-progression analysis of grantees' screening benchmark s
 - [About 60 percent of students significantly below benchmark at BOY remained so at EOY, and improving to benchmark by MOY predicted meeting benchmark at EOY](within-year-risk-persistence.md) — related
 - [Most students at risk at BOY remain at risk later, but students who meet benchmark by midyear tend to stay on track](midyear-ontrack-students-stay-ontrack.md) — possibly the same claim (merge candidate)
 - [Risk status tends to persist: 75 percent of students significantly below benchmark at BOY remained so at EOY, and earlier grades showed lower year-to-year persistence](early-literacy-risk-persistence-within-and-across-years.md) — related
-- [Early screening benchmark status predicts later performance: most beginning-of-year at-risk students stay at risk, and meeting benchmarks by end of grade 1 is associated with much higher grade 3 MCAS odds](massachusetts-early-benchmark-status-predicts-later-mcas.md) — related
+- [Early screening status predicts later performance: more than half of students at risk at the beginning of the year stay at risk, and among students at risk at the start of grade 1, those who meet benchmarks by the end of grade 1 are at least 1.3 times as likely to meet grade 3 MCAS expectations as those who meet them later](massachusetts-early-benchmark-status-predicts-later-mcas.md) — related
 - [Across school years, students identified as at risk in earlier grades were more likely to get on track by the end of the next grade than students in later grades](cross-year-recovery-higher-earlier-grades.md) — related
 - [Across grades K–3, the percentage of students below literacy benchmarks decreases more from BOY to EOY in earlier grades than in grade 3](k3-at-risk-decreases-larger-earlier-grades.md) — related
-- [Across beginning, middle, and end of year time periods, 52 percent of Massachusetts K–3 grantees' students were ever classified as at any level of reading risk, about 27 percent at the highest risk levels, and 12 to 18 percent as potentially at risk of dyslexia](massachusetts-k3-52-percent-ever-at-risk.md) — related
+- [In 2020/21 and 2021/22, 52 percent of Massachusetts K–3 grantees' literacy screening scores were below benchmark, and 64 percent of students were below benchmark at least once in a school year](massachusetts-k3-52-percent-ever-at-risk.md) — related

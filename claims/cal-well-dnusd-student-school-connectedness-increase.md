@@ -50,8 +50,4 @@ Annual administration of the California Healthy Kids Survey to secondary student
 ## Related Claims
 - [Secondary students in PUSD reported declining rates of chronic sadness/hopelessness and suicidal ideation from 2020/21 to 2022/23](pusd-chks-declining-sadness-suicidal-ideation.md) — related
 - [Secondary students in PUSD increasingly reported open mental health conversations at school and knowing where to go for help from 2020/21 to 2022/23](pusd-chks-open-talk-help-seeking-increase.md) — related
-- School staff reports of mental health communication, emphasis, and referrals increased in DNUSD between 2021/22 and 2022/23 — related
-- Secondary students' reported barriers to talking to a counselor or therapist declined in NHUHSD's California Healthy Kids Survey data — related
-- Oakland 11th graders reported improved school connectedness and safety after discipline reform — related
 - [Across nearly all race/ethnicity groups, transgender high school students report fewer school supports, lower safety, lower motivation, and lower connectedness than non-transgender peers](transgender-students-report-fewer-school-supports-lower-safety.md) — related
-- Oakland Unified high school participation in Linked Learning career pathways rose from 49% in 2014 to 87.7% in 2020–21 — related

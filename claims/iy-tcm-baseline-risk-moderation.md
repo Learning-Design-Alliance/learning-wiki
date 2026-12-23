@@ -67,9 +67,7 @@ Moderation analysis of teacher-rated academic competence in the same HLM framewo
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- IY TCM improves elementary students' social competence — a broader claim this one bears on
 - [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 each)](iy-tcm-increased-prosocial-and-social-competence.md) — related
-- IY TCM shows no significant effects on disruptive behavior or concentration problems — related
 - [The IY TCM program showed no main effects on standardized reading or math achievement, with only a trend on teacher-rated academic competence](iy-tcm-no-academic-achievement-effect.md) — related
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](iy-tcm-reduced-emotional-dysregulation.md) — related
 - [Children rated as difficult by their teachers benefited more from IY-TCM in social-emotional skills than children rated easy/average](iy-tcm-difficult-children-benefit-more.md) — related

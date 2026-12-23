@@ -37,14 +37,14 @@ Listiqowati, I., Budijanto., Sumarmi., & Ruja, I. N. (2022). The impact of proje
 
 `q2 · i?` · `causal · r1`
 
-Frequency distribution of pre-test and post-test critical thinking qualifications in the quasi-experiment's experimental (PjBFC) and control (PjBL) groups. Post-test, "9" experimental students were Highly Critical versus "0" control students, and 19 versus 17 were Critical.
+Frequency distribution of pre-test and post-test critical thinking qualifications in the quasi-experiment's experimental (PjBFC) and control (PjBL) groups. Post-test, "9" experimental students were Highly Critical versus "0" control students, and 19 versus 17 were Critical. These counts cannot be reconciled with the printed post-test means (83.93 and 77.73).
 
 > "Highly critical 0 9 0 0 Critical 11 19 12 17 Quite Critical 14 2 16 12"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7 and Table 10 cannot both be right: with 17 control students at 66-80, 12 at 56-65 and 1 at 41-55, the control mean could not exceed about 73, yet 77.73 is printed; the experimental counts and SD do not fit 83.93 either.
 
 ## Related Claims
-- [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
+- [In an online Geography Education Research Methods course, a class taught with PjBFC scored higher on a critical thinking post-test than a class taught with PjBL](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
 - [Authors' observations during implementation indicated each PjBFC syntax supported critical thinking development in the MPPG course](cl-pjbfc-syntax-observations-ct.md) — related
 - [Effects of P(j)BL on CT are mixed across studies, with positive, null, and negative findings reported](pjbl-ct-effects-mixed.md) — a broader claim this one bears on

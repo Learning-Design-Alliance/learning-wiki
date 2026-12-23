@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Role-script support (TAU) during generation led university relearning students to outperform direct instruction in all weeks but the first
-description: Role-script support (TAU) during generation led university relearning students to outperform direct instruction in all weeks but the first
+title: "University relearning students who solved problems with a role script (TAU) before instruction outperformed direct-instruction students in all weeks but the first"
+description: "University relearning students who solved problems with a role script (TAU) before instruction outperformed direct-instruction students in all weeks but the first"
 id: tau-role-script-outperformed-di-relearning
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Role-script support (TAU) during generation led university relearning students to outperform direct instruction in all weeks but the first
+# University relearning students who solved problems with a role script (TAU) before instruction outperformed direct-instruction students in all weeks but the first
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`–`q3`
@@ -46,7 +46,7 @@ Manu Kapur, Nikol Rummel. (2012). Productive failure in learning from generation
 
 `q3 · i?` · `review · r2`
 
-Four-week, in vivo experiment with 76 university students relearning four topics of mathematical analysis for upcoming examinations, comparing TAU role-script support to direct instruction. No effect size is printed.
+Four-week, in vivo experiment with 76 university students relearning four topics of mathematical analysis for upcoming examinations, comparing productive failure with TAU role-script support to direct instruction. There was no productive-failure condition without the script, so its own contribution is not isolated. No effect size is printed.
 
 > "Westermann and Rummel found that students in the TAU condition outperformed students in the DI condition in all weeks but the ﬁrst."
 
@@ -65,5 +65,5 @@ Process data from the same relearning experiment indicated fruitful, script-cons
 
 ## Related Claims
 - [Bounded AI support outperformed open collaboration on all four Week 8 independent no-AI outcomes, though exact wild-cluster p values sat at the 0.050–0.063 boundary](bounded-beats-open-week8-independent-outcomes.md) — related
-- [Open AI collaboration yielded the highest supported writing quality, while bounded AI support yielded the highest independent no-AI Week 8 performance](genai-supported-performance-independent-divergence.md) — related
+- [Classes using open AI collaboration had the highest supported writing quality, while classes using bounded AI support had the highest independent no-AI Week 8 performance](genai-supported-performance-independent-divergence.md) — related
 - [In Study 1, university students using ChatTutor scored significantly higher than teaching-as-usual students on a delayed conceptual knowledge test four weeks after the lesson, but did not differ significantly from ChatGPT students](chattutor-delayed-conceptual-knowledge-study1.md) — related

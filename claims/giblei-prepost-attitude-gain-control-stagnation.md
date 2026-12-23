@@ -42,11 +42,11 @@ Paired-samples t-test within the TLEI control group found means "remained almost
 > "Their mean scores remained almost unchanged from pretest (M = 4.09, SD = 0.37) to posttest (M = 4.06, SD = 0.36), with a non- significant t-test result (t = 0.495, p = .624) and a negligible effect size (d = 0.09)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 cannot be right: the GIBLEI group's biology-as-a-process pretest mean is 3.82, but its male and female means are 2.70 and 3.75. The text on Table 4 (correlations stronger in the GIBLEI group) also disagrees with the table.
 
 ## Related Claims
 - [GIBLEI did not significantly change students' views of biology as a career](giblei-career-attitude-non-significant.md) — related
-- [GIBLEI increased enthusiasm toward biology more than traditional laboratory instruction](giblei-enthusiasm-posttest-advantage.md) — related
-- [GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction](giblei-gender-equity-in-attitudes.md) — related
-- [Guided inquiry-based laboratory instruction (GIBLEI) produced significantly higher overall attitudes toward biology than traditional laboratory instruction among Ethiopian grade 10 students](giblei-overall-attitude-posttest-advantage.md) — related
+- [GIBLEI students reported higher enthusiasm toward biology at posttest than students in traditional laboratory instruction](giblei-enthusiasm-posttest-advantage.md) — related
+- [Male and female students held similar overall biology attitudes both before and after GIBLEI, while the female advantage already present in the traditional group persisted](giblei-gender-equity-in-attitudes.md) — related
+- [Ethiopian grade 10 students taught with guided inquiry-based laboratory instruction (GIBLEI) reported significantly more positive overall attitudes toward biology than those in traditional laboratory instruction](giblei-overall-attitude-posttest-advantage.md) — related
 - [Attitude scores rose markedly in the active learning group while the control group's attitudes stayed almost unchanged](attitude-gain-experimental-only-active-learning.md) — possibly the same claim (merge candidate)

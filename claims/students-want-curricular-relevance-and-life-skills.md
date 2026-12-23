@@ -82,7 +82,6 @@ Same overview: students recognize durable skills like time management, collabora
 - [Students' key areas of interest in GenAI are real-world business applications, ethical considerations, and future technological advancements](student-genai-interest-areas-applications-ethics-advancements.md) — related
 - [Incorporating the ACT into high-stakes accountability has not, by itself, produced instructional practices teaching more high-level skills](act-accountability-alone-insufficient-for-rigor.md) — related
 - [Changing job requirements mean students must be prepared to change throughout their entire work lives](changing-job-requirements-students-prepared-for-change.md) — related
-- [Learning is effective when it builds on children's existing knowledge in real-world contexts, and early fraction foundations matter because many older children struggle with rational numbers](early-fraction-foundations-given-rational-number-difficulty.md) — related
 - [Students express fear and apathy about AI's impact on their careers, shifting focus toward outcomes over process and questioning effort investment in learning computer science](career-fear-apathy-outcomes-over-process.md) — related
 - [Motivation theories in education have converged on a learner-centered focus over recent decades](motivation-theories-converged-learner-centered.md) — related
 - [Teachers in high-performing learner-centered schools more frequently considered career goals in personalized learning plans, shared project outcomes with the community, and assessed non-academic outcomes](high-performing-schools-plp-career-goals-community-sharing.md) — related
@@ -94,7 +93,7 @@ Same overview: students recognize durable skills like time management, collabora
 - [Aligning electronics course content with the frequency distribution of real research electronics work can better prepare undergraduates for research careers](align-course-to-real-usage-distribution.md) — a narrower finding that bears on this claim
 - [A pilot in a ninth-grade Physics First classroom shows computation's ability for connecting scientific practice to the high school science classroom](computation-connects-scientific-practice-high-school-pilot.md) — related
 - [Hands-on laboratory activities were appreciated by vocational students but did not suffice when physics was perceived as useless for their professional training](hands-on-appreciated-insufficient-when-topic-perceived-useless.md) — a narrower finding that bears on this claim
-- [Authentic, complex level-boss tasks helped students feel prepared for real-world computational work](authentic-level-bosses-real-world-preparation.md) — related
+- [Five of eleven interviewed students linked authentic level-boss tasks with preparation for real-world work](authentic-level-bosses-real-world-preparation.md) — related
 - [Many students' first contact with the research literature presents a barrier rather than a facilitator to a career in research, because expert communication conventions presuppose shared context newcomers lack.](literature-jargon-barrier-newcomers.md) — related
 - [Students may make real-world physics connections without valuing or labeling them as physics, adding complexity to interpreting attitude measures](connections-without-labeling-as-physics.md) — related
 - [Students valued the open-ended generative task for connecting physics to real contexts but reported unfamiliarity with making assumptions](student-perceptions-of-generative-task.md) — related
@@ -109,5 +108,3 @@ Same overview: students recognize durable skills like time management, collabora
 - [Hands-on, real-world, active learning STEM activities appeared to promote positive STEM dispositions and greater interest in STEM careers](hands-on-real-world-stem-promotes-dispositions.md) — related
 - [Students experienced SLI-based experiments as making chemistry more relevant by connecting classroom theory to daily-life contexts.](sli-experiments-made-chemistry-relevant.md) — related
 - [Under informatization conditions, college students' career planning faces weak planning awareness and insufficient practical skills](career-planning-weak-awareness-insufficient-practical-skills.md) — related
-- [Majorities of PBL students reported learning to apply functions as models, to plan research projects, and to see mathematics' applicability in their careers](student-perceptions-pbl-biotech-math.md) — related
-- Changing, digitalised working life requires new and modified competences that education must respond to — related

@@ -40,11 +40,11 @@ Nonequivalent control group pretest-posttest study in hospital nurses; the MR gr
 > "Communication clarity scores showed no statistically significant difference between the experimental 3.77 (±0.39) and the control group 3.62 (±0.48) (Z = -1.43, p = .152)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Critical thinking after-program scores are printed two ways: 4.01 ±0.40 vs 3.52 ±0.45 in the text (identical to the learning immersion scores) and 3.97 ±0.35 vs 3.45 ±0.40 in Table 2, with the same Z; the text figures look like a copying error.
 
 ## Related Claims
-- [Nursing students' communication clarity rose significantly from before to after ISBAR-structured handover simulation teaching, in an uncontrolled pre-post study](isbar-simulation-improves-communication-clarity.md) — reports the opposite
-- [Team-based mixed reality CPR simulation increased nurses' communication confidence compared with written CPR materials](mr-team-cpr-simulation-communication-confidence-increase.md) — related
-- [Team-based mixed reality CPR simulation increased critical thinking disposition in nurses compared with written CPR materials](mr-team-cpr-simulation-critical-thinking-increase.md) — related
-- [Team-based mixed reality CPR simulation produced higher learning immersion in simulation than written CPR materials](mr-team-cpr-simulation-learning-immersion-increase.md) — related
-- [Team-based mixed reality CPR simulation increased nurses' motivation of learning transfer compared with written CPR materials](mr-team-cpr-simulation-learning-transfer-motivation.md) — related
+- [Nursing students' self-rated communication clarity rose significantly from before to after ISBAR-structured handover simulation teaching, in an uncontrolled pre-post study](isbar-simulation-improves-communication-clarity.md) — reports the opposite
+- [Nurses in a team-based mixed reality CPR simulation group rated their communication confidence higher than a non-randomised group given written CPR materials](mr-team-cpr-simulation-communication-confidence-increase.md) — related
+- [Nurses in a team-based mixed reality CPR simulation group rated their critical thinking disposition higher than a non-randomised group given written CPR materials](mr-team-cpr-simulation-critical-thinking-increase.md) — related
+- [Nurses in a team-based mixed reality CPR simulation group reported higher learning immersion than a non-randomised group given written CPR materials](mr-team-cpr-simulation-learning-immersion-increase.md) — related
+- [Nurses in a team-based mixed reality CPR simulation group reported higher motivation to transfer their learning than a non-randomised group given written CPR materials](mr-team-cpr-simulation-learning-transfer-motivation.md) — related

@@ -42,7 +42,7 @@ Background finding the abstract attributes to Brown, Jones, LaRusso & Aber (2010
 > "A recent randomized controlled evaluation of 4Rs indicated moderate to large, positive impacts on teacher practices and small, positive impacts on student outcomes"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Only three reviewed SEL studies measured classroom-level outcomes, and effects on CLASS-measured classroom environments ranged from moderate to large](sel-classroom-level-class-effects.md) — related

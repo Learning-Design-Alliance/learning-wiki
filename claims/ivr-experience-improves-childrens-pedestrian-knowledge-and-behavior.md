@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Engagement in an IVR pedestrian safety experience significantly improves children's traffic knowledge and pedestrian behavior regardless of debriefing"
-description: "Engagement in an IVR pedestrian safety experience significantly improves children's traffic knowledge and pedestrian behavior regardless of debriefing"
+title: "Children's traffic knowledge and pedestrian behavior scores rose from before to after an IVR pedestrian safety session, with and without debriefing"
+description: "Children's traffic knowledge and pedestrian behavior scores rose from before to after an IVR pedestrian safety session, with and without debriefing"
 id: ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Engagement in an IVR pedestrian safety experience significantly improves children's traffic knowledge and pedestrian behavior regardless of debriefing
+# Children's traffic knowledge and pedestrian behavior scores rose from before to after an IVR pedestrian safety session, with and without debriefing
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -37,12 +37,12 @@ Qinna Feng, Heng Luo, Wenhao Li, Ying Chen, Jiakai Zhang. (2021). The Moderating
 
 `q3 · i3` · `causal · r2`
 
-Repeated measures ANOVA in a randomized controlled trial with 77 elementary students (treatment n = 39, control n = 38). The article reports "the posttest scores of both pedestrian knowledge and behavior improved significantly" with ηp2 = 0.309 for knowledge and ηp2 = 0.434 for behavior.
+Repeated measures ANOVA with 77 elementary students (debriefing n = 39, no debriefing n = 38). All of them used the IVR program, so this is a before-after change with no group that went without IVR; only debriefing was randomized. The article reports "the posttest scores of both pedestrian knowledge and behavior improved significantly" with ηp2 = 0.309 for knowledge and ηp2 = 0.434 for behavior.
 
 > "Compared with the pretest scores, the posttest scores of both pedestrian knowledge and behavior improved significantly (MD(knowledge) = 1.41, MD(behavior) = 0.12, p = 0.000 < 0.001) for all participants. The general effect sizes (ηp2) were 0.309 and 0.434, respectively"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: values printed as SD for the posttest differences (0.24, 0.33, 0.088, 0.057, 0.043) can only be standard errors given the printed mean differences and Cohen's d
 
 ## Related Claims
 - [Debriefing improves pedestrian behavior in the peer-influence and backing-vehicle challenges but not significantly in the flashing-light challenge](debriefing-behavior-gains-vary-by-challenge-difficulty.md) — related

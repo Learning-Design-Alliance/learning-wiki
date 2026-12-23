@@ -201,7 +201,6 @@ The page's Trends Snapshot description attributes to NWEA the finding that "hist
 ## Related Claims
 
 - [Reading achievement remained stalled as of Spring 2025 according to MAP Growth national data](spring-2025-map-growth-reading-stalled.md) — reports the opposite
-- NWEA reports a positive turn for U.S. reading achievement after a period of post-COVID stagnation — possibly the same claim (merge candidate)
 - [NWEA reports positive recovery trends in K-2 academic recovery following the COVID pandemic](k2-academic-recovery-positive-trends-post-covid.md) — related
 - [In spring 2025, math recovery continued while reading remained stalled](math-recovery-continues-reading-stalled-spring-2025.md) — reports the opposite
 - [Middle school reading achievement remained stagnant post-COVID, with the lowest-performing students falling further behind](middle-school-reading-stagnant-lowest-performers-behind.md) — related

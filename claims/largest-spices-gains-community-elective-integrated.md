@@ -42,7 +42,7 @@ Secondary-outcome analysis (Results, Table 3) of the same 86-participant paired 
 > "The largest intervention effects were observed for Community-based (dz = 1.861), Elective (dz = 1.779), and Integrated learning (dz = 1.371), whereas Student-centered (dz = 0.945), Problem-based (dz = 0.979), and Systematic learning (dz = 0.657) also showed substantial improvements"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed subgroup improvements cannot be right: medical 74.21 (n = 72) and public health 84.36 (n = 14) are both above the whole-sample improvement of 72.77 (n = 86). The overall t of 18.28 also does not fit the printed mean difference 72.77 ± 38.49, which gives about 17.5.
 
 ## Related Claims
-- [Student-centered, Problem-based, and Systematic learning domain scores rose significantly from pre-test to post-test in one uncontrolled pre-post study; Systematic learning showed a moderate standardized pre-post difference (dz = 0.657)](student-problem-systematic-spices-gains.md) — related
+- [Students' self-reported ratings of Student-centered, Problem-based and Systematic learning in their course rose significantly from pre-test to post-test in one uncontrolled pre-post study; Systematic learning showed a moderate standardized pre-post difference (dz = 0.657)](student-problem-systematic-spices-gains.md) — related

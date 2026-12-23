@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Layered Curriculum activities produced a significant pre-to-post gain in experimental students' problem solving skills scores"
-description: "Layered Curriculum activities produced a significant pre-to-post gain in experimental students' problem solving skills scores"
+title: "Problem solving skills scores of students taught with Layered Curriculum activities rose significantly from pre-test to post-test, while the control group's did not"
+description: "Problem solving skills scores of students taught with Layered Curriculum activities rose significantly from pre-test to post-test, while the control group's did not"
 id: layered-curriculum-prepost-gain
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-06
 sources:
   - id: koc-akran-2019
     resource: "https://doi.org/10.12973/ijem.5.1.147"
@@ -21,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Layered Curriculum activities produced a significant pre-to-post gain in experimental students' problem solving skills scores
+# Problem solving skills scores of students taught with Layered Curriculum activities rose significantly from pre-test to post-test, while the control group's did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Experimental group students' problem solving skills scores rose significantly from pre-test to post-test after the Layered Curriculum intervention. [→ Koc Akran 2019](#koc-akran-2019)
+`q2 i?` Experimental group students' problem solving skills scores rose significantly from pre-test to post-test over the Layered Curriculum unit (75.00 to 85.28), while the control group's did not (74.90 to 75.88). [→ Koc Akran 2019](#koc-akran-2019)
 
 ## Evidence
 
@@ -54,4 +53,3 @@ Paired t-test for the 30-student experimental group taught with Layered Curricul
 - [The same intervention significantly improved learners' problem-solving, with a medium practical effect (d = 0.6)](business-simulation-intervention-improves-problem-solving.md) — related
 - [Students performing Layered Curriculum activities encountered problems particularly in the B and A layers, mainly in organizing and accessing information](layered-curriculum-problems-b-a-layers.md) — related
 - [Both experimental and control groups improved significantly on social problem-solving over the school period](both-groups-improved-social-problem-solving.md) — related
-- After the treatment, 100% of English teachers and 85% of science teachers reported completely changed perceptions of employing differentiated instruction — related

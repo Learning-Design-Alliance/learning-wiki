@@ -64,7 +64,6 @@ Thematic analysis of five post-workshop focus groups with 39 medical students; s
 
 
 ## Related Claims
-- Most workshop participants planned to apply the training in clinical practice and to share it with other health professionals and students — related
 - [The training intervention significantly increases participants' confidence to consult with and communicate with adolescents](gp-adolescent-health-workshop-confidence-communicating-increase.md) — related
 - [The training intervention significantly increases participants' confidence to teach and facilitate small groups](gp-adolescent-health-workshop-confidence-teaching-increase.md) — related
 - [Medical participants' knowledge of adolescent health and general practice access issues rose significantly from pre-test to post-test after an applied adolescent health education workshop plus school field experience, in one uncontrolled pre-post study](gp-adolescent-health-workshop-knowledge-increase.md) — related

@@ -49,7 +49,6 @@ Cross-sectional comparison of three groups (learned students n = 15, unlearned s
 - [Trained students were significantly less likely than physiotherapists to perform physical contact, moving around the patient, and explanation of test results during CWM tasks](cwm-item-gaps-physical-contact-results.md) — related
 - [OSCE-based medical communication training produced no significant difference in total communication-with-movement (CWM) skill scores between trained and untrained physiotherapy students](osce-mc-training-no-cwm-gain.md) — related
 - [Trained physiotherapy students scored significantly lower than practicing physiotherapists on total CWM skills](students-lower-cwm-than-pts.md) — related
-- Correspondence analysis of CWM conversations identified distinct characteristic words per group: identification and politeness phrases for trained students and the word “dull” for physiotherapists — related
 - [A 2.5-hour patient education training intervention significantly improves final-year physiotherapy students' OSCE-assessed patient education performance versus control](short-training-improves-physiotherapy-osce-patient-education.md) — related
 - [First-year medical students with enhanced medical improv training scored significantly higher on ECRS-rated OSCE communication than students with no medical improv](enhanced-medical-improv-higher-ecrs-osce-scores.md) — related
 - [Students rate their general communication competency higher than their medical communication competency](gc-competency-rated-higher-than-mc.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Average score, number of rotated departments, and learning style were the main factors influencing holistic clinical competence of nursing interns
-description: Average score, number of rotated departments, and learning style were the main factors influencing holistic clinical competence of nursing interns
+title: "Average score, number of rotated departments and learning style were associated with nursing interns' self-rated holistic clinical competence"
+description: "Average score, number of rotated departments and learning style were associated with nursing interns' self-rated holistic clinical competence"
 id: factors-influencing-holistic-clinical-competence
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Average score, number of rotated departments, and learning style were the main factors influencing holistic clinical competence of nursing interns
+# Average score, number of rotated departments and learning style were associated with nursing interns' self-rated holistic clinical competence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -42,7 +42,7 @@ One-way ANOVA first showed significant differences in competence scores for aver
 > "The results showed that the average score, the number of rotated departments, and the learning style were the main factors influencing the holistic clinical competence of nursing interns (Table 5)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 6 prints an after-internship item mean of 4.16 for professional, legal and ethical practice on a scale the article says runs from 1 to 4. The total-score t value (3.817) does not match the printed means and SDs under the independent t-test described (about 6.8), and Table 5 prints p = 0.000 for t = 2.784.
 
 ## Related Claims
-- [Learning-style-matched teaching strategies during a 4-week nursing graduation internship significantly improved holistic clinical competence (total score 114.35 ± 13.54 before vs 133.23 ± 20.54 after)](learning-style-matched-internship-strategies-improve-holistic-clinical-competence.md) — related
+- [Nursing interns' self-rated holistic clinical competence rose over a 4-week internship taught with learning-style-matched strategies (114.35 ± 13.54 before vs 133.23 ± 20.54 after; no comparison group)](learning-style-matched-internship-strategies-improve-holistic-clinical-competence.md) — related

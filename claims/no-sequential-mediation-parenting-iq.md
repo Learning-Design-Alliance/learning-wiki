@@ -48,7 +48,6 @@ Four structural equation models (Models 4–7) combining early and mid-childhood
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Child intelligence partially mediates the association between parental education and child school achievement, accounting for about 42% of it — related
 - [Family routines in early and mid-childhood partially mediate the association between parental education and child school achievement, independently of child intelligence](family-routines-mediation-school-achievement.md) — related
 - [Harsh parenting and corporal punishment were negatively associated with child intelligence, while family routines were not related to child IQ](harsh-parenting-lower-child-iq.md) — related
 - [Harsh parenting and corporal punishment did not mediate the association between parental education and child school achievement](no-harsh-parenting-mediation-achievement.md) — related

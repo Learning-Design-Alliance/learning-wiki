@@ -45,10 +45,10 @@ Quasi-experimental two-group parallel study with alternating allocation; GEE ana
 
 
 ## Related Claims
-- [The anxiety-reducing benefit of VR-360 education did not persist after radiation therapy treatment initiation](vr360-anxiety-benefit-not-sustained-after-treatment-start.md) — related
+- [The greater anxiety reduction seen in patients given VR-360 education had disappeared by the fifth radiation therapy session](vr360-anxiety-benefit-not-sustained-after-treatment-start.md) — related
 - [VR-360 education produced no additional improvement in depressive symptoms compared with conventional nurse-led education](vr360-education-no-depressive-symptom-benefit.md) — related
-- [VR-360 education produced a significantly greater short-term reduction in anticipatory anxiety than conventional nurse-led education at the first follow-up after CT simulation](vr360-education-short-term-anxiety-reduction-rt.md) — related
+- [Patients given VR-360 education before radiation therapy showed a greater short-term drop in anxiety than patients given nurse-led education, in a non-randomised comparison](vr360-education-short-term-anxiety-reduction-rt.md) — related
 - [A VR module and conventional document-based instruction produced no statistically significant difference in declarative knowledge gain for CECT brain imaging (test × group interaction not significant)](vr-vs-document-no-knowledge-gain-difference-cect.md) — related
-- [Recent representative primary studies report mixed VR learning outcomes: gains on some measures and non-significant results on others](recent-vr-studies-mixed-outcomes.md) — a broader claim this one bears on
+- [Recent representative publications report mixed VR learning outcomes: gains on some measures and non-significant results on others](recent-vr-studies-mixed-outcomes.md) — a broader claim this one bears on
 - [Pre-session MCQ knowledge scores did not differ significantly between the VR and conventional groups](vr360-pre-mcqs-no-difference.md) — related
 - [Fourth-year medical students taught with 360° VR videos scored significantly higher on post-session MCQs than students taught by interactive lecture](vr360-post-mcqs-higher-than-lecture.md) — related

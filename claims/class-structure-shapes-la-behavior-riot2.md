@@ -49,5 +49,5 @@ Observational analysis of a 60-minute segment of a different interactive lecture
 - [In a small-group physics class, the instructor spent most time clarifying instructions and observing while the LA spent most time explaining content and dialoguing](riot2-la-instructor-behavior-differences-small-groups.md) — a narrower finding that bears on this claim
 - [Time allocation between whole class discussion and small group work varies vastly between sections of the same course](wcd-sg-time-allocation-variation.md) — related
 - [LAs tend to engage in more dialogue than their faculty partners, which the authors connect to pedagogical training emphasizing dialogue](las-more-dialogue-than-faculty.md) — related
-- [LAs increase time spent in productive clicker-question discussion, and the discussion techniques LAs use shape that discussion](la-technique-shapes-clicker-discussion.md) — related
+- [Students working with LAs spent more time in clicker-question discussion, with a larger productive share, and LAs' prompting questions drew out more discussion than their own explanations did](la-technique-shapes-clicker-discussion.md) — related
 - [Lecturing dominates undergraduate STEM classes, occupying on average 74.9% of two-minute intervals, with students primarily listening](lecture-dominates-undergraduate-stem-classes.md) — related

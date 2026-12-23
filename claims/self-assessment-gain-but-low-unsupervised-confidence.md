@@ -64,7 +64,6 @@ Descriptive Likert questionnaire results from the same end-of-program survey of 
 
 
 ## Related Claims
-- Participants approved the simulation-based laparoscopic training program at very high rates, with module ratings of excellent or very good for all respondents — related
 - [Participation in the course with the low-cost model increased residents' confidence and perceived learning about laparoscopic appendectomy](appendectomy-course-confidence-and-learned-foundations.md) — related
 - [Most learner-facing studies of technology-enhanced simulation in laparoscopic training report favorable learner responses, mainly confidence, satisfaction, perceived safety and self-efficacy](simulation-laparoscopic-favorable-perceptions.md) — a broader claim this one bears on
 - [VR training shifts residents' self-rated ease of understanding and performance ratings upward, though the trend was not statistically significant](vr-improves-self-assessed-performance.md) — related

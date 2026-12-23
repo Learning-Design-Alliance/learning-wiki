@@ -45,6 +45,5 @@ Descriptive pattern from the same ANOVA on 655 students' M1 grades; Table 2 repo
 
 
 ## Related Claims
-- Students admitted via the pre-university GPA quota earned better written and oral M1 exam grades than students in all other admission quotas — related
 - [NC and selection students have a significantly higher probability of very good or good OSCE grades even after controlling for Abitur grade, age and other factors](ordered-logit-osce-grade-probabilities.md) — related
 - [Despite inferior pre-university GPAs, selection-quota students did not differ significantly from GPA-quota students on exam attempts, temporal continuity or passing rates](selection-quota-matches-gpa-on-progress.md) — related

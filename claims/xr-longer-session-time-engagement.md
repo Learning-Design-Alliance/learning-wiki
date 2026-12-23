@@ -45,7 +45,6 @@ Session-time descriptive statistics from the 56-participant comparative study; t
 Problems in the article itself, found on checking this page against it: SUS9 confidence item: Table 6 means are 2.8 (XR) and 2.3 (Desktop), a gap of 0.5, but Table 8 prints a mean difference of 1.0 and d = -0.9; SUS1 and SUS7 also disagree between the tables, so the printed SUS effect sizes cannot be relied on.
 
 ## Related Claims
-- Prior knowledge of neural networks was comparable between groups, but the XR group took significantly longer to complete the pre-questionnaire (d = −1.2) — related
 - [Increased XR engagement did not translate to better learning outcomes: in-lesson multiple-choice performance was comparable between XR and Desktop groups](xr-engagement-did-not-improve-learning-outcomes.md) — related
 - [Both moderate and high adaptivity significantly increase total VR session time compared with a non-adaptive baseline in Neapolitan Pizza VR](adaptive-gen-ai-increases-session-duration-vr.md) — related
 - [Desktop learners spent far less navigation time inside the object grid than HMD and real-world learners, whose navigation resembled real-world navigation](desktop-navigation-outside-object-grid.md) — related

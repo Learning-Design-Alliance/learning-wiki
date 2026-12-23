@@ -46,7 +46,7 @@ Mediation analysis with academic engagement as continuous mediator and GPA as co
 
 ## Related Claims
 - [Academic engagement partially mediated the relationship between feedback format and academic performance](engagement-mediation-feedback-format-achievement.md) — related
-- [Academic engagement marginally moderated the relationship between feedback format and students’ decisions to access and review feedback](engagement-moderation-feedback-access.md) — related
+- [Academic engagement did not significantly moderate the relationship between feedback format and students’ decisions to access and review feedback (p = .059)](engagement-moderation-feedback-access.md) — related
 - [Perceived independence did not mediate a significant indirect effect of layered AI feedback on learning performance](positive-affective-path-encouragement-mediation.md) — related
 - [Learning environment perceptions and intrinsic motivation serially mediated the relationship between grading system and academic performance, while neither mediated it alone](serial-mediation-perceptions-then-motivation-grading-performance.md) — related
 - [Feedback format does not significantly affect students’ decisions to access and review feedback messages](no-format-effect-feedback-review-rates.md) — related

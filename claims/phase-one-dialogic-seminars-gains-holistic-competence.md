@@ -49,7 +49,7 @@ Problems in the article itself, found on checking this page against it: The text
 
 ## Related Claims
 - [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — possibly the same claim (merge candidate)
-- [Holistic care competence scores rose from pre-test to post-test across all four dimensions in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — possibly the same claim (merge candidate)
+- [Higher baseline self-rated therapeutic relationship skills predicted slightly larger self-reported gains in holistic care competence in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — possibly the same claim (merge candidate)
 - [Self-reported therapeutic relationship skills rose primarily during Phase One, with no additional statistically significant gain after the simulation phase](relational-skills-gain-phase-one-only.md) — related
 - [Self-rated therapeutic relationship skills rose after online seminars, with no further significant rise after a simulation workshop](therapeutic-relationship-skills-phase-one-limited-gains.md) — related
 - [Oncology nursing professionals rated their holistic care competence higher again after an online simulation workshop that followed introductory seminars (n = 34)](phase-two-simulation-improved-holistic-competence.md) — a narrower finding that bears on this claim

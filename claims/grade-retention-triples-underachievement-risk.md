@@ -45,5 +45,4 @@ Regression models across Tables 2–4 show grade retention crude ORs of 9.47, 9.
 
 
 ## Related Claims
-- The association between delinquent behavior and poor grades attenuates after adjustment for stressful life events and lifestyle, remaining significant only for mathematics — related
 - [School-related challenges are the most detrimental type of stressful life event, predicting lower achievement, higher distress, and lower engagement](school-related-challenges-strongest-sle-predictor.md) — related

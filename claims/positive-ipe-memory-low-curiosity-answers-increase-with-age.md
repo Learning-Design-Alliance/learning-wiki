@@ -56,8 +56,6 @@ Trial-level Bayesian mixed-effects logistic regression on single-trial recall ac
 - [Higher curiosity is associated with better memory for the correct answer](curiosity-associated-with-better-memory.md) — related
 - [Generating a prediction before seeing the answer leads more facts to receive high-curiosity ratings than generating a relevant example](prediction-condition-more-high-curiosity-facts.md) — related
 - [Students with high curiosity achieved higher reading comprehension scores than students with low curiosity](high-curiosity-higher-reading-comprehension.md) — related
-- Students reported that information messages sent with supportive images increased their interest and helped recall — related
-- High-interest students outperformed medium- and low-interest students, while medium- and low-interest students did not differ — related
 - [Anticipatory activity in dopaminergic-circuit regions predicts later recall of trivia answers](anticipatory-activity-predicts-trivia-memory.md) — related
 - [Answers to high-curiosity trivia questions are recalled better than answers to low-curiosity questions](curiosity-state-improves-trivia-answer-recall.md) — related
 - [Interest value of reading materials predicts students' learning and memory at least as strongly as reading comprehension skill](interest-value-predicts-memory-reading-materials.md) — related

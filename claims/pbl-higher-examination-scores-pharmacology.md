@@ -56,16 +56,15 @@ Meta-analysis of 30 comparative studies involving 4119 participants reporting ex
 - [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — related
 - [Pooled PBL-vs-LBL effects show strong heterogeneity (I2 = 89.7%) attributed to different teachers, similar or same examination papers, and student groups over 100](heterogeneity-sources-pbl-cell-biology-meta-analysis.md) — related
 - [PBL improves total cell biology examination scores compared with LBL in Chinese medical education (pooled SMD 0.89)](pbl-beats-lbl-total-exam-scores-cell-biology.md) — related
-- [PBL improves comprehensive question scores compared with LBL (pooled SMD 0.53)](pbl-comprehensive-question-scores-smd-053.md) — related
-- [PBL is associated with higher overall DREEM medical educational environment scores than LBL in randomized trials](pbl-higher-dreem-than-lbl.md) — related
+- [Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)](pbl-comprehensive-question-scores-smd-053.md) — related
+- [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](pbl-higher-dreem-than-lbl.md) — related
 - [TBL pedagogy yields higher objective theoretical test scores than traditional LBL in Chinese pharmacy education](tbl-higher-theoretical-test-scores-than-lbl-chinese-pharmacy.md) — related
 - [PBL pharmacy students perform better on midterm examinations than students in traditional learning groups](pbl-better-midterm-exam-pharmacy.md) — related
 - [PBL yields higher course examination scores than LBL in introductory Chinese undergraduate medical courses](pbl-higher-examination-scores-chinese-medical-courses.md) — related
 - [PBL is more effective for laboratory courses than for theory courses in Chinese undergraduate medical education](pbl-more-effective-laboratory-than-theory-courses.md) — related
 - [No difference between PBL and traditional groups in subjective evaluations of pharmacy students](pbl-no-difference-subjective-evaluations.md) — related
 - [Heterogeneity among pooled PBL trials in Chinese pharmacy education is high (I2 = 93%)](pbl-pharmacy-meta-analysis-high-heterogeneity.md) — related
-- [The review attributes to a meta-analysis that PBL pharmacy students performed better on midterm (OR = 1.46) and final examinations (OR = 1.60) than traditional-learning students, with no difference in subjective evaluations](meta-analysis-pbl-pharmacy-exam-performance-advantage.md) — related
-- Active learning instruction produced significantly higher overall final exam scores than traditional lecture instruction in a preparatory-year writing and research course — related
+- [A pharmacy PBL course study cites a meta-analysis in which PBL students performed better on midterm (OR = 1.46) and final examinations (OR = 1.60) than traditional-learning students, with no difference in subjective evaluations](meta-analysis-pbl-pharmacy-exam-performance-advantage.md) — related
 - [Both PBL-CBL and traditional teaching groups improve theoretical and skills scores after the course](both-groups-improve-scores-after-course.md) — related
 - [MDT-CDIO integrated teaching yields higher theoretical assessment scores than traditional teaching in orthopedic clinical education](mdt-cdio-higher-theoretical-assessment-scores.md) — related
 - [RFPETM students scored significantly higher than TPETM students on online, midterm, experimental report, final, and composite pharmacology experimental course scores](rfpetm-higher-qelp-scores-than-tpetm.md) — a narrower finding that bears on this claim
@@ -81,10 +80,8 @@ Meta-analysis of 30 comparative studies involving 4119 participants reporting ex
 - [PBL effect sizes on examination scores increase with the methodological quality score of the included studies](pbl-effect-larger-higher-quality-studies.md) — related
 - [TBL produces significantly higher academic knowledge or clinical performance scores than LBL in nursing students across all seven trials reporting these outcomes](tbl-higher-academic-knowledge-clinical-performance-nursing.md) — related
 - [Senior medical students taught with the MF + CBL model scored higher on the aggregate final examination than students taught with LBL](mf-cbl-higher-final-exam-score.md) — related
-- [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](online-pbl-higher-test-gains-chinese-engineering.md) — a narrower finding that bears on this claim
+- [In a practical Chinese course for engineering students, test scores rose significantly from pre-test to post-test with online PBL (+8.27) but not with traditional online teaching (+2.775); the difference in gains was not tested](online-pbl-higher-test-gains-chinese-engineering.md) — a narrower finding that bears on this claim
 - [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](pbl-higher-achievement-research-methods-quasiexperiment.md) — related
-- [Pharmacy students achieved high learning scores on the project-based business canvas examination](high-project-based-learning-scores-canvas-exam.md) — related
 - [Online feedback practice yielded higher average final exam scores than face-to-face practice in engineering laboratory courses](online-feedback-practice-higher-final-scores.md) — related
-- [PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
-- [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related
-- [The gamified intervention yielded a 23.7% increase in pharmacology exam scores (Cohen's d = 1.2, 95% CI (1.0–1.5))](pharmaquest-237-percent-exam-increase.md) — related
+- [Students taught with PBL score higher on examinations than students taught by lecture in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
+- [Nursing interns taught with the I3E program scored higher on comprehensive clinical assessment and theoretical examinations than an earlier cohort taught conventionally](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related

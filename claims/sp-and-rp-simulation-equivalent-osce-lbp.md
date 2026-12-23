@@ -42,8 +42,8 @@ Intention-to-treat comparison of SP versus RP via a hierarchical generalized lin
 > "Table 2 shows that in both RP and SP, the final score increased, 0.66 and 0.59, respectively. When comparing the interventions, neither was superior (p-value 0.01, 95%CI − 0.21 to 0.23)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text labels 0.01 a p-value in 'p-value 0.01, 95%CI -0.21 to 0.23'; Table 2 shows it is the adjusted difference between groups.
 
 ## Related Claims
 - [OSCE-LBP scores increased within both the simulated-patient and role-playing simulation groups after the pedagogic process](osce-lbp-scores-increased-both-simulation-groups.md) — related
-- [Student self-confidence is higher after the SP module than after the peer role-play module (d = 0.37)](sp-module-higher-self-confidence-than-role-play.md) — related
+- [Students' self-rated counseling confidence was higher in the SP group than in the peer role-play group after the modules (d = 0.37), but it had also been higher before them](sp-module-higher-self-confidence-than-role-play.md) — related

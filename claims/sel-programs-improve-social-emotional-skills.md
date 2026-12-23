@@ -109,16 +109,12 @@ A systematic review of experimental and quasi-experimental studies of universal 
 - [The different elements of the Engagement Framework are interrelated in practice, with gains in one dimension reinforcing others](framework-elements-interrelated-in-practice.md) — related
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
 - [SEL Programs Improve Academic Achievement](sel-programs-improve-behavior-and-achievement.md) — related
-- Learning Genie effects on SEL outcomes were mixed, with Social and Emotional Development scores showing the greatest gains — a narrower finding that bears on this claim
 - [SEL can be improved by both short-term targeted interventions and longer-term strategies to improve school contextual factors](sel-improvable-short-and-long-term.md) — related
 - [Research on summer programs addresses their implementation, design, and efficacy for literacy, math, and social-emotional learning outcomes](summer-programs-research-implementation-design-efficacy.md) — related
 - [Teachers used Forms to support social-emotional learning through daily well-being check-ins and anonymous voice](forms-sel-checkins-anonymity.md) — a narrower finding that bears on this claim
-- Implementing specific SEL curricula can improve academic performance, including learning to read — related
 - [Social and emotional competence can be enhanced through explicit instruction, teaching practices, and curriculum integration](sel-classroom-approaches-three-types.md) — a narrower finding that bears on this claim
-- Emotions form a critical piece of how, what, when, and why people learn, so education should leverage the emotional aspects of learning — related
 - [Schoolwide SEL programs are associated with long-term achievement gains, with multiple meta-analyses estimating an 11-percentile-point gain on average for participating students](schoolwide-sel-meta-analytic-11-percentile-achievement-gain.md) — related
 - [Schools adopting a whole child approach are reported to see improved attendance, engagement, health, and academic performance](whole-child-approach-improved-outcomes.md) — related
-- Compared with non-participants, nearly 24% more students who participated in schoolwide SEL programs exhibited increased pro-social behaviors and reported decreased distress — related
 - [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](sel-effects-moderators-implementation-delivery.md) — related
 - [A 2017 meta-analysis found SEL program participation associated with a 6% increase in high school and an 11% increase in college graduation rates](sel-meta-analysis-graduation-increases.md) — related
 - [SEL programs are associated with an 11 percentile-point improvement in academic performance](sel-programs-improve-academic-performance.md) — related
@@ -138,7 +134,7 @@ A systematic review of experimental and quasi-experimental studies of universal 
 - [SEL programs implemented well show positive impacts on targeted skills and academic outcomes, including meta-analytic support](sel-programs-academic-outcomes.md) — a broader claim this one bears on
 - [A prior meta-analysis suggested primary school classroom management programs had a small, statistically significant effect on most outcomes, with stronger effects for interventions focused on social-emotional development and teacher development](korpershoek-2016-classroom-management-programs-small-effects.md) — related
 - [The SACD consortium evaluation of seven elementary SEL programs found no differences between intervention and control groups over three years](sacd-consortium-null-effects.md) — reports the opposite
-- [Universal school-based SEL programs produce statistically significant positive effects on social-emotional and related outcomes, per two comprehensive meta-analyses](sel-meta-analyses-significant-positive-effects.md) — a broader claim this one bears on
+- [Students in universal school-based SEL programs had significantly better social-emotional and related outcomes than non-participants, per two comprehensive meta-analyses that included non-randomised studies](sel-meta-analyses-significant-positive-effects.md) — a broader claim this one bears on
 - [Social-emotional skill impacts are smaller, on average, than cognitive skill impacts](se-impacts-smaller-than-cognitive.md) — related
 - [Teachers' ratings of students' social and emotional learning rose significantly more in PROMEHS classes than in control classes in a six-country quasi-experimental study](promehs-increases-sel-competence.md) — a narrower finding that bears on this claim
 - [At follow-up the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls](s4l-negative-effects-t2-three-outcomes.md) — related
@@ -150,4 +146,4 @@ A systematic review of experimental and quasi-experimental studies of universal 
 - [Research cited in the article links SEL programs to improved student behavior and achievement and supportive classroom climates to reduced teacher burnout](sel-programs-student-teacher-outcomes-evidence.md) — related
 - [Active methodologies in Basic Education improve student performance and academic achievement and foster emotional development](active-methodologies-performance-and-emotional-gains.md) — related
 - [Social-emotional learning and behaviour programmes in Nordic ECEC tend to yield small to moderate benefits, contingent on staff stress levels, implementation fidelity, and contextual fit](sel-programmes-small-moderate-benefits-contingent.md) — related
-- [The intervention produced significant effects across all three empathy subdimensions, with moderate effects on cognitive empathy and large effects on emotional and behavioral empathy](drama-literature-empathy-subdimension-effects.md) — a narrower finding that bears on this claim
+- [Fourth-graders in a class given an inclusive-literature and drama program rated themselves higher than a comparison class on cognitive, emotional, and behavioral empathy, with a smaller difference on cognitive empathy](drama-literature-empathy-subdimension-effects.md) — a narrower finding that bears on this claim

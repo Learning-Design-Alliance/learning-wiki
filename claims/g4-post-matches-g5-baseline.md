@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Post-intervention G4 scores were statistically indistinguishable from G5 baseline scores, indicating the course elevated pre-clinical students toward internship levels
-description: Post-intervention G4 scores were statistically indistinguishable from G5 baseline scores, indicating the course elevated pre-clinical students toward internship levels
+title: "After the course, pre-clinical (G4) students’ test scores did not differ significantly from the baseline scores of students already in clinical internships (G5); equivalence was not tested and there was no control group"
+description: "After the course, pre-clinical (G4) students’ test scores did not differ significantly from the baseline scores of students already in clinical internships (G5); equivalence was not tested and there was no control group"
 id: g4-post-matches-g5-baseline
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Post-intervention G4 scores were statistically indistinguishable from G5 baseline scores, indicating the course elevated pre-clinical students toward internship levels
+# After the course, pre-clinical (G4) students’ test scores did not differ significantly from the baseline scores of students already in clinical internships (G5); equivalence was not tested and there was no control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

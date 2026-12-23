@@ -47,13 +47,6 @@ Mann-Whitney U comparison of pre-test scores in the quasi-experiment (control me
 ## Related Claims
 - [Both the graphic-novel and traditional-activity groups improved significantly from pre-test to post-test, with a larger gain in the experimental group](both-groups-significant-pre-post-gains-graphic-novel-larger.md) — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
-- TPS and Non-TPS groups did not differ significantly on pretest CT scores but did differ significantly on posttest overall CT scores — related
-- The experimental and control groups were homogeneous in teaching methods achievement at the start of the experiment — related
-- Before the intervention, experimental and control groups showed no significant difference in water-cycle mental model levels — related
-- At the start of the experiment the experimental and control groups did not differ significantly in their stated desire to join extracurricular public work — related
-- SL and traditional groups were equivalent in speaking achievement at pre-test — related
-- The experimental and control groups differed significantly on pre-test scores before instruction — reports the opposite
 - [The mentoring and conventional groups did not differ significantly in pedagogical knowledge at pretest.](mentoring-pretest-no-significant-difference.md) — related
-- No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence — related
 - [The control and experimental groups were equivalent in academic achievement at pretest](sags-groups-equivalent-pretest.md) — related
 - [The graphic-organizer treatment group improved significantly from pretest to posttest while the traditional-method control group did not](go-treatment-significant-prepost-gain-fractions.md) — related

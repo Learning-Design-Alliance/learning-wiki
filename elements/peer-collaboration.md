@@ -80,7 +80,7 @@ Collaboration supports learning when it forces learners to articulate reasoning 
 - [High challenge dyads show an isolated bi-directional cycle between social challenge and off-task activities, while low challenge dyads' challenges feed into metacognitive activities](../claims/challenge-off-task-vicious-cycle-high-challenge.md) [~W]
 - [Specific teamwork challenges hinder development of mutual trust and shared mental models in a hackathon CSCL setting](../claims/challenges-hinder-mutual-trust-shared-mental-models.md) [~W]
 - [Much bodily-material coordination in touchscreen collaboration occurs in the space off the screen](../claims/bodily-material-interaction-off-screen.md) [~W]
-- [Collaborative inquiry learners obtain significantly higher post-test overall scores than individual learners](../claims/collaborative-inquiry-outperforms-individual-overall.md) [+W]
+- [Collaborative inquiry learners had significantly higher overall post-test scores than individual learners from a separate experiment](../claims/collaborative-inquiry-outperforms-individual-overall.md) [+W]
 - [In CLL, teachers perceive a trust erosion cycle, AI dominance in groups, collaborative hollowing, and a counselor's dilemma](../claims/cll-four-ethical-tensions.md) [-W]
 - [Homogeneous CS-major groups reported higher CPSE in collaborative programming than homogeneous non-CS and heterogeneous groups, with no significant difference between the latter two](../claims/cpse-cs-major-groups-higher-collaborative.md) [~W]
 - [All student groups benefited equally in inquiry skills improvement after Web-based collaborative inquiry, with no significant effects of gender, achievement level, or academic track](../claims/equal-inquiry-skills-gains-all-groups.md) [+W]

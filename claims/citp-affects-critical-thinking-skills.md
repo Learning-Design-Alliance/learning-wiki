@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The CITP learning model affects class X students' critical thinking skills on Ecosystem material compared with conventional learning"
-description: "The CITP learning model affects class X students' critical thinking skills on Ecosystem material compared with conventional learning"
+title: "Class X students taught Ecosystem material with the CITP learning model had higher adjusted critical thinking scores than conventionally taught students, though the article's own tests conflict on significance"
+description: "Class X students taught Ecosystem material with the CITP learning model had higher adjusted critical thinking scores than conventionally taught students, though the article's own tests conflict on significance"
 id: citp-affects-critical-thinking-skills
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The CITP learning model affects class X students' critical thinking skills on Ecosystem material compared with conventional learning
+# Class X students taught Ecosystem material with the CITP learning model had higher adjusted critical thinking scores than conventionally taught students, though the article's own tests conflict on significance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` ANCOVA showed the learning model significantly affected students' critical thinking skills (p<0.05), with a post hoc mean difference of 16.03 points favoring CITP, though the LSD test reported no significant difference between the two models. [→ Rumahlatu 2020](#rumahlatu-2020)
+`q2 i?` In a quasi-experiment with intact classes, ANCOVA showed a significant difference between learning models in students' critical thinking skills (p<0.05), with a post hoc mean difference of 16.03 points favoring CITP, though the LSD test reported no significant difference between the two models. [→ Rumahlatu 2020](#rumahlatu-2020)
 
 ## Evidence
 
@@ -42,17 +42,17 @@ Quasi-experimental ANCOVA on critical thinking skills measured with a modified c
 > "Table 4 shows that the learning model affects students' critical thinking skills (p<sig. 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Every ANCOVA is highly significant (F from 275 to 3578) while the post hoc LSD test on the same two groups is reported as not significantly different, which cannot both hold; the scientific-attitudes ANCOVA (F = 3578, covariate with 0 df and 0 sum of squares) is not a valid table.
 
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The CITP learning model affects class X students' cognitive learning results on Ecosystem material compared with conventional learning](citp-affects-cognitive-learning-results.md) — related
-- [The CITP learning model affects class X students' creative thinking skills on Ecosystem material compared with conventional learning](citp-affects-creative-thinking-skills.md) — related
-- [The CITP learning model affects class X students' scientific attitudes on Ecosystem material compared with conventional learning](citp-affects-scientific-attitudes.md) — related
-- [The CITP learning model affects class X students' metacognitive skills on Ecosystem material compared with conventional learning](citp-affects-metacognitive-skills.md) — related
-- [The CITP learning model affects class X students' retention of Ecosystem material two weeks after learning compared with conventional learning](citp-affects-retention.md) — related
+- [Class X students taught Ecosystem material with the CITP learning model had higher adjusted cognitive learning scores than conventionally taught students, though the article's own tests conflict on significance](citp-affects-cognitive-learning-results.md) — related
+- [Class X students taught Ecosystem material with the CITP learning model had higher adjusted creative thinking scores than conventionally taught students, though the article's own tests conflict on significance](citp-affects-creative-thinking-skills.md) — related
+- [Class X students taught Ecosystem material with the CITP learning model had higher adjusted observed scientific attitude scores than conventionally taught students, though the article's own tests conflict on significance](citp-affects-scientific-attitudes.md) — related
+- [Class X students taught Ecosystem material with the CITP learning model had higher adjusted metacognitive skill scores than conventionally taught students, though the article's own tests conflict on significance](citp-affects-metacognitive-skills.md) — related
+- [Class X students taught Ecosystem material with the CITP learning model had higher adjusted retention scores two weeks after learning than conventionally taught students, though the article's own tests conflict on significance](citp-affects-retention.md) — related
 - [Pre-service teachers taught with the QASEE model achieve higher critical thinking scores than those taught with RQA or conventional learning](qasee-higher-critical-thinking-than-rqa-conventional.md) — related
 - [DSI alone improves critical thinking skills more than conventional instruction](dsi-beats-conventional-critical-thinking.md) — related
 - [The interaction between learning model and academic ability significantly affects pre-service teachers' critical thinking skills](learning-by-academic-ability-interaction-critical-thinking.md) — related

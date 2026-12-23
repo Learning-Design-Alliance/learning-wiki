@@ -46,10 +46,9 @@ The review's synthesis of controlled studies found that "most studies with contr
 
 
 ## Related Claims
-- PBL is the most investigated active teaching methodology in undergraduate dentistry, followed by flipped classroom and gamification — related
 - [PBL and flipped classrooms frequently show better post-test performance and knowledge retention than traditional methods](pbl-flipped-better-post-test-performance.md) — reports the opposite
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — a narrower finding that bears on this claim
-- [Manikin-based simulation produced equal or superior competency outcomes versus traditional clinical practice, except in the Patient Safety domain](manikin-simulation-competency-versus-clinical.md) — related
+- [Manikin-simulation students scored higher than a traditional clinical group in communication and several other competency domains, with no significant difference in Patient Safety](manikin-simulation-competency-versus-clinical.md) — related
 - [Across the reviewed studies, simulation-based interventions consistently improved paediatric undergraduate learning outcomes, including clinical reasoning, procedural skills and confidence](sbe-consistently-improved-paediatric-ume-outcomes.md) — reports the opposite
 - [Experiential learning in authentic clinical environments (community engagement, home visits, outreach rotations) was reported to produce the greatest positive impact on student attitudes, confidence, and perceived competence, but is the most resource-intensive](experiential-learning-greatest-impact-geriatric-dentistry.md) — related
 - [Telesimulation and remote-facilitated paediatric simulation achieved outcomes comparable to in-person training](telesimulation-comparable-in-person-outcomes.md) — related
@@ -58,13 +57,11 @@ The review's synthesis of controlled studies found that "most studies with contr
 - [Neonatal resuscitation VR gamification showed no significant anxiety improvement over simulation and control groups](neonatal-resuscitation-vr-no-significant-anxiety-gain.md) — a narrower finding that bears on this claim
 - [Technology-enhanced simulation may result in superior retention of clinical knowledge and skills compared to traditional teaching methods alone, with durable retention for months to years](simulation-improves-knowledge-retention.md) — related
 - [Significant improvements in confidence, performance, management, communication, anxiety and knowledge scores were reported following ISS, but four controlled comparisons found no significant difference versus control or comparison training](iss-ntos-outcomes-mixed-controlled-comparisons.md) — related
-- [Flipped and traditional groups did not differ in basic technology competencies](flipped-classroom-no-technology-competency-difference.md) — a narrower finding that bears on this claim
-- No significant difference was found between the traditional-method control group and the VRS experimental group on any of five phlebotomy performance metrics measured on actual patients — a narrower finding that bears on this claim
 - [Active learning is perceived by nursing students and educators to enhance confidence, engagement, knowledge retention, and clinical reasoning](active-learning-enhances-nursing-outcomes-perceptions.md) — reports the opposite
 - [Subjective confidence and safety do not differ significantly between training formats despite performance differences](ldhf-als-no-confidence-difference.md) — a narrower finding that bears on this claim
 - [The review reports domain-specific benefits of VR over traditional teaching approaches in road safety, basketball, Hajj training and abstract subjects](vr-domain-specific-benefits-over-traditional-teaching.md) — related
 - [Flipped classroom shows mixed effects on undergraduate nursing students' assessment performance, with several studies reporting improvement and others no influence](flipped-classroom-mixed-assessment-performance-nursing.md) — related
-- [Most comparative studies report PBL superior or equal to traditional methods for learning and knowledge acquisition, with heterogeneous designs](pbl-academic-performance-mostly-favorable.md) — reports the opposite
+- [Most studies measuring learning and knowledge acquisition report PBL superior or equal to traditional methods, with heterogeneous designs](pbl-academic-performance-mostly-favorable.md) — reports the opposite
 - [Students using an AI-enhanced virtual laboratory achieved significantly superior post-test knowledge scores compared to traditional laboratory students](ai-virtual-lab-superior-knowledge-scores.md) — related
 - [Active learning interventions in engineering higher education show mostly positive learning outcomes, with subject-related knowledge the most studied outcome](active-learning-outcomes-mostly-positive-subject-knowledge.md) — related
 - [Studies comparing TBL with traditional lectures consistently reported better learning outcomes and knowledge retention in Iranian medical universities, with three exceptions](tbl-iran-better-learning-outcomes-vs-lecture.md) — related

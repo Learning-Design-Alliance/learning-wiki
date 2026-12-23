@@ -61,7 +61,7 @@ Analysis of variance on verbatim retention in Experiment 2's three groups reveal
 > "An ANOVA con- ducted on the verbatim retention data revealed no significant differences among the groups, F(2, 41) \< 1, MSe = .011, ns."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Experiment 1 recall interaction, F(1, 32) = 4.513, is printed as p < .02 but gives about p = .04; still significant.
 
 ## Related Claims
 - [Labeled illustrations improved problem-solving transfer but not verbatim recognition in Experiment 1](labeled-illustrations-transfer-not-recognition-exp1.md) — related

@@ -49,7 +49,7 @@ Descriptive comparison of retention means from the same quasi-experiment (experi
 
 ## Related Claims
 - [Creative drama instruction shows no statistically significant effect on retention of social studies knowledge five weeks after instruction](creative-drama-no-significant-retention-effect.md) — possibly the same claim (merge candidate)
-- [Creative drama instruction produces significantly more positive attitudes towards social studies than traditional instruction when pre-test attitudes are controlled](creative-drama-improves-attitude-towards-social-studies.md) — related
-- [Creative drama instruction produces significantly higher social studies achievement than traditional instruction when pre-test scores are controlled](creative-drama-improves-social-studies-achievement.md) — related
-- [In the creative drama group, students interacted more intensely, listened more diligently, and showed more harmonious and enthusiastic behavior than in the comparison groups](creative-drama-group-more-interaction-enthusiasm.md) — related
+- [Fourth graders taught with creative drama reported more positive attitudes towards social studies than traditionally taught classes, after adjusting for pre-test attitudes](creative-drama-improves-attitude-towards-social-studies.md) — related
+- [Fourth graders taught with creative drama scored higher on a social studies post-test than traditionally taught classes, after adjusting for pre-test scores](creative-drama-improves-social-studies-achievement.md) — related
+- [The author's impression was that students in the creative drama group interacted, listened and cooperated more, and with more enthusiasm, than the comparison groups; none of this was measured](creative-drama-group-more-interaction-enthusiasm.md) — related
 - [Treatment groups' retention means were descriptively higher than the comparison group's despite no significant difference](descriptive-retention-mean-advantage-egis.md) — related

@@ -42,12 +42,11 @@ Randomised comparative study in which 40 first-year prosthodontic residents were
 > "The theoretical examination score was 90.2 ± 3.1 in the experimental group, compared with 82.3 ± 3.8 in the control group (t = 7.215, P < 0.001, Cohen’s d = 2.28, 95% CI: 1.46–3.10)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The control group's competency attainment (14/20, 70%) cannot be right: it required DOPS >= 4.0, practical >= 88 and theory >= 85, yet the control means are 3.2 (SD 0.4), 84.1 (SD 3.3) and 82.3 (SD 3.8). The article also reports control-group baseline-to-end changes in practical and DOPS scores while stating that these "could not be calculated".
 
 ## Related Claims
 - [Within the experimental group, longitudinal assessments from baseline through mid-rotation to post-rotation showed progressive improvement across theoretical, practical, and DOPS scores](mes-dops-longitudinal-within-group-improvement.md) — related
 - [Residents in the integrated MES and DOPS programme scored higher on the 100-point practical examination than residents receiving traditional apprenticeship training](mes-dops-programme-higher-practical-examination-score.md) — related
 - [Residents in the integrated programme scored higher on the end-of-rotation summative DOPS assessment and improved more from baseline DOPS than residents in traditional apprenticeship training](mes-dops-programme-higher-summative-dops-score.md) — related
 - [At end of rotation the experimental group's lowest DOPS dimension was communication and informed consent, which was nonetheless significantly higher than in the control group](dops-dimension-profile-communication-lowest-but-exceeds-control.md) — related
-- [The competency attainment rate was higher in the integrated MES and DOPS group (95.0% vs. 70.0%) than in the control group](mes-dops-competency-attainment-rate-95-versus-70.md) — related
 - [Experimental-group residents rated the largest satisfaction difference on feedback effectiveness, scoring DOPS feedback and radar charts favourably](mes-dops-feedback-effectiveness-satisfaction-advantage.md) — related

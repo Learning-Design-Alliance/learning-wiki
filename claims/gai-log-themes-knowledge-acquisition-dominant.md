@@ -46,7 +46,7 @@ Thematic analysis of 364 GAI interaction logs collected during the six-week expe
 
 
 ## Related Claims
-- [Case analysis assistance and Socratic dialogue simulation dominated GenAI usage, and dialogue-based interaction patterns were associated with better outcomes than passive use](genai-usage-patterns-dialogue-effective.md) — related
+- [Case analysis assistance and Socratic dialogue simulation were the most common GenAI uses in a property law course, and the author judged dialogue-based use more effective than passive use without testing it](genai-usage-patterns-dialogue-effective.md) — related
 - [Student chatbot queries were overwhelmingly task-oriented initial inquiries, dominated by definition requests and pasted assignment questions rather than iterative critique](initial-inquiry-dominates-chatbot-question-types.md) — related
 - [Dashboard use shifts learner-GenAI dialogue toward reflective, evaluative questioning rather than transactional information-seeking](srl-lad-shifts-dialogue-reflective-evaluative.md) — related
 - [Student follow-up questions cluster into five engagement categories, with feedback-focused questions most common](follow-up-questions-five-engagement-categories.md) — related

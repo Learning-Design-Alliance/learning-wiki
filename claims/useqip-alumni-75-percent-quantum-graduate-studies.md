@@ -49,4 +49,3 @@ Digital survey of publicly available information (professional websites, LinkedI
 - [Most USEQIP alumni report the program strongly influenced their academic or career path, with in-person cohorts reporting the most influence](useqip-alumni-survey-career-influence.md) — related
 - [Over 91% of USEQIP students from 2022-2025 secured a paid research internship](useqip-internship-placement-rate.md) — related
 - [Over 75% of former Feynman Academy interns remained involved in quantum-related work at the time of the review.](feynman-interns-75-percent-quantum-work.md) — related
-- All six Quantum Scholars participants intended to continue into graduate study, while QRX participants' post-program dispositions toward graduate study were more varied and employment-focused — related

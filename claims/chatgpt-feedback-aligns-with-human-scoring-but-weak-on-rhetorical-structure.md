@@ -45,7 +45,7 @@ Mixed-methods comparison in which 30 first-year EAP students each submitted two 
 > "The findings suggest that while ChatGPT-3.5 consistently identified surface-level issues and demonstrated close alignment with human scoring, it was less effective in addressing rhetorical structure and contextual nuance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Chain-of-thought prompting yields higher-quality GenAI feedback on argumentative essays than Zero-shot prompting and teacher feedback](cot-prompting-higher-feedback-quality-than-zero-shot-and-teacher.md) — related

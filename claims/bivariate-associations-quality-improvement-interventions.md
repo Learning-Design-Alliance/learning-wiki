@@ -47,5 +47,4 @@ Bivariate logistic regressions preceding the multivariate models in the Results 
 ## Related Claims
 - [Children managed by a Health Extension Worker who attended a performance review and clinical mentoring meeting had about eight times the odds of being correctly managed for iCCM illnesses](prcmm-attendance-associated-correct-management.md) — related
 - [Health Extension Workers who received follow-up training within eight weeks of iCCM training were significantly more likely to manage children correctly](follow-up-training-associated-correct-management.md) — related
-- About 64% of observed sick children were correctly managed for major iCCM illnesses in the surveyed health posts — related
 - [Routine supportive supervision on iCCM was not significantly associated with correct management of childhood illness](routine-supervision-not-associated-correct-management.md) — related

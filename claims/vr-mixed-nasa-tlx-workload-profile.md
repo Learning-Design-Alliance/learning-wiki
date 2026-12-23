@@ -65,4 +65,3 @@ NASA Task Load Index administered after the physical drilling task to both group
 - [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
 - [Volumetric playback significantly reduced mental workload, effort, and frustration compared with the avatar cue, but not compared with non-embodied cues](volumetric-reduced-workload-versus-avatar.md) — related
 - [VR and physical cockpit training produce equivalent error rates and equivalent Raw TLX subscales except frustration](vrfs-pfs-equivalent-error-workload.md) — related
-- [The VR tool reduced self-reported mental effort compared with the multimedia lecture (d = 2.45)](vr-mpcp-reduced-mental-effort.md) — related

@@ -42,7 +42,7 @@ Within-participant paired analysis in a nonrandomized one-group pre–post study
 > "The signed‐rank test used 155 nonzero differences and yielded W = 3762, |Z| = 4.099, p < 0.001. The rank‐biserial correlation was 0.378 (95% bootstrap CI 0.204–0.543)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article gives two different data-collection periods (1 October to 30 December 2025 in the design section, 1 March to 15 May 2026 in the ethics section), and the ethics approval letter (10 February 2026) postdates the first. The printed statistics are consistent.
 
 ## Related Claims
 - [Self-rated CVC competence increased across all 8 domains after technology-enhanced multimodal training (within-resident, uncontrolled)](self-rated-cvc-competence-increased-multimodal-training.md) — related

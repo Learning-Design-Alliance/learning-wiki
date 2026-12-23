@@ -62,10 +62,10 @@ Tukey HSD post hoc testing compared conditions; the article reports written-cond
 > "the argumentation essay scores of students who were in the written condition showed a significantly higher increase than the argumentation essays of students who were in the condition that received unwritten online peer feedback with a p value of <0.001"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed statistics cannot be right: 270 students in three conditions are reported with F(1, 48) and F(1, 50) (three conditions need 2 numerator df), F(1, 50) = 4.44 is given as p < 0.001 (it is about .04; the table prints 0.01), and essay and feedback F values differ by 1.00 between text and table.
 
 ## Related Claims
-- [Online peer feedback increased domain-specific knowledge, with written and managed conditions outperforming the unwritten condition](online-peer-feedback-increases-domain-specific-knowledge.md) — related
+- [Written and managed online peer feedback conditions showed higher domain-specific knowledge than the unwritten condition](online-peer-feedback-increases-domain-specific-knowledge.md) — related
 - [Peer feedback quality was highest in the written condition, followed by the managed condition, then the unwritten condition](written-peer-feedback-condition-superior-feedback-quality.md) — related
-- [Online peer feedback intervention significantly improved argumentative essay quality from the draft phase to the revision phase](online-peer-feedback-improves-argumentative-essay-quality.md) — related
+- [Argumentative essay scores rose from draft to revision after online peer feedback, in a study where every condition received peer feedback](online-peer-feedback-improves-argumentative-essay-quality.md) — related
 - [Feedback source does not significantly affect revised essay quality once initial draft quality is controlled](feedback-source-no-effect-on-revision-outcomes.md) — reports the opposite

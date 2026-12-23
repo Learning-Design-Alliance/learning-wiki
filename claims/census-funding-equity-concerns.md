@@ -46,5 +46,4 @@ The brief's overview reports that the cost-containment model "has raised concern
 
 ## Related Claims
 - [Census funding is viewed as a cost-containment approach for special education finance](census-funding-viewed-as-cost-containment.md) — related
-- Capitation-based special education finance was associated with a rising share of local funding — related
 - [Disability rates tended to fall following state special education capitation finance reforms](disability-rates-fall-after-capitation-reforms.md) — related

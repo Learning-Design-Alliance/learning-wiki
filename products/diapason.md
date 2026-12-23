@@ -24,7 +24,7 @@ Diapason is a free, password-protected web-based psycho-educational program deve
 ### Claims
 
 - [Total errors in the five-step usability task remained similar between website versions v1.1 and v1.2 despite other improvements](../claims/diapason-errors-remained-similar-across-versions.md) [+W]
-- [Iterative usability improvements between website versions v1.1 and v1.2 reduced task completion time and requests for help among older adult users](../claims/diapason-usability-iteration-reduced-time-and-help-requests.md) [+W]
+- [Older adults testing a website version revised after usability testing completed tasks faster and asked for help less than a separate group testing the earlier version](../claims/diapason-usability-iteration-reduced-time-and-help-requests.md) [+W]
 - [Knowledge and self-efficacy in COVID-19 caregiving increased after a self-learning software intervention](../claims/self-learning-software-increased-covid-caregiving-knowledge.md) [+W]
 
 ## Related Products and Programmes

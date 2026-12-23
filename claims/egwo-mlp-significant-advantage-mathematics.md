@@ -65,5 +65,4 @@ Statistical test results (Table 5) report significant rank-sum differences for E
 
 
 ## Related Claims
-- The shrinking, resilient surrounding, and weighted candidate mechanisms accelerate convergence, avoid local stagnation, and balance exploration and exploitation — related
 - [For Portuguese achievement prediction, EGWO-MLP obtains the lowest test error and standard deviation and outperforms most compared models](egwo-mlp-lowest-test-error-portuguese.md) — related

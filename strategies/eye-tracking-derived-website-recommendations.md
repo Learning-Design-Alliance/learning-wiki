@@ -17,7 +17,7 @@ sources:
 # Derive website recommendations for orientation, structure, optimisation and comprehensibility from a combined eye-tracking and questionnaire study
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's stated application of its method choice is that researchers and web designers can derive recommendations covering four aspects of a website: orientation, structure, optimisation and comprehensibility. The article states that "The selected choice of methods enables researchers and web designers to derive recommendations for the orientation, structure, optimisation and comprehensibility of a website", making the eye-tracking-plus-survey procedure an implementable recipe for website improvement.
@@ -38,7 +38,6 @@ The article's stated application of its method choice is that researchers and we
 
 ## Claims
 
-- [Combining task-oriented eye tracking with a subsequent questionnaire yields tangible indications of test users' search patterns and their appraisal of usability and web design](../claims/eye-tracking-survey-yields-search-pattern-indications.md) [+W]
 - [On the educational institute website, most course-search tasks were accomplished effectively and efficiently with positive user feedback, yet improvement potential was detected in the images and the location of the search field](../claims/website-tasks-effective-but-images-search-field-improvable.md) [+W]
 
 ## Related Strategies

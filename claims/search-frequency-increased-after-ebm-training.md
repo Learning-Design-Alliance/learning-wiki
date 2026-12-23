@@ -46,16 +46,14 @@ Pre-post evaluation of information-seeking behaviors among final-year medical st
 
 ## Related Claims
 - [Exposure to a 14-session EBM intervention was associated with higher confidence in critical appraisal skills among medical students (M5 EBM 17.1 vs. M5 non-EBM 8.4, P<0.001)](ebm-exposure-higher-appraisal-confidence.md) — related
-- [After a multifaceted information-skills elective, medical students scored higher on search-related tasks than before it, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — related
+- [Medical students scored higher on search-related tasks after a multifaceted information-skills course than before it, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — related
 - [A two-hour single intervention on Medline searching led intervention students to have fewer search errors and higher quality searches than control students](medline-searching-intervention-fewer-errors.md) — related
 - [A multifaceted EBM course for pharmacy students significantly improved overall EBM test scores (11.4 vs. 12.6, P<0.0001)](pharmacy-ebm-workshop-test-score-gain.md) — related
 - [A multifaceted EBM course for medical students produced a mean pre-post Fresno test difference of 92.8 points (P<0.001)](barghouti-fresno-mean-difference-92-8.md) — related
-- [A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
-- [An online EBM course integrated with clinical clerkships significantly improved question development, sources of evidence, and search strategies scores among medical students](online-ebm-course-domain-gains.md) — related
+- [Medical students' Berlin questionnaire and Fresno test scores rose significantly over two and three years of a longitudinal multifaceted EBM curriculum](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
+- [Medical students scored higher on question development, sources of evidence, and search strategies after an online EBM course run alongside clinical clerkships than before it](online-ebm-course-domain-gains.md) — related
 - [A single two-hour EBM literature searching workshop did not significantly improve medical students' overall EBM literature searching skills at one week (10.51 vs. 10.50, P=0.99)](single-workshop-no-literature-searching-gain.md) — related
-- A single experiment-based session within a lecture-dominated course produces no significant overall learning gains on a post-experiment questionnaire — related
 - [Patient-education knowledge scores rose from pre-test to post-test in all three student groups after theoretical training alone, in a pre-post study with no comparison group](theoretical-training-improves-knowledge-all-groups.md) — related
 - [EBM-trained students use PubMed/Medline, Medscape and the Cochrane Library significantly more, while use of Google, Google Scholar and Wikipedia does not differ](ebm-training-increases-database-use.md) — related
 - [Medical postgraduate students' attitude scores toward online literature searching rose from before to after a 4-month literature search training course in a single-group pre-post study without a comparison group](training-improves-attitudes-toward-online-searching.md) — related
-- Self-reported EBP tool use is moderate: 53.1% read 2-5 articles monthly and 39.7% searched PubMed/MedLine 2-5 times per month — related
 - [Residents' literature searching and use of evidence-based resources increased significantly from PGY-1 to PGY-3](literature-searches-resources-increase-residency.md) — related

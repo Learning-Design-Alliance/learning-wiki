@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Human-AI tutoring is associated with a 36% rise in IXL skill proficiency, but the gap widened in favor of reactively tutored students (difference-in-differences preprint)"
-description: Human-AI tutoring is associated with a 36% rise in IXL skill proficiency, but the gap widened in favor of reactively tutored students (difference-in-differences preprint)
+title: "IXL skill proficiency was 36% higher in the human-AI tutoring period than in the earlier AI-only period, and the lead of reactively tutored students grew significantly only in the full sample"
+description: "IXL skill proficiency was 36% higher in the human-AI tutoring period than in the earlier AI-only period, and the lead of reactively tutored students grew significantly only in the full sample"
 id: human-ai-tutoring-skill-proficiency-gap-widens
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Human-AI tutoring is associated with a 36% rise in IXL skill proficiency, but the gap widened in favor of reactively tutored students (difference-in-differences preprint)
+# IXL skill proficiency was 36% higher in the human-AI tutoring period than in the earlier AI-only period, and the lead of reactively tutored students grew significantly only in the full sample
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -37,8 +37,8 @@ sources:
 <!-- title before 2026-10-15: Human-AI tutoring increases IXL skill proficiency by 36%, but the proficiency gap widens in favor of reactively tutored students -->
 
 ## Subclaims
-`q2 i?` Human-AI tutoring significantly improved student skill proficiency in IXL (36% in the IK bandwidth; +6.10 skills, p<.001). [→ Ashish Gurung 2026](#ashish-gurung-2026)
-`q2 i?` Despite improvements for both groups, the skill proficiency gap widened by 3.69 skills (14.79%), with the reactive group demonstrating greater proficiency than the proactive group. [→ Ashish Gurung 2026 (2)](#ashish-gurung-2026-2)
+`q2 i?` Student skill proficiency in IXL was significantly higher in the human-AI tutoring period than in the earlier AI-only period (36% in the IK bandwidth; +6.10 skills, p<.001). [→ Ashish Gurung 2026](#ashish-gurung-2026)
+`q2 i?` Both groups rose and the reactive group stayed ahead; the authors print a widening of 3.69 skills (14.79%), but the group-by-period estimate was -1.52 skills and not significant in the IK bandwidth, and -2.56 and significant in the full sample. [→ Ashish Gurung 2026 (2)](#ashish-gurung-2026-2)
 
 ## Evidence
 
@@ -58,15 +58,15 @@ Ashish Gurung, Ge Gao, Jordan Gutterman, Danielle R. Thomas, Shivang Gupta, Lee 
 
 `q2 · i?` · `causal · r2`
 
-DiD comparison of proactive versus reactive groups on IXL skill proficiency (Table 6). The article reports the "proficiency gap widened by 3.69 skills (14.79%)" favoring the reactive group; the proactive group had lower baseline proficiency (-2.17, p=.067 in the IK bandwidth).
+DiD comparison of proactive versus reactive groups on IXL skill proficiency (Table 6). The article reports the "proficiency gap widened by 3.69 skills (14.79%)" favoring the reactive group; the proactive group had lower baseline proficiency (-2.17, p=.067 in the IK bandwidth). The 3.69 equals that baseline gap plus Table 6's interaction (-1.52, not significant), so it is the later gap rather than the widening.
 
 > "Following the introduction of human support, despite improvements for both groups, the proficiency gap widened by 3.69 skills (14.79%), with the reactive group demonstrating greater proficiency than their proactive peers."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says the skill-proficiency gap widened by 3.69 skills, but Table 6 gives an interaction of -1.52 (not significant); 3.69 is the baseline gap (2.17) plus that estimate.
 
 ## Related Claims
-- [Introducing human-AI tutoring improves relative MAP academic growth by 61% over an AI-only baseline within the IK bandwidth](human-ai-tutoring-improves-map-growth-over-ai-only.md) — related
-- [Human-AI tutoring increases IXL time on task by 25% with no significant difference between proactive and reactive groups](human-ai-tutoring-increases-time-on-task.md) — related
-- [Proactive tutoring produced larger relative MAP growth than reactive tutoring on average (75% marginally significant in the IK bandwidth)](proactive-tutoring-larger-relative-map-growth.md) — reports the opposite
-- [At the median cutoff, proactive and reactive tutoring show no significant difference in MAP growth, with proactive benefits increasing for students farther below the cutoff](didc-cutoff-null-proactive-benefit-increases-below-cutoff.md) — reports the opposite
+- [Students near the placement cutoff showed 61% more relative MAP growth in the human-AI tutoring period than in the earlier AI-only period, with no concurrent comparison group and no significant rise in the full sample](human-ai-tutoring-improves-map-growth-over-ai-only.md) — related
+- [IXL time on task was 25% higher in the human-AI tutoring period than in the earlier AI-only period, with no significant difference between proactive and reactive groups](human-ai-tutoring-increases-time-on-task.md) — related
+- [Below-median students given proactive tutoring gained more in relative MAP growth than higher-scoring students given reactive tutoring, significantly in the full sample but only marginally near the cutoff (p = .065)](proactive-tutoring-larger-relative-map-growth.md) — reports the opposite
+- [At the median cutoff, proactive and reactive tutoring show no significant difference in MAP growth, and the larger proactive benefit estimated for students farther below the cutoff was not statistically significant](didc-cutoff-null-proactive-benefit-increases-below-cutoff.md) — reports the opposite

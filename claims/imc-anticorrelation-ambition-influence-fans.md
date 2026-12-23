@@ -45,16 +45,11 @@ Correlation of Survey 1 answers to Q1.3 (pre-existing ambition) and Q1.4 (influe
 
 
 ## Related Claims
-- Most surveyed young HEP practitioners report being influenced by Masterclasses towards particle physics, including six who had no prior ambition — related
 - [The authors conclude Masterclasses have a nudging effect on participants open to a scientific career and function as cultural transfer beyond particle physics](imc-nudging-effect-and-cultural-transfer.md) — a broader claim this one bears on
 - [Positive attitude shift and interest in CERN are more pronounced among respondents working in science or R&D](imc-attitude-stronger-science-rd-respondents.md) — related
 - [Former Masterclass participants report a positive shift in their attitude towards science and research](imc-positive-attitude-shift-science.md) — related
 - [The shift in interest in CERN and particle physics among former participants is less pronounced than the attitude shift](imc-interest-cern-less-pronounced.md) — related
-- In a streamlined ATLAS Z-path masterclass, three of four ASP students became newly interested in pursuing particle physics in graduate school after analyzing ATLAS data — related
-- Slightly more than half of former Masterclass participants work outside science and R&D, while STEM-related careers prevail overall — related
-- Career plans stated after Masterclasses roughly align with current professions, with pronounced peaks in IT and physics and some respondents converging into physics or IT from other plans — related
 - [Former Masterclass participants report that the event influenced their later choice of physics or a related subject](imc-influenced-physics-choice-35-percent.md) — related
 - [Masterclasses act as a nudge: they support participants ambivalent about particle physics but do not convert those clearly opposed](imc-nudge-effect-ambivalent-participants.md) — possibly the same claim (merge candidate)
-- Planned professions stated right after a Masterclass largely match respondents' actual later careers — related
 - [Interns reported enhanced skills toward a STEM career and a majority wanted to pursue particle physics research after their undergraduate degree](internship-enhanced-stem-skills-particle-physics-intent.md) — related
 - [Nudging interventions in education often have positive effects on education-related decisions](nudging-education-often-positive-effects.md) — a broader claim this one bears on

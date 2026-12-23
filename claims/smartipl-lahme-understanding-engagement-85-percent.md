@@ -20,8 +20,8 @@ sources:
     kind: review
     rigour: 1
   - id: zhao-2025-2
-    resource: "https://scholar.google.com/scholar?q=Smartphone-Based+Undergraduate+Physics+Labs"
-    title: "Yiping Zhao. (2025). Smartphone-Based Undergraduate Physics Labs: A Comprehensive Review of Innovation, Accessibility, and Pedagogical Impact. https://scholar.google.com/scholar?q=Smartphone-Based+Undergraduate+Physics+Labs"
+    resource: "https://doi.org/10.1088/1361-6404/ae2a80"
+    title: "Yiping Zhao. (2025). Smartphone-Based Undergraduate Physics Labs: A Comprehensive Review of Innovation, Accessibility, and Pedagogical Impact. [doi:10.1088/1361-6404/ae2a80](https://doi.org/10.1088/1361-6404/ae2a80)"
     author: Yiping Zhao
     q: 1
     i: "?"
@@ -55,7 +55,7 @@ The review attributes this finding to Lahme et al. as post-pandemic evidence of 
 
 ### Zhao 2025 (2)
 
-Yiping Zhao. (2025). Smartphone-Based Undergraduate Physics Labs: A Comprehensive Review of Innovation, Accessibility, and Pedagogical Impact. https://scholar.google.com/scholar?q=Smartphone-Based+Undergraduate+Physics+Labs
+Yiping Zhao. (2025). Smartphone-Based Undergraduate Physics Labs: A Comprehensive Review of Innovation, Accessibility, and Pedagogical Impact. [doi:10.1088/1361-6404/ae2a80](https://doi.org/10.1088/1361-6404/ae2a80)
 
 `q1 · i?` · `review · r2`
 
@@ -70,4 +70,3 @@ A narrative review's secondhand report of a post-pandemic study: the review attr
 ## Related Claims
 
 - [Smartphone experiments may improve students' understanding of acceleration more than traditional cookbook and real-time experiments, especially for critical deductive thinking](smartphone-experiments-improve-acceleration-understanding.md) — related
-- The Covid-19 pandemic significantly increased regular use of smartphones/tablets, simulations, digital exams, and communication tools, with use remaining above pre-pandemic levels afterward — related

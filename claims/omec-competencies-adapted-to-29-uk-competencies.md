@@ -45,5 +45,4 @@ Consensus-process report by the UK Obesity Care Competencies Working Group, whic
 
 
 ## Related Claims
-- The framework adapts Benner's novice-to-expert model because UK nurses now enter practice at degree level with baseline clinical competencies already attained — related
 - [A three-round e-Delphi panel of 19 experts from 6 European countries achieved consensus on 58 core teamwork competencies for community-based interprofessional teams, grouped into five areas](edelphi-consensus-58-cbit-competencies.md) — related

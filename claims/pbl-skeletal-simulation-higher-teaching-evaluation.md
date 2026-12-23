@@ -51,6 +51,5 @@ Randomized controlled trial of 80 orthopedic interns (40 per group) comparing co
 - [Students taught with PBL combined with 3D-VRT rated teaching methods higher than students taught traditionally](pbl-3d-vrt-higher-student-teaching-evaluations.md) — related
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
 - [Students trained with the virtual simulation platform report higher learning satisfaction than traditionally taught students](virtual-simulation-higher-learning-satisfaction.md) — related
-- CBL combined with scenario simulation showed favourable short-term acceptability among intervention-group interns — related
 - [In an RCT of trauma orthopedic teaching, PBL combined with virtual simulation produced significantly higher written examination scores than lecture-based teaching (88.48 ± 4.02 vs. 77.04 ± 5.31, p < 0.01)](pbl-virtual-simulation-higher-written-exam-trauma-orthopedics.md) — related
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher total critical thinking scores than lecture-based teaching (314.12 ± 10.68 vs. 270.28 ± 19.76, p < 0.05)](pbl-virtual-simulation-higher-critical-thinking-trauma-orthopedics.md) — related

@@ -46,10 +46,9 @@ Flow map analysis of the experimental group identified "atomic microscope/telesc
 
 ## Related Claims
 - [Experimental-group students taught with concept cartoons showed significant gains on all four flow map parameters, including correctness (misconception reduction)](concept-cartoons-improve-all-flowmap-parameters.md) — reports the opposite
-- Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely — related
 - [Students in computer-based inquiry environments still held misconceptions about force and energy after instruction](persistent-misconceptions-computer-based-ibl.md) — related
 - [The misconception that atoms of solids do not move persists across a wide range of understanding, selected by 48% of middle school, 40% of high school, and 29% of college students across items testing it.](solids-atoms-not-moving-misconception-persists.md) — related
 - [All students in the study held buoyancy misconceptions at pretest, and misconceptions were reduced or eliminated after instruction in both groups](buoyancy-misconceptions-prevalent-reduced.md) — related
 - [Grade 8 learners taught atomic and molecular structures through simulation-supported inquiry outperformed peers taught by traditional direct teaching on a conceptual post-test](simulation-inquiry-outperformed-direct-teaching-atomic-structures.md) — related
-- [Despite the large effect of error analysis-based learning, major conceptual errors in proportional reasoning persisted in students' test responses](conceptual-errors-persist-error-analysis.md) — a narrower finding that bears on this claim
+- [Although a class taught through error analysis scored much higher than a parallel class, major conceptual errors in proportional reasoning persisted in students' test responses](conceptual-errors-persist-error-analysis.md) — a narrower finding that bears on this claim
 - [Common electrochemistry misconceptions persist after students use an interactive simulation](simulation-does-not-eliminate-misconceptions.md) — related

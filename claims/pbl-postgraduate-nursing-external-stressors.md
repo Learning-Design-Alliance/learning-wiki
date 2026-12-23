@@ -46,7 +46,6 @@ Qualitative focus group study of 21 postgraduate nursing students; thematic anal
 
 
 ## Related Claims
-- Stressors experienced by teams under pressure fall into three non-mutually exclusive types: performance pressure, role pressure and time pressure — a broader claim this one bears on
 - [Collaborative learning in the postgraduate PBL course did not achieve deep peer collaboration, unlike the positive self-directed learning outcomes](pbl-collaborative-learning-shortfall.md) — related
 - [Stress predominantly impairs team performance through a narrow task-execution focus, unclear responsibilities, diminished situational understanding and emotional effects](stress-impairs-team-performance-narrow-focus-unclear-responsibilities.md) — a broader claim this one bears on
 - [The study identifies well-structured project design, adequate teacher support, and cultivated self-directed learning awareness as core elements for effective PBL implementation](pbl-core-elements-postgraduate-implementation.md) — related

@@ -65,10 +65,9 @@ The authors' interpretation from the Discussion section, attributing lower profe
 
 ## Related Claims
 - [An AI-supported four-stage training framework was associated with significant improvement in overall teaching competence among prosthodontics graduate students.](ai-training-framework-improves-teaching-competence-prosthodontics.md) — a broader claim this one bears on
-- The largest improvements in teaching competence dimensions were in teaching content and logical structure. — related
 - [Providing LLM pre-labels can decrease human annotation accuracy when the model is incorrect, due to automation bias](llm-prelabels-decrease-human-accuracy.md) — a broader claim this one bears on
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — a broader claim this one bears on
-- [AI-peer integrated feedback yields significant gains on all four writing dimensions, with the group × dimension interaction showing differential improvement favoring task achievement and lexical resource over coherence and cohesion](ai-peer-feedback-writing-gains-differential.md) — related
+- [In one quasi-experiment with intact EFL classes, students given AI-peer integrated feedback scored higher on all four writing dimensions than students given peer feedback alone, with larger gains in task achievement and lexical resource than in coherence and cohesion](ai-peer-feedback-writing-gains-differential.md) — related
 - [Largest professional development gains occur in practical application (+27%) and critical evaluation (+26%), with ethical awareness showing the smallest gain (+18%)](pd-gains-largest-application-evaluation-smallest-ethics.md) — related
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [Evidence on learning effects of generative AI is contradictory, whereas studies on learning with smartphone experiments alone are coherently positive](contradictory-generative-ai-learning-evidence.md) — related

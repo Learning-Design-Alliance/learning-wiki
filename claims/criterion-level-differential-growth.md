@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Growth differed by formation criterion: motivational-axiological rose most (+24.3 points) and reflexive-creative least (+20.5 points)"
-description: "Growth differed by formation criterion: motivational-axiological rose most (+24.3 points) and reflexive-creative least (+20.5 points)"
+title: "In the AI-literacy course, scores rose by similar amounts on all three information culture criteria: 24.3 points on motivation and values, 22.2 on cognitive-operational skill and 20.5 on reflexive-creative skill"
+description: "In the AI-literacy course, scores rose by similar amounts on all three information culture criteria: 24.3 points on motivation and values, 22.2 on cognitive-operational skill and 20.5 on reflexive-creative skill"
 id: criterion-level-differential-growth
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Growth differed by formation criterion: motivational-axiological rose most (+24.3 points) and reflexive-creative least (+20.5 points)
+# In the AI-literacy course, scores rose by similar amounts on all three information culture criteria: 24.3 points on motivation and values, 22.2 on cognitive-operational skill and 20.5 on reflexive-creative skill
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -36,8 +36,8 @@ sources:
 > **Design limits** · Haytboyeva M 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Haytboyeva M 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` The strongest post-test growth occurred in the motivational-axiological criterion (+24.3 points; 38.2 to 62.5). [→ Haytboyeva M 2026](#haytboyeva-m-2026)
-`q2 i?` The reflexive-creative criterion showed relatively lower growth (+20.5 points), expected because it involves higher-order thinking skills requiring longer development. [→ Haytboyeva M 2026 (2)](#haytboyeva-m-2026-2)
+`q2 i?` The largest rise in the course group was on the motivational-axiological criterion (+24.3 points; 38.2 to 62.5, against +4.3 in the comparison group). [→ Haytboyeva M 2026](#haytboyeva-m-2026)
+`q2 i?` The reflexive-creative criterion rose least (+20.5 points, against +3.1 in the comparison group); the difference between criteria was not tested, and the authors' explanation, that higher-order skills take longer, is a conjecture. [→ Haytboyeva M 2026 (2)](#haytboyeva-m-2026-2)
 
 ## Evidence
 
@@ -62,9 +62,8 @@ Reflexive-creative criterion grew from 35.9 to 56.4 in the experimental group ve
 > "The relatively lower growth in the reflexive-creative criterion (+20.5 points) was expected, as this competency involves higher-order thinking skills that require longer development periods."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t values do not fit the printed means and SDs: 58.7 ± 17.8 vs 40.3 ± 19.2 with 249 per group gives t of about 11, not 7.64, and the delayed test gives about 10, not 6.82. The printed d = 0.99 does fit.
 
 ## Related Claims
 - [At the innovative and creative levels, value-based axiological development indicators differed significantly between control and experimental groups, favouring the experimental group](innovative-creative-levels-favour-experimental-group.md) — related
 - [The experimental group showed large gains in high-level performance on every component, with the largest rises on the operational and motivational components](component-level-gains-experimental-group.md) — related
-- At the ascertaining (reproductive) phase, experimental and control groups showed similar percentages on axiological-paradigm criteria — related

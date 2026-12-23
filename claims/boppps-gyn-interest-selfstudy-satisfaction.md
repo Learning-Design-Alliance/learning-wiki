@@ -46,10 +46,8 @@ Authors' report in the Discussion: "86.8% of trainee doctors in the experimental
 
 ## Related Claims
 - [93.4% of hybrid BOPPPS trainees reported improved case analysis ability versus 79.8% under traditional teaching](boppps-gyn-case-analysis-satisfaction.md) — related
-- [Most students in the flipped micro-video group agreed the model stimulated learning interest and developed autonomous learning, analyzing and problem-solving abilities](micro-video-flipped-classroom-perceived-ability-gains.md) — related
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](boppps-rain-classroom-supplementary-questionnaire-perceptions.md) — related
 - [BOPPPS-CBL students self-report significantly greater learning effects across all five measured dimensions](boppps-cbl-higher-learning-effect-self-ratings.md) — related
 - [The WeChat mobile learning mode helped students learn literature in interest stimulation, ability improvement, and content learning](wechat-mobile-learning-literature-benefits.md) — related
 - [Intern satisfaction with teaching is significantly higher in the simulation group than the control group on all five measured aspects](intern-satisfaction-higher-simulation-group.md) — related
 - [Course satisfaction reached 96.1%, with over 80% agreeing the course stimulated interest and initiative](oamas-teaching-satisfaction-96.md) — related
-- Students in the debriefing-based simulation group report high satisfaction, particularly for learning interest and doctor–patient communication — related

@@ -73,4 +73,3 @@ Same thematic analysis applied to non-immersive-group responses; themes were con
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — a broader claim this one bears on
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — related
 - [Immersive VR was unfamiliar to most participating biology teachers and grade 10 students in the surveyed Hanoi schools](low-prior-vr-exposure-hanoi-secondary.md) — related
-- [VR intervention delivered through Sharecare YOU VR across four physiology practical sessions in dedicated ITEVR classrooms](sharecare-you-vr-physiology-session-setup.md) — related

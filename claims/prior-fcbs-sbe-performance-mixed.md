@@ -42,7 +42,7 @@ Narrative attribution in the Discussion: the article reports, citing Hasanvand e
 > "Hasanvand et al. (2023) and Beom et al. (2018) found no significant differences in student performance regarding the learning of nursing principles and skills and advanced cardiac life support between the FCBS and SBE methods [42, 43]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's effect sizes (0.4 to 0.7) carry no metric; the printed means, SDs and t values give d of about 0.9 to 2.0, so they look like correlations (r), and the i2 codes read as d may be too low.
 
 ## Related Claims
 - [Post-test CPR skills (BLS, ALS, and defibrillator) are higher in the FCBS group than the SBE group](fcbs-cpr-higher-skill-scores.md) — related

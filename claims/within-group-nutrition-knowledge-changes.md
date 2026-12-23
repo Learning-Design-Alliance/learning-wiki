@@ -46,8 +46,6 @@ Paired t tests on NAK questionnaire scores within groups (overall: Foodbot Facto
 
 
 ## Related Claims
-- The Foodbot Factory classroom research protocol is feasible to implement with select modifications to recruitment and data collection procedures. — related
-- Participant acceptability of both nutrition education interventions was moderate to high, with no reported adverse feelings about food. — related
 - [Foodbot Factory produced significant gains in the Vegetables and Fruits, Protein Foods, and Whole Grain Foods sub-scores, but not in the Drinks sub-score](foodbot-factory-subscore-gains-drinks-null.md) — related
 - [Children aged 8–10 who played Foodbot Factory for five days showed significantly greater gains in overall nutrition knowledge than children playing a control app](foodbot-factory-overall-nutrition-knowledge-gain.md) — reports the opposite
 - [Item-level analysis shows large gains on some Foodbot Factory questions (e.g., fats and heart disease risk, plate proportions) but little improvement on others](foodbot-factory-item-level-knowledge-changes.md) — related

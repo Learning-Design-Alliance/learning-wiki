@@ -49,7 +49,6 @@ Quasi-experimental study at SMPN 19 Palu with class B (26 students) as the exper
 ## Related Claims
 - [After the treatment, the Instagram-caption group's vocabulary post-test mean (79.96) exceeded the control group's (68.92)](instagram-caption-posttest-mean-difference.md) — possibly the same claim (merge candidate)
 - [Eighth graders taught vocabulary with printed Instagram captions gained more on a vocabulary test than a traditionally taught group](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related
-- Vocabulary mastery of the grade eight students differed significantly before and after the Instagram-caption intervention — related
 - [Instagram feed-based activities improved English vocabulary posttest performance of intermediate EFL learners relative to webinar-only instruction](instagram-feed-vocabulary-ev-gain.md) — related
 - [Caption type produced no differences in vocabulary recall scores, with clear ceiling effects in the tested vocabulary](no-vocabulary-recall-differences-ceiling-effects.md) — related
 - [Students taught descriptive writing through Instagram captions scored significantly higher than control-class students](instagram-captions-improve-descriptive-writing-scores.md) — related

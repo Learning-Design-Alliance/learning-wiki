@@ -47,7 +47,6 @@ Authors' interpretive claim (type e) from the Discussion, with no printed measur
 ## Related Claims
 - [A one-week summer stage at University scientific museums engages selected secondary-school students in hands-on study of historical instruments](university-museum-summer-stage-historical-instruments.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [A successor vocational-school path connecting physics measures to a professional instrument fully achieved its aim of increasing students' attention on physics](professional-instrument-connection-raised-vocational-students-attention.md) — related
 - [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — a broader claim this one bears on
 - [Students presented historical instruments and their stage activities to museum visitors at the end of the stage](students-present-instruments-museum-visitors.md) — related

@@ -54,20 +54,14 @@ Mann–Whitney U and Kruskal–Wallis tests comparing CINS and CBI-30 scores acr
 - [No significant relationships were found between demographic co-variates and interprofessional socialisation scores](no-significant-covariate-relationships-with-is-scores.md) — related
 - [Caring perception is highest in Professional Knowledge and Attitude subdimension](caring-perception-highest-professional-knowledge-attitude.md) — related
 - [Sociodemographic and job-related characteristics differ across competence profiles](sociodemographic-differences-across-profiles.md) — related
-- Core competencies differ by place of birth, reason for choosing nursing, and employment intention, with effect sizes near moderate — reports the opposite
 - [No significant association of regulation type, sex, age, or mentoring style with form completion or competence](no-association-regulation-mentoring-completion-competence.md) — related
-- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — related
-- Compassion competence differed by work experience and grade point average but not by gender or age, and caring behaviours showed no sociodemographic differences except semester — related
 - [Compassion competence, caring behaviours, and professional commitment all differed significantly by academic semester, with third-semester students highest on compassion competence](academic-semester-differences-compassion-caring-commitment.md) — reports the opposite
-- Tabriz nursing students reported a high level of caring behaviours (mean 121.03 of a possible 144) — related
 - [Knowledge score differs significantly by number of night shifts, but practice score does not differ by gender or age](night-shifts-knowledge-score-significant.md) — related
 - [No significant differences in competence scores by residence, professional background, or employment intention for most domains](null-residence-specialty-employment-competence.md) — a narrower finding that bears on this claim
-- Competence-area ratings did not differ significantly by gender, training level or place of practice — related
 - [Teaching-skill gains were unrelated to sociodemographic variables including gender, residency year, prior teaching experience, and undergraduate methodology](snapps-gains-independent-of-demographics.md) — related
 - [Demographic characteristics — university province, grade level, and perceived health status — are associated with home-based e-learning behavior](demographics-predict-hbel-behavior.md) — related
 - [Previous experience with e-learning is the only demographic characteristic associated with nursing students' satisfaction with e-learning](previous-elearning-experience-associated-satisfaction.md) — related
 - [No statistically significant differences in total SCLS score were found for age, sex, employment status, contract type, work shift, work experience, or healthcare experience](scls-scores-no-other-demographic-differences.md) — related
-- Gender shows no significant correlation with career and satisfaction factors among dental graduates — related
 - [Nurses’ late-life depression knowledge did not differ significantly by demographic or characteristic variables](no-demographic-differences-lld-knowledge.md) — related
 - [Perceived stress was not significantly related to any measured student, instructor or clinical-environment characteristic](no-significant-stress-characteristic-relationships.md) — related
 - [Health care professionals did not differ significantly from other respondents in gender, age, or course completion](hcp-demographics-no-significant-differences.md) — related
@@ -78,7 +72,6 @@ Mann–Whitney U and Kruskal–Wallis tests comparing CINS and CBI-30 scores acr
 - [The session's effectiveness in knowledge and attitude does not vary by socio-demographic characteristics, though baseline knowledge differs by education, occupation, income and household-head status](effectiveness-uniform-across-socio-demographics.md) — related
 - [Effects of LP-based personalization are robust to individual characteristics such as school satisfaction, technology experience, gender and age](personalization-effects-robust-to-individual-characteristics.md) — related
 - [The lifestyle–competency association is stronger among residents working over 8 hours per day and rotating more night shifts](lifestyle-competency-stronger-long-hours-night-shifts.md) — related
-- No other background variables show statistically significant associations with KM competence dimensions — related
 - [No significant differences in media-requirement subscale medians across gender, practice type, internet access or internet usage](no-sociodemographic-differences-media-subscale-medians.md) — related
 - [Knowledge, attitude, and practice improvements were independent of physician background factors in each study group.](cme-gains-independent-of-background.md) — related
 - [Socio-demographic factors showed no significant association with pre-service teachers' social entrepreneurship competence development in service-learning](sociodemographic-factors-no-effect-sec-gains.md) — related
@@ -88,5 +81,4 @@ Mann–Whitney U and Kruskal–Wallis tests comparing CINS and CBI-30 scores acr
 - [Worker age and length of employment showed no significant correlation with OSH knowledge scores or gains in VR training](no-significant-correlation-age-employment-knowledge-scores.md) — related
 - [Knowledge scores at two months differed significantly by gender, with no significant relationship between personal characteristics and knowledge before or immediately after the program](gender-knowledge-two-month-difference.md) — related
 - [Null findings: no gender differences in training indicators, no correlations among personal characteristics, and no factor correlated with objective improvement](individual-difference-null-findings-vr-reflection.md) — related
-- [Knowledge improvement from microlearning showed no significant association with demographic variables in this sample](no-demographic-association-knowledge-gain.md) — related
-- Sociodemographic characteristics were balanced across the two groups, with most students aged 21-22, high school graduates, unemployed, and voluntary midwifery entrants — related
+- [Knowledge change after a microlearning course showed no significant association with gender, semester or grade point average in one 35-student sample](no-demographic-association-knowledge-gain.md) — related

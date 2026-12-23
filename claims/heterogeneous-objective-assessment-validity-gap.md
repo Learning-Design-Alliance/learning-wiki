@@ -46,7 +46,7 @@ Review interpretation of its assessment-quality findings. The review reports tha
 
 
 ## Related Claims
-- [Simulation-based training on 3D congenital heart models is consistently associated with improved technical performance scores across the included studies](3d-cardiac-model-training-improves-technical-scores.md) — related
+- [Repeated practice on 3D congenital heart models is consistently associated with higher technical scores, shorter procedure times or both across the included studies](3d-cardiac-model-training-improves-technical-scores.md) — related
 - [Instruments show great heterogeneity in measurement quality, with validity or reliability information lacking in many cases](heterogeneous-measurement-quality-teacher-competence-instruments.md) — a broader claim this one bears on
 - [Procedure-specific assessment tools hold greater educational potential than readily available global tools, though few provide benchmark scores](procedure-specific-tools-educational-potential.md) — related
 - [Final-product analysis and procedure time have mixed validity evidence and are unlikely to be useful in isolation as measures of technical proficiency](final-product-and-procedure-time-mixed-validity-adjunctive.md) — related

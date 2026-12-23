@@ -42,7 +42,7 @@ Quade's non-parametric ANCOVA on experimental-group posttest scores with pretest
 > "Quade's ANCOVA yielded no significant gender effect, F(1, 181) = 0.16, p = .690, partial η2 = .001."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The test is described as 20 multiple-choice questions, yet the posttest means are 22.26 (SD 5.35) and 22.92; no scoring rule that allows more than 20 is given.
 
 ## Related Claims
 - [Students taught Algebra with Gagné's instructional strategy significantly outperformed those taught with the conventional method after adjusting for pretest scores, with a large effect](gagne-strategy-outperforms-conventional-algebra-performance.md) — related

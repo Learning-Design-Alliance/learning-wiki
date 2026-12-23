@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Peer mentoring for students with disabilities facilitates transition to higher education by reducing stress and supporting academic and social engagement for mentees
-description: Peer mentoring for students with disabilities facilitates transition to higher education by reducing stress and supporting academic and social engagement for mentees
+title: "Students with disabilities who were mentored by peers described less stress adjusting to university, more awareness of how to succeed academically, and more social engagement"
+description: "Students with disabilities who were mentored by peers described less stress adjusting to university, more awareness of how to succeed academically, and more social engagement"
 id: mentoring-transition-benefits-mentees-disabilities
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Peer mentoring for students with disabilities facilitates transition to higher education by reducing stress and supporting academic and social engagement for mentees
+# Students with disabilities who were mentored by peers described less stress adjusting to university, more awareness of how to succeed academically, and more social engagement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

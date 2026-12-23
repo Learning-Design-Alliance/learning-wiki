@@ -50,6 +50,5 @@ Qualitative finding from group interviews with parents at the four study program
 - [Parents offer a unique perspective best captured by a distinct sixth essential, Parent Voice](parent-voice-distinct-sixth-essential.md) — related
 - [Teachers' ability to deliver strong instruction depends substantially on the school context, family resources and challenges, and the larger community](instruction-delivery-depends-on-school-context.md) — related
 - [Chicago school organizational supports (leadership, professional capacity, parent involvement) improved across eras, but instructional quality did not, and student-reported teacher support declined after 2005](organizational-gains-without-instructional-gains.md) — related
-- Including educator voice helps researchers understand educator, student, and system needs — related
 - [The Early Education Essentials is sensitive to site-level differences](early-education-essentials-sensitive-site-differences.md) — related
 - [Explicit direction to interview parents and share data was needed because implicit direction to consider parental needs did not produce parent interaction](explicit-family-direction-needed.md) — related

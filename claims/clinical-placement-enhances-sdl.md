@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Clinical placement experiences, including early placement and patient interactions, enhance SDL
-description: Clinical placement experiences, including early placement and patient interactions, enhance SDL
+title: "A scoping review links clinical placement, including early placement and contact with patients, to stronger self-directed learning"
+description: "A scoping review links clinical placement, including early placement and contact with patients, to stronger self-directed learning"
 id: clinical-placement-enhances-sdl
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-10
 sources:
   - id: ashleigh-finn-2025
     resource: "https://doi.org/10.1007/s10459-024-10383-7"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Clinical placement experiences, including early placement and patient interactions, enhance SDL
+# A scoping review links clinical placement, including early placement and contact with patients, to stronger self-directed learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Student interactions with patients promoted SDL, and SDL was enhanced when students participated in clinical placement early in their education. [→ Ashleigh Finn 2025](#ashleigh-finn-2025)
+`q2 i?` The review reports that contact with patients promoted self-directed learning (SDL) and that SDL was greater when students had clinical placement early, on the basis of interviews and cross-sectional questionnaires. [→ Ashleigh Finn 2025](#ashleigh-finn-2025)
 
 ## Evidence
 

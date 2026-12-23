@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Jigsaw II instruction produced a statistically significant pre-to-post achievement gain in the control group
-description: Jigsaw II instruction produced a statistically significant pre-to-post achievement gain in the control group
+title: "Sixth graders' science achievement scores rose significantly from pre-test to post-test in the control group taught with Jigsaw II"
+description: "Sixth graders' science achievement scores rose significantly from pre-test to post-test in the control group taught with Jigsaw II"
 id: jigsaw-ii-significant-pre-post-gain
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-10
 sources:
   - id: turkmen-2015
     resource: "https://doi.org/10.21891/jeseh.43349"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# Jigsaw II instruction produced a statistically significant pre-to-post achievement gain in the control group
+# Sixth graders' science achievement scores rose significantly from pre-test to post-test in the control group taught with Jigsaw II
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The control group taught with Jigsaw II showed a statistically significant increase from pre-test (mean 6.20) to post-test (mean 7.95). [→ Turkmen 2015](#turkmen-2015)
@@ -46,5 +45,5 @@ Dependent-group t-test on the 24-student control group taught with Jigsaw II; pr
 
 
 ## Related Claims
-- [Jigsaw IV instruction produced a statistically significant pre-to-post achievement gain in the experiment group](jigsaw-iv-significant-pre-post-gain.md) — related
+- [Sixth graders' science achievement scores rose significantly from pre-test to post-test in the experiment group taught with Jigsaw IV](jigsaw-iv-significant-pre-post-gain.md) — related
 - [No statistically significant post-test difference was found between the Jigsaw IV and Jigsaw II groups](jigsaw-iv-vs-ii-no-posttest-difference.md) — related

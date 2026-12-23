@@ -43,6 +43,7 @@ The review attributes this to Bahrick, Bahrick, Bahrick and Phelps (1993), descr
 > "This classic study demonstrates benefits of spaced retrieval practice (successive relearning) on the learning of foreign language vocabulary in adults over a period of 5 years"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 
@@ -58,7 +59,6 @@ The review attributes this to Bahrick, Bahrick, Bahrick and Phelps (1993), descr
 - [Relearning-to-criterion designs confound distribution of practice with amount of second-session practice](relearning-confound-distributed-practice-designs.md) — related
 - [Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.](l2-fluency-gains-persist-weeks-without-practice.md) — related
 - [Distributed practice outperforms massed practice for long-term learning, with a possible foreign-language exception](distributed-practice-beats-massed-with-exception.md) — related
-- Individual differences were not associated with the retention benefit of relearning over restudying — related
 - [Attempted recall during vocabulary study showed no demonstrable superiority over mere reading and re-reading in adult learners](recall-no-superiority-vocabulary-learning-thorndike.md) — reports the opposite
 - [Prior research indicates expanding-interval spaced schedules yield better retention than contracting or fixed intervals, and any spaced repetition outperforms massed learning](expanding-schedules-better-retention-than-fixed.md) — a narrower finding that bears on this claim
 - [Naturalistic studies show a triphasic retention curve including a flat permastore phase from about 6 to 25–30 years after learning](permastore-triphasic-retention-curve.md) — related

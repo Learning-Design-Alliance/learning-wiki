@@ -46,7 +46,7 @@ Mediation analysis testing whether self-efficacy, outcome expectations, and know
 
 ## Related Claims
 - [Academic self-efficacy partially mediates the indirect effects of social media addiction risk and nomophobia on clinical performance](ase-partial-mediator-sma-nomophobia-clinical-performance.md) — related
-- [Game enjoyment mediates the effects of game time and risky alcohol decisions on intention to drink less and drinking refusal self-efficacy](enjoyment-medies-in-game-factors.md) — related
+- [In a one-group study, game enjoyment statistically mediated the associations of game time and risky alcohol decisions with intention to drink less and drinking refusal self-efficacy](enjoyment-medies-in-game-factors.md) — related
 - [Enjoyment, but not mental effort, mediated the effect of explaining on text-based comprehension in exploratory analyses](enjoyment-mediation-explaining-effect.md) — related
 - [Game enjoyment predicts increases from pregame to postgame in intention to drink less and drinking refusal self-efficacy](enjoyment-predicts-postgame-alcohol-outcomes.md) — related
 - [For URM students, the self-efficacy increase fully mediates the effect of active learning on grades and KAI gains; no mediation occurs for non-URM students](self-efficacy-mediation-urm-only.md) — related

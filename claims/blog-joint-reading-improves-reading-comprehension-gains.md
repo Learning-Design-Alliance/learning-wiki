@@ -48,7 +48,6 @@ Quasi-experiment with availability (non-random) sampling: 62 Iranian EFL student
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 
 ## Related Claims
-- Male and female experimental and control students were homogeneous in reading comprehension before the treatment — related
 - [Female students in the blog-based collaborative reading group showed the largest reading comprehension gains, and the gender null hypothesis was rejected](female-blog-readers-largest-comprehension-gains.md) — related
 - [Post-treatment gain-score differences were concentrated between male control students and blog-group students, while within-condition gender contrasts were not significant](scheffe-gain-pairwise-blog-reading.md) — related
 - [Traditional reading instruction without attention to learning styles yields non-significant gains in reading comprehension and self-efficacy](traditional-efl-instruction-non-significant-gains.md) — related
@@ -56,8 +55,6 @@ Quasi-experiment with availability (non-random) sampling: 62 Iranian EFL student
 - [Female EFL learners attain significantly higher reading comprehension scores than male learners under question-generation strategy](female-efl-learners-outperform-males-reading-comprehension.md) — related
 - [Experimental-group females significantly outperformed both control-group subgroups in post-hoc comparisons](experimental-females-outperformed-control-subgroups.md) — a narrower finding that bears on this claim
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — related
-- The treatment-by-gender interaction on post-test achievement is not significant — related
-- The experimental blog group showed statistically significant pre-to-post gains in reading skills over the two-month treatment — related
 - [CDA-based reading instruction does not differ significantly between male and female EFL students](cda-instruction-no-gender-difference.md) — related
 - [Reading comprehension gains differed across course-gender groups, with flipped-course females outperforming all other groups](cl-rc-gender-course-interaction.md) — related
 - [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](cl-voc-gender-course-interaction.md) — related

@@ -46,5 +46,4 @@ The umbrella review cites van den Eijnden et al.'s work to argue that conflating
 
 ## Related Claims
 - [Self-report measures of time spent with social media correlate only moderately with log-based measures, and log-based measures have their own validity threats](self-report-log-measure-moderate-correlation-smu.md) — related
-- Systematic and narrative reviews diverge in interpreting SMU effects: most say small and inconsistent, a few say substantial or deleterious — related
 - [Population-level surveys indicate adolescent digital regulation failures are not rare](hbsc-problematic-social-media-use-prevalence.md) — related

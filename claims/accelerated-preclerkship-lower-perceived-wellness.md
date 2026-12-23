@@ -46,5 +46,5 @@ Same three-class anonymous Likert survey analyzed by ANOVA. Statistically signif
 
 ## Related Claims
 - [Medical students who actually received a pre-clerkship Spiral Curriculum rated it significantly lower (neutral) than control classes who rated it favorably as a hypothetical proposal](receptivity-neutral-after-spiral-implementation.md) — related
-- [Students who received the Spiral Curriculum preferred it as self-directed learning and viewed mandatory attendance as inconvenient](intervention-class-preferred-self-directed-format.md) — related
+- [In optional comments, students who had a mandatory in-class Spiral Curriculum said they would prefer it as self-directed learning](intervention-class-preferred-self-directed-format.md) — related
 - [USMLE Step 1 class-average scores did not differ significantly between the spiral-curriculum class and the control classes](step1-scores-no-significant-class-difference.md) — related

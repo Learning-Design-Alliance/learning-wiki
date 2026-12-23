@@ -35,12 +35,12 @@ Lukumay GG, Kakoko D, Rosser BRS, Ross MW (2026) Impact of structured sexual hea
 
 `q4 · i?` · `causal · r3`
 
-Exploratory Mann–Whitney U comparison at six-month follow-up in the RCT; C9 means were 1.89 (control) vs 1.93 (treatment), Holm-adjusted p = 0.160. Only a p-value is printed, so no effect size applies; equivalence was not tested.
+Exploratory Mann–Whitney U comparison at six-month follow-up in the RCT; C9 means were 1.89 (control) vs 1.93 (treatment), Holm-adjusted p = 0.160. Table 4 prints an effect size of r = 0.8 for this item, which cannot fit these means and p-value (probably a misprint for 0.08), so no magnitude is coded; equivalence was not tested.
 
 > "No statistically significant difference was observed for item C9 (p = 0.160)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints an effect size of r = 0.8 for item C9 with p = 0.160 and means of 1.89 and 1.93; probably a misprint for 0.08.
 
 ## Related Claims
 - [Exploratory item-level analysis found treatment students scored higher than controls on most SP-rated communication items at follow-up, with small effect sizes](item-level-gains-most-competencies-small-effects.md) — related

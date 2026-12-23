@@ -43,14 +43,14 @@ ANCOVA on posttest extraneous cognitive load with teaching experience and VR exp
 > "The VR group (EMM = 1.74, SE = 0.07) reported higher extraneous cognitive load than the video group (EMM = 1.47, SE = 0.07), F(1, 87) = 8.28, p = 0.005, η2 = 0.08 (medium to large effect size)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA on extraneous cognitive load reports F(1, 87), but the measure was taken once from 47 participants, which allows about 43 error degrees of freedom; the test appears to count each participant twice, so its p value and eta squared are doubtful.
 
 ## Learner Variables
 - [Working Memory](../learner-variables/working-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
 - [A pilot study found that using multiple real tools in VR induces high cognitive load because users must learn, transport, and replace the tools](pilot-multiple-tools-cognitive-load.md) — related
-- [Video viewing tasks also improve student teachers' triggered interest and self-efficacy in classroom management, though less than VR](video-also-improves-interest-and-self-efficacy.md) — related
+- [Student teachers' triggered interest and self-efficacy in classroom management also rose from pretest to posttest with a video task, by less than with VR](video-also-improves-interest-and-self-efficacy.md) — related
 - [Within IVR teaching, presence correlates with most CAMIL affective and cognitive factors while agency correlates only with interest and cognitive load](presence-agency-camil-correlations.md) — related
 - [Extraneous cognitive load is negatively associated with autonomous motivation and positively with disengagement, while intrinsic load is negatively associated with motivation, engagement, and achievement](cognitive-load-negatively-associated-motivation-engagement.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — a narrower finding that bears on this claim

@@ -46,7 +46,6 @@ Findings from the one RCT meeting WWC standards without reservations, on six res
 ## Related Claims
 - [Fraction Face-Off! shows potentially positive effects on general mathematics achievement, with a WWC-calculated effect size of 0.64 and improvement index of +24 on NAEP selected items](fraction-face-off-potentially-positive-general-math-achievement.md) — related
 - [Fraction Face-Off! shows potentially positive effects on fourth-grade students' geometry and measurement outcomes, with a WWC-calculated average effect size of 0.96 and improvement index of +33](fraction-face-off-potentially-positive-geometry-measurement.md) — related
-- Fraction Face-Off! improves at-risk fourth graders' fractions performance on a NAEP-derived measure with an average effect size of +0.51 across two studies. — related
 - [The guide argues that overfocusing on intervention selection alone risks a 'magic bullet' view because average positive outcomes do not guarantee local success](magic-bullet-risk-selection-without-needs-assessment.md) — a broader claim this one bears on
 - [The multi-component measurement-focused fraction intervention outperforms part-whole-focused control on NAEP items, number line estimation, and calculations](measurement-fraction-intervention-beats-control-generalized-knowledge.md) — related
 - [Fraction-focused interventions significantly improved mathematics outcomes over operations-focused interventions for students with MD](fractions-interventions-outperform-operations.md) — a broader claim this one bears on

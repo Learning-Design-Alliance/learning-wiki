@@ -65,7 +65,6 @@ Simple main-effect analysis of time on website design performance (Table 5) show
 
 
 ## Related Claims
-- In the control group, first and second website performance correlated with learning motivation but not with the other measures — related
 - [In the experimental group, second website performance correlated with motivation, attitude, and SRL while first website performance did not](second-work-correlates-motivation-attitude-srl.md) — related
 - [Web-based SRL training interventions produced statistically significant group by time interactions on the SRL subscales planning, self-motivation, volition, elaboration and metacognition, but not on goal-setting or reflection](web-based-srl-training-subscale-interactions-planning-metacognition-volition.md) — a broader claim this one bears on
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — a broader claim this one bears on

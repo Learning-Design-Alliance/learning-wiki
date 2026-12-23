@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Authentic, complex level-boss tasks helped students feel prepared for real-world computational work
-description: Authentic, complex level-boss tasks helped students feel prepared for real-world computational work
+title: "Five of eleven interviewed students linked authentic level-boss tasks with preparation for real-world work"
+description: "Five of eleven interviewed students linked authentic level-boss tasks with preparation for real-world work"
 id: authentic-level-bosses-real-world-preparation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Authentic, complex level-boss tasks helped students feel prepared for real-world computational work
+# Five of eleven interviewed students linked authentic level-boss tasks with preparation for real-world work
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
@@ -45,7 +45,7 @@ Interview coding analysis of CP1 transcripts: co-occurrence of the authentic-bos
 
 
 ## Related Claims
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
 - [Students responded most positively to projects that felt authentic and were organized in a clear sequence with manageable milestones](student-engagement-authenticity-clear-sequence.md) — a broader claim this one bears on
 - [A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers](life-science-examples-increase-interest-and-relevance.md) — related
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](students-want-curricular-relevance-and-life-skills.md) — related

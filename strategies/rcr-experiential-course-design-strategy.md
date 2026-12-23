@@ -44,7 +44,7 @@ The article's practical recommendation is that RCR courses should engage learner
 
 - [A practical, experiential course emphasis is the best predictor of effective research integrity training across learning outcomes](../claims/rcr-experiential-emphasis-best-predictor.md) [+M]
 - [Not teaching ethical guidelines predicted better combined learning outcomes, while guideline coverage supported only knowledge](../claims/rcr-guideline-coverage-paradox.md) [+W]
-- [Knowledge acquisition in RCR training benefits from individualized learning and application of ethical guidelines, and is hindered by mandatory status and purely theoretical emphasis](../claims/rcr-knowledge-moderators-individual-guidelines.md) [+W]
+- [Knowledge gains in RCR training were larger in courses with individual learning and applied ethical guidelines, and smaller in mandatory and purely theoretical courses](../claims/rcr-knowledge-moderators-individual-guidelines.md) [+W]
 
 ## Related Strategies
 

@@ -68,5 +68,5 @@ The post-test procedural scale in the same experiment likewise showed no reliabl
 - [Two iterations of conceptual instruction produced better retention of procedural knowledge than combined instruction](conceptual-instruction-better-retention-procedural-knowledge.md) — related
 - [Order of instruction (before vs. after problem-solving) did not affect knowledge outcomes and did not interact with instruction type](instruction-order-no-effect-math-equivalence-second-grade.md) — related
 - [Game Show availability did not affect tutor learning on either test](game-show-no-effect-tutor-learning.md) — related
-- [Instruct–practice children were much more likely to give a relational definition of the equal sign, with no instruction-type differences on intervention knowledge measures](relational-definition-order-effect-math-equivalence.md) — related
+- [During the lesson, children already taught about the equal sign (instruct–practice) were much more likely to define it relationally than children not yet taught (solve–instruct), and instruction type made no difference](relational-definition-order-effect-math-equivalence.md) — related
 - [Order of exploration and instruction did not affect procedural knowledge](procedural-knowledge-unaffected-by-order.md) — related

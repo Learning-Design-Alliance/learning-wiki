@@ -46,10 +46,9 @@ Class-size moderator analysis across the 35 studies, with class size coded as sm
 
 ## Related Claims
 
-- Six of thirteen coded moderators significantly influence the effect of CALL feedback: educational level, intervention provider, mother tongue, research context, subject domain, and target language — related
 - [Differences in AI-supported instruction effects across STEM disciplines are not statistically significant](ai-effect-discipline-differences-nonsignificant.md)
 - [Active learning benefits students in all class sizes, with the greatest effects in classes of 50 or fewer students](active-learning-strongest-small-classes.md) — reports the opposite
-- [Tutorial group size moderates SDL gains in PBL: small and medium groups gained SDL, large groups declined](tutorial-group-size-moderates-sdl.md) — related
+- [In one study, scores on a self-directed learning readiness questionnaire rose over a PBL course in groups of three and six and fell in groups of nine](tutorial-group-size-moderates-sdl.md) — related
 - [Class capacity does not significantly moderate the effect of RME on mathematical literacy](class-capacity-no-moderating-effect-rme-literacy.md) — related
 - [Sampling size is not an effective moderator of AR effects, with large samples (50+) at 0.647 and small samples (1-49) at 0.262](ar-effect-sample-size-not-effective.md) — related
 - [SEM effectiveness is greatest in small class sizes and non-significant in large classes](sem-class-size-moderator.md) — reports the opposite

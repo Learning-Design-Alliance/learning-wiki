@@ -42,7 +42,7 @@ In the same 2x2 experiment, ANCOVA with prior self-efficacy as covariate showed 
 > "Students in the low-competency condition ( M = 3.00, SD = 1.18) showed significantly higher self-efficacy about the task than students in the high-competency condition ( M = 2.47, SD = 0.98). The stan dardized effect size for this difference was Cohen's d = 0.49"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Working with a high-competency pedagogical agent improves novice learners' application of learning (d = 0.46)](high-competency-pal-improves-application.md) — related

@@ -46,4 +46,3 @@ The brief is described as exploring "the connection between science and literacy
 
 ## Related Claims
 - [Integrating science and literacy instruction benefits elementary students](integrated-science-literacy-instruction-benefits-elementary.md) — related
-- Schools that improved focused on multiple mutually-reinforcing aspects of school organization rather than a single aspect — related

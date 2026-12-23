@@ -51,7 +51,7 @@ sources:
 # Peer Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 69 claims (40 for, 28 mixed, 1 against) · 71 studies (24 causal, 13 quant-synthesis, 10 review, 9 qualitative, 6 design, 5 associational, 4 theoretical), `q1`–`q4` · 17 of 71 report an effect size · 58 claims rest on one study
+> **Evidence** · 69 claims (40 for, 28 mixed, 1 against) · 71 studies (24 causal, 13 quant-synthesis, 10 review, 9 qualitative, 6 design, 5 associational, 4 theoretical), `q1`–`q4` · 16 of 71 report an effect size · 58 claims rest on one study
 
 ## Conditional relationship
 
@@ -210,7 +210,7 @@ Pair performance, each learner's immediate unaided performance, delayed retentio
 - [Peer tutoring interventions are effective for students with EBD, and those with EBD benefit most among students with disabilities](../claims/peer-tutoring-effective-ebd.md) [~W]
 - [Computer-assisted elaborative feedback with partner exchange sharpened Japanese EFL majors' reading skills](../claims/computer-assisted-feedback-reading-skills.md) [+W]
 - [Tutees attribute their learning during peer tutoring to significant materials, direct and adjusted help from tutors, and dialogue between partners](../claims/focus-group-tutee-learning-causes.md) [+W]
-- [Peer-assisted mediation within dynamic assessment produced significantly greater writing development than tutor-intervention for intermediate EFL learners.](../claims/peer-mediation-beats-tutor-intervention-writing.md) [+W]
+- [A peer-assisted mediation class scored higher than a tutor-intervention class on a writing posttest, but it had also started higher](../claims/peer-mediation-beats-tutor-intervention-writing.md) [+W]
 - [Free-text comments raised fairness concerns about pairing with a weaker partner and technical and organizational issues with the digital format](../claims/whisper-exam-fairness-and-digital-format-criticisms.md) [~W]
 
 ## Related Principles
@@ -301,7 +301,7 @@ Peer learning is strongest when learners are asked to do real intellectual work 
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — explaining to peers can deepen conceptual understanding
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M] — peer contexts are stronger when learners monitor contribution, progress, and understanding
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — peer learning often benefits from instructor or peer structures that respond to learner needs
-- [Social engagement in gateway math courses builds confidence and deepens understanding, dependent on faculty fostering a supportive learning environment](../claims/social-engagement-builds-confidence-gateway-math.md) [~W]
+- [Gateway math faculty and students see social engagement as building confidence and deepening understanding, dependent on faculty fostering a supportive learning environment](../claims/social-engagement-builds-confidence-gateway-math.md) [~W]
 - [In case-study courses that shifted to remote instruction, few instructors offered collaborative learning activities, and some dropped ones used before](../claims/remote-shift-reduced-collaborative-learning.md) [~W]
 
 ## Related Principles
@@ -381,7 +381,7 @@ Peer feedback improves learning when it teaches learners to recognize quality an
 - [Counter rises in both revision conditions, Endorse rises in peer-feedback revisions but declines in AI revisions, and Pronounce declines in both](../claims/counter-endorse-pronounce-subcategory-patterns.md) [~W]
 - [AI-generated revisions employ significantly more appraisal resources than peer-feedback revisions, which exceed first drafts](../claims/ai-revisions-most-appraisal-resources.md) [+W]
 - [Across tasks, teacher feedback shifted from basic error correction toward higher-order dimensions while AI-assisted peer feedback reduced content suggestions and increased technical-detail feedback](../claims/feedback-focus-shift-across-tasks.md) [~W]
-- [AI-peer integrated feedback yields significant gains on all four writing dimensions, with the group × dimension interaction showing differential improvement favoring task achievement and lexical resource over coherence and cohesion](../claims/ai-peer-feedback-writing-gains-differential.md) [+M]
+- [In one quasi-experiment with intact EFL classes, students given AI-peer integrated feedback scored higher on all four writing dimensions than students given peer feedback alone, with larger gains in task achievement and lexical resource than in coherence and cohesion](../claims/ai-peer-feedback-writing-gains-differential.md) [+M]
 - [Thematic coding of student reflections shows peers seen as understanding context and AI feedback seen as actionable, with one quarter of reflections expressing skepticism of AI](../claims/pairr-reflections-show-critical-interrogation-of-ai-feedback.md) [+W]
 - [Students perceived peer group feedback as contextually rich but sometimes subjective, and ChatGPT-4o feedback as more objective and well structured but occasionally lacking contextual sensitivity](../claims/student-perceptions-human-contextual-ai-objective-structured.md) [~W]
 - [Peer-feedback revisions shift toward a more contractive dialogic stance while AI-generated revisions keep a relatively balanced Contract–Expand distribution](../claims/peer-revisions-contractive-ai-balanced.md) [~W]

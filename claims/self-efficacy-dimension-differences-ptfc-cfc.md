@@ -62,7 +62,7 @@ Same dimension-level analysis: grade-no-anxiety F=1.19, p=.280; in-class F=.013,
 > "On the other hand, the grade, in class and assignment factor for increasing self-efficacy in the two methods were not significantly different."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 14 prints F(1,64)=11518.96 with p=.018 and partial eta squared .074 for the method effect on self-efficacy; these cannot all be right (.074 implies F of about 5.1). No claim quotes that F.
 
 ## Learner Variables
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: instruction changes it

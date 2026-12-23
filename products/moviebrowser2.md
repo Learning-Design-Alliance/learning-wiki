@@ -13,7 +13,7 @@ generated:
 # MOVIEBROWSER2
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A web-based streaming movie-browsing and film-analysis system developed by Nazlena Mohamad Ali and colleagues for undergraduate film-studies students.
@@ -25,8 +25,6 @@ A web-based streaming movie-browsing and film-analysis system developed by Nazle
 ### Claims
 
 - [In a focus experiment, MOVIEBROWSER2 yielded higher satisfaction and slightly better essay outcomes than a standard player, but longer task completion times](../claims/focus-experiment-satisfaction-essay-time.md) [+M]
-- [During a 12-week deployment, 40% of enrolled students accessed MOVIEBROWSER2 and 72% of respondents said they would use it in the future](../claims/moviebrowser2-deployment-usage-adoption.md) [+M]
-- [A three-method user study with 65 film studies undergraduates produced design guidelines that shaped the MOVIEBROWSER2 interface](../claims/user-study-informed-moviebrowser2-design.md) [+W]
 - [The note-taking feature students requested was underused in practice, revealing a mismatch between stated needs and actual use](../claims/note-taking-feature-underused-mismatch.md) [~W]
 
 ## Related Products and Programmes

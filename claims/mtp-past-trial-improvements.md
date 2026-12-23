@@ -43,7 +43,7 @@ Background finding the abstract attributes to Pianta et al. (2008): past MTP tri
 > "In past trials with a variety of curricula across prek and secondary classrooms, MTP yielded improvements on teacher implementation and teaching practices that were moderate to large"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Video-based self-observation of teaching was among the most powerful parts of the coaching process for teachers](video-self-observation-powerful-coaching-component.md) — related

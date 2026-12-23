@@ -46,5 +46,5 @@ Within-group pre-post comparison in intervention 2: students solved the tire swi
 
 ## Related Claims
 - [Calculus-based students outperformed algebra-based students on the tire swing problem in all three groups, but the between-course gap decreased after the interventions](course-type-gap-narrowed-by-interventions.md) — related
-- [Scaffolding with a solved analogical problem raises quiz scores over no scaffolding in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course](analogical-scaffolding-raises-quiz-scores-most-groups.md) — a broader claim this one bears on
+- [Students given a solved analogous problem scored higher on the quiz problem than unscaffolded students in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course](analogical-scaffolding-raises-quiz-scores-most-groups.md) — a broader claim this one bears on
 - [Intervention 2 (solve the target problem first, then learn from the analogical solved problem) was among the most effective scaffolds in both courses, while intervention 1 was among the least effective](intervention-2-most-effective-scaffold.md) — a broader claim this one bears on

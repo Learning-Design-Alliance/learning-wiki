@@ -42,7 +42,7 @@ Partial correlations controlling for Hong Kong Attainment Test scores among the 
 > "Knowledge building portfolio ratings were significantly correlated with ATK inquiry (r = .44, p < .001), ATK visual organization (r = .39, p < .01), and explanation scores (r = .46, p < .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: sample sizes do not agree: 119 students in four classes are reported, but the three Knowledge Forum classes alone total 111 and the four-class essay ANCOVA prints F(3, 145), which needs about 150 students
 
 ## Related Claims
 - [Collaborative analytics-supported reflective assessment helps PSTs develop collaborative inquiry competencies for community knowledge advancement in a knowledge building course](collab-analytics-reflective-assessment-developed-pst-collaborative-inquiry-competencies.md) — related

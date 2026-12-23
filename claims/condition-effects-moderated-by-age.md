@@ -86,6 +86,6 @@ Younger-group posttest comparison in the same experiment: Correct Rule use "show
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Asking children to explain both correct and incorrect answers promoted acquisition of the Correct Rule more than explaining only correct answers or explaining own answers](explain-correct-and-incorrect-answers-learning.md) — related
+- [Asking children to explain correct answers, alone or together with incorrect ones, promoted acquisition of the Correct Rule more than feedback alone; adding incorrect answers showed only a non-significant trend toward further gain](explain-correct-and-incorrect-answers-learning.md) — related
 - [Children asked to explain correct answers, with or without also explaining incorrect answers, were more likely to notice both variables and formulate a correct rule than children who only received feedback](explanation-conditions-component-processes.md) — related
 - [Children used systematic rules on water displacement problems, with rule advancement ordered by age and rules closely fitting performance](systematic-rule-use-water-displacement-ordering.md) — related

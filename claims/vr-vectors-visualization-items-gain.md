@@ -46,4 +46,4 @@ Pre-post analysis of the six questionnaire items addressing visualization of rel
 ## Related Claims
 - [VR-supported and control groups show no significant difference in overall normalized learning gain on a 14-item 3D vectors questionnaire](vr-vectors-no-overall-gain-difference.md) — related
 - [Students in the VR group strongly agree that VR helped them learn and understand 3D vectors, with agreement between 82 and 97% across learning-tool items](vr-learning-tool-perceptions.md) — related
-- [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related
+- [Normalized gain for the VR class was 0.5 (medium category) and was low for the conventional class, printed as 0.2 in the text and 0.02 in the table](vr-medium-n-gain-medium-vs-control-low.md) — related

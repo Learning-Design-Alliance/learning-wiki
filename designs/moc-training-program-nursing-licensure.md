@@ -17,7 +17,7 @@ sources:
 # Structured MOC-based training program for final-year nursing students preparing for a national pre-licensure examination
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A newly developed, standardized, structured program to prepare final-year Egyptian nursing students for the national pre-licensure examination. Over four consecutive weeks (16 sessions), it integrates theoretical review, simulated mock examinations, small-group discussion, "individualized feedback" and stress-management strategies including guided breathing, mindfulness, coping exercises and time management. The article evaluates it as a means of easing examination-induced stress and strengthening clinical knowledge and self-efficacy.

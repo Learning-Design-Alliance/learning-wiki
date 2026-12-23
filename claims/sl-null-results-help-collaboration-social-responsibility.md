@@ -43,5 +43,4 @@ Pre-post analyses in both groups (total N = 104) found no significant pre-post c
 
 
 ## Related Claims
-- Perceived professional learning from service learning correlated more strongly with prosocial behavior than with subjective happiness — related
 - [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](sl-improves-professional-learning-pete.md) — related

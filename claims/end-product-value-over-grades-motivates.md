@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The inherent value of the end product, rather than the grade, stimulated student achievement in these group assignments
-description: The inherent value of the end product, rather than the grade, stimulated student achievement in these group assignments
+title: "Students in these group assignments said the inherent value of the end product, more than the grade, stimulated them to achieve"
+description: "Students in these group assignments said the inherent value of the end product, more than the grade, stimulated them to achieve"
 id: end-product-value-over-grades-motivates
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# The inherent value of the end product, rather than the grade, stimulated student achievement in these group assignments
+# Students in these group assignments said the inherent value of the end product, more than the grade, stimulated them to achieve
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`

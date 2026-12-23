@@ -46,7 +46,7 @@ All 46 trainees completed an anonymous 10-item satisfaction questionnaire (Cronb
 
 ## Related Claims
 - [VR-based training yields higher objective structured endoscopic skills scores than model simulation](vr-training-higher-endoscopic-skills-scores.md) — related
-- [In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training](vr-training-higher-satisfaction-self-evaluation.md) — possibly the same claim (merge candidate)
+- [Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first](vr-training-higher-satisfaction-self-evaluation.md) — possibly the same claim (merge candidate)
 - [Students trained via VR report significantly greater satisfaction than students trained on real patients or a mannequin](vr-training-greater-satisfaction-ecg-training.md) — related
 - [Apnea duration-aware training yields higher overall trainee satisfaction than conventional training](apnea-duration-higher-satisfaction.md) — related
 - [Residents reported significantly higher overall satisfaction with mannequin-based than computer-based training](higher-satisfaction-mannequin-training.md) — related

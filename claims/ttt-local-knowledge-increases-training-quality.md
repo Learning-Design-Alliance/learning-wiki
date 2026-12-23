@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The TtT model has unique value for MECC because trainers' knowledge of the organizations and individuals they train to increases the quality of MECC training delivered"
-description: "The TtT model has unique value for MECC because trainers' knowledge of the organizations and individuals they train to increases the quality of MECC training delivered"
+title: "Participants saw unique value in the TtT model for MECC: trainers who know the organizations and individuals they train were felt to deliver better-quality MECC training"
+description: "Participants saw unique value in the TtT model for MECC: trainers who know the organizations and individuals they train were felt to deliver better-quality MECC training"
 id: ttt-local-knowledge-increases-training-quality
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-10
 sources:
   - id: nichol-beth-2026
     resource: "https://doi.org/10.1111/bjhp.70076"
@@ -21,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# The TtT model has unique value for MECC because trainers' knowledge of the organizations and individuals they train to increases the quality of MECC training delivered
+# Participants saw unique value in the TtT model for MECC: trainers who know the organizations and individuals they train were felt to deliver better-quality MECC training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Participants recognized unique value in the TtT model: trainers with knowledge of the organizations and individuals they deliver training to increases the quality of MECC training delivered. [→ Nichol Beth 2026](#nichol-beth-2026)
+`q2 i?` Participants recognized unique value in the TtT model: in their view, trainers who know the organizations and individuals they deliver training to increase the quality of the MECC training delivered. [→ Nichol Beth 2026](#nichol-beth-2026)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Nichol Beth, Rodrigues Angela M., Audsley Sarah, Haste Anna, Tang Mei Yee, Robso
 
 `q2 · i?` · `qualitative · r3`
 
-Qualitative interview findings from the NENC study: "participants recognized that there was a unique value to the TtT model" because trainers' knowledge of their organizations and audiences increased the quality of MECC training delivered.
+Qualitative interview findings from the NENC study: "participants recognized that there was a unique value to the TtT model" because, in their view, trainers' knowledge of their organizations and audiences increased the quality of MECC training delivered; training quality was not measured.
 
 > "participants recognized that there was a unique value to the TtT model in that it encouraged trainers with knowledge of the organizations and individuals they were delivering training to, thus increasing the quality of MECC training that was delivered."
 

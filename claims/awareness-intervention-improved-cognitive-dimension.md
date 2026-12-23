@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A 10-hour disability awareness intervention significantly improved primary pupils' cognitive dimension of attitudes (r = .31)"
-description: "A 10-hour disability awareness intervention significantly improved primary pupils' cognitive dimension of attitudes (r = .31)"
+title: "Primary pupils' self-rated cognitive attitudes toward people with disabilities were significantly higher after a 10-hour disability awareness programme than before it (r = .31; no control group)"
+description: "Primary pupils' self-rated cognitive attitudes toward people with disabilities were significantly higher after a 10-hour disability awareness programme than before it (r = .31; no control group)"
 id: awareness-intervention-improved-cognitive-dimension
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# A 10-hour disability awareness intervention significantly improved primary pupils' cognitive dimension of attitudes (r = .31)
+# Primary pupils' self-rated cognitive attitudes toward people with disabilities were significantly higher after a 10-hour disability awareness programme than before it (r = .31; no control group)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
@@ -43,7 +43,6 @@ Quasi-experimental pre–post study (no control group) of 287 pupils in Years 4�
 
 
 ## Related Claims
-- [The intervention produced a statistically significant but small increase in overall disability awareness (r = .19)](awareness-intervention-small-overall-gain.md) — related
+- [Primary pupils' overall self-rated disability awareness was slightly but significantly higher after a 10-hour awareness programme than before it (r = .19; no control group)](awareness-intervention-small-overall-gain.md) — related
 - [The intervention did not significantly change the affective dimension of attitudes toward disability](awareness-intervention-no-affective-change.md) — related
 - [The intervention did not significantly change the behavioural dimension of attitudes, with scores slightly decreasing](awareness-intervention-no-behavioural-change.md) — related
-- Only children scored higher than pupils with siblings in the behavioural dimension after the intervention, interpreted cautiously — related

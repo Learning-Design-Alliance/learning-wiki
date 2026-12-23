@@ -50,4 +50,4 @@ Problems in the article itself, found on checking this page against it: Table 3 
 - [Children who played Naji Iriano rated physical activity as a higher priority than controls at both post-tests in adjusted analyses, though unadjusted scores did not differ](naji-iriano-increases-pa-prioritization.md) — related
 - [The effect of Naji Iriano on physical activity motivation is not significant in adjusted analyses at either post-test](naji-iriano-motivation-effect-not-significant.md) — related
 - [Naji Iriano produces no significant change in BMI relative to control across the trial's three time points](naji-iriano-no-bmi-change.md) — related
-- [An 11-week '11 for Health' football program produced greater baseline-adjusted gains than standard physical education in balance, jump, and agility among Turkish fifth-graders](11-for-health-physical-performance-gains-turkish-children.md) — related
+- [Turkish fifth graders in an 11-week "11 for Health" football class had better baseline-adjusted balance, jump and agility scores than a class given standard physical education](11-for-health-physical-performance-gains-turkish-children.md) — related

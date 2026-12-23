@@ -48,6 +48,4 @@ An anonymous post-training satisfaction survey developed by the investigators an
 - [Residents reported very high satisfaction with the team-based simulation course (96.3 ± 3.7 of 100)](high-resident-satisfaction-simulation.md) — related
 - [Junior anesthesiology residents completing an RCDP-based ACLS simulation curriculum report high satisfaction and expect improved clinical performance](rcdp-acls-residents-high-satisfaction.md) — related
 - [Residents rated PERCS-ICU as very useful and high-quality, rated the case scenario as very realistic, and all would recommend the course](percs-icu-high-satisfaction-ratings.md) — related
-- Participant satisfaction with the short course was high, with all 36 participants willing to recommend it — a broader claim this one bears on
 - [Participants were highly satisfied with the workshop and all would recommend it to colleagues](bronchoscopy-workshop-high-satisfaction.md) — a broader claim this one bears on
-- Almost 100% of learners would recommend the modules to others and intended to take future UMC courses — related

@@ -42,8 +42,8 @@ The intervention was a 16-week programme with four instructional hours per week 
 
 ## Claims
 
-- [Children taught by preservice teachers receiving integrated training showed higher social-emotional competence, classroom emotional experience, and teacher–student relationship quality than children taught by control-group teachers after 16 weeks](../claims/integrated-teacher-training-children-positive-classroom-outcomes.md) [+W]
-- [The integrated intervention raised preservice teachers' professional identity and teaching reflection ability compared with conventional training](../claims/integrated-training-professional-identity-reflection.md) [+W]
+- [Children taught by preservice teachers receiving integrated training scored higher on questionnaire scales of social-emotional competence, classroom emotional experience, and teacher–student relationship quality than children taught by control-group teachers after 16 weeks](../claims/integrated-teacher-training-children-positive-classroom-outcomes.md) [+W]
+- [The integrated intervention raised preservice teachers' self-reported professional identity and teaching reflection compared with conventional training](../claims/integrated-training-professional-identity-reflection.md) [+W]
 - [Integrated training improved preservice teachers' classroom teaching quality across curriculum design, classroom interaction, and empathetic teaching language relative to conventional training](../claims/integrated-training-teaching-quality-gains.md) [+W]
 
 ## Related Strategies

@@ -54,4 +54,4 @@ Repeated-measures univariate ANOVA (Table 2) on 192 students: Intra*Entre effect
 - [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related
 - [The programme was not effective for the intrapersonal and stress management scales](intrapersonal-stress-scales-not-improved.md) — reports the opposite
 - [A 10-week emotional intelligence intervention significantly raised EFL learners' trait EI in online classes compared with ordinary online instruction](ei-intervention-raises-efl-trait-ei-online.md) — related
-- [An eight-session curriculum-integrated EI programme produces significantly higher post-test self-reported EI (EQ-i) than control, with a large effect size](ei-programme-improves-eq-i-posttest-trainee-teachers.md) — related
+- [Trainee teachers given an eight-session curriculum-integrated EI programme score higher on post-test self-reported EI (EQ-i) than control classes, with a large difference](ei-programme-improves-eq-i-posttest-trainee-teachers.md) — related

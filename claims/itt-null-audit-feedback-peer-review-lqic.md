@@ -64,8 +64,6 @@ Same intention-to-treat mixed-model analysis of prescribing rates (DDDs per 6 mo
 
 
 ## Related Claims
-- Beneficial effects of audit and feedback with peer review from earlier well-controlled trials were not replicated in large-scale field implementation — possibly the same claim (merge candidate)
 - [Baseline volume moderated the intervention effect: groups with the highest baseline test ordering and prescription volumes showed the largest improvements](highest-baseline-volumes-largest-improvements.md) — a narrower finding that bears on this claim
-- Per-protocol analysis showed desired-direction differences for about half the clinical topics, with larger improvements in practices with the highest baseline volumes — a narrower finding that bears on this claim
 - [Both trial arms increased test ordering and prescribing volumes, with a lesser increase in the intervention arm in the per-protocol analysis](lesser-increase-intervention-arm-volumes.md) — a narrower finding that bears on this claim
 - [Implementing peer review with audit and feedback without embedded researchers proved not feasible in Dutch primary care](peer-review-audit-feedback-implementation-infeasible.md) — related

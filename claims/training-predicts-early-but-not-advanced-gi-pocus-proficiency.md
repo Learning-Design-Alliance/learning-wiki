@@ -47,10 +47,7 @@ Multinomial logistic regression in the 2009-nurse survey. Training predicted the
 ## Related Claims
 - [Documenting GI-POCUS findings in nursing charts and proficiency in probe operation independently distinguish good from poor proficiency](documentation-and-probe-skill-predict-gi-pocus-proficiency.md) — related
 - [ICU nurses apply GI-POCUS mainly to routine enteral nutrition tasks while recognition of complex pathology and image findings lags far behind](gi-pocus-application-stratified-routine-versus-complex.md) — related
-- Only a minority of Chinese ICU nurses rate their GI-POCUS proficiency as good, with most rating it poor — related
-- Nurses perceiving higher diagnostic sensitivity of GI-POCUS are significantly more likely to report good than poor proficiency — related
 - [A staged GI-POCUS training pathway — foundational probe skills, intermediate quantitative interpretation, advanced complex-image judgment — is supported by the proficiency predictors](staged-gi-pocus-training-pathway.md) — related
 - [Low-frequency GI-POCUS users have substantially lower odds of good proficiency than high-frequency users](usage-frequency-predicts-gi-pocus-proficiency.md) — related
-- Nurses in departments where GI-POCUS examinations are billable report higher proficiency than those in nonbillable settings — related
 - [All trained nurses achieved good clinical performance ratings, compared with a minority of untrained nurses](good-performance-trained-versus-untrained.md) — related
 - [No significant differences in diagnostic performance between physicians with POCUS certification or trainer experience and those without formal training](pocus-certification-no-performance-difference.md) — related

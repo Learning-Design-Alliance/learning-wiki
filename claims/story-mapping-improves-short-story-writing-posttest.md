@@ -49,7 +49,5 @@ Quasi-experimental study of 84 tenth-grade male students in Amman public schools
 - [Experimental-group students improved significantly from pre-test to post-test in short story writing after story-mapping instruction](story-mapping-pretest-posttest-gain.md) — related
 - [Experimental and control groups were equivalent in short story writing before the treatment](story-mapping-groups-equivalent-pretest.md) — related
 - [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
-- Second-grade students taught Arabic with pictorial stories significantly outperformed traditionally taught controls on an achievement test, with a large group effect — related
 - [Differentiated instruction strategies produced a statistically significant post-test difference in overall English achievement favoring the experimental group over the one-size-fits-all control group](di-significant-posttest-difference-jordan-grade8.md) — related
 - [Cooperative learning significantly improves EFL writing achievement compared with solitary writing](cooperative-writing-improves-efl-writing-achievement.md) — related
-- [Short story writing scores differed significantly from pre-test to post-test in both the control and experimental groups (paired samples t-test p = 0.003 and p = 0.011)](significant-prepost-difference-both-groups-short-story.md) — related

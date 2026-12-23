@@ -84,6 +84,4 @@ In controls, a ≥0.50-point gain was "associated with a significant increase in
 
 ## Related Claims
 - [A higher proportion of children gained verbal fluency (F1, F2) with athletics than with handball, and athletics exceeded controls on color-trails (S2) gains](athletics-verbal-fluency-gain-proportion-exceeds-handball.md) — related
-- In boys practicing handball, greater PAQ-C change correlated with higher S1 and A scores and lower IN score — related
 - [Twelve weeks of athletics improved semantic fluency (F2) whereas handball improved inhibition (IN) in schoolchildren](handball-inhibition-athletics-semantic-fluency-12-weeks.md) — related
-- Low handgrip strength and WtHR > 0.5 before intervention were associated with loss or null change in the rings task (A) sten score after the sports intervention — related

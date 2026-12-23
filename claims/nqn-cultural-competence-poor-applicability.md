@@ -45,5 +45,3 @@ Subtheme under theoretical deficiencies; a participant proposed learning "how th
 
 
 ## Related Claims
-- Cross-cultural sensitivity, highlighted in the literature for physician leadership, was notably absent from participants' competency perceptions — related
-- Multiculturalist discourse prioritizes diversity over universal frameworks and recommends curricula of self-understanding, encounter with the Other, and intercultural competency — a broader claim this one bears on

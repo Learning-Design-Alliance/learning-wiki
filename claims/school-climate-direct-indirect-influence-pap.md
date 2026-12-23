@@ -45,7 +45,4 @@ Structural equation modelling of cross-sectional self-report data from 1397 adol
 
 
 ## Related Claims
-- Life satisfaction fully mediates the influence of resilience on perceived academic performance — related
-- The full variable set explains 27% of variance in perceived academic performance — related
 - [Perceived emotional intelligence influences perceived academic performance only indirectly, via resilience and life satisfaction](pei-indirect-influence-pap.md) — related
-- Life satisfaction directly influences perceived academic performance — related

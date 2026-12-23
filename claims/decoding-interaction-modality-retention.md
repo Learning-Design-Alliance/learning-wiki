@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Decoding ability improved retrieval from materials, transfer, and retention when controlling for modality (ΔR2mar = .169, .086, .098). [→ Haavisto 2025](#haavisto-2025)
+`q3 i?` Children with higher decoding ability scored higher on retrieval from materials, transfer, and retention when controlling for modality (ΔR2mar = .169, .086, .098). [→ Haavisto 2025](#haavisto-2025)
 `q3 i?` The modality-by-decoding interaction predicted retention (ΔR2mar = .013): videos were particularly beneficial for children with lower decoding abilities. [→ Haavisto 2025 (2)](#haavisto-2025-2)
 
 ## Evidence

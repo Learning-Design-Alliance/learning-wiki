@@ -45,5 +45,4 @@ The literature review (January 2006 to June 2014) across healthcare, human resou
 
 
 ## Related Claims
-- Healthcare providers report high satisfaction with an asynchronous virtual care CPD module — a narrower finding that bears on this claim
 - [Four interdependent transformation theories of effective CPD were developed: transforming individual practice, skills for changing healthcare contexts, knowledge translation, and workplace cultures.](four-transformation-theories-effective-cpd.md) — related

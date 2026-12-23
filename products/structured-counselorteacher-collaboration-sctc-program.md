@@ -22,8 +22,8 @@ A 12-week Indonesian school-based programme in which counselors and teachers use
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [A 12-week structured counselor–teacher collaboration program significantly improves teacher-perceived inclusive school climate compared with routine practice in inclusive junior secondary schools](../claims/sctc-improves-inclusive-school-climate.md) [+M]
-- [The SCTC intervention produced the largest dimension-level gains in collaborative professional culture and perceived belonging](../claims/sctc-largest-gains-collaboration-belonging.md) [+M]
+- [Teachers in schools running a 12-week structured counselor–teacher collaboration program rated inclusive school climate higher than teachers in matched schools with routine practice](../claims/sctc-improves-inclusive-school-climate.md) [+M]
+- [Teacher-rated differences between SCTC and matched comparison schools were largest for collaborative professional culture and perceived belonging](../claims/sctc-largest-gains-collaboration-belonging.md) [+M]
 
 ## Related Products and Programmes
 -

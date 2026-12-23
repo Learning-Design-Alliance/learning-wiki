@@ -50,4 +50,3 @@ Random-effects ratio-of-means meta-analysis of 21 studies (N = 55 sub-studies) p
 - [Simulation improves technical-skill accuracy by a pooled 32.5%, with very high heterogeneity](simulation-improves-accuracy-neurosurgery.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [Delegates' mOSATS scores for burr-hole skill rose from pre- to post-workshop assessment at a neurosurgical simulation workshop, in one single-group pre-post study](mosats-significant-pre-post-improvement-burr-hole.md) — a narrower finding that bears on this claim
-- VR-based neurosurgical simulation has not yet reached progressive scholarly acceptance, though refining studies are surging — related

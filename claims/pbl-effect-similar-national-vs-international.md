@@ -42,7 +42,7 @@ Moderator analysis by nationality across the 55 datasets (random effects model):
 > "the heterogeneity test results revealed no significant difference between the effect sizes of these two groups (Q=0.562; Ρ > 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Text and tables disagree: conference papers called 'significant and in the negative direction' though the 95% CI is -0.533 to 0.261; educational level given as p > 0.5 in the text and 0.346 in Table 6; science subject Q is 0.263 in the text and 0.233 in Table 5; middle and high school values are swapped in the text.
 
 ## Related Claims
 - [PBL effect sizes on science achievement do not differ significantly across educational levels](pbl-effect-similar-across-educational-levels.md) — related

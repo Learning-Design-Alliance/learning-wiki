@@ -50,7 +50,6 @@ Parent-reported outcomes from the covariate-adjusted regression models in the ra
 - [Learning Disabilities and Developmental Differences](../learner-variables/learning-disabilities.md) — outcome: instruction changes it
 
 ## Related Claims
-- The ASD-risk subsample differed from the non-identified sample on all parent-reported baseline outcomes but on only one teacher-reported measure (SSiS Empathy) — related
 - [Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium but non-significant effects on communication and cooperation](first-step-parent-reported-asd-outcomes.md) — possibly the same claim (merge candidate)
 - [In a responder analysis, 38% of intervention versus 7% of control children recovered or improved on parent-reported autism symptoms, a non-significant difference](first-step-responder-analysis-asd-risk.md) — related
 - [Preschool First Step reduced teacher-reported ASD symptoms and problem behaviors in children at risk for ASD, with Hedges' g from -0.65 to -1.12](first-step-reduces-teacher-reported-asd-symptoms.md) — related

@@ -49,6 +49,4 @@ Delayed-posttest post hoc contrasts from the GLMM on meaning recall: "both the H
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The timing of contextual-diversity benefits on meaning recall differs: LCD yields slightly larger immediate gains while HCD yields greater delayed gains](cd-timing-encoding-versus-retention-recall.md) — related
-- [No significant main effect of Group on meaning recall: neither HCD nor LCD differed overall from the control group](no-group-main-effect-recall-vs-control.md) — reports the opposite
-- [The Group × Time interaction on meaning recall was significant for each combination except LCD × Delayed posttest](group-time-interaction-recall.md) — related
+- [High and low contextual diversity did not differ significantly on meaning recall at either posttest, although raw gains slightly favoured low diversity immediately and high diversity a week later](cd-timing-encoding-versus-retention-recall.md) — related

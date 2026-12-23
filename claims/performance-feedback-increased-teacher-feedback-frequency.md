@@ -46,4 +46,4 @@ Spring teacher surveys in a randomized study of 63 treatment and 64 control scho
 
 ## Related Claims
 - [Treatment teachers and principals received substantially more frequent feedback with ratings than control educators (teachers: 3.0 versus 0.7 sessions in Year 1; principals: 1.0 versus 0.4)](treatment-educators-received-more-frequent-feedback.md) — possibly the same claim (merge candidate)
-- [The performance measures were implemented largely as planned, with teachers receiving nearly the intended four feedback sessions per year, though fewer than half accessed online growth reports in Year 1](feedback-measures-implemented-as-planned.md) — related
+- [Fewer than half of teachers and principals opened online growth reports despite well-attended webinars; printed reports the next year reached nearly all of them](feedback-measures-implemented-as-planned.md) — related

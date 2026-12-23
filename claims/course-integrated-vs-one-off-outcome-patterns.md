@@ -46,7 +46,7 @@ Review's narrative synthesis of implementation extent across the 22 studies, sum
 
 ## Related Claims
 - [Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions](fifty-hours-content-specific-pd.md) — a broader claim this one bears on
-- [ePortfolio produced more powerful outcomes when faculty and staff received extended intensive professional development than brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — a broader claim this one bears on
+- [ePortfolio outcomes were reported as stronger where faculty and staff had extended intensive professional development than where they had brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — a broader claim this one bears on
 - [Time working within PictoPal explained significant variance in teacher integration and pupil engagement across the eight-week implementation](integration-engagement-increase-over-time.md) — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
 - [Teachers are more likely to integrate technology into their teaching when they perceive professional development activities to be aligned with school content and relevant to their teaching.](escuela2-teacher-training-alignment-integration.md) — related

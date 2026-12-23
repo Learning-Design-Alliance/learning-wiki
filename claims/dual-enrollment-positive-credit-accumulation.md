@@ -54,4 +54,3 @@ Systematic review synthesis of two quasi-experimental studies (Giani et al. 2014
 - [Dual enrollment programs have potentially positive effects on staying in high school, college readiness, and attendance (high school), each with a small extent of evidence](dual-enrollment-potentially-positive-staying-readiness-attendance.md) — related
 - [First year experience courses show potentially positive effects on credit accumulation, with two of three qualifying studies showing statistically significant positive retention effects and one showing no significant effect](fye-courses-potentially-positive-credit-accumulation.md) — related
 - [Dual enrollment classes taken exclusively on the high school campus show no statistically significant gains in college outcomes](high-school-campus-dual-enrollment-no-significant-gains.md) — related
-- Only dual enrollment and early college high school studies documented rural inclusion, and none analyzed rural students separately — related

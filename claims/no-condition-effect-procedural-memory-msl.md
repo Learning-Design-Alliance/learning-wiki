@@ -51,5 +51,4 @@ A repeated measures ANOVA on the Motor Sequence Learning task found a significan
 - [Slow oscillation and spindle stimulation did not differentially affect declarative memory change compared to control conditions.](no-condition-effect-declarative-memory-glt.md) — related
 - [Piano rhythm accuracy improved across all conditions regardless of stimulation condition, while piano pitch accuracy did not change significantly.](piano-rhythm-improves-pitch-unchanged-across-conditions.md) — related
 - [Closed-loop auditory stimulation of slow oscillations and spindles evokes significant neurophysiological responses compared to sham in healthy young adults.](clas-evokes-significant-neurophysiological-responses.md) — related
-- Evoked spindle activity showed modest negative correlations with piano task performance changes, while evoked SO strength showed no clear relationship with performance change. — related
 - [Immediate spindle stimulation truncates the stimulated spindle, while delayed stimulation enhances spindle activity without interruption.](spindle-stimulation-timing-truncates-or-enhances-spindles.md) — related

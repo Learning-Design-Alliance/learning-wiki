@@ -32,4 +32,4 @@ The TARGET-tool is an online teacher dashboard and mobile student-scan tool deve
 
 ## Key Sources
 - Weeldenburg, G., Slingerland, M., Borghouts, L. B., Kromkamp, L., van Dijk, B., van der Born, E., & Vos, S. (2024). Evaluation of the digital teacher professional development TARGET-tool for optimizing the motivational climate in secondary school physical education. Education Tech Research Dev. https://doi.org/10.1007/s11423-024-10379-5
-- Edgar Santos, Claudia Ribeiro, Manuel Fradinho, João Pereira. (2010). Digital Storytelling for Competence Development in Games. https://scholar.google.com/scholar?q=Digital+Storytelling+for+Competence+Development+in+Games
+- Edgar Santos, Claudia Ribeiro, Manuel Fradinho, João Pereira. (2010). Digital Storytelling for Competence Development in Games. [doi:10.1007/978-3-642-20539-2_5](https://doi.org/10.1007/978-3-642-20539-2_5)

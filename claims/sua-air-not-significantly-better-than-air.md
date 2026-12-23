@@ -47,6 +47,5 @@ Results section comparison of the proposed SUA-AIR against the state-of-the-art 
 
 ## Related Claims
 - [Advised deep RL students outperform a no-advising student during early training in Atari domains, except Q*bert where advising benefits appear later](action-advising-beats-no-advising-early-training-atari.md) — related
-- Advice reuse (SUA-AIR and AIR) yields a statistically significant performance boost over non-reuse advising agents in Freeway and Pong, and late-training gains in Q*bert — related
 - [Uncertainty-driven advice collection changes when advice is requested from the teacher, spreading requests across training rather than consuming the budget early](uncertainty-driven-advising-changes-advice-schedule.md) — related
 - [The model of the teacher shows similar action-prediction accuracy for SUA-AIR and AIR across training in Pong](teacher-model-accuracy-similar-sua-air-air.md) — related

@@ -70,11 +70,10 @@ Between-group comparison of permanence-test means (experimental 74.74, control 6
 - [Learning from interactive whiteboard lessons supported by visual materials persisted, with only a small significant decline four weeks after the post-test](iwb-visual-persistence-of-learning.md) — related
 - [Teaching 6th-grade social studies through performing arts produces significantly higher academic achievement than current-syllabus teaching](performing-arts-social-studies-achievement-gain.md) — related
 - [The advantage of dual coding elucidation for correct lexical usage persists over a four-week delay](dual-coding-lexical-effects-persist-four-weeks.md) — related
-- [The formative-assessment-embedded group retained higher NOS and SK scores than the control group on a retention test four weeks after the intervention](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) — related
+- [In one nonequivalent-groups study, the formative-assessment-embedded group still scored higher than the control group on rating scales of views of the nature of science and scientific knowledge at a retention test given after four weeks](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) — related
 - [The experimental group showed no significant score decline between post-test and four-week retention test, while the control group declined significantly](smart-board-group-retention-stable-control-declined.md) — related
 - [Technology-supported teaching produced higher learning retention four months later, while control-group retention fell below its pre-test level](technology-supported-teaching-higher-retention-four-months.md) — related
 - [MIT-based teaching produced significantly higher permanence-test scores three weeks after instruction than conventional teaching](mit-teaching-higher-permanence-scores-visual-arts.md) — related
-- The SQ4R group's reading comprehension advantage persisted on a permanence test administered four weeks after the post-test — related
 - [The posttest advantage of differentiated algebra teaching persists four weeks later](tiered-differentiated-teaching-algebra-persistency-advantage.md) — a narrower finding that bears on this claim
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — related
 - [Active learning-based education shows a more permanent effect on achievement than traditional methods four weeks after instruction](active-learning-permanence-effect-my-town-unit.md) — related
@@ -91,6 +90,6 @@ Between-group comparison of permanence-test means (experimental 74.74, control 6
 - [Practical examination performance declines significantly from posttest to two-week follow-up while written performance is retained](practical-skill-declines-two-week-follow-up.md) — related
 - [Chatbot-assisted instruction produced significantly higher corrected permanency test scores than constructivist teaching in two control groups, with a large effect size (η² = .196)](chatbot-higher-permanency-social-studies.md) — related
 - [Students who used the iLearnTech AI chatbot retained Basic Technology content better four weeks after the intervention](chatbot-improves-retention-jss.md) — related
-- [Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)](delayed-post-test-86-percent-retention.md) — related
+- [Three months after an AI-literacy course, its students still scored above the comparison classes, and the share at the high level had slipped from 34.9% to 30.1%](delayed-post-test-86-percent-retention.md) — related
 - [Video-prepared students showed no statistically significant performance decline one week later](instructional-video-skills-retained-one-week.md) — related
 - [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot still scored higher than the control group on a delayed posttest](chatbot-punctuation-gains-retained-delayed-posttest.md) — related

@@ -64,6 +64,5 @@ Two six-seed conflict simulations comparing per-context and oracle-label group f
 
 
 ## Related Claims
-- Local bidirectional frontiers drive the conflict gain: calibrated sampling and antistall improve reliability, and retreat matters on coarse ladders — related
 - [LLM difficulty labels track structural question features: stem length, option length, and digits in stems rise monotonically across Easy, Medium, and Hard labels](llm-difficulty-labels-track-structural-item-features.md) — related
 - [A counting construction proves that synchronized global pacing can be insufficient when contexts need conflicting amounts of assisted practice](synchronized-global-pacing-insufficiency.md) — related

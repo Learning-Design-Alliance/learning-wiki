@@ -53,4 +53,3 @@ A theoretical article (its authors say it is not intended as a comprehensive rev
 ## Related Claims
 - [Interest-enhancing strategies predict persistence for students lower in conscientiousness but not those higher in conscientiousness](conscientiousness-moderates-interest-regulation-persistence.md) — related
 - [Conscientiousness shows the strongest links to SRL and robustly predicts academic performance even after accounting for cognitive ability](conscientiousness-predicts-achievement-srl-link.md) — related
-- SR mechanisms across the four traditions intersect in redundant, complementary, and compensatory ways — a broader claim this one bears on

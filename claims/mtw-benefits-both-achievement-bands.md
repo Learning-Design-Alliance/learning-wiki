@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Early MTW benefits appear in both school-leaving mathematics bands (70–84% and 85–100%), with no statistically distinguishable difference between bands"
-description: "Early MTW benefits appear in both school-leaving mathematics bands (70–84% and 85–100%), with no statistically distinguishable difference between bands"
+title: "Mathematical Thinking Workshop attendees outscored comparable non-attendees on early tests in both school-leaving mathematics bands (70–84% and 85–100%), with no statistically distinguishable difference between bands"
+description: "Mathematical Thinking Workshop attendees outscored comparable non-attendees on early tests in both school-leaving mathematics bands (70–84% and 85–100%), with no statistically distinguishable difference between bands"
 id: mtw-benefits-both-achievement-bands
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Early MTW benefits appear in both school-leaving mathematics bands (70–84% and 85–100%), with no statistically distinguishable difference between bands
+# Mathematical Thinking Workshop attendees outscored comparable non-attendees on early tests in both school-leaving mathematics bands (70–84% and 85–100%), with no statistically distinguishable difference between bands
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -66,5 +66,4 @@ Treatment × band interaction tests from the overlap-weighted regressions (RQ2);
 ## Related Claims
 - [MTW participation is associated with large gains on early first-semester assessments among matched first-year mathematics students](mtw-early-gains-first-semester-tests.md) — a broader claim this one bears on
 - [MTW effects fade on later assessments: later ATTs are small, imprecise, and do not survive Holm correction](mtw-fading-effects-later-outcomes.md) — related
-- [MTW participants outperformed matched controls on higher-order items on Test 2F, the assessment with the highest density of higher-order questions](mtw-higher-order-item-gains-test-2f.md) — related
-- [Early MTW gains withstand Rosenbaum sensitivity analysis up to Γ ≈ 4.2, while later outcomes are sensitive to hidden bias near Γ ≈ 1](mtw-rosenbaum-sensitivity-early-gains.md) — related
+- [Mathematical Thinking Workshop attendees scored higher than matched controls on higher-order items on Test 2F, but the difference was not significant after correction for multiple tests](mtw-higher-order-item-gains-test-2f.md) — related

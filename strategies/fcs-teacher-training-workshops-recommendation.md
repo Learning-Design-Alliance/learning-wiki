@@ -38,7 +38,7 @@ The article's recommendations section advises building teacher capacity to susta
 
 ## Claims
 
-- [The flipped classroom strategy significantly increased motivation to learn mathematics among 9th-grade female students compared with traditional instruction](../claims/fcs-motivation-9th-grade-female-amman.md) [+W]
+- [9th-grade female students in a flipped mathematics class reported higher motivation to learn mathematics than a class taught traditionally](../claims/fcs-motivation-9th-grade-female-amman.md) [+W]
 
 ## Related Strategies
 

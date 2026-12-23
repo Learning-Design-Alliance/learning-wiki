@@ -49,4 +49,4 @@ Controlled study of 20 CS1 students randomly allocated to PF or DI; unit testing
 - [PF problem-solving before instruction activates prior knowledge and generates multiple, non-canonical solution pathways](pf-activates-prior-knowledge-multiple-pathways.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
 - [PF students outperformed direct-instruction students on conceptual understanding and transfer without compromising procedural fluency](pf-outperformed-di-variance-conceptual-transfer.md) — related
-- [PF design fidelity predicts larger PS-I effects, with four fidelity criteria showing significant subgroup differences](pf-fidelity-predicts-psi-effect-size.md) — related
+- [PF design fidelity predicts larger PS-I effects, with four of seven fidelity criteria showing significant or marginally significant subgroup differences](pf-fidelity-predicts-psi-effect-size.md) — related

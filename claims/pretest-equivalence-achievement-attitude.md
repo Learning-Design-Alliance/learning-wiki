@@ -65,13 +65,7 @@ Independent samples t-test of pre-treatment ASGL scores for Experimental Group I
 
 ## Related Claims
 - [Using infographics in geography lessons improves students' attitudes towards the geography lesson relative to usual instruction](infographics-improve-geography-attitudes.md) — related
-- Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability — related
-- The experiment and control groups were equivalent on the triangles achievement test before instruction — a narrower finding that bears on this claim
-- The experimental and control groups did not differ significantly on the pre test — a narrower finding that bears on this claim
-- The control and experimental groups did not differ significantly on the pre-test — a narrower finding that bears on this claim
-- The flipped and control groups did not differ significantly on pre-test achievement scores — a narrower finding that bears on this claim
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
 - [The music and non-music groups did not differ significantly on the mathematics achievement pretest](music-math-pretest-equivalence-achievement.md) — a narrower finding that bears on this claim
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
-- The experiment and control groups were equivalent in mathematics achievement and attitudes towards mathematics before the application — possibly the same claim (merge candidate)
 - [Before treatment, the experimental and control groups showed no significant differences in self-efficacy or achievement](pbl-pretest-no-group-differences-jordan.md) — related

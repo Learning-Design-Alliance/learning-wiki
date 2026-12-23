@@ -45,5 +45,4 @@ Perceptual evaluation survey of 183 second-year medical students per cohort on a
 
 
 ## Related Claims
-- The cardiac auscultation lab has run annually since 2016, reaching 549 second-year medical students in three cohorts — related
 - [Evaluation of the auscultation lab is limited to Kirkpatrick level one perception data, with insufficient data on knowledge retention in clinical practice](auscultation-lab-evaluation-limited-to-level-one.md) — related

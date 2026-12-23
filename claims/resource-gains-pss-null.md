@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both approaches produced pronounced pre–post learning gains on most resources, but problem-solving skills showed small to no gains
-description: Both approaches produced pronounced pre–post learning gains on most resources, but problem-solving skills showed small to no gains
+title: "Students in both the sequential and concurrent conditions scored higher at posttest than pretest on most proof-related resources, but problem-solving skills showed small to no gains"
+description: "Students in both the sequential and concurrent conditions scored higher at posttest than pretest on most proof-related resources, but problem-solving skills showed small to no gains"
 id: resource-gains-pss-null
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Both approaches produced pronounced pre–post learning gains on most resources, but problem-solving skills showed small to no gains
+# Students in both the sequential and concurrent conditions scored higher at posttest than pretest on most proof-related resources, but problem-solving skills showed small to no gains
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i0` negligible
@@ -67,6 +67,6 @@ In the same descriptive results, problem-solving skills were the exception: 'sma
 - [Neither approach produced short-term gains in mathematical argumentation and proof skills, with slightly negative longitudinal effect sizes in both conditions](map-no-short-term-gains.md) — related
 - [Sequential and concurrent approaches did not differ significantly on mathematical topic knowledge, methodological knowledge, or problem-solving skills](no-condition-differences-other-resources.md) — related
 - [Descriptive longitudinal gains in methodological knowledge were larger in the sequential condition (gav = 0.90) than the concurrent condition (gav = 0.35), but the interaction was not significant](mk-sequential-descriptive-advantage.md) — related
-- [Supporting resources concurrently yielded significantly higher learning gains in mathematical strategic knowledge than the sequential approach](msk-concurrent-advantage.md) — related
+- [Students taught the resources concurrently had significantly higher posttest mathematical strategic knowledge, adjusted for pretest, than students in a self-chosen sequential group](msk-concurrent-advantage.md) — related
 - [Both Edu-Board Game-Assisted STAD and ice-cream-stick-assisted PBL produced substantial pretest-to-posttest improvement in Grade IV mathematical problem solving](both-active-conditions-substantial-lcm-gcf-gains.md) — related
 - [Scientific approach-based learning is followed by higher problem-solving scores in children aged 5-6 (one-group pretest-posttest)](scientific-approach-increases-problem-solving-early-childhood.md) — related

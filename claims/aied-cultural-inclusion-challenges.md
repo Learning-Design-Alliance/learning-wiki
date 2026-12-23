@@ -47,9 +47,6 @@ RQ2 analysis of Table 5 categorises four ethical challenge types across the 18 c
 
 ## Related Claims
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
-- Little attention has been paid to the undesirable consequences of indiscriminate AI application, including automation-driven socio-economic inequality — related
-- Remote interventions were being considered as a means to support equity and inclusion during COVID disruptions — related
 - [Single-person images are significantly biased toward light-skinned individuals, while multi-person images show more balanced gender and skin-tone diversity](image-skin-tone-and-group-diversity-bias.md) — related
 - [Universities' GenAI policies widely embrace core ethical and governance principles but often overlook inclusion, equity, and sustainability issues such as internet access, gender parity in AI, and environmental impact](genai-policies-overlook-inclusion-equity-sustainability.md) — related
-- Sweden's inclusive education practice shows negative trends toward increased segmentation of students with special educational needs based on socio-economic characteristics, especially migrants — related
 - [Misidentifying the student as the customer leads to interpreting course credit or the degree as the product rather than the value added to the student.](student-as-customer-misidentification-product-error.md) — related

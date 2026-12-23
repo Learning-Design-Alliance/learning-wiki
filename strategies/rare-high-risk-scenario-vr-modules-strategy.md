@@ -41,7 +41,7 @@ The authors recommend converting infrequent, high-acuity procedures such as air-
 ## Claims
 
 - [Emergency nurses trained with VR simulation reported larger gains in air-to-ground patient handoff preparedness than nurses trained with a traditional drill, still larger at 8 weeks](../claims/vr-simulation-air-to-ground-handoff-preparedness.md) [+M]
-- [VR simulation training increases emergency nurses' psychological safety during handoff training more than a traditional drill, while control-group psychological safety declined](../claims/vr-training-psychological-safety-handoff.md) [+M]
+- [Emergency nurses trained with VR simulation reported higher psychological safety after handoff training than nurses trained with a traditional drill](../claims/vr-training-psychological-safety-handoff.md) [+M]
 - [After training, nurses taught with VR scored higher than drill-trained nurses on dealing with uncertainty, being exposed and being unsupported, but not on interpersonal risk](../claims/vr-psychological-safety-domain-level-effects.md) [~W]
 
 ## Related Strategies

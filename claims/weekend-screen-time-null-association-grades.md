@@ -47,5 +47,4 @@ Adjusted multilevel logistic regression (n = 1005) in the same cohort, with low 
 ## Related Claims
 - [Accelerometer-measured vigorous physical activity at age 13 shows no significant adjusted association with academic performance at age 16](vigorous-physical-activity-null-association-grades.md) — related
 - [High weekday screen time (≥5 h) at age 13 is associated with reduced odds of receiving A–D grades at age 16 compared to low screen time (≤2 h)](high-weekday-screen-time-reduced-odds-grades.md) — related
-- Screen time, sleep duration, and ethnicity are not associated with grades once psychopathology and other confounders are jointly adjusted — a broader claim this one bears on
 - [Screen-based weekend sedentary behavior of 6 or more hours per day is associated with lower academic performance than less than 3 hours per day](weekend-screen-sb-six-hours-lower-academic-performance.md) — reports the opposite

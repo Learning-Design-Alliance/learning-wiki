@@ -48,4 +48,3 @@ The metasynthesis rank-ordered 38 preservice practice–teaching quality effect 
 - [More time in student teaching yields more proficient teaching practices and better classroom quality, and more intense field experiences yield larger effects](student-teaching-time-dose-response.md) — related
 - [Residency completers report more intensive clinical experiences with higher support and are more likely to pass teaching performance assessments on their first attempt](residency-completers-intensive-clinical-first-attempt-pass.md) — related
 - [Sufficient clinical feedback predicts TPA passing for preservice candidates but not for internship candidates](clinical-feedback-predicts-tpa-passing-preservice-only.md) — related
-- Traditional teaching models were seen as ineffective for training critical thinking in science teacher candidates — related

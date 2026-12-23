@@ -49,4 +49,3 @@ Efficiency analysis (Table 5) with Qwen-2.5 14B Instruct, metrics averaged per e
 - [Distilled students achieve the highest task success without retrieval, exceeding base, RAG and SFT agents on ALFWorld and WebShop](distilled-students-highest-success-without-retrieval.md) — related
 - [Small 7B models benefit dramatically from hints in ALFWorld but struggle to use them effectively at inference in WebShop](small-models-hints-scale-dependent.md) — related
 - [The OCR-based text input uses far fewer tokens than image-based multimodal input for the same slide, making it more cost-effective](ocr-input-lower-token-cost-than-image-input.md) — related
-- Retrieval depth k shows diminishing returns: large hint blocks become counterproductive, with a sharp drop at k=9 in ALFWorld and reduced scores at k=6 and 9 in WebShop — related

@@ -45,11 +45,10 @@ Descriptive statement from the article's analysis of SageMathCloud resources, il
 
 
 ## Related Claims
-- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with students scoring about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
-- [Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
+- [Students in one small course reported that worksheets and computer exercises helped them understand the lecture's content, and they scored about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
+- [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
-- Practical competencies-oriented teaching materials with supplementary local cases produce significantly better learning achievement than traditional lecture in a Human Resource Management unit — related
 - [A mixed hands-on activity combining theory, setup assembly, data analysis and critical synthesis increased pre-collegiate students' awareness in quantitatively investigating environmental radioactivity](hands-on-gamma-spectroscopy-increases-student-awareness.md) — related
 - [The authors report over five years of successful reciprocal application of Sage with Jupyter across STEM disciplines and in research](sage-five-years-cross-stem-application.md) — a broader claim this one bears on

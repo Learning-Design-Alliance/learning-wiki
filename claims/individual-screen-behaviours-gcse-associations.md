@@ -45,7 +45,6 @@ Post hoc multilevel regression analyses of 845 adolescents (Table 3): TV viewing
 
 
 ## Related Claims
-- Screen and non-screen sedentary behaviours have independent associations with GCSE performance when mutually adjusted — related
 - [Each additional hour of self-reported screen time at 14.5y is associated with 9.3 fewer GCSE points at 16y](screen-time-negative-gcse-points.md) — a broader claim this one bears on
 - [Each additional hour of non-screen sedentary time (reading/homework) at 14.5y is associated with 23.1 more GCSE points at 16y](non-screen-sedentary-positive-gcse.md) — a broader claim this one bears on
 - [TV viewing at age 11 is negatively associated with mathematics ability at age 17 among male adolescents](tv-viewing-age-11-lower-math-age-17-males.md) — related

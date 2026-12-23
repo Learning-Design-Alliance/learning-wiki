@@ -47,4 +47,3 @@ Demographic questionnaire data from 904 teachers (Table 1). The article reports 
 
 ## Related Claims
 - [Teachers lacking nutrition education background were less likely to teach nutrition](nutrition-education-background-predicts-teaching.md) — related
-- Most Shanghai health teachers have taught nutrition but few spend ≥1 hour per school year on it — related

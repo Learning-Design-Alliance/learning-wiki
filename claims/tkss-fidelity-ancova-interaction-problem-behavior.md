@@ -61,6 +61,7 @@ Authors' discussion interpretation (type e) of the fidelity findings: low-fideli
 -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The chi-squares for change in clinically significant problems (15.9, 12.6, 14.5; N = 37) cannot be tests of change, since only 3 to 5 students net moved (20 to 17, 28 to 25, 28 to 23); they probably test association between pre and post status.
 
 ## Related Claims
 

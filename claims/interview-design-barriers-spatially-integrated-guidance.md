@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interviews found comparison-group-only design barriers (feedback separation, redundancy, unclear flow) while the guideline group cited spatially integrated guidance as beneficial
-description: Interviews found comparison-group-only design barriers (feedback separation, redundancy, unclear flow) while the guideline group cited spatially integrated guidance as beneficial
+title: "In interviews, users of the commercial CPR app reported added design barriers (side-placed feedback, unclear flow), while users of the guideline-based VR named its spatially integrated guidance as a support"
+description: "In interviews, users of the commercial CPR app reported added design barriers (side-placed feedback, unclear flow), while users of the guideline-based VR named its spatially integrated guidance as a support"
 id: interview-design-barriers-spatially-integrated-guidance
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Interviews found comparison-group-only design barriers (feedback separation, redundancy, unclear flow) while the guideline group cited spatially integrated guidance as beneficial
+# In interviews, users of the commercial CPR app reported added design barriers (side-placed feedback, unclear flow), while users of the guideline-based VR named its spatially integrated guidance as a support
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

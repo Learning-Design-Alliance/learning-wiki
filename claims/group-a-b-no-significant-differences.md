@@ -46,14 +46,10 @@ Independent-sample t-test comparison of the two randomly assigned presentation b
 
 ## Related Claims
 - [Iranian intermediate EFL learners taught writing through backward design improved significantly from pre-test to post-test, but not significantly more than a randomly assigned forward-design control group](backward-design-improves-efl-writing-pre-post.md) — related
-- The experimental and control groups were equivalent on all four environmental literacy dimensions at pre-test — related
-- Control and experiment groups did not differ significantly in attitudes towards statistics before instruction — related
 - [The two training groups did not differ significantly in any flight task at baseline](baseline-equivalence-flight-tasks.md) — related
 - [No significant gender differences on any component of achievement or retention](no-gender-difference-components.md) — related
 - [Students' post-presentation spotter scores were significantly higher than pre-presentation spotter scores in one single-group pre-post study of creative muscle presentations](post-presentation-spotter-scores-significantly-higher.md) — related
 - [Randomly assigned and friendship-based working groups show no significant difference in physics performance](random-versus-friendship-grouping-no-difference.md) — related
 - [The experimental and control groups did not differ significantly in paragraph writing before the intervention](no-pretest-difference-between-groups.md) — related
-- The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills — related
 - [No statistically significant score differences between the SimOL-first and lecture-first groups in any assessment](no-score-difference-simol-versus-prerecorded-lecture.md) — related
 - [Pre- and post-test scores did not differ significantly between Group A and Group B, the two teams assigned different physiological topics](no-topic-group-difference-model-making.md) — a narrower finding that bears on this claim
-- Experimental and control groups were statistically equivalent on the deep understanding pretest before the intervention — related

@@ -62,7 +62,7 @@ Pairwise t-tests with Holm–Bonferroni correction following the significant int
 > "Mrs. Lewis’s students performed significantly better than Mr. Green’s students on the Report Out activities in the experiments with Medium Material Support (t(54.37) = 2.81, p = .013) and Low Material Support (t(55.27) = 6.23, p < .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Minor print errors: F(1,46) = 7.24 is given as p < .001 (it is about .01), and the handover and static-support tests carry identical statistics (F(1,46) = 4.58, p = .038).
 
 ## Related Claims
 

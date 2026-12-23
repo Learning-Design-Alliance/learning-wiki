@@ -17,7 +17,7 @@ sources:
 # Adopt debate as a teaching method alongside other methods for controversial, consensus-lacking topics
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 An implementable teaching activity in which educators run structured classroom debates on topics without scientific consensus, requiring students to prepare both favorable and opposing positions, search scientific databases for evidence, and respond to and refute the opposing team. The authors "urge modern educators to use debate as a teaching method alongside other methods", reporting that evaluating data-driven arguments promotes higher-level cognitive skills.
@@ -48,9 +48,6 @@ An implementable teaching activity in which educators run structured classroom d
 
 - [Dental students' knowledge of their assigned controversial topics rose from pre-test to post-test in a single-group study without a control group](../claims/debate-increased-dental-students-topic-knowledge.md) [+W]
 - [Dental students' self-rated perceptions of their critical thinking, presentation, reasoning, data-analysis, database-use and primary-literature abilities rose significantly from pre-test to post-test in a single-group pre-post study after debate](../claims/debate-increased-perceived-cognitive-skills-dentistry.md) [+W]
-- [The authors report that debate eliminated students' predetermined biases about electronic cigarettes and oral disease causes, while calling for future research on bias eradication](../claims/debate-reduced-dental-student-biases.md) [+W]
-- [95% of dental students agreed or strongly agreed that debate is better than class discussion on controversial topics and enhanced their skills for answering questions before a group](../claims/debate-satisfaction-dental-students-95-percent.md) [+W]
-- [Tutors rated the large majority of dental students as having reasoning and critical thinking skills after the debate intervention](../claims/tutor-rated-debate-skills-dentistry-high.md) [+W]
 
 ## Related Patterns
 - [Debate](../patterns/debate.md): carries out the whole pattern

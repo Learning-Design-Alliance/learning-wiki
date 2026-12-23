@@ -42,7 +42,7 @@ Authors' interpretive discussion (not a tested moderator analysis in this paper)
 > "First, the target audience played a significant role in chatbot effectiveness, with university students benefiting more than younger learners, consistent with the conclusions of [109]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The pooled g of 2.41 rests on implausibly large study effects (g = 5.94, 4.53 and 3.64; one of 19.283 was excluded), with I² = 97.67% and a significant Egger's test (p = 0.0003).
 
 ## Related Claims
 - [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — reports the opposite

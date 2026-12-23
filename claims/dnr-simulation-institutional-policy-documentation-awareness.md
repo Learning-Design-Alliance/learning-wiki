@@ -66,7 +66,5 @@ Same cross-class survey; documentation-awareness percentages of 62% versus 6% an
 ## Related Claims
 - [PGY-3 residents trained one year earlier were more likely than untrained senior residents to reject the misconception that hospital policy allows automatic perioperative DNR suspension](dnr-simulation-corrects-automatic-suspension-misconception.md) — related
 - [Anesthesiology residents who completed a standardized-patient DNR simulation were more likely to correctly acknowledge the presence of ASA guidelines on perioperative code status than untrained senior residents](dnr-simulation-improves-asa-guideline-awareness.md) — related
-- Only trained residents reported having received prior training on perioperative DNR management, consistent with the simulation being its source — related
 - [Knowledge gained from the standardized-patient DNR encounter was retained by PGY-3 residents approximately one year after training](dnr-simulation-one-year-retention.md) — a broader claim this one bears on
-- Resident classes did not differ on survey items the training did not cover, including intraoperative arrest survival and DNR prevalence, and showed uncertainty on reinstating DNR intraoperatively — related
 - [Policy awareness and professional advocacy are identified as part of preparedness for safe, accountable practice](policy-awareness-advocacy-preparedness.md) — related

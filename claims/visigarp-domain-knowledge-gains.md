@@ -51,6 +51,5 @@ Evaluation study in which thirty first-year psychology students worked with VISI
 ## Related Claims
 - [Diagram-comprehension scores were already high before the treatment and showed no significant pre-to-post increase](visigarp-diagram-prepost-null.md) — related
 - [Participants answered the VISIGARP inspection exercises with high accuracy (M = 94.3%)](visigarp-treatment-accuracy.md) — related
-- Participants held generally positive attitudes toward VISIGARP but rated diagram layout clarity low while finding layout easy to adjust — related
 - [Participants rated the complex three-population scenario as more difficult than the simple one-population scenario](visigarp-scenario2-difficulty.md) — related
 - [Grade 5 students in a KBM environment significantly increased their Earth Science domain knowledge from pretest to post-test](kbm-domain-knowledge-gains-earth-science.md) — related

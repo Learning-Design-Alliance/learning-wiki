@@ -46,7 +46,7 @@ These four outcomes (problem-solving, self-directed learning, communication skil
 > "the PBL group had significantly higher mean problem-solving scores (8.43 ± 1.56) compared to the LBL group (7.02 ± 1.72) (p = 0.002). The PBL group also had significantly higher self-directed learning scores (7.39 ± 1.19) compared to the LBL group (6.41 ± 1.28) (p = 0.004)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2's final-exam SDs (1.38 and 1.76 on a 100-point exam) would give d of about 7; they, and most of Table 3's 'SDs' (for example 0.12 where the printed response shares give about 0.6), look like standard errors. No effect size should be computed from them.
 
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
@@ -56,7 +56,7 @@ These four outcomes (problem-solving, self-directed learning, communication skil
 - [In the RCT, PBL students obtained significantly better final exam grades than LBL students, but the meta-analysis found no significant final-exam difference](pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) — related
 - [PBL students reported significantly higher satisfaction and interest in the course than LBL students](pbl-higher-satisfaction-interest.md) — related
 - [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — related
-- [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
+- [DPBL students scored higher than direct instruction students on questionnaire measures of knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
 - [A 15-week small-group PBL model in clinical practice sites significantly increased 5th-year pharmacy students' self-assessed competencies on all 17 evaluated items (P < 0.05)](pbl-clinical-model-increased-pharmacy-competencies-all-items.md) — related
 - [Students taught with the 5E+AI model reported significantly higher learning interest, self-perceived communication competence, and course satisfaction](5e-ai-model-improved-self-report-questionnaire-dimensions.md) — related
 - [Students taught with integrated PBL and medical humanities reported significantly higher learning motivation, self-directed learning ability, and communication and expression skills than LBL students](integrated-pbl-humanities-higher-motivation-self-directed-communication.md) — related

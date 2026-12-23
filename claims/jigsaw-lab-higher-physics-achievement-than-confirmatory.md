@@ -48,8 +48,5 @@ Quasi-experimental post-test-only control group study of 48 prospective science 
 - [Most student teachers misidentify the poles of a temporary magnet formed by frictional magnetization, with the misconception more frequent in the control group](frictional-magnetization-pole-misconception.md) — related
 - [Prospective science teachers in both groups held conceptual misunderstandings about sound, electricity, magnetism, light and optics](prospective-teachers-physics-misconceptions-five-topics.md) — related
 - [Student teachers' opinions of the Jigsaw and confirmatory laboratory approaches do not differ significantly](no-opinion-difference-between-laboratory-approaches.md) — related
-- [A Jigsaw-based laboratory approach develops student teachers' scientific process skills more than a confirmatory laboratory approach](jigsaw-laboratory-higher-science-process-skills.md) — related
-- Students' GPA shows a high positive correlation with their SLPAT physics achievement scores — related
+- [Student teachers in a Jigsaw-based laboratory scored higher on a science process skills test, adjusted for pre-test, than those in a confirmatory laboratory](jigsaw-laboratory-higher-science-process-skills.md) — related
 - [Jigsaw cooperative learning produced higher laboratory material recognition post-test scores than traditional instruction in General Physics Laboratory-I](jigsaw-higher-material-recognition-posttest.md) — related
-- [Students taught with jigsaw reported positive views, rating it highly effective, student-centered, and achievement-enhancing](jigsaw-opinions-erzurum-7th-grade.md) — related
-- The Jigsaw and control groups differed significantly in scientific process skills before treatment — related

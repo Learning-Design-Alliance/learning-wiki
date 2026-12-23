@@ -42,7 +42,7 @@ Blinded Mini-CEX assessment in the same 60-intern randomized study. Printed effe
 > "no statistically significant differences were observed between the two groups in pre-procedure preparation and verification, or in communication and humanistic care (Z = 0.655 and 0.820, respectively; all P > 0.05; r = 0.085 and 0.106, respectively)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1's final-exam t = 2.271, P = 0.027 and d = 0.586 cannot follow from the printed 90.01 ± 5.74 and 87.53 ± 4.57 with 30 per group, which give t of about 1.85 (P about 0.07) and d of about 0.48.
 
 ## Related Claims
 - [In a comparison of two consecutive cohorts, adding peer role-play and peer assessment was associated with higher scores on non-technical clinical competencies (doctor-patient communication, humanistic care, preoperative preparation)](peer-roleplay-improves-nontechnical-clinical-competencies.md) — related

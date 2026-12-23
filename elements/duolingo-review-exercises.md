@@ -41,7 +41,7 @@ Review Exercises are assessment items inserted into randomly selected Level 0 le
 
 ## Claims
 
-- [Leveling up lessons preceding the source lesson improves Review Exercise accuracy, indicating transfer of learning benefits across lessons within a skill](../claims/leveling-up-benefit-transfers-across-lessons.md) [+W]
+- [Duolingo learners who had leveled up the lessons before a source lesson answered its Review Exercises more accurately, which the authors interpret as transfer across lessons within a skill](../claims/leveling-up-benefit-transfers-across-lessons.md) [+W]
 - [A regression discontinuity design on Review Exercise data supports a causal link between leveling up and higher assessment accuracy, at least for the first level-up](../claims/rdd-review-exercises-causal-leveling-up.md) [+W]
 
 ## Related Elements

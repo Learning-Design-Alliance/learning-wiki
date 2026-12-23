@@ -46,7 +46,7 @@ This is the cross-cohort comparison using pooled data from both randomized trial
 
 
 ## Related Claims
-- [Cohort 1 self-affirmation students received significantly higher grades in 8th grade (d=0.152), supporting persistent benefits from the prior study.](cohort-1-grade8-persistent-benefit.md) — related
+- [In the first of two cohorts, African American and Hispanic students assigned to self-affirmation writing in grade 7 earned slightly higher grade 8 grades (d=0.152)](cohort-1-grade8-persistent-benefit.md) — related
 - [A large-scale replication of self-affirmation writing exercises found no evidence of treatment benefits for potentially threatened students in the new cohort 2 study.](cohort-2-self-affirmation-null-replication.md) — related
 - [The article found no evidence of greater benefits for potentially threatened students or differential effectiveness by prior academic performance in cohort 2.](no-differential-benefit-threatened-or-prior-achievement.md) — related
 - [The article found no evidence that theorized moderators of self-affirmation effects (implementation, individual, or social-context differences) explained the difference between cohorts.](moderators-cannot-explain-difference.md) — related

@@ -23,7 +23,7 @@ Debanjana Kar et al.'s dataset contains 224 manually annotated MathDial-Bridge s
 
 ### Claims
 - [MathBuddy's multimodal emotion aggregation matched participant-reviewed emotions at 60% overall accuracy, with sharply reduced recall for the Neutral class](../claims/multimodal-emotion-aggregation-60-percent-accuracy.md) [~M] — accuracy of the MathBuddy emotion recognition this dataset was built to develop
-- [Adding student-emotion information to LLM tutor prompting produces more desirable pedagogical qualities across most evaluated dimensions, with larger models benefiting most](../claims/emotion-aware-prompting-improves-pedagogical-quality.md) [+M] — why recognising student emotion in text is worth doing
+- [Adding emotion-matched teaching strategies to an LLM tutor's prompt raised automatic pedagogy scores for the largest model under a simple prompt, with small or inconsistent changes for smaller models and a complex prompt](../claims/emotion-aware-prompting-improves-pedagogical-quality.md) [+M] — why recognising student emotion in text is worth doing
 
 ## Related Products and Programmes
 - [Adapt tutor responses to detected learner affect](../strategies/affect-sensitive-autotutor-responses.md) — the use emotion labels like these support

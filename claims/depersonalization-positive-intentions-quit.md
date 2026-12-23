@@ -52,4 +52,3 @@ Random-effects meta-analysis of burnout and intentions to quit. The article repo
 - [Emotional exhaustion shows a medium positive relationship with teachers' intentions to quit](exhaustion-positive-intentions-quit.md) — related
 - [Job satisfaction shows a medium negative relationship with teachers' intentions to quit](job-satisfaction-negative-turnover-intentions.md) — related
 - [Reduced accomplishment shows a smaller positive relationship with teachers' intentions to quit](reduced-accomplishment-intentions-quit.md) — related
-- Satisfaction with the nature of work, colleagues, and context factors each correlate moderately with turnover intentions (r = −0.32 to −0.36) — related

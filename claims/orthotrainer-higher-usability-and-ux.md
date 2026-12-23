@@ -58,5 +58,4 @@ UEQ analysis across all dimensions showed significant differences favouring the 
 - [Interns and trainees rated the disease-teaching application positively, with overall scores above 4 of 5 across satisfaction, efficiency, learning, usability and scientific-educational domains](positive-student-evaluation-med-app-five-domains.md) — related
 - [The slideshow condition received higher usability (SUS) ratings than the VR application despite both scoring above the usability benchmark](slideshow-higher-sus-than-vr.md) — related
 - [VR learning produced higher hedonic-quality and overall user-experience ratings than slideshow learning](vr-higher-hedonic-user-experience.md) — related
-- Children's UX descriptions with tablet and math application split into pragmatic aspects (functionality, technical, ease of use) and hedonic experiences (enjoyable, exciting, confusing, upsetting) — related
 - [Five blind first-graders wrote more Braille letters correctly in the mBRAILLE app after an hour of training and two follow-up sessions than at first use, with no comparison group](mbraille-teaching-ability-positive.md) — related

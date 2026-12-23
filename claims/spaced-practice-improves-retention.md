@@ -248,6 +248,7 @@ Experiment 1 of the article. Undergraduates at a US university learned to count 
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: abstract only
 
 **Mechanism.** Spacing is commonly explained by desirable-difficulty accounts: a delay between study episodes forces partial forgetting, so retrieval at the next session requires more effortful reconstruction, which strengthens the memory trace more than immediate, easy retrieval would. Consolidation-based accounts add that time between sessions allows memory traces to stabilize. Both accounts predict the same design implication: the optimal gap scales with the retention interval — longer delays to the final test call for longer spacing gaps.
 
@@ -358,7 +359,6 @@ Experiment 1 of the article. Undergraduates at a US university learned to count 
 - [Spaced retrieval practice (successive relearning) produced multi-year retention of foreign language vocabulary in adults, as reported by the review](spaced-retrieval-multiyear-vocabulary-retention.md) — a narrower finding that bears on this claim
 - [Cognitive load reduction improves learning.](../claims/cognitive-load-reduction-improves-learning.md) — spacing manages load across time rather than within a single episode
 - [Self-Regulated Learning](../theories/self-regulated-learning.md) — learners' spacing decisions are shaped by flawed metacognitive judgments
-- Retrieval practice strengthens memory and produces stronger, more enduring learning — related
 - [ISI effects on recall are nonmonotonic and depend jointly on retention interval](isi-effect-nonmonotonic-joint-retention-interval.md) — related
 - [Total retrieval spacing improved one-week vocabulary recall while relative schedules were not distinguished](total-retrieval-spacing-beats-massed-but-relative-schedule-not-distinguished.md) — related
 - [When exemplars are already interleaved, larger temporal spacing between same-category exemplars yields better inductive learning than smaller spacing](larger-spacing-better-interleaved-induction.md) — a narrower finding that bears on this claim
@@ -367,20 +367,16 @@ Experiment 1 of the article. Undergraduates at a US university learned to count 
 - [Performance on final tests of learning is improved when multiple study sessions are spaced apart in time rather than massed in immediate succession](spacing-improves-final-test-performance.md) — possibly the same claim (merge candidate)
 - [Preschool children do not exhibit a spacing effect in free recall, although they benefit from repetition](preschoolers-no-spacing-effect-free-recall.md) — a narrower finding that bears on this claim
 - [Recall of words repeated across lists spaced up to 1 week follows a proportionality rule: recall is better after short spacing at short retention intervals but better after long spacing at long retention intervals](proportionality-rule-long-spacing-weeks.md) — a narrower finding that bears on this claim
-- A rehearsal-based deficient-processing account cannot explain the developmental emergence of the spacing effect — a narrower finding that bears on this claim
 - [Retrieval practice enhances learning across domains and the lifespan in applied educational settings](retrieval-practice-enhances-learning-applied-settings.md) — related
 - [Eight-day review improved a five-week science test versus one-day review in a simulated university classroom](eight-day-review-improves-five-week-science-test-versus-one-day-review.md) — related
 - [Chen et al. (2018): spaced practice superiority was associated with increased availability of working memory resources](chen-2018-spaced-superiority-associated-with-wm-recovery.md) — a narrower finding that bears on this claim
-- Spaced practice produces a robust small-to-medium retention advantage over massed practice for mathematics learning overall (g = 0.26). — related
 - [Distributed practice outperforms massed practice for long-term learning, with a possible foreign-language exception](distributed-practice-beats-massed-with-exception.md) — a broader claim this one bears on
 - [Strategies that reduce fluency and increase perceived difficulty (e.g., self-testing, spaced practice) often yield superior long-term learning, contrary to student beliefs](fluency-misleads-judgments-of-learning.md) — related
-- [Spaced practice research addresses the potential for optimal gaps or delays between presentations of the same concept](spaced-practice-optimal-gaps-between-presentations.md) — a narrower finding that bears on this claim
 - [For short maze problems, massed learning effort is more economical than distributed effort in trials, time and errors, for both rats and human adults](short-problems-massed-effort-more-economical.md) — related
-- Material learned with the expectation of delayed reproduction is retained better than material learned for near-term reproduction — related
 - [Distributed practice aids digit memorization, but massed practice is preferred for new and short mazes, indicating a boundary condition on the spacing effect](distributed-vs-massed-practice-boundary-1921.md) — related
 - [Distributed (spaced) learning is reported to work best compared with massed study in one long session](distributed-practice-beats-cramming-principle.md) — a broader claim this one bears on
 - [LTP exhibits electrophysiological properties that make it an attractive candidate memory mechanism, including rapid induction, persistence up to at least a year, and greater persistence with spaced than massed induction protocols](ltp-properties-attractive-memory-mechanism.md) — related
-- [Shorter retention intervals predict higher quiz grades, and the spacing benefit holds even at short retention intervals](retention-interval-no-spacing-interaction.md) — a narrower finding that bears on this claim
+- [Shorter retention intervals predict higher quiz grades, and the positive association between spacing and quiz grades did not vary significantly with retention interval](retention-interval-no-spacing-interaction.md) — a narrower finding that bears on this claim
 - [On the OULAD page-click dataset, 6 of 7 low performers fall in the massed-learning cluster, whose grade is significantly lower than the distributed cluster (paired t-test at 5%)](oulad-massed-cluster-low-performers.md) — related
 - [Spaced CPR training is associated with improved skill retention compared with single-session massed instruction](spaced-cpr-training-improves-retention.md) — a narrower finding that bears on this claim
 - [Massed learners' performance declined after about four repetitions while spaced learners' performance rose toward a proficiency plateau](massed-declines-spaced-asymptotes-mastoidectomy.md) — a narrower finding that bears on this claim

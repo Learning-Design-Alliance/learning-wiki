@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Baseline holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type"
-description: "Baseline holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type"
+title: "Baseline self-reported holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type"
+description: "Baseline self-reported holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type"
 id: experience-graded-baseline-competence-no-profession-differences
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Baseline holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type
+# Baseline self-reported holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Baseline HCCI and B-LRI:mini scores differed significantly by years of professional experience, with the >20-year group highest. [→ Liao F 2026](#liao-f-2026)
+`q2 i?` Baseline self-reported HCCI and B-LRI:mini scores differed significantly by years of professional experience, with the >20-year group highest. [→ Liao F 2026](#liao-f-2026)
 `q2 i?` No statistically significant differences were found among profession types for either measure. [→ Liao F 2026 (2)](#liao-f-2026-2)
 
 ## Evidence
@@ -65,7 +65,7 @@ Null result from the same one-way ANOVA analyses of baseline scores by professio
 
 ## Related Claims
 - [Baseline self-reported holistic care competence, not years of experience, was the strongest predictor of self-reported gains, which the authors attribute to ceiling effects](baseline-competence-strongest-gain-predictor-ceiling.md) — related
-- [Holistic care competence scores rose from pre-test to post-test across all four dimensions in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — related
+- [Higher baseline self-rated therapeutic relationship skills predicted slightly larger self-reported gains in holistic care competence in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — related
 - [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related
 - [Experienced professionals reported significantly smaller spiritual-dimension gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension](spiritual-gains-experience-gradient.md) — related
 - [Older, more experienced nurses, those in internal/surgical units, those familiar with communication concepts, and those who consider spiritual care necessary score higher on therapeutic communication skills](tcssn-group-differences-descriptive-characteristics.md) — related

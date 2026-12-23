@@ -43,7 +43,7 @@ Review conclusion recommending that "simulation-based training should be incorpo
 > "Finally, the studies in this review show that simulation-based training should be incorporated into surgical curricula specifically targeting novice learners."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Performance time is reported inconsistently: 'thirteen studies reported statistically significant improvement' of 13, but the same paragraph says two studies found no significant change.
 
 ## Related Claims
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — related

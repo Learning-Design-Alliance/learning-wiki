@@ -42,7 +42,7 @@ Wilcoxon signed-rank comparisons within the experimental group (n = 91) on metac
 > "In particular, the three indicators corresponding to the problem-solving sub-dimension (P43, P44 and P45) showed no significant differences between the pre-test and post-test."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 1 and 2 print rank-biserial signs that contradict the means for some items (the article says negative means an increase, yet P43 falls from 3.73 to 3.48 with rb = -.271 and P42 rises from 3.82 to 3.91 with rb = .186), and the experimental group's overall metacognitive means (3.75, 3.91) are not the averages of its 12 items (about 3.59, 3.71).
 
 ## Related Claims
 - [Within the experimental group, metacognitive awareness increased significantly from pre-test to post-test on the planning, awareness and questioning sub-dimensions](experimental-group-within-group-gains.md) — related

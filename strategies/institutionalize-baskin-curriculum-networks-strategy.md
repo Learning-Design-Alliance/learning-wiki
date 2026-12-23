@@ -43,12 +43,12 @@ The article's practical implications propose embedding Baskin systemically: "it 
 
 ## Claims
 
-- [Baskin participation markedly increased autonomous school motivation, particularly self-determination and sense of belonging](../claims/baskin-autonomous-motivation-increase.md) [+M]
-- [Qualitative analysis identified improvement of the classroom climate that transferred from Baskin sessions to other disciplines](../claims/baskin-climate-transfer-other-subjects.md) [+W]
-- [A 12-week school Baskin program produced significantly higher perceived inclusion, classroom cohesion and school motivation than regular physical education in secondary students](../claims/baskin-improves-inclusion-cohesion-motivation.md) [+M]
-- [Role rotation and cooperative play restructured interpersonal relationships, reducing static subgroups and increasing relational permeability](../claims/baskin-reduces-static-subgroups.md) [+W]
-- [Baskin's differentiated roles led students to revalue disability and diversity as a resource for the group rather than an obstacle](../claims/baskin-revalues-diversity-as-resource.md) [+W]
-- [Students with disabilities or relational fragilities developed self-efficacy and self-esteem through recognition in responsible Baskin roles](../claims/baskin-self-efficacy-fragile-students.md) [+W]
+- [Secondary students in Baskin classes reported higher school motivation than students in regular physical education, with the most marked difference in autonomous motivation](../claims/baskin-autonomous-motivation-increase.md) [+M]
+- [Students and teachers reported a better classroom climate during a Baskin programme, and several students said it carried over to other subjects](../claims/baskin-climate-transfer-other-subjects.md) [+W]
+- [Secondary students in a 12-week school Baskin program reported higher perceived inclusion, classroom cohesion and school motivation than students in regular physical education classes that were not randomly assigned](../claims/baskin-improves-inclusion-cohesion-motivation.md) [+M]
+- [Students and teachers described new relationships across the class and fewer static subgroups during a Baskin programme built on role rotation and cooperative play](../claims/baskin-reduces-static-subgroups.md) [+W]
+- [Students in a Baskin programme with differentiated roles described coming to see disability and diversity as a resource for the group rather than an obstacle](../claims/baskin-revalues-diversity-as-resource.md) [+W]
+- [Several students with disabilities or relational fragilities described feeling more capable and valued through responsible roles in a Baskin programme](../claims/baskin-self-efficacy-fragile-students.md) [+W]
 
 ## Related Strategies
 

@@ -45,6 +45,5 @@ Questionnaire items on pronunciation-checking habits; for familiar words, "32 te
 
 
 ## Related Claims
-- An overwhelming majority (82 percent) of students who used iPads as e-readers would recommend them, citing e-reader features such as adjustable font, dictionary and pronunciation of unknown text — related
 - [Learners most commonly consult dictionaries to find word meanings during reading and writing, and least before listening](dictionary-habits-meaning-lookup-reading.md) — related
 - [Trainees mainly used audio and audio-visual self-study activities and rarely used online sources for pronunciation practice](trainees-self-study-practices-audio-dominant.md) — reports the opposite

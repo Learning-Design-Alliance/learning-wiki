@@ -50,4 +50,4 @@ The article recommends that students of method complete the empirical half of th
 -
 
 ## Key Sources
-- Clayton C. Kohl. (1911). Needed Research in Method. The Journal of Educational Psychology. https://www.google.com/search?q=%22Needed+Research+in+Method%22+Kohl
+- Clayton C. Kohl. (1911). Needed Research in Method. The Journal of Educational Psychology. [doi:10.1037/h0074012](https://doi.org/10.1037/h0074012)

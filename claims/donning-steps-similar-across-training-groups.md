@@ -42,7 +42,7 @@ Secondary-outcome analysis of the randomized trial found donning-step correct ex
 > "The correct execution of the donning steps was similar across all 3 groups (Table 3). Conversely, the doffing step results differed across the groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed 95% CI for the noninferiority difference (−1.41 to –1.67 around −0.133) cannot be right; the upper bound is evidently +1.67, which still supports noninferiority.
 
 ## Related Claims
 - [Video training produced significantly lower accuracy than VR and face-to-face training on four doffing steps](video-group-inferior-doffing-accuracy.md) — related

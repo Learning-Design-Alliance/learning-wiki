@@ -47,4 +47,3 @@ Needs-assessment questionnaire with 13 Likert-scale items answered by 35 student
 
 ## Related Claims
 - [Saudi EFL majors reported low classroom participation and rare out-of-class English use](efl-majors-low-oral-participation-survey.md) — related
-- EFL learners rank speaking as the skill most urgently needing improvement, with pragmatic routines the top speaking sub-skill — related

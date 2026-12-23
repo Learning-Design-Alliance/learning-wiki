@@ -66,7 +66,6 @@ Participant interview statement from Theme 1 findings on learning modes. Zahra, 
 
 ## Related Claims
 - [Introverted students reported PBL collaboration as both their main difficulty and a valued training ground for expressing opinions](introvert-students-pbl-collaboration-growth.md) — related
-- IPA of ten pre-service physics teachers' interviews identifies four themes of their online PBL experience, including self-efficacy and self-reflection — a broader claim this one bears on
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [Infrastructure and access constraints were reported in 18 of 54 studies (33%) as the second higher-order technical limitation category](infrastructure-access-constraints-ai-efl.md) — related
 - [Insufficient technical support, infrastructure, and resources negatively impacted uptake and learning outcomes of educational technologies in PBL](insufficient-support-infrastructure-negative-uptake.md) — related

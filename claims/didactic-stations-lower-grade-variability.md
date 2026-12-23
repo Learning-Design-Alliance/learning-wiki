@@ -40,7 +40,7 @@ Standard deviations per academic period (Table 3) show "the standard deviation o
 > "the standard deviation of the experimental groups is lower than 9, but on the other hand, the standard deviation of the control group is higher than 10"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The with-stations percentages do not fit the stated 105 students: 6.45% and 42.74% are exactly 8 and 53 of 124. The without-stations percentages do fit the stated 86.
 
 ## Related Claims
 - [Course groups using didactic stations showed a lower failing percentage and a grade distribution shifted toward higher ranges than control groups](didactic-stations-lower-failing-rate-higher-grades.md) — related

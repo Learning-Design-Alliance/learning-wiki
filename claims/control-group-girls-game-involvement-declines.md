@@ -40,7 +40,7 @@ Within-group pre-post analysis by sex in the control group continuing the regula
 > "In the CG, significant results were found only for girls in the dimensions of identified regulation (p = .017), irresponsibility (p = .008), and game involvement (p = .011), with the latter showing lower mean values in the post-test."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: One pair of printed statistics cannot be right: amotivation in the TGfU group falls from 2.80 to 1.99 (SD 0.92 at both tests) but is given p = .887 and partial eta squared 0.01. No claim here uses it.
 
 ## Related Claims
-- [Within the TGfU group, only girls significantly improve intrinsic motivation, identified regulation, support, game performance, and game involvement, while both sexes improve equality perceptions](tgfu-sex-based-gains-girls-larger-than-boys.md) — related
+- [During a TGfU football unit that also taught gender equality, girls but not boys showed significant pre-post gains in motivation, support, game performance and game involvement, while both reported more equal treatment](tgfu-sex-based-gains-girls-larger-than-boys.md) — related

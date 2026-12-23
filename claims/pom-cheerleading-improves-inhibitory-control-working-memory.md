@@ -58,4 +58,4 @@ Repeated-measures ANOVA of executive function tasks (Panda/Lion, Grass-Snow, Cor
 - [Physical exercise can improve preschool children's executive function both directly and indirectly through physical fitness](exercise-improves-ef-directly-and-via-fitness.md) — a broader claim this one bears on
 - [Working memory training raises working memory scores of students with dyscalculia](wm-training-raises-working-memory-scores.md) — related
 - [Music intervention produces smaller and less robust gains in preschool cognitive flexibility than in inhibitory control or working memory](music-intervention-modest-cognitive-flexibility-gains.md) — related
-- [PE interventions improved inhibitory control and cognitive flexibility, with greater cognitive flexibility gains in the interdisciplinary group](pe-improved-ic-cf-ig-cf-gains.md) — related
+- [Inhibitory control and cognitive flexibility reaction times were better after 12 weeks in all three PE programs than before, and cognitive flexibility gains were largest in the interdisciplinary program](pe-improved-ic-cf-ig-cf-gains.md) — related

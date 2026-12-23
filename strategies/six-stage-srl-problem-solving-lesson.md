@@ -44,7 +44,7 @@ An implementable lesson recipe in which the experimental group was "treated with
 
 - [Experimental-group self-regulation journals showed changes in learner actions from the first meeting to the last meeting](../claims/journal-actions-changed-across-meetings.md) [+W]
 - [The experimental group's N-gain average (0.5904) was higher than the control group's (0.3065), with both in the moderate category](../claims/n-gain-experimental-higher-control.md) [+W]
-- [A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning](../claims/srl-problem-solving-metacognitive-effect.md) [+W]
+- [Tenth graders in a class taught simple harmonic motion with problem-solving based self-regulated learning scored higher on the essay post-test than a Discovery Learning class, which the authors read as an effect on metacognitive ability](../claims/srl-problem-solving-metacognitive-effect.md) [+W]
 
 ## Related Strategies
 - 

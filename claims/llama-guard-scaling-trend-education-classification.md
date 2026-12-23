@@ -50,4 +50,4 @@ Binary classification evaluation of three Llama Guard models (1B, 7B, 8B) on the
 - [Model size is not the primary factor in outcome-prediction performance](model-size-not-primary-outcome-prediction-factor.md) — reports the opposite
 - [Predictive performance of sensor configurations does not change monotonically with the number of sensing streams; preferred configuration depends on target metric and sensing cost](sensor-stream-performance-non-monotonic.md) — reports the opposite
 - [GPT-4o and GPT-5.2 achieve higher accuracy and more fully correct answers on university IVDA multiple-choice questions than the smaller Mistral-7B and DeepSeek-R1 models](gpt-models-outperform-smaller-llms-on-ivda-mcqs.md) — related
-- [Mistral-7B binary comment classifiers reach at least 0.75 accuracy and 0.71 F1-score per category](conewsreader-binary-classifier-accuracy-f1.md) — related
+- [Mistral-7B classifiers of news-comment types reached at least 0.75 accuracy and 0.71 F1-score per category on the examples used to tune their prompts](conewsreader-binary-classifier-accuracy-f1.md) — related

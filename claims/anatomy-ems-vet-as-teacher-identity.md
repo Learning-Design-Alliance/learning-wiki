@@ -49,5 +49,4 @@ A student interview quote from The Vet as Teacher theme; the theme description n
 
 ## Related Claims
 - [The placement developed multiple facets of communication skills, including adapting explanations to diverse learner needs](anatomy-ems-communication-development.md) — related
-- Work environment contexts strongly influenced whether healthcare educators identified as interprofessional, uniprofessional or dual in their educator role — related
 - [Placement participation was elective and self-selected, attracting students more comfortable with teaching's interpersonal demands](anatomy-ems-self-selection-bias.md) — related

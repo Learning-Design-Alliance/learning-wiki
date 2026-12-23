@@ -46,7 +46,6 @@ Conditional inference forest analysis of 511 domestic applications to enroll 201
 
 
 ## Related Claims
-- Cross-dataset testing and the 5x2 cv combined F-test indicate the admissions process changed after rubric implementation — related
 - [A conditional inference forest acceptably models pre-rubric physics graduate admissions decisions, with physics GRE score, quantitative GRE score, and undergraduate GPA the only meaningful features](pre-rubric-admissions-model-quantitative-metrics-meaningful.md) — related
 - [Removing Tomek Links improved model metrics for all three data sets, but post-rubric models remained below acceptable performance](tomek-links-improve-metrics-insufficiently.md) — related
 - [Models built from faculty rubric ratings also failed to reach acceptable predictive performance, with physics GRE score and quality of work the meaningful features](rubric-rating-data-unmodelable.md) — related

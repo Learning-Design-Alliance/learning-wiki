@@ -46,7 +46,7 @@ Descriptive synthesis of patient type across the 24 tools in the Results section
 
 ## Related Claims
 - [Most identified virtual communication-training tools (79%) allowed students to train completely autonomously, while 21% required an online instructor to mediate the training](most-virtual-communication-tools-autonomous.md) — related
-- [Human TAs demonstrated stronger instructor voice, understanding, and helpfulness than AI in responding to student laboratory questions](human-tas-stronger-teaching-effectiveness-than-chatgpt.md) — related
+- [SMEs and students rated human TA responses higher than ChatGPT's on instructor voice, understanding of the student and helpfulness for most laboratory questions](human-tas-stronger-teaching-effectiveness-than-chatgpt.md) — related
 - [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
 - [Almost half of the tools (45%) allowed trainees to respond orally using natural language](45-percent-tools-oral-natural-language.md) — related
 - [The review identified no tool that simultaneously combined a real standardized patient, oral natural-language conversation, and AI/ML capable of detecting and responding to complex communication structures](no-tool-integrates-standardized-patient-nlp-ai.md) — related

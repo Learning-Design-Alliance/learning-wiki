@@ -46,5 +46,5 @@ Error screening of the topics explored during the guided ChatGPT sessions found 
 
 
 ## Related Claims
-- [Poorly grounded GenAI self-study risks fabricated content, and in reviewed comparisons it did no better, and sometimes worse, than internet search, blended teaching, textbooks or video](genai-self-study-fabrication-curated-resources.md) — related
+- [Poorly grounded GenAI self-study risks fabricated content, and in several reviewed comparisons, though not all, it did no better, and sometimes worse, than internet search, blended teaching, textbooks or video](genai-self-study-fabrication-curated-resources.md) — related
 - [Pre-service teachers expressed concerns about ChatGPT's accuracy (11/29) and students' potential over-dependence (13/29), and proposed remedies of diversified information sources and structured classroom interactions](chatgpt-accuracy-overdependence-concerns-remedies.md) — related

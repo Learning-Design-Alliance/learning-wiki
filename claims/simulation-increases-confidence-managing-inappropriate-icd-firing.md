@@ -45,8 +45,6 @@ Mann-Whitney U test comparing pre/post confidence ratings of the 16 residents. T
 
 
 ## Related Claims
-- Inappropriately delivered defibrillator discharges are uncommon (10%–24% of defibrillator-related presentations) but can be proarrhythmic and linked to increased mortality — related
 - [Emergency medicine residents' quiz scores on defibrillator function improved from 60% to 84% after a lecture-plus-simulation intervention](simulation-improves-resident-defibrillator-quiz-scores.md) — related
 - [Residents' confidence in knowing when to place a magnet over a patient's defibrillator increased after the simulation (Likert mean 2.69 to 4.13)](simulation-increases-confidence-magnet-placement-timing.md) — related
-- Residents rated the simulation session highly (4.29 presentation, 4.41 content) and gave positive qualitative feedback — related
 - [Confidence in using a defibrillator rose significantly from 38.8% to 67.9% from pre-test to post-test in one group with no comparison group](defibrillator-confidence-increase.md) — related

@@ -48,4 +48,4 @@ Repeated measures ANOVA on attitude scores in the three-group trial was signific
 
 ## Related Claims
 - [Both e-learning and gamification significantly improved nurses' knowledge scores from pre- to post-intervention](both-interventions-improved-knowledge-significantly.md) — related
-- [An in-situ simulated patient environment improved knowledge and attitude scores across all professional groups](in-situ-simulated-patient-environment-improved-knowledge-attitude.md) — related
+- [Healthcare workers' knowledge and attitude scores were higher after an in-situ simulated patient environment than before it in every professional group, in a pre-post evaluation with no comparison group](in-situ-simulated-patient-environment-improved-knowledge-attitude.md) — related

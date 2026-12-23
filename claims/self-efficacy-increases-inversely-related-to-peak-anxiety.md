@@ -54,4 +54,3 @@ Mixed ANOVA on the Academic Self-Efficacy Scale (Greenhouse-Geisser corrected af
 - [Self-efficacy was most strongly associated with monitoring strategy use, while learning anxiety was most strongly inversely associated with planning.](dimension-specific-psychological-correlates-metacognition.md) — related
 - [Greater total study time was associated with higher peak state anxiety, with no significant difference in study time between groups](study-time-correlates-with-peak-anxiety.md) — related
 - [State anxiety followed a rise-then-fall trend across the OSCE preparation period, peaking one week before the exam](state-anxiety-rise-then-fall-peak-before-osce.md) — related
-- Changes across multiple mental-state parameters after didactic VR are correlated and show large Cohen-effect magnitudes, indicating a systemic intellectual event — related

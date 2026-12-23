@@ -42,7 +42,7 @@ Null and non-significant results from the same long-term follow-up of the RCT's 
 > "In the pediatric examination, the ChatGPT group scored worse than the control group (mean –1.58, SD 1.79; P=.38), but the difference was not statistically significant (Figure 4C). The mean total final examination scores of the ChatGPT group were also higher than those of the control group (mean 7.71, SD 7.53; P=.31), but the difference was not statistically significant"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ChatGPT group's orthopedics mean is 141.20 (SD 26.68) in the abstract but 138.46 (SD 26.97) in the results; the printed difference of 10.40 fits only the abstract's figure.
 
 ## Related Claims
 - [ChatGPT-assisted students score higher on end-of-semester surgery and obstetrics-gynecology final examinations](chatgpt-long-term-surgery-obgyn-final-gains.md) — related

@@ -49,8 +49,6 @@ Systematic review reports a single study by Pijeira-Díaz et al. categorizing ar
 - [Students' monitoring frequency during the collaborative exam was significantly and positively correlated with their number of EDA peaks.](monitoring-frequency-correlates-eda-peaks.md) — related
 - [Increased physiological arousal and higher physiological synchrony relate to more monitoring with negative valence](arousal-synchrony-negative-valence-monitoring.md) — related
 - [Improved post-task understanding, higher task difficulty ratings and higher physiological arousal predict better learning outcomes](arousal-and-task-perceptions-predict-learning-outcomes.md) — related
-- Low arousal was the most dominant state during learning (on average 60%), with medium arousal in 24% and high arousal in 17%. — related
-- A U-shaped EDA curve was found during physics tasks: arousal increased at the start, dropped during the first part, and increased again at the end. — related
 - [Nine of fourteen studies found a significant relationship between physiological arousal as measured by EDA and learning outcomes, while three reported no significant relations.](nine-of-fourteen-eda-learning-outcome-significant.md) — a broader claim this one bears on
 - [Phasic EDA was a significant predictor of performance on easy aviation tasks, accounting for 30.4% of variance; for harder tasks, no significant predictive model was found.](phasic-eda-predicts-easy-aviation-task-variance.md) — related
 - [Correlations between performance metrics and arousal were not statistically significant, though participants with lower EDA arousal showed better performance improvements](lower-arousal-better-motor-improvement.md) — reports the opposite

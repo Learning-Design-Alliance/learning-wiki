@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An 8-week PST program improved confidence, control, and persistence dimensions of mental toughness relative to routine training
-description: An 8-week PST program improved confidence, control, and persistence dimensions of mental toughness relative to routine training
+title: "An 8-week PST program improved elite female wrestlers' self-rated confidence, control and persistence relative to routine training"
+description: "An 8-week PST program improved elite female wrestlers' self-rated confidence, control and persistence relative to routine training"
 id: pst-improves-mental-toughness-dimensions-wrestlers
 status: review
 generated:
@@ -19,7 +19,7 @@ sources:
   - id: tutal-v-2026-2
     title: Tutal V 2026 (2)
     q: 3
-    i: 2
+    i: 3
     kind: causal
     rigour: 2
   - id: tutal-v-2026-3
@@ -30,15 +30,15 @@ sources:
     rigour: 3
 ---
 
-# An 8-week PST program improved confidence, control, and persistence dimensions of mental toughness relative to routine training
+# An 8-week PST program improved elite female wrestlers' self-rated confidence, control and persistence relative to routine training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies · 3 causal `r2`–`r3` · `q3` · `i2`–`i3`
+> **Evidence** · 3 studies · 3 causal `r2`–`r3` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` All three SMTQ dimensions showed significant Group × Time interactions favoring PST: confidence (ηp2 = 0.638), control (ηp2 = 0.489), and persistence (ηp2 = 0.490). [→ Tutal V 2026](#tutal-v-2026)
-`q3 i2` The control dimension of mental toughness showed a significant Group × Time interaction (F (1,34) = 32.486, ηp2 = 0.489) favoring PST. [→ Tutal V 2026 (2)](#tutal-v-2026-2)
+`q3 i3` The control dimension of mental toughness showed a significant Group × Time interaction (F (1,34) = 32.486, ηp2 = 0.489) favoring PST. [→ Tutal V 2026 (2)](#tutal-v-2026-2)
 `q3 i3` The persistence dimension of mental toughness showed a highly significant Group × Time interaction (F (1,34) = 32.709, ηp2 = 0.490) favoring PST. [→ Tutal V 2026 (3)](#tutal-v-2026-3)
 
 ## Evidence
@@ -57,7 +57,7 @@ Repeated-measures ANOVA of the SMTQ-14 confidence subscale in the randomized tri
 
 Tutal V, Demir O, Şahin O, Albayrak AY, Bayansalduz M, Uzun RN, Öz F, Şahinler Y, Ceylan L and Yılmaz C (2026) Effects of psychological skills training on self-control, perceived physical self-defense capacity, and mental toughness in elite female wrestlers: a randomized controlled trial. Front. Psychol. 17:1956445. https://doi.org/10.3389/fpsyg.2026.1956445
 
-`q3 · i2` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
 Repeated-measures ANOVA of the SMTQ-14 control subscale: PST rose from 9.72 ± 1.23 to 12.17 ± 0.99 while CG fell from 9.83 ± 1.29 to 8.78 ± 1.44; the "group × time interaction was also statistically signiﬁcant."
 
@@ -77,7 +77,6 @@ Repeated-measures ANOVA of the SMTQ-14 persistence subscale: PST rose from 9.83 
 
 
 ## Related Claims
-- [The program increased mental toughness confidence more than regular team training alone](basketball-skills-program-increases-mt-confidence.md) — a narrower finding that bears on this claim
 - [A 6-week model-based mental toughness training program produced a significant Group × Time interaction effect on basketball sports school students' mental toughness skills](rm-manova-group-time-interaction-mental-toughness.md) — related
 - [A six-week PST program significantly increased youth basketball players' self-confidence relative to a control group](pst-increases-self-confidence-youth-basketball.md) — related
-- [An 8-week PST program improved the initiation component of self-control relative to routine training in elite female wrestlers](pst-improves-self-control-initiation-wrestlers.md) — related
+- [An 8-week PST program improved self-reported initiation (self-control) relative to routine training in elite female wrestlers](pst-improves-self-control-initiation-wrestlers.md) — related

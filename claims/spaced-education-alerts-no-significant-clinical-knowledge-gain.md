@@ -61,7 +61,7 @@ Unplanned multivariable analysis adjusting for gender, exam language (English vs
 > "This analysis revealed an estimated mean difference in exam scores (intervention minus control) of + 0.6, (95%CI: − 0.2 to + 2.4)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The adjusted difference is printed as +0.6 (95% CI -0.2 to +2.4), which is not symmetric about the estimate; the lower limit is probably a misprint of -1.2.
 
 ## Related Claims
 - [Completed cases in the intervention group increased on the weekly alert day and the following day, while control participants were most likely to complete cases on Sunday](case-completion-increased-on-alert-days-intervention-sunday-control.md) — related

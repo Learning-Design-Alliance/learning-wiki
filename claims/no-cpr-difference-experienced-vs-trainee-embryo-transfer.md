@@ -45,8 +45,5 @@ Retrospective observational cohort study of all consecutive embryo transfers ove
 
 
 ## Related Claims
-- Younger patient age and blastocyst-stage transfer are associated with significantly higher pregnancy rates, independent of clinician grade — related
-- Trainees favour stylet catheters with a 2-step technique while experienced clinicians more often choose soft catheters, without affecting pregnancy rates — related
 - [After stratifying for age, catheter type and embryo quality, pregnancy rates remain statistically indistinguishable between experienced clinicians and trainees](covariable-stratified-cpr-no-clinician-grade-difference.md) — possibly the same claim (merge candidate)
 - [Individual embryo transfer learning curves plateau after approximately 12 procedures, with competence acquisition varying between individuals](et-learning-curve-plateau-12-procedures.md) — related
-- Patients prefer an experienced clinician to perform embryo transfer even after being informed that clinician grade does not affect cycle outcome — related

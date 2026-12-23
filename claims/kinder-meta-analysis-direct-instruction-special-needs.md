@@ -42,7 +42,7 @@ The article's prior-studies section reports, citing Kinder et al. (2005), a meta
 > "This study reviewed 37 studies conducted wi th reading, language, writing, spelling, and mathematics learning difficulties. Only one study concerned with direct instruction strategy of mathematics."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Post-test means disagree: Table 1 prints 40.73 and 22.70 for achievement but the ANCOVA text gives 36.33 and 18.30; Table 3 prints 34.47 and 22.77 for attitudes but the text gives 31.07 and 18.37. Both groups' means fall together, which covariate adjustment cannot do with near-equal pre-tests.
 
 ## Related Claims
 - [Self-determination skills instruction for students with disabilities increases self-determination on some measures but not others](self-determination-instruction-improves-outcomes.md) — related

@@ -87,4 +87,4 @@ Mood was measured with a five-smiley-face item as a control variable after the m
 - [Self-esteem enhancement does not reduce preschoolers' material entitlement](self-esteem-prime-no-effect-material-entitlement.md) — related
 - [The effect of self-esteem enhancement on preschoolers' materialism occurs only among children with well-developed Theory of Mind](tom-moderates-self-esteem-effect-on-materialism.md) — related
 - [Peer and Challenger agents raise perceived competence relative to Control, and all three role-based agents raise perceived critical thinking relative to Control](roles-raise-perceived-competence-and-critical-thinking.md) — related
-- [A purely aerobic running program does not improve preschoolers' perceived cognitive competence](aerobic-morning-run-null-cognitive-competence-self-concept.md) — related
+- [Preschoolers in a purely aerobic running program did not gain significantly more in perceived cognitive competence than children in a comparison kindergarten](aerobic-morning-run-null-cognitive-competence-self-concept.md) — related

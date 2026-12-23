@@ -43,7 +43,7 @@ Meta-analytic moderator comparison of agent dimensionality across the pooled eff
 > "As predicted by the redundancy effect of cognitive load theory and the coherence principle of cognitive theory of multimedia learning, 2D agents ( g + = 0.38) tended to be more effective than 3D agents ( g + = 0.11)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Multimedia learning principles are not clearly attributable to the multicomponent model or to applied multimedia theories](multimedia-principles-not-attributable-to-multicomponent-model.md) — related

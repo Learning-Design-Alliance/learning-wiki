@@ -37,12 +37,12 @@ Ronika Devi Ukrani, Ayesha Niaz Shaikh, Russell Seth Martins, Syeda Sadia Fatima
 
 `q2 · i?` · `causal · r1`
 
-The same RW 5 quiz-gain comparison by prior research experience showed gains "significantly higher among the participants who had conducted research before" (14.55% ± 18.95%) than among those who had not (9.27% ± 17.57%; p = 0.013).
+The same RW 5 quiz-gain comparison by prior research experience showed gains "significantly higher among the participants who had conducted research before" (14.55% ± 18.95%) than among those who had not (9.27% ± 17.57%; p = 0.013). Both subgroup means lie below the workshop's overall mean gain of 17.49% in Table 2, so the printed figures do not reconcile.
 
 > "was significantly higher among the participants who had conducted research before compared to the participants who had not conducted research previously (14.55% ± 18.95% vs. 9.27% ± 17.57%; p-value = 0.013)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: RW5 quiz gains by prior research experience (14.55% and 9.27%) are both below the printed overall RW5 gain (17.49%), which cannot be right if the two subgroups make up the sample.
 
 ## Related Claims
 - [Medical students' quiz scores rose from pre-test to post-test across all five peer-taught virtual research workshops, with the greatest gain in Data Collection, Entry and Analysis, in one uncontrolled pre-post study](virtual-rw-quiz-score-improvement-all-five.md) — a broader claim this one bears on

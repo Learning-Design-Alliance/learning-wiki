@@ -37,7 +37,7 @@ Rania Abdelghani, Peter Kaiser, and Kou Murayama. (2026). Regulating the AI Tuto
 
 `q2 · i?` · `associational · r2`
 
-Within-student comparison of pre- and post-test mathematical modeling scores in the single-session classroom study (n=98 analyzed sample per the study design). Only the test statistic and means are printed; no effect size is reported, so equivalence was not tested.
+Within-student comparison of a pre-test of three linear and quadratic items with a post-test on mathematical modeling in the single-session classroom study (n=98 analyzed sample per the study design). Only the test statistic and means are printed; no effect size is reported, so equivalence was not tested.
 
 > "A paired Wilcoxon test showed a significant decrease from pre- (67.5%) to post- test (56.9%,p=.014)"
 

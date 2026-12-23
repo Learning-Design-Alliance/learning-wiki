@@ -64,7 +64,5 @@ Adjusted regression models for both cycles; sleep deficits "still account for ap
 
 
 ## Related Claims
-- Teachers' perceptions that students' sleep deficits limit their teaching increased between the 2015 and 2019 TIMSS cycles in Norway — related
 - [Student-reported sleepiness at school was negatively associated with mathematics and science achievement among Norwegian 9th graders in 2019](student-sleepiness-associated-lower-achievement-2019.md) — related
 - [Sleep deficits mediated part of the decline in Norwegian 9th graders' mathematics and science achievement from 2015 to 2019, explaining about 18% of the mathematics decline and 11% of the science decline](sleep-deficits-mediate-timss-achievement-decline.md) — related
-- Norwegian 9th graders' mathematics and science achievement declined between 2015 and 2019, by 9 points in mathematics and 13 points in science — related

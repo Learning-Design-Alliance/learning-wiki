@@ -48,12 +48,10 @@ Post-training evaluation form completed by the 41 participants in the same study
 - [Domain Context](../learner-variables/domain-context.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Students rate the BLS classroom course very positively, with majorities reporting clear objectives, appropriate difficulty and preparedness to respond to emergencies — related
 - [Participants report very high satisfaction with the cadaveric workshop's content, quality, and materials](cadaveric-workshop-high-satisfaction.md) — related
 - [Students rate the SBE ophthalmology workshop highly on relevance, clarity, facilitation, and applicability to future clinical practice](sbe-ophthalmology-workshop-feedback-ratings.md) — related
 - [Participants overwhelmingly perceived the interprofessional in situ simulation program as a medical education tool that could improve patient safety culture](simulation-perceived-improving-safety-culture.md) — related
 - [A majority of E-learning participants reported they could apply the training to practice, with application more likely among provincial-level, higher-educated, and pilot-area staff](elearning-apply-knowledge-to-practice-moderators.md) — related
 - [Participants in two faculty development workshops reported high ratings for clarity, organization, and relevance of the workshop](faculty-development-virtual-teaching-workshop-high-ratings.md) — related
 - [Most learners thought they would be able to apply the knowledge in practice, though fewer for module 5 than modules 1-4](most-learners-could-apply-knowledge-in-practice.md) — related
-- Most workshop participants planned to apply the training in clinical practice and to share it with other health professionals and students — related
 - [Participants rated the EOL simulation workshop highly and believed it would ameliorate their future handling of EOL situations](eol-workshop-positive-participant-ratings.md) — related

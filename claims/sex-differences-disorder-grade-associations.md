@@ -54,8 +54,6 @@ Stratified regression models with interaction tests on the register sample. Tabl
 - [OCD has the weakest association with educational achievement among the six disorders studied, and prior register studies of OCD and achievement show mixed results](ocd-weakest-educational-association.md) — related
 - [Unipolar depression is the disorder associated with the lowest mean grades among male students, and the second-highest ineligibility odds among males](unipolar-depression-males-lowest-grades.md) — related
 - [Females with social anxiety disorder are more educationally impaired than males with social anxiety disorder at most educational levels, particularly starting a university degree](sad-females-more-impaired-than-males.md) — a narrower finding that bears on this claim
-- No significant gender differences in depression, loneliness, social satisfaction, or academic achievement scores among university students — reports the opposite
 - [The age-at-onset gradient in achievement holds for most disorders and both genders, but for anxiety disorders only in males](anxiety-onset-gradient-males-only.md) — related
 - [The association between mental disorder diagnosis and lower school achievement is more pronounced in female than male students](gender-difference-mental-disorder-gpa-females-stronger.md) — related
 - [Highest-qualification attainment differed by sex: more females achieved University Entrance while more males achieved NCEA level 1 or 2](highest-qualification-sex-differences-ncea.md) — related
-- Gender differences in the mental health–dropout association are under-studied and discrepant — related

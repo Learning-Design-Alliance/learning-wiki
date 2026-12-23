@@ -50,8 +50,6 @@ Thematic analysis of reflection reports and interviews. Of 114 codes related to 
 - [Students describe concrete verification behaviors for GenAI explanations, treating evaluation as an iterative filter rather than a single accept-or-reject judgment](iterative-verification-of-genai-explanations.md) — related
 - [High-achieving students describe selective AI use for clarification, summarisation, and workflow support while verifying outputs and keeping them subordinate to their own judgment](qualitative-selective-verification-intensive-use.md) — a broader claim this one bears on
 - [Qualitative analysis found staged disclosure sometimes withheld inaccurate diagnostic details, but some errors still shaped student revisions](staged-disclosure-diagnostic-error-patterns.md) — related
-- Interviewed students adopted an iterative upload–review–revise workflow and perceived the AI feedback as fair and highly useful, though some disregarded recommendations conflicting with their design intent — related
-- Participants simultaneously affirmed ChatGPT feedback as useful while rejecting it as final grader, treating feedback utility and evaluative authority as separate judgements — related
 - [Instructors engage LLM-generated suggestions as a controllable refinement process](instructors-use-llm-suggestions-as-controllable-refinement.md) — related
 - [A student maintained critical distance from GenAI outputs through a paradoxical trust in their untrustworthiness, deriving practical value while staying sceptical](paradoxical-trust-untrustworthy-genai.md) — related
 - [Students described the verification label as a reason to engage with AI-generated material that did not end their own scrutiny of it](verification-label-engagement-scrutiny.md) — related
@@ -60,4 +58,4 @@ Thematic analysis of reflection reports and interviews. Of 114 codes related to 
 - [Comparative evaluation of AI output taught students that AI is not infallible and reinforced critical reading](ai-comparative-evaluation-critical-reading.md) — related
 - [Learners attempt to share personal values with LLM-generated learning materials as they would with human instructors, raising design questions about AI versus human disclosure](sharing-personal-values-with-llm-materials.md) — related
 - [A larger share of the hybrid-feedback group would adopt the study's writing methodology, including AI tools, in their future teaching](hybrid-group-more-willing-adopt-writing-methodology.md) — related
-- [AI feedback shifted revision behavior: 88% revised after seeing AI alternatives, with most students creating hybrid integrations rather than adopting AI responses verbatim](ai-feedback-hybrid-revision-patterns.md) — related
+- [With AI feedback, 15 of 17 utterance reflections (88%) revised the original response against 5 of 10 without it, and most revisions blended the student's words with the AI alternative rather than adopting it verbatim](ai-feedback-hybrid-revision-patterns.md) — related

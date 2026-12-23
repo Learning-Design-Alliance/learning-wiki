@@ -54,6 +54,5 @@ Thematic analysis (NVivo 11) of open questionnaire responses from the MR group i
 - [Psychometric abilities relate to learning outcomes differently by tool: attention correlates with nominal scores in the text-only group and spatial short-term memory with spatial scores in the MR group](psychometric-abilities-correlate-differentially-by-tool.md) — related
 - [Open-ended responses identified four themes, with bolded words reported as helpful and pictures as distracting for both textbook types](open-ended-textbook-perception-themes.md) — related
 - [A quarter of students reported learning the VR tool itself as a takeaway, and most cited personal factors rather than VR when sessions were unhelpful](vr-as-lesson-in-itself.md) — related
-- [Most VR-group students reported the tour as immersive, confidence-building, and helpful for visualising abstract concepts](vr-tour-qualitative-feedback-themes.md) — related
 - [Participants cited immersion, interactivity, and accessibility as engagement factors in post-test qualitative feedback](immersion-interactivity-accessibility-drivers.md) — related
 - [Playing a VR barrier game on a headset rather than a laptop did not significantly change special education students' self-rated enjoyment, so the authors do not see immersion as key to engagement](immersion-not-key-factor-engagement-vr-barrier-game.md) — related

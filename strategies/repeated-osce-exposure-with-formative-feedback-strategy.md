@@ -42,7 +42,7 @@ The article's closing recommendation: repeat performance-based clinical skills a
 - [Students reported that previous OSCE experience and acquired knowledge and skill were calming, that calm improved performance, and that the stressful OSCE was nonetheless a meaningful learning experience](../claims/osce-interview-themes-calm-and-meaningful-learning.md) [+M]
 - [Self-efficacy scores showed a moderate, significant direct correlation with physical therapy students' OSCE performance](../claims/osce-self-efficacy-correlates-with-performance.md) [+M]
 - [Neither physiological stress nor self-reported anxiety correlated with physical therapy students' OSCE scores](../claims/osce-stress-anxiety-not-correlated-with-scores.md) [-W]
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](../claims/ai-simulation-safe-practice-environments.md) [+M]
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](../claims/ai-simulation-safe-practice-environments.md) [+M]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove

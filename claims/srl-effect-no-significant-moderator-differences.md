@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The effect of SRL interventions does not differ significantly by course type, SRL strategy type, school level, or learning context
-description: The effect of SRL interventions does not differ significantly by course type, SRL strategy type, school level, or learning context
+title: "One meta-analysis reports that the effect of self-regulated learning does not differ by course type, strategy type, school level or learning context, but its printed statistics contradict this for all but strategy type"
+description: "One meta-analysis reports that the effect of self-regulated learning does not differ by course type, strategy type, school level or learning context, but its printed statistics contradict this for all but strategy type"
 id: srl-effect-no-significant-moderator-differences
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-05
 sources:
   - id: guntur-2024
     resource: "https://doi.org/10.24059/olj.v28i3.4025"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The effect of SRL interventions does not differ significantly by course type, SRL strategy type, school level, or learning context
+# One meta-analysis reports that the effect of self-regulated learning does not differ by course type, strategy type, school level or learning context, but its printed statistics contradict this for all but strategy type
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Categorical moderator analysis found no statistically significant variation in effect size across course type, SRL strategy, school level, or learning context (Qb < χ2; p > .05). [→ Guntur 2024](#guntur-2024)
+`q3 i?` Categorical moderator analysis found no statistically significant variation in effect size across course type, SRL strategy, school level, or learning context (Qb < χ2; p > .05), but its table prints impossible p values for three of the four. [→ Guntur 2024](#guntur-2024)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Guntur, M., & Purnomo, Y. W. (2024). A Meta-Analysis of Self-Regulated Learning 
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Moderator analysis of the 15 included studies under the random effects model, using the Qbetween significance test across subgroups of course type, SRL strategy (Co, Me, Mx, Mo), school level, and learning context. No moderator reached significance; equivalence was not otherwise tested.
+Moderator analysis of the 15 included studies under the random effects model, using the Qbetween significance test across subgroups of course type, SRL strategy (Co, Me, Mx, Mo), school level, and learning context. The authors report that no moderator reached significance, but Table 3 prints p values above 1 for course type (Qb = 173.87, df 2, p = 1.75), school level (Qb = 161.69, df 3, p = 7.90) and learning context (Qb = 234.39, df 1, p = 6.55), and Qb values that large would be significant; only the strategy comparison (Qb = 3.098, df 3) fits the reported null.
 
 > "Table 3 shows that no statistically significant variation exists in impact size across groups defined by course type, self-regulated approach, school level, and learning setting (Qb< χ2; p>.05)."
 
@@ -54,17 +53,14 @@ Moderator analysis of the 15 included studies under the random effects model, us
 <!-- synthesis:end -->
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 prints p values above 1 (1.75, 7.90, 6.55) beside Qb values of 173.87, 161.69 and 234.39, yet reports no moderator as significant; the text also counts 21 effect-size categories (5 low, 9 moderate, 7 large) for 15 studies.
 
 ## Related Claims
 - [SRL interventions combining metacognitive, cognitive, and motivational components were most frequent and, per the authors, had the greatest impact](mixed-srl-strategy-interventions-greatest-impact.md) — related
 - [The pooled effect of self-regulated learning does not differ significantly by course type, though mathematics shows the largest descriptive effect](srl-effect-no-course-type-difference.md) — a narrower finding that bears on this claim
 - [The pooled effect of self-regulated learning does not differ significantly by school level](srl-effect-no-school-level-difference.md) — a narrower finding that bears on this claim
 - [The pooled effect of self-regulated learning does not differ significantly by strategy type (cognitive, metacognitive, resource management, motivational)](srl-effect-no-strategy-type-difference.md) — a narrower finding that bears on this claim
-- The pooled effect of self-regulated learning does not differ significantly between empirical and relational study designs — related
-- Effect sizes across SRL intervention studies are highly heterogeneous, requiring a random effects model — related
-- [Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
-- The effect of ChatGPT on learning performance is moderated by type of course, learning model, and duration, with problem-based learning and 4–8-week interventions showing the largest effects — related
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
 - [Most study, measurement, and intervention moderators did not explain significant variance in SRL intervention effect sizes](srl-intervention-moderators-most-nonsignificant.md) — possibly the same claim (merge candidate)
 - [Task motivation and time on task are proposed as factors potentially influencing SRL intervention effectiveness](task-motivation-time-on-task-moderators-hypothesis.md) — related
 - [School level significantly moderates effects: AI-enabled personalized STEM education is more effective in junior and senior high school than in kindergarten](school-level-moderates-ai-stem-effects.md) — reports the opposite

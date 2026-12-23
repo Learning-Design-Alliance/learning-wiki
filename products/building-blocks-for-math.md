@@ -137,7 +137,7 @@ Building Blocks is a preschool mathematics curriculum and intervention developed
 - What Works Clearinghouse, Institute of Education Sciences, U.S. Department of Education. (2023, December). Building Blocks. https://whatworks.ed.gov
 <!- - merged 2026-10-10 from elements/building-blocks-adaptive-computer-activities ("Building Blocks computer activities with automatic adjustment"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - What Works Clearinghouse, Institute of Education Sciences, U.S. Department of Education. (2023, December). Building Blocks. https://whatworks.ed.gov
-- Wechsler, M., Kirp, D., Tinubu Ali, T., Gardner, M., Maier, A., Melnick, H., & Shields, P. (2016). The road to high-quality early learning: Lessons from the states. Palo Alto: Learning Policy Institute. http://creativecommons.org/licenses/by-nc/4.0/
+- Wechsler, M., Kirp, D., Tinubu Ali, T., Gardner, M., Maier, A., Melnick, H., & Shields, P. (2016). The road to high-quality early learning: Lessons from the states. Palo Alto: Learning Policy Institute. https://eric.ed.gov/?id=ED606328
 
 # Building Blocks computer activities with automatic adjustment
 

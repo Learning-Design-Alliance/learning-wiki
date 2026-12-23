@@ -66,10 +66,7 @@ Authors' interpretation in the interactive-use section: dialogue-partner uses of
 ## Related Claims
 
 - [Scaffolded assistant support marks richer constructive participation at the conversation level across all six task settings](scaffolded-support-constructive-participation.md) — the general claim this finding bears on, with the studies behind it
-- Teachers find ChatGPT a creative, fast, iterative brainstorming partner that adds specific numbers and details when posing math questions from photos — a narrower finding that bears on this claim
 - [AI-assisted ideation was conditionally acceptable when researchers retained decision-making authority, but problematic when it displaced conceptual labour](conditional-ideation-dialogic-aid-vs-outsourcing.md) — related
-- Mathematics teachers appreciate ChatGPT-generated generative learning activities as hands-on, collaborative, engaging, open-ended, differentiated, and using multiple representations — a narrower finding that bears on this claim
-- Critical Evaluation and Dependent reliance emerge as empirically distinct constructs, with near-zero correlation between the two facets — related
 - [Middle school students engaged directly and positively with AI-generated rubric feedback, including conversing with the AI](students-engage-positively-with-ai-feedback.md) — a narrower finding that bears on this claim
 - [GenAI reconfigures group knowledge development from individual to distributed, AI-co-constructed processes](genai-reconfigures-group-knowledge-development.md) — a broader claim this one bears on
 - [A secondary ENA adding ICAP engagement codes showed proactive interactions linked constructive engagement with adequate reasoning, while reactive dialogues emphasised procedural pairings](proactive-engagement-constructive-adequate-reasoning-link.md) — related
@@ -80,7 +77,6 @@ Authors' interpretation in the interactive-use section: dialogue-partner uses of
 - [Critical constructive feedback is neglected at multiple, independently measurable processing stages](critical-constructive-feedback-is-neglected-at-multiple-stages.md) — related
 - [In a thermodynamics course, pairs working with a tutorial dialogue agent learned about 1.24 standard deviations more than students working alone, with partner and agent support synergistic rather than redundant](agent-plus-partner-synergy-1-24-sd.md) — related
 - [Students used AI for dynamic brainstorming and ideation, progressing from overcoming writer's block to refining style and rhetorical goals](ai-dynamic-brainstorming-ideation.md) — a narrower finding that bears on this claim
-- GenAI can act as an active participant in professional learning communities, transforming teacher knowledge construction — a narrower finding that bears on this claim
 - [GenAI can most effectively support knowledge building in the Collaboration Zone as a dialogic 'sparring partner'](genai-collaboration-zone-sparring-partner.md) — possibly the same claim (merge candidate)
 - [IDs use GenAI to brainstorm ideas and overcome creative blocks when drafting content](genai-brainstorm-ideas-creative-blocks.md) — a narrower finding that bears on this claim
 - [Students in both sections reported that reviewing with a partner would be more helpful for their learning than studying alone](students-prefer-partner-review.md) — related

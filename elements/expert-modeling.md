@@ -36,7 +36,6 @@ Expert modeling is the element in which a skilled performer demonstrates not onl
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- The 9-minute EYE-ECG eye-tracking video with CRR commentary produced a small, statistically non-significant additional skill gain compared to training as usual [~W] — attached 2026-11-07 from Scherff Aline D. et al. (2024), which proposed "EYE-ECG video: expert eye-tracking gaze video with cued retrospective reporting audio commentary"; tests this page's relationship.
 
 ## Related Elements
 - [Modeling](modeling.md)

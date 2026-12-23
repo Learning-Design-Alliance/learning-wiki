@@ -47,5 +47,4 @@ Three-level multilevel model (Model 4, Table 4, N = 160 observations, REML estim
 ## Related Claims
 - [Most demographic variables do not significantly predict science literacy performance; high school background and mother education are non-significant in the multilevel models](demographics-nonsignificant-science-literacy-mms.md) — related
 - [Students' department and faculty levels show significant mean differences in science literacy performance and midterm exam scores in a non-science science-literacy course](department-faculty-mean-differences-science-literacy.md) — related
-- Models adding midterm exam and affective attribute give the lowest AIC fit at both two-level (model 5) and three-level (model 6) specifications — related
 - [Science literacy performance correlates moderately with affective attribute (r = 0.41) and midterm exam (r = 0.35), while the two predictors are independent (r = 0.01)](sperf-aff-midterm-correlations.md) — related

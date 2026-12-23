@@ -52,6 +52,4 @@ Employer-based comparison from the same survey (flight operator n=56; health ent
 - [No professional group showed a significant increase in simulation-based training or assessment of coping with fatigue between 2011 and 2015](fatigue-training-no-significant-increase.md) — related
 - [Pilots' NTS training and assessment increased further from 2011 to 2015, but significantly only for situation awareness and managing stress](pilots-nts-increase-limited-significance.md) — related
 - [Across all groups and services, the frequency of NTS assessment is lower than the frequency of simulation-based training](assessment-lower-frequency-than-training.md) — related
-- Flight operator employees (pilots and HCMs) underwent training in and assessment of the seven NTSs statistically significantly more frequently than health trust employees — possibly the same claim (merge candidate)
 - [GEMS 2015 training and assessment frequencies were statistically insignificantly different from HEMS 2011 frequencies, except for communication and coping with fatigue](gems-2015-similar-to-hems-2011.md) — related
-- Among health trust employees, physicians appear to undergo NTS training and assessment most frequently, but most differences from other professions are not statistically significant — related

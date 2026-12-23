@@ -48,6 +48,5 @@ Problems in the article itself, found on checking this page against it: The path
 
 ## Related Claims
 - [Secondary students learning thermodynamics with haptic-plus-visual immersive simulations outperformed visual-only immersive simulation peers on immediate and delayed post-tests](hvis-outperforms-vois-thermodynamics-posttests.md) — possibly the same claim (merge candidate)
-- [Corrective feedback treatment and time interact significantly in shaping wh-question learning gains across the three testing periods](time-treatment-interaction-corrective-feedback.md) — related
 - [Self-rated embodied learning statistically accounted for part of the link between haptic simulations and retention of thermodynamics concepts](embodied-learning-partially-mediates-modality-retention.md) — related
 - [Test performance developed more favorably over time in the IVR group (significant time × group interaction)](time-group-interaction-favors-ivr.md) — a broader claim this one bears on

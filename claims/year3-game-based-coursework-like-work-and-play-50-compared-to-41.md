@@ -45,5 +45,3 @@ Aggregating responses to the item that asked if the activity felt like work, pla
 
 
 ## Related Claims
-- Students were significantly more engaged in Year 3 when working on game-based homework and labwork, compared to students in Year 1, whose coursework was not game based. — related
-- Playing digital games often outside of class corresponded to significantly lower levels of Engagement, Intellectual Intensity, and Intrinsic Motivation, and higher levels of Negative Affect. — related

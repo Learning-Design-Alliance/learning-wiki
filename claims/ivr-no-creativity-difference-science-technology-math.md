@@ -65,4 +65,4 @@ Table 4 reports the mathematics dimension with the control group descriptively h
 
 ## Related Claims
 - [IVR-based STREAM learning yields higher creativity scores than desktop VR in the religion, engineering, and arts dimensions](ivr-creativity-religion-engineering-arts.md) — related
-- [IVR-supported experiential learning produced significantly higher knowledge retention, creative design abilities, engagement, interest, and perceived competency than a traditional classroom in middle-school Arts lessons](ivr-elm-higher-retention-creativity-engagement.md) — related
+- [Middle-school Arts students taught with IVR-supported experiential learning had higher knowledge retention, creative design abilities, engagement, interest and perceived competency than students in a traditional classroom](ivr-elm-higher-retention-creativity-engagement.md) — related

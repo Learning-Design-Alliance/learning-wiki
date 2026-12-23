@@ -45,9 +45,6 @@ Latent profile analysis (LPA) of survey reports from 717 sixth- and ninth-grader
 
 
 ## Related Claims
-- The four support profiles are characterized by distinct relative levels: one profile is low on all dimensions, and one profile is high on all three dimensions — a narrower finding that bears on this claim
 - [Teacher support, promotion of cultural competence, and critical consciousness socialization are each positively correlated with behavioral and emotional academic engagement, while only teacher support correlates with academic aspirations and expectations](support-dimensions-correlated-engagement.md) — related
-- Most adolescents (83%) experience moderate-to-high culturally relevant school support, with few experiencing very low or very high levels — a narrower finding that bears on this claim
 - [Higher family social support and family financial resources predict membership in higher-support profiles; ninth graders are more likely than sixth graders to be in lower-support profiles](covariates-predict-support-profile-membership.md) — related
-- Profile composition differs by grade (older youth overrepresented in lower-support profiles) but is distributionally similar across ethnoracial background — related
 - [Ethnoracially minoritized youth were more likely than White youth to be in the low-support and moderate-devoid-critical profiles than in the high general, cultural, & critical support profile](minoritized-youth-less-likely-highest-support-profile.md) — related

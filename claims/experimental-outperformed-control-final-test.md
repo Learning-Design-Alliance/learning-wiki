@@ -41,7 +41,7 @@ Independent Groups T-Test comparing both groups (n = 44 total) on final CTSS sco
 > "there is a statistically significant difference between the arithmetic mean of the final test scores of the experimental group students and the arithmetic mean of the final test scores of the control group students. The arithmetic means of the experimental group students are greater than the arithmetic means of the control group students. The effect size obtained is ƞ2 = 0.80."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed degrees of freedom (20 and 40) do not fit the stated 22 students per class (21 and 42).
 
 ## Related Claims
 - [Students taught with WSDC debate significantly outperformed control students on both critical thinking and speaking posttests](debate-outperforms-control-ct-and-speaking.md) — related

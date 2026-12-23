@@ -46,7 +46,6 @@ Observational analysis of video data from group problem-solving episodes, where 
 
 ## Related Claims
 - [Journeyman physics students can shift their epistemological framings quickly yet in a controlled manner during problem solving](journeymen-quick-controlled-epistemological-frame-shifts.md) — related
-- Observed epistemological framings extend over durations from ten seconds to ten minutes — related
 - [Productive problem solving can occur in any epistemological frame provided students transition appropriately between frames](productive-solving-any-frame-with-appropriate-transitions.md) — related
 - [The predominance of alpha shifts implies group members share similar framings and can easily reach consensus about what should occur next in problem solving](alpha-shift-dominance-similar-framing.md) — reports the opposite
 - [When the instructor's frame precedes the students', follow-the-leader behavior dominates (52% of transitions, versus about 20% if frames were uncorrelated)](instructor-leads-follow-the-leader-dominant.md) — related

@@ -47,4 +47,3 @@ The review reports Scott's study, which subjected the same group of college stud
 
 ## Related Claims
 
-- Scott found no general suggestibility: correlation of suggestibility across two tests was practically zero — possibly the same claim (merge candidate)

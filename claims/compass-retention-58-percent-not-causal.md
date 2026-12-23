@@ -64,8 +64,5 @@ Descriptive degree-completion count for the 26 Compass participants who entered 
 
 
 ## Related Claims
-- Compass summer program students are far more demographically representative of underrepresented groups than the physics department as a whole — related
 - [Compass summer program participants are substantially more diverse than physics degree recipients nationally](compass-participants-more-diverse-than-physics-degrees.md) — related
-- Women earn substantial shares of bachelor's degrees in most math and science fields but remain underrepresented in computer sciences, physics, and engineering — related
 - [Mathematically underprepared students who expressed physics or engineering interest at orientation were recaptured into Analytical Physics I and Calculus I in their sophomore year](advising-recaptured-underprepared-students-sophomore-year.md) — related
-- US bachelor’s degrees in physics, chemistry, and the physical sciences and engineering declined as a percentage of all degrees awarded between 1984 and 2011 — related

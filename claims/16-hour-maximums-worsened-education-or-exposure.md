@@ -85,6 +85,5 @@ The review reports the study by Schwartz et al: in a study of 249 surgical resid
 ## Related Claims
 - [Residents and program directors predominantly perceive that 16-hour duty maximums worsen patient safety and education](rdh-perceived-worsened-safety-education.md) — related
 - [Restricted work hours show mixed-to-neutral effects on surgical residents' operating room experience, with reduced resident case coverage](duty-hour-restrictions-mixed-or-experience.md) — related
-- Failure rates on oral surgical board examinations have risen substantially in the decade after RDH restrictions — related
 - [RDH restrictions have worsened or left unchanged resident educational outcomes, with no consistent improvement](rdh-education-worsened-or-unchanged.md) — a broader claim this one bears on
 - [The 80-hour workweek improved resident wellness, but 16-hour duty maximums showed little improvement or negative effects on wellness](rdh-wellness-80-hour-gain-16-hour-flat.md) — related

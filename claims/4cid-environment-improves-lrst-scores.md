@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A 4C/ID-based online learning environment improves upper secondary students' research skills test scores from pretest to posttest"
-description: "A 4C/ID-based online learning environment improves upper secondary students' research skills test scores from pretest to posttest"
+title: "Upper secondary students scored higher on a research skills test after working in a 4C/ID-based online learning environment than before it"
+description: "Upper secondary students scored higher on a research skills test after working in a 4C/ID-based online learning environment than before it"
 id: 4cid-environment-improves-lrst-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A 4C/ID-based online learning environment improves upper secondary students' research skills test scores from pretest to posttest
+# Upper secondary students scored higher on a research skills test after working in a 4C/ID-based online learning environment than before it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -43,7 +43,7 @@ Paired samples t-test on the Leuven Research Skills Test in the quasi-experiment
 > "A paired samples t-test reveals that, in general, students (n = 210) improved on the LRST-posttest (M = 0.57, SD = 0.16) compared to the pretest (M = 0.51, SD = 0.15)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives posttest amotivation as 2.38 in the need-supportive group and 2.18 in the baseline group, the reverse of Table 3 and of its own conclusion; the change scores the claim uses agree with Table 3.
 
 ## Related Claims
 - [Adding integrated need support did not further improve scores on the research skills test beyond the baseline 4C/ID environment](need-support-no-lrst-effect.md) — related

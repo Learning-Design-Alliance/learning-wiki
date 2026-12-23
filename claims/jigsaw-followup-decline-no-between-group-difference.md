@@ -61,13 +61,10 @@ Dependent t test within the jigsaw group (n=23) one month after instruction; the
 > "As a result of the dependent t test a meaningful difference between the experiment group final test and follow -up test results was determined (t= 10.681, p(.000)<.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: final-test t = 41.318 for means 83.04 and 71.96 (SD 6.61 and 6.17, n = 23 each), which give t of about 5.9; the jigsaw final mean is 83.70 in Table 7 and 83.04 in Table 8; the 22.18-point rise matches neither.
 
 ## Related Claims
 - [Knowledge gained through performing-arts teaching persisted: permanence-test scores four weeks later showed no significant drop from posttest and remained higher than the control group](performing-arts-knowledge-permanence.md) — related
-- Experiment group vocabulary gains persisted at the five-month follow-up, with no significant posttest-to-follow-up decline — related
-- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
-- The experimental group's geometry achievement did not change significantly between posttest and one-month retention test — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — related
 - [Technology-supported teaching produced higher learning retention four months later, while control-group retention fell below its pre-test level](technology-supported-teaching-higher-retention-four-months.md) — related
 - [Within the integrated STEM group, academic achievement declined significantly from post-test to one-year permanence test, while the control group's decline was not significant](stem-group-aat-posttest-permanence-decline-significant.md) — reports the opposite

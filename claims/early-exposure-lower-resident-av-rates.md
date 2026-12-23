@@ -46,7 +46,7 @@ The review reports this finding from Ellis et al. (2018), a retrospective cohort
 
 ## Related Claims
 - [Pooled anterior vitrectomy incidence in cataract surgery is statistically significant for residents but not for experienced surgeons](resident-av-incidence-significant-attending-not.md) — related
-- [Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone](vrs-safer-than-supervised-cataract-training.md) — related
+- [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — related
 - [A simulation-based surgical curriculum with case reviews and immediate feedback was followed by a large drop in resident PCR and AV rates (7.7% to 1.4%)](simulation-curriculum-reduced-resident-complications.md) — related
 - [The cataract surgery learning curve is steep: basic competency after about 80 cases and surgical finesse after about 300 cases](cataract-learning-curve-80-300-cases.md) — related
 - [With hands-on training and adequate supervision, high-volume trainees remained comparable to consultants in complication rates](supervised-high-volume-trainees-comparable-complications.md) — related

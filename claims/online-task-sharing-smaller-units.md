@@ -49,5 +49,5 @@ Task-sharing process theme from the focus groups. Students tended to work in who
 
 ## Related Claims
 - [Most classes moved from group work to individual work after the switch to remote lab instruction](remote-lab-shift-to-individual-work.md) — related
-- [A student-led small-group discussion assessment sustained online participation and produced denser peer interaction than a standard teacher-led discussion board](student-led-discussion-task-sustains-online-participation.md) — related
-- [Outcome interdependence improved significantly only in the online group, while boundary and means interdependence improved significantly in both environments](outcome-interdependence-improved-only-online.md) — related
+- [In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board](student-led-discussion-task-sustains-online-participation.md) — related
+- [Perceived outcome interdependence rose significantly within the online group but not the face-to-face group, though the gains did not differ significantly between the two](outcome-interdependence-improved-only-online.md) — related

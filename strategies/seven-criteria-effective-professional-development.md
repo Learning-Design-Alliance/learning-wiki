@@ -41,7 +41,7 @@ The chapter presents seven criteria for effective professional development ident
 - [Collaboration appeared in 32 of 35 reviewed studies, and collaborative PD models showed student achievement gains](../claims/pd-collaboration-prevalence-and-gains.md) [+M]
 - [Content-focused, job-embedded PD linked to student gains: 31 of 35 reviewed studies featured a specific content focus](../claims/pd-content-focus-prevalence.md) [+M]
 - [Active learning was incorporated in 34 of 35 reviewed effective PD studies](../claims/pd-active-learning-prevalence.md) [+M]
-- [All 35 reviewed studies used models or modeling, and curriculum without PD support yielded worse outcomes than older curriculum with none](../claims/pd-models-and-curriculum-support.md) [+M]
+- [All 35 reviewed studies used models or modeling; in one quasi-experiment, students whose teachers used a new curriculum without PD scored below those on the older curriculum](../claims/pd-models-and-curriculum-support.md) [+M]
 - [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing larger gains in a randomized trial](../claims/pd-coaching-expert-support-gains.md) [+M]
 - [STeLLA content-plus-pedagogy PD produced greater student science gains than content-only training](../claims/stella-outperformed-content-only-pd.md) [+M]
 - [Reading Apprenticeship active-learning PD produced a year's reading growth and better state assessment results for students](../claims/reading-apprenticeship-student-gains.md) [+M]
@@ -54,4 +54,4 @@ The chapter presents seven criteria for effective professional development ident
 -
 
 ## Key Sources
-- Ben Van Dusen, Christoph Vogelsang, Joseph Taylor, and Eva Cauet. (2020). How to Teach a Teacher: Challenges and Opportunities in Physics Teacher Education in Germany and the USA. https://www.google.com/search?q=%22How+to+Teach+a+Teacher%22+physics+teacher+education+Germany+USA
+- Ben Van Dusen, Christoph Vogelsang, Joseph Taylor, and Eva Cauet. (2020). How to Teach a Teacher: Challenges and Opportunities in Physics Teacher Education in Germany and the USA. [doi:10.1007/978-3-030-87391-2_3](https://doi.org/10.1007/978-3-030-87391-2_3)

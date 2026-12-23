@@ -49,8 +49,6 @@ Qualitative finding from the UChicago Consortium's six focus groups with Chicago
 - [Inclusive, family-focused co-curricular events deepened relationships between educators and parents](family-focused-co-curricular-events-relationships.md) — related
 - [Mobile apps increased timely, direct communication between parents and educators during remote schooling](mobile-apps-timely-parent-teacher-communication.md) — related
 - [Online apprenticeship learning offers greater flexibility than in-person learning despite implementation challenges for hybrid or remote options](online-apprenticeship-learning-flexibility-tradeoffs.md) — a broader claim this one bears on
-- Parents used the digital Family Guide flexibly, modifying activities to fit their routines or creating new activities based on family interests — related
-- Two-thirds of parents want at least some virtual engagement programming to continue, with Black and multilingual parents most likely to prefer virtual options — related
 - [Included qualitative studies find smaller special education class sizes are the preferred option because they allow more individualised instruction time and increased teacher attention](small-special-education-classes-preferred-individualised-instruction.md) — related
 - [Online professional development offers potential advantages of reduced travel costs, increased convenience, and community building among participants](online-pd-reduces-travel-supports-community.md) — related
 - [Flexibility was a key benefit for many students: 53% valued not having to travel, 61% found video recordings helpful, and 59% valued assignment deadline extensions](flexibility-benefits-recordings-extensions.md) — related

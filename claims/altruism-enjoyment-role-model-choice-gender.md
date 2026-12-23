@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Girls cited altruism and boys enjoyment as reasons for choosing role models
-description: Girls cited altruism and boys enjoyment as reasons for choosing role models
+title: "Girls cited altruistic reasons for choosing a role model far more often than boys, though enjoyment was the most common reason for both"
+description: "Girls cited altruistic reasons for choosing a role model far more often than boys, though enjoyment was the most common reason for both"
 id: altruism-enjoyment-role-model-choice-gender
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Girls cited altruism and boys enjoyment as reasons for choosing role models
+# Girls cited altruistic reasons for choosing a role model far more often than boys, though enjoyment was the most common reason for both
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`

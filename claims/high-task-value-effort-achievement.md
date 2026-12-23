@@ -69,7 +69,6 @@ Additional attribution in the same conceptual framework article, citing Wigfield
 - [Perceived instrumentality enhances student motivation only for students with a positive attitude toward their personal future; for students with a negative future outlook, high utility has the opposite effect](instrumentality-future-attitude-interaction.md) — related
 - [Different value components differentially predict outcomes: low cost for achievement, attainment value for effort, and utility value uniquely predicting none](value-components-differential-prediction-outcomes.md) — related
 - [Student-level achievement and aspirations positively predict subsequent expectancy and utility value, but not effort cost](achievement-aspirations-predict-beliefs-reciprocal.md) — related
-- Emotional attitude is claimed to be of the greatest importance in learning — related
 - [High SRL students report significantly more interest/enjoyment, effort/importance, and value/usefulness than Medium or Low SRL students](high-srl-higher-motivation-subscale-scores.md) — related
 - [High effort benefits math performance regardless of ability level, with an ability-by-effort interaction](ability-effort-interaction-math-performance.md) — related
 - [Generalization of effort's value across physical and cognitive domains is inconsistent](effort-value-generalization-across-domains-inconsistent.md) — related

@@ -58,7 +58,6 @@ Same 43-student randomized controlled trial, first-attempt comparison with and w
 - [Feedback device use shows no significant difference in correct hand positioning during simulated CPR](truecpr-feedback-hand-position-null.md) — possibly the same claim (merge candidate)
 - [Smartwatch feedback does not significantly improve chest compression rate or full decompression in infant CPR simulation](smartwatch-feedback-no-effect-rate-decompression.md) — related
 - [Only a small minority of students met criteria for correct rate, depth, and hand placement, with no difference between teaching techniques](minority-students-all-compression-variables-correct.md) — related
-- Chest compression fraction and no-flow time of lifeguards are near-ceiling across all tested compression rates — related
 - [No CPR quality metric differed significantly between the intervention and control groups](no-cpr-metric-difference-between-arms.md) — related
 - [One month after training, chest relaxation correctness was higher in the feedback group (86% vs 74%, p = 0.031)](realtime-feedback-chest-relaxation-one-month.md) — reports the opposite
 - [Hand position accuracy during chest compressions was significantly higher in the VR CPR group than in the BLS group](vr-cpr-higher-hand-position-accuracy.md) — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Qualitative analysis found radiation became perceptible in VR for all participants, while all reported operability differences favoring conventional training
-description: Qualitative analysis found radiation became perceptible in VR for all participants, while all reported operability differences favoring conventional training
+title: "In open-ended responses, all 20 students said radiation became perceptible in VR, and all 20 described operability differences between VR and conventional training"
+description: "In open-ended responses, all 20 students said radiation became perceptible in VR, and all 20 described operability differences between VR and conventional training"
 id: qualitative-themes-visualization-versus-operability
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Qualitative analysis found radiation became perceptible in VR for all participants, while all reported operability differences favoring conventional training
+# In open-ended responses, all 20 students said radiation became perceptible in VR, and all 20 described operability differences between VR and conventional training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Kakimoto Akihiro 2026: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` All 20 participants reported that radiation invisible during conventional training became perceptible in VR, and all 20 reported operability differences, citing absent haptic feedback and distance-judgment difficulty. [→ Kakimoto Akihiro 2026](#kakimoto-akihiro-2026)
+`q2 i?` All 20 participants reported that radiation invisible during conventional training became perceptible in VR, and all 20 reported operability differences, with common observations including absent haptic feedback and distance-judgment difficulty. [→ Kakimoto Akihiro 2026](#kakimoto-akihiro-2026)
 
 ## Evidence
 
@@ -50,8 +50,8 @@ KJ-method qualitative descriptive analysis of open-ended responses from all 20 p
 ## Related Claims
 
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — the general claim this finding bears on, with the studies behind it
-- [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](no-difference-operational-skills-usability.md) — related
-- [Students' ratings for medical safety awareness and radiation protection rose significantly from pre-test to post-test after VR-based training in one single-group pre-post study with no comparison group (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
+- [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — related
+- [Students rated their medical safety awareness and radiation protection higher after VR-based training than after conventional training, which all of them completed first (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
 - [VR-based training with radiation field visualization received significantly higher ratings for radiation understanding and visualization than conventional training (r=0.878)](vr-radiation-visualization-higher-understanding-ratings.md) — related
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — related

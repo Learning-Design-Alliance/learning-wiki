@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Satisfaction and confidence in using PPE were significantly higher after blended learning
-description: Satisfaction and confidence in using PPE were significantly higher after blended learning
+title: "Satisfaction and confidence in using PPE differed significantly between blended and e-learning-only groups, with more blended-learning students feeling \"very confident\""
+description: "Satisfaction and confidence in using PPE differed significantly between blended and e-learning-only groups, with more blended-learning students feeling \"very confident\""
 id: blended-higher-satisfaction-confidence-ppe
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Satisfaction and confidence in using PPE were significantly higher after blended learning
+# Satisfaction and confidence in using PPE differed significantly between blended and e-learning-only groups, with more blended-learning students feeling "very confident"
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

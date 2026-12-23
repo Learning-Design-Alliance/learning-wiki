@@ -46,8 +46,7 @@ Prospective non-randomized historical cohort comparison of two consecutive cohor
 
 
 ## Related Claims
-- ANCOVA showed a significant training-group effect on post-test practical teaching skills controlling for pre-test skill (partial η² = 0.278) — related
-- [Both cohorts had significantly higher practical microsurgical skill scores at post-training than at baseline](both-cohorts-improved-practical-skills.md) — related
+- [Both cohorts had significantly better (lower) practical microsurgical skill scores at post-training than at baseline](both-cohorts-improved-practical-skills.md) — related
 - [BOPPPS-CBL instruction is associated with significantly higher adjusted post-test knowledge scores than lecture-based learning in undergraduate HAI education](boppps-cbl-higher-adjusted-posttest-hai-knowledge.md) — related
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related

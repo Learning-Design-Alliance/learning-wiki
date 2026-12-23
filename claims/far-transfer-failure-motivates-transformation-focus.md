@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Direct transfer often fails across distant contexts, so cross-disciplinary learning foregrounds transformative and integrative processes
-description: Direct transfer often fails across distant contexts, so cross-disciplinary learning foregrounds transformative and integrative processes
+title: "Assessments often fail to detect direct transfer across distant contexts, so the cross-disciplinary learning construct foregrounds transformative and integrative processes"
+description: "Assessments often fail to detect direct transfer across distant contexts, so the cross-disciplinary learning construct foregrounds transformative and integrative processes"
 id: far-transfer-failure-motivates-transformation-focus
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Direct transfer often fails across distant contexts, so cross-disciplinary learning foregrounds transformative and integrative processes
+# Assessments often fail to detect direct transfer across distant contexts, so the cross-disciplinary learning construct foregrounds transformative and integrative processes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
@@ -49,5 +49,5 @@ Theoretical argument in the transfer section, citing transfer literature (e.g., 
 - [Students often possess relevant mathematical knowledge but fail to apply or interpret it in physics problem contexts](math-knowledge-fails-to-transfer-to-physics.md) — related
 - [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) — related
 - [After learning from the solved isomorphic problem, students could invoke the relevant principles but were often unable to apply them correctly when application details changed](invoke-but-not-apply-principles-isomorphic-transfer.md) — related
-- [Cross-field application of disciplinary knowledge is only explicitly emphasised from second year and foregrounded only in higher degrees](cross-field-application-timing-finding.md) — related
+- [In one South African physicist's assessments, cross-field application of disciplinary knowledge was explicitly emphasised only from second year and foregrounded only in higher degrees](cross-field-application-timing-finding.md) — related
 - [Students apply basis-change knowledge nearly perfectly when explicitly asked but often fail to recognize its applicability when it is an implicit step in another problem](basis-change-explicit-versus-implicit-application.md) — a narrower finding that bears on this claim

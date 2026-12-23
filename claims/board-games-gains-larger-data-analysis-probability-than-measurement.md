@@ -69,5 +69,5 @@ Homogeneity of regression slopes test in the same ANCOVA framework. The measurem
 - [Statistical Reasoning](../learner-variables/statistical-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Change-score analysis corroborates the board-game intervention effect on mathematical reasoning](board-game-change-score-analysis-corroborates-effect.md) — related
-- [A six-week structured board-game intervention raises preschool children's overall early mathematical reasoning posttest scores after controlling for pretest](board-game-intervention-improves-preschool-mathematical-reasoning.md) — a broader claim this one bears on
+- [Preschool children in a classroom that played board games gained more in mathematical reasoning than children in a comparison classroom on change scores](board-game-change-score-analysis-corroborates-effect.md) — related
+- [Preschool children in a six-week structured board-game program had higher early mathematical reasoning posttest scores than a comparison classroom, after controlling for pretest](board-game-intervention-improves-preschool-mathematical-reasoning.md) — a broader claim this one bears on

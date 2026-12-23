@@ -46,4 +46,3 @@ Case-study account of assessment redesign in the aviation capstone: supervisors 
 
 ## Related Claims
 - [A computational-thinking-based structured capstone procedure reduced staff workload by eliminating direct one-on-one supervision and streamlining marking](ct-capstone-procedure-reduced-staff-workload.md) — related
-- [Automated AI assessment systems reduce grading time and improve evaluation consistency in nursing education](automated-ai-assessment-reduces-grading-time-bias.md) — related

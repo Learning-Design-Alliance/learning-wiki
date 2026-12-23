@@ -45,7 +45,4 @@ PEMAT-P ratings of the 25 identified decision aids by two independent searchers 
 
 
 ## Related Claims
-- A systematic scan identified 25 unique publicly available online CVD prevention decision aids, most focusing on a single medication option — related
 - [Readability of online CVD prevention decision aids exceeds recommended levels, requiring about a US grade 9-10 reading level](cvd-decision-aids-readability-too-high.md) — related
-- Most online CVD prevention decision aids presented only one intervention option, and few presented benefits and harms in balanced icon arrays — related
-- PEMAT-P understandability scores correlate with readability scores across CVD decision aids (r = -0.60 Gunning-Fog; r = 0.59 Flesch-Kincaid) — related

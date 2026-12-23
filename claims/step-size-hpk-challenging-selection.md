@@ -42,7 +42,7 @@ Secondary analysis of High-Agency students' task selections relative to the adap
 > "the mean step size for the HPK students is 1.32 (sd = 1.14), while for the LPK students the mean step size is−0.07 (sd = 1.08). The difference is significant (U = 21, p =. 0 3 8 )"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The between-group test is printed as F(1,37) = 1968.506, p = .094, partial eta squared = .074, which cannot be right (that eta squared implies F of about 2.96); the claims do not use it.
 
 ## Related Claims
 - [The Low-Agency condition produced a significantly different mix of preparatory activities than the High-Agency condition](activity-type-differences-between-conditions.md) — related

@@ -41,8 +41,8 @@ The article tests Tennyson and Cocchiarella's (1986) empirically based model of 
 - [Clear Variable Coordinate Beats Unclear](../claims/clear-variable-coordinate-beats-unclear.md) [+M]
 - [Clarity Concept Structure Interaction](../claims/clarity-concept-structure-interaction.md) [~M]
 - [Clarity matters less as concept structure becomes simpler: no significant clear-vs-unclear difference for constant successive lessons](../claims/clarity-less-relevant-simpler-structures.md) [+W]
-- [Instructional clarity is a significant main effect on concept achievement, accounting for roughly half of score variance across measures](../claims/instructional-clarity-main-effect-concept-achievement.md) [+M]
-- [Each positive clarity move (keys, links, framing, focusing, examples) correlates positively with every concept achievement measure](../claims/positive-clarity-moves-correlate-achievement.md) [+M]
+- [Instructional clarity has a significant main effect on concept achievement, reported by the authors to account for roughly half of score variance across measures](../claims/instructional-clarity-main-effect-concept-achievement.md) [+M]
+- [The more positive clarity moves (keys, links, framing, focusing, examples) students perceived in a lesson, the higher their scores on nearly every concept achievement measure](../claims/positive-clarity-moves-correlate-achievement.md) [+M]
 - [Students accurately perceive differences between clear and unclear lessons regardless of concept structure](../claims/students-perceive-lesson-clarity.md) [+W]
 
 ## Related Theories

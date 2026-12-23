@@ -65,7 +65,6 @@ Threshold-tuned Sample 1 model balancing DFW accuracy and precision. The article
 
 
 ## Related Claims
-- An optimized random forest classifier for physics grades used a 50% test-train split, no downsampling, and tuned decision thresholds — related
 - [Adjusting the random forest decision threshold raises correct classification of D or F physics outcomes to 46%](decision-threshold-tuning-raises-df-sensitivity.md) — related
 - [Downsampling improved minority-outcome sensitivity but was not adopted by the optimized classifier, and upsampling was ineffective](resampling-effects-physics-grade-classifier.md) — related
 - [A random forest restricted to the variable set available for Sample 3 performed more weakly, with DFW accuracy reduced by 7%, indicating richer institutional data improves classification](restricted-variable-set-reduces-dfw-accuracy-7-percent.md) — related

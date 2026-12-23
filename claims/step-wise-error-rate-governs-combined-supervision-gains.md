@@ -47,6 +47,4 @@ Section 6 (Table 3) combines hard task supervision from three teacher models wit
 
 ## Related Claims
 - [Combining hard task supervision with corresponding subtask supervision improves performance over sole hard task supervision and beats doubling training epochs or merging rephrased hard supervision.](combining-hard-and-subtask-supervision-improves-performance.md) — related
-- Hard full task supervision consistently outperforms easier subtask supervision on hard math benchmarks, even when its outcome error rate is much higher (90% vs 10%). — related
 - [Step-wise error rate, the average ratio of erroneous steps to total steps in supervision, correlates strongly with downstream performance: lower rates correspond to higher accuracy.](step-wise-error-rate-correlates-with-performance.md) — a broader claim this one bears on
-- Under similar outcome error rates, teacher models with lower step-wise error rates produce supervision that yields higher downstream accuracy, with gaps up to roughly 12% on MATH. — related

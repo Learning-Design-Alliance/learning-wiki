@@ -47,4 +47,4 @@ Exploratory MRT analysis (RQ3) of next-chat skill use, scored via fine-tuned RoB
 ## Related Claims
 - [In a 5-week classroom MRT, AI feedback with utterance-level reflection raised perceived learning utility by +1.29 (p < 0.05) over the no-feedback, session-reflection baseline](ai-feedback-utterance-reflection-learning-utility-mrt.md) — related
 - [Utterance-level reflection conditions significantly increased reflection engagement, with completion rising about nine-fold over session-level reflections](utterance-reflection-engagement-increase.md) — related
-- [Students valued critically engaging with AI feedback over accepting it, and 47% wished they could choose which utterances to reflect on](student-agency-over-reflection-utterances.md) — related
+- [Six of 10 students using AI feedback with utterance reflection valued critically engaging with it rather than accepting it, and 7 of 15 using utterance reflection without feedback wished they could choose the utterances](student-agency-over-reflection-utterances.md) — related

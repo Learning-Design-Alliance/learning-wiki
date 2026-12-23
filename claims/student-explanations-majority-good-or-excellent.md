@@ -15,7 +15,7 @@ sources:
     title: "Bates, S. P., Galloway, R. K., Riise, J., and Homer, D. (2013). Assessing the quality of a student-generated question repository. https://arxiv.org/abs/1308.2202 [doi:10.48550/arxiv.1308.2202](https://doi.org/10.48550/arxiv.1308.2202)"
     author: Bates, S. P., Galloway, R. K., Riise, J., and Homer, D.
     q: 3
-    i: 2
+    i: "?"
     kind: design
     rigour: 2
 ---
@@ -23,7 +23,7 @@ sources:
 # Over 95% of student-authored questions included an explanation, mostly of good or excellent quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · design `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -35,7 +35,7 @@ sources:
 
 Bates, S. P., Galloway, R. K., Riise, J., and Homer, D. (2013). Assessing the quality of a student-generated question repository. https://arxiv.org/abs/1308.2202 [doi:10.48550/arxiv.1308.2202](https://doi.org/10.48550/arxiv.1308.2202)
 
-`q3 · i2` · `design · r2`
+`q3 · i?` · `design · r2`
 
 Rating of explanations accompanying sampled Physics 1A questions (N=150 and N=200) on a five-point rubric (Table II), shown in Figure 3. The article reports "over 95% of cases students did construct an explanation" and roughly two-thirds good or excellent. No effect size is printed.
 

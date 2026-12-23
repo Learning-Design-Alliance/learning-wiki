@@ -65,4 +65,4 @@ Robust variance random-effects meta-analysis pooling reduced-efficacy–achievem
 - [Academic self-efficacy has the strongest positive meta-analytic effect on high school students' academic achievement](academic-self-efficacy-strongest-predictor-high-school-achievement.md) — related
 - [Academic self-efficacy has a moderate positive pooled association with academic engagement (d = 0.54)](se-academic-engagement-moderate-pooled-effect.md) — related
 - [Teacher burnout is associated with worse student academic achievement in most reviewed studies, especially for the exhaustion dimension](teacher-burnout-worse-academic-achievement-review.md) — related
-- [Pooled effect sizes for all outcome variables ranged between .34 and .68, described as relatively strong](pooled-effect-sizes-034-to-068.md) — related
+- [Reported effect sizes for students in a cognitive-behavioral anxiety programme were medium for self-efficacy, burnout, vigor and performance and small for dedication, in a non-randomised study](pooled-effect-sizes-034-to-068.md) — related

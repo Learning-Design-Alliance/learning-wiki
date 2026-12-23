@@ -45,7 +45,6 @@ Questionnaire responses from the same cohort of 26 students showed "Most student
 
 
 ## Related Claims
-- Most students reported the open-ended thermal inversion experiment helped them better understand damped harmonic oscillation — related
 - [Jim's epistemological stance treated mathematical reasoning as far more trustworthy than everyday reasoning, and he did not see equations as expressing meaning tractably connected to common sense](math-more-trustworthy-than-common-sense-stance.md) — related
 - [Students' epistemological expectations shape how they interpret equations, as shown by exam answers favoring a calculational formula over Newton's second law](epistemological-expectations-shape-equation-interpretation.md) — related
 - [Students struggled to transfer knowledge from the thermal inversion experiment to an argumentative test on damped harmonic motion](transfer-difficulty-argumentative-test.md) — related

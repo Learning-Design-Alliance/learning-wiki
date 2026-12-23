@@ -65,7 +65,7 @@ Selection check comparing OSCE scores of students with and without post-course M
 
 ## Related Claims
 - [Each OSCE station score correlates strongly with the total OSCE score, with a pooled Pearson correlation of 0.71](pt-osce-station-total-correlation-strong.md) — related
-- [OSCEs used with physical therapy students show weak internal consistency, with a pooled Cronbach's alpha of 0.55 below the acceptable range](pt-osce-pooled-cronbach-alpha-weak.md) — related
+- [OSCEs used with physical therapy students show moderate internal consistency, with a pooled Cronbach's alpha of 0.55, slightly below the acceptable range](pt-osce-pooled-cronbach-alpha-weak.md) — related
 - [Correlations between different OSCE station scores are weak, with a pooled Pearson correlation of 0.27](pt-osce-station-station-correlation-weak.md) — related
 - [Individual total scores from two peer-assessed OSCE stations are not reliable enough for consequential decisions about learners, regardless of agreement between examiners](two-station-osce-total-scores-insufficient-reliability.md) — related
 - [A strong, statistically significant positive correlation was observed between process-oriented and summative assessment scores (r = 0.892).](pbl-bridge-process-summative-correlation.md) — related

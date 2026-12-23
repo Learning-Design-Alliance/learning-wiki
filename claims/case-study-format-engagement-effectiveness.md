@@ -48,4 +48,3 @@ Post-workshop survey (n = 16) of workshop participants across two offerings. Res
 ## Related Claims
 - [Workshop participants rated their post-workshop understanding of RAI concepts significantly higher than their pre-workshop understanding in self-assessments](rai-workshop-self-assessed-understanding-gain.md) — related
 - [Participants' self-reported learning experience favours the Virtual Patient format in engagement, stimulation, general opinion and expectations, though group discrepancies were generally small](vp-higher-learning-experience-appraisals.md) — related
-- [Participants rated SOPHIE 2.0 as engaging, easy to use, and clinically relevant in a self-service format](sophie2-high-perceived-usability-and-value.md) — related

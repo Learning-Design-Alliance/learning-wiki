@@ -45,7 +45,6 @@ The paper reports, citing González-Howard et al. (2024), an example in which st
 
 
 ## Related Claims
-- Responsible AI use and student agency are mutually reinforcing capacities — related
 - [Distributed epistemic agency emerges as learners attribute authority to AI outputs and shift responsibility for knowledge validation, though some engage dialogically](distributed-epistemic-agency-machine-authority.md) — possibly the same claim (merge candidate)
 - [In interviews with 25 engineering students at one Swedish university, students described GenAI as acceptable when it stimulates reflection and directly copying its outputs as cheating, and one used its fallibility as a prompt to double-check](genai-ethics-reflection-versus-copying-boundaries.md) — related
 - [In unguided GenAI collaboration, ethnic minority preparatory students’ strategy talk co-occurred with passive sharing and uncritical acceptance, forming a plan-and-paste loop](unguided-strategy-talk-plan-and-paste-loop.md) — possibly the same claim (merge candidate)
@@ -56,4 +55,3 @@ The paper reports, citing González-Howard et al. (2024), an example in which st
 - [Marzano's taxonomy chosen over Bloom's because it accommodates three knowledge types and positions metacognition and ethics](marzano-over-bloom-rationale-genai-literacy.md) — related
 - [Epistemic overtrust is a key risk: learners may accept AI outputs because they appear authoritative even when reasoning is incomplete, biased, or unsupported](epistemic-overtrust-ai-feedback-risk.md) — related
 - [Negative learner responses arise when shared understanding with the GenAI agent is not established, preceding fixed-mindset-style rejection of skill content](negative-responses-lack-shared-understanding.md) — related
-- Without structured inquiry scaffolds, some students accepted AI-generated answers uncritically, short-circuiting analytical reasoning — related

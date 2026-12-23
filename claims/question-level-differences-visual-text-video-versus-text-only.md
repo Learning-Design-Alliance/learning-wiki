@@ -42,7 +42,7 @@ Question-level Kruskal–Wallis comparisons with Dunn–Bonferroni post hoc test
 > "Significant between-group differences were identified for five of the twenty questions (p < 0.05), namely Questions 10, 13, 16, 19, and 20"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed Kruskal-Wallis p values do not fit their H values for total scores: H = 6.458 with 2 df gives p = 0.040 (printed 0.003) and H = 5.789 gives p = 0.055 (printed 0.005, so the overall-gain difference may not be significant). Both p values fit if the numbers are F statistics from an ANOVA, in which case the printed eta squared values are too small.
 
 ## Related Claims
-- [Video and Visual-text formats yielded significantly higher post-intervention knowledge scores than text-only instruction](multimedia-formats-higher-post-test-than-text-only.md) — a broader claim this one bears on
+- [Dental students given Video or Visual-text instruction had higher immediate post-test knowledge than those given text only, but only the Visual-text group gained significantly more than the text-only group](multimedia-formats-higher-post-test-than-text-only.md) — a broader claim this one bears on

@@ -52,9 +52,7 @@ The article attributes the sensitivity finding to Fleer (1993). In this study, 2
 - [Grade cutoffs are arbitrary because adjacent scores receiving different grades are not significantly different, per the author's statistical argument](grade-cutoffs-arbitrary-adjacent-scores.md) — related
 - [Item discrimination moderates detection differently by index: NCDIF benefits from high a-parameters only at large DIF magnitude](a-parameter-moderates-dif-detection-by-index.md) — related
 - [Lord's chi-square identified more DIF items than Raju's unsigned area in the without-purification condition](lords-chi-square-flags-more-dif-items-than-raju-ua.md) — related
-- C-DIF was less stable than NC-DIF across simulated conditions — related
-- The polytomous-DFIT framework effectively identified DTF and DIF in polytomously scored data under the simulated conditions — related
 - [Raters differed significantly in severity/leniency in the MFRM analysis](raters-differed-severity-mfrm.md) — related
 - [Test length, focal group distribution, number of DIF items, and direction of DIF had little effect on detection rates](polytomous-dfit-factors-little-effect.md) — related
-- [Item purification made both DIF methods more sensitive, flagging more items](item-purification-increases-dif-detection-sensitivity.md) — related
+- [Item purification tended to flag more items as DIF with both methods, though not in every booklet comparison](item-purification-increases-dif-detection-sensitivity.md) — related
 - [The sensitivity of the simulator's performance metrics to some of its parameters is analyzed using Design of Experiments](sensitivity-analysis-design-of-experiments.md) — related

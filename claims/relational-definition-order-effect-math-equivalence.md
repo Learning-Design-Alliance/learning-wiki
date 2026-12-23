@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instruct–practice children were much more likely to give a relational definition of the equal sign, with no instruction-type differences on intervention knowledge measures
-description: Instruct–practice children were much more likely to give a relational definition of the equal sign, with no instruction-type differences on intervention knowledge measures
+title: "During the lesson, children already taught about the equal sign (instruct–practice) were much more likely to define it relationally than children not yet taught (solve–instruct), and instruction type made no difference"
+description: "During the lesson, children already taught about the equal sign (instruct–practice) were much more likely to define it relationally than children not yet taught (solve–instruct), and instruction type made no difference"
 id: relational-definition-order-effect-math-equivalence
 status: review
 generated:
@@ -36,14 +36,14 @@ sources:
     rigour: 2
 ---
 
-# Instruct–practice children were much more likely to give a relational definition of the equal sign, with no instruction-type differences on intervention knowledge measures
+# During the lesson, children already taught about the equal sign (instruct–practice) were much more likely to define it relationally than children not yet taught (solve–instruct), and instruction type made no difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Children in the instruct–practice conditions (75%) were much more likely to provide a relational definition of the equal sign than children in the solve–instruct conditions (18%). [→ Bethany Rittle-Johnson 2016](#bethany-rittle-johnson-2016)
+`q3 i?` Children in the instruct–practice conditions (75%) were much more likely to provide a relational definition of the equal sign than children in the solve–instruct conditions (18%), who had not received the instruction yet. [→ Bethany Rittle-Johnson 2016](#bethany-rittle-johnson-2016)
 `q3 i?` Within the instruct–practice conditions, relational definitions were similar in the conceptual (80%) and combined-instruction (69%) conditions. [→ Bethany Rittle-Johnson 2016 (2)](#bethany-rittle-johnson-2016-2)
 `q3 i?` Mid-test scores showed no main effects of order or instruction type and no interaction. [→ Bethany Rittle-Johnson 2016 (3)](#bethany-rittle-johnson-2016-3)
 
@@ -55,7 +55,7 @@ Bethany Rittle-Johnson, Emily R. Fyfe, and Abbey M. Loehr. (2016). Improving con
 
 `q3 · i?` · `causal · r2`
 
-Intervention measure in the randomized experiment (N = 180): "children in the instruct–practice conditions (75%) were much more likely to provide a relational definition of the equal sign than children in the solve–instruct conditions"; only a chi-square value is printed, with no effect size.
+Intervention measure in the randomized experiment (N = 180): "children in the instruct–practice conditions (75%) were much more likely to provide a relational definition of the equal sign than children in the solve–instruct conditions", who had not yet been taught when asked; only a chi-square value is printed, with no effect size.
 
 > "children in the instruct–practice conditions (75%) were much more likely to provide a relational definition of the equal sign than children in the solve–instruct conditions (who had not received instruction yet; 18%), v2(1, N = 180) = 58.22, p < .000."
 

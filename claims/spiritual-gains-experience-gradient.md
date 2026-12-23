@@ -65,7 +65,7 @@ Correlational analysis of experience gradients across holistic care dimensions. 
 
 ## Related Claims
 - [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related
-- [Baseline holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type](experience-graded-baseline-competence-no-profession-differences.md) — related
+- [Baseline self-reported holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type](experience-graded-baseline-competence-no-profession-differences.md) — related
 - [Intervention effectiveness is moderated by demographics: younger, less experienced, female, and Bachelor's-degree nurses improved more](demographics-moderate-nontechnical-skill-intervention-effect.md) — a broader claim this one bears on
 - [Twelve factors are significantly associated with nurses' spiritual care competency (p < 0.01)](twelve-factors-influence-nurse-spiritual-care-competency.md) — related
 - [The training's effectiveness is established in senior nurses at a single cancer hospital and may not generalize to less experienced nurses](spiritual-care-training-effectiveness-limited-to-senior-nurses.md) — related

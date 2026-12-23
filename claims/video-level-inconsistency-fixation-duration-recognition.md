@@ -44,7 +44,6 @@ Problems in the article itself, found on checking this page against it: Table 3 
 
 ## Related Claims
 - [Pre-service teachers who recognised more critical incidents in inclusive classroom videos also looked at them for longer in total](ci-recognition-predicts-total-fixation-duration.md) — related
-- Professional vision, particularly in complex inclusive scenarios, may not be entirely observable through gaze behavior alone — a broader claim this one bears on
 - [Attitudes toward inclusive education, self-efficacy for adaptive teaching, and pedagogical knowledge do not significantly predict pre-service teachers' gaze behavior (total fixation duration or fixation count) on critical incidents in inclusive classroom videos](dispositions-do-not-predict-gaze-behavior-inclusive-videos.md) — related
 - [Attitudes, self-efficacy, and pedagogical knowledge do not significantly predict pre-service teachers' verbal recognition performance of critical incidents in inclusive teaching videos](dispositions-do-not-predict-ci-recognition-performance.md) — related
 - [Combining eye-tracking with verbal reports can capture differences between more- and less-experienced teachers in detecting critical incidents](eye-tracking-verbal-reports-professional-vision-experience-differences.md) — related

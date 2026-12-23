@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Average scores on the ratio task were below 25% correct on both pre- and post-tests, the lowest among the four mathematical tasks. [→ Putra ZH 2025](#putra-zh-2025)
+`q2 i?` Average scores on the ratio task were below 25% correct on both pre- and post-tests (12.82% and 21.79%), the lowest of the four mathematical tasks at post-test. [→ Putra ZH 2025](#putra-zh-2025)
 
 ## Evidence
 
@@ -47,4 +47,4 @@ Item analysis of the four mathematical tasks shows the ratio task was "the most 
 ## Related Claims
 - [Largest learning improvements occur in learners with the lowest pre-test scores](largest-gains-lowest-pretest-scores-bronchoscopy.md) — related
 - [Mathematical knowledge on the geometry ethnomathematical task did not increase significantly after the intervention](pbedm-geometry-task-no-significant-gain.md) — related
-- [Project-based ethno-didactics of mathematics learning significantly improved pre-service elementary teachers' mathematical knowledge overall, but not on the geometry task](pbedm-significant-effect-mathematical-knowledge.md) — related
+- [Pre-service elementary teachers scored higher on mathematical knowledge after a project-based ethno-didactics of mathematics unit than before it, but not on the geometry task](pbedm-significant-effect-mathematical-knowledge.md) — related

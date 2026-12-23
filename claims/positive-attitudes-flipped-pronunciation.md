@@ -52,7 +52,6 @@ Post-instruction survey of 40 intermediate Turkish learners of English in a flip
 - [Learning with a ChatGPT-based flipped learning guiding approach significantly improves students’ performance, self-efficacy, learning attitudes, intrinsic motivation and creative thinking in a courseware project](chatgpt-flga-improves-performance-and-perceptions.md) — related
 - [Online-heavy models (flipped, flex, online-practicing) pose challenges for first-year programming students](online-heavy-models-first-year-challenge.md) — related
 - [Students in the active-learning flipped course reported strongly positive attitudes, and course retention was higher than in the control group](active-learning-positive-attitudes-and-retention-ap.md) — related
-- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [K-12 student attitudes toward flipped classrooms are mixed: generally satisfied, but some studies report significantly lower satisfaction than traditional classrooms](k12-flipped-classroom-attitude-mixed.md) — related
 - [Female English majors in both flipped courses reported positive attitudes and satisfaction toward the flipped learning model](positive-student-attitudes-toward-flipped-learning.md) — a narrower finding that bears on this claim
 - [Most flipped-classroom electronics students reported positive views, and peer discussion helped both lower-graded and higher-graded students](flipped-electronics-student-perceptions.md) — related

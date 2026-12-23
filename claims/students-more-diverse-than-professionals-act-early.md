@@ -47,8 +47,4 @@ Comparative finding from the 2020 CanPhysCounts survey reported in the article: 
 
 ## Related Claims
 - [In the 2020 CanPhysCounts national survey, representation of women and gender diverse physicists drops by around 35% between undergraduate students and physics careers, and by almost 60% among BIPOC women and gender diverse physicists](canphyscounts-35-percent-career-drop.md) — possibly the same claim (merge candidate)
-- The first Canada-wide intersectional survey of physics demographics collected detailed identity data from 2532 physics students and professionals — a broader claim this one bears on
-- Gender-diverse people comprised a larger share of the physics sample (3.5%) than of the Canadian general population, especially among students — related
-- Sexually diverse respondents were more than twice as prevalent among physics students as among professionals — a narrower finding that bears on this claim
 - [Women's representation in Indian physics drops from about 31% among research scholars to about 14% among faculty, showing a leaky pipeline](india-physics-leaky-pipeline-31-to-14-percent.md) — a narrower finding that bears on this claim
-- The anticipated WissZeitVG revision allowing more fixed-term contracts is expected to disproportionately affect early-career researchers and women, exacerbating the leaky pipeline — related

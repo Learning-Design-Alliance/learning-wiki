@@ -22,8 +22,8 @@ Move & Win is a custom augmented-reality gamified tablet app developed and deplo
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [A 10-week gamified AR mobile app produces larger fundamental motor skill gains than standard kindergarten activities in 4–6-year-olds](../claims/gamified-ar-app-larger-fms-gains-than-standard-activities.md) [+M]
-- [The gamified app raises physical activity self-efficacy more than standard activities, with comparable gains across regions](../claims/gamified-app-raises-pa-self-efficacy.md) [+M]
+- [Children aged 4–6 in classes using a 10-week gamified AR mobile app made larger fundamental motor skill gains than children in standard kindergarten activities](../claims/gamified-ar-app-larger-fms-gains-than-standard-activities.md) [+M]
+- [Children in classes using the gamified app reported larger gains in physical activity self-efficacy than children in standard activities, with comparable gains across regions](../claims/gamified-app-raises-pa-self-efficacy.md) [+M]
 
 ## Related Products and Programmes
 -

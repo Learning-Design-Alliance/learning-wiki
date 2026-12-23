@@ -60,4 +60,4 @@ The article recommends creative task designs in which generative AI is integrate
 -
 
 ## Key Sources
-- Chen, Z.; Singh, C. (2024). Opportunities and Challenges in Harnessing Digital Technology for Effective Teaching and Learning. https://scholar.google.com/scholar?q=Opportunities+and+Challenges+in+Harnessing+Digital+Technology+for+Effective+Teaching+and+Learning
+- Chen, Z.; Singh, C. (2024). Opportunities and Challenges in Harnessing Digital Technology for Effective Teaching and Learning. [doi:10.3390/higheredu4010006](https://doi.org/10.3390/higheredu4010006)

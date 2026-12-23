@@ -47,10 +47,8 @@ A conceptual analysis: response precision and associations appear not to require
 
 
 ## Related Claims
-- Retention differs by type of knowledge tested, with concepts and rules retained best and problem solving worst — related
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — related
 - [Majorities of students believed inductive instruction more effective for simple structures and, conversely, for difficult structures](student-beliefs-inductive-effectiveness-structure-complexity.md) — a narrower finding that bears on this claim
 - [Learning relational categories becomes more difficult as the complexity of the knowledge type increases](knowledge-type-complexity-learning-difficulty.md) — related
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](explicit-teaching-complex-rules-only-advantage.md) — related
 - [Generation Effect Improves Retention](generation-effect-improves-retention.md) — related
-- The best teaching approach may vary depending on the skill being taught, warranting research on skills such as eye contact and imitation — a narrower finding that bears on this claim

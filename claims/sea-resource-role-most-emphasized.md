@@ -45,11 +45,7 @@ In the plan review, the resource-provider role was the most frequently emphasize
 
 
 ## Related Claims
-- Most state ESSA plans emphasized the district's role in school improvement over the state agency's role, a shift from No Child Left Behind. — related
-- An analysis of 23 state ESSA plans identified four main categories of SEA and LEA roles in school improvement: LEA Independence, SEA Oversight, SEA Resource, and SEA–LEA Collaboration. — a broader claim this one bears on
 - [SEA staff describe their role as providing both support and accountability to LEAs, and describe struggling to balance the two.](seas-balance-support-and-accountability.md) — related
 - [SEAs take on multiple, malleable roles in their work with LEAs, shifting based on identified needs, capacity, and context.](seas-take-multiple-malleable-roles.md) — related
-- SEAs are leveraging ESSA requirements and increased flexibility to specify SEA and LEA roles and push evidence-based, locally contextualized improvement strategies. — related
 - [SEAs differentiate support to districts based on the number of CSI/TSI-identified schools, district capacity, and district willingness to engage.](seas-differentiate-support-by-district-characteristics.md) — related
-- SEA administrators report shifting from compliance monitoring and grants management toward meaningful support and capacity-building for identified schools — related
 - [Learner support roles can be leveraged to balance affordances offered by the learning environment and the learners themselves](learner-support-roles-balance-affordances.md) — related

@@ -12,7 +12,7 @@ newest_evidence: 2021
 sources:
   - id: baabdullah-2021
     resource: "https://doi.org/10.1016/j.compedu.2021.104383"
-    title: "Baabdullah, Alsulaimani, Allamnakhrah, Alalwan, Dwivedi & Rana. (2021). Usage of Augmented Reality (AR) and Development of e-Learning Outcomes: An Empirical Evaluation of Students' e-Learning Experience. https://scholar.google.com/scholar?q=Usage+of+Augmented+Reality+AR+and+Development+of+e-Learning+Outcomes+An+Empirical+Evaluation+of+Students+e-Learning+Experience [doi:10.1016/j.compedu.2021.104383](https://doi.org/10.1016/j.compedu.2021.104383)"
+    title: "Baabdullah, Alsulaimani, Allamnakhrah, Alalwan, Dwivedi & Rana. (2021). Usage of Augmented Reality (AR) and Development of e-Learning Outcomes: An Empirical Evaluation of Students' e-Learning Experience. [doi:10.1016/j.compedu.2021.104383](https://doi.org/10.1016/j.compedu.2021.104383)"
     author: "Baabdullah, Alsulaimani, Allamnakhrah, Alalwan, Dwivedi & Rana"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Baabdullah 2021
 
-Baabdullah, Alsulaimani, Allamnakhrah, Alalwan, Dwivedi & Rana. (2021). Usage of Augmented Reality (AR) and Development of e-Learning Outcomes: An Empirical Evaluation of Students' e-Learning Experience. https://scholar.google.com/scholar?q=Usage+of+Augmented+Reality+AR+and+Development+of+e-Learning+Outcomes+An+Empirical+Evaluation+of+Students+e-Learning+Experience [doi:10.1016/j.compedu.2021.104383](https://doi.org/10.1016/j.compedu.2021.104383)
+Baabdullah, Alsulaimani, Allamnakhrah, Alalwan, Dwivedi & Rana. (2021). Usage of Augmented Reality (AR) and Development of e-Learning Outcomes: An Empirical Evaluation of Students' e-Learning Experience. [doi:10.1016/j.compedu.2021.104383](https://doi.org/10.1016/j.compedu.2021.104383)
 
 `q2 · i?` · `associational · r2`
 
@@ -47,7 +47,6 @@ Structural equation modelling of survey responses from 325 undergraduates at fou
 ## Related Claims
 - [Cognitive benefits attained from AR learning applications positively influence students' e-learning experience](cognitive-benefits-predict-ar-learning-experience.md) — related
 - [Personal integrative benefits positively influence students' e-learning experience with AR learning applications](personal-integrative-benefits-predict-ar-learning-experience.md) — related
-- Prior research identifies motivational, cognitive, affective, contextual, and ethical factors influencing GenAI adoption among instructors and students — related
 - [Students' e-learning experience with AR learning applications strongly predicts their e-learning performance](ar-experience-predicts-elearning-performance.md) — related
 - [Social integrative benefits do not significantly predict students' e-learning experience with AR learning applications](social-integrative-benefits-null-ar-learning-experience.md) — related
 - [Telepresence positively influences students' e-learning experience with AR learning applications](telepresence-predicts-ar-learning-experience.md) — related

@@ -17,7 +17,7 @@ sources:
 # Allocate resources and create opportunities for comprehensive systematization during pre-professional practice
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 associational), `q2` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Based on the finding that systematization was inadequate, the article recommends that institutions "allocate more resources and create additional opportunities for comprehensive systematization during pre-professional practice", and that universities generate spaces in which adequate systematization can occur, which the authors argue will guarantee the research skills students require for their future research work.
@@ -40,8 +40,7 @@ Based on the finding that systematization was inadequate, the article recommends
 ## Claims
 
 - [Pre-professional practice systematization was inadequate: only monitoring reached most students and systematization level was very low or poor for 53%](../claims/pre-professional-practice-systematization-inadequate.md) [+M]
-- [Only 16% of surveyed students considered they had developed their research skills](../claims/research-skills-largely-undeveloped.md) [+W]
-- [Level of pre-professional practice systematization is positively correlated with research skills among Peruvian higher-education students](../claims/systematization-correlates-research-skills.md) [+M]
+- [Peruvian higher-education students who reported more systematization of their pre-professional practice also rated their own research skills higher](../claims/systematization-correlates-research-skills.md) [+M]
 - [Education students' self-reported research skills were significantly higher at post-test after applying the four-component systematization model](../claims/systematization-model-improves-research-skills.md) [+M]
 
 ## Related Strategies

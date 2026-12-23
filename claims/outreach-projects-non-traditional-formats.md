@@ -46,5 +46,4 @@ Analysis of the 23 student projects over three years reports the format distribu
 
 
 ## Related Claims
-- 39% of surveyed students described the outreach course as an area of freedom or intermission in an otherwise formal and intensive physics curriculum — related
 - [Across three years, the 23 student outreach projects covered all fields of physics with no preferred topic, despite most students entering the section with astrophysics or quantum-physics motivations](outreach-projects-cover-all-physics-fields.md) — related

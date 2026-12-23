@@ -45,4 +45,3 @@ Analysis of the WWC's database of reviewed studies examining changes in study di
 
 
 ## Related Claims
-- WWC design standards may have contributed to observed improvement in education research quality over the past 15 years — a narrower finding that bears on this claim

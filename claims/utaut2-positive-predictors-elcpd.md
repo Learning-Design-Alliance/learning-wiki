@@ -60,7 +60,6 @@ Structural equation model on the same 976-participant survey; the printed paths 
 - [Attitude, facilitating conditions, and social influence correlate most strongly with behavioral intention, while perceived ease of use correlates weakest](at-fc-si-strongest-bi-correlates-peou-weakest.md) — related
 - [Performance expectancy, social influence, novelty value, and creative competence positively predict art and design students' behavioral intention to use T2I GenAI tools](pe-si-nv-cc-positive-predict-bi-t2i.md) — related
 - [In Model 3 with all possible relationships, a new direct effect of facilitating conditions on behavioral intention emerges (β= .111)](fc-to-bi-new-effect-model3.md) — related
-- Performance expectancy remains the best predictor of behavioral intention in the attitude-extended UTAUT model when attitude predicts use behavior — related
 - [Hedonic motivation was the strongest predictor of both habit and behavioral intention in computer science students' GenAI adoption](hedonic-motivation-dominates-genai-adoption.md) — related
 - [The performance expectancy construct within each individual model was the strongest predictor of intention and remained significant at all points of measurement in both voluntary and mandatory settings](performance-expectancy-strongest-predictor-all-time-points.md) — related
 - [Several digital reading constructs correlate with the willingness-to-sacrifice motivation subscale, but none with readiness to start](digital-reading-constructs-correlate-willingness-sacrifice.md) — related

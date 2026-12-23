@@ -46,7 +46,6 @@ Longitudinal analysis of the twin sample measured at ages 17 and 23, during whic
 
 
 ## Related Claims
-- Common EF predicts clinically and societally important behaviors: behavioral disinhibition correlates −.63 with Common EF — related
 - [Individual differences in the three executive functions (updating, shifting, inhibition) show both unity and diversity: the EF latent variables correlate substantially but far from perfectly](ef-unity-diversity-latent-correlations.md) — related
 - [Individual differences in EFs reflect substantial genetic contributions: task heritabilities of .25–.55 rise to over .75 at the latent-variable level](ef-latent-heritability-over-75.md) — related
 - [Toddler self-restraint trajectories predict EFs 14 years later: the better self-restraint group showed .60 SD better Common EF but .42 SD worse shifting-specific ability at age 17](toddler-self-restraint-predicts-ef-age-17.md) — related

@@ -50,7 +50,7 @@ Qualitative interview study (five individual in-depth interviews and two focus g
 ## Related Claims
 - [Students perceived community care simulation scenarios as realistic and valuable for applying theory, clinical reasoning and communication](ccs-perceived-strengths-realism-reasoning-communication.md) — related
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — a broader claim this one bears on
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [House officers attribute the effectiveness of psychiatric emergency simulation to realistic immersive scenarios, equipment practice, and peer learning in a safe environment](qualitative-realism-immersion-peer-learning-feedback.md) — related
 - [Nursing students express needs for optimized VS technology and cases: more diverse scenarios, greater realism, multilingual support, flexible training content, and culturally contextualized cases](vs-student-needs-optimization.md) — related
 - [Simulation-based learning at the start of a psychiatric rotation increases house officers' self-reported confidence in managing a medical emergency in a psychiatric hospital](simulation-training-increases-house-officer-confidence-psychiatric-emergencies.md) — related

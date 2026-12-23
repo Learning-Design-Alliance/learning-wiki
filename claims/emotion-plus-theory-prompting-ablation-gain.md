@@ -42,9 +42,9 @@ Ablation study (Table 3) on the Qwen2.5-7B-Socratic-LM model across simple and c
 > "prompting the model with relevant pedagogical strategies based on the detected emotion of the student results in a steep performance gain (by 9 points and 2 points through simple and complex prompts respectively)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says the enhanced LearnLM improves on six of eight dimensions, but Table 1 shows gains on five (ties on Mistake Location, Actionability and Tutor Tone); the claimed 'consistent results' with the complex prompt include a fall from 0.74 to 0.64 for LlemmaMM.
 
 ## Related Claims
-- [Adding student-emotion information to LLM tutor prompting produces more desirable pedagogical qualities across most evaluated dimensions, with larger models benefiting most](emotion-aware-prompting-improves-pedagogical-quality.md) — related
+- [Adding emotion-matched teaching strategies to an LLM tutor's prompt raised automatic pedagogy scores for the largest model under a simple prompt, with small or inconsistent changes for smaller models and a complex prompt](emotion-aware-prompting-improves-pedagogical-quality.md) — related
 - [MathBuddy's multimodal emotion aggregation matched participant-reviewed emotions at 60% overall accuracy, with sharply reduced recall for the Neutral class](multimodal-emotion-aggregation-60-percent-accuracy.md) — related
 - [Model scale does not consistently improve pedagogical safety: within the Qwen2.5 family the 72B model beats the 7B on only 17 of 33 subject-dimension pairs](llm-scale-does-not-predict-tutor-safety.md) — related

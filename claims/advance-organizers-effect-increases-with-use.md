@@ -46,5 +46,4 @@ Re-analysis of Hattie's (2009) synthesis on behavioral/advance organizers, which
 
 ## Related Claims
 - [Teacher-supported learning scaffolds show the largest effect (ES = 0.92), and longer intervention durations yield larger effects](teacher-scaffolds-and-longer-duration-stronger-cps-effects.md) — related
-- [Combining domain-general and domain-specific scaffolds yields the highest effect, and domain-general scaffolds outperform domain-specific ones](domain-general-scaffolds-outperform-domain-specific.md) — related
-- Prolonged practice yields no evidence of improvement in discrimination for the intensity of sound — related
+- [In a meta-analysis, SRL scaffold studies using domain-general scaffolds showed larger effects than the three using domain-specific ones, and the single study combining both showed the largest](domain-general-scaffolds-outperform-domain-specific.md) — related

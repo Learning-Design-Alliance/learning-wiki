@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The adjusted mean difference in practical skills test scores between the VR and face-to-face groups was −0.133 (95% CI, −1.41 to –1.67; P = .98). [→ Tsukada Keisuke MD PhD 2024](#tsukada-keisuke-md-phd-2024)
+`q3 i?` The adjusted mean difference in practical skills test scores between the VR and face-to-face groups was −0.133 (P = .98; the article prints the 95% CI as −1.41 to –1.67, where the upper bound is evidently 1.67). [→ Tsukada Keisuke MD PhD 2024](#tsukada-keisuke-md-phd-2024)
 `q3 i?` Against the predefined noninferiority margin of −1.70 points, the VR group was demonstrated to be not inferior to the face-to-face group. [→ Tsukada Keisuke MD PhD 2024 (2)](#tsukada-keisuke-md-phd-2024-2)
 
 ## Evidence
@@ -61,7 +61,7 @@ The trial's noninferiority conclusion: this difference, "along with the predefin
 > "This difference, along with the predefined noninferiority margin of −1.70, demonstrated that the VR group was not inferior to the face-to-face group in the practical skills test score"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed 95% CI for the noninferiority difference (−1.41 to –1.67 around −0.133) cannot be right; the upper bound is evidently +1.67, which still supports noninferiority.
 
 ## Related Claims
 - [Correct execution of the donning steps was similar across the VR, face-to-face, and video training groups](donning-steps-similar-across-training-groups.md) — related

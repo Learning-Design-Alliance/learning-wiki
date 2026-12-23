@@ -45,7 +45,3 @@ Posteriori comparison in the MANCOVA of the four-group quasi-experiment: the dif
 
 
 ## Related Claims
-- Lecture plus 3D courseware produced significantly lower cognitive load than lecture alone and lecture plus video instruction — related
-- Lecture plus 3D courseware produced significantly better learning results than lecture alone, lecture plus video, and lecture plus image instruction — related
-- Interviewed students in the 3D courseware group reported greater independency, interactivity and control than the other groups — related
-- Instructional method significantly affected both learning results and cognitive load in color management and inspection instruction (MANCOVA omnibus) — related

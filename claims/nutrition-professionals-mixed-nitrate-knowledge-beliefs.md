@@ -46,8 +46,4 @@ Cross-sectional online questionnaire (KINDS) of 125 UK-based nutrition professio
 
 
 ## Related Claims
-- Participants with masters or PhD qualifications were more likely than undergraduate-level participants to have heard of inorganic nitrate and to perceive it as primarily beneficial — related
-- Surveyed nutrition professionals showed generally good knowledge of dietary sources of nitrate and factors influencing its food content — related
-- Knowledge of current and recommended nitrate intake values was poor among surveyed nutrition professionals, with most unsure of average population intake and the acceptable daily intake — related
-- Some surveyed nutrition professionals held beliefs about nitrate benefits that exceed current evidence, including over a quarter believing nitrate improves cognitive function — related
 - [Nitrate knowledge, measured by a 23-point index, was significantly greater in participants with a PhD and tended to be greater in those with a masters degree compared with undergraduate-level qualifications](nitrate-knowledge-higher-with-education-level.md) — a narrower finding that bears on this claim

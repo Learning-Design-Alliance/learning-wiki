@@ -45,6 +45,5 @@ Authors' summary of the per-protocol interaction results in the Discussion; cons
 
 
 ## Related Claims
-- Per-protocol analysis showed desired-direction differences for about half the clinical topics, with larger improvements in practices with the highest baseline volumes — related
 - [Both trial arms increased test ordering and prescribing volumes, with a lesser increase in the intervention arm in the per-protocol analysis](lesser-increase-intervention-arm-volumes.md) — related
 - [Audit and feedback with peer review in existing local quality improvement collaboratives showed no intention-to-treat effect on GPs' test ordering or prescribing volumes](itt-null-audit-feedback-peer-review-lqic.md) — a broader claim this one bears on

@@ -13,7 +13,7 @@ generated:
 # Mindfulness Skills for Students (MSS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q4` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q4` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Mindfulness Skills for Students is an eight-week, face-to-face, group-based mindfulness skills training programme adapted for university students and delivered by a trained mindfulness teacher.

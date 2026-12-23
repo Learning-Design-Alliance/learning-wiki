@@ -45,5 +45,4 @@ Lecturer-reported feedback from ten camp editions teaching Special and General R
 
 
 ## Related Claims
-- Five of the ten students from the 2012 AstroCamp edition were doing science PhDs at the time of writing — related
 - [Physics faculty attribute student difficulty in quantum physics chiefly to its abstract, non-intuitive nature and, for some, to heavy mathematical demands](faculty-attribute-qp-difficulty-abstractness-math.md) — related

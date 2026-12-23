@@ -45,5 +45,3 @@ Faculty interview (P3) in the excessive dependence on paraclinical diagnostics s
 
 
 ## Related Claims
-- Faculty members and students anticipate AI will transform education and professions, sharing concerns that excessive dependence could weaken cognitive skills — a broader claim this one bears on
-- Learning Quality & Cognitive Dependency discourse is heavily faculty-driven (Fac% 82.3), concentrated in K-12 and professor communities — a broader claim this one bears on

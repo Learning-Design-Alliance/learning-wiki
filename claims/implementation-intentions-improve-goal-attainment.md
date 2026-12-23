@@ -113,7 +113,7 @@ performance](goal-setting-improves-performance.md).
 
 ## Related Claims
 
-- [Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — the general claim this finding bears on, with the studies behind it
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — the general claim this finding bears on, with the studies behind it
 
 - [Goal setting improves performance](goal-setting-improves-performance.md) — related: goal setting is the step an implementation intention is added to
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related: if-then planning is a forethought-phase strategy

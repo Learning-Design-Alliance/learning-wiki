@@ -50,6 +50,5 @@ Qualitative theme (Implementation Barriers) from observation logs, FGDs, and int
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
 - [Legal and technical issues are described as the main challenges of developing and using virtual patients](vp-challenges-legal-technical.md) — related
 - [Web-SPs and telesimulation face constraints in technological accessibility, internet stability, user confidence, and digital literacy](web-sp-technical-and-literacy-constraints.md) — related
-- Students and teachers using online platforms encounter challenges including unstable internet connections and the need to self-organise the learning process — related
 - [Observers described students in a corpus-based (DCI) class as checking corpus data and debating it with peers, while a conventional class mostly took notes and answered prompts](dci-shift-passive-to-active-inquiry.md) — related
 - [Students in a corpus-based (DCI) class reported moving from direct translation to checking sentence patterns and collocations in the corpus](dci-lexical-sensitivity-pattern-noticing.md) — related

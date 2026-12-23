@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Recent representative primary studies report mixed VR learning outcomes: gains on some measures and non-significant results on others"
-description: "Recent representative primary studies report mixed VR learning outcomes: gains on some measures and non-significant results on others"
+title: "Recent representative publications report mixed VR learning outcomes: gains on some measures and non-significant results on others"
+description: "Recent representative publications report mixed VR learning outcomes: gains on some measures and non-significant results on others"
 id: recent-vr-studies-mixed-outcomes
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Recent representative primary studies report mixed VR learning outcomes: gains on some measures and non-significant results on others
+# Recent representative publications report mixed VR learning outcomes: gains on some measures and non-significant results on others
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A representative nursing-education study found VR significantly increased theoretical knowledge, practical skills, skill retention and satisfaction versus conventional teaching, but not critical thinking skills. [→ Varjosalo 2025](#varjosalo-2025)
+`q2 i?` A representative nursing-education systematic review and meta-analysis found VR significantly increased theoretical knowledge, practical skills, skill retention and satisfaction versus conventional teaching, but not critical thinking skills. [→ Varjosalo 2025](#varjosalo-2025)
 `q2 i?` A representative empathy-training study found 360-video VR produced higher empathy levels but non-significant perspective-taking results, needing instructional and scaffolding design. [→ Varjosalo 2025 (2)](#varjosalo-2025-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Varjosalo, J., Räty, P., Heilala, V., Hämäläinen, R., & Kärkkäinen, T. (20
 
 `q2 · i?` · `review · r2`
 
-The review's representative document for the largest topic (VR medical simulations education) reported VR "significantly increase nursing students' theoretical knowledge, practical skills, skill retention and satisfaction levels" against conventional teaching, while critical-thinking results were not significant. No effect size is printed.
+The review's representative document for the largest topic (VR medical simulations education), itself a systematic review and meta-analysis, reported VR "significantly increase nursing students' theoretical knowledge, practical skills, skill retention and satisfaction levels" against conventional teaching, while critical-thinking results were not significant. No effect size is printed.
 
 > "VR was able to significantly increase nursing students' theoretical knowledge, practical skills, skill retention and satisfaction levels when compared to conventional teaching methods; however, the results regarding critical thinking skills were not significant"
 

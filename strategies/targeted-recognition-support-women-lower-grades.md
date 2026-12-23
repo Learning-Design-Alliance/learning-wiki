@@ -54,4 +54,4 @@ The article's pedagogical implications recommend fostering a learning environmen
 -
 
 ## Key Sources
-- Jaya Shivangani Kashyap, Christian D. Schunn, and Chandralekha Singh. (2026). The Gendered Cost of Lower Grades: Women's Physics Perceived Recognition and Identity Suffer Disproportionately If They Earn Less Than A Grade. https://www.google.com/search?q=%22The+Gendered+Cost+of+Lower+Grades%22+Kashyap+Schunn+Singh
+- Jaya Shivangani Kashyap, Christian D. Schunn, and Chandralekha Singh. (2026). The Gendered Cost of Lower Grades: Women's Physics Perceived Recognition and Identity Suffer Disproportionately If They Earn Less Than A Grade. [doi:10.48550/arXiv.2605.11568](https://doi.org/10.48550/arXiv.2605.11568)

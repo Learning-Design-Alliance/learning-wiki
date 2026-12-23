@@ -48,7 +48,7 @@ Commentary's report on failure outcomes of the Sultan Qaboos University alternat
 - [Most Mena Active Learning Comparisons Significant](most-mena-active-learning-comparisons-significant.md)
 - [Active-learning sections in the Omani study essentially eliminated the tail of students scoring 35% or less](active-learning-eliminates-low-scoring-tail.md) — related
 - [Students in the Omani active-learning sections enjoyed the courses more and ended with more positive views of the subjects](active-learning-improves-student-attitudes-mena.md) — related
-- [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
+- [Failing is more common under traditional teaching than under the flipped classroom](traditional-methodology-higher-failure-probability.md) — related
 - [Active-learning techniques improve STEM student performance relative to traditional lecture, including reduced failure and withdrawal among underrepresented groups](active-learning-outperforms-lecture-stem.md) — a broader claim this one bears on
 - [Students in traditional lecture STEM courses are 1.5 times more likely to fail than students in active-learning courses](lecturing-increases-stem-failure-rates.md) — a broader claim this one bears on
 - [Active learning in Omani university physics courses raised average course scores by around five points, or 9%](active-learning-mena-mean-gain-g048.md) — related

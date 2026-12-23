@@ -45,4 +45,3 @@ Descriptive estimates from the same RP-RCT (n = 72): "the estimated proportion o
 
 
 ## Related Claims
-- The RP-RCT identifies the ATE among non-cheaters and the proportion of cheaters from privatized outcomes — a broader claim this one bears on

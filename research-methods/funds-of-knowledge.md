@@ -28,7 +28,7 @@ The digest's recommendation set for teachers who plan similar projects: "the fol
 - **Minimal Conditions for Funds of Knowledge Research Projects**: The digest's recommendation set for teachers who plan similar projects: "the following minimal conditions are suggested" — theoretical teacher preparation, believing households contain abundant social and intellectual resources; home visits as participant-observers entering as learners; teacher labs as a center for discussion, reflection and analysis; and voluntary teacher participation so the work does not become an imposition. (Funds of Knowledge: Learning from Language Minority Households. ERIC Digest (1994))
 
 ### Claims
-- [Teachers who took part in funds of knowledge household research came to view their minority students as competent and raised their expectations of them.](../claims/funds-of-knowledge-research-raises-teacher-expectations.md) [+W]
+- [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](../claims/funds-of-knowledge-research-raises-teacher-expectations.md) [+W]
 - [Teacher-researchers in funds of knowledge work face difficulties, including helpless pessimism and heavy time demands; reflective after-school labs helped dispel the pessimism, and teachers judged the process worthwhile despite the strain.](../claims/teacher-researcher-difficulties-eased-by-reflective-labs.md) [+W]
 
 ## Related Research Methods

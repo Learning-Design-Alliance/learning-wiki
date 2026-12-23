@@ -17,7 +17,7 @@ sources:
 # Use immersive interactive VR with real-time translation as a gateway to offline heritage engagement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 7 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The article recommends deploying interactive VR experiences with real-time translation and virtual inheritor dialogue to transform passive reception of heritage content into active participation, positioning VR as a gateway to rather than a replacement for physical cultural engagement. The study's offline-participation (78%) and recommendation (86%) figures support this framing. Future efforts the authors name include scaling interventions, refining interactive narratives, and bridging virtual interest and tangible participation.
@@ -42,11 +42,9 @@ The article recommends deploying interactive VR experiences with real-time trans
 
 - [Self-reported willingness to actively learn more about Chinese culture rises from 28% pre-test to 60% post-test](../claims/active-learning-willingness-rise-28-to-60.md) [+W]
 - [Participants cited immersion, interactivity, and accessibility as engagement factors in post-test qualitative feedback](../claims/immersion-interactivity-accessibility-drivers.md) [+W]
-- [Participants report cultural understanding gains, with 88% reporting deep or some understanding of cultural significance](../claims/vr-cultural-understanding-depth.md) [+W]
-- [VR engagement correlates with willingness to participate in offline cultural activities (78%) and to recommend the experience (86%)](../claims/vr-gateway-offline-participation-willingness.md) [+W]
-- [VR experience significantly increases foreign university students' interest in Chinese intangible cultural heritage (M=3.08 to M=4.04, p<0.05)](../claims/vr-increases-foreign-student-interest-in-chinese-ich.md) [+W]
+- [Foreign university students' self-rated interest in Chinese intangible cultural heritage was higher after a VR experience than before it, in one group with no comparison (M=3.08 to M=4.04, p<0.05)](../claims/vr-increases-foreign-student-interest-in-chinese-ich.md) [+W]
 - [Interest gains appear across all five participating universities, including a sharp rise among European students with lower baseline interest](../claims/vr-interest-gains-consistent-across-universities.md) [+W]
-- [Most participants named new intangible cultural heritage items after the VR experience compared with before, in one single-group pre-post study (84% naming new items)](../claims/vr-knowledge-acquisition-ich-items.md) [+W]
+- [Most participants named more intangible cultural heritage items after a VR experience than before, in one single-group pre-post study that reports the share as both 84% and 64%](../claims/vr-knowledge-acquisition-ich-items.md) [+W]
 
 ## Related Strategies
 

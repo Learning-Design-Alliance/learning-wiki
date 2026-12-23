@@ -55,4 +55,3 @@ Focus group thematic analysis findings. Students stated collaborative profession
 - [Students perceived flipped learning group work as building communication confidence and collaborative understanding](fl-group-work-communication-confidence-nursing.md) — related
 - [Small-group training in the HMSS was associated with students strengthening communication skills and resolving team conflicts](hmss-small-group-conflict-resolution.md) — related
 - [Interns' written reflections highlight appreciation of the interactive format, teamwork and communication, and confidence building](qps-reflections-themes-engagement-confidence.md) — related
-- Nursing undergraduate students perceive socio-emotional skills as secondary to academic content in their education — related

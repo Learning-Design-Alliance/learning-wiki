@@ -31,4 +31,4 @@ MORE is a problem-solving intelligent tutoring system that monitors learner beha
 
 ## Key Sources
 - du Boulay, B., & del Soldato, T. (2016). Implementation of Motivational Tactics in Tutoring Systems: 20 years on. International Journal of Artificial Intelligence in Education, 26, 170-182. https://doi.org/10.1007/s40593-015-0052-1
-- TERESA DEL SOLDATO and BENEDICT DU BOULAY. (1994). Implementation of motivational tactics in tutoring systems. https://scholar.google.com/scholar?q=Implementation+of+motivational+tactics+in+tutoring+systems
+- TERESA DEL SOLDATO and BENEDICT DU BOULAY. (1995). Implementation of motivational tactics in tutoring systems. https://eric.ed.gov/?id=EJ523171

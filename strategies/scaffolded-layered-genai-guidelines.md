@@ -50,4 +50,4 @@ The article recommends that institutional GenAI guidelines be broader than acade
 -
 
 ## Key Sources
-- Amrita Ganguly, Sai Sharanya Garika, Aditya Johri. (2026). Uncovering Students' Mental Models of Generative Artificial Intelligence. https://www.google.com/search?q=%22Uncovering+Students%27+Mental+Models+of+Generative+Artificial+Intelligence%22
+- Amrita Ganguly, Sai Sharanya Garika, Aditya Johri. (2026). Uncovering Students' Mental Models of Generative Artificial Intelligence. [doi:10.48550/arXiv.2607.11692](https://doi.org/10.48550/arXiv.2607.11692)

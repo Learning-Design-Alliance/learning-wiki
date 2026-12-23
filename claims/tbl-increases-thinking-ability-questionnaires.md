@@ -43,11 +43,11 @@ Meta-analysis of three studies with 405 students (206 receiving TBL) pooling que
 > "The responses of questionnaires revealed that the application of TBL significantly developed students' thinking ability compared to LBL (the ratio of students thinking the pedagogy method had great influence on developing thinking ability: 93.69% in TBL group vs 58.79% in LBL group, RR = 1.45 with 95% CI [1.04,2.02], p < 0.0001, I2 = 88%)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed p values do not fit their confidence intervals (e.g. SMD = 4.37, 95% CI [1.33, 7.40] is given p < 0.00001 but implies about .005; RR = 1.45 [1.04, 2.02] is given p < 0.0001 but implies about .03); the results stay significant.
 
 ## Learner Variables
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — outcome: instruction changes it
 
 ## Related Claims
-- [TBL develops more students' learning enthusiasm than LBL according to student questionnaires](tbl-increases-learning-enthusiasm-questionnaires.md) — related
+- [More TBL than LBL students report that their pedagogy greatly developed their learning enthusiasm](tbl-increases-learning-enthusiasm-questionnaires.md) — related
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related

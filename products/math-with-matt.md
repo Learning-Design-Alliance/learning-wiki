@@ -22,9 +22,9 @@ Math with Matt is a CTAT-based intelligent tutoring system developed by Rief et 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Using the ITS reduced executive state-math anxiety and improved algebra learning across conditions](../claims/its-reduces-executive-state-ma-improves-algebra.md) [+M]
+- [Executive state-math anxiety fell and algebra scores rose from before to after using an algebra tutoring system, in both versions and with no untreated comparison group](../claims/its-reduces-executive-state-ma-improves-algebra.md) [+M]
 - [Mindful-condition students completed fewer problem-solving steps and requested fewer hints per step than Cognitive-condition students](../claims/mindful-condition-fewer-steps-hints.md) [+M]
-- [Mindful-condition students rated the pedagogical agent as more supportive and more concerned about their well-being on single items](../claims/mindful-agent-single-item-support.md) [+M]
+- [Mindful-condition students rated the pedagogical agent as more supportive and more concerned about their well-being on two single items, though the full support, warmth and competence scales did not differ significantly](../claims/mindful-agent-single-item-support.md) [+M]
 
 ## Related Products and Programmes
 

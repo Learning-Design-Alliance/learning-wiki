@@ -65,5 +65,3 @@ Same survey, reflection-through-talking theme, Item 13. "81.9 per cent agreed th
 
 ## Related Claims
 
-- Some SQU ELT trainers used prescriptive practices contrary to reflective preparation: telling trainees how to teach (74.2% agreement), restricting lesson planning to the teachers guide (53.4%), and training them to teach only the national textbook (66.8%) — related
-- Gaps in reflective training: 42.9 per cent of trainees had not experienced on-line collaborative talk and 42 per cent had not been asked to produce written assignments about ELT in Oman — related

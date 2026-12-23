@@ -46,16 +46,9 @@ The review's own GRADE assessment across all pooled outcomes, downgraded for ris
 
 ## Related Claims
 
-- Certainty of evidence for all outcomes was rated low due to serious risk of bias and heterogeneity — related
 - [The overall certainty of evidence for educational programme effects on nurses' knowledge and practice is very low (GRADE), driven by bias, inconsistency and imprecision](grade-very-low-certainty-nurse-foot-education.md) — related
-- No included randomized comparison was at low risk of bias, and all 17 non-randomized comparisons were rated serious risk under ROBINS-I — related
 - [The evidence base on inclusion effects is methodologically weak: no randomised studies and nearly all synthesised studies at serious risk of bias](inclusion-evidence-low-quality-serious-risk-of-bias.md) — related
-- Most included studies carried a high risk of bias or some concerns, particularly for confounding and outcome measurement, limiting certainty — related
 - [Educational programmes are consistently associated with statistically significant improvements in nurses' knowledge of diabetic foot care across nine quasi-experimental studies, with very low certainty of evidence](educational-programmes-improve-nurse-diabetic-foot-knowledge.md) — related
-- Included active-methodology studies had a high overall risk of bias — related
-- All twelve included studies carried at least moderate risk of bias, with none rated low on at least six criteria — related
-- Evidence quality is limited: heterogeneity is high across all three outcomes, publication bias was detected for score outcomes, and all CINeMA-rated comparisons were very low quality — related
-- The RCTs showed some concern or high overall risk of bias and the non-randomized studies moderate to serious risk, making the evidence base uncertain — related
 - [GRADE quality of evidence is very low for knowledge and low for skills](aee-grade-quality-very-low-knowledge-low-skills.md)
 - [A systematic review through 2019 identified 55 unique narrative medicine programmes in academic health sciences, of which 75% reported some form of evaluation with inconsistent methods](55-nm-programmes-75-percent-evaluated-inconsistent-methods.md) — related
 - [Prior palliative care training studies have shown no impact on clinical outcomes or low methodological quality with high risk of bias](prior-dementia-palliative-training-limited-evidence.md) — a narrower finding that bears on this claim

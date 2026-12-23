@@ -49,7 +49,6 @@ The article's synthesis across three longitudinal datasets (BSS, ECLS-K, GRD) co
 - [Low-income children's test scores drop relative to higher-income peers during the summer months](low-income-summer-test-score-drop.md) — related
 - [Academic convergence between preschool and informal-care groups occurs almost entirely in kindergarten and first grade](academic-convergence-concentrated-in-early-elementary.md) — related
 - [Gaps between high-poverty and low-poverty schools changed very little over elementary school, and seasonal patterns of gap change did not replicate across tests](school-poverty-gap-nonreplication.md) — reports the opposite
-- The seasonal analysis of racial/ethnic disparities spans kindergarten through eighth grade — related
 - [Number-right scores distorted apparent gap growth in the ECLS-K](number-right-scores-distorted-ecls-k-gap-growth.md) — related
 - [Seasonal patterns of gap growth did not consistently replicate across datasets, subjects, grade levels, or measures of advantage](seasonal-gap-growth-patterns-not-replicable.md) — related
 - [The ECLS-K longitudinal science scale spans only third through eighth grade because the science assessment is not comparable to the K-1 general knowledge assessment](ecls-k-science-scale-spans-grades-3-8.md) — related

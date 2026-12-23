@@ -66,7 +66,7 @@ Problems in the article itself, found on checking this page against it: The effe
 
 ## Related Claims
 - [The FC-TBL seminar improved all five research self-efficacy dimensions, including collective research efficacy and theoretical research application](fc-tbl-seminar-improves-all-self-efficacy-dimensions.md) — related
-- [An online EBM course integrated with clinical clerkships significantly improved question development, sources of evidence, and search strategies scores among medical students](online-ebm-course-domain-gains.md) — related
+- [Medical students scored higher on question development, sources of evidence, and search strategies after an online EBM course run alongside clinical clerkships than before it](online-ebm-course-domain-gains.md) — related
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — related
 - [Sport Sciences students rated task- and ego-oriented motivational climate and their autonomy, competence and relatedness higher after a 12-week TBL course with digital tasks than before it, with no control group](tbl-digital-intervention-improves-motivational-climate-and-psychological-needs.md) — related

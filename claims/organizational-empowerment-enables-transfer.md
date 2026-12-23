@@ -48,7 +48,7 @@ Qualitative descriptive interview study of 32 participants (15 neurosurgical spe
 ## Related Claims
 - [Transfer of advanced competencies is limited by institutional case exposure, technical platforms, and multidisciplinary maturity rather than training deficiencies](advanced-competency-transfer-limited-by-institutional-resources.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Training transfer among neurosurgical specialty nurses is an adaptive reconstruction process, not linear replication of training content](training-transfer-as-adaptive-reconstruction.md) — related
 - [Training outcomes extend from individual clinical care to teaching, quality improvement, and specialty development roles](transfer-extends-to-specialty-development-roles.md) — related
 - [Mixed interprofessional group training promoted mutual respect, understanding of roles, and appreciation of teamwork among ED participants](interprofessional-mixed-groups-mutual-respect-consent-training.md) — related
@@ -57,10 +57,7 @@ Qualitative descriptive interview study of 32 participants (15 neurosurgical spe
 - [Nurses' competence in effective implementation of evidence comprises evaluating and reflecting on outcomes, contextual understanding and analysis, and facilitating and managing change in practice](nurses-ebhc-competence-evidence-implementation-sf4.md) — related
 - [Nurses' competence in optimising evidence transfer comprises training and skill development, mentorship and supportive leadership, research understanding and confidence, resource sharing and peer support, and access to reputable sources and time constraints](nurses-ebhc-competence-evidence-transfer-sf3.md) — related
 - [Joint team-based training during single-port transition clarifies role-specific constraints and improves collaborative problem-solving](joint-sp-team-training-shared-mental-models.md) — related
-- Most recruiting managers (34/37; 91.9%) believe IQNs' specialty skills can be effectively transferred to the Australian healthcare context with appropriate support and time — related
-- Recruiting managers define a specialty nurse through three interconnected dimensions: education and training, clinical experience, and specialised skills including mentoring and leadership — related
 - [Structured support systems, positive workplace culture, informal mentorship and contextualised training are key facilitators of IQN specialty skill transfer](support-systems-facilitate-iqn-skill-transfer.md) — related
 - [Managers describe a mutual responsibility between managers and nurses for continued learning](mutual-responsibility-continued-learning-managers-nurses.md) — related
 - [Recruiting surgeons was the main political challenge in establishing multidisciplinary team training](surgeon-recruitment-political-barrier.md) — related
-- The participatory development process yielded a nursing role profile structured into four competence areas focused on direct resident care — related
 - [Interviews attributed successful skills transfer to scaffolds (mentorship, collaborative problem-solving environment, autonomy, guided checklists) and failed transfer to constraints (unfamiliarity with game rules, limited time, lack of practice, established cognitive patterns)](csg-transfer-scaffolds-constraints-interviews.md) — related

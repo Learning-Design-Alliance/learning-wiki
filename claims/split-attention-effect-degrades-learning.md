@@ -183,7 +183,6 @@ Boundary conditions follow from the same mechanism. Integration benefits are lar
 - [Cognitive Load Theory](../theories/cognitive-load-theory.md) — the theoretical framework from which the split attention effect is derived
 - [Expertise reversal effect](../theories/expertise-reversal-effect.md) — predicts the split-attention cost shrinks or reverses as learner expertise grows
 - [Cognitive load reduction improves learning.](cognitive-load-reduction-improves-learning.md) — the broader claim that reducing extraneous load, including via integration, improves outcomes
-- Pure contiguity fails to explain cognitive learning: repeated contiguity between cognitions does not make one evoke the other — related
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](concept-mapping-improves-learning.md) — related
 - [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
 - [Expertise Reversal Guidance Hurts Experts](expertise-reversal-effect.md) — related
@@ -219,11 +218,9 @@ Boundary conditions follow from the same mechanism. Integration benefits are lar
 - [Graphical spatial representations of rhythm timing reduce tapping asynchrony compared with categorical and meaningless visual cues](graphical-spatial-cues-reduce-rhythm-asynchrony.md) — a narrower finding that bears on this claim
 - [DHH students suggest applying spatial contiguity between interpreter and visuals to reduce split attention](dhh-spatial-contiguity-interpreter-visuals.md) — a narrower finding that bears on this claim
 - [Temporal contiguity of simultaneous visual, spoken, and signed events may be unfavorable for DHH students](dhh-temporal-contiguity-unfavorable.md) — related
-- Visual joint displays can reduce the cognitive burden of integration analysis and reporting compared to tabular joint displays — related
 - [In Experiment 1, text-picture integration did not differ significantly between spatial and normal audio guides](no-text-picture-integration-effect-experiment-1.md) — related
 - [No split-attention difference in comprehension or learning efficiency between text+picture on a mobile device and text on a mobile device plus real objects](no-split-attention-effect-mobile-text-picture-versus-text-real-objects.md) — a narrower finding that bears on this claim
 - [Learner pacing is a proposed moderator that may explain the absence of a split-attention effect in visually-based mobile learning](self-pacing-may-moderate-split-attention-in-mobile-learning.md) — related
-- Teacher viewpoints on visuals in the revised and original CMP2 curriculum were generally in line with theory and empirical evidence for the instructional design principles — a narrower finding that bears on this claim
 - [Learners in the integrated-format condition experienced fewer cognitive-load challenges than learners in the split-attention condition](split-attention-integrated-format-fewer-challenges.md) — a narrower finding that bears on this claim
 - [BCP settings may increase cognitive load and psychotherapists report BCP is more tiring and strenuous than face-to-face psychotherapy](bcp-increases-cognitive-load-and-fatigue.md) — related
 - [The authors explain the hybrid CI + VR paradox (highest Knowledge gains but more modest Understanding gains) via split-attention and expertise reversal effects](split-attention-explains-hybrid-paradox.md) — a narrower finding that bears on this claim
@@ -239,4 +236,4 @@ Boundary conditions follow from the same mechanism. Integration benefits are lar
 - [The authors attribute the null knowledge effect to split-attention between two simultaneous information sources and to the immersive format increasing cognitive workload](split-attention-explanation-vr-null-effect.md) — a narrower finding that bears on this claim
 - [Integrating on-screen text with the animation improves retention and transfer over separated text, with no matching difference (Experiment 1)](integrated-text-beats-separated-text-exp1.md) — a narrower finding that bears on this claim
 - [An integrated format facilitated understanding more than a split-source format in Experiment 1](integrated-format-beats-split-source-exp1.md) — a narrower finding that bears on this claim
-- [Interviews found comparison-group-only design barriers (feedback separation, redundancy, unclear flow) while the guideline group cited spatially integrated guidance as beneficial](interview-design-barriers-spatially-integrated-guidance.md) — a narrower finding that bears on this claim
+- [In interviews, users of the commercial CPR app reported added design barriers (side-placed feedback, unclear flow), while users of the guideline-based VR named its spatially integrated guidance as a support](interview-design-barriers-spatially-integrated-guidance.md) — a narrower finding that bears on this claim

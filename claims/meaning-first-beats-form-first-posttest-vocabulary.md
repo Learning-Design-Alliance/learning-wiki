@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Meaning-first vocabulary instruction significantly outperformed form-first instruction on post-test vocabulary acquisition and sentence-level use in Grade 4 bilingual learners (d = 1.37)
-description: Meaning-first vocabulary instruction significantly outperformed form-first instruction on post-test vocabulary acquisition and sentence-level use in Grade 4 bilingual learners (d = 1.37)
+title: "Grade 4 bilingual learners taught vocabulary meaning-first scored higher than form-first peers on a self-report vocabulary mastery scale (d = 1.37)"
+description: "Grade 4 bilingual learners taught vocabulary meaning-first scored higher than form-first peers on a self-report vocabulary mastery scale (d = 1.37)"
 id: meaning-first-beats-form-first-posttest-vocabulary
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-12
 sources:
   - id: sahin-d-and-yavuz-ma-2025
     resource: "https://doi.org/10.3389/fpsyg.2025.1594620"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Meaning-first vocabulary instruction significantly outperformed form-first instruction on post-test vocabulary acquisition and sentence-level use in Grade 4 bilingual learners (d = 1.37)
+# Grade 4 bilingual learners taught vocabulary meaning-first scored higher than form-first peers on a self-report vocabulary mastery scale (d = 1.37)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Fourth-grade students receiving meaning-first instruction scored significantly higher on the post-test than the form-first group (t(55) = 4.89, p < 0.001, Cohen's d = 1.37). [→ Sahin D and Yavuz MA 2025](#sahin-d-and-yavuz-ma-2025)
+`q2 i3` Fourth-grade students receiving meaning-first instruction scored significantly higher on the post-test Self-Report Vocabulary Mastery Scale than the form-first group (t(55) = 4.89, p < 0.001, Cohen's d = 1.37). [→ Sahin D and Yavuz MA 2025](#sahin-d-and-yavuz-ma-2025)
 
 ## Evidence
 
@@ -38,12 +37,12 @@ Sahin D and Yavuz MA (2025). Fostering effective vocabulary retention among prim
 
 `q2 · i3` · `causal · r2`
 
-Post-test comparison between the meaning-first and form-first groups in this quasi-experimental study: the meaning-first group achieved "substantially higher mean scores (M = 187.12, SD = 16.82)" versus the form-first group "(M = 114.00, SD = 30.88)", and the independent-samples t-test was "statistically significant, t(55) = 4.89, p < 0.001, with a large effect size (Cohen's d = 1.37)".
+Post-test comparison on the Self-Report Vocabulary Mastery Scale (each of 35 words self-rated 1 to 4) between the meaning-first and form-first groups in this quasi-experimental study: the meaning-first group achieved "substantially higher mean scores (M = 187.12, SD = 16.82)" versus the form-first group "(M = 114.00, SD = 30.88)", and the independent-samples t-test was "statistically significant, t(55) = 4.89, p < 0.001, with a large effect size (Cohen's d = 1.37)".
 
 > "students in the meaning-ﬁrst group achieved substantially higher mean scores (M = 187.12, SD = 16.82) compared to the form-ﬁrst group (M = 114.00, SD = 30.88). The independent-samples t-test conﬁrmed that this diﬀerence was statistically signiﬁcant, t(55) = 4.89, p < 0.001, with a large eﬀect size (Cohen's d = 1.37)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: the meaning-first post-test mean is 187.12 on a scale whose maximum is 140 (35 words scored 1 to 4), and the printed means and SDs give d of about 2.9 and t of about 11, not d = 1.37 and t = 4.89.
 
 ## Related Claims
 - [Increased naturalistic L2 input in a normal first-grade curriculum significantly increases receptive English vocabulary over 8 months](increased-naturalistic-input-significant-vocabulary-gain-first-grade.md) — related

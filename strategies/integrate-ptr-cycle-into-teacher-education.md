@@ -46,10 +46,10 @@ The article recommends using the Plan–Teach–Reflect Cycle of ePCK in teacher
 
 ## Claims
 
-- [Training the Plan–Teach–Reflect Cycle of ePCK produces a strong increase in pre-service biology teachers' motivational orientations to implement language-sensitive biology instruction](../claims/ptr-cycle-training-enhances-motivational-orientations.md) [+W]
-- [Training the Plan–Teach–Reflect Cycle of ePCK, as a whole or in parts, enhances pre-service biology teachers' pPCK in the field of academic and scientific language](../claims/ptr-cycle-training-enhances-ppck.md) [+W]
-- [Including the Teach component in the Plan–Teach–Reflect Cycle strongly strengthens the effect on pre-service biology teachers' motivational orientations compared with oral presentations of lesson plans](../claims/teach-component-strengthens-motivational-effect.md) [+W]
-- [Including the Teach component (real school teaching) in the Plan–Teach–Reflect Cycle strengthens the effect on pre-service biology teachers' pPCK compared with replacing it by oral presentations of lesson plans](../claims/teach-component-strengthens-ppck-effect.md) [+W]
+- [Pre-service biology teachers' self-reported motivational orientations to implement language-sensitive biology instruction rose strongly from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK](../claims/ptr-cycle-training-enhances-motivational-orientations.md) [+W]
+- [Pre-service biology teachers' pPCK in academic and scientific language rose from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK, in whole or in part](../claims/ptr-cycle-training-enhances-ppck.md) [+W]
+- [Pre-service biology teachers who taught in a school as part of the Plan–Teach–Reflect Cycle gained more in self-reported motivational orientations than a self-selected group that gave oral presentations of lesson plans instead](../claims/teach-component-strengthens-motivational-effect.md) [+W]
+- [Pre-service biology teachers who taught in a school as part of the Plan–Teach–Reflect Cycle gained more pPCK than a self-selected group that gave oral presentations of lesson plans instead](../claims/teach-component-strengthens-ppck-effect.md) [+W]
 
 ## Related Patterns
 - [Content-Pedagogy-Practice Integration](../patterns/content-pedagogy-practice-integration.md): carries out Teach real learners

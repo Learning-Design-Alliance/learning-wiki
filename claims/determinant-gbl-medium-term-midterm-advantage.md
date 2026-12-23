@@ -84,6 +84,6 @@ Effect size computed for the Mann–Whitney U-test comparison of the two groups'
 
 
 ## Related Claims
-- [The Blue Yeti experimental group outperformed the control group on designated midterm exam problems, with a mean score of 3.03 out of 6 versus 1.78](blue-yeti-medium-term-midterm-outperformance.md) — related
+- [Students who played the Blue Yeti card game scored higher on designated midterm exam problems than a non-randomised control group, with means of 3.03 versus 1.78 out of 6](blue-yeti-medium-term-midterm-outperformance.md) — related
 - [Experimental-group students scored significantly higher than controls on the first (midterm) exam](srl-lms-higher-midterm-exam-score.md) — related
 - [Mid-term exam scores favored the experimental group (79.8 ± 7.0 vs 71.5 ± 7.3, mean difference 8.3, P < 0.001) with baseline prerequisite scores equivalent between groups](ai-kg-midterm-and-baseline-equivalence.md) — related

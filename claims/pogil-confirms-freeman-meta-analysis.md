@@ -42,13 +42,13 @@ Side-by-side comparison (Table 3) of the present POGIL-only meta-analysis agains
 > "The odds ratio favoring active learning over standard lectures in the Freeman meta-analysis (odds ratio = 1.95) is practically indistinguishable from the odds ratio obtained in the present study (odds ratio = 2.02)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics cannot be right: the chemistry effect g = 0.22 is given a 95% CI of -0.024 to 0.414 (includes zero) with p = 0.028, probably a sign misprint for 0.024; and Q = 16.32 for six training studies is given df = 15 where 5 is expected.
 
 ## Related Claims
 - [Students in traditional lecture STEM courses are 1.5 times more likely to fail than students in active-learning courses](lecturing-increases-stem-failure-rates.md) — related
 - [Students in POGIL classrooms have roughly twice the odds of passing a course as students in standard lecture classrooms (OR = 2.02)](pogil-doubles-course-pass-odds.md) — related
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
-- [POGIL instruction produces a small but statistically significant improvement in student achievement outcomes compared to standard lecture (g = 0.29)](pogil-small-achievement-effect.md) — related
+- [Students taught with POGIL score slightly but significantly higher on achievement measures than students in standard lecture (g = 0.29)](pogil-small-achievement-effect.md) — related
 - [Active learning reduced the failure rate by 66% overall, with students on average 2.98 times more likely to fail under traditional teaching](active-learning-mena-failure-rate-reduction.md) — related
 - [MENA students showed a considerably larger failure-rate reduction (36% greater) than reported in developed-country meta-analyses under comparable active-learning approaches](active-learning-mena-greater-failure-reduction-than-developed-countries.md) — related
 - [Active learning produces better student outcomes than lecture across STEM, including lower failure rates and higher test performance](active-learning-superior-to-lecture-stem.md) — related

@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A one-way ANOVA on posttest SGSES scores yielded a significant main effect of journaling condition (F(3,56)=46.94, p=.000), with omega squared = .061 described as a medium effect. [→ Baleghizadeh 2014](#baleghizadeh-2014)
+`q3 i?` A one-way ANOVA on posttest SGSES scores yielded a significant main effect of journaling condition (F(3,56)=46.94, p=.000). The article prints omega squared = .061, but its own ANOVA table gives about .70, so the size of the effect is uncertain. [→ Baleghizadeh 2014](#baleghizadeh-2014)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Baleghizadeh, S., & Mortazavi, M. (2014). The impact of different types of journ
 
 `q3 · i?` · `causal · r2`
 
-Experimental study with 60 upper-intermediate Iranian EFL learners randomly assigned to four conditions (NFC, TFC, PFC, NJC), 15 per condition. Posttest SGSES scores differed significantly across conditions: "the one-way ANOVA yielded a significant main effect of the experimental conditions F (3, 56) = 46.94" with ω² = .061 described as a medium effect.
+Experimental study with 60 upper-intermediate Iranian EFL learners randomly assigned to four conditions (NFC, TFC, PFC, NJC), 15 per condition. Posttest SGSES scores differed significantly across conditions: "the one-way ANOVA yielded a significant main effect of the experimental conditions F (3, 56) = 46.94" with ω² = .061 described as a medium effect, a figure that does not follow from the printed sums of squares (about .70).
 
 > "the one-way ANOVA yielded a significant main effect of the experimental conditions F (3, 56) = 46.94. The effect size, calculated using omega squared (ω²), was .061, indicating a medium effect."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed omega squared of .061 cannot be right: Table 1's sums of squares give about .70.
 
 ## Related Claims
 - [Non-collaborative reflective journaling without feedback still improves self-efficacy relative to no journaling](no-feedback-journaling-still-improves-self-efficacy.md) — a narrower finding that bears on this claim

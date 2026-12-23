@@ -43,10 +43,9 @@ Descriptive analysis of pre- and post-test scores in the quasi-experiment. The e
 > "the results from the pre and post-test results of the Control group were given, respectively, Pre-test (M= 2.22) and post-test (3.47)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed means disagree: experimental post-test 6.71 in the text and 6.41 in Tables 2-4, experimental pre-test 2.61 in the text and 2.28 in Table 3, and Table 2 transposes the control post-test and experimental pre-test (2.28 and 3.47).
 
 ## Related Claims
-- [DST-based instruction was reported to facilitate a conducive flipped-classroom learning environment in which student academic performance was enhanced](dst-facilitated-flipped-environment-performance.md) — related
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
 - [Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)](disney-nlp-gain-difference.md) — related
-- [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](online-pbl-higher-test-gains-chinese-engineering.md) — related
+- [In a practical Chinese course for engineering students, test scores rose significantly from pre-test to post-test with online PBL (+8.27) but not with traditional online teaching (+2.775); the difference in gains was not tested](online-pbl-higher-test-gains-chinese-engineering.md) — related

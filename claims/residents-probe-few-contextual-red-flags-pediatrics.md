@@ -48,4 +48,4 @@ Observational 4C coding of 51 covertly recorded pediatric visits (38 pre-feedbac
 ## Related Claims
 - [Residents' probing or contextualizing performance did not change significantly from pre-feedback to post-feedback visits after feedback based on covert audio analysis, in a single-group pre-post study](no-significant-change-after-audio-feedback.md) — related
 - [When residents probed a contextual red flag, the yield of actionable contextual information was high, but parents rarely revealed factors without a probe](probing-yields-contextual-information.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related

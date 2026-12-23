@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Autonomy alone cannot secure orthographic mastery: most children need explicit instruction about the orthographic system"
-description: "Autonomy alone cannot secure orthographic mastery: most children need explicit instruction about the orthographic system"
+title: "Autonomy alone cannot secure orthographic mastery: most children need instruction about the orthographic system"
+description: "Autonomy alone cannot secure orthographic mastery: most children need instruction about the orthographic system"
 id: orthographic-autonomy-requires-instruction
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Autonomy alone cannot secure orthographic mastery: most children need explicit instruction about the orthographic system
+# Autonomy alone cannot secure orthographic mastery: most children need instruction about the orthographic system
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`

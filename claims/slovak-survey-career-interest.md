@@ -51,9 +51,4 @@ Survey of 590 questionnaires (roughly 200 each year, 2013-2015) filled out by Sl
 - [Post-program surveys show most students felt more likely to pursue STEM, more comfortable in university labs, and found the program appropriately challenging](discovery-survey-attitudes-comfort-pursuit.md) — related
 - [Male and female students give very similar answers about the Masterclass activities themselves, differing mainly on interest in physics outside school](masterclass-satisfaction-similar-across-gender.md) — related
 - [Post-video soft matter interest and its growth differed by major: chemical and bio-engineering students were most interested, physical engineering students showed the largest improvement](soft-matter-interest-gains-vary-by-major.md) — related
-- In a streamlined ATLAS Z-path masterclass, three of four ASP students became newly interested in pursuing particle physics in graduate school after analyzing ATLAS data — related
-- Career plans stated after Masterclasses roughly align with current professions, with pronounced peaks in IT and physics and some respondents converging into physics or IT from other plans — related
-- Most former Masterclass respondents build careers outside science or R&D, most frequently in IT — related
-- More than 50% of Indian Astronomy Olympiad medalists over the past 25 years pursued a PhD in sciences or engineering — related
 - [Extra-curricular particle physics activities increased general interest in physics among students aged 16-19 in the UK and Germany](particle-physics-outreach-increases-student-interest.md) — related
-- [Most surveyed Grade 11 students preferred collaborative project-based learning and engineering-oriented activities](grade-11-students-prefer-collaborative-pbl.md) — related

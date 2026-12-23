@@ -46,5 +46,4 @@ Theoretical argument from the literature review: quantitative step-wise problem-
 
 ## Related Claims
 - [Students in mathematical sensemaking sections used calculation-concept crossover approaches more and generated more correct solutions than control students on three crossover assessment items](ms-instruction-more-crossover-and-correct-solutions.md) — a narrower finding that bears on this claim
-- Michael's classroom talk shows a commitment to external coherence between intuitive physical explanation and mathematical/graphical representations — related
 - [A high-performing engineering student who prioritizes sense-making experiences himself as a marginalized \"fringe\" member of his program because of his epistemological stance](sense-maker-fringe-identity-case.md) — related

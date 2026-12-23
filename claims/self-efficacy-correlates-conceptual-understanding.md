@@ -44,6 +44,7 @@ Pearson product-moment correlations between posttest conceptual understanding an
 > "The CFC method's data in the table above reveal that the conceptual understanding has a positive correlation with self-efficacy with r=.362* (p<.05)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 14 prints F(1,64)=11518.96 with p=.018 and partial eta squared .074 for the method effect on self-efficacy; these cannot all be right (.074 implies F of about 5.1). No claim quotes that F.
 
 ## Learner Variables
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — predictor: learners who differ on it differ in outcomes

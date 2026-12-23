@@ -47,4 +47,3 @@ Mann–Whitney U between-group comparisons at post-intervention (n = 10 IVR vs n
 ## Related Claims
 - [Exploratory post-intervention between-group differences favouring IVR on single-item motivation, experience and accessibility items appeared among students with prior clinical experience, but not in within-group tests](ivr-motivation-likert-between-group-experienced.md) — related
 - [Self-rated perspective-taking was higher after immersive VR than after a lecture only among students with clinical experience, a gap already present before the intervention](ivr-perspective-taking-between-group-experienced-pilot.md) — related
-- IVR participants reported high system usability, with mean System Usability Scale scores of 76.5 and 80.75 in the two IVR subgroups — related

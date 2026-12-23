@@ -50,4 +50,4 @@ Within the 'I can learn' technology, the article recommends organizing pupil act
 -
 
 ## Key Sources
-- Tatiana V. Sibgatullina and Olga G. Selivanova. (2016). Organizing Educational Activity of a Pupil on the Basis of Learning Technologies. International Journal of Environmental & Science Education, 11(13), 6056-6067. http://creativecommons.org/licenses/by/4.0/
+- Tatiana V. Sibgatullina and Olga G. Selivanova. (2016). Organizing Educational Activity of a Pupil on the Basis of Learning Technologies. International Journal of Environmental & Science Education, 11(13), 6056-6067. https://eric.ed.gov/?id=EJ1115531

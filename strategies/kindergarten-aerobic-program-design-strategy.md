@@ -40,8 +40,8 @@ The article distills design recommendations from its 12-month field program: wee
 
 ## Claims
 
-- [A 12-month structured aerobic morning-run program significantly improves cardiorespiratory endurance in preschoolers beyond natural maturation (large effect)](../claims/aerobic-morning-run-improves-cardiorespiratory-endurance-preschoolers.md) [+W]
-- [The aerobic intervention produced no additional gains beyond natural maturation in speed, strength, coordination, flexibility, balance, or body composition](../claims/aerobic-morning-run-null-effects-other-fitness-dimensions.md) [-W]
+- [Preschoolers in a kindergarten with a 12-month daily aerobic morning-run program gained more cardiorespiratory endurance than children in a comparison kindergarten (large difference)](../claims/aerobic-morning-run-improves-cardiorespiratory-endurance-preschoolers.md) [+W]
+- [Preschoolers in an aerobic morning-run program did not gain significantly more than a comparison kindergarten in speed, strength, coordination, flexibility, balance, or body composition](../claims/aerobic-morning-run-null-effects-other-fitness-dimensions.md) [-W]
 
 ## Related Strategies
 

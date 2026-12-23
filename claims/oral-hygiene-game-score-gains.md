@@ -43,7 +43,7 @@ Weekly game performance record sheets for the experimental group across 4 weeks 
 > "In the "Oral Hygiene Battle" game, scores increased progressively from week 1 to week 4, with week 4 scores being significantly higher than week 1 scores"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: motor items are rated 1 to 4, yet the total 'mean' is 4.17 to 4.33 while every item mean is below 4; F(1,58) = 8.15 is printed with P<.001 (it gives about .006); within-group t tests print 59 degrees of freedom for groups of 41 and 20.
 
 ## Related Claims
 - [The oral hygiene screening module showed a large pre-to-post knowledge gain (Cohen's d = 1.37)](oral-hygiene-screening-module-knowledge-gain.md) — related

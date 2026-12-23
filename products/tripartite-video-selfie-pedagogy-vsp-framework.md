@@ -22,8 +22,8 @@ A preparation–execution–evaluation framework developed to guide video-selfie
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Video-selfie pedagogy arms significantly improved gerontological assessment skill levels over time while conventional didactic teaching showed no significant change](../claims/vsp-training-improved-gerontological-assessment-skills.md) [+M]
-- [Difference-in-Difference analysis showed video-selfie pedagogy had a significantly positive effect on nursing students' attitudes toward gerontological assessment versus control, with the hybrid group showing the largest effect](../claims/vsp-did-improved-gerontological-assessment-attitudes.md) [+M]
+- [Observer-rated gerontological assessment skills rose over time in nursing students taught with video-selfie pedagogy, while students taught conventionally showed no significant change](../claims/vsp-training-improved-gerontological-assessment-skills.md) [+M]
+- [Nursing students taught with video-selfie pedagogy showed larger gains in self-rated attitudes toward gerontological assessment than a control group, with no significant difference between the hybrid and pure video-selfie groups](../claims/vsp-did-improved-gerontological-assessment-attitudes.md) [+M]
 
 ## Related Products and Programmes
 -

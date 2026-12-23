@@ -64,12 +64,12 @@ Within the same study the review reports high self-explainers (M=87 self-explana
 
 
 ## Related Claims
-- [Computer-delivered content-free prompts elicited effective self-explanations, with human and automatic prompting equally effective](computer-prompted-self-explanation-human-automatic-equivalent.md) — related
+- [College students gave self-explanations and learned under both human and automatic computer content-free prompting, with no difference between the two](computer-prompted-self-explanation-human-automatic-equivalent.md) — related
 - [Prompting eighth-graders to self-explain a biology text produced larger learning gains than reading the same text twice.](prompted-self-explanation-outperforms-rereading-biology.md) — related
 - [Among 12 students learning about the human circulatory system, at least 19 of 26 stable false beliefs about ontologically compatible concepts contradicted by a passage were removed from pre-test to post-test in one single-group pre-post study](compatible-misconceptions-not-robust-circulatory.md) — related
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — a broader claim this one bears on
 - [Students using a worked-example revised probability textbook improved more in probabilistic reasoning than students using the standard textbook](worked-example-textbook-improves-probability-learning.md) — related
-- [Content-free prompting increased typed self-explanations and both prompted groups improved their vocabularies](prompting-increases-typed-self-explanation-and-learning.md) — related
+- [Prompted students typed more self-explanations than unprompted students in a separate experiment, and both prompted groups scored higher on vocabulary after the session than before](prompting-increases-typed-self-explanation-and-learning.md) — related
 - [Automatic prompting was as effective as human prompting for learning with the computer interface](automatic-prompting-equivalent-to-human-prompting.md) — related
 - [Prompted self-explanation produced greater learning gains than prompted talking aloud.](self-explaining-beats-talking-aloud.md) — related

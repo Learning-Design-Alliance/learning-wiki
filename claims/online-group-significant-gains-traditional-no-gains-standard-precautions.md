@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Within-group paired comparisons showed statistically significant knowledge and attitude gains in the online education group but no statistically significant improvement in the traditional learning group.
-description: Within-group paired comparisons showed statistically significant knowledge and attitude gains in the online education group but no statistically significant improvement in the traditional learning group.
+title: "Knowledge of standard precautions rose by the same 2.8 points in an online group and a traditional lecture group, and attitude scores rose in both, although the article reports only the online gains as significant"
+description: "Knowledge of standard precautions rose by the same 2.8 points in an online group and a traditional lecture group, and attitude scores rose in both, although the article reports only the online gains as significant"
 id: online-group-significant-gains-traditional-no-gains-standard-precautions
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Within-group paired comparisons showed statistically significant knowledge and attitude gains in the online education group but no statistically significant improvement in the traditional learning group.
+# Knowledge of standard precautions rose by the same 2.8 points in an online group and a traditional lecture group, and attitude scores rose in both, although the article reports only the online gains as significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` The online education group improved significantly from pre-test to post-test in both knowledge and attitude domains. [→ AL-Mugheed K 2022](#al-mugheed-k-2022)
-`q3 i?` The traditional learning group showed no statistically significant pre-test to post-test improvement in knowledge or attitude. [→ AL-Mugheed K 2022 (2)](#al-mugheed-k-2022-2)
+`q3 i?` The article reports no statistically significant improvement in the traditional group, although its knowledge rose 2.8 points and its attitude score 3.2 points. [→ AL-Mugheed K 2022 (2)](#al-mugheed-k-2022-2)
 
 ## Evidence
 
@@ -56,15 +56,15 @@ AL-Mugheed K, Bayraktar N, Al-Bsheish M, AlSyouf A, Aldhmadi BK, Jarrar M, Alkha
 
 `q3 · i?` · `causal · r2`
 
-Paired t-test within the traditional learning group (N = 59): knowledge moved from M = 9.5±2.4 to 12.3±1.1 (p = 0.10) and attitude from 6.1±1.4 to 9.3±2.5 (p = 0.15); "the paired t-test showed no statistically significant improvement".
+Paired t-test within the traditional learning group (N = 59): knowledge moved from M = 9.5±2.4 to 12.3±1.1 (p = 0.10) and attitude from 6.1±1.4 to 9.3±2.5 (p = 0.15); "the paired t-test showed no statistically significant improvement". Rises of this size with these standard deviations in 59 students cannot give these p values, so the test result is not reliable.
 
 > "knowledge domain pretest (M = 9.5±2.4, posttest M = 12.3±1.1 p = 0.10), and attitude domain pretest (M = 6.1±1.4, posttest M = 9.3±2.5 p = 0.15) in the traditional learning group, the paired t-test showed no statistically significant improvement"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: the traditional group's paired tests (n = 59) give p = 0.10 for 9.5±2.4 to 12.3±1.1, p = 0.15 for 6.1±1.4 to 9.3±2.5 and p = 0.23 for 5.4±1.6 to 9.3±2.3, where t would exceed 6 in each case; the pretest attitude p is 0.13 in the text and 0.013 in Table 2.
 
 ## Related Claims
 - [Online Education Higher Posttest Knowledge Attitude Standard Precautions](online-education-higher-posttest-knowledge-attitude-standard-precautions.md)
-- [Within-group paired comparisons showed statistically significant improvement in all compliance domains for the game-based virtual reality phone application group but no statistically significant improvement for the traditional laboratory class group.](game-based-vr-significant-compliance-gains-traditional-lab-no-gains.md) — related
+- [Observed compliance with standard precautions rose in both groups, and by more with a game-based virtual reality phone application (23.5 to 42.1) than with a traditional laboratory class (20.1 to 31.6)](game-based-vr-significant-compliance-gains-traditional-lab-no-gains.md) — related
 - [All three instructional groups showed significant pre- to post-class quiz improvements with no statistically significant between-group difference in knowledge gains](equal-quiz-gains-across-srp-teaching-groups.md) — reports the opposite
 - [Within-group gains over time occurred in both groups for academic performance, but only the embodied learning group showed significant within-group gains in attitudes and self-efficacy.](el-within-group-gains-three-outcomes.md) — related

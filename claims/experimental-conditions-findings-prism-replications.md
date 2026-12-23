@@ -46,4 +46,3 @@ Author's report of practical findings emerging during the students' replications
 
 ## Related Claims
 - [Physical environment elements — sunlight, nature views, temperature, and lighting — affect learning](physical-environment-affects-learning.md) — related
-- High room illumination is detrimental to learning from rear-projected film, mainly when learners sit at extreme angles to or distances from the screen — related

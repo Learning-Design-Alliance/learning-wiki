@@ -42,7 +42,7 @@ Self-reported design-journal and interview data from the classroom teacher (Teac
 > "The teacher reported that the entire design process took approximately 4 h, significantly less than estimated time for creating original digital stories from scratch (typically 8–10 h based on teacher’s prior experience)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree with one another: posttest means 8.13 (1.19) vs 6.47 (1.60) with n = 15 per group give t = 3.2, not the printed 4.56 (d = 1.18 is consistent with the means); 12/15 vs 9/15 gives chi-square 1.4, not 2.14; and an SEM with 165 df on N = 30 with chi-square/df = 1.89 implies RMSEA of about 0.17, not the printed 0.038, so the SEM claim's fit cannot be right.
 
 ## Related Claims
 - [The mathematics teacher viewed digital storytelling positively as attention-grabbing but found story preparation difficult and time-consuming](teacher-positive-but-preparation-time-consuming.md) — a broader claim this one bears on

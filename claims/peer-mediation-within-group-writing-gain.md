@@ -45,6 +45,5 @@ Paired-samples t-test within the peer-assisted mediation group (n = 30) comparin
 
 
 ## Related Claims
-- [Peer-assisted mediation within dynamic assessment produced significantly greater writing development than tutor-intervention for intermediate EFL learners.](peer-mediation-beats-tutor-intervention-writing.md) — a broader claim this one bears on
-- [The peer-assisted mediation group outperformed the tutor-intervention group across the ten treatment-session writing assignments.](peer-mediation-outperformed-across-sessions.md) — related
+- [A peer-assisted mediation class scored higher than a tutor-intervention class on a writing posttest, but it had also started higher](peer-mediation-beats-tutor-intervention-writing.md) — a broader claim this one bears on
 - [Tutor-intervention did not produce a statistically significant improvement in writing scores from pretest to posttest within the tutor group.](tutor-intervention-no-significant-writing-gain.md) — related

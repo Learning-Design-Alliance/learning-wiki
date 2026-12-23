@@ -46,8 +46,6 @@ Single-group pre- and post-test in two vocational classes (a convenience sample 
 Problems in the article itself, found on checking this page against it: Table 2's printed item totals do not match its response counts (item 2: the counts give 391, printed 400; item 3: 412, printed 420), and strongly positive correlations (0.80 to 0.92) sit beside negative path coefficients for the same variables.
 
 ## Related Claims
-- The AI-powered NLP digital assistant achieved a System Usability Scale score of 71.05, which the study interprets as good usability, among 100 Indonesian vocational school students. — related
-- The authors interpret the usability and learning-gain results as reflecting enhanced conceptual understanding, engagement, and motivation among vocational students. — related
 - [AI-powered simulated patient practice with automated rubric-based feedback: medical students' headache history-taking OSCE scores rose from pre-test to post-test in a single-group pre-post study](aisp-cortex-improves-headache-osce-scores.md) — related
 - [CRI-HT scores rose from pre-test to post-test after AI-powered simulated patient practice, in one uncontrolled pre-post study](aisp-cortex-improves-cri-ht-reasoning.md) — related
 - [Third-year medical students' OSCE scores improved significantly in all assessed domains after a six-month self-directed e-learning course](e-learning-course-improved-osce-scores-all-domains.md) — related

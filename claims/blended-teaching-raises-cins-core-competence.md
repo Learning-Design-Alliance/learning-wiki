@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Blended teaching raised overall nursing core competence (CINS) relative to usual teaching
-description: Blended teaching raised overall nursing core competence (CINS) relative to usual teaching
+title: "Blended teaching raised nursing students' self-rated core competence (CINS) relative to usual teaching"
+description: "Blended teaching raised nursing students' self-rated core competence (CINS) relative to usual teaching"
 id: blended-teaching-raises-cins-core-competence
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Blended teaching raised overall nursing core competence (CINS) relative to usual teaching
+# Blended teaching raised nursing students' self-rated core competence (CINS) relative to usual teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After the course, the experimental group's overall CINS score was significantly higher than the control group's, with no pre-intervention difference. [→ Jiayuan Zhang 2022](#jiayuan-zhang-2022)
+`q3 i?` After the course, the experimental group's overall self-rated CINS score was significantly higher than the control group's, with no pre-intervention difference. [→ Jiayuan Zhang 2022](#jiayuan-zhang-2022)
 
 ## Evidence
 
@@ -42,9 +42,9 @@ RCT comparing the Chinese CINS scale (38 items, 6 dimensions, Cronbach's alpha 0
 > "After the course, the overall CINS score and scores of all dimensions in the experimental group were higher than those in the control group, with statistically significant differences between the two groups ( p < 0.05), as shown in Table 1"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints the learning strategies row the wrong way round (experimental 47.60, control 49.28); the printed totals add up only if the two values are swapped, which agrees with the text. The article also names a paired t-test for two independent groups of 64 and 59.
 
 ## Related Claims
 - [A flipped classroom approach produces greater pre-to-post gains than traditional teaching in overall self-evaluated core nursing competencies in an RN-to-BSN adult-health nursing course](flipped-classroom-greater-secc-gains-adult-health-nursing.md) — related
-- [Blended teaching raised self-directed learning ability (SDLINS) overall and on all five dimensions](blended-teaching-raises-sdlins-self-directed-learning.md) — related
-- [Blended teaching significantly enhances college students’ overall English proficiency by 9.2% relative to traditional teaching](blended-teaching-9-percent-overall-efl-gain.md) — related
+- [Blended teaching raised nursing students' self-rated self-directed learning (SDLINS) overall and on all five dimensions](blended-teaching-raises-sdlins-self-directed-learning.md) — related
+- [College students in a blended English course scored about 9.2% higher on overall English proficiency (CET6) than students taught traditionally, after controls for prior scores](blended-teaching-9-percent-overall-efl-gain.md) — related

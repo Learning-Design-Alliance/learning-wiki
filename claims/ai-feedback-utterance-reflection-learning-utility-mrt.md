@@ -50,4 +50,4 @@ Micro-randomized trial in a graduate psychotherapy course (n=25, 5 weeks), with 
 - [Students who continued feedback conversations with ChatGPT perceived more utility in AI feedback than one-shot users](continued-ai-conversations-linked-to-perceived-utility.md) — related
 - [Participation in the short INSIGHT training session is associated with a significant pre-post increase in teachers’ perceived usefulness of AI-based technologies](insight-training-increases-perceived-usefulness-ai.md) — related
 - [AI-generated feedback significantly improves counselors' responses to client resistance in a controlled experiment](ai-feedback-improves-counselor-responses-experiment.md) — related
-- [Students valued critically engaging with AI feedback over accepting it, and 47% wished they could choose which utterances to reflect on](student-agency-over-reflection-utterances.md) — related
+- [Six of 10 students using AI feedback with utterance reflection valued critically engaging with it rather than accepting it, and 7 of 15 using utterance reflection without feedback wished they could choose the utterances](student-agency-over-reflection-utterances.md) — related

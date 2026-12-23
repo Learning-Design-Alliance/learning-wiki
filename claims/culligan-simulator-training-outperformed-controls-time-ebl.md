@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a non-randomized trial, surgeons trained to proficiency on the da Vinci Skills Simulator outperformed controls in operative time and estimated blood loss, with no significant difference in GOALS scores
-description: In a non-randomized trial, surgeons trained to proficiency on the da Vinci Skills Simulator outperformed controls in operative time and estimated blood loss, with no significant difference in GOALS scores
+title: "In a non-randomized trial, robot-naive surgeons trained on the da Vinci Skills Simulator and in a pig laboratory outperformed four robot-credentialed surgeons in operative time and estimated blood loss, with no significant difference in GOALS scores"
+description: "In a non-randomized trial, robot-naive surgeons trained on the da Vinci Skills Simulator and in a pig laboratory outperformed four robot-credentialed surgeons in operative time and estimated blood loss, with no significant difference in GOALS scores"
 id: culligan-simulator-training-outperformed-controls-time-ebl
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# In a non-randomized trial, surgeons trained to proficiency on the da Vinci Skills Simulator outperformed controls in operative time and estimated blood loss, with no significant difference in GOALS scores
+# In a non-randomized trial, robot-naive surgeons trained on the da Vinci Skills Simulator and in a pig laboratory outperformed four robot-credentialed surgeons in operative time and estimated blood loss, with no significant difference in GOALS scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The intervention group of 14 RAS-naive credentialed gynaecological surgeons trained on the dVSS significantly outperformed the 4-surgeon control group in operative time and estimated blood loss, but mean GOALS scores did not differ significantly. [→ Schmidt MW 2021](#schmidt-mw-2021)
+`q2 i?` The intervention group of 14 RAS-naive credentialed gynaecological surgeons trained on the dVSS and in a standardized pig laboratory significantly outperformed a control group of 4 surgeons already credentialed in RAS in operative time and estimated blood loss, but mean GOALS scores did not differ significantly. [→ Schmidt MW 2021](#schmidt-mw-2021)
 
 ## Evidence
 
@@ -45,9 +45,8 @@ Non-randomized controlled trial (Table 3) with 18 credentialed gynaecological su
 
 
 ## Related Claims
-- [Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance](rcts-no-significant-difference-vr-trained-versus-controls.md) — related
+- [Two randomized trials found no significant difference in operative performance between surgeons or students trained on a robotic VR simulator and controls, who had no further training in one trial and trained on the real robot in the other](rcts-no-significant-difference-vr-trained-versus-controls.md) — related
 - [Surgeons trained on the dVSS tubes task were significantly faster at creating vesicourethral anastomosis than untrained controls, with no other differences](wang-dvss-training-faster-anastomosis.md) — related
-- Conversion to open surgery was associated with substantially increased blood loss and operative time, and Pringle maneuver use with reduced blood loss — related
 - [Blood loss, transfusion, and conversion outcomes remained low and did not change significantly across the learning curve](blood-loss-transfusion-stable-across-lrp-learning-curve.md) — related
 - [VR-training group outperforms controls on dVSS simulator objective scores for most tasks](dvss-objective-scores-training-group-outperforms.md) — related
 - [In one uncontrolled pre-post study, the volume of simulated blood lost while controlling haemorrhage fell from pre-test to post-test after training with the task simulator and rose at three months but remained below baseline](task-simulator-reduces-blood-volume-lost.md) — related

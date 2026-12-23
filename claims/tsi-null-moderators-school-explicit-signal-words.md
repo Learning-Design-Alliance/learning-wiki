@@ -37,13 +37,13 @@ Hebert, M., Bohaty, J. J., Nelson, J. R., & Brown, J. (2016). The effects of tex
 
 `q3 · i?` · `quant-synthesis · r3`
 
-Meta-regression null results (RQ1b): the review reports the coefficients "were all non-significant", indicating comparable effects across elementary and secondary grades. No effect sizes are printed for these moderators.
+Meta-regression null results (RQ1b): the review reports the coefficients "were all non-significant", indicating comparable effects across elementary and secondary grades. Table 6 prints the coefficients: school level B = 0.07 (p = .584), explicit instruction B = -0.24 (p = .105), signal words B = 0.09 (p = .542).
 
 > "In this model, the coefficients for school level, explicit instruction, and signal words were all non-significant. For school level, the non-significant coefficient indicates that TSI is equally effective across both elementary and secondary grade levels."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The untaught-structure transfer result is called non-significant in the text, but Table 8 prints p = .048 with a 95% CI of 0.007 to 1.23, and the abstract calls it effective. The text also gives 45 studies for a pooled estimate that Table 5 bases on 40.
 
 ## Related Claims
 - [Effects of text structure instruction are significantly smaller when compared to competing comprehension instruction than to business-as-usual](tsi-effects-tempered-competing-treatments.md) — related
-- [Teaching more text structures and including writing each increase the effect of text structure instruction](tsi-moderators-structures-and-writing.md) — related
+- [Text structure instruction shows larger effects in studies that teach more text structures and in studies that include writing](tsi-moderators-structures-and-writing.md) — related

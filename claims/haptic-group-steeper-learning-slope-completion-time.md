@@ -66,6 +66,6 @@ Descriptive model-based predictions from the LMM learning curves, which the arti
 ## Related Claims
 - [The haptic-feedback group showed a larger reduction in errors across VR training sessions than the no-haptic group](haptic-group-steeper-error-reduction.md) — related
 - [Novices training in VR without haptic feedback outperform the haptic-feedback group on completion time across all nine training sessions on the bimanual Ring Transfer task](vr-training-nc-outperforms-hc-all-sessions.md) — related
-- [Visual-haptic feedback slows task completion: the visual-haptic group performed the task significantly slower than the control and visual groups during training](visual-haptic-feedback-slows-completion.md) — related
+- [The visual-haptic feedback group completed the VR task more slowly than the control and visual groups during training, a gap the authors trace mainly to a difference already present before training](visual-haptic-feedback-slows-completion.md) — related
 - [Participants trained under AR guidance acquired correct welding skills more rapidly, with a significantly steeper learning curve](ar-steeper-learning-curve.md) — related
 - [Haptic feedback produced no measurable advantage over no-haptic training in transfer to the physical task, and physical-setup error rates showed no significant effects](no-hc-nc-transfer-difference.md) — related

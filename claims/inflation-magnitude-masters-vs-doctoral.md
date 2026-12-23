@@ -69,4 +69,3 @@ In the discussion, the authors report a printed correlation of r = −.48 betwee
 - [Graduate GPAs increased over time even after controlling for student prior ability, providing preliminary evidence of graduate grade inflation](graduate-grade-inflation-after-ability-controls.md) — a broader claim this one bears on
 - [Grade distributions compressed upward, with a growing proportion of students obtaining the maximum 4.0 grade in recent years](grade-distribution-compression-toward-4-0.md) — related
 - [Bayesian multilevel ordinal models confirm the upward GPA trend, with cumulative odds of a higher GPA category 43% greater for 2020 than 1999 admits](ordinal-model-confirms-upward-gpa-trend.md) — related
-- Grade-inflation trajectories varied substantially across academic programs, with some programs showing downward trends and no systematic STEM versus non-STEM differences — related

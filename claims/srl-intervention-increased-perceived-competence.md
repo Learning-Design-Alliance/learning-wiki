@@ -69,7 +69,7 @@ Pairwise comparisons following the repeated-measures MANOVA showed that "student
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Fourth-grade students gained in child-reported self-regulation and teacher-reported emotional control, but teacher-reported sociability favored the comparison group](fourth-grade-self-regulation-emotional-control-gains.md) — related
+- [Fourth-grade program students changed more favorably than the comparison group on child-reported self-regulation and teacher-reported emotional control, but teacher-reported sociability favored the comparison group](fourth-grade-self-regulation-emotional-control-gains.md) — related
 - [A teacher-implemented SRL narrative intervention increases elementary students' perceived competence relative to a comparison group, with a small effect size](srl-narrative-intervention-increases-perceived-competence.md) — possibly the same claim (merge candidate)
 - [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](srl-intervention-no-autonomy-relatedness-gains.md) — related
 - [The teacher-implemented SRL narrative intervention increases all four dimensions of classroom engagement (behavioral, emotional, cognitive, agentic) with small-to-medium effects](srl-intervention-increases-four-engagement-dimensions.md) — related

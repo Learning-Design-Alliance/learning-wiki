@@ -48,4 +48,3 @@ ANCOVA of Zhang and Li's autonomy questionnaire in the quasi-experimental study.
 - [Flipped teaching significantly increases self-directed learning of female high school EFL students](flipped-teaching-increases-efl-self-directed-learning.md) — related
 - [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related
 - [Flipped model of instruction has a significant positive effect on Iranian EFL learners' reading comprehension](flipped-instruction-improves-efl-reading-comprehension.md) — related
-- [The reported effect of the Camtasia-supported flipped program on self-achievement was very large (η² = 0.9795, d = 13.62)](camtasia-flipped-eta-squared-effect-size.md) — related

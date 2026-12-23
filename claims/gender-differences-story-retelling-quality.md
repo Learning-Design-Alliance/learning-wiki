@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Girls showed weak-to-moderate advantages over boys on some story retelling quality measures at follow-up
-description: Girls showed weak-to-moderate advantages over boys on some story retelling quality measures at follow-up
+title: "Girls and boys did not differ significantly in story retelling at one-year follow-up, though girls' total story quality was higher at a marginal level (g = 0.47)"
+description: "Girls and boys did not differ significantly in story retelling at one-year follow-up, though girls' total story quality was higher at a marginal level (g = 0.47)"
 id: gender-differences-story-retelling-quality
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Girls showed weak-to-moderate advantages over boys on some story retelling quality measures at follow-up
+# Girls and boys did not differ significantly in story retelling at one-year follow-up, though girls' total story quality was higher at a marginal level (g = 0.47)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -47,5 +47,5 @@ Descriptive gender comparison (Table 3) of 1-year follow-up narrative outcomes i
 ## Related Claims
 - [Girls scored significantly higher than boys on writing quality, handwriting fluency, and attitude toward writing](girls-outperform-boys-on-grade-2-writing-measures.md) — related
 - [Girls show early EF and ToM advantages, but the EF advantage diminishes with age while the ToM advantage persists](gender-advantage-ef-diminishes-tom-persists.md) — related
-- [Total story quality showed a marginally significant benefit of RRR over the control condition at one-year follow-up](rrr-marginal-story-quality-benefit.md) — related
+- [Total story quality was not significantly higher in the RRR condition than in the control condition at one-year follow-up (p = 0.087)](rrr-marginal-story-quality-benefit.md) — related
 - [One year after a 6-week parent program, children in the RRR condition recalled more of a story's propositions in a retell than children in the activity-based control condition (g = 0.61)](rrr-one-year-story-memory-benefit.md) — related

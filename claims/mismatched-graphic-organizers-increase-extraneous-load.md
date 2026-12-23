@@ -79,7 +79,6 @@ Well-aligned organizers and advance organizers can support learning — see [Adv
 - [Typical verbal achievement tests may underestimate students' subject-matter knowledge because of a mismatch between the test's symbolic form and students' symbolic encoding](verbal-achievement-tests-may-underestimate-via-symbolic-mismatch.md) — related
 - [Subjects with a more developed schema for a body of knowledge show higher recall for materials related to that knowledge](developed-schema-higher-recall.md) — related
 - [The finding that single-discipline course takers perform as well as peers despite instruction-assessment mismatch runs counter to prevailing alignment assumptions](alignment-assumption-complicated-by-growth-findings.md) — related
-- The webinar presents glyphs, pictographs, bar graphs, and Google Forms as ways for K-2 students to collect and analyze data. — related
 - [Teams with part-task congruent tools adjusted their representations across phases—broad causal representations first, then more selective algebraic specification—unlike single-tool teams](matched-tools-phase-appropriate-representations.md) — a narrower finding that bears on this claim
 - [Cognitive load theory may help identify mismatches between representational schemes and the execution of (sub)tasks in CSCL](clt-identifies-representation-task-mismatches.md) — related
 - [Better diagrammatic reasoners sort external representations into fewer, more cohesive and more accurately named categories than poorer diagrammatic reasoners](card-sort-diagrammatic-reasoning-differences.md) — related

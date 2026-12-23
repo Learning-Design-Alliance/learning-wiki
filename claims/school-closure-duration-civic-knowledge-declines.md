@@ -53,6 +53,4 @@ Separate regression model from the same fixed-effects analysis of ICCS 2016/2022
 - [Lockdown stringency and school closure duration are associated with greater declines in student trust in civic institutions](lockdown-trust-civic-institutions-declines.md) — related
 - [Lockdown measures are positively associated with expected political participation but show null or negative associations with expected electoral participation](lockdown-political-up-electoral-null-negative.md) — related
 - [Stricter, longer lockdowns are associated with increases (or smaller declines) in students' expected protest participation, strongest for legal protest](lockdown-protest-participation-increases.md) — related
-- Robustness of the lockdown-civic outcome associations varies by outcome, with legal protest and trust/closure results most consistent — related
 - [The COVID cohort scored significantly lower than the control cohort across the whole study duration](covid-cohort-lower-overall-reading-fluency-group-effect.md) — related
-- Whether longer school closures cause larger learning deficits remains an open question requiring cross-country comparison — related

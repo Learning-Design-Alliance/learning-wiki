@@ -51,5 +51,5 @@ Problems in the article itself, found on checking this page against it: The N-Ga
 - [PBL interns report higher self-efficacy, instructional satisfaction, and perceived critical-thinking improvement than lecture-taught interns](pbl-self-evaluated-learning-gains-esophageal.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
 - [Students taught with a structured AI-supported writing workflow rated their own digital critical thinking and AI literacy much higher at posttest than traditionally taught students](structured-ai-workflow-dcts-gains-efl.md) — related
-- [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related
+- [Normalized gain for the VR class was 0.5 (medium category) and was low for the conventional class, printed as 0.2 in the text and 0.02 in the table](vr-medium-n-gain-medium-vs-control-low.md) — related
 - [The chatbot class's average normalized gain in critical thinking was 37.8%, against 29.6% in the conventionally taught class, over four sessions](chatbot-group-moderate-n-gain-critical-thinking.md) — related

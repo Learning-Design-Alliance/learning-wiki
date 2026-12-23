@@ -47,4 +47,3 @@ In-person usability testing in which 14 stroke rehabilitation clinicians navigat
 
 
 ## Related Claims
-- All 14 tested clinicians were very or extremely satisfied with StrokEngine's layout/organization, content quality and clinical relevance, and stated they were likely to use it in the future — related

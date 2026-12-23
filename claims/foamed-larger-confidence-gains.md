@@ -66,5 +66,5 @@ Secondary self-report outcome on ACS treatment decisions: 61.4% (27/44) of FOAMe
 ## Related Claims
 - [A 30-minute FOAMed self-learning session produces greater short-term gains in text-based ACS clinical decision-making than print-based materials among emergency care providers](foamed-greater-gains-acs-decision-making.md) — related
 - [A 30-minute self-learning session with curated FOAMed videos and podcast produces greater short-term gains in high-risk ACS ECG interpretation accuracy than print-based materials among emergency care providers](foamed-greater-gains-acs-ecg-interpretation.md) — related
-- [A single 30-minute self-learning session significantly improves high-risk ACS ECG interpretation and decision-making knowledge in both format groups](thirty-minute-self-learning-improves-acs-knowledge.md) — related
+- [Emergency care providers' scores on high-risk ACS ECG interpretation and decision-making items rose after a single 30-minute self-learning session in both format groups](thirty-minute-self-learning-improves-acs-knowledge.md) — related
 - [High self-reported confidence in ECG interpretation strongly predicts actual competency (AOR up to 9.10)](self-confidence-predicts-ecg-competency.md) — related

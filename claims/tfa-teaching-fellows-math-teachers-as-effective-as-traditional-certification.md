@@ -57,9 +57,6 @@ A large-scale random assignment study of secondary school math teachers compared
 - [Teach For America teachers had no impact on student reading achievement](tfa-no-reading-achievement-impact.md) — related
 - [TFA corps members hired in the first two years of the i3 scale-up were as effective as other teachers in the same high-poverty schools in teaching reading and math](tfa-i3-scale-up-teachers-as-effective-as-peers-high-poverty-schools.md) — related
 - [Secondary math students taught by Teaching Fellows teachers had test scores similar to peers taught by traditional-route teachers](teaching-fellows-secondary-math-similar-traditional.md) — possibly the same claim (merge candidate)
-- Within-school random assignment studies such as the TFA evaluation are challenging but may be feasible and generate useful evidence — related
-- The authors propose creating America's Teacher Corps through federal legislation to recognize highly effective K-12 public school teachers — related
-- Students of TFA teachers did not perform significantly differently from students of other under-certified teachers — related
 - [Study designs that randomly assign students within schools involve trade-offs, illustrated by the Teach For America evaluation experience](within-school-randomization-trade-offs-tfa.md) — related
 - [Teach For America teachers had no impacts on other outcomes such as attendance, promotion, or disciplinary incidents](tfa-no-impacts-attendance-promotion-discipline.md) — related
 - [No type of teacher certification shows an appreciable advantage for preschool to 12th grade student achievement](teacher-certification-type-negligible-effects.md) — a broader claim this one bears on

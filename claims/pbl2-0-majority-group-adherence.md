@@ -45,5 +45,4 @@ Post-course survey of the Brain and Mind course PBL 2.0 implementation; 98 of 10
 
 
 ## Related Claims
-- Implementation fidelity and global instructional quality were high across the intervention's instructional components — related
 - [Anesthesiology residents self-report higher familiarity with and adherence to the ASA DAA than they demonstrate in a simulated OOOR emergency](daa-self-reported-familiarity-exceeds-simulated-adherence.md) — related

@@ -62,4 +62,4 @@ Post-intervention focus group interviews on perceived changes in teaching. Stude
 ## Related Claims
 - [Student-focused noticing marginally increased (Cohen's d = 0.43) while teacher-focused codes showed no change (d = 0.06)](blair2024-student-focused-increase-teacher-flat.md) — related
 - [The teachers-as-writers intervention changed teachers’ identities and classroom practice and improved students’ motivation and confidence, but did not improve student writing quality](writing-residential-motivation-gain-no-quality-gain.md) — related
-- [A contrasting cases activity shifted the focus of preservice teachers' video noticing from teacher-focused to student-focused codes (significant time × subject-focus interaction)](blair2024-noticing-time-subject-focus-interaction.md) — related
+- [After a contrasting cases activity, preservice teachers' student-focused and teacher-focused video noticing changed differently, in one group with no comparison](blair2024-noticing-time-subject-focus-interaction.md) — related

@@ -85,7 +85,6 @@ Fixed-effect analysis of the same 35 studies quantified between-study inconsiste
 ## Related Claims
 
 - [Gen-AI has a moderate positive overall effect on students' higher-order thinking (g = 0.609) across 29 experimental and quasi-experimental studies](genai-moderate-positive-effect-hot.md) — related
-- ChatGPT-enhanced instruction produced significantly higher overall post-test achievement in Grade 12 Quantum Theory than traditional teaching, with a large effect size (η² > 0.14) — a narrower finding that bears on this claim
 - [ITS produce significant positive effects at all grade levels and in almost all subject domains evaluated, with exceptions such as chemistry](its-effects-across-grades-subjects-prior-knowledge.md) — a narrower finding that bears on this claim
 - [AI-supported instruction is most effective at the high school level, with between-level differences statistically significant](ai-effect-highest-high-school-level.md) — a narrower finding that bears on this claim
 - [Interventions lasting one to two months show the largest effect, and effects do not increase consistently with longer duration](ai-effect-duration-one-to-two-months-peak.md) — a narrower finding that bears on this claim
@@ -105,6 +104,5 @@ Fixed-effect analysis of the same 35 studies quantified between-study inconsiste
 - [AI yields overall learning gains that are attenuated or negative for higher-order skills, and decline under prolonged or substitutive use](ai-learning-gains-attenuated-higher-order-skills.md) — related
 - [GenAI-integrated instruction yields higher expert-rated design outcomes than traditional instruction in a six-week randomized illustration course](genai-integrated-instruction-higher-expert-rated-design-outcomes.md) — a narrower finding that bears on this claim
 - [Smartphone-based VR instruction raises STEM achievement, transfer of learning, and four-week retention over traditional instruction in rural secondary schools](smartphone-vr-achievement-transfer-retention-rural-stem.md) — a narrower finding that bears on this claim
-- AI chatbots improve student engagement in under-resourced rural schools, supporting equitable technology-enhanced learning — a narrower finding that bears on this claim
 - [High school students rated their science experiences more positively on all five subdomains after a six-lesson AI chatbot-integrated unit than before it (overall d = 0.85), with no control group](chatbot-instruction-improved-science-positive-experiences.md) — a narrower finding that bears on this claim
 - [Vocational students using a WhatsApp-integrated Meta AI chatbot scored significantly higher on critical thinking than students receiving conventional instruction](whatsapp-meta-ai-chatbot-raises-vocational-critical-thinking.md) — a narrower finding that bears on this claim

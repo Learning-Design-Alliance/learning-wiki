@@ -46,8 +46,6 @@ The review reports, citing Hubble et al, a meta-analysis of 56 studies in which 
 
 
 ## Related Claims
-- Only 20% of surveyed ground paramedics had ever attempted cricothyrotomy, and 76% of those who had were providers with greater than 10 years of experience — related
 - [Among surveyed paramedics with five or more years of experience, 56% reported only 0–1 hours per year of practical cricothyrotomy training in the past five years](paramedics-report-minimal-practical-cricothyrotomy-training-hours.md) — related
 - [Most surveyed paramedics (73%) did not report being well trained to perform cricothyrotomy, and only 40% felt confident they could correctly perform it on a first attempt](paramedics-self-perceived-cricothyrotomy-competency-low.md) — related
-- Half of surveyed paramedics able to recall reported receiving proficiency verification for cricothyrotomy within the past five years — related
 - [The survey found no uniform continuing-education requirements for paramedic airway skills, with training and skills re-verification varying by state and medical director](paramedic-continuing-education-variable-no-required-elements.md) — related

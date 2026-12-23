@@ -61,4 +61,3 @@ Centrality measures (betweenness, closeness, strength, expected influence) compu
 
 ## Related Claims
 - [Perceived behavioral control scored lowest (m = 3.85) and behavioral intention highest (m = 4.76) among the eight IQIB-ECEC dimensions](iqib-ecec-dimension-means-pbc-lowest.md) — related
-- Prior comparative evidence shows small intention–norm and intention–control associations and a TPB model significant in Thailand but not South Africa — related

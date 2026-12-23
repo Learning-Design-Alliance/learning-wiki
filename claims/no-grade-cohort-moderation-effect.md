@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The class-adjusted intervention difference did not vary across the five grade cohorts (Grades 2–6)
-description: The class-adjusted intervention difference did not vary across the five grade cohorts (Grades 2–6)
+title: "No evidence was found that the difference associated with a rhythm–coordination rope-skipping programme varied across Grades 2–6"
+description: "No evidence was found that the difference associated with a rhythm–coordination rope-skipping programme varied across Grades 2–6"
 id: no-grade-cohort-moderation-effect
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# The class-adjusted intervention difference did not vary across the five grade cohorts (Grades 2–6)
+# No evidence was found that the difference associated with a rhythm–coordination rope-skipping programme varied across Grades 2–6
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

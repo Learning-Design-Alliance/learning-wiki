@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` There was a significant main effect of learning strategy on students' performance among blended learning, e-learning and control groups, favouring blended learning. [→ Gambari 2017](#gambari-2017)
+`q2 i?` There was a significant main effect of learning strategy on students' performance among blended learning, e-learning and control groups, favouring blended learning over traditional teaching; blended learning did not differ significantly from e-learning (p = 0.129). [→ Gambari 2017](#gambari-2017)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Quasi-experimental pretest-posttest control group study of 85 undergraduates in 
 > "As illustrated in Table 3, there was a significant main effect of learning strategy on students’ performance, F (1, 81) = 10.641, p < 0.05."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article is inconsistent: the text gives the main effect as F(1, 81) = 10.641 while Table 3 prints F = 8.508 with 2 df, and the abstract says 30 students and a Scheffe test where the study reports 85 students and a Sidak test.
 
 ## Related Claims
 - [Sidak post hoc tests showed blended learning and e-learning each significantly outperformed traditional teaching, but did not differ significantly from each other](sidak-posthoc-blended-elearning-traditional.md) — related

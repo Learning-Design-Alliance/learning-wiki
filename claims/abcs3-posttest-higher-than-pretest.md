@@ -47,7 +47,6 @@ Within-group pre/post comparison: all 60 full-category participants took the sam
 ## Related Claims
 - [Medical students' immunization-schedule knowledge scores rose from before to after an extracurricular vaccination seminar for all age categories in one uncontrolled pre-post study (p < 0.001)](vaccination-seminar-improved-schedule-knowledge-medical-students.md) — related
 - [Anaesthetists' scores on a ten-question multiple-choice test of neuromuscular monitoring knowledge rose from pre-course to post-course after completing the e-learning module, in one uncontrolled pre-post study](elearning-improved-nmba-knowledge-test-scores.md) — related
-- Knowledge test scores increased significantly post-course, from a mean of 11.4 to approximately 13 out of 15 points (p<0.001) — related
 - [Second-year international medical students in a peer-guided exam preparation course scored significantly higher on a repeated-question post-test than on weekly pre-tests](peerguided-course-prepost-mcq-gain-international-students.md) — related
 - [A supplementary TBL class produced no significant difference in multiple-choice examination scores of factual and conceptual knowledge](supplementary-tbl-no-mcq-knowledge-difference.md) — related
 - [Effects of TBL on clinical decision-making and clinical reasoning are mixed across studies and seminar topics](tbl-clinical-decision-making-mixed-effects.md) — related

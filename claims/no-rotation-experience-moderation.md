@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prior neurology rotation experience did not moderate the effect of teaching modality on knowledge or OSCE outcomes (interaction P=.97)
-description: Prior neurology rotation experience did not moderate the effect of teaching modality on knowledge or OSCE outcomes (interaction P=.97)
+title: "Prior neurology rotation experience did not significantly moderate the effect of teaching modality on OSCE scores (interaction P=.97) or on knowledge"
+description: "Prior neurology rotation experience did not significantly moderate the effect of teaching modality on OSCE scores (interaction P=.97) or on knowledge"
 id: no-rotation-experience-moderation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Prior neurology rotation experience did not moderate the effect of teaching modality on knowledge or OSCE outcomes (interaction P=.97)
+# Prior neurology rotation experience did not significantly moderate the effect of teaching modality on OSCE scores (interaction P=.97) or on knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

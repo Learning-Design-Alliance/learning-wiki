@@ -42,7 +42,7 @@ The review's own synthesis of its five included studies (one experimental study 
 > "This review includes 5 studies, 1 experimental study and 4 RCTs. VR outperformed video modeling in improving the biopsychosocial aspect, visual abilities, training adaptation, mental health, and decision-making."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [The included studies do not reflect which intervention is better or which favours the acquisition and retention of knowledge more effectively.](studies-do-not-reflect-which-intervention-is-better.md) — reports the opposite

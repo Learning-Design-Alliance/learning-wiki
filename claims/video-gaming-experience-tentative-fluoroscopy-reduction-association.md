@@ -46,7 +46,6 @@ Exploratory correlational observation within the single-participant questionnair
 
 ## Related Claims
 - [A participant with prior radiology internship experience showed a below-average fluoroscopy-time reduction](prior-radiology-internship-below-average-improvement.md) — related
-- Junior 1, a regular video game player, showed the lowest hand motion values and greatest reduction in motion metrics, possibly reflecting dexterity transfer from gaming — a narrower finding that bears on this claim
 - [Individual learning curves vary, with some participants showing temporary fluoroscopy-time increases across sessions](individual-variability-in-simulator-learning-curves.md) — related
 - [In fixed-duration conditions, accuracy rises faster with presentation duration in VGPs, confirming greater sensory integration and ruling out non-decision-time accounts](fixed-duration-faster-accuracy-rise-vgp.md) — related
 - [Action video-game players show greater integration rate (sensitivity) than non-players in a visual motion direction discrimination task](vgp-greater-integration-rate-motion-ddm.md) — related

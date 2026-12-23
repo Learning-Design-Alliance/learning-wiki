@@ -42,7 +42,7 @@ The article presents Crook's (1994) account that "peer collaboration offers thre
 
 - [Peer Conflicts Conditional On Reflection](../claims/peer-conflicts-conditional-on-reflection.md) [+M]
 - [Personal Construction Required Stable Conceptual Change](../claims/personal-construction-required-stable-conceptual-change.md) [+M]
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
 
 ## Related Theories
 - 

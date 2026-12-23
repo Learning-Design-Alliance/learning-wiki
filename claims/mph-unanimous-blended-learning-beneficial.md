@@ -47,5 +47,4 @@ Questionnaire item from the same post-course survey of the 22 experimental-group
 ## Related Claims
 - [FC+CBL students scored lower on the final exam than traditional-method students in Introduction to Environmental Health Science](fc-cbl-lower-final-exam-score-mph.md) — related
 - [MPH students reported high overall satisfaction with the FC+CBL format in Introduction to Environmental Health Science](mph-high-satisfaction-fc-cbl-environmental-health.md) — related
-- Trainees perceived the flipped classroom combined with BOPPPS model as scientific and worthy of promotion — related
 - [Students in the CBL-FC group report high learning interest, positive experience, and overall satisfaction](cbl-fc-high-satisfaction-learning-experience.md) — related

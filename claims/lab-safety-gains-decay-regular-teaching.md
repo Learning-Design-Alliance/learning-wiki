@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All four interventions raised laboratory safety knowledge from pre- to post-test with large effects, but regular teaching gains decayed to a small effect by follow-up
-description: All four interventions raised laboratory safety knowledge from pre- to post-test with large effects, but regular teaching gains decayed to a small effect by follow-up
+title: "Laboratory safety knowledge rose from pre- to post-test with large effects in all four lesson formats, but the regular-teaching gain had shrunk to a small effect by follow-up"
+description: "Laboratory safety knowledge rose from pre- to post-test with large effects in all four lesson formats, but the regular-teaching gain had shrunk to a small effect by follow-up"
 id: lab-safety-gains-decay-regular-teaching
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# All four interventions raised laboratory safety knowledge from pre- to post-test with large effects, but regular teaching gains decayed to a small effect by follow-up
+# Laboratory safety knowledge rose from pre- to post-test with large effects in all four lesson formats, but the regular-teaching gain had shrunk to a small effect by follow-up
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i1`–`i3`
@@ -80,7 +80,7 @@ Pre–follow-up comparison for the regular teaching group in the rmANOVA: the di
 > "However, in the RT group, the difference between the declarative knowledge of lab safety between pre- and follow-up test is significant but corresponds only to a small effect size (p Tukey = 0.022, Cohen’s d = −0.448)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: One printed statistic cannot be right: the lab-safety ANCOVA treatment effect F(3, 224) = 17.23 implies a partial eta squared of about 0.19, not the printed 0.088 (which would need F of about 7.2).
 
 ## Related Claims
 - [Blended learning outperformed virtual-only, wet-lab, and regular teaching in laboratory safety knowledge after controlling for prior knowledge](blended-learning-lab-safety-knowledge-advantage.md) — related

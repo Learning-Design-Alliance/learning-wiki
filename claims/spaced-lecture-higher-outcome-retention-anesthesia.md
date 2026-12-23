@@ -46,7 +46,5 @@ Randomized controlled pre- and post-test study of 64 nurse anesthesia students a
 
 
 ## Related Claims
-- [Learning outcome and retention differ significantly across academic semesters, with 7th-semester students scoring higher](semester-effect-knowledge-anesthesia-lecture.md) — related
-- [Knowledge scores differ significantly across the four testing rounds over time](time-trend-knowledge-scores-testing-rounds.md) — related
-- [No significant pre-test difference in basic knowledge between the spaced and conventional groups](pretest-no-difference-spaced-conventional-anesthesia.md) — related
+- [Knowledge after an anesthesia lecture differed by academic semester, with 3rd-semester students scoring lowest](semester-effect-knowledge-anesthesia-lecture.md) — related
 - [Authors conclude that 10-minute intervals in a lecture seem sufficient to promote knowledge acquisition and retention](ten-minute-intervals-sufficient-acquisition-retention.md) — related

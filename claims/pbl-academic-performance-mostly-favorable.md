@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most comparative studies report PBL superior or equal to traditional methods for learning and knowledge acquisition, with heterogeneous designs
-description: Most comparative studies report PBL superior or equal to traditional methods for learning and knowledge acquisition, with heterogeneous designs
+title: "Most studies measuring learning and knowledge acquisition report PBL superior or equal to traditional methods, with heterogeneous designs"
+description: "Most studies measuring learning and knowledge acquisition report PBL superior or equal to traditional methods, with heterogeneous designs"
 id: pbl-academic-performance-mostly-favorable
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Most comparative studies report PBL superior or equal to traditional methods for learning and knowledge acquisition, with heterogeneous designs
+# Most studies measuring learning and knowledge acquisition report PBL superior or equal to traditional methods, with heterogeneous designs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

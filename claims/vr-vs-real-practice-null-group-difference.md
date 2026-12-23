@@ -45,8 +45,8 @@ A randomised two-day golf putting comparison of 68 participants across VR and re
 
 
 ## Related Claims
-- [VR training produced negative or partial transfer to physical performance, including disrupted putting in experts, lower dart accuracy, and only partial transfer and retention of obstacle avoidance](vr-negative-partial-transfer.md) — related
-- [Positive VR transfer findings concentrate in comparisons against no training, whereas comparisons against active physical practice produced positive, null and negative results](vr-transfer-evidence-map-comparison-type.md) — related
+- [In three of the reviewed studies VR practice gave negative or only partial transfer to physical performance: temporarily disrupted putting in experts, lower dart accuracy, and partial transfer and retention of obstacle avoidance](vr-negative-partial-transfer.md) — related
+- [Positive VR transfer findings concentrate in comparisons against no training or unspecified control activity, whereas comparisons against active physical practice produced positive, null and negative results](vr-transfer-evidence-map-comparison-type.md) — related
 - [In a cognitive dual-task transfer test, no significant differences in golf-putting accuracy were found among the four groups of children at risk for DCD](no-transfer-dual-task-group-differences-dcd-putting.md) — related
 - [During the practice phase, no significant differences in golf-putting accuracy emerged among the four illusion/practice groups of children at risk for DCD](no-practice-phase-group-differences-dcd-putting.md) — related
 - [In children at risk for DCD, big visual illusion plus self-controlled practice yielded lower golf-putting error at retention than small visual illusion plus yoked practice](big-illusion-self-controlled-retention-advantage-dcd.md) — related

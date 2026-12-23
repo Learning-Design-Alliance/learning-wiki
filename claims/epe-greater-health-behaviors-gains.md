@@ -1,7 +1,7 @@
 ---
 type: claim
-title: EPE yields greater pre–post gains in health behaviors than conventional PE (partial η² = 0.05)
-description: EPE yields greater pre–post gains in health behaviors than conventional PE (partial η² = 0.05)
+title: "Students at a school offering elective PE reported larger pre-post gains in health behaviors than students at a school keeping conventional PE (partial η² = 0.05)"
+description: "Students at a school offering elective PE reported larger pre-post gains in health behaviors than students at a school keeping conventional PE (partial η² = 0.05)"
 id: epe-greater-health-behaviors-gains
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# EPE yields greater pre–post gains in health behaviors than conventional PE (partial η² = 0.05)
+# Students at a school offering elective PE reported larger pre-post gains in health behaviors than students at a school keeping conventional PE (partial η² = 0.05)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` The intervention group showed a modest but consistent differential gain in health behaviors favoring EPE. [→ Wang X 2026](#wang-x-2026)
+`q2 i2` The intervention group showed a modest but consistent differential gain in self-rated health behaviors compared with the conventional PE group at another school. [→ Wang X 2026](#wang-x-2026)
 
 ## Evidence
 
@@ -43,6 +43,6 @@ In the same mixed-design ANOVA, the health behaviors subscale showed a significa
 
 
 ## Related Claims
-- [EPE yields greater pre–post gains in athletic ability than conventional PE (partial η² = 0.08)](epe-greater-athletic-ability-gains.md) — related
+- [Students at a school offering elective PE reported larger pre-post gains in perceived athletic ability than students at a school keeping conventional PE (partial η² = 0.08)](epe-greater-athletic-ability-gains.md) — related
 - [A multisport enriched PE intervention improves fundamental motor skill competence in fifth graders while traditional PE shows deterioration](multisport-enriched-pe-improves-motor-competence-grade5.md) — related
 - [Enriched PE improved aiming/catching skills and inhibition more than conventional PE, but groups did not differ at post-test](enriched-pe-secondary-motor-cognitive-outcomes.md) — related

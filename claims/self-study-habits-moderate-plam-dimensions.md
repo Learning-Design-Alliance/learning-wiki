@@ -64,6 +64,5 @@ A further one-way ANOVA on the same survey found "only learning attitude differe
 
 
 ## Related Claims
-- Word frequency survey: cooperation and participation terms dominated students' perceptions, while “Improve feedback efficiency” was rarely selected — related
 - [Positive attitudes towards nutrition are associated with better academic performance](nutrition-attitudes-better-academic-performance.md) — related
 - [Game-based instruction significantly improved students' food and drink habits relative to PowerPoint instruction](game-based-instruction-improves-food-drink-habits.md) — related

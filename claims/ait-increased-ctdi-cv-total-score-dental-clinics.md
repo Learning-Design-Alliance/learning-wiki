@@ -61,10 +61,10 @@ Results table row for CTDI-CV total scores in the same pre-post quasi-experiment
 > "CTDI-CV total scores 249.934 ± 39.513 261.747 ± 46.266 11.813 ± 6.752 (8.421, 15.205) 0.209 (0.002, 0.416) 0.001***"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right: the seven post-training subscale means sum to 256.88, not the printed total of 261.747 (the pre-training means do sum to 249.93), so the total gain would be about 6.9, not 11.813; the SDs of the changes do not match the printed confidence intervals and p values; the self-confidence interval (-3.891 to -0.131) excludes zero while p = 0.075.
 
 ## Related Claims
 - [Cognitive maturity scores rose from pre-test to post-test; this was the largest statistically significant change among the seven critical thinking dimensions after anti-involution training, in one uncontrolled pre-post study.](cognitive-maturity-largest-gain-after-ait.md) — related
-- [Baseline CTDI-CV total score and five subscales were negatively correlated with CTDI-CV score changes from pre-test to post-test after AIT, in one group with no comparison group, while profession, gender, and open-mindedness showed no correlation.](baseline-ctdi-subscales-negatively-correlated-ait-gains.md) — related
+- [Baseline CTDI-CV total score and six subscales were negatively correlated with CTDI-CV score changes from pre-test to post-test after AIT, in one group with no comparison group, while profession, gender, and open-mindedness showed no correlation.](baseline-ctdi-subscales-negatively-correlated-ait-gains.md) — related
 - [Lower baseline truth-seeking was associated with greater CTDI-CV score increases, and higher baseline cognitive maturity was associated with greater CTDI-CV score increases, from pre-test to post-test after AIT in multiple linear regression, in one uncontrolled pre-post study.](truth-seeking-cognitive-maturity-regression-predictors.md) — related
 - [Self-confidence in critical thinking declined after AIT (mean decrease 2.011 points), a non-significant change the authors interpret as potentially constructive 'unfreezing'.](self-confidence-declined-nonsignificant-after-ait.md) — related

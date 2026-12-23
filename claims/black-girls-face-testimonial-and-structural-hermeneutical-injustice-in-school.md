@@ -89,12 +89,10 @@ The author's argument: a "systematic absence of knowledge about the speaker’s 
 
 ## Related Claims
 - [Teacher Identity Prejudice And Curriculum Can Enact Epistemic Injustice Toward Students](teacher-identity-prejudice-and-curriculum-can-enact-epistemic-injustice-toward-students.md)
-- Big Data can amplify suppressed testimony because its sheer size lends it assumed authenticity — related
 - [Eradicating hermeneutical injustice requires sufficient social equality in general, not only slight interpersonal hermeneutical empowerments](eradicating-hermeneutical-injustice-requires-social-equality.md) — a broader claim this one bears on
 - [In the analyzed school ethnography, stereotyping operates as a rationalization process that constructs uniformities, and the ghetto label privileges white culture's standards and evaluation networks](stereotyping-operates-as-rationalization-producing-inequality-in-school.md) — related
 - [In the ethnography the article analyzes, black girls bussed to an affluent suburban school were unpopular and socially excluded for being seen as loud and ghetto, while black boys were classified as incapable of academic achievement](gender-performance-grounds-exclusion-of-bussed-black-students-in-suburban-school.md) — a narrower finding that bears on this claim
 - [Cultural processes and forms of epistemic injustice should be taken into account in understanding how inequalities in education are produced and maintained](cultural-processes-and-epistemic-injustice-explain-educational-inequality.md) — a broader claim this one bears on
-- Girls' experiences of injustice were neglected and girls were expected to accept unfair treatment — related
 - [Educational psychology has long neglected marginalized learners and remains complicit in imposing normative standards and social stratification](ed-psych-neglect-marginalized-learners-normative-standards.md) — a broader claim this one bears on
 - [Computing education has historically excluded marginalized student populations, and large inequities in access persist](computing-education-historic-exclusion-inequity.md) — related
 - [Indirect discrimination logic applies to facially neutral integrity rules with cohort-skewed burdens](indirect-discrimination-logic-applied-to-integrity-rules.md) — related
@@ -103,7 +101,6 @@ The author's argument: a "systematic absence of knowledge about the speaker’s 
 - [Middle school girls framed Blackness as celebratory culture while high school girls emphasized individual efforts to overcome negative portrayals](developmental-shift-meaning-of-blackness.md) — related
 - [Wikipedia editing reproduces inequalities in editors, topics and credible knowledge, but feminist edit-a-thons can redress cultural injustice](wikipedia-editing-inequality-and-edit-a-thons.md) — related
 - [Black girls' awareness of difficulties navigating educational settings is coupled with parental support that promotes positive gendered racial identities](parental-support-promotes-positive-gendered-racial-identities.md) — related
-- Because many delinquent girls learned quickly and accurately, the article concludes moral defects must be partially explained on grounds other than inferior mentality — related
 - [Individual trainings alone are unlikely to overcome the impact of broader inequities on student outcomes](individual-trainings-unlikely-overcome-structural-inequities.md) — related
 - [Exporting individualistic, universalized well-being curricula across contexts can promote deficit discourse and epistemic injustice](universalized-wellbeing-curricula-promote-deficit-discourse.md) — related
 - [Teachers acted on social inequities by flexibly distributing resources, promoting marginalized groups, and critically reflecting on power and their own positionality](acting-on-social-inequities-hpe.md) — related

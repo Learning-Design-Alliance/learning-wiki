@@ -50,15 +50,9 @@ Paired pre-post t-tests within each group of 30 teachers showed significant impr
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related
 - [Teachers' ICT knowledge was above the general average in both groups after the intervention](ict-knowledge-above-average-both-groups.md) — related
 - [Both groups improved significantly on the achievement test from pre-test to post-test, with the experimental group reaching a much higher post-test mean](jigsaw-iv-within-group-achievement-gains.md) — related
-- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
-- Student success scores increased in both the traditional and the WhatsApp-supported environments — related
 - [Undergraduates in a blended learning environment achieved significantly higher self-regulated learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-srl-posttest-than-traditional.md) — related
 - [Knowledge scores increased significantly from pretest to immediate posttest in both instruction-order groups](dramatization-pretest-posttest-gain-both-groups.md) — related
 - [The control group taught by the traditional method showed no significant pre-test to post-test improvement](traditional-group-no-vocabulary-gain.md) — related
-- Students' self-assessment scores rose significantly from before to after studying through blended e-learning, with medium-to-large gains on all three aspects — related
-- Both Blended and Behavioral professional development training significantly increased teachers' knowledge, self-efficacy, and self-reported use of instructional methods compared with a no-training control — related
-- Both groups improved from pretest to posttest, with the blended group's posttest means exceeding the control group's — related
-- Student teachers' teaching implementation skills were higher at posttest than pretest after blended e-learning, with a statistically significant difference in one uncontrolled pre-post study. — related
 - [In both groups, knowledge post-test and persistence test scores rose significantly above pre-test, and persistence scores exceeded post-test scores](intragroup-knowledge-gains-both-groups.md) — related
 - [All four teaching methods were followed by significant pre-to-post gains in learning, satisfaction and self-efficacy](all-methods-pre-post-gains.md) — related
 - [Both instructional groups improved markedly on every outcome measure from pretest to posttest](both-groups-improved-laparoscopic-suturing.md) — related
@@ -73,7 +67,7 @@ Paired pre-post t-tests within each group of 30 teachers showed significant impr
 - [Both the experimental and control groups showed significant intragroup score gains from pretest to post-test](intragroup-digital-competence-gains-both-groups.md) — related
 - [The traditionally taught control group showed only modest pre-post improvements with generally small effect sizes](control-group-modest-gains-small-effects.md) — related
 - [Pre-service EFL teachers receiving structured triadic AI training reported significantly greater gains than controls across all four Intelligent-TPACK dimensions, with moderate to large effect sizes](structured-ai-training-intelligent-tpack-gains.md) — related
-- [A 30-hour outcome-based pedagogical intervention significantly improved instructional English competence scores of pre-service physical education teachers from pretest to posttest](outcome-based-intervention-improved-instructional-english-competence.md) — related
+- [Pre-service physical education teachers scored higher on an instructional English test after a 30-hour outcome-based course than before it, in one group without a comparison](outcome-based-intervention-improved-instructional-english-competence.md) — related
 - [The digital skills (ICT) competency dimension rose from pre-test to post-test after VR use in one group with no comparison group; the change was marginal and non-significant (p = 0.0885)](vr-ict-competency-marginal-non-significant.md) — related
 - [Theoretical knowledge and practical skills scores rose from pretest to posttest under both traditional teaching and debriefing-based simulation in bone marrow aspiration training](both-methods-improve-pre-post-bone-marrow.md) — related
 - [Both experimental and control groups of Grade 7 TLE-ICT students showed significant learning improvements from pre-test to post-test](both-groups-significant-learning-improvements-tle-ict.md) — related

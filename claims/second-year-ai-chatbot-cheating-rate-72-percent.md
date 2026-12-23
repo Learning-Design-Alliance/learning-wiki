@@ -47,7 +47,6 @@ Descriptive survey analysis of 4,354 students across six schools (two public, tw
 
 ## Related Claims
 - [More than 90% of students report knowing about or having used an AI chatbot, a substantial increase in exposure compared to the prior year](ai-chatbot-exposure-over-90-percent-second-year.md) — related
-- Self-reported cheating rates differ by school type, with charter schools highest (78.99%), public schools next (74.69%), and private schools notably lower (61.22%) — related
 - [Self-reported use of AI or digital devices as unauthorized aids on assessments or assignments (item C41) rose to 24.27% in the second year, much higher than the prior year's reported 6.44% and 15.20%](unauthorized-ai-device-use-c41-increased-second-year.md) — related
 - [The most common reported AI chatbot use for school tasks is explaining concepts (81.63%), followed by idea generation (68.65%) and text summarization (59.21%)](ai-chatbot-school-task-use-concept-explanation-most-common.md) — related
 - [A gap exists between students' ethical awareness and their GenAI practices, with students who frequently engage in behaviours they view as unethical and rationalisations normalising such use](awareness-behaviour-gap-genai-integrity.md) — related

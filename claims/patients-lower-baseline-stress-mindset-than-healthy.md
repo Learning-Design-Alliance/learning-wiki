@@ -46,6 +46,5 @@ Independent-samples t-test comparing baseline SMM-G of 64 psychiatric patients a
 
 
 ## Related Claims
-- [At baseline the intervened and stressed control groups were comparable on all outcome variables, while the healthy control group scored more favorably](baseline-comparability-intervened-stressed-groups.md) — related
 - [In one uncontrolled pre-post study, patients with stress-related problems showed a significant linear increase in self-rated positive stress mindset over three Stressjam sessions](stressjam-three-sessions-improve-patient-stress-mindset.md) — related
 - [Healthy participants show a significantly more positive stress mindset after one 1-hour Stressjam session](stressjam-one-session-improves-stress-mindset-healthy.md) — related

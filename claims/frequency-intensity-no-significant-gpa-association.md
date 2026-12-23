@@ -46,7 +46,6 @@ Secondary analyses in the same sample examining frequency and intensity dimensio
 
 ## Related Claims
 - [Regulatory difficulty shows a modest incremental negative association with school-recorded GPA after covariates, aggression, and achievement motivation (β = −0.214)](regulatory-difficulty-incremental-negative-gpa.md) — related
-- The GPA association persists after excluding academic-overlap items (β = −0.186) — related
 - [Achievement motivation is positively associated with GPA and total aggression negatively in the adjusted model](achievement-motivation-positive-aggression-negative-gpa.md) — related
 - [Regulatory difficulty in digital engagement is negatively associated with achievement motivation in adolescents (β = −0.330)](regulatory-difficulty-negative-achievement-motivation.md) — related
 - [Academic empowerment shows no statistically significant association with academic performance after adjustment](empowerment-no-significant-association-academic-performance.md) — related

@@ -131,7 +131,7 @@ Do not conflate example→problem pairs with completion problems: the latter omi
 
 ## Related Claims
 
-- [In one experiment with 256 undergraduates, computer-based lesson versions that included practice produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
+- [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
 
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — the general claim this finding bears on, with the studies behind it
 
@@ -165,7 +165,6 @@ Do not conflate example→problem pairs with completion problems: the latter omi
 - [Restudy of worked examples invested much less mental effort than testing after four examples, but this difference was not replicated with vocational students](restudy-effort-lower-after-four-examples.md) — related
 - [Completing steps in partially worked-out examples leads students to underestimate their test performance and report higher mental effort than studying fully worked examples](completion-problems-underestimation-higher-effort.md) — related
 - [Problem-solving facilitates diagnostic competences independent of learners' professional knowledge base](problem-solving-facilitates-diagnostic-competences-regardless-knowledge-base.md) — related
-- Prior laboratory research shows interleaving worked examples with problems improves learning for novices — related
 - [A fully learned curriculum (deterministic ordering of generator inputs) makes GTN training more effective than other curriculum variants](gtn-full-curriculum-outperforms-other-variants.md) — related
 - [Review reports cases sequenced task support stepwise from worked-out demonstration toward independent execution of the full procedure](4cid-case-support-fading-to-independent-execution.md) — related
 - [Methods for novice learners need to differ from methods for more advanced learners (guidance-fading effect)](guidance-fading-effect-expertise-reversal.md) — related

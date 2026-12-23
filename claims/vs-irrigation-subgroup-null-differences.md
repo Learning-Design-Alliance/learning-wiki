@@ -65,7 +65,7 @@ Descriptive subgroup comparison of pre-post practical gains reported in the Resu
 
 ## Related Claims
 - [Virtual simulation training improved practical root canal irrigation performance on 3D-printed models (mean increase 54.4%, d = 1.22)](vs-irrigation-practical-score-gain.md) — related
-- [3D-PBL is the most effective orthopedic teaching method across all measured outcomes in Chinese undergraduate and postgraduate education](3d-pbl-most-effective-orthopedic-teaching-china.md) — related
+- [3D-PBL outperformed lecture-based learning on all six measured outcomes in Chinese orthopedic education with high-quality evidence, but ranked first on only two of them](3d-pbl-most-effective-orthopedic-teaching-china.md) — related
 - [Teacher talk differs acoustically by student cohort: undergraduate classes show higher loudness-dynamics components while postgraduate classes show higher spectral-slope and voice-quality components](cohort-differences-team-teaching-acoustics.md) — related
 - [Postgraduate medical students show higher interest, effort, and competency in statistics than undergraduates, yet both groups struggle to evaluate statistical methods in literature](postgraduate-undergraduate-statistics-competency-gap.md) — related
 - [No significant differences in collective or self-efficacy between undergraduate and postgraduate medical students before or after hybrid SBT](no-undergrad-postgrad-ce-se-differences-hybrid-sbt.md) — related

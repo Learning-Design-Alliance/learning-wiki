@@ -45,9 +45,9 @@ Objective dVSS scoring-system analysis (time, economy of exercise, instrument co
 
 
 ## Related Claims
-- [Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance](rcts-no-significant-difference-vr-trained-versus-controls.md) — related
+- [Two randomized trials found no significant difference in operative performance between surgeons or students trained on a robotic VR simulator and controls, who had no further training in one trial and trained on the real robot in the other](rcts-no-significant-difference-vr-trained-versus-controls.md) — related
 - [Surgeons trained on the dVSS tubes task were significantly faster at creating vesicourethral anastomosis than untrained controls, with no other differences](wang-dvss-training-faster-anastomosis.md) — related
-- [In a non-randomized trial, surgeons trained to proficiency on the da Vinci Skills Simulator outperformed controls in operative time and estimated blood loss, with no significant difference in GOALS scores](culligan-simulator-training-outperformed-controls-time-ebl.md) — related
+- [In a non-randomized trial, robot-naive surgeons trained on the da Vinci Skills Simulator and in a pig laboratory outperformed four robot-credentialed surgeons in operative time and estimated blood loss, with no significant difference in GOALS scores](culligan-simulator-training-outperformed-controls-time-ebl.md) — related
 - [Correlations between simulator task performance and intraoperative GEARS domains vary by task, and one study found no correlation between dVSS scores and intraoperative GEARS scores](task-specific-correlations-and-null-mills-study.md) — related
 - [VR-trained participants perform with lower NASA-TLX workload than controls (40.04 ± 10.55 vs. 48.2 ± 9.88)](dvss-vr-training-lower-nasa-tlx-workload.md) — related
 - [VR simulator training produced the largest gains on the VR-simulator post-test, outperforming box trainer, serious game, and control groups on the complex Clip Applying task](vr-training-largest-gains-complex-laparoscopic-tasks.md) — related

@@ -65,9 +65,8 @@ Complication rates in the same porcine LC task: the article reports "less compli
 
 ## Related Claims
 - [The performance advantage of AR telestration guidance is already visible after the first guided laparoscopic cholecystectomy](isurgeon-advantage-after-first-lc.md) — a narrower finding that bears on this claim
-- [AR telestration guidance reduces intraoperative complications in novice-performed laparoscopic cholecystectomies compared with verbal-only guidance](isurgeon-fewer-complications.md) — a narrower finding that bears on this claim
+- [AR telestration guidance reduces intraoperative complications when novices perform laparoscopic cholecystectomies on ex vivo porcine livers, compared with verbal-only guidance](isurgeon-fewer-complications.md) — a narrower finding that bears on this claim
 - [AR telestration guidance (iSurgeon) yields higher cumulative global and task-specific OSATS and GOALS scores than verbal-only guidance across ten repeated laparoscopic cholecystectomies](isurgeon-telestration-higher-osats-goals-scores.md) — a narrower finding that bears on this claim
 - [AR telestration does not improve operation time in porcine laparoscopic cholecystectomy](ar-telestration-lc-time-not-improved.md) — related
 - [AR telestration guidance does not change total operating time in repeated novice laparoscopic cholecystectomies](isurgeon-no-operating-time-difference.md) — related
-- [Baseline laparoscopic performance is comparable between groups, but the iSurgeon group was faster only at baseline](isurgeon-baseline-comparable-faster-baseline-time.md) — related
 - [AR telestration reduces error rates and raises scored points across laparoscopic training tasks compared with verbal guidance only](ar-telestration-reduces-training-errors.md) — related

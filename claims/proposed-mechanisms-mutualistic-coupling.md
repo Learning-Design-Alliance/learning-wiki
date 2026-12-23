@@ -46,5 +46,4 @@ Authors' interpretive discussion of candidate mechanisms; the article offers the
 
 ## Related Claims
 - [The authors propose working memory and attention links as possible mechanisms between complex movement and academic achievement](complex-movement-academics-mechanism-proposal.md) — related
-- The article hypothesizes cognitive mechanisms linking physical activity to academic achievement but offers no direct test of them — related
 - [The authors propose feedback as a working-memory aid that may increase the testing effect for learners with lower WM capacity](feedback-as-wm-aid-for-retrieval-practice.md) — related

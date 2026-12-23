@@ -48,4 +48,3 @@ The review narrates Tedde et al.'s swine-model study of 40 live animals undergoi
 - [Human cadaver models allow trainees to complete all steps of three-portal VATS lobectomy with high rated simulation quality](cadaver-model-vats-lobectomy-training-feasible.md) — related
 - [LapSim VATS lobectomy metrics (time, blood loss, total instrument path length) discriminate experienced surgeons from novices](lapsim-metrics-discriminate-novice-expert-vats.md) — related
 - [Better team shared mental models in VATS lobectomy teams relate to shorter surgery duration and less intraoperative bleeding](shared-mental-models-shorter-surgery-less-bleeding.md) — related
-- The TuThor porcine heart-lung trainer box was rated suitable and realistic by most participants at hands-on courses — related

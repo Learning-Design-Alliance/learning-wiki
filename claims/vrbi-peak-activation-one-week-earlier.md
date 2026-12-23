@@ -46,4 +46,3 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [The VRBI imagery model produced significantly higher rectus femoris muscle activation than the VMBR+VM and control groups in bodybuilders and fitness athletes](vrbi-higher-muscle-activation-than-vmbr-vm.md) — related
 - [Self-rated kinesthetic motor imagery ability rose more under VRBI than under VMBR+VM or control conditions](vrbi-improves-kinesthetic-imagery-skills.md) — related
 - [Rectus femoris activation rose over 12 weeks in athletes doing imagery training but did not change in the control group](weekly-activation-increase-during-imagery.md) — related
-- The imagery-training program and group assignment interacted significantly on muscle activation, indicating the training programs had different effects — a broader claim this one bears on

@@ -42,7 +42,7 @@ Qualitative strand of an embedded mixed-methods study of teachers in an eight-we
 > "Instead of giving students answers, I started using AI to help them formulate better questions."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 contradicts the text: the table prints gains of 1.10 to 1.61 with d of 1.58 to 2.06 and p < .001, with "[insert]" left in the confidence-interval cells, while section 4.7 and the abstract report differences of -0.01 to 0.40, none significant. No quantitative result from this article should be used; the four claims here rest on its qualitative strand only.
 
 ## Related Claims
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — related

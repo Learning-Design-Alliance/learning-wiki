@@ -64,7 +64,6 @@ Spearman correlation heatmaps of usability for the seven C3-IoC components from 
 
 
 ## Related Claims
-- In the user trial, strong Spearman correlations (rs > 0.7) linked career exploration with identifying learning opportunities, and perceived career value with personal development value — related
 - [C3-IoC job role matching accuracy increases monotonically with the number of questionnaire questions answered, reaching about 80% accuracy with four questions and nearly 100% with 24](c3-ioc-matching-accuracy-increases-with-questions.md) — related
 - [Exact-match (k=1) job role prediction requires approximately 24 questionnaire questions to achieve an average success rate of 90%, while at least six questions yield a top-10 success rate above 70%](c3-ioc-exact-match-needs-24-questions.md) — related
 - [A pilot mixed-method trial with 71 participants found students valued the system along three dimensions: career exploration, personalisation, and skill awareness/self-reflection](c3-ioc-pilot-three-value-dimensions.md) — related

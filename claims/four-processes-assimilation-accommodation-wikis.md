@@ -52,4 +52,3 @@ Definitional statement of the model's central taxonomy, applying Piaget's assimi
 - [Topic valence is proposed to relate linearly to perceived cognitive conflict and interest in contributing](valence-linearly-relates-cognitive-conflict.md)
 - [Exploratory analyses find evidence for a relation between aspects of the collaborative process and knowledge convergence](process-aspects-relate-to-knowledge-convergence-exploratory.md) — related
 - [Wikipedia history analysis shows external assimilation: a user added only the CSILE/Knowledge Forum link without further changes](wikipedia-cscl-external-assimilation-example.md) — a narrower finding that bears on this claim
-- Wikipedia history analysis shows external accommodation: the AIDS origin article progressively weakened and integrated the contentious polio vaccine theory — a narrower finding that bears on this claim

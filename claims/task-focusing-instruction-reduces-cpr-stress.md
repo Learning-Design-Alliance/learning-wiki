@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A brief task-focusing stress-coping instruction significantly reduces perceived stress/overload during simulated CPR
-description: A brief task-focusing stress-coping instruction significantly reduces perceived stress/overload during simulated CPR
+title: "A brief task-focusing stress-coping instruction slightly lowers self-reported stress/overload averaged across a simulated CPR scenario, but not at the resuscitation itself"
+description: "A brief task-focusing stress-coping instruction slightly lowers self-reported stress/overload averaged across a simulated CPR scenario, but not at the resuscitation itself"
 id: task-focusing-instruction-reduces-cpr-stress
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-12-22
 sources:
   - id: hunziker-s-2013
     resource: "https://doi.org/10.1186/1471-227X-13-8"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A brief task-focusing stress-coping instruction significantly reduces perceived stress/overload during simulated CPR
+# A brief task-focusing stress-coping instruction slightly lowers self-reported stress/overload averaged across a simulated CPR scenario, but not at the resuscitation itself
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2013 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Medical students randomized to a 10-minute task-focusing stress-coping instruction reported significantly lower overall stress/overload during simulated resuscitation than controls. [→ Hunziker S 2013](#hunziker-s-2013)
+`q3 i?` Medical students randomized to a 10-minute task-focusing stress-coping instruction reported slightly but significantly lower stress/overload averaged across the simulated scenario than controls; ratings for the resuscitation period itself did not differ. [→ Hunziker S 2013](#hunziker-s-2013)
 
 ## Evidence
 
@@ -38,12 +37,12 @@ Hunziker S, Pagani S, Fasler K, Tschan F, Semmer NK, Marsch S. (2013). Impact of
 
 `q3 · i?` · `causal · r2`
 
-Intention-to-treat analysis of a prospective randomized controlled trial in which 124 medical students performed a simulated witnessed cardiac arrest; the intervention group reported "significantly smaller amounts of perceived stress/overload" with a mean difference of -0.6 (95% CI −1.3, -0.1), p=0.04 on a 1–20 scale.
+Intention-to-treat analysis of a prospective randomized controlled trial in which 124 medical students performed a simulated witnessed cardiac arrest; the intervention group reported "significantly smaller amounts of perceived stress/overload" with a mean difference of -0.6 (95% CI −1.3, -0.1), p=0.04 on a 1–20 scale. That overall score averages four time points; at none of them did the groups differ significantly in this analysis, and ratings for the resuscitation period were 15.9 versus 15.6 (p=0.66).
 
 > "participants in the intervention group reported significantly smaller amounts of perceived stress/overload compared to the control group (difference of mean perceived stress: -0.6 (95% CI −1.3, -0.1), p=0.04)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints a 95% CI of -2.1 to -0.1 with p=0.08 for baseline stress, which cannot both be right (probably a sign error in the upper limit); the main -0.6 (-1.3, -0.1), p=0.04 may have the same rounding or sign problem.
 
 ## Learner Variables
 - [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied

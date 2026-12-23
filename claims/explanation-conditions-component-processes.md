@@ -84,7 +84,7 @@ Among children who formulated a correct rule, the explanation groups were "more 
 
 ## Related Claims
 - [Noticing, formulating, and generalizing each posed substantial difficulty, with attrition at every step of the learning path](componential-noticing-formulating-generalizing.md) — related
-- [Asking children to explain both correct and incorrect answers promoted acquisition of the Correct Rule more than explaining only correct answers or explaining own answers](explain-correct-and-incorrect-answers-learning.md) — related
+- [Asking children to explain correct answers, alone or together with incorrect ones, promoted acquisition of the Correct Rule more than feedback alone; adding incorrect answers showed only a non-significant trend toward further gain](explain-correct-and-incorrect-answers-learning.md) — related
 - [Condition effects on Correct Rule adoption were significant among older children but not among younger children](condition-effects-moderated-by-age.md) — related
 - [Being asked to explain the experimenter's reasoning produced larger accuracy gains on length-inconsistent conservation problems than explaining one's own reasoning or feedback alone](explain-experimenter-reasoning-improves-conservation-learning.md) — related
 - [Explaining one's own potentially incorrect ideas can reduce learning, while explaining known-correct content supports it](explaining-own-incorrect-ideas-reduces-learning.md) — related

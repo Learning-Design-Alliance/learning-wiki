@@ -45,7 +45,6 @@ Same eye-tracking experiment (30 college students, Tobii TX300). The article rep
 
 
 ## Related Claims
-- Mean gaze duration shows no significant difference across interface interest areas — related
 - [Mean number of eye jumps differs significantly across interest areas, with title, link and font size areas exceeding layout and font areas](aoi-saccade-count-differences.md) — related
 - [Total number of gazes differs significantly across interface interest areas, with the font size area drawing more gazes than the link area](aoi-total-gazes-font-size-link-difference.md) — related
 - [Fixation duration ratio, number of fixation ratio, and pupil diameter ratio are positively correlated with learner interest in an e-learning experiment](eye-metrics-positively-correlated-interest.md) — related

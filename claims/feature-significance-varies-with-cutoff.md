@@ -48,6 +48,4 @@ Discussion of RQs 3 and 4 comparing logistic regression significance patterns (F
 ## Related Claims
 - [The conditional inference forest achieves mostly outstanding AUC (>0.9) stable across cut-offs, and three features suffice for AUC near 0.9](cif-auc-stable-three-features.md) — related
 - [Attending a most competitive institution, one with highest research activity, or one with a large physics bachelor program is statistically significant for a majority of P-GRE cut-offs](institutional-features-significant-majority-cutoffs.md) — a narrower finding that bears on this claim
-- Odds ratios between racial groups were only statistically significant for some cut-offs, contributing less than anticipated — a narrower finding that bears on this claim
-- U-GPA and gender odds ratios are statistically significant at every P-GRE cut-off, with male applicants' odds about 5.9 times those of female applicants — related
 - [Adding institutional features to a conditional inference forest improves accuracy and AUC for predicting P-GRE cut-off attainment at every cut-off](institutional-features-improve-pgre-cutoff-prediction.md) — related

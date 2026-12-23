@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SCTM showed the strongest long-term retention, outperforming CAM and CI on the delayed post-test
-description: SCTM showed the strongest long-term retention, outperforming CAM and CI on the delayed post-test
+title: "Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on a delayed test two weeks after instruction, ahead of the CAM and conventional groups"
+description: "Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on a delayed test two weeks after instruction, ahead of the CAM and conventional groups"
 id: sctm-delayed-post-test-retention
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# SCTM showed the strongest long-term retention, outperforming CAM and CI on the delayed post-test
+# Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on a delayed test two weeks after instruction, ahead of the CAM and conventional groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Delayed post-test scores differed significantly among the strategy groups (F[2,146] = 101.789, p < 0.001), with the SCTM group demonstrating superior long-term performance. [→ Ruimei Wang 2024](#ruimei-wang-2024)
-`q2 i?` The SCTM group's delayed post-test advantage over the CAM and CI groups indicates sustained mathematics achievement over time. [→ Ruimei Wang 2024 (2)](#ruimei-wang-2024-2)
+`q2 i?` Delayed post-test scores differed significantly among the strategy groups (F[2,146] = 101.789, p < 0.001), with the SCTM group scoring highest two weeks after instruction ended. [→ Ruimei Wang 2024](#ruimei-wang-2024)
+`q2 i?` The SCTM group's delayed post-test advantage over the CAM and CI groups was still present two weeks after instruction ended. [→ Ruimei Wang 2024 (2)](#ruimei-wang-2024-2)
 
 ## Evidence
 
@@ -64,8 +64,8 @@ Post hoc comparisons for the delayed post-test: "the SCTM group's advantage over
 
 
 ## Related Claims
-- [SCTM produced the highest application of mathematics to real-life contexts at both test times](sctm-application-performance.md) — related
-- [SCTM-based instruction produced the highest post-test mathematics performance, followed by CAM and then conventional instruction](sctm-post-test-overall-performance.md) — related
-- [SCTM enhanced knowing and understanding most, outperforming CAM and CI both immediately and over time](sctm-knowing-understanding-performance.md) — related
-- [SCTM improved mathematical communication most, with CI lowest and CAM intermediate](sctm-communication-performance.md) — related
-- [SCTM produced superior investigative skills on the post-test and delayed post-test](sctm-investigating-patterns-performance.md) — related
+- [Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on applying mathematics to real-life contexts at both test times](sctm-application-performance.md) — related
+- [Students taught with the stratified cognitive apprenticeship module (SCTM) had the highest post-test mathematics scores, followed by the CAM group and then the conventional group](sctm-post-test-overall-performance.md) — related
+- [Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on knowing and understanding mathematics, ahead of the CAM and conventional groups on both the post-test and the delayed post-test](sctm-knowing-understanding-performance.md) — related
+- [Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on mathematical communication, with cognitive apprenticeship alone (CAM) intermediate and conventional instruction (CI) lowest](sctm-communication-performance.md) — related
+- [Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on investigating mathematical patterns on the post-test and the delayed post-test](sctm-investigating-patterns-performance.md) — related

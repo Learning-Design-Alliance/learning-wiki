@@ -66,13 +66,8 @@ The review's discussion asserts, without new data, that "No theory isolated is s
 ## Related Claims
 - [Sociocultural learning theory holds that knowledge develops through engagement in social interaction with others, so English learners benefit from meaningful interaction with peers](el-collaborative-discussion-sociocultural-benefit.md) — a narrower finding that bears on this claim
 - [Within sociocultural theory, teacher feedback and AI-assisted peer feedback function as heterogeneous scaffolds with distinct natures and complementary advantages](heterogeneous-scaffolds-sct-framework.md) — a narrower finding that bears on this claim
-- DL2F aligns with social and cognitive constructivist theories of learning — related
 - [Dialogue underpins networked learning: thinking in networks means thinking through collaborative dialogue](dialogue-underpins-networked-learning.md) — related
 - [The authors argue that constructivists talking about constructivist learning environments is not necessarily a paradox](no-paradox-constructivist-learning-environments.md) — related
 - [Connectivism is an iteration of architectonic/constructivist thought rather than a new theory of learning](connectivism-iteration-of-architectonics.md) — related
-- P2P-teaching qualification research shows weak grounding in learning and teaching theories and low levels of evidence — related
-- A scoping review identified 11 studies (2010–2025) characterizing learning environments for teaching Pharmaceutical Care, predominantly conducted in the United States — related
-- The most widely adopted theory among the reviewed studies is Experiential Learning Theory — related
-- Theoretical or pedagogical foundations of research education programs were inconsistently reported, with some programs naming theories such as self-efficacy theory and Roger's Diffusion of Innovation — related
 - [Bedside teaching is rooted in experiential learning theory and facilitates diverse skill acquisition in clinical contexts](bedside-teaching-rooted-experiential-theory.md) — a narrower finding that bears on this claim
 - [VR improves learning outcomes when aligned with pedagogical theories such as constructivism, experiential learning, and collaborative learning](vr-aligned-with-theories-improves-outcomes.md) — related

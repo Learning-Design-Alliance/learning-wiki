@@ -19,7 +19,7 @@ sources:
 # RELAB (restricted-ELABorated code)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 RELAB is a classroom observation instrument developed by Stecher for coding teacher mediation, children's elaborated or restricted talk, classroom contexts, and child variables.
@@ -32,7 +32,6 @@ RELAB is a classroom observation instrument developed by Stecher for coding teac
 
 - [High teacher mediation is associated with more children talking and higher frequency of both elaborated and restricted talk](../claims/high-mediation-more-child-talk-both-codes.md) [+W]
 - [Elaborated coding was associated with higher reading scores among the observed children](../claims/elaborated-coding-higher-reading-scores.md) [+W]
-- [Findings on teacher mediation patterns differ from the Gahagans' conclusion of no difference in teacher verbal mediation](../claims/findings-differ-from-gahagans-no-difference.md) [+W]
 - [Teacher mediation interacts with SES: the SES gap in elaborated utterances appears only in the low-mediating classroom](../claims/mediation-ses-interaction-elaborated-utterances.md) [+W]
 - [More children who could shift codes were found in the classroom of the highest mediating teacher](../claims/code-shifting-highest-mediating-teacher.md) [+W]
 

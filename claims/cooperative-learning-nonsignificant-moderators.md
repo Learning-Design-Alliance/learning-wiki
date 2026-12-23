@@ -59,13 +59,9 @@ Moderator analyses in Table 2 for these five variables showed non-significant Q-
 
 ## Related Claims
 - [Cooperative learning models have a moderate average effect on student learning outcomes across 23 first-order meta-analyses](cooperative-learning-moderate-overall-effect-second-order.md) — related
-- Seven moderators did not significantly affect CALL feedback: intervention length, modeling, status, language proficiency, measures of proficiency, publication type, and research setting — related
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — related
-- A program is said to have an effect when the difference between program and non-program groups is statistically significant — related
 - [Several candidate moderators show no reliable effects: retention interval, test type, presentation mode, and publication status](interleaving-null-moderators-retention-test-presentation.md) — related
 - [Type of achievement measure moderates the correlation only when laboratory measures are excluded; course-exam correlation drops to r = .04](achievement-measure-moderator-lab-exclusion.md) — related
-- Meta-analysis offers additional strengths of increased statistical power, moderator analyses, and model testing — a broader claim this one bears on
 - [The effect of cooperative learning differs by the location of the meta-analysis studies, with single-country studies showing higher effects than mixed-country studies](cooperative-learning-location-moderator.md) — related
 - [Study quality (risk of bias) and publication year do not moderate the attitude–proficiency association](robustness-null-moderators-quality-year.md) — related
-- No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis — related
 - [The relationship between student characteristics and achievement does not differ significantly by academic area, cultural context, publication bias status, research quality, report type, or publication year](non-significant-moderators-characteristics-achievement.md) — related

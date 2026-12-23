@@ -48,4 +48,4 @@ A 5 × 3 factorial repeated measures ANOVA on aural interpretation scores of 144
 - [PI+EI outperformed PBI+EI on the aural interpretation task at the immediate posttest, but the advantage did not persist at the delayed posttest](pi-ei-beats-pbi-ei-interpretation-immediate-only.md) — related
 - [No significant differences emerged among the four instructional groups on the oral production task, despite PI learners never producing the target form during instruction](pi-pbi-equal-oral-production.md) — related
 - [Explicit information mediated PI's superiority over PBI on interpretation: PI-EI and PBI-EI performed equally, so the PI+EI advantage was attributed to EI, not structured input alone](ei-mediates-pi-advantage-interpretation.md) — related
-- [Explicit information showed no within-instruction effect: PI+EI equalled PI-EI and PBI+EI equalled PBI-EI on both tasks over time](ei-no-within-instruction-effect.md) — related
+- [Adding explicit information did not help either processing or production-based instruction, and the production-based group given it scored lower on immediate interpretation](ei-no-within-instruction-effect.md) — related

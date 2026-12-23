@@ -42,7 +42,7 @@ Between-subjects controlled experiment in which 113 university students were ran
 > "The one-way ANOVA results showed no significant difference in test accuracy among the three experimental environments (F = 2.130, p = 0.125 > 0.05). This indicates that, in terms of the final accuracy of knowledge acquisition, the three instructional environments yielded similar learning outcomes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4's sample figures cannot be right: 36 female of 102 is printed as 69.58% and 66 male as 30.42%, and the majors sum to 108; Table 14 prints an SD of 9.835 on a 5-point item. The randomised test results are not affected.
 
 ## Related Claims
 - [VR leads to significantly higher engagement in learning than audio and text, but not 2D; communication skills and self-efficacy show no significant environment effects](vr-higher-engagement-audio-text.md) — related

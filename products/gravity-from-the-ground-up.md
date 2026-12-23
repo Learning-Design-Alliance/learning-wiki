@@ -28,4 +28,4 @@ Bernard Schutz's textbook presents gravity from Galileo through general relativi
 -
 
 ## Key Sources
-- Schutz, B. (2020). Intuition in Einsteinian Physics. https://scholar.google.com
+- Schutz, B. (2020). Intuition in Einsteinian Physics. [doi:10.4324/9781003161721-2](https://doi.org/10.4324/9781003161721-2)

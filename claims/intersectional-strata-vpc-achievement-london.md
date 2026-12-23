@@ -46,11 +46,8 @@ Unadjusted random-intercept models (Model 1) fitted to Department for Education 
 
 ## Related Claims
 - [Additive main effects of the sociodemographic components explain almost all intersectional stratum variance in achievement (PCV approximately 97% at age 11 and 96% at age 16)](additive-main-effects-dominate-intersectional-variance.md) — related
-- Despite low overall interaction variance, many strata show significant interaction effects larger than 0.1 SD in the adjusted model — related
 - [Predicted stratum effects are stable across the age 11 and age 16 cohorts, with correlations around 0.90 unadjusted and around 0.70 adjusted](stratum-effects-stable-across-cohorts.md) — related
 - [Black FSM students show more positive stratum interaction effects than Black non-FSM students, and the ethnicity-by-FSM interaction becomes more important by age 16](ethnicity-fsm-interaction-achievement-london.md) — related
-- Stratum relative standing shifts between the age 11 and age 16 cohorts: the largest negative shift (-0.48 SD) is for summer-born FSM-eligible boys of Unclassified ethnicity without SEN, and the largest positive shift (0.53 SD) for autumn-born Asian girls with SEN not eligible for FSM — related
 - [The variance partition coefficient from the simple intersectional model quantifies how useful intersectional strata are for predicting educational outcomes](vpc-measures-strata-discriminatory-accuracy.md) — a broader claim this one bears on
 - [Precision-weighted shrinkage in MAIHDA yields reliable conservative estimates for small strata and helps solve the multiple-testing problem](maihda-shrinkage-small-strata-advantages.md) — related
-- Random slopes on prior achievement are statistically significant but practically insignificant in the London value-added data — related
 - [Variance in student adjusted achievement is higher for SEN and FSM students and lower for summer born, girls, Black, and Asian students](sen-fsm-students-higher-adjusted-achievement-variance.md) — related

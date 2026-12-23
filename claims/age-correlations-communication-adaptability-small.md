@@ -50,8 +50,6 @@ Age-correlation analysis of the survey (Table 2). The article reports a highly s
 - [Playing games in a variety of modes (local and online multiplayer; cooperative and team-based) is associated with higher adaptability and communication scores](variety-of-play-modes-higher-adaptability.md)
 - [Graduate attribute attainment correlates only extremely weakly with years spent at university](weak-correlation-year-of-study-graduate-attributes.md) — related
 - [Older students perceive greater value of the technological skills acquired through online study](age-differentiates-digital-competence-assimilation.md) — related
-- Age showed a weak but significant positive correlation with all evaluation domains, while gender showed no significant effect — related
 - [Practice frequency and perceived competence were positively but weakly correlated (Spearman's r = 0.303, p = 0.019)](practice-frequency-perceived-competence-correlation.md) — related
 - [Older student age is positively correlated with e-learning satisfaction](age-positive-e-learning-satisfaction.md) — related
 - [Older medical students report higher perceived Medical School stress, with weak positive correlations between age and PMSS scores at both time points](age-correlates-with-pmss-stress.md) — related
-- Resistance correlates positively but only very moderately with teacher age and years of experience — related

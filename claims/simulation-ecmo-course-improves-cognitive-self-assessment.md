@@ -47,7 +47,6 @@ Pre/post within-course comparison of 115 physicians completing ELSO cognitive se
 ## Related Claims
 - [The course produced a roughly two-fold increase in behavioral self-assessment of ECMO team roles, with the largest gain in leading the ECMO team](simulation-ecmo-course-improves-behavioral-team-role-confidence.md) — related
 - [Technical self-assessment showed the most pronounced improvement of the course, with a more than four-fold increase and pump-failure management rising from 1 to 5](simulation-ecmo-course-improves-technical-skills-most.md) — related
-- Knowledge test scores increased significantly post-course, from a mean of 11.4 to approximately 13 out of 15 points (p<0.001) — related
 - [Three months after a PAL high-fidelity simulation course, PGY trainees reported significantly higher clinical confidence, reasoning ability, resuscitation familiarity, and teamwork in TRM (all p < 0.001).](pal-simulation-pgy-cpe-significant-gains.md) — related
 - [PGY-2 neurology residents' and nurses' self-assessed readiness to identify and manage neurological emergencies rose from pre-test to post-test after simulation-based training, in one uncontrolled pre-post study](sbme-increases-readiness-neurological-emergencies.md) — related
 - [After a 1-day ECMO simulation course, most delegates reported perceived gains in technical skills such as circuit troubleshooting and pump familiarity](ecmo-simulation-course-technical-skill-gains.md) — related

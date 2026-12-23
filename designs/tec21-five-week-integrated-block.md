@@ -17,7 +17,7 @@ sources:
 # Five-week Tec21 blocks integrate physics, mathematics, and computing around a challenge
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 In the Tec21 first year, each semester is divided into three 5-week periods, and each block course blends disciplines around a challenge: "Each block contains a Physics component (70%), a Math component (15%), a Computing component (15%)", plus a Challenge component covered mostly through the physics contents. Students work 12 h per week, and the course is usually taught by two to four professors specialized in Physics, Math, and/or Computing Science.
@@ -38,7 +38,6 @@ In the Tec21 first year, each semester is divided into three 5-week periods, and
 - integrating physics, mathematics, and computing concepts to model and solve real-life challenge scenarios
 
 ### Claims
-- [Cbl Total Argumentative Exam Higher](../claims/cbl-total-argumentative-exam-higher.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

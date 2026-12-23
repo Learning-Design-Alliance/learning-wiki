@@ -46,4 +46,3 @@ Teacher-mixing experiments on Qwen students, combining finetuning data from a bi
 
 ## Related Claims
 - [Divergence tokens also drive subliminal transfer of misaligned tendencies](divergence-tokens-drive-misalignment-transfer.md) — related
-- Meaning-preserving prompt paraphrasings usually suppress subliminal learning, even when done by the biased teacher — related

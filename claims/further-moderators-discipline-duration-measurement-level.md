@@ -62,7 +62,7 @@ Meta-regression of effect sizes on the natural logarithm of study duration; the 
 > "For domain-specific knowledge, longer studies tended to have slightly lower effect sizes, b = −0.14; SE = 0.11; CI90% = [−0.31; 0.04]; β = −0.20. However, this tendency was not statistically significant, p = .21, two-tailed."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The script-level test for collaboration skills is printed as Q(df = 2) = .78, p = .09, but that Q gives p of about .68; the conclusion (not significant) is unaffected.
 
 ## Related Claims
 - [The degree of additional content-related support does not significantly moderate CSCL script effects on either outcome](content-support-moderator-not-significant.md) — related
@@ -70,8 +70,6 @@ Meta-regression of effect sizes on the natural logarithm of study duration; the 
 - [Whether a CSCL script prompts transactive activities does not significantly moderate its effects on domain-specific knowledge, and for collaboration skills the difference runs opposite to the expected direction](transactivity-moderator-not-significant.md) — related
 - [The effect of CSCL scripts on collaboration skills is significantly greater than their effect on domain-specific knowledge](cscl-scripts-effect-larger-for-skills-than-knowledge.md) — related
 - [The effectiveness of CSCL scripts for domain learning does not significantly depend on the number of different collaborative activities prompted](cscl-effectiveness-independent-of-number-of-activity-prompts.md) — related
-- [Measuring outcomes at the individual versus group level did not significantly moderate CSCL script effects](measurement-level-moderator-not-significant.md) — related
 - [Teaching type, intervention duration, subject area, group size, and learning scaffold significantly moderate the effect of collaborative problem-solving on critical thinking](five-significant-moderators-cps-critical-thinking.md) — related
-- Learner level and discipline moderated effect sizes, with graduate/professional learners and the education discipline showing larger estimates — related
 - [The effect of embodied learning is greater in the humanities than in other disciplines, with no significant effect in computing](embodied-learning-discipline-moderator.md) — related
 - [Educational level, discipline type, intervention duration, and inquiry skill dimension show no significant overall moderating effects on the virtual-versus-physical effect](no-significant-moderators-ve-pe.md) — related

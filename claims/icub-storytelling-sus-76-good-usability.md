@@ -70,6 +70,4 @@ Post-interaction usability assessment in the validation experiment: 26 adults we
 - [The storytelling feature received the highest agreement among the system components evaluated](storytelling-feature-highest-agreement.md) — related
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
 - [University students rated two learning management systems at a mean SUS score of 76, a benchmark for judging other systems](lms-perceived-usability-satisfactory-mean-sus-76-27.md) — related
-- [Users showed a good level of attitude toward the e-learning environment, indicating satisfaction](positive-attitudes-e-learning-satisfaction.md) — related
-- The AI-powered NLP digital assistant achieved a System Usability Scale score of 71.05, which the study interprets as good usability, among 100 Indonesian vocational school students. — related
 - [A full-feature interface yields higher perceived usability than a minimal control interface in an AI-driven digital learning system](full-feature-interface-highest-sus-usability.md) — related

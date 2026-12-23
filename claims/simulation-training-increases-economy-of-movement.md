@@ -43,7 +43,7 @@ Review of 8 studies measuring economy of movement including camera navigation, e
 > "The eight studies (38%) reported statistical findings that the intervention increased the economy of movement."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Performance time is reported inconsistently: 'thirteen studies reported statistically significant improvement' of 13, but the same paragraph says two studies found no significant change.
 
 ## Related Claims
 - [Virtual reality training improves economy-of-movement and error global rating scores compared with no additional training in one RCT](vrt-improves-grantcharov-grs-domains.md) — a narrower finding that bears on this claim

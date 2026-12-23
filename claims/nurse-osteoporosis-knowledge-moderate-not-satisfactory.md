@@ -47,7 +47,6 @@ Cross-sectional survey of all orthopedic-ward nurses in hospitals affiliated to 
 
 ## Related Claims
 - [Only 4.2% of surveyed orthopedic nurses had participated in osteoporosis training after graduation and only 27.3% were aware of the national clinical guideline](low-guideline-awareness-osteoporosis-training-nurses.md) — related
-- Nurses' osteoporosis knowledge and attitude scores are positively and significantly correlated, while correlations with years of practice are not significant — related
 - [Nurses in private hospitals scored significantly higher on osteoporosis knowledge and attitude than nurses in teaching hospitals](private-versus-teaching-hospital-knowledge-attitude-difference.md) — related
 - [Most nurses perceive patient education as their responsibility and endorse screening, yet only 18.9% feel confident counseling about osteoporosis](counseling-confidence-gap-nurses.md) — related
 - [Nurses' incorrect responses concentrate in osteoporosis prevention and screening items, with fewer than half answering correctly](knowledge-gaps-prevention-screening-items.md) — related

@@ -13,7 +13,7 @@ generated:
 # Rapid-cycle deliberate practice (RCDP)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 9 claims (7 for, 1 mixed, 1 against) · 7 studies (6 causal, 1 design), `q1`–`q3` · 0 of 7 report an effect size · 9 claims rest on one study
+> **Evidence** · 9 claims (7 for, 1 mixed, 1 against) · 7 studies (6 causal, 1 design), `q1`–`q3` · 1 of 7 report an effect size · 9 claims rest on one study
 
 ## Description
 A simulation-based procedural-training framework used by clinical educators that structures repeated skill cycles with immediate targeted feedback and error correction until performance improves.
@@ -29,7 +29,7 @@ A simulation-based procedural-training framework used by clinical educators that
 - **RCDP operationalizes deliberate practice theory through short-cycle repetition, immediate feedback, error correction and performance-based progression**: Rapid Cycle Deliberate Practice is described as "a simulation-based instructional strategy grounded in deliberate practice theory, emphasizing repetitive practice, immediate feedback, error correction, and performance-based progression." It operationalizes deliberate practice principles through interrupted practice and immediate repetition, and is suited to sequential, standardized, time-sensitive interprofessional tasks because repeated practice of critical steps may improve procedural fluency and help manage cognitive demands. (Silva Fernanda Ferreira e et al. (2026))
 
 ### Claims
-- [RCDP training with an ex vivo porcine intussusception model produces higher post-training theoretical and practical assessment scores than traditional teaching methods in radiology residents](../claims/rcdp-exvivo-model-higher-air-enema-scores.md) [+M]
+- [RCDP training produces higher post-training theoretical and practical air enema scores than traditional teaching methods in radiology residents when both use an ex vivo porcine intussusception model](../claims/rcdp-exvivo-model-higher-air-enema-scores.md) [+M]
 - [In one uncontrolled pre-post study, adequate pediatric CPR chest-compression technique rose from 26% to 91% among multidisciplinary hospital professionals after RCDP simulation training](../claims/rcdp-raises-adequate-pediatric-cpr-technique-26-to-91-percent.md) [+M]
 - [No significant differences between RCDP and PSD on time to chest compressions: no interaction or group effects](../claims/no-rcdp-psd-difference-primary-outcome.md) [~M]
 - [RCDP training yields significantly higher immediate post-training forceps operation scores than traditional teaching among G&O residents](../claims/rcdp-higher-immediate-forceps-scores.md) [+M]

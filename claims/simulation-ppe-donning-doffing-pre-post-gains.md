@@ -46,7 +46,6 @@ Pre-post simulation-based educational intervention on PPE donning/doffing, repor
 
 
 ## Related Claims
-- [AI-enhanced simulation in high-acuity nursing training improves clinical confidence and emergency preparedness](ai-simulation-improves-clinical-confidence-nursing.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — related
 - [Simulation-based curriculum with deliberate practice improved cognitive knowledge and cardiovascular assessment skills from pre-test to post-test (Jeffries et al. study)](deliberate-practice-harvey-simulation-skills.md) — a broader claim this one bears on
 - [Deuchler et al. found learning occurs with EyeSi simulator training but is higher when combined with an online theory platform](eyesi-plus-online-platform-higher-learning-deuchler.md) — related

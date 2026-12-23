@@ -47,7 +47,6 @@ Randomized quasi-experiment in which 17 PBL classes (N = 241) were assigned to w
 ## Related Claims
 - [Second-year students' prior PBL experience may reduce reliance on worksheet scaffolds](prior-pbl-experience-reduces-worksheet-reliance.md) — related
 - [Control group scored significantly higher than worksheet group on raw post-test, driven by pre-existing knowledge differences](raw-posttest-advantage-control-group-pretest-difference.md) — possibly the same claim (merge candidate)
-- A special-issue study used a quasi-experimental approach to compare the effects of worksheet scaffolds on student learning and academic achievement in PBL — a broader claim this one bears on
 - [Multi-agent scaffolding showed no significant difference from the structured control in binary diagnostic accuracy or worksheet completion](no-diagnostic-accuracy-difference.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [First-year medical students completing an 8-week critical appraisal worksheet intervention showed an average 4% improvement in Berlin questionnaire correct answers](caw-pbl-4-percent-berlin-improvement.md) — related

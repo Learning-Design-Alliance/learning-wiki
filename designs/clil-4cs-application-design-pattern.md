@@ -17,7 +17,7 @@ sources:
 # CLIL applications planned through the 4Cs following the Coyle, Hood and Marsh guide
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 This pattern structures content-subject lessons as CLIL applications attending to the 4Cs: Content (subject topics), Communication (the four language skills), Cognition (Bloom's LOTS and HOTS) and Culture (the socio-cultural context as a thread through each application). The teachers "developed a total of 17 applications in which the 4Cs are taken into account according to CLIL", planned following the guide established by Coyle, Hood and Marsh (2010): define content, link it to communication, explore cognitive abilities, and establish culture contextually.
@@ -39,7 +39,6 @@ This pattern structures content-subject lessons as CLIL applications attending t
 - Cognitive skills applied through a foreign language
 
 ### Claims
-- [Clil Applications Most Frequent Items G And Q](../claims/clil-applications-most-frequent-items-g-and-q.md) [+M]
 - [Clil Experimental Group Levels With Control Posttest](../claims/clil-experimental-group-levels-with-control-posttest.md) [+M]
 
 ## Patterns Used

@@ -45,6 +45,5 @@ Moderator analysis across 72 studies identifying assessment instrument format as
 
 
 ## Related Claims
-- No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis — related
 - [Most questionnaires used to assess BLS knowledge in secondary school students are ad hoc, differing in item number, response format, and content, which limits comparability across studies](bls-school-assessment-ad-hoc-majority-heterogeneity.md) — related
 - [The PSU–achievement relationship is not significantly moderated by sex, region, age, year of publication, study quality, achievement indicator, PSU assessment format, or publication status](psu-achievement-link-robust-to-methodological-demographic-moderators.md) — related

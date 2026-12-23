@@ -46,4 +46,3 @@ Univariate comparison of school type in the 100-school dataset found a significa
 
 ## Related Claims
 - [Private institutions scored higher than public institutions on USMLE Step 1 and Step 2 CK, with a 2.7-point MCAT advantage at matriculation](private-public-usmle-score-differences.md) — possibly the same claim (merge candidate)
-- Demographic and institutional factors correlated with institutional USMLE scores in bivariate analysis but were not significant after controlling for GPA and MCAT — related

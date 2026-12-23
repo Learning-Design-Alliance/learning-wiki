@@ -42,7 +42,7 @@ Follow-up interviews with Web-group students on platform use; "students Web-A08,
 > "while students commonly employ accelerated playback to enhance perceived learning efficiency, this behavior also constitutes a response to platform-level information overload and instructional pacing."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: the knowledge ANCOVA prints sums of squares (58.80 group, 146.48 error) larger than the total variation its own post-test means and SDs allow (about 91), and the cognitive-load t values (2.82, 3.67) do not follow from the printed means and SDs (about 4.9 and 6.3).
 
 ## Related Claims
 - [The authors theorize that playback speed matters more for learning multi-step processes than for rote memorization facts](playback-speed-matters-more-for-multistep-processes.md) — related

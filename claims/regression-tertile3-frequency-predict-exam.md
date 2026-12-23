@@ -47,5 +47,4 @@ Hierarchical multivariable regression on the retrospective dataset, adjusting fo
 ## Related Claims
 - [Final Tertile Performance Exam Correlation](final-tertile-performance-exam-correlation.md)
 - [Simulation Frequency Exam Score Correlation Paramedicine](simulation-frequency-exam-score-correlation-paramedicine.md)
-- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — related
 - [Studying with friends is not associated with exam performance after controlling for demographics and prior achievement](study-friends-no-exam-score-association.md) — related

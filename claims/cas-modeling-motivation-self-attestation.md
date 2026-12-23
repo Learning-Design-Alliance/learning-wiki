@@ -48,7 +48,5 @@ Questionnaire surveys of the experimental group administered after the higher ma
 ## Related Claims
 - [Teaching higher mathematics with CAS-based computer modeling raised exam performance above reference groups in first- and second-year non-mathematical-specialty groups](cas-modeling-exam-performance-gain.md) — related
 - [Computer-assisted mathematics instruction through a computer algebra system at the transformation level produces higher parabola achievement than traditional teaching with ICT at the replacement level](cami-cas-transformation-beats-replacement-parabola-achievement.md) — related
-- Experimental-group students reported high positive motivation toward the AR-developed Ottoman vocabulary material across the ARCS sub-dimensions — related
 - [Learning with a ChatGPT-based flipped learning guiding approach significantly improves students’ performance, self-efficacy, learning attitudes, intrinsic motivation and creative thinking in a courseware project](chatgpt-flga-improves-performance-and-perceptions.md) — related
-- Teachers reported high student motivation and self-directed learning when teaching through ICT tools — related
 - [VSE students reported higher experimental interest, confidence, and willingness to participate than traditionally taught students](vse-higher-motivation-engagement.md) — related

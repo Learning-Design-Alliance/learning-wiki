@@ -51,5 +51,4 @@ Knowledge item from the cross-sectional survey of 145 emergency physicians; the 
 - [Chinese dental undergraduates and residents have limited knowledge of correct emergency treatment for TDIs in immature permanent teeth](dental-students-limited-tdi-emergency-knowledge.md) — related
 - [Students' weakest knowledge areas are replantation timing and appropriate transport media for avulsed teeth](weakest-areas-replantation-and-transport-medium.md) — related
 - [Health vocational students in Turkey show limited knowledge of dental trauma emergency management, with only 7.2% receiving first aid training that included dental trauma content](limited-dental-trauma-knowledge-turkish-vocational-students.md) — related
-- Students who self-reported knowing what to do for an avulsed permanent tooth gave significantly more correct answers on contaminated-tooth and fractured-tooth management — related
 - [Students who self-assessed their dental injury knowledge as adequate answered the contaminated-tooth question correctly at a significantly higher rate (p = 0.006)](perceived-knowledge-adequacy-contamination-accuracy.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Hands-on 3D model instruction significantly increased situational affective outcomes — lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need — relative to conventional instruction
-description: Hands-on 3D model instruction significantly increased situational affective outcomes — lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need — relative to convent...
+title: "Students in a class taught with a hands-on 3D phage model reported higher lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need than students in a conventionally taught class"
+description: "Students in a class taught with a hands-on 3D phage model reported higher lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need than students in a conventionally taught class"
 id: affective-gains-3d-phage-model
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Hands-on 3D model instruction significantly increased situational affective outcomes — lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need — relative to conventional instruction
+# Students in a class taught with a hands-on 3D phage model reported higher lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need than students in a conventionally taught class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
@@ -38,7 +38,7 @@ Xu Lele, Li Yongqin, Wang Liyun, Yang Changgeng. (2026). Selective Cognitive and
 
 `q3 · i2` · `causal · r1`
 
-Mann-Whitney U tests on post-intervention Likert measures (n = 92) because Shapiro-Wilk tests indicated non-normality. Significant small-to-medium effects favoring the model group: enjoyment (r = 0.20), construction interest (r = 0.22), perceived mastery (r = 0.21), perceived utility (r = 0.22), modeling skill need (r = 0.19).
+Mann-Whitney U tests on post-intervention Likert measures (n = 92) because Shapiro-Wilk tests indicated non-normality. Significant small-to-medium effects favoring the model group: enjoyment (r = 0.20), construction interest (r = 0.22), perceived mastery (r = 0.21), perceived utility (r = 0.22), modeling skill need (r = 0.19). Classes were intact, these ratings had no pre-test, and the authors warn that three items named the physical model, which may favor the model group.
 
 > "The model group reported significantly higher lesson enjoyment than the non-model group (p = 0.038, r = 0.20), with 100% of model-group students endorsing the top two agreement categories (D + E) versus 60.9% of non-model students"
 

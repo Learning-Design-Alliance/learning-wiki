@@ -46,9 +46,9 @@ Randomized controlled trial of 54 nursing students (29 VP, 25 control) analyzed 
 
 ## Related Claims
 - [Prior experience in asking about IPV predicts higher general self-efficacy irrespective of training group](prior-ipv-inquiry-experience-predicts-self-efficacy.md) — related
-- [Objective IPV knowledge scores are consistently higher in the VP group, driven by a significant main group effect rather than a differential improvement rate](vp-group-consistently-higher-objective-knowledge.md) — related
+- [Objective IPV knowledge scores were higher in the VP group at every wave, including before VP training, with no significantly greater gain than in the control group](vp-group-consistently-higher-objective-knowledge.md) — related
 - [VP training adds no measurable benefit over standard training for general self-efficacy in nursing students](vp-no-added-effect-general-self-efficacy.md) — related
-- [Virtual patient simulations produced educational improvements equivalent to live standardized patient simulations](virtual-patients-equivalent-to-standardized-patients.md) — related
+- [Replacing half of the live standardized patient cases with virtual patients gave improvements not significantly different from live cases alone, in a randomized trial of 55 health care providers](virtual-patients-equivalent-to-standardized-patients.md) — related
 - [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — a broader claim this one bears on
 - [Virtual patient-based learning produces greater learning performance, self-efficacy and communication skills than conventional learning in a quasi-experimental study](vp-social-learning-quasi-experiment-communication.md) — a broader claim this one bears on
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related

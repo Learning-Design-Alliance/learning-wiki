@@ -37,18 +37,17 @@ Toumi Dhekra, Bergaoui Haifa, Ben Farhat Imen, Ghaddab Imen, Aribi Ikram, Gharbi
 
 `q2 · i?` · `causal · r1`
 
-Pre-test/post-test assessment of 42 candidates in a structured simulation program for first-year obstetrics-gynecology residents. The article reports that "Eighty five percent of participants scored above average" after training, versus none before.
+Pre-test/post-test assessment in a structured simulation program for 14 first-year obstetrics-gynecology residents over three monthly sessions; the article reports test results for 42 candidates without explaining the difference. The article reports that "Eighty five percent of participants scored above average" after training, versus none before.
 
 > "After the training, twelve participants (28.57%) correctly answered all the post-test questions. Eighty five percent of participants scored above average indicating a significant improvement in the theoretical knowledge acquired"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The sample size is inconsistent: 14 residents enrolled, but test and satisfaction results are given for 42 candidates (probably 14 residents counted at each of three sessions).
 
 ## Related Claims
-- [Prior evidence cited by the article shows simulation training improved shoulder dystocia delivery outcomes and reduced neonatal complications](prior-evidence-simulation-improves-outcomes.md) — related
+- [Prior studies cited by the article report more successful shoulder dystocia deliveries and fewer brachial plexus injuries after simulation training than before it](prior-evidence-simulation-improves-outcomes.md) — related
 - [All residents in high-fidelity scenarios diagnosed shoulder dystocia and called for assistance within one minute, but key tasks and documentation varied](high-fidelity-scenario-performance-gaps.md) — related
 - [Simulation-based training improved theoretical knowledge of intubation and videolaryngoscopy among ED residents (mean pretest 12.9/20 vs post-test 14.6/20, p<0.001)](simulation-improves-vl-intubation-theoretical-knowledge.md) — a broader claim this one bears on
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [Participants reported high satisfaction with simulation sessions but criticized time allocation and group size](simulation-session-satisfaction-time-group-size.md) — related
 - [A single simulation-based intervention with structured debriefing improved immediate adrenal crisis knowledge among pediatric residents](simulation-debriefing-improved-adrenal-crisis-knowledge.md) — a broader claim this one bears on
 - [Just-in-time e-learning boosters immediately before procedures improved neonatal intubation knowledge and some performance measures](jit-elearning-booster-improves-intubation-knowledge-performance.md) — related

@@ -48,7 +48,5 @@ Quantitative coding of a random sample of 1,984 posts across 85 threads from the
 - [Poster character level shows no relationship with the quality or quantity of coded scientific habits of mind, apart from a mild negative correlation with social banter](wow-character-level-unrelated-to-science-reasoning.md) — related
 - [Over half of WoW forum posts evince systems-based reasoning, most also showing understanding of feedback among system components](wow-posts-systems-based-reasoning-58-percent.md) — related
 - [65% of codable WoW forum posts display an evaluative epistemology, contrasting with Kuhn's finding that only 15% of interviewed Americans held one](wow-forum-evaluative-epistemology-65-percent.md) — related
-- Model-based reasoning appears in about one tenth of WoW forum posts, with model testing, mathematical modeling, and explicit computation progressively rarer — related
-- Systems-based reasoning and understanding feedback correlate moderately with discussion of the priest talent tree — related
 - [Discussion thread length is strongly linearly related to the number of players contributing, indicating collective rather than small-group collaboration](wow-thread-length-linear-with-contributors.md) — related
 - [Classifiers systematically confuse adjacent engagement levels: social with active, constructive with interactive, and interactive with active](adjacent-engagement-level-misclassification-patterns.md) — related

@@ -46,14 +46,7 @@ Meta-analytic publication-status moderator analysis from Table 2: 44 effect size
 
 
 ## Related Claims
-- [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — reports the opposite
 - [Publication-bias assessments substantially reduce the intercept prediction, often indicating no positive transfer when the identified moderators are absent](publication-bias-reduces-intercept-no-transfer-without-moderators.md) — related
-- Journal-published studies show larger concept-mapping effects than dissertations and conference papers (g = 1.039 vs. 0.254) — related
-- Publication bias is present to a varying degree, with published studies reporting larger belief and student-behavior effects than unpublished studies — related
-- Studies published before 1998 report much larger private-schooling civic effects than studies from 1998 onward, which the authors treat as evidence of publication bias limited to earlier studies. — a narrower finding that bears on this claim
-- Published and unpublished studies show no significant difference in achievement effect sizes, though unpublished studies show a higher point estimate (d+ = 0.88 vs 0.44) — related
-- Publication-bias analysis indicates 51 unpublished studies would be needed to reverse the meta-analysis findings — related
-- Effect sizes are larger for peer-reviewed published articles than dissertations and for quasiexperimental pre-post designs than comparative post-only designs — related
 - [P-curve analysis shows no evidential value among published studies of far transfer using treated controls, indicating publication bias](p-curve-no-evidential-value-treated-controls.md) — related
 - [Study quality and publication status do not drive the pooled tutoring estimate; unpublished studies show slightly larger effects](no-publication-bias-in-tutoring-meta-analysis.md) — reports the opposite
 - [Three studies found no significant intervention effect, and null results occurred in the shortest programs](ymp-null-results-short-programs.md) — related

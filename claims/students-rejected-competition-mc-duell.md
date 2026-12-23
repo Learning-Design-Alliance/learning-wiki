@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)
-description: Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)
+title: "Before using a competitive quiz game, most surveyed students in one elective evidence-based-medicine course said they did not enjoy competing with fellow students (31 of 42)"
+description: "Before using a competitive quiz game, most surveyed students in one elective evidence-based-medicine course said they did not enjoy competing with fellow students (31 of 42)"
 id: students-rejected-competition-mc-duell
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-22
 sources:
   - id: kirsch-j-2023
     resource: "https://doi.org/10.1186/s12909-023-04258-5"
@@ -21,15 +20,15 @@ sources:
     rigour: 2
 ---
 
-# Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)
+# Before using a competitive quiz game, most surveyed students in one elective evidence-based-medicine course said they did not enjoy competing with fellow students (31 of 42)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Kirsch J 2023: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i?` 73.8% of surveyed students did not enjoy engaging themselves in competition with fellow students. [→ Kirsch J 2023](#kirsch-j-2023)
+`q3 i?` In the survey taken before training, 73.8% of students did not enjoy engaging themselves in competition with fellow students. [→ Kirsch J 2023](#kirsch-j-2023)
 
 ## Evidence
 
@@ -39,7 +38,7 @@ Kirsch J, Spreckelsen C. (2023). Caution with competitive gamification in medica
 
 `q3 · i?` · `causal · r2`
 
-Evaluation survey responses in the cross-over study; on Likert-scale items the mass of participants (73.8%) "did not enjoy engaging themselves in competition with fellow students" and disliked comparing themselves to classmates.
+Responses to the evaluation survey taken with the pretest, before training, in the cross-over study; on Likert-scale items the mass of participants (73.8%) "did not enjoy engaging themselves in competition with fellow students" and disliked comparing themselves to classmates.
 
 > "The mass of 31 participants (73.8%) did not enjoy engaging themselves in competition with fellow students. Thirty-one students (73.8%) disliked comparing themselves to their classmates."
 
@@ -48,8 +47,8 @@ Evaluation survey responses in the cross-over study; on Likert-scale items the m
 
 ## Related Claims
 - [Students invested minimal weekly time in the competitive quiz game](mc-duell-minimal-time-investment.md) — related
-- [Expectations that MC-Duell would activate students to study EbM more frequently and enjoyment declined after training](mc-duell-motivation-expectations-declined.md) — related
+- [Smaller shares of students rated MC-Duell as activating or enjoyable after training than had expected it to be, but the authors attribute the changes to chance](mc-duell-motivation-expectations-declined.md) — related
 - [MC-Duell training produced no evidence of improved e-test performance; score gains were attributable to chance](mc-duell-no-e-test-learning-effect.md) — related
-- [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](peer-competition-focus-top-engagement-aspects.md) — reports the opposite
+- [Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest](peer-competition-focus-top-engagement-aspects.md) — reports the opposite
 - [Cooperative team-based competition in a gamified course was associated with high reported enjoyment of group work, in contrast to studies using solely competitive elements](cooperative-team-competition-group-work-enjoyment.md) — related
 - [Internal medicine residents identified the leaderboard as the single most important motivator of participation in a gamified knowledge competition.](leaderboard-top-motivator-residents-kaizen-im.md) — reports the opposite

@@ -71,4 +71,3 @@ The discussion paper reports that Moreno et al. analyzed patterns across distinc
 - [SRL 'Evaluation' strategy codes differ between the 'Beginning' and 'Peak' segments of medical simulations](evaluation-codes-differ-beginning-peak.md) — related
 - [SSRL 'Facilitation' codes differ between the 'Beginning' and both the 'Escalation' and 'Peak' segments of medical simulations](facilitation-codes-differ-across-segments.md) — related
 - [SRL 'Execution' strategy codes differ between the 'Beginning' and both the 'Escalation' and 'Peak' segments of medical simulations](execution-codes-differ-across-segments.md) — related
-- In case examples, leaders and team members showed markedly different average peaks-per-segment EDA values during the same simulation segments — related

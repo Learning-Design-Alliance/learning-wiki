@@ -62,5 +62,4 @@ One laboratory and one classroom experiment compared individualized (adaptive) f
 - [Adaptively fading worked-out examples yields higher delayed transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-delayed-transfer-advantage.md) — a narrower finding that bears on this claim
 - [Adaptively fading worked-out examples yields higher immediate transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-immediate-transfer-advantage.md) — a narrower finding that bears on this claim
 - [Adaptive fading of worked examples did not increase time on posttests or tutor time](adaptive-fading-no-extra-time-cost.md) — related
-- [Fixed and adaptive fading conditions received a comparable overall number of worked-out example steps](fading-conditions-similar-worked-step-counts.md) — related
 - [In one circuit-analysis lesson, learners with low prior knowledge did better on same-structure problems with slow fading of worked steps, and learners with high prior knowledge did better with fast fading or none](fading-pace-effect-depends-on-prior-knowledge.md) — related

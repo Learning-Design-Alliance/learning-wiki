@@ -8,12 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-29
 evidence_strength: moderate
-newest_evidence: 1997
+newest_evidence: 2000
 sources:
-  - id: stanton-1997
-    resource: "https://scholar.google.com/scholar?q=Efficacy+of+a+map+on+search+orientation+and+access+behaviour+in+a+hypermedia+system"
-    title: "Stanton, N., Correia, A. P. and Dias, P. (1997). Efficacy of a map on search, orientation and access behaviour in a hypermedia system. https://scholar.google.com/scholar?q=Efficacy+of+a+map+on+search+orientation+and+access+behaviour+in+a+hypermedia+system"
-    author: Stanton, N., Correia, A. P. and Dias, P.
+  - id: stanton-et-al-2000
+    resource: "https://doi.org/10.1016/s0360-1315(00)00038-5"
+    title: "Stanton, N., Correia, A. P., & Dias, P. (2000). Efficacy of a map on search, orientation and access behaviour in a hypermedia system. *Computers & Education, 35*(4), 263-279. [doi:10.1016/s0360-1315(00)00038-5](https://doi.org/10.1016/s0360-1315(00)00038-5)"
+    author: "Stanton, N., Correia, A. P., & Dias, P."
     q: 2
     i: 2
     kind: associational
@@ -24,16 +24,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2` · `i2` medium
-> **Currency** · newest study 1997 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2000 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` More visits to and more time on the navigation map correlated negatively with search ratio (rho = −0.33 and −0.31), meaning more map use accompanied less task-relevant information access. [→ Stanton 1997](#stanton-1997)
+`q2 i2` More visits to and more time on the navigation map correlated negatively with search ratio (rho = −0.33 and −0.31), meaning more map use accompanied less task-relevant information access. [→ Stanton et al. 2000](#stanton-et-al-2000)
 
 ## Evidence
 
-### Stanton 1997
+### Stanton et al. 2000
 
-Stanton, N., Correia, A. P. and Dias, P. (1997). Efficacy of a map on search, orientation and access behaviour in a hypermedia system. https://scholar.google.com/scholar?q=Efficacy+of+a+map+on+search+orientation+and+access+behaviour+in+a+hypermedia+system
+Stanton, N., Correia, A. P., & Dias, P. (2000). Efficacy of a map on search, orientation and access behaviour in a hypermedia system. *Computers & Education, 35*(4), 263-279. [doi:10.1016/s0360-1315(00)00038-5](https://doi.org/10.1016/s0360-1315(00)00038-5)
 
 `q2 · i2` · `associational · r1`
 
@@ -46,6 +46,3 @@ Correlational analysis of log-file data from 22 high school students using the t
 
 ## Related Claims
 - [Nearly a third of students never used the navigation map and overall task-test performance was mediocre](map-nonuse-and-task-test-performance.md) — related
-- Students who spent the longest time looking at the map found the least relevant information — related
-- Frequent map users showed higher orientation and access ratios, yet orientation and access remained the weakest performance ratios — related
-- Groups differing in frequency of map visits differed on orientation and access ratios but not significantly on task-test scores — related

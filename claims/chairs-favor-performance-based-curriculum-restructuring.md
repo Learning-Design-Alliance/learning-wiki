@@ -45,4 +45,3 @@ Survey of Swiss surgical department heads; the Results section states "There is 
 
 
 ## Related Claims
-- Department chairs judge operating-room exposure sufficient but doubt independent readiness at certification and criticize the surgical catalog — related

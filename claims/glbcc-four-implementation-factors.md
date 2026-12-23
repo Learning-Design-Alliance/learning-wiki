@@ -54,4 +54,3 @@ Factor analysis of 19 initial variables; three variables fell below MSA 0.5 and 
 - [A serious game version of a parents’ sex and relationships communication programme is acceptable to parents on both cognitive and emotional dimensions](serious-game-acceptable-parents-sr-communication.md) — related
 - [The HLC-N demonstrates good construct validity with a six-factor structure explaining 72.558% of variance and good CFA model fit](hlc-n-good-construct-validity-efa-cfa.md) — related
 - [An ACO-derived 12-item short form (GenAI-SRL-12) retains the full scale's factor structure, reliability, and construct equivalence](genai-srl-12-short-form-retains-psychometrics.md) — related
-- Human random generation performance is nonunitary: a principal components analysis of written random number sequences yields four factors accounting for 66.9% of variance — related

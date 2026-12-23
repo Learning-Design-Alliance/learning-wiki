@@ -47,7 +47,6 @@ Retrospective correlational analysis of scores from 94 medical students who took
 
 ## Related Claims
 - [OSCE scores show no significant correlation with CBT scores, suggesting the two measure different competencies](osce-and-cbt-scores-not-correlated.md) — related
-- Students generally scored between 80% and 90% across OSCE, CBT, and clerkship measures — related
 - [Total medical chart documentation OSCE scores correlate significantly with clinical clerkship performance in Japanese medical students](chart-documentation-osce-total-correlates-with-clerkship.md) — a narrower finding that bears on this claim
 - [Of seven OSCE components, only medical interview and chest examination significantly correlate with clerkship performance](osce-medical-interview-chest-exam-correlate-clerkship.md) — related
 - [Resuscitation chart documentation OSCE scores correlate significantly with clerkship performance](resuscitation-documentation-correlates-with-clerkship.md) — a narrower finding that bears on this claim

@@ -45,4 +45,4 @@ Chi-square and logit model analysis of global instrumental explanation (IN) ques
 
 
 ## Related Claims
-- [Low-achieving 2nd-graders overestimated their abilities and did not seek help even when they objectively needed it](low-achievers-illusory-confidence-no-help-seeking.md) — related
+- [Some low-achieving 2nd-graders overestimated their abilities and did not always seek help even when they objectively needed it](low-achievers-illusory-confidence-no-help-seeking.md) — related

@@ -43,11 +43,11 @@ Meta-analysis (RevMan 5.4) of four RCTs using objective examinations, with 110 A
 > "The overall result showed that AI intervention significantly improved students’ knowledge acquisition by 46% when compared to the control group (95% Cls [0.18-0.73], P = .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The AI versus AI-free PBL/CBL subgroup interval is printed as [-0.33 to 0.66] beside a difference of 31% and P = .07; those fit [-0.03 to 0.66], so the lower limit is probably a misprint.
 
 ## Related Claims
 - [AI-powered PBL/CBL shows favourable but heterogeneous effects on clinical reasoning capability that could not be statistically pooled](ai-pbl-cbl-clinical-reasoning.md) — related
-- [Evidence for AI-powered PBL/CBL is limited: small study count, some concerns risk of bias, and no long-term effectiveness data](ai-pbl-cbl-evidence-limitations.md) — related
+- [Evidence for AI-powered PBL/CBL is limited: six RCTs, all with some concerns about risk of bias, and insufficient evidence of long-term effectiveness](ai-pbl-cbl-evidence-limitations.md) — related
 - [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — possibly the same claim (merge candidate)
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — a broader claim this one bears on
 - [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — related

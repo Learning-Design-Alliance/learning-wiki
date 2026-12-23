@@ -42,7 +42,7 @@ Independent-samples t-test within a quasi-experimental post-test control group d
 > "students in the CL intervention group (M = 3.46; SD = 0.56) reported greater levels of active and cooperative learning ( t = −3.42, p < 0.001, and d = 0.70) than those in the control group (M = 3.02; SD = 0.70)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed d = 0.78 for Engineering student–teacher relationships cannot be right: means 2.45 (SD 0.88) vs 2.16 (SD 0.81) give about 0.34, p = .111; it repeats the Management value.
 
 ## Related Claims
 - [In the Management course, students in CL intervention groups reported significantly higher student–teacher relationships than lecture-based control students (d = 0.78)](cl-higher-student-teacher-relationships-management-ethiopia.md) — related

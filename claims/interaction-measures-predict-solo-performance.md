@@ -45,7 +45,6 @@ Correlation analysis across the 14 pairs relating imitation-phase interaction me
 
 
 ## Related Claims
-- Bidirectional causal influences in teacher-learner imitation are functionally distinct: a positive lateral impulse response at 400–600 ms and a negative vertical impulse response at 600–800 ms — related
 - [Learners' puzzle-solving durations fell from the second imitation trial, while teachers' solo performance durations fell from the third, and learners' first solo-trial duration was shorter than their first imitation-trial duration in one uncontrolled pre-post study](imitation-learning-faster-than-solo.md) — related
 - [Vertical-motion noise covariance did not differ significantly between the first and second halves of imitation trials](vertical-noise-covariance-null-half-comparison.md) — related
 - [Shared noise covariance in lateral motion increases across imitation trials, quantifying transfer of responsibility as common knowledge of the puzzle solution is acquired](lateral-noise-covariance-increases-shared-knowledge.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TBL increases student satisfaction and engagement in ethics education
-description: TBL increases student satisfaction and engagement in ethics education
+title: "Students rate TBL in ethics education favorably, and one study found higher satisfaction and engagement than with lectures"
+description: "Students rate TBL in ethics education favorably, and one study found higher satisfaction and engagement than with lectures"
 id: tbl-increases-ethics-satisfaction-engagement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# TBL increases student satisfaction and engagement in ethics education
+# Students rate TBL in ethics education favorably, and one study found higher satisfaction and engagement than with lectures
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students reported higher satisfaction and engagement with TBL than with traditional lectures across multiple studies. [→ Alizadeh Maryam 2025](#alizadeh-maryam-2025)
+`q3 i?` Students rated TBL favorably across multiple studies; one of them compared it with lectures and found higher satisfaction and engagement. [→ Alizadeh Maryam 2025](#alizadeh-maryam-2025)
 
 ## Evidence
 
@@ -45,8 +45,8 @@ Across the included studies, learners consistently rated TBL favorably; for exam
 
 
 ## Related Claims
-- [TBL in medical ethics education improves knowledge retention compared to lectures](tbl-improves-ethics-knowledge-retention.md) — related
+- [In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly](tbl-improves-ethics-knowledge-retention.md) — related
 - [Two controlled studies found significantly higher examination scores and satisfaction in TBL groups compared with traditional lecture-based instruction](tbl-exam-scores-higher-than-lecture-two-studies.md) — related
 - [Students in TBL groups report higher satisfaction than students in LBL groups](tbl-higher-student-satisfaction-neurology.md) — related
 - [Student satisfaction with CBL, PBL and TBL in public health education was high, reported in 21 of 22 studies (95.4%)](high-satisfaction-21-of-22-public-health-active-learning.md) — a broader claim this one bears on
-- [Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study](tbl-improves-engagement.md) — related
+- [Learners report higher engagement with team-based learning than with lectures, including a large difference in one included non-randomised study](tbl-improves-engagement.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In the large-scale Thai CLE project (2,945 experimental vs 2,397 control students), 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communicative performance"
-description: "In the large-scale Thai CLE project (2,945 experimental vs 2,397 control students), 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communica..."
+title: "In the large-scale Thai CLE project, 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communicative performance"
+description: "In the large-scale Thai CLE project, 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communicative performance"
 id: cle-thailand-large-scale-experiment-73-74-percent
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-22
 sources:
   - id: rattanavich-2015
     resource: "https://doi.org/10.5539/ies.v8n7p21"
@@ -29,11 +28,11 @@ sources:
     rigour: 1
 ---
 
-# In the large-scale Thai CLE project (2,945 experimental vs 2,397 control students), 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communicative performance
+# In the large-scale Thai CLE project, 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communicative performance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Meta-analysis of model 1-3 average scores on Thai language communicative performance showed 73% of control-group students in the four northeast provinces and 74% in the southern provinces scored lower than the experimental schools' mean. [→ Rattanavich 2015](#rattanavich-2015)
@@ -62,9 +61,9 @@ Design of the Rotary-funded five-year project in four northeastern provinces: ex
 > "the experimental group consisted of 98 teachers (98 classes), with 2,945 students in 44 schools, while the control group consisted of 95 teachers (95 cl asses), with 2,397 students in 47 sc hools."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed effect sizes are implausible: d = 8.55 for the English program in grades one to two, and 2.61 and 3.40 in other grades.
 
 ## Related Claims
-- [Blind students taught with CLE performed significantly better in Thai language development than traditionally taught students at the .01 level, with one small kindergarten group as an exception](cle-blind-students-significant-thai-language.md) — a narrower finding that bears on this claim
+- [Blind students taught with CLE gained more in Thai language performance than traditionally taught students in grades 1 and 2, but not in kindergarten](cle-blind-students-significant-thai-language.md) — a narrower finding that bears on this claim
 - [A meta-analysis of 76 CLE research studies found students taught with CLE models 1-3 in Thai and English achieved at much higher percentages than traditionally taught students, with printed effect sizes from d = 0.60 to d = 8.55](cle-meta-analysis-large-effects-thai-english.md) — a broader claim this one bears on
 - [The 1987 Surin pilot of the Thai-language CLE program in two poor schools produced significant results in Thai language development and personal developments such as creativity, self-confidence, and responsibility](cle-surin-pilot-significant-results.md) — related

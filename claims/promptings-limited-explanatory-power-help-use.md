@@ -42,7 +42,7 @@ Regression analysis for the pro-active HT condition. For metacognitive help the 
 > "the combination of these two variables accounts for only 5% of the global explanation ( R2 of 0.053) of the use of the metacognitive help."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Neither tutoring mode nor human tutor access affects learners' use of conceptual help tools](no-tutoring-effect-on-conceptual-help-use.md) — related

@@ -51,4 +51,3 @@ RQ1 mixed-effects regression including both low-income share and log median fami
 - [A higher proportion of Indigenous residents in a school's community predicts higher physics continuation rates and a smaller male-female gender gap in continuation](indigenous-community-share-higher-physics-continuation.md) — related
 - [Community demographics predict the overall physics continuation rate far better than they predict the male-female gender gap in continuation](demographics-predict-scr-better-than-gender-gap.md) — related
 - [Community share of post-secondary STEM degrees is the largest positive predictor of physics continuation, while non-STEM post-secondary degrees predict a decline in grade 12 continuation](stem-degree-share-largest-positive-scr-predictor.md) — related
-- District proficiency rates increase with median household income in every state examined, averaging about a 3.6% score increase per $10,000 of income — related

@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` In a flipped first-year biochemistry course, student attendance, used as a surrogate for enthusiasm, increased from 30% to 80%. [→ Ramnanan Christopher J 2017](#ramnanan-christopher-j-2017)
-`q2 i?` A surgery clerkship FC demonstrated high video access counts (>95%) and attendance (>93%) across modules, and facilitators rated students highly on preparedness, participation, and knowledge. [→ Ramnanan Christopher J 2017 (2)](#ramnanan-christopher-j-2017-2)
+`q2 i?` A surgery clerkship FC demonstrated high video access counts (>95%) and attendance (>93%) across modules; in a separate emergency medicine clerkship FC, facilitators rated students highly on preparedness, participation, and knowledge. [→ Ramnanan Christopher J 2017 (2)](#ramnanan-christopher-j-2017-2)
 
 ## Evidence
 

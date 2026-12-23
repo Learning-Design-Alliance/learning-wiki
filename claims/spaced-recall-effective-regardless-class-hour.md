@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The retention benefit of spaced recall quizzes holds regardless of the hour of the day the class meets
-description: The retention benefit of spaced recall quizzes holds regardless of the hour of the day the class meets
+title: "Retention scores showed no significant class-hour effect (p = 0.093) in a spaced recall quiz experiment, and the treatment effect stayed significant with hour in the model"
+description: "Retention scores showed no significant class-hour effect (p = 0.093) in a spaced recall quiz experiment, and the treatment effect stayed significant with hour in the model"
 id: spaced-recall-effective-regardless-class-hour
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-05
 sources:
   - id: lindquist-2024
     resource: "https://doi.org/10.1007/s11251-024-09680-w"
@@ -21,15 +20,15 @@ sources:
     rigour: 2
 ---
 
-# The retention benefit of spaced recall quizzes holds regardless of the hour of the day the class meets
+# Retention scores showed no significant class-hour effect (p = 0.093) in a spaced recall quiz experiment, and the treatment effect stayed significant with hour in the model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Lindquist 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i?` A two-way ANOVA found little evidence that student retention performance varied by class hour, while the treatment effect remained significant. [→ Lindquist 2024](#lindquist-2024)
+`q3 i?` A two-way ANOVA found no significant main effect of class hour on retention (p = 0.093), while the treatment effect remained significant (p = 0.021); no hour-by-treatment interaction was reported. [→ Lindquist 2024](#lindquist-2024)
 
 ## Evidence
 

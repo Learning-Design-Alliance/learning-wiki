@@ -46,5 +46,4 @@ Reanalysis of PISA 2000 total sample (N = 55,582) comparing changes in within-do
 
 ## Related Claims
 - [Within-domain effects in the classic I/E model increase after controlling for between-domain effects when the latter are negative, consistent with them reflecting between-domain achievement effects](classic-ie-within-effects-increase-controlling-between-domain.md) — related
-- Stronger between-domain effects in the I/E model versions are associated with stronger changes in within-domain effects after controlling for the between-domain effects — related
 - [Within-subject achievement effects in the classic I/E model confound social and dimensional comparisons; using the math–verbal achievement difference as predictor isolates each comparison type](ie-within-subject-paths-confound-social-and-dimensional-comparisons.md) — related

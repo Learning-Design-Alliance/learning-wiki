@@ -47,6 +47,5 @@ The second part of the research used a mixed factorial design with one independe
 ## Related Claims
 - [Higher immersiveness of even short didactic VR programs promotes greater changes in creativity than less immersive presentation](higher-immersiveness-greater-creativity-change.md) — a broader claim this one bears on
 - [Working with the same didactic program on ordinary monitors produced reliable creativity changes only on Johnson and Torrance measures, not on Rorschach](monitor-control-partial-creativity-gains.md) — related
-- The control group showed no meaningful pretest-to-posttest change in creativity scores — reports the opposite
 - [Immersive VR instruction produces significantly higher creative thinking disposition than non-VR instruction in 11th-grade chemistry students](vr-raises-creative-thinking-disposition-chemistry.md) — related
 - [In a low-immersion didactic VR environment, no statistically significant changes in tone, excitement or well-being were found](low-immersion-vr-no-mental-state-changes.md) — related

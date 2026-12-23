@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Prior knowledge moderates scaffolding effectiveness: reflection phases were more effective for higher education levels, examples for lower levels"
-description: "Prior knowledge moderates scaffolding effectiveness: reflection phases were more effective for higher education levels, examples for lower levels"
+title: "In one meta-analysis of simulations, reflection phases went with larger effects at higher education levels (g = 1.10 vs 0.52), while examples had nearly the same effect at both levels"
+description: "In one meta-analysis of simulations, reflection phases went with larger effects at higher education levels (g = 1.10 vs 0.52), while examples had nearly the same effect at both levels"
 id: prior-knowledge-moderates-scaffolding-effectiveness
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-10
 sources:
   - id: olga-chernikova-2020
     resource: "https://doi.org/10.3102/0034654320933544"
@@ -29,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Prior knowledge moderates scaffolding effectiveness: reflection phases were more effective for higher education levels, examples for lower levels
+# In one meta-analysis of simulations, reflection phases went with larger effects at higher education levels (g = 1.10 vs 0.52), while examples had nearly the same effect at both levels
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Learners showed a lower increase of complex skills in an unfamiliar context (g = 0.67) than in a familiar context (g = 0.83), but learners in both contexts benefited from simulation-based learning. [→ Olga Chernikova 2020](#olga-chernikova-2020)
-`q3 i3` For learners with a high level of education, reflection phases showed a larger effect (g = 1.10) than for learners with a low level of education (g = 0.52), while examples showed a larger effect for low education levels (g = 0.88) than high (g = 0.85). [→ Olga Chernikova 2020 (2)](#olga-chernikova-2020-2)
+`q3 i3` For learners with a high level of education, reflection phases showed a larger effect (g = 1.10) than for learners with a low level of education (g = 0.52), while examples had nearly the same effect at low (g = 0.88) and high (g = 0.85) education levels; adding examples helped only the lower level descriptively, and those differences were not significant. [→ Olga Chernikova 2020 (2)](#olga-chernikova-2020-2)
 
 ## Evidence
 

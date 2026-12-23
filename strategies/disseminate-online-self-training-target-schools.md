@@ -17,7 +17,7 @@ sources:
 # Disseminate the validated online self-training program for teacher and student development in target schools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors' forward-looking recommendation is that the validated innovation be disseminated: "It can also be disseminated for teacher and student development in the target schools." The strategy is to adopt the already-evaluated program, with its 7 teacher modules and 1 student-guideline module, in target schools rather than building a new program, so that teacher learning outcomes continue to be applied to student teamwork development.
@@ -40,8 +40,8 @@ The authors' forward-looking recommendation is that the validated innovation be 
 
 ## Claims
 
-- [Students in the target group obtained statistically significantly higher post-test than pre-test scores after the student development project](../claims/student-teamwork-posttest-gains-300.md) [+W]
-- [Teachers completing online self-training modules scored significantly higher after than before, meeting the 90/90 criterion as a group](../claims/teacher-self-training-modules-posttest-gains.md) [+W]
+- [Students rated their own teamwork skills higher after a two-month teacher-guided development project than before it](../claims/student-teamwork-posttest-gains-300.md) [+W]
+- [Twelve teachers scored higher on a teamwork-knowledge test after one month of online self-training modules than before, meeting the 90/90 criterion](../claims/teacher-self-training-modules-posttest-gains.md) [+W]
 
 ## Related Strategies
 

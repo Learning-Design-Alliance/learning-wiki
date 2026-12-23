@@ -17,7 +17,7 @@ sources:
 # Extend assessment with a media-use indicator, 3D design criteria, and miniature making
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 For similar research the authors recommend extending assessment: "it is better to add media use indicator in the material explanation", making teacher competence with online learning media a rated indicator; "it is better to include 3D design assessment criteria"; and "it is better to include making up miniatures as part of the assessment criteria" to help users understand final designs and foster creativity.
@@ -39,8 +39,6 @@ For similar research the authors recommend extending assessment: "it is better t
 
 ## Claims
 
-- [Simple house design planning quality is rated good by both industry and teachers](../claims/simple-house-design-planning-good-ratings.md) [+W]
-- [Final simple house design products are rated very good by both industry and teachers](../claims/simple-house-final-product-very-good-ratings.md) [+W]
 - [Observed student changes across the model's ten sub-indicators show movement from difficulty to active, confident, market-aligned work](../claims/student-changes-barrow-syntax-observation.md) [+W]
 
 ## Related Strategies

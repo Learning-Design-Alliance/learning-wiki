@@ -47,12 +47,9 @@ Independent-samples t-tests comparing males (n = 37) and females (n = 47) at pos
 ## Related Claims
 - [No statistically significant post-test gender difference in English academic performance (d = −0.12)](no-posttest-gender-difference-english-performance.md) — related
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — related
-- Male and female students were statistically equivalent on English performance and psychological variables at pre-test — related
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — reports the opposite
-- Achievement differences favor females over males under both teaching conditions, with a small effect — related
 - [Gender differences in statistics engagement favor female students in clinical application and method familiarity, with all comparisons significant at p < 0.05](gender-differences-statistics-engagement-medical-students.md) — reports the opposite
 - [Gender disparity in emergency self-efficacy favors males, but the behavioral capability difference is not statistically significant](gender-gap-emergency-self-efficacy-not-capability.md) — related
-- No statistically significant gender differences in academic performance, perceived stress, or chronotype in this sample — related
 - [No significant gender differences in examination performance within any of the three teaching-modality groups](no-gender-difference-anatomy-modality-groups.md) — related
 - [No overall gender differences in examination performance, with one exception at T1 for Rater 1](no-gender-difference-facial-examination-osce.md) — related
 - [No gender, ethnicity, or major differences emerged in pre-post self-efficacy scores in the MI courses](no-gender-ethnicity-major-self-efficacy-differences.md) — related

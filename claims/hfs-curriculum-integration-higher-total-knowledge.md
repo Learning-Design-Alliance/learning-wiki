@@ -50,7 +50,7 @@ Quasiexperimental comparison of two groups of third-year nursing students (inter
 - [HFS/curriculum integration significantly improves knowledge of immediate newborn care (80% vs. 54%)](hfs-integration-newborn-care-knowledge.md) — a narrower finding that bears on this claim
 - [HFS/curriculum integration significantly improves OSCE performance in vaginal delivery management (81% vs. 50%)](hfs-integration-vaginal-delivery-osce.md) — related
 - [HFS/curriculum integration significantly improves OSCE performance in immediate newborn care (95% vs. 56%)](hfs-integration-newborn-care-osce.md) — related
-- [Participant seniority moderates the benefit of HF simulation: residents and third/fourth-year students benefit, first-year students do not](participant-seniority-moderates-hf-benefit.md) — related
+- [HF simulation's knowledge benefit was significant among residents and third/fourth-year students but not first-year students, and its skill benefit only among residents](participant-seniority-moderates-hf-benefit.md) — related
 - [Students report high satisfaction (91% ± 7.6) with the HFS/curriculum-integrated session across instructor, effectiveness, and active-learning domains](hfs-integration-high-satisfaction.md) — related
 - [HF simulation improves ALS knowledge at course conclusion more than LF simulation or traditional training (pooled SMD = 0.38)](hf-simulation-improves-als-knowledge-course-conclusion.md) — related
 - [Courses without HFS exposure recorded overall OSCE means of 81.80 in child health and 83.54 in maternal health nursing](no-hfs-courses-osce-means-child-maternal.md) — related

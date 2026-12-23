@@ -47,5 +47,4 @@ The review reports an internet-based survey of instructors, citing Chang and Fan
 ## Related Claims
 - [Training providers and instructors faced logistical challenges moving in-person apprenticeship training online but adapted quickly](providers-adapted-in-person-training-online.md) — related
 - [During emergency remote teaching, teachers' professional learning was opportunistic rather than planned, with no clear duration](ert-learning-opportunistic-unplanned.md) — related
-- The pandemic sharply increased ICT experts' workload, who had to procure, update, and support e-learning platforms and train instructors — related
 - [Connectivity and access problems during online study were accompanied by self-reported depression, stress, and anxiety among students in developing countries](online-access-problems-student-psychological-distress.md) — related

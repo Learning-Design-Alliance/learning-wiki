@@ -60,7 +60,7 @@ This article presents a training-design approach rather than a new study. Drawin
 | [Bill VanPatten 2010](https://doi.org/10.6018/ijes/2010/1/113951) | q1 · theoretical · r3 | i? | [Skill develops through engaging in the target activity itself; drill of isolated component](skill-develops-through-engagement-not-drill.md) (supports) |
 | M. David Merrill 2007 | q1 · theoretical · r3 | i? | [In one trial, task-centered Entrepreneur course students analyzed a new business as well a](entrepreneur-course-trial-matches-business-majors.md) (supports) |
 | [Faramarz Samifanni 2020](https://doi.org/10.5539/elt.v13n3p100) | q1 · review · r2 | i? | [Meaningful L2 learning is achieved through a conducive environment and authentic tasks and](authentic-tasks-meaningful-l2-learning.md) (supports) |
-| [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [The closer training content is to authentic clinical scenarios, the smoother its translati](contextualized-teaching-facilitates-transfer.md) (supports) |
+| [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -71,7 +71,7 @@ The source proposes lowering intrinsic load early in training for novices, for e
 
 - [Chicago classrooms with high-quality authentic intellectual assignments showed greater one-year ITBS gains than classrooms with low-quality assignments](authentic-assignments-greater-itbs-gains.md) — the general claim this finding bears on, with the studies behind it
 
-- [In one experiment with 256 undergraduates, computer-based lesson versions that included practice produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
+- [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](part-task-practice-reduces-load-for-novices.md)
 - [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — related
 - [Skill develops through engaging in the target activity itself; drill of isolated components serves only to perfect what is already in place](skill-develops-through-engagement-not-drill.md) — related

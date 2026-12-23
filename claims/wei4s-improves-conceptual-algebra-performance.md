@@ -51,4 +51,3 @@ ANCOVA comparing post-test AAT-CK scores of randomly assigned experimental and c
 - [WEI4S significantly improves novice seventh-graders' procedural algebra performance (AAT-PK) relative to a problem-solving control group](wei4s-improves-procedural-algebra-performance.md) — related
 - [WEI4S significantly improves far transfer to a dissimilar algebra word problem relative to a problem-solving control group](wei4s-improves-far-transfer-algebra-performance.md) — related
 - [WEI4S reduces intrinsic load and prevents the rise of extraneous load relative to control, with no significant difference in overall cognitive load](wei4s-reduces-intrinsic-load-algebra.md) — related
-- Experimental-group students report unanimously that WEI4S contributed to their learning, though the authors judge this insufficient to confirm positive-perception hypotheses — related

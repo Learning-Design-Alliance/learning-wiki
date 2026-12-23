@@ -60,7 +60,6 @@ ANCOVA on extraneous cognitive load in the VR modality experiment, controlling f
 - [Desktop VR with scaffolded interaction and reflective self-explanation reduces extraneous and intrinsic cognitive load compared to traditional instruction](desktop-vr-scaffolded-self-explanation-cognitive-load.md) — related
 - [No effects of visible instructor on extraneous processing across three field studies](no-visible-instructor-extraneous-processing.md) — related
 - [Cueing did not reduce learners' self-rated cognitive load in the immersive VR dual-task environment](vr-cueing-no-cognitive-load-reduction.md) — related
-- Desktop VR and still-image presentations produced no significant differences on overall scenic orientation, timed detail recall, or time on learning presentation — related
 - [Cognitive load does not differ between free-movement and seated VR conditions](cognitive-load-no-difference-vr-conditions.md) — related
 - [Multimedia learning principles are almost exclusively tested in traditional environments; only five VR studies and no AR studies exist](vr-ar-principle-testing-gap.md) — related
 - [The recall disadvantage of multisensory VR is attributed to undesired cognitive load from manually handling low-cost VR goggles and the olfactory stimulus](vr-goggle-handling-undesired-cognitive-load.md) — reports the opposite

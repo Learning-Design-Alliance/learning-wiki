@@ -71,4 +71,4 @@ Review narrative of Burk et al.'s six-month follow-up of trained word recognitio
 - [Long-term retention of high-fidelity simulation benefits is controversial: one RCT found no difference at 3 months while another found improvement after a median of 107 days](hf-simulation-retention-controversial.md) — related
 - [High-fidelity simulation training produced knowledge and skill gains in nursing students that persisted at three months](high-fidelity-simulation-cpr-gains-retained-3-months.md) — related
 - [Socially engaged imitation gains generalized to unfamiliar contexts and were maintained through the six-month follow-up, with no significant skill loss in the IS group](sei-gains-maintained-follow-up.md) — a narrower finding that bears on this claim
-- [Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention](vr-affective-gain-attenuation-follow-up.md) — related
+- [Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study](vr-affective-gain-attenuation-follow-up.md) — related

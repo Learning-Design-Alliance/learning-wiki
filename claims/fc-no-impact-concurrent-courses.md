@@ -1,7 +1,7 @@
 ---
 type: claim
-title: FC teaching in physiology does not significantly affect performance in other courses conducted in the same semester
-description: FC teaching in physiology does not significantly affect performance in other courses conducted in the same semester
+title: "A class taught physiology with a flipped classroom did not differ significantly from a lecture-taught class in other courses taken the same semester"
+description: "A class taught physiology with a flipped classroom did not differ significantly from a lecture-taught class in other courses taken the same semester"
 id: fc-no-impact-concurrent-courses
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# FC teaching in physiology does not significantly affect performance in other courses conducted in the same semester
+# A class taught physiology with a flipped classroom did not differ significantly from a lecture-taught class in other courses taken the same semester
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -45,5 +45,5 @@ Post-test comparison of final grades in three TL-taught courses run simultaneous
 
 
 ## Related Claims
-- [FC physiology teaching yields higher scores in follow-up basic medical courses (pathophysiology, pathology, pharmacology) one semester later](fc-long-term-basic-courses.md) — related
-- [FC physiology teaching yields higher scores in diagnostics and internal medicine but not surgery pandect](fc-long-term-clinical-courses-mixed.md) — reports the opposite
+- [A class taught physiology with a flipped classroom scored higher than a lecture-taught class in follow-up basic medical courses (pathophysiology, pathology, pharmacology) one semester later](fc-long-term-basic-courses.md) — related
+- [A class taught physiology with a flipped classroom later scored higher than a lecture-taught class in diagnostics and internal medicine but not in surgery pandect](fc-long-term-clinical-courses-mixed.md) — reports the opposite

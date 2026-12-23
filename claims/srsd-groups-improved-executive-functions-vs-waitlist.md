@@ -63,10 +63,10 @@ ANCOVA on the regulation subscale found "no group effect for regulation, F(2, 93
 > "There was no group effect for regulation, F(2, 93) = 0.79, p = .46, η2 p = 0.02."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The direction of the executive-function result needs a check: the example CHEXI items are worded as difficulties (5 = strongly agree), so a higher score would mean worse functioning unless reversed, yet the adjusted means are higher in both SRSD groups than in the wait list and the article reads them as better. It does not mention reverse scoring.
 
 ## Related Claims
 - [Neither SRSD intervention changed grade 3 students' attitudes towards writing relative to wait list at posttest](no-posttest-group-effect-writing-attitudes.md) — related
 - [Improvements in planning skills mediated SRSD's effect on text quality, via better-structured stories containing more ideas](planning-skill-gains-mediate-srsd-writing-quality.md) — related
 - [Adding transcription training to SRSD improved grade 3 students' alphabet handwriting fluency relative to adding attention training, with no condition difference on the copy task](srsd-transcription-alphabet-fluency-advantage.md) — related
-- [Both SRSD conditions improved written expression over the control group, but the integrated program did not significantly exceed the writing-only comparison program](srsd-improves-written-expression-vs-control-not-comparison.md) — related
+- [Both SRSD conditions improved written expression over the control group, and the integrated program's gains exceeded the writing-only program's at posttest and maintenance but not at midpoint](srsd-improves-written-expression-vs-control-not-comparison.md) — related

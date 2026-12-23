@@ -52,6 +52,4 @@ Behavioral assessment of math ability in 97 children (50 girls, 47 boys) aged ro
 - [Boys and girls show no gender difference in overall early math achievement on the TEMA-3](no-gender-difference-tema3-overall-math-achievement.md) — possibly the same claim (merge candidate)
 - [Boys and girls show equal variability in early mathematical performance across all measured tasks](no-gender-difference-variability-early-math-performance.md) — related
 - [No gender × question-type interaction and no gender main effect on TEMA-3 formal vs. informal math items](no-gender-question-type-interaction-formal-informal-math.md) — related
-- The effect of number relationships instruction on posttest scores does not differ by child age — related
-- No significant gender differences in sCPEP-3 performance within the ASD group (multivariate F(13, 466) = 0.72, Wilks' Lambda = 0.98, p = .74) — related
 - [Boys aged 3–6 showed no significant interaction between condition and math-gender beliefs predicting ANS performance](boys-unaffected-by-math-gender-stereotype-framing.md) — related

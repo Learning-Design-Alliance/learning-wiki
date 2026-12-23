@@ -47,4 +47,4 @@ Posterior estimates of principal strata proportions from the Bayesian RD analysi
 ## Related Claims
 - [Grant effect is larger for always-applicants (16.1% dropout reduction) than compliant-applicants, whose small effect dilutes the complier effect](grant-effect-larger-always-applicants.md) — related
 - [University grants reduce dropout among students from families with economic measure around 15000 euros, with a 13.9% reduction for grant recipients](italian-university-grants-reduce-dropout-low-income.md) — related
-- [Introducing human-AI tutoring improves relative MAP academic growth by 61% over an AI-only baseline within the IK bandwidth](human-ai-tutoring-improves-map-growth-over-ai-only.md) — related
+- [Students near the placement cutoff showed 61% more relative MAP growth in the human-AI tutoring period than in the earlier AI-only period, with no concurrent comparison group and no significant rise in the full sample](human-ai-tutoring-improves-map-growth-over-ai-only.md) — related

@@ -22,7 +22,7 @@ A publicly released 104-item, four-option art-history theory question benchmark 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [DeepSeek-V3 achieved the highest and most stable AHTQS accuracy among the three benchmarked LLMs](../claims/deepseek-v3-highest-stable-ahtqs-accuracy.md) [+M]
+- [DeepSeek-V3 answered 96.2% of 104 undergraduate art history questions correctly, just ahead of Qwen2.5-Plus (95.2%) and ChatGPT-4o (92.6%)](../claims/deepseek-v3-highest-stable-ahtqs-accuracy.md) [+M]
 - [DeepSeek-V3 assistance significantly improved undergraduates' art history question-answering accuracy in a randomized crossover pilot](../claims/llm-assistance-improves-art-history-accuracy-pilot.md) [+M]
 
 ## Related Products and Programmes

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points
-description: IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points
+title: "Retail trainees reported moderate motion sickness symptoms after IVR lessons, with means below the scale midpoint at all three measurement points"
+description: "Retail trainees reported moderate motion sickness symptoms after IVR lessons, with means below the scale midpoint at all three measurement points"
 id: moderate-motion-sickness-ivr-lessons
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points
+# Retail trainees reported moderate motion sickness symptoms after IVR lessons, with means below the scale midpoint at all three measurement points
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -46,7 +46,7 @@ Post-session surveys after the first three IVR lessons using nine MSQ items (Cro
 
 
 ## Related Claims
-- [IVR-based instruction yields a significantly larger increase in domain-specific knowledge than paper-based instruction in retail vocational apprenticeship](ivr-larger-knowledge-gain-retail-vet.md) — related
+- [Retail apprentices in classes taught with IVR gained more domain-specific knowledge than those in classes taught with paper-based tasks](ivr-larger-knowledge-gain-retail-vet.md) — related
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related

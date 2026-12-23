@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Team-based mixed reality CPR simulation increased critical thinking disposition in nurses compared with written CPR materials
-description: Team-based mixed reality CPR simulation increased critical thinking disposition in nurses compared with written CPR materials
+title: "Nurses in a team-based mixed reality CPR simulation group rated their critical thinking disposition higher than a non-randomised group given written CPR materials"
+description: "Nurses in a team-based mixed reality CPR simulation group rated their critical thinking disposition higher than a non-randomised group given written CPR materials"
 id: mr-team-cpr-simulation-critical-thinking-increase
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# Team-based mixed reality CPR simulation increased critical thinking disposition in nurses compared with written CPR materials
+# Nurses in a team-based mixed reality CPR simulation group rated their critical thinking disposition higher than a non-randomised group given written CPR materials
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Nurses who completed the team-based MR simulation scored significantly higher on critical thinking than the control group (Z = -4.35, p < .001). [→ Choi M-J 2024](#choi-m-j-2024)
+`q2 i?` Nurses who completed the team-based MR simulation rated their critical thinking disposition significantly higher on a self-report scale than the control group (Z = -4.35, p < .001). [→ Choi M-J 2024](#choi-m-j-2024)
 
 ## Evidence
 
@@ -35,20 +35,20 @@ Choi M-J, Kim K-J (2024) Effects of team-based mixed reality simulation program 
 
 `q2 · i?` · `causal · r2`
 
-Nonequivalent control group pretest-posttest study comparing team-based MR simulation with written CPR materials in hospital nurses; the experimental group's critical thinking rose from "3.30 (±0.23) points before the program" to 4.01 (±0.40), while the control group reached 3.52 (±0.45); difference significant (Z = -4.35, p < .001).
+Nonequivalent control group pretest-posttest study comparing team-based MR simulation with written CPR materials in hospital nurses; the experimental group's critical thinking rose from "3.30 (±0.23) points before the program" to 4.01 (±0.40), while the control group reached 3.52 (±0.45); difference significant (Z = -4.35, p < .001). The article's Table 2 prints different after-program scores (3.97 ±0.35 and 3.45 ±0.40); the figures in its text match those it gives for learning immersion.
 
 > "The critical thinking scores for the experimental group were 3.30 (±0.23) points before the program and 4.01 (±0.40) points after the program, while the control group had scores of 3.30 (±0.21) points before and 3.52 (±0.45) points after. The differences between the two groups were statistically significant (Z = -4.35, p < .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Critical thinking after-program scores are printed two ways: 4.01 ±0.40 vs 3.52 ±0.45 in the text (identical to the learning immersion scores) and 3.97 ±0.35 vs 3.45 ±0.40 in Table 2, with the same Z; the text figures look like a copying error.
 
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Team-based mixed reality CPR simulation increased nurses' communication confidence compared with written CPR materials](mr-team-cpr-simulation-communication-confidence-increase.md) — related
-- [Team-based mixed reality CPR simulation increased nurses' motivation of learning transfer compared with written CPR materials](mr-team-cpr-simulation-learning-transfer-motivation.md) — related
-- [Team-based mixed reality CPR simulation produced higher learning immersion in simulation than written CPR materials](mr-team-cpr-simulation-learning-immersion-increase.md) — related
+- [Nurses in a team-based mixed reality CPR simulation group rated their communication confidence higher than a non-randomised group given written CPR materials](mr-team-cpr-simulation-communication-confidence-increase.md) — related
+- [Nurses in a team-based mixed reality CPR simulation group reported higher motivation to transfer their learning than a non-randomised group given written CPR materials](mr-team-cpr-simulation-learning-transfer-motivation.md) — related
+- [Nurses in a team-based mixed reality CPR simulation group reported higher learning immersion than a non-randomised group given written CPR materials](mr-team-cpr-simulation-learning-immersion-increase.md) — related
 - [No significant difference in communication clarity between the MR simulation group and the written-material control group](mr-team-cpr-simulation-communication-clarity-null.md) — related
 - [The e-PBL infection control program significantly improved overall critical thinking disposition in nursing home staff compared with e-learning without PBL](e-pbl-improves-critical-thinking-disposition-nh-staff.md) — related
 - [Structured PEARLS debriefing is associated with higher critical thinking disposition across all seven CTDI-CV dimensions](debriefing-higher-critical-thinking-disposition.md) — related

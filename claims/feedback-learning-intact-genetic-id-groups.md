@@ -72,6 +72,5 @@ In the Discussion, the authors summarize the behavioral outcome of the reward co
 - [All groups looked longer at the previously rewarded option than at the loss-associated option, with no group differences in gaze allocation](gaze-toward-rewarded-option-all-groups.md) — related
 - [Individuals with Williams syndrome show intact behavioral feedback learning but no loss-driven pupil dilation, a dissociation from typically developing controls](ws-pupil-valence-dissociation.md) — a narrower finding that bears on this claim
 - [Humans can readily abandon operant win-stay/lose-shift outcome-action associations when a loss-maximization goal requires the reversed strategies](flexible-abandonment-of-win-stay-lose-shift.md) — related
-- Win-stay/lose-shift associations are not privileged: consistency sometimes favours win-shift, and reaction times show no outcome-by-action interaction — related
 - [Self-reported activity preferences are inconsistent across question formats in people with Down syndrome](inconsistent-self-report-choice-paradigm-down-syndrome.md) — related
 - [Students with Down syndrome show high engagement with AI interventions but little evidence of autonomous transfer without support](ds-engagement-without-autonomous-transfer.md) — related

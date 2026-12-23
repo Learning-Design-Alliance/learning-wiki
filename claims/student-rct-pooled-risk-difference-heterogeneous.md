@@ -65,12 +65,10 @@ Heterogeneity analysis of the same forest plot (Figure 2), with the review attri
 
 ## Related Claims
 - [Students report more confidence and less anxiety when supervised by clinicians experienced in endodontics (review‐attributed)](endodontic-supervisor-expertise-student-confidence.md) — related
-- Only 4 of 11 studies (36.4%) of student root canal treatment had low risk of bias — related
 - [All three ECE modalities show significant positive effects, with real clinical interactions showing the largest pooled effect](ece-types-subgroup-effects.md) — related
 - [Structured clinical performance shows the largest pooled signal (SMD 3.39) but rests on a very small evidence base](llm-teaching-structured-clinical-performance-large-signal.md) — related
 - [Student root canal treatment success is lower in teeth with preoperative periapical radiolucencies (56.3%) than without (86.8%)](student-rct-preoperative-radiolucency-success.md) — a narrower finding that bears on this claim
 - [Anterior and pre‐molar teeth show higher student treatment success rates (82.2% and 79.4%) than molars (68.7%)](student-rct-tooth-type-success-gradient.md) — a narrower finding that bears on this claim
 - [Root canal treatment by undergraduate students succeeds more often in teeth with vital pulps (87.8%) than necrotic pulps (65.6%)](student-rct-vital-vs-necrotic-success.md) — related
-- Analytic clinical judgment not informed by high internal validity synthesis becomes obsolete and faces systematic error — related
 - [Rotary instrumentation resulted in more sufficient molar RCTs than manual instrumentation when used by undergraduate students](rotary-more-sufficient-treatments-than-manual.md) — a narrower finding that bears on this claim
 - [High heterogeneity (I2=93%, p<0.00001) among the studies of case-based learning effectiveness](high-heterogeneity-i2-93-cbl-studies.md) — related

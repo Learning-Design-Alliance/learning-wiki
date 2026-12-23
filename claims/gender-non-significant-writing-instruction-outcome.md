@@ -64,5 +64,4 @@ Independent-samples t-test comparing genders on the pre-writing test. The articl
 
 
 ## Related Claims
-- No significant gender difference in post-test writing performance among students taught with brainstorming strategy — related
 - [Female participants exposed to goal-setting training scored significantly higher in English language post-test than male participants](gender-difference-english-posttest-goal-setting.md) — related

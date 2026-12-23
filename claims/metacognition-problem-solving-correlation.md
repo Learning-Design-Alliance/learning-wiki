@@ -75,8 +75,6 @@ Correlational analysis of Qualtrics trace data and task scores. The article repo
 - [Metacognitive strategies and prior coding experience significantly predict CT profile membership, with metacognition contributing more strongly](metacognition-coding-experience-predict-ct-profile.md) — related
 - [Proficient learners complete the CT task faster and with fewer clicks than Novice and Developing learners](proficient-learners-task-efficiency-behaviour.md) — related
 - [Latent profile analysis of pre-service teachers' CT skills identifies three profiles (Novice, Developing, Proficient), revealing heterogeneous, non-linear skill acquisition](three-ct-profiles-preservice-teachers-lpa.md) — related
-- Puzzlets gameplay showed problem-solving progress on debugging tasks, and collaboration improved after the teacher introduced driver-passenger role strategies — related
-- Introducing CT as a problem-solving approach that often involves digital technology helped teachers — related
 - [AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students](ai-task-scaffolding-positive-higher-order-outcomes.md) — related
 - [AI applications contributed to STEM students' higher-order thinking, including problem-solving, computational thinking, and self-regulated learning](ai-stem-higher-order-thinking-effects.md) — related
 - [Children showing higher metacognition and self-regulation felt the task would be difficult but that they would be able to solve it](higher-metacognition-children-felt-difficult-but-solvable.md) — related
@@ -84,8 +82,6 @@ Correlational analysis of Qualtrics trace data and task scores. The article repo
 - [Trace-data cognitive learning strategy codes show no correlation with highlighted key words or auxiliary words, while key-word and auxiliary-word highlighting correlate highly](trace-data-highlighting-weak-internal-relations.md) — related
 - [The structural model explains about half the variance in critical thinking and technical problem-solving and about a third in metacognitive self-regulation](sem-variance-explained-outcomes.md) — related
 - [Stronger verbal convergent thinking is associated with better mathematical problem performance in Dutch 9–13-year-olds](verbal-ct-linked-math-performance-children.md) — related
-- Children's metacognitive strategic behaviours, but not cognitive or motivational strategic behaviours, independently predict task performance in child-alone problem-solving tasks — related
-- Girls showed more SRL strategic behaviours than boys but did not outperform boys on task performance; child age correlated with metacognitive, motivational behaviours and performance — related
 - [Critical thinking skills and problem solving skills are highly positively and significantly correlated in preservice elementary teachers](cts-pss-high-positive-correlation-preservice-teachers.md) — related
 - [Academic stress negatively predicts motivation, metacognitive strategies, critical thinking and academic performance](academic-stress-negatively-predicts-motivation-strategies-thinking-performance.md) — related
 - [Stateful behavioural classification predicts success in other parts of the course, with the fitted metric applicable to groups A and B but not group C](stateful-classification-predicts-course-success.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A longitudinal coaching program significantly increased medical students reporting that at least one faculty member knew them personally and professionally
-description: A longitudinal coaching program significantly increased medical students reporting that at least one faculty member knew them personally and professionally
+title: "More graduating medical students reported that at least one faculty member knew them personally and professionally in cohorts after a longitudinal coaching program began (86.8%) than in earlier cohorts (61.1%)"
+description: "More graduating medical students reported that at least one faculty member knew them personally and professionally in cohorts after a longitudinal coaching program began (86.8%) than in earlier cohorts (61.1%)"
 id: longitudinal-coaching-increases-faculty-knowing
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A longitudinal coaching program significantly increased medical students reporting that at least one faculty member knew them personally and professionally
+# More graduating medical students reported that at least one faculty member knew them personally and professionally in cohorts after a longitudinal coaching program began (86.8%) than in earlier cohorts (61.1%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Percentage of students endorsing that at least one faculty member knew them personally and professionally increased significantly from pre- to post-coaching program. [→ Donaldson M 2025](#donaldson-m-2025)
+`q2 i?` Percentage of students endorsing that at least one faculty member knew them personally and professionally was significantly higher in graduating cohorts that had the coaching program than in earlier cohorts that had not. [→ Donaldson M 2025](#donaldson-m-2025)
 
 ## Evidence
 

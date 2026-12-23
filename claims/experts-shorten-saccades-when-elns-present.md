@@ -49,5 +49,4 @@ Local LME analysis of feasible ELN videos (P2, P3): experts' saccades averaged 1
 - [Experts make shorter saccades than non-experts, contrary to the enlarged-perceptual-span hypothesis](experts-shorter-saccade-amplitudes.md) — related
 - [Radiologists outperform radiographers and psychology students in detecting enlarged lymph nodes in dynamic CT videos](radiologists-outperform-in-eln-detection.md) — related
 - [Average saccade length decreases progressively with ophthalmology experience, with attendings' saccades significantly shorter than PGY2s'](saccade-length-decreases-with-experience.md) — related
-- Mean saccade amplitude was positively associated with event-level self-efficacy, contrary to the predicted negative direction — related
 - [Experts show longer fixation durations only in ELN videos, with no overall expertise main effect](fixation-duration-expertise-video-interaction.md) — related

@@ -48,5 +48,3 @@ Quasi-experimental posttest analysis of all 35 participating students (16 experi
 - [Protocol artifacts indicated the experimental curriculum initiated reflective abstraction through all four agents of change, while the traditional instructor initiated it through instructor alone](agents-of-change-protocol-evidence.md) — related
 - [The posttest advantage of the experimental section remained significant when posttest scores were covaried against pretest scores](ancova-posttest-section-type-significant.md) — possibly the same claim (merge candidate)
 - [In the three-tiered comparison subgroup, the experimental section showed a large effect on written explanation of mathematics, the only measure reaching significance](subgroup-explanation-large-effect.md) — related
-- Students entered the Integral Calculus experiment with near-zero pretest scores, indicating weak prerequisite preparation — related
-- Both groups improved from pretest to posttest at the individual level, with the article attributing the experimental group's larger gains to the etudes — related

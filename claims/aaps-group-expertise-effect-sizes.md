@@ -49,7 +49,6 @@ Cross-group survey comparison of introductory students, astronomy students, grad
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- US university students in algebra-based introductory physics responded more expert-like on average than Turkish university students, differing significantly on 18 of 33 items — related
 - [Graduate students show less expert-like attitudes and approaches for graduate-level problem solving than for introductory-level problem solving](grad-students-less-expertlike-graduate-level-problems.md) — related
 - [Some AAPS responses are counter-intuitive and require careful interpretation: graduate students can match introductory students superficially, and faculty can appear less favorable due to automaticity](aaps-counterintuitive-responses-careful-interpretation.md) — related
 - [Graduate students are still developing expertise in graduate-level problem solving compared with physics faculty](grad-students-developing-graduate-level-expertise.md) — related

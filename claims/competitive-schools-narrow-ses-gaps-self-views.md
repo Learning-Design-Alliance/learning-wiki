@@ -54,7 +54,6 @@ Preregistered secondary analysis of PISA 2018 data using three-level hierarchica
 - [The moderating effects of school competitiveness on SES gaps were statistically significant but small in size](competitiveness-ses-interactions-small-effects.md) — related
 - [Equally able students have lower academic self-concepts in high-average-ability schools (the BFLPE), with a cross-national effect size of 0.49](bflpe-lower-asc-high-average-ability-schools.md) — related
 - [The BFLPE is one of the most robust findings in educational psychology, with negative school-average achievement effects on ASC in 181 of 191 PISA samples](bflpe-robust-across-pisa-samples.md) — related
-- The manuscript reports that income inequality fosters competitiveness at school, as stated in its title. — related
 - [Children from low-SES backgrounds hold more negative academic self-views, which partially mediate the SES-achievement association across 70 countries](low-ses-negative-self-views-mediate-achievement-inequality.md) — related
 - [Contrary to the hidden-talents hypothesis, low-SES students scored 18% lower on mathematics items of real-world importance](real-world-math-items-lower-low-ses-scores.md) — related
 - [The expected performance advantage of ecologically relevant content for low-SES students, predicted by the hidden talents approach, was not found; the opposite pattern emerged](hidden-talents-prediction-contradicted-by-item-content-findings.md) — related

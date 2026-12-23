@@ -45,7 +45,7 @@ Repeated-measures ANOVA on the matched sample (n = 77) showed the norms subscale
 
 
 ## Related Claims
-- [Service-learning participation is associated with a large increase in dental students' empathy toward community service](service-learning-empathy-increase-dental-students.md) — related
+- [Dental students' self-rated empathy on a community service attitudes scale rose by a large amount from pre-test to post-test after service-learning participation, in one single-group study](service-learning-empathy-increase-dental-students.md) — related
 - [Dental students' self-rated perceived costs of community engagement showed a large reduction from pre-test to post-test after service-learning participation, in one uncontrolled pre-post study](service-learning-perceived-costs-reduction.md) — related
 - [Seven of ten self-reported CSAS subscale scores showed no significant pre–post change after service-learning in one group with no comparison group](seven-csas-subscales-no-change-ceiling.md) — related
 - [Attitudinal changes after service-learning did not differ significantly by sex or prior community service experience](attitude-change-no-sex-or-experience-differences.md) — related

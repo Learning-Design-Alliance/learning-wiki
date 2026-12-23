@@ -45,10 +45,9 @@ While conducting the experiments, the professors should have helped us more.    
 We got bored as we conducted some of the experiments in the previous laboratory courses.    5"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA in Table 2 gives the group effect 2 degrees of freedom for two groups, yet the text reports F(1,45) = 62.947. That F does not test the difference between the two adjusted means; the printed means and error term suggest a much smaller, still significant, F of about 20.
 
 ## Related Claims
-- Control group students valued laboratory group work but also reported boredom with the number and simplicity of experiments — related
 - [Jigsaw group students reported mostly positive opinions, most commonly easier experiments, exchange of ideas, and shorter experiment duration](jigsaw-positive-student-opinions.md) — related
 - [Teacher candidates expressed mostly positive opinions of place-based lessons, citing retention of information most often, with time and cost as main drawbacks](student-opinions-place-based-retention-time-cost.md) — related
 - [Students most frequently cited increased course success as the jigsaw technique's main advantage](student-reported-jigsaw-advantages-success-and-cooperation.md) — related

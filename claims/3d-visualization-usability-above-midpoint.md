@@ -45,7 +45,6 @@ One-sample t-test within a usability study of 20 participants (age 21-26, no pri
 
 
 ## Related Claims
-- Participants rated the pseudo-hologram 3D visualization highest for learning motivation (Q10 mean 4.80) among the surveyed items — a narrower finding that bears on this claim
 - [Laymen authors rate the IN-Tiles immersive authoring toolkit significantly above neutral on all evaluation aspects, with a short familiarization time](in-tiles-laymen-ratings-above-neutral.md) — related
 - [Teachers rate LearnLens positively across usability, relevance, and accuracy, with all nine Likert items averaging at least 4.1/5](learnlens-teacher-satisfaction-4-1-of-5.md) — related
 - [Student satisfaction with the online flipped classroom course was significantly above the neutral point](ofc-student-satisfaction-above-neutral.md) — related

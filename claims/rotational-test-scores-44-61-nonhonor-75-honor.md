@@ -48,6 +48,5 @@ The final multiple-choice test was administered to 652 introductory students fro
 ## Related Claims
 - [Students widely believed friction must slow rolling motion, and question (14) on friction in rolling was the most difficult test question outside the honor class](friction-slows-rolling-misconception-question-14-hardest.md) — related
 - [Introductory and upper-level physics students showed no clear difference in difficulties with rotational and rolling motion concepts](no-difference-intro-advanced-rotational-difficulties.md) — related
-- Upper-level physics majors did not outperform non-honors introductory students on rotational-inertia question 3 — a narrower finding that bears on this claim
 - [Honor-class students answered fewer rotational-inertia questions correctly than expected despite the computations being fairly easy](honor-class-underperform-rotational-inertia-questions.md) — a narrower finding that bears on this claim
 - [Students who used the tutorials significantly outperformed Honors students and upper-level undergraduates, but not first-year graduate students, on a cumulative test](tutorial-group-outperforms-honors-upperlevel-not-grads.md) — related

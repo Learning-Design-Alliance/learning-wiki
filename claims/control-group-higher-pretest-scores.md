@@ -50,4 +50,3 @@ Baseline comparison on an identical pre-test (20 MCQ plus essays) between the Au
 - [Experimental and control groups showed no significant difference in pre-test vocabulary scores, supporting group equivalence at baseline](youtube-study-pretest-equivalence.md) — related
 - [High school students using the Every Circuit virtual module scored higher on the post-quiz than the paper-based control group after starting with nearly identical pre-quiz scores](every-circuit-post-quiz-outperformed-control.md) — related
 - [Fifth year medical students taught with the comprehensive integrated module scored significantly higher across repeated post-test and retention measurements than control-module students (p < 0.001)](integrated-infant-feeding-module-higher-repeated-test-scores.md) — related
-- The IVR and control groups showed equivalent social studies prior knowledge before the intervention, with no significant pre-test difference — related

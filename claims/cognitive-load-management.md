@@ -98,9 +98,8 @@ Open questions include how to measure load reliably in real classrooms (subjecti
 - [Multimedia design interventions yield small average improvements in cognitive load management (g = 0.22), with personalisation and modality showing the largest effects](design-principles-improve-cognitive-load-management.md) — related
 - [Signaling (cueing) increases learning and reduces cognitive load in multimedia](signaling-improves-learning.md) — related
 - [Real-life complex tasks carry high intrinsic cognitive load, requiring new load-management methods](real-life-tasks-high-intrinsic-load-need-management.md) — related
-- [Prior knowledge moderates scaffolding effectiveness: reflection phases were more effective for higher education levels, examples for lower levels](prior-knowledge-moderates-scaffolding-effectiveness.md) — related
+- [In one meta-analysis of simulations, reflection phases went with larger effects at higher education levels (g = 1.10 vs 0.52), while examples had nearly the same effect at both levels](prior-knowledge-moderates-scaffolding-effectiveness.md) — related
 - [Optimal task design determined in laboratory studies may depend on learners' level of effort-by-allocation](task-design-depends-on-effort-allocation.md) — related
-- Properly segmented text facilitates decoding, encoding, and retrieval better than poorly segmented text — a narrower finding that bears on this claim
 - [Related prior knowledge is the single most powerful influence mediating subsequent learning, so multimedia should layer information by complexity](prior-knowledge-most-powerful-influence-multimedia-layering.md) — related
 - [Current cognitive load measures cannot detect overload because the critical level indicating overload is unknown](load-measures-cannot-detect-overload.md) — related
 - [Learner control over pace improves learning while control over pedagogical aspects undermines it, with prior-knowledge and outcome-type moderators](learner-control-pace-versus-pedagogical.md) — related
@@ -114,7 +113,6 @@ Open questions include how to measure load reliably in real classrooms (subjecti
 - [Segmentation breaks tasks into serial steps that each stay within processing capacity](segmentation-serial-steps-within-capacity.md) — a narrower finding that bears on this claim
 - [A developmental interaction effect driven by intrinsic cognitive load emerged between grade level and multimedia-integrated instruction on immediate retrieval scores](developmental-interaction-intrinsic-load-multimedia.md) — related
 - [Effects of active methodologies are design-dependent, with stronger gains under authentic tasks, explicit scaffolding, and aligned assessment, and a documented risk of cognitive overload](active-methodologies-design-dependent-effects.md) — related
-- [Connecting abstract math content to concrete bodily experience is expected to optimize comprehension and memory, and breaking up cognitive load is expected to limit working memory overload](bodily-experience-math-comprehension-rationale.md) — possibly the same claim (merge candidate)
 - [Linking too many embodied interventions at once risks extraneous cognitive load](excessive-embodiment-extraneous-cognitive-load.md) — related
 - [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](expertise-reversal-support-should-fade.md) — related
 - [Novice and advanced beginner nurses report cognitive overload in nutritional care and demand systematic procedural scaffolding](novice-cognitive-overload-procedural-scaffolding-nutritional-care.md) — a narrower finding that bears on this claim

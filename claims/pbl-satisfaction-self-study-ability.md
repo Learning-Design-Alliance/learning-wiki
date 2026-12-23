@@ -43,7 +43,7 @@ Meta-analysis of 6 studies involving 939 students reporting satisfaction with im
 > "We found that a higher proportion of participants thought that the PBL method strongly influenced their self-study ability (72.8% in the PBL group vs 54.7% in the LBL group, RR = 1.44, 95% CI [1.16, 1.79], P = .0008, I2 = 84%) when compared to the LBL method in random-effects model."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The subgroup effects printed for examination scores (SMD = 15.91 for nursing students, 8.10 for studies over 200 students) are not credible as standardized mean differences and suggest standard errors were entered as standard deviations; this undermines the pooled examination SMD of 2.03, which neither claim here uses.
 
 ## Related Claims
 - [Students report higher satisfaction with PBL-CBL teaching than with LBL in orthopedic education](pbl-cbl-higher-teaching-satisfaction.md) — related
@@ -57,7 +57,7 @@ Meta-analysis of 6 studies involving 939 students reporting satisfaction with im
 - [Student satisfaction does not differ between PBL and LBL (pooled RR 1.18, CI crossing 1)](pbl-lbl-satisfaction-no-difference.md) — related
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — a broader claim this one bears on
 - [Hybrid PBL+LBL pedagogy yields significantly higher comprehensive ability scores than LBL alone](pbl-lbl-hybrid-better-comprehensive-ability.md) — related
-- [TBL develops more students' self-study ability than LBL according to student questionnaires](tbl-increases-self-study-ability-questionnaires.md) — related
+- [More TBL than LBL students report that their pedagogy greatly developed their self-study ability](tbl-increases-self-study-ability-questionnaires.md) — related
 - [Teamwork communication pedagogy through electronic networking sites increased student interest in learning](teamwork-electronic-networking-increased-interest.md) — related
 - [CBL is associated with improved learning interest and self-directed learning ability](cbl-improves-interest-self-directed-learning.md) — related
 - [EIL raises students' active-learning ratings without increasing their perceived academic burden](eil-active-learning-no-added-burden.md) — related

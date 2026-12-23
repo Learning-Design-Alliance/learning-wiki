@@ -47,6 +47,7 @@ The authors meta-analysed the studies cited in Dunlosky et al.'s (2013) review o
 > "The most effective techniques are Distributed Practice and Practice Testing and the least effective (but still with relatively high effects) are Underlining and Summarization."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printing errors in the transfer result: the far-transfer standard error is printed as -0.002, which is impossible, and the counts (near N = 197, far N = 1,385) contradict the statement that there were few far-transfer effects, so they look swapped. The claims quote neither figure.
 
 Even the lowest techniques average d = 0.44, but the outcomes were mostly surface, factual and near-transfer (see the related claims), and the low-rated interleaving effect here pools very different tasks: the wiki's interleaving principle records the conditions under which it helps or hurts.
 

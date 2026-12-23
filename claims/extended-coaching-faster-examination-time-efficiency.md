@@ -45,7 +45,6 @@ GLMM analysis of stopwatch-measured time efficiency during the blinded OSCE in t
 Problems in the article itself, found on checking this page against it: Section 3.4 prints F(1, 43) = 3.87 with p < 0.001 and η2 = 0.153 for the MCTQ modelling subscale; that F gives p of about .056 and a partial η2 of about .08. The other tests use 186 denominator degrees of freedom with only 73 participants, without explanation.
 
 ## Related Claims
-- The extended coaching group rated their teachers lower on the MCTQ modelling subscale than the extended modelling group did — related
 - [Handheld ultrasound practice shortens eFAST examination time on a simulator](handheld-practice-shortens-efast-examination-time.md) — related
 - [Simulation-trained residents complete the 11-view pediatric TEE protocol significantly faster than apprenticeship-trained residents](simulation-training-shorter-tee-examination-duration.md) — related
 - [By the end of the study the competition group completed tasks significantly faster than the independent-training group, though overall completion times did not differ significantly](competition-faster-task-completion-end.md) — related

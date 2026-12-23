@@ -49,7 +49,6 @@ Authors' interpretation from the Discussion of the randomized study: without beh
 - [Traditional self-report methods face significant limitations in capturing the dynamic nature of SRL](self-report-srl-limitations-dynamic-nature.md) — a broader claim this one bears on
 - [Questionnaire data may capture learners' perceptions rather than the strategies they actually performed](questionnaires-measure-perception-not-performed-strategies.md) — related
 - [Metacognition assessment is shifting from self-report questionnaires toward process-oriented multimodal methods, which face validity and data-alignment challenges](process-oriented-metacognition-assessment-shift.md) — a broader claim this one bears on
-- The authors recommend longer-term use of integrated STEM education and process-oriented assessment to clarify its effects on achievement — related
 - [Students' impressions of what improves their learning may not align with actual learning outcomes](student-perceptions-misalign-with-actual-learning.md) — related
 - [Behavioral marker systems offer greater objectivity than self-report but are more resource intensive](behavioral-marker-systems-objective-but-costly.md) — related
 - [Triangulating presence measurement across sentiment analysis, physiological, and behavioral methods is recommended over questionnaires alone](presence-measurement-triangulation.md) — related

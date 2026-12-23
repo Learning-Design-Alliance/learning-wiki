@@ -47,7 +47,7 @@ Bonferroni post-hoc pairwise comparisons following the repeated-measures ANOVA. 
 ## Related Claims
 - [Online Active Learning Cognitive Achievement Effect](online-active-learning-cognitive-achievement-effect.md)
 - [Cognitive achievement gains were maintained at one-month follow-up, with no significant difference between post-test and follow-up scores](qr-cooperative-learning-retention-one-month.md) — possibly the same claim (merge candidate)
-- [QR-code-supported cooperative learning significantly improved cognitive achievement from pre- to post-test, with a large repeated-measures effect, in a higher-education sport-technology course](qr-cooperative-learning-cognitive-gains.md) — a broader claim this one bears on
+- [Students scored higher on a cognitive test after a semester course taught with QR-code-supported cooperative learning than before it, with no comparison group](qr-cooperative-learning-cognitive-gains.md) — a broader claim this one bears on
 - [In the web-based workshop group, knowledge scores declined from posttest to 3-month follow-up in a within-group pre-post comparison](web-based-dlw-knowledge-decline-follow-up.md) — reports the opposite
 - [ICU nurses' MDRO infection control knowledge scores rose from baseline to 2 weeks and remained elevated at 3 months in a one-group pre-post study of repeated education](repeated-education-increased-mdro-knowledge-icu-nurses.md) — related
 - [Knowledge gains from both Jigsaw and traditional teaching persist to three months, with a small decline from post-intervention](knowledge-retention-three-months-both-methods.md) — related

@@ -24,7 +24,7 @@ iSurgeon is a collaborative augmented-reality telestration system developed at H
 
 ### Claims
 - [AR telestration guidance (iSurgeon) yields higher cumulative global and task-specific OSATS and GOALS scores than verbal-only guidance across ten repeated laparoscopic cholecystectomies](../claims/isurgeon-telestration-higher-osats-goals-scores.md) [+M]
-- [AR telestration guidance reduces intraoperative complications in novice-performed laparoscopic cholecystectomies compared with verbal-only guidance](../claims/isurgeon-fewer-complications.md) [+M]
+- [AR telestration guidance reduces intraoperative complications when novices perform laparoscopic cholecystectomies on ex vivo porcine livers, compared with verbal-only guidance](../claims/isurgeon-fewer-complications.md) [+M]
 - [AR telestration guidance increases achievement of the critical view of safety and successful completion within the 90-minute limit despite more difficult livers](../claims/isurgeon-cvs-and-successful-completion.md) [+M]
 - [AR telestration guidance does not change total operating time in repeated novice laparoscopic cholecystectomies](../claims/isurgeon-no-operating-time-difference.md) [~M]
 

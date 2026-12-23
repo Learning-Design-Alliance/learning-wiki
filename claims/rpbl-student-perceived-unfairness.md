@@ -45,6 +45,5 @@ Qualitative analysis of anonymous student remarks recorded after grades were in,
 
 
 ## Related Claims
-- The 2013-1 RPBL semester had the lowest course approval rate since 2008 — related
 - [Neurodivergent computing students feel most comfortable with student-formed teams, then instructor-assigned teams, and lastly randomly-assigned teams](nd-comfort-order-team-formation-collaborative-learning.md) — related
 - [Student feedback on the story-writing activity was overwhelmingly negative in both semesters despite high effort](story-writing-negative-feedback.md) — related

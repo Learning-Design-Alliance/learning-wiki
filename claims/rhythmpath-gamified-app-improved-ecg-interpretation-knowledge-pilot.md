@@ -42,7 +42,6 @@ Quasi-experimental pretest–posttest study without a control group of 13 sevent
 > "The mean pretest score was 39.48 (SD = 19.52), which increased to 51.79 (SD = 25.98) following the two-week use of the RhythmPath application"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t(12) = 2.45 does not fit the printed means, SDs and r = 0.874, which give t of about 3.4.
 
 ## Related Claims
-- [Among RhythmPath users, higher pretest scores correlated with higher posttest scores (r = 0.874)](rhythmpath-pre-post-score-correlation-0-874.md) — related

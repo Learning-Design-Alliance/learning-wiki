@@ -46,7 +46,7 @@ Across all 12 groups, negative feedback totalled 119 occurrences: 112 self-corre
 
 
 ## Related Claims
-- [Closed meaning-focused tasks foster more negotiation of meaning and negative feedback than open tasks in CMC](closed-tasks-foster-more-negotiation-than-open-tasks.md) — related
+- [In one CMC course, learners negotiated meaning and gave negative feedback more often during closed meaning-focused tasks than during open ones](closed-tasks-foster-more-negotiation-than-open-tasks.md) — related
 - [In one study, discussion board interactions produced no negative feedback, which the author attributes to their asynchrony](discussion-board-no-negative-feedback-synchrony-required.md) — related, from the same study
-- [Completing meaning-focused tasks through CMC fosters negotiated interactions in all three modes (discussion board, text chat, videoconferencing)](cmc-meaning-focused-tasks-foster-negotiated-interactions.md) — related
+- [Learners completing meaning-focused tasks through CMC negotiated meaning in all three modes (discussion board, text chat, videoconferencing)](cmc-meaning-focused-tasks-foster-negotiated-interactions.md) — related
 - [Learners prefer receiving corrective feedback more than teachers feel they should provide it](learners-prefer-cf-more-than-teachers-provide.md) — related

@@ -56,7 +56,7 @@ Miyatsu, T., & McDaniel, M. A. (2019). Adding the keyword mnemonic to retrieval 
 
 `q3 · i2` · `causal · r2`
 
-Experiment 3 two-time-practice conditions (233 MTurk participants): the keyword main effect was again significant, "F(1, 112) = 12.06, p <.01,ηp2 = .10".
+Experiment 3 two-time-practice conditions (116 of the 233 MTurk participants): the keyword main effect was again significant, "F(1, 112) = 12.06, p <.01,ηp2 = .10".
 
 > "The main effect of providing keywords was significant, such that the keyword-present conditions outperformed the keyword-absent conditions, F(1, 112) = 12.06, p <.01,ηp2 = .10."
 
@@ -64,7 +64,7 @@ Experiment 3 two-time-practice conditions (233 MTurk participants): the keyword 
 
 
 ## Related Claims
-- [The catalytic keyword-testing interaction emerged with two rounds of retrieval practice but was absent with four rounds (Experiment 3)](catalytic-interaction-limited-to-low-testing-dose.md) — related
+- [The planned catalytic keyword-testing contrast was significant with two rounds of retrieval practice but not with four; at two rounds the overall interaction was only marginal (Experiment 3)](catalytic-interaction-limited-to-low-testing-dose.md) — related
 - [Spontaneous keyword mnemonic use occurred without instruction and was associated with somewhat better final test performance (Experiment 1)](spontaneous-keyword-use-better-learning.md) — related
 - [With a 1-week delay, retrieval practice enhanced recall only when combined with keyword encoding, and the catalytic interaction contrast was significant (Experiment 2)](exp2-catalytic-keyword-testing-interaction.md) — related
 - [Both the KimposedTT and KinducedTT keyword-retrieval groups outperformed the SRR restudy and STT retrieval-practice groups on the delayed final test](keyword-retrieval-combination-beats-restudy-retrieval-l2.md) — a narrower finding that bears on this claim

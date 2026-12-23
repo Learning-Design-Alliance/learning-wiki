@@ -45,5 +45,5 @@ Analysis of time allocation across both studies (Table 6, Figure 6). Study 1 dev
 
 
 ## Related Claims
-- [A sequence of collaborative improv games increased word and sentence usage in high school students' journal writing](improv-games-increase-writing-fluency.md) — related
+- [High school students' journal entries grew more in words and sentences during a sequence of collaborative improv games than in comparison writing classes or a prior baseline period](improv-games-increase-writing-fluency.md) — related
 - [Female students showed greater improvement than male students across all categories in both studies](gender-gap-writing-fluency-gains.md) — related

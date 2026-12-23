@@ -45,11 +45,11 @@ Quasi-experiment with 85 low-intermediate Saudi EFL students (42 experimental, 4
 
 
 ## Related Claims
-- [Explicit instruction of four reading comprehension strategies with short stories yields higher reading comprehension post-test scores than regular syllabus instruction in EFL preparatory students](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
+- [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
 - [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — related
 - [Vocabulary pre-teaching and pre-questioning produce no statistically significant difference in Saudi EFL college students' reading comprehension scores](no-difference-vocabulary-preteaching-prequestioning-saudi-efl.md) — related
 - [The 3-2-1 strategy shows its strongest effect on EFL students' ability to answer factual/detail questions](3-2-1-strategy-improves-factual-detail-questions.md) — a narrower finding that bears on this claim
 - [The 3-2-1 strategy significantly improves EFL students' ability to answer main-idea questions](3-2-1-strategy-improves-main-idea-questions.md) — a narrower finding that bears on this claim
 - [The 3-2-1 strategy shows no statistically significant effect on EFL students' ability to summarize the text](3-2-1-strategy-no-effect-on-summarization.md) — related
-- [Explicit instruction in reading strategies was essential to bring about increased use of reading strategies by experimental-group learners](explicit-instruction-increases-reading-strategy-use.md) — related
+- [Grade 11 ESL learners given explicit reading strategy instruction reported using some reading strategies more often than control-group learners](explicit-instruction-increases-reading-strategy-use.md) — related
 - [Reading strategies training also improves inferential reading comprehension of elementary-proficiency EFL vocational students](strategies-training-improves-inferential-comprehension-efl.md) — a narrower finding that bears on this claim

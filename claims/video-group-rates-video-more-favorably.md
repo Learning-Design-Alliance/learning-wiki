@@ -46,7 +46,6 @@ Between-group perception comparisons (Table 6): Q4 (waste of time) P = 0.034, Q7
 
 ## Related Claims
 - [Fewer than a quarter of students prefer watching video recordings over live demonstrations](minority-prefer-video-over-live-demonstration.md) — related
-- Most students endorse live demonstrations for visualizing wire bending and instructor interaction — related
 - [Dental students' feedback reveals distinct preferences: video demonstrations commended for repeatability and clarity, live demonstrations valued for real-time interaction and guidance](student-feedback-split-preferences-video-live-demonstrations.md) — related
 - [Students tended to prefer the teaching method they received, with live-demonstration students more likely to prefer their method](students-prefer-method-they-received-live-demo-leaning.md) — related
 - [Live demonstration produces higher manual construction scores than video-recorded demonstration in orthodontic wire bending](live-demonstration-higher-bcr-construction-scores-than-video.md) — related

@@ -46,9 +46,6 @@ Figure 7 analysis of learning gains by school grade configuration (elementary, m
 
 ## Related Claims
 - [Charter sector improvement stems mainly from existing schools improving, and gains appear at elementary, middle, and high school levels but not multi-level schools](charter-gains-from-existing-schools-not-multilevel.md) — related
-- Middle-grade Idaho charter schools show the weakest growth while multi-level charters show the strongest reading growth — reports the opposite
-- About 41 percent of Idaho charter schools significantly outperform their traditional schooling alternatives in both reading and math — related
-- New Mexico charter elementary and middle school students show reading surpluses over TPS virtual twins, while high and multi-level charter students grow similarly — related
 - [Charter middle school students gain in math while multi-level charter students lag in both subjects relative to TPS peers](sc-charter-grade-configuration-differences.md) — related
 - [Pennsylvania charter school students show similar reading growth but weaker math growth (about 30 fewer days of learning) than matched TPS peers](pa-charter-overall-similar-reading-weaker-math.md) — related
 - [Charter students in poverty show similar reading growth but significantly weaker math growth (about 18 fewer days) than their TPS peers in poverty](pa-charter-poverty-students-weaker-math.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Social marketing plans developed in the course were implemented by community partners beyond the classroom, regardless of delivery mode
-description: Social marketing plans developed in the course were implemented by community partners beyond the classroom, regardless of delivery mode
+title: "Some social marketing plans developed in the course were implemented or carried forward by community partners, whatever the delivery mode"
+description: "Some social marketing plans developed in the course were implemented or carried forward by community partners, whatever the delivery mode"
 id: esl-impact-beyond-classroom
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Social marketing plans developed in the course were implemented by community partners beyond the classroom, regardless of delivery mode
+# Some social marketing plans developed in the course were implemented or carried forward by community partners, whatever the delivery mode
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`

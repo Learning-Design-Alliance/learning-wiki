@@ -42,7 +42,7 @@ Descriptive Likert questionnaire (five items) in the same trial; these ratings a
 > "Theoretical knowledge gain was rated slightly higher in the conventional group (3.24/4 vs. 2.87/4), whereas perceived practical skills gain was nearly identical (3.61/4 vs. 3.67/4)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The knowledge comparison prints p = 0.35, but its means, SDs and group sizes give p of about 0.63 two-sided; the conclusion (no significant difference) is unchanged.
 
 ## Related Claims
 - [Self-rated improvements in theoretical knowledge and practical skills do not differ between teaching formats with and without patient contact](self-rated-gains-equal-with-and-without-patient-contact.md) — related

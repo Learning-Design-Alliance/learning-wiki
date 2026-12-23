@@ -46,7 +46,7 @@ Randomized controlled trial of 28 junior pediatric residents (12 low-fidelity, 1
 
 ## Related Claims
 - [No significant difference in acquired or retained intubation skills between residents trained on high- versus low-fidelity mannequins at any assessment point](no-fidelity-difference-intubation-skills.md) — related
-- [Overall intubation checklist scores rose significantly from baseline to post-training and 6–9-month follow-up within each training arm](overall-intubation-score-gains-within-arms.md) — related
+- [Overall ratings of intubation performance rose significantly from baseline to post-training and 6–9-month follow-up within each training arm](overall-intubation-score-gains-within-arms.md) — related
 - [Skills acquired through simulation training were retained at 6–9 months, and intubation duration did not differ significantly between or within arms](skills-retained-6-9-months-duration-null.md) — related
 - [Just-in-time simulation training immediately before the procedure improves first-attempt intubation success and reduces attempt duration](jitt-improves-first-attempt-intubation-success.md) — related
 - [Just-in-time e-learning boosters immediately before procedures improved neonatal intubation knowledge and some performance measures](jit-elearning-booster-improves-intubation-knowledge-performance.md) — related

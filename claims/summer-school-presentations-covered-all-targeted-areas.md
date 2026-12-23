@@ -49,4 +49,3 @@ Evaluation of the 2009 summer school for 27 G&T pupils, based on the final prese
 - [Pupils commonly generalise the Sun's rising and setting positions to East and West, and alignment activities at Arbor Low were designed to target this misconception](sun-rising-setting-position-misconception-targeted.md) — a narrower finding that bears on this claim
 - [Students linked on-site ecology sampling to land use, concluding grazed pasture at Arbor Low supported fewer shrubs than the ungrazed Nine Ladies site](ecology-sampling-linked-land-use-to-flora.md) — a narrower finding that bears on this claim
 - [Exploring archaeo-astronomy fosters citizenship through the development of empathy by replacing stereotypes of ancient societies](archaeo-astronomy-fosters-citizenship-empathy.md) — related
-- The Europe-wide distribution of megalithic sites supports education for global citizenship through cross-border collaboration — related

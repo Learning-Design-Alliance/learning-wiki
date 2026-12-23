@@ -49,5 +49,5 @@ An online satisfaction questionnaire (three Likert 1-10 items, sent one month af
 - [VR-trained students showed significantly less prosodic erosion across repeated rehearsals than Non-VR students](vr-training-reduces-prosodic-erosion.md) — related
 - [Repeated brief VR exposures reduced state anxiety during the first two practice sessions.](vr-practice-sessions-reduce-state-anxiety.md) — related
 - [The SpeakApp-Kids! condition showed a larger decrease in general public speaking anxiety from the first practice session until one week after the actual presentation compared to control.](vr-condition-larger-decrease-general-public-speaking-anxiety.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [College EFL learners hold positive attitudes and high satisfaction toward ASR-based oral English training apps](positive-perceptions-asr-oral-training-apps.md) — related

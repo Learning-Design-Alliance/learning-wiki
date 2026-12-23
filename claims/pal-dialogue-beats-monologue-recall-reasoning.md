@@ -42,7 +42,7 @@ The review reports, citing Craig et al. (2000), an experiment with 48 college st
 > "Results showed that students who overheard the dialogue in which a virtual tutee asked a virtual tutor questions wrote significantly more propositions in free recall and asked significantly more questions in the transfer task"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Preschoolers constrain exploration after direct instruction and after overhearing instruction to another child, but not after overhearing instruction to an adult or a non-pedagogical intentional action](pedagogical-inference-extends-to-overheard-child-instruction.md) — related

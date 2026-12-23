@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual patient simulations produced educational improvements equivalent to live standardized patient simulations
-description: Virtual patient simulations produced educational improvements equivalent to live standardized patient simulations
+title: "Replacing half of the live standardized patient cases with virtual patients gave improvements not significantly different from live cases alone, in a randomized trial of 55 health care providers"
+description: "Replacing half of the live standardized patient cases with virtual patients gave improvements not significantly different from live cases alone, in a randomized trial of 55 health care providers"
 id: virtual-patients-equivalent-to-standardized-patients
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Virtual patient simulations produced educational improvements equivalent to live standardized patient simulations
+# Replacing half of the live standardized patient cases with virtual patients gave improvements not significantly different from live cases alone, in a randomized trial of 55 health care providers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In an RCT of 55 health care providers, virtual patient and standardized patient modalities showed equivalent improvements in comfort, preparedness, and diagnostic abilities, with no significant differences in subjective effectiveness ratings. [→ Delbene Lara 2026](#delbene-lara-2026)
+`q3 i?` In an RCT of 55 health care providers, two live plus two virtual patient cases and four live standardized patient cases gave similar improvements in self-rated comfort and preparedness and in diagnostic abilities, with no significant differences in subjective effectiveness ratings. [→ Delbene Lara 2026](#delbene-lara-2026)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Randomized trial (Triola et al. 2006, USA) in which 55 health care providers rec
 > "Both groups showed equivalent improvements in comfort level, preparedness to respond, screen, and care for patients (all p > 0.05). No significant differences were found in subjective ratings of effectiveness between VP and SP modalities (p = 0.79)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review prints telemedicine posttest 8.20 ± 1.34 (n = 44) and in-person 8.69 ± 1.22 (n = 914) with p = 1.0 for the difference; those figures give p of about .02, so the p value looks wrong.
 
 ## Related Claims
 - [AI-powered simulations show short-term gains in communication confidence and structured knowledge in RCTs, with limited or inferior effects for tactile psychomotor skills](ai-simulation-short-term-gains-nursing.md) — related

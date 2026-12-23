@@ -65,7 +65,6 @@ Student's t-test for the 2023–2024 cohort (df = 24, critical t = 2.064) compar
 Problems in the article itself, found on checking this page against it: The ANOVA is described as experimental against control, but its printed critical F (2.34) fits six year-by-condition groups, not two; it finds Design significant and Idea not, the reverse of the pooled t-tests.
 
 ## Related Claims
-- One-factor ANOVA across academic years shows significant group differences for Design, Presentation and Feasibility, a marginal trend for Rating, and no significant difference for Idea — related
 - [Pooled over three academic years, students using artistic expression tools scored significantly higher than control students on Idea, Presentation, Feasibility and Rating, but not on Design](artistic-expression-higher-scores-pooled-t-test.md) — related
 - [The largest pooled differences between artistic-expression and control groups appeared in Feasibility and Rating](feasibility-rating-largest-pooled-differences.md) — related
 - [Students who used artistic expression tools obtained higher overall grades and higher pass rates than control students (M = 7.08 vs 6.10; pass 90.7% vs 80%)](higher-overall-grades-and-pass-rates-artistic-groups.md) — related

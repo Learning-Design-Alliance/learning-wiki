@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Online peer assessment shifts instructional assessment from teacher-controlled to a combination of teacher assessment and student peer assessment
-description: Online peer assessment shifts instructional assessment from teacher-controlled to a combination of teacher assessment and student peer assessment
+title: "A 2007 report on online peer assisted learning asserts, without data, that online instruction has been shifting from teacher-controlled assessment to a combination of teacher and peer assessment"
+description: "A 2007 report on online peer assisted learning asserts, without data, that online instruction has been shifting from teacher-controlled assessment to a combination of teacher and peer assessment"
 id: online-peer-assessment-shifts-assessment-control-to-students
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Online peer assessment shifts instructional assessment from teacher-controlled to a combination of teacher assessment and student peer assessment
+# A 2007 report on online peer assisted learning asserts, without data, that online instruction has been shifting from teacher-controlled assessment to a combination of teacher and peer assessment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` In online instructional design, peer assessment has become widely used, producing a shift from teacher-controlled assessment to combined teacher and peer assessment, with learners revising work based on peer feedback before teacher evaluation. [→ Online peer assisted learning community model and its application in ZJNU 2008](#online-peer-assisted-learning-community-model-and-its-application-in-zjnu-2008)
+`q2 i?` The article asserts, without data, that peer assessment has become widely used in online instructional design and that there has been a shift from teacher-controlled assessment to combined teacher and peer assessment, with learners revising work based on peer feedback before teacher evaluation. [→ Online peer assisted learning community model and its application in ZJNU 2008](#online-peer-assisted-learning-community-model-and-its-application-in-zjnu-2008)
 
 ## Evidence
 

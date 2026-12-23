@@ -46,4 +46,3 @@ Qualitative thematic analysis of the video corpus; the theme 'The Examination Sy
 
 
 ## Related Claims
-- TikTok student creators portray A-level Physics as an intellectual antagonist defined by extreme difficulty, steep conceptual leaps from GCSE, and abstraction — related

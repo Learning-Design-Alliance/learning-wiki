@@ -49,5 +49,3 @@ Mediation analysis with gender, age and total GMV controlled used 5,000 bootstra
 
 ## Related Claims
 - [Cl Rapm Cncee Correlation](cl-rapm-cncee-correlation.md)
-- CNCEE scores correlate with left but not right DLPFC gray matter density — related
-- Brain–achievement and brain–intelligence associations persist after adjusting for family socioeconomic status — related

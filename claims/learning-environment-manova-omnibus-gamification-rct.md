@@ -45,7 +45,6 @@ Omnibus MANOVA in the Results section of the RCT, with the learning environment 
 
 
 ## Related Claims
-- A significant multivariate group effect emerged on post-test cognitive and affective variables after groups were confirmed equivalent at pre-test — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - [The omnibus multivariate test showed an overall treatment effect across eight reading outcomes (Wilks's λ = 0.58)](manova-omnibus-treatment-effect-reading-outcomes.md) — related
 - [Across groups, Group 3 showed significantly higher engagement gain than Groups 2 and 4, with medium-to-large omnibus effects](peer-teacher-feedback-highest-engagement-gain-across-groups.md) — a narrower finding that bears on this claim

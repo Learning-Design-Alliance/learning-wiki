@@ -47,4 +47,3 @@ An anonymous online mini-survey in which 13 participants rated four competence a
 ## Related Claims
 - [Shared decision-making with patients and families is a teaching priority in geriatrics, ICU, and palliative care, shaped by Chinese collectivism and cultural attitudes towards death](shared-decision-making-chinese-collectivism.md) — related
 - [Semi-structured interviews identified nurses' palliative care learning needs that informed the design of the educational sessions](interviews-informed-session-design.md) — related
-- The participatory development process yielded a nursing role profile structured into four competence areas focused on direct resident care — related

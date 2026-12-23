@@ -47,4 +47,3 @@ Analysis of the episodic interview conducted after the online activities, in whi
 ## Related Claims
 - [The dyad's initial centripetal positioning held that technology should be used only for learning purposes under teacher control](dyad-initial-teacher-controlled-technology-position.md) — related
 - [Middle episodes of wiki text generation show a cumulative orientation, later with co-construction, in which students expand and re-elaborate each other's ideas](cumulative-co-constructive-text-generation.md) — related
-- In Task#2 the dyad decided the President of Brazil should implement teachers' and students' proposals for the future school — related

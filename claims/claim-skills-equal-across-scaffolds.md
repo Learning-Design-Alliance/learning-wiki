@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Both scaffolds equally improve primary students' claim-construction skills, with no group advantage"
-description: "Both scaffolds equally improve primary students' claim-construction skills, with no group advantage"
+title: "Primary students' claim-construction skills rose from pretest to posttest with either question prompts or worked examples, with no significant difference between the two"
+description: "Primary students' claim-construction skills rose from pretest to posttest with either question prompts or worked examples, with no significant difference between the two"
 id: claim-skills-equal-across-scaffolds
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Both scaffolds equally improve primary students' claim-construction skills, with no group advantage
+# Primary students' claim-construction skills rose from pretest to posttest with either question prompts or worked examples, with no significant difference between the two
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -42,9 +42,9 @@ ANOVA on the claim dimension showed a large time effect (η²p = 0.45) but "Neit
 > "a significant main effect of Time ( F (1, 66) = 54.69, p < 0.001, η 2 p = 0.45), reflecting that students in both groups achieved significant improvements in claim skills from pretest to posttest"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed figures conflict: reasoning posttest means (worked examples 0.73, question prompts 1.02) contradict the reported worked-example advantage; the satisfaction interaction F(1,66) = 4.46 gives p = 0.038, not 0.0038; intrinsic load t = 1.62 does not fit d = 0.78.
 
 ## Related Claims
-- [Question prompt and worked example scaffolds produce comparable gains in primary students' scientific achievement](qp-we-comparable-science-achievement-gains.md) — related
+- [Primary students' science achievement rose from pretest to posttest with either question prompts or worked examples, with no significant difference between the two](qp-we-comparable-science-achievement-gains.md) — related
 - [Metacognitive avatar scaffolds increase students' proportion of metacognitive activities, with no significant difference between scaffold types](scaffolds-increase-metacognitive-activities-equally.md) — related
-- [Worked examples outperform question prompts for improving primary students' evidence skills in scientific argumentation](worked-examples-beat-question-prompts-evidence-skills.md) — related
+- [Primary students taught with worked examples gained more in evidence skills for scientific argumentation than a class taught with question prompts](worked-examples-beat-question-prompts-evidence-skills.md) — related

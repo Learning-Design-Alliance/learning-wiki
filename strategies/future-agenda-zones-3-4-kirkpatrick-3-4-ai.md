@@ -40,7 +40,7 @@ The review recommends future studies on integrating metacognition with simulatio
 
 ## Claims
 
-- [Metacognition in simulation-based education enhances clinical reasoning and decision-making and reduces cognitive biases among health profession learners](../claims/metacognition-simulation-enhances-clinical-reasoning.md) [+W]
+- [Across 31 studies, metacognition in simulation-based education is associated with better clinical reasoning and decision-making among health professions learners, and the review concludes that it reduces cognitive biases](../claims/metacognition-simulation-enhances-clinical-reasoning.md) [+W]
 
 ## Related Strategies
 

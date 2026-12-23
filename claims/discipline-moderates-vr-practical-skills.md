@@ -42,7 +42,7 @@ The review reports published subgroup estimates from Yang et al. (2024), reprodu
 > "Estimates for the medical students were found to be significantly higher than 0 (g = 0.790) while the other students (engineering g = 0.115, science g = 0.113, and agronomy g = −0.017) were not distinguishable from 0 (on the reported intervals). A between-discipline moderator test was published which was statistically significant (Q_B = 20.447, p < .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract gives g = 0.461 for the university science-laboratory experiment, while the body and Table 1 give presence d = 1.30 and poorer learning d = 0.80 for it.
 
 ## Related Claims
 - [VR practical-skills synthesis in science and engineering education reports g = 0.477 with very high heterogeneity (I² = 83.691%)](ivr-practical-skills-g0477-high-heterogeneity.md) — related

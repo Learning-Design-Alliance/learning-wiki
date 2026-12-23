@@ -49,4 +49,4 @@ The authors distil six transferable recommendations for educators adopting the a
 -
 
 ## Key Sources
-- Lili Chen, Gavin Buskes, Yuxin Ren and Chin Tong Leong. (2026). Feedback Without the Wait: Piloting a Generative AI Practice Platform in a Large Maths Class. 37th Annual Conference of the Australasian Association for Engineering Education, UNSW, Sydney. https://creativecommons.org/licenses/by-nc/4.0/
+- Lili Chen, Gavin Buskes, Yuxin Ren and Chin Tong Leong. (2026). Feedback Without the Wait: Piloting a Generative AI Practice Platform in a Large Maths Class. 37th Annual Conference of the Australasian Association for Engineering Education, UNSW, Sydney. [doi:10.48550/arXiv.2610.01262](https://doi.org/10.48550/arXiv.2610.01262)

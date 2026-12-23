@@ -50,4 +50,3 @@ Video-analysis measures in the three-group simulator study. First-scenario no-fl
 - [Chest compression rate adequacy and compression fraction improved from the first to the second scenario independent of iMuVi use](inter-scenario-gains-compression-rate-fraction-independent-of-imuvi.md) — related
 - [Mean no-flow time improved from the first to the second scenario only in the control group, after its iMuVi use](no-flow-time-improved-only-in-control-group.md) — related
 - [No CPR quality metric differed significantly between the intervention and control groups](no-cpr-metric-difference-between-arms.md) — related
-- [Before training, the experimental and control groups did not differ significantly on any chest compression parameter](baseline-equivalence-cpr-feedback-groups.md) — related

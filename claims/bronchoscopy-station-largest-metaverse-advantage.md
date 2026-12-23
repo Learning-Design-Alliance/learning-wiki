@@ -47,4 +47,4 @@ Skill-assessment results table for the fourth OSCE station, where 26 test-group 
 ## Related Claims
 - [Knowledge of bronchoscopy rose among non-physician critical care staff from pre-test to post-test after a one-day simulation-based workshop in one uncontrolled pre-post study](one-day-bronchoscopy-workshop-nonmd-knowledge-gains.md) — related
 - [Metaverse immersive teaching produced higher scores than traditional simulation-based teaching at all four OSCE stations, with statistically significant differences](metaverse-osce-outperforms-traditional-simulation.md) — a broader claim this one bears on
-- [Metaverse-based training produced significantly higher OSCE clinical competency scores than traditional training across emergency skill stations](metaverse-training-higher-osce-scores-than-traditional.md) — a broader claim this one bears on
+- [Healthcare trainees in a metaverse-based training group scored higher on OSCE clinical competency stations than a traditional-training group, in a quasi-experimental comparison](metaverse-training-higher-osce-scores-than-traditional.md) — a broader claim this one bears on

@@ -45,8 +45,6 @@ Paired-sample t-test comparing pre-test and post-test mean scores on a 20-item c
 Problems in the article itself, found on checking this page against it: Table 4's statistics cannot be right: the chatbot checklist has 25 one-point skills and a stated total of 60, yet the post-test mean is 74.94 (SD 3.22), and with a pretest of 0.00 (SD 0.00), n = 38, t would be about 143, not 14.06. Paired tests on 38 students are also printed with 35.1 degrees of freedom.
 
 ## Related Claims
-- The AI-based training system significantly improves postgraduate students' chatbot production performance — related
-- Experts identify the ethical awareness skills postgraduate students should possess, grouped into seven AI ethics principles — related
 - [Largest professional development gains occur in practical application (+27%) and critical evaluation (+26%), with ethical awareness showing the smallest gain (+18%)](pd-gains-largest-application-evaluation-smallest-ethics.md) — related
 - [Postgraduate online students' perceived awareness, understanding and application of self-regulated learning rose from pre-test to post-test after using the ePSRL Management System, in one group with no comparison group](epsrl-increases-perceived-srl-awareness-understanding-application.md) — a broader claim this one bears on
 - [Postgraduates' scores on an APA7 knowledge test rose from 6.3 to 19.4 out of 20 over three weeks with a referencing chatbot, with no comparison group](positive-design-chatbot-increased-referencing-knowledge.md) — related

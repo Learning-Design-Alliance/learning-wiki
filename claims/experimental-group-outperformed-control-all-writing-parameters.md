@@ -47,6 +47,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [In the experimental group, total words and unique words showed no significant pre-to-post difference after ChatGPT exposure](chatgpt-no-significant-vocabulary-gain-total-unique-words.md) — related
-- Control-group students' grammatical accuracy, word counts, and sentence length all declined significantly from pre-test to post-test — related
 - [Grade 9 students' scores for grammatical accuracy and words per sentence in L2 writing rose over four weeks of ChatGPT-assisted learning, while a non-randomised comparison class's scores fell](chatgpt-four-weeks-improves-l2-grammatical-accuracy.md) — related
 - [ChatGPT-assisted instruction produced significantly higher overall post-test academic writing scores than conventional writing instruction](chatgpt-outperformed-conventional-writing-instruction-posttest.md) — related

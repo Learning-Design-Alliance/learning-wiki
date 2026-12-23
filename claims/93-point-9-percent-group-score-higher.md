@@ -45,5 +45,4 @@ Within-student comparison across both cross-over trials, plotted in Figure 3 as 
 
 
 ## Related Claims
-- Active learning instruction produced significantly higher overall final exam scores than traditional lecture instruction in a preparatory-year writing and research course — related
 - [Group exam scores are significantly higher than individual exam scores in a large-enrollment introductory biology course](collaborative-exams-higher-scores-than-individual.md) — a broader claim this one bears on

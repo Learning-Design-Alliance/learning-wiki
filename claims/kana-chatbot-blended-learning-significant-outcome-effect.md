@@ -45,7 +45,6 @@ Quasi-experimental pretest-posttest control group study; the study drew on 108 s
 
 
 ## Related Claims
-- The KANA-chatbot blended learning group's posttest mean (76.94) was substantially higher than the control group's posttest mean (54.05) — possibly the same claim (merge candidate)
 - [Fifth graders taught with blended learning and the NAFA chatbot scored higher on a respiratory-system test than a class taught without it (86.88 vs 71.61)](nafa-chatbot-blended-learning-significant-effect.md) — related
 - [Intelligent tutoring systems show generally positive effects on learning, whereas naive chatbots delivering pre-digested answers limit reflection and critical engagement](pedagogically-aligned-ai-enhances-outcomes.md) — a broader claim this one bears on
 - [Fifth graders using NAFA chatbot-assisted blended learning rose from 53.44 to 86.88, while the control class rose from 47.74 to 71.61](nafa-experimental-class-gain-53-86.md) — related

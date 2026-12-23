@@ -42,9 +42,9 @@ The article describes a specific instructional sequence: students first play col
 - [Approximately 90% of improv instructional time was collaborative, yet students transferred gains to individual writing](../claims/collaborative-to-individual-transfer.md) [+W]
 - [Female students showed greater improvement than male students across all categories in both studies](../claims/gender-gap-writing-fluency-gains.md) [~W]
 - [Students with special needs and lower-performing students showed the largest gains in writing fluency after the improv sequence](../claims/improv-gains-special-needs-students.md) [+W]
-- [A sequence of collaborative improv games increased word and sentence usage in high school students' journal writing](../claims/improv-games-increase-writing-fluency.md) [+W]
+- [High school students' journal entries grew more in words and sentences during a sequence of collaborative improv games than in comparison writing classes or a prior baseline period](../claims/improv-games-increase-writing-fluency.md) [+W]
 - [After improv exposure, growth in sentence usage exceeded growth in word usage, suggesting 'Yes, and...' was internalized as a writing prompt](../claims/sentence-over-word-growth-yes-and.md) [+W]
-- [Short improv exposure (under 10 hours) produced gains consistent with meta-analytic findings that moderate drama instruction durations are most effective](../claims/short-exposure-sufficient-gains.md) [+W]
+- [Gains in writing length were seen with short improv exposure (under 10 hours), which the author finds consistent with meta-analytic findings on moderate drama instruction durations](../claims/short-exposure-sufficient-gains.md) [+W]
 
 ## Related Strategies
 

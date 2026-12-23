@@ -42,7 +42,7 @@ Question-type analysis of the same orthopedics examination in the RCT, reported 
 > "correct answers to A1 (mean 4.40, SD 1.75; P=.01), A2 (mean 3.93, SD 1.95; P=.047), and A3/4 (mean 3.11, SD 0.96; P=.002) among them demonstrated that the ChatGPT group performed significantly better than the control group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ChatGPT group's orthopedics mean is 141.20 (SD 26.68) in the abstract but 138.46 (SD 26.97) in the results; the printed difference of 10.40 fits only the abstract's figure.
 
 ## Related Claims
 - [ChatGPT-4.0 accuracy is lowest on case analysis MCQs (58.5%) and only 33% on multi-answer case analysis questions](chatgpt-case-analysis-mcq-accuracy-lowest.md) — related
@@ -51,4 +51,4 @@ Question-type analysis of the same orthopedics examination in the RCT, reported 
 - [ChatGPT-4o's accuracy on Chinese questions varied by question type, highest for A1-type (76%) and lowest for A2-type (61%)](chatgpt-4o-chinese-question-type-accuracy-varies.md) — related
 - [GPT-4o shows a clear advantage in complex question formats, exceeding 85% accuracy on case analysis (A3/A4) and matching (B1) questions](gpt4o-advantage-complex-question-formats.md) — related
 - [LLM accuracy declines steadily as question complexity increases, from roughly 80% on recall questions to 28.6–33.3% on case-analysis questions, mirroring the human trend](llm-accuracy-declines-with-question-complexity.md) — related
-- [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](chatgpt-group-higher-orthopedics-test-score.md) — a broader claim this one bears on
+- [Medical students who reviewed with ChatGPT for a week scored higher on an orthopedics examination than students who reviewed with the internet](chatgpt-group-higher-orthopedics-test-score.md) — a broader claim this one bears on

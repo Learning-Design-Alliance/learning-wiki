@@ -43,10 +43,10 @@ Exploratory post-hoc analysis (not the primary outcome ascertainment) in the ran
 > "FBI time improved significantly only in the 3D-printed model group (median intubation time decreased by 14 (8–24) seconds [p = 0.003] in the 3D-printed model group and decreased by 4 (8–9) seconds [p = 0.683]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right as printed: the non-novice AirSim change is a median of 4 with an interquartile range of 8-9 (the median lies outside it, probably a lost minus sign), and trainee-rated realism in the 3D-printed group has a standard deviation of 0.0.
 
 ## Related Claims
 - [Prior FBI experience within 1 year was significantly associated with almost all operative-skill outcome variables](fbi-experience-predicts-operative-skills.md) — related
-- [FBI training with either 3D-printed difficult airway models or AirSim manikins significantly improved global rating scale operative performance, with no significant between-group difference in improvement](grs-fbi-improvement-both-models-no-group-difference.md) — related
+- [Residents' self-rated operative performance on a global rating scale rose from before to after FBI training with either 3D-printed difficult airway models or AirSim manikins, with no significant difference in improvement between the randomised groups](grs-fbi-improvement-both-models-no-group-difference.md) — related
 - [Exploratory post-hoc analysis: novice and non-novice residents differed significantly on ORSIM scenario 4 but not on scenarios 3 and 5](novice-nonnovice-orsim-scenario4-difference.md) — related
 - [Trainees rated the 3D-printed model as more educationally effective than the AirSim manikin (8.6 ± 1.0 vs. 7.9 ± 1.0; p = 0.050)](trainee-rated-3d-printed-more-educationally-effective.md) — related

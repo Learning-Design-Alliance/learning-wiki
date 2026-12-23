@@ -49,4 +49,3 @@ Design statement for the study: "Participants in the study were 89 graduate stud
 - [Elaborated specific peer feedback from a high-competent peer is perceived as more adequate but elicits more negative affect than other feedback conditions in academic writing revision tasks](esf-high-competent-peer-more-adequate-more-negative-affect.md) — related
 - [Groups receiving feedback attributed to a low-competent peer outperformed groups receiving feedback attributed to a high-competent peer at posttest](low-competent-sender-outperformed-high-at-posttest.md) — related
 - [Feedback perceptions and revision performance are uncorrelated in peer feedback scenarios for academic writing revision](feedback-perceptions-performance-uncorrelated.md) — related
-- The impact of different peer feedback contents on feedback perceptions and revision efficiency is hardly studied despite feedback content being a core component of peer assessment — related

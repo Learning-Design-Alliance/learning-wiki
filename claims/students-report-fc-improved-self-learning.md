@@ -47,5 +47,4 @@ Descriptive student FC questionnaire administered after the skills assessment: 9
 ## Related Claims
 - [Instructors preferred the flipped classroom to the traditional classroom and agreed to continue using it](instructors-preferred-fc-and-supported-continuation.md) — related
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — related
-- [Most flipped-classroom students perceived improved knowledge acquisition and learning abilities after the physiology course](fc-student-perceived-gains-physiology.md) — related
 - [More flipped classroom residents self-reported improved communication, problem-solving, information-retrieval and teamwork abilities than lecture-based residents](fc-residents-self-reported-learning-ability-gains.md) — related

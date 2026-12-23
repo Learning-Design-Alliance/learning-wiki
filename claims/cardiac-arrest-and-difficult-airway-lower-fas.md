@@ -47,5 +47,4 @@ Same multivariable GLMM on the registry dataset. Cardiac arrest (adjusted odds r
 
 ## Related Claims
 - [Cumulative endotracheal intubation experience is associated with increased first attempt success among emergency medicine trainees after adjustment for device, indication, and airway difficulty](cumulative-eti-experience-increases-first-attempt-success.md) — related
-- Across the whole six-year period, CCP ETI in cardiac arrest succeeded within two attempts in 94.6% (n = 369) of patients and on first pass in 82.6% (n = 322) — related
 - [A first attempt success rate of ≥ 85% is a defensible proficiency benchmark for emergency intubation, consistent with a meta-analytic ED benchmark of 84.1%](fas-85-percent-proficiency-benchmark.md) — related

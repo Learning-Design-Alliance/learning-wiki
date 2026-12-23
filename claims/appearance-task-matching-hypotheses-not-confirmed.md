@@ -12,7 +12,7 @@ newest_evidence: 2026
 sources:
   - id: anna-maria-velentza-2026
     resource: "https://doi.org/10.1109/ro-man72286.2026.11714558"
-    title: "Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. https://www.google.com/search?q=%22What+Robots+Do+Matters+More+Than+What+They+Look+Like%22 [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)"
+    title: "Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)"
     author: Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Anna-Maria Velentza 2026
 
-Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. https://www.google.com/search?q=%22What+Robots+Do+Matters+More+Than+What+They+Look+Like%22 [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)
+Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)
 
 `q3 · i?` · `causal · r2`
 

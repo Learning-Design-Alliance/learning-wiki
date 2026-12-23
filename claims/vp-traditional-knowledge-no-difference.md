@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual patients are as effective as traditional education for knowledge outcomes (pooled SMD=0.11)
-description: Virtual patients are as effective as traditional education for knowledge outcomes (pooled SMD=0.11)
+title: "Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)"
+description: "Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)"
 id: vp-traditional-knowledge-no-difference
 aliases: [vp-vs-traditional-knowledge-no-difference]
 status: review
@@ -10,29 +10,28 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-23
 sources:
   - id: kononowicz-aa-2019
     resource: "https://doi.org/10.2196/14676"
     title: "Kononowicz AA, Woodham LA, Edelbring S, Stathakarou N, Davies D, Saxena N, Tudor Car L, Carlstedt-Duke J, Car J, Zary N. (2019). Virtual Patient Simulations in Health Professions Education: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/14676"
     author: Kononowicz AA, Woodham LA, Edelbring S, Stathakarou N, Davies D, Saxena N, Tudor Car L, Carlstedt-Duke J, Car J, Zary N.
     q: 3
-    i: "?"
+    i: 0
     kind: quant-synthesis
     rigour: 3
 ---
 
-# Virtual patients are as effective as traditional education for knowledge outcomes (pooled SMD=0.11)
+# Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i0` negligible
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
-`q3 i?` Pooled analysis of trials comparing virtual patients with traditional education shows no clear knowledge advantage (SMD=0.11, 95% CI −0.17 to 0.39). [→ Kononowicz AA 2019](#kononowicz-aa-2019)
+`q3 i0` Pooled analysis of trials comparing virtual patients with traditional education shows no clear knowledge advantage (SMD=0.11, 95% CI −0.17 to 0.39). [→ Kononowicz AA 2019](#kononowicz-aa-2019)
 
-`q3 i?` Pooled analysis of randomized trials comparing virtual patients with traditional education shows no significant difference in knowledge outcomes (SMD=0.11, 95% CI −0.17 to 0.39). [→ Kononowicz AA 2019](#kononowicz-aa-2019)
+`q3 i0` Pooled analysis of randomized trials comparing virtual patients with traditional education shows no significant difference in knowledge outcomes (SMD=0.11, 95% CI −0.17 to 0.39). [→ Kononowicz AA 2019](#kononowicz-aa-2019)
 
 ## Evidence
 
@@ -40,7 +39,7 @@ sources:
 
 Kononowicz AA, Woodham LA, Edelbring S, Stathakarou N, Davies D, Saxena N, Tudor Car L, Carlstedt-Duke J, Car J, Zary N. (2019). Virtual Patient Simulations in Health Professions Education: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/14676
 
-`q3 · i?` · `quant-synthesis · r3`
+`q3 · i0` · `quant-synthesis · r3`
 
 Meta-analysis (random-effects) of RCTs comparing virtual patients with traditional education on knowledge outcomes, pooled in Figure 2. The review reports "SMD=0.11, 95% CI −0.17 to 0.39, I2=74%, n=927", a small, non-significant difference; heterogeneity was high.
 
@@ -51,7 +50,7 @@ Meta-analysis (random-effects) of RCTs comparing virtual patients with tradition
 
 Kononowicz A A, Woodham L A, Edelbring S, Stathakarou N, Davies D, Saxena N, Tudor Car L, Carlstedt-Duke J, Car J, Zary N. (2019). Virtual Patient Simulations in Health Professions Education: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/preprints.14676
 
-`q3 · i?` · `quant-synthesis · r3`
+`q3 · i0` · `quant-synthesis · r3`
 
 Meta-analysis of randomized trials comparing virtual patients with traditional education for knowledge outcomes, using random-effects models. The pooled effect of "SMD=0.11, 95% CI −0.17 to 0.39" crosses zero, indicating no significant difference; heterogeneity was high (I2=74%).
 

@@ -42,7 +42,7 @@ FLIPPY collaborative learning subscale comparison of the ICM group (n = 55) and 
 > "Overall collaborative learning scores were significantly higher in IG (p = 0.01; r = 0.58, according to Cohen’s conventions for r, values of 0.58 represent large effects)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed effect sizes do not fit the printed p values at n = 138: Rosenthal's r = Z/√N, so p = 0.013 gives r of about 0.21, not 0.47, and p = 0.012 about 0.21, not 0.55. The i3 codes on these claims rest on the printed r values.
 
 ## Related Claims
 - [Frontal-teaching students rated acquiring new knowledge higher than ICM students, while most other learning-experience items did not differ](ft-higher-new-knowledge-acquisition-rating.md) — related

@@ -42,7 +42,7 @@ The review reports, citing Kim and Baylor (2006), a study of college students le
 > "The study showed that highly competent PALs increased both male and female student applications of acquired knowledge whereas low competent PALs increased student self-efficacy beliefs in the domain."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 

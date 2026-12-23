@@ -38,7 +38,7 @@ The authors propose that the educational impact of case-based learning varies wi
 
 ## Claims
 
-- [Clinical experience moderates case-report effects: junior physicians (≤5 years) show significant differences across domains, while physicians with >15 years show none](../claims/case-report-experience-moderation-junior-senior.md) [+W]
+- [In exploratory subgroup analyses, case-report exposure was associated with significant rating differences among junior physicians (≤5 years), mostly on airway strategies, while none reached significance in a small subgroup with more than 15 years of practice](../claims/case-report-experience-moderation-junior-senior.md) [+W]
 
 ## Related Strategies
 

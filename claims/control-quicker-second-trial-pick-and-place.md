@@ -47,7 +47,7 @@ dVSS post-test results for the Pick and Place task in the randomized trial. The 
 ## Related Claims
 - [Both experimental and control medical students significantly improved within-group on Sea Spikes 1 and Big Dipper Needle Driving measures between the two dVSS sessions](within-group-simnow-improvement-both-groups.md) — related
 - [On the Sea Spikes 1 dVSS task, only the test group showed a significant reduction in instrument collisions across trials](sea-spikes-collision-reduction-test-group-only.md) — related
-- [Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance](rcts-no-significant-difference-vr-trained-versus-controls.md) — related
+- [Two randomized trials found no significant difference in operative performance between surgeons or students trained on a robotic VR simulator and controls, who had no further training in one trial and trained on the real robot in the other](rcts-no-significant-difference-vr-trained-versus-controls.md) — related
 - [VR-training group outperforms controls on dVSS simulator objective scores for most tasks](dvss-objective-scores-training-group-outperforms.md) — related
 - [Prior PoLaRS training produced no significant difference in dVSS post-test performance compared to controls](priors-polars-training-no-dvss-posttest-difference.md) — reports the opposite
 - [Learning curves showed similar shapes between the PoLaRS and dVSS systems and between the test and control groups](similar-learning-curve-shapes-polars-dvss.md) — related

@@ -53,13 +53,10 @@ Paired sample t-test on the 20-student control group receiving routine English i
 - [The experimental group's speaking scores improved significantly from pretest to posttest after metadiscourse instruction](experimental-group-speaking-prepost-gain.md) — related
 - [Control group showed only slight speaking gains from pre-test to post-test](control-group-slight-speaking-gain.md) — reports the opposite
 - [The experimental group gained substantially in speaking scores from pre-test to post-test](experimental-group-pre-post-speaking-gain.md) — related
-- The experimental group shows significant within-group gains from pre-test to post-test in speaking skill. — related
 - [The no-treatment control group showed no significant score changes between pretest and posttest](control-group-no-significant-change.md) — reports the opposite
 - [The control group showed no significant change in speaking fluency from pre-test to post-test](control-group-no-fluency-change.md) — reports the opposite
-- The experimental group showed a significant pretest-to-posttest gain in writing scores — related
 - [Experimental-group gain in speaking performance was markedly higher than the control-group gain, with fluency showing the most substantial improvement](tps-gain-score-fluency-most-improved.md) — related
 - [Control-group improvement was limited to compliance with social norms, so that gain cannot be attributed to service learning](control-group-only-social-norms-improved.md) — related
-- [Experimental and wait-list groups differed significantly in pretest compositional text fluency at both grade levels](pretest-text-fluency-group-difference.md) — related
-- [Post-test speaking fluency did not differ significantly between the lexical-chunk experimental group and the control group](no-significant-posttest-fluency-difference.md) — related
+- [Post-test speaking fluency was reported as not significantly different between the lexical-chunk group and the control group, although the printed means and SDs do not fit that result](no-significant-posttest-fluency-difference.md) — related
 - [English speaking performance showed a slight, non-significant decrease with no statistically significant difference between the Facebook and Brightspace groups](facebook-brightspace-no-difference-speaking-performance.md) — related
 - [Within-group gains reach significance only for the VR group, not the textbook group](vr-group-significant-gain-textbook-group-not.md) — related

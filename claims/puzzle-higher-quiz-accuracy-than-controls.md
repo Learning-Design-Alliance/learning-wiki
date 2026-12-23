@@ -50,5 +50,4 @@ Educational intervention study with three intervention and two control groups am
 - [Accuracy differs significantly among the three intervention groups on the quiz, with graded values across groups](puzzle-intervention-groups-graded-quiz-accuracy.md) — related
 - [Puzzle participants outperform intra-group controls on midterm exam accuracy in two of three intervention groups](puzzle-participants-outperform-intragroup-midterm.md) — related
 - [Puzzle participants outperform intra-group controls on final exam accuracy in two of three intervention groups](puzzle-participants-outperform-intragroup-final.md) — related
-- Students report high satisfaction and perceived applicability of the Puzzle activity for learning consolidation — related
 - [Pharmacology students who used crossword puzzles in a self-learning module scored significantly higher on the post-test than control students (p < 0.001)](crossword-puzzles-higher-posttest-pharmacology.md) — related

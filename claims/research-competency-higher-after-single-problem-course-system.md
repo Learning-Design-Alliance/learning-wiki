@@ -46,4 +46,3 @@ Pedagogical experiment conducted 2013-2017 at the November Institute of Oil and 
 
 ## Related Claims
 - [Students taught with the task-based robotics methodology formed cross-professional competences at a statistically higher level than students taught traditionally](robotics-task-approach-experiment.md) — related
-- Accounting for group and individual characteristics significantly increased students' swimming ability levels under credit-system training — related

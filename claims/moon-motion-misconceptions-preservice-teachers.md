@@ -50,7 +50,6 @@ Results from Q6–Q8 on the Moon's movements and the three-body system: "nearly 
 - [Con opciones múltiples, más del 56% de los futuros docentes eligió la explicación científica correcta de las fases lunares, pero pocos la justificaron con dibujos, que a menudo reflejaban la teoría del eclipse](fases-lunares-eleccion-correcta-dibujos-eclipse.md) — related
 - [Argentine primary and secondary minimum-content curricula include the astronomy topics most associated with alternative conceptions](argentine-curricula-include-conflictive-astronomy-topics.md) — related
 - [Preservice elementary teachers hold robust non-scientific conceptions of basic astronomical notions](preservice-teachers-astronomy-misconceptions.md) — a broader claim this one bears on
-- Experimental students gained on lunar periodicity LPCI domains while only the control group gained on the phase/Sun-Earth-Moon positions domain — related
 - [Many preservice teachers explain the seasons with the proximity theory](proximity-theory-seasons-preservice-teachers.md) — related
 - [Splitting one compound question about Earth's rotation and translation into two separate questions raised correct answers from about 10% to about 80%](question-splitting-earth-movements-accuracy.md) — related
 - [Widespread misconceptions persist among Belgian respondents about seasons, lunar phases, the Moon's light and the Moon's rotation](astronomy-misconceptions-seasons-moon-phases.md) — related
@@ -58,7 +57,6 @@ Results from Q6–Q8 on the Moon's movements and the three-body system: "nearly 
 - [Incorrect answers about gravity on the moon remained comparable pre- and post-course (26% vs 24%), a topic not directly assessed in the course](gravity-misconceptions-unchanged-not-assessed.md) — related
 - [Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass](referential-change-difficulty-astronomy-students.md) — related
 - [Including astronomy topics improves science literacy and specific competencies, with many effect sizes of 0.8 or larger](astronomy-inclusion-improves-science-literacy.md) — related
-- Around 10 percent of surveyed school students in grades 1 to 10 believed the Apollo Moon landings were a hoax — related
 - [Students' astronomical misconceptions persist and they revert to them unless the alternative ideas are directly confronted while teaching](astronomy-misconceptions-persist-unless-confronted.md) — related
 - [The article asserts, without a reported test of student understanding, that teaching eclipses in a planetarium dome helps students understand the three-dimensional geometry of the Earth and Moon orbits](dome-eclipse-3d-orbit-geometry.md) — related
 - [In eclipse training, six of the nine most popular topics teachers reported learning came from the seven eclipse animations](eclipse-training-topics-from-animations.md) — related

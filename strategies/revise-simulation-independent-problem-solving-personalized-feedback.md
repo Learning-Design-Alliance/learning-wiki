@@ -43,7 +43,7 @@ The authors recommend concrete revisions to simulation design based on the study
 - [Male nursing students felt anxiety and stress during simulation due to cultural, religious and evaluative factors](../claims/simulation-anxiety-stress-cultural-evaluative-factors.md) [~W]
 - [Simulation increased male nursing students' self-confidence for clinical practice](../claims/simulation-increased-male-students-self-confidence.md) [+W]
 - [Male nursing students saw maternity simulation as preparation for realistic situations and as essential to integrating theory into clinical practice](../claims/simulation-preparation-realistic-situations-theory-integration.md) [+W]
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 
 ## Related Strategies
 

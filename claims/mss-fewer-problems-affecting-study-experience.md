@@ -42,7 +42,7 @@ Self-reported prespecified questions on the perceived effect of problems, in the
 > "MSS participants reported fewer problems affecting either their study or university experience than did support as usual participants (appendix p 18), but there were no differences in how often they reported they would consider leaving their course"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract prints the exam-period adjusted mean difference as -0.14 (p=0.001); Table 3 and the Results give -0.25 for that outcome and -0.14 for post-intervention. The wiki claims use neither figure.
 
 ## Related Claims
 - [MSS improved wellbeing after the course and during the examination period compared with support as usual](mss-improves-wellbeing-wemwbs.md) — related

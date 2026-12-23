@@ -50,7 +50,6 @@ Competency ratings of nine staff gynecologists' video clips (Table 2): rested vs
 ## Related Claims
 - [Blinded evaluators rated intoxicated performance competent more often than rested/postcall on easy tasks, and correctly recognized incompetence only on the difficult task](evaluators-recognize-incompetence-only-difficult-task.md) — reports the opposite
 - [Sleep deprivation does not significantly change laparoscopic error rates in either students or surgeons](sleep-deprivation-no-error-rate-difference.md) — related
-- Sleep-deprived versus intoxicated state did not significantly affect any laparoscopic outcome variable, and participants were faster when intoxicated — related
 - [On the most difficult task, intoxicated surgeons performed significantly worse than sleep-deprived surgeons, with large interaction effect sizes](intoxication-worse-than-sleep-deprivation-on-difficult-task.md) — related
 - [Acute sleep deprivation significantly slows the non-dominant hand of trained medical students across all three laparoscopic tasks](sleep-deprivation-slows-student-nondominant-hand-laparoscopic.md) — reports the opposite
 - [Sleep-deprived surgeons take significantly longer on peg transfer and circle cutting, while sleep-deprived students were faster in circle cutting](sleep-deprivation-task-completion-time-cohorts-diverge.md) — reports the opposite

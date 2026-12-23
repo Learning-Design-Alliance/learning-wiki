@@ -45,6 +45,5 @@ Weightage-preference survey item offering 0%, 25%, 50%, 75% or 100% peer contrib
 
 
 ## Related Claims
-- Academics favour mixed evaluation of students, overwhelmingly support external evaluation of their teaching, but fewer than half endorse clickers — related
 - [Students overwhelmingly endorsed the format of weekly app-based grading followed by qualitative feedback in the final week](peera-weekly-grading-format-endorsement.md) — related
 - [In Chinese neurology training, CBL, PBL, TBL, FCM and EBM each significantly improve theoretical exam scores compared with lecture-based learning](nma-modern-methods-beat-lbl-theoretical-neurology.md) — related

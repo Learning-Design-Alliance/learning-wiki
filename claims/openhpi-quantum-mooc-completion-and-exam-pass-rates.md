@@ -64,7 +64,6 @@ Descriptive summary in the conclusions (Sect. 5) of final-exam results across th
 
 
 ## Related Claims
-- The OpenHPI quantum MOOCs attracted a heterogeneous audience biased toward male IT professionals with university degrees, but also reached hundreds to thousands of participants outside that profile. — related
 - [Retention in 8.02x shows massive attrition from enrollment to final exam, with most MOOCs certifying less than 10% of initial enrollees](802x-retention-massive-attrition.md) — related
 - [Large-scale psychiatry MOOC achieved steady test-score gains despite low completion rate](psychiatry-mooc-cbt-score-gains-low-completion.md) — related
 - [KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching](ksx-participation-higher-mooc-completion.md) — related

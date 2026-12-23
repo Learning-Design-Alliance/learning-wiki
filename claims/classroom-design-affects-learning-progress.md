@@ -121,7 +121,6 @@ A review synthesising the classroom-environment literature into two channels. **
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — the mechanism behind the stimulation factor's upper bound
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — a separate route by which what happens in the room affects learning
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a plausible mechanism for the ownership and flexibility components of individualisation
-- Equipment suppliers criticize DBPH procurement practices, including price-only awards and insufficient quality specifications — related
 - [Classroom student characteristics affect teacher observation results for some instruments, more often in English language arts than in math classes](student-characteristics-affect-observation-results-more-in-ela-than-math.md) — related
 - [Belongingness is among the factors that most strongly and reliably affect learners' academic motivation and achievement](belongingness-strongly-affects-motivation-achievement.md) — related
 - [Physical environment elements — sunlight, nature views, temperature, and lighting — affect learning](physical-environment-affects-learning.md) — a narrower finding that bears on this claim
@@ -131,6 +130,4 @@ A review synthesising the classroom-environment literature into two channels. **
 - [In a same-teacher study of different math classes, student characteristics contributed 7–13% of variance in instructional quality across individual lessons](student-characteristics-7-13-percent-variance-instructional-quality.md) — related
 - [Classroom views of greenery improve children's concentration compared with built views or windowless classrooms](green-classroom-views-boost-concentration.md) — a narrower finding that bears on this claim
 - [The school-built environment, including access to nature and green spaces, positively impacts children, teachers, and the school community](school-built-environment-positive-impact.md) — a broader claim this one bears on
-- About two-thirds of responding normal schools reported conditions injurious to student health, chiefly poor ventilation, lighting, boarding, and overpressure of work — related
-- The talking-based online tuition appeared to work better when pupils were spaced out in larger rooms with less noise from other sessions — a narrower finding that bears on this claim
 - [Observed cognitive score differences favouring the natural environment reflect a practice effect from condition sequence, not the environment](practice-effect-condition-sequence-inflates-natural-environment-scores.md) — related

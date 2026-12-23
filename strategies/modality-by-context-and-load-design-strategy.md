@@ -44,7 +44,7 @@ The article recommends that modality selection be "driven by pedagogical criteri
 - [Immersive VR imposes slightly higher global cognitive load than desktop VR, though both remain low-to-moderate](../claims/immersive-vr-higher-cognitive-load-than-desktop.md) [+W]
 - [Immersive and desktop VR produce no statistically significant difference in knowledge acquisition](../claims/no-modality-difference-knowledge-acquisition-vr.md) [+W]
 - [University students hold highly positive attitudes toward VR learning objects in both immersive and desktop modalities, with no significant difference](../claims/positive-attitudes-vr-both-modalities-no-difference.md) [+W]
-- [Interaction with a VR learning object produces significant knowledge acquisition in university students, regardless of modality](../claims/vr-learning-object-significant-knowledge-gains.md) [+W]
+- [University students were reported to gain knowledge after one session with a VR learning object, immersive or desktop, with no untreated group for comparison](../claims/vr-learning-object-significant-knowledge-gains.md) [+W]
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [+W]
 
 ## Related Strategies

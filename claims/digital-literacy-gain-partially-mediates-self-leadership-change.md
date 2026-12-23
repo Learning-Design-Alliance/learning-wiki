@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Improvements in digital literacy partially mediate the effect of training on self-leadership change
-description: Improvements in digital literacy partially mediate the effect of training on self-leadership change
+title: "Gains in self-rated digital literacy statistically accounted for about 38% of the training's effect on self-rated self-leadership"
+description: "Gains in self-rated digital literacy statistically accounted for about 38% of the training's effect on self-rated self-leadership"
 id: digital-literacy-gain-partially-mediates-self-leadership-change
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Improvements in digital literacy partially mediate the effect of training on self-leadership change
+# Gains in self-rated digital literacy statistically accounted for about 38% of the training's effect on self-rated self-leadership
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -43,7 +43,7 @@ PROCESS Macro (Model 4) mediation with 5,000 bootstrap samples in the RCT; total
 > "The indirect effect of group assignment on self-leadership change through digital literacy change was significant (indirect effect = 0.21, SE = 0.05, 95% CI [0.12, 0.31])"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: the ANOVAs give error df of 312, which needs all 158 participants at all three waves, though 146 completed T2 and 140 completed T3 and listwise deletion was used. The TOST equivalence claim cannot hold as printed: observed effects (0.01-0.02) and 90% CIs up to 0.05 exceed the 0.01 bound.
 
 ## Learner Variables
 - [Digital Literacy](../learner-variables/digital-literacy.md) — outcome: measured as an outcome of the instruction studied

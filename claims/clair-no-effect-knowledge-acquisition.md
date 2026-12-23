@@ -48,7 +48,6 @@ Independent samples t-test on individual post-test scores (maximum 10) with cond
 - [Treatment dyads exchanged more words per message and spent more time on chat than control dyads](clair-dyads-higher-chat-activity.md) — related
 - [Goal 4 dialogue productivity correlated with post-test scores in the aggregate data but only in the control condition, not the treatment condition](goal4-posttest-correlation-control-only.md) — related
 - [Clair did not significantly increase deepening of reasoning (Goal 3), with the What-if talk move rarely triggered](clair-no-effect-deepening-reasoning.md) — related
-- [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [Students in all three conditions learned significantly from the CSCL environment, with significant pretest-to-posttest gains in each condition](all-conditions-learned-from-cscl-environment.md) — reports the opposite
 - [EMME-guided and unguided video groups did not differ significantly on post-test knowledge scores](emme-no-posttest-knowledge-difference.md) — related
 - [No significant differences in conceptual understanding between scaffolding conditions (no group × time interaction)](qookies-no-scaffolding-condition-differences-learning.md) — related

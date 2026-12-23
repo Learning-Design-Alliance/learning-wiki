@@ -48,5 +48,4 @@ Qualitative co-design workshop with 35 stakeholders forming 5 multi-disciplinary
 - [PAL delivery environments should extend beyond the traditional classroom to halls, playgrounds, and green space](pal-delivery-environments-beyond-classroom.md) — related
 - [The intended intensity of PAL depends on the desired learning outcome, setting, and teacher capability](pal-intensity-learning-outcome-dependence.md) — a broader claim this one bears on
 - [Lack of teacher confidence and competence is a central barrier to PAL implementation](pal-teacher-confidence-competence-barrier.md) — a narrower finding that bears on this claim
-- Policy-level priorities for PAL include self-governance support, Ofsted compatibility, and investment in initial teacher training — possibly the same claim (merge candidate)
 - [Research priorities include strengthening the PAL evidence base and studying real-world implementation with context-specific tailoring](pal-research-priorities-evidence-implementation.md) — a narrower finding that bears on this claim

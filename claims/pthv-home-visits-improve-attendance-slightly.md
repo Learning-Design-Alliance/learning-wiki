@@ -84,13 +84,11 @@ Same matched comparison group study of grades 1-5 home visits in DC Public Schoo
 
 ## Related Claims
 
-- [Teachers who took part in funds of knowledge household research came to view their minority students as competent and raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — the general claim this finding bears on, with the studies behind it
+- [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — the general claim this finding bears on, with the studies behind it
 
 - [Home visits showed slight improvements in math scores but no difference in ELA scores](pthv-home-visit-math-gain-no-ela-difference.md) — related
 - [Only the 200740F high-use group showed a significantly higher rate of good academic standing compared to non-visitors](tutoring-good-standing-significant-only-one-cohort.md) — related
 - [Freshmen who visited the tutoring center more than 10 times per quarter had statistically higher persistence rates than students who did not visit](high-use-tutoring-center-visits-higher-persistence.md) — related
 - [In the Tucson funds of knowledge project, teachers visiting language minority households found funds of knowledge to be abundant and diverse.](home-visits-reveal-abundant-diverse-household-funds-of-knowledge.md) — related
 - [A home visit before the school year reduced the likelihood of a disciplinary incident (effect size = +0.10)](pthv-home-visit-reduces-disciplinary-incidents.md) — related
-- PTHV is rated promising for social-emotional learning with an average effect size of +0.10 from one study — related
-- In Los Angeles Unified, student attendance increased following visits to a school health center — related
 - [Home visits are rarely offered and rated lowest of any engagement resource, with Black, Latino, and multilingual parents rating them less favorably](home-visits-rare-and-lowest-rated.md) — related

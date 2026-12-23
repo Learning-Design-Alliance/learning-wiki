@@ -64,4 +64,3 @@ One-way ANOVA across the course groups found significant differences in average 
 
 
 ## Related Claims
-- Posttest scores differed significantly across the four gender-by-instruction subgroups in a one-way ANOVA — related

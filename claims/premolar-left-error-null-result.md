@@ -42,9 +42,9 @@ Null Mann–Whitney U comparison from the RCT Results (n = 34 per group); Table 
 > "The premolar left error was also lower in the training group, but the difference was not statistically significant (p = 0.229)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text calls U = 420, p = 0.053 the overall average error, but Table 2 gives it for the premolar average (total error p = 0.013); CADEP is scored 0 = appropriate to 2 = inappropriate, yet higher scores are reported as better.
 
 ## Related Claims
 - [Total cavity outline error is significantly lower in the gamified training group than in the control group](gamified-training-lower-total-error.md) — related
 - [Gamified smartphone indirect vision training significantly reduces cavity outline percentage error in four of six parameters compared with conventional training in preclinical dental students](gamified-indirect-vision-training-reduces-cavity-outline-error.md) — related
-- [Overall average cavity outline error is lower in the gamified training group, but the difference is only borderline significant](overall-average-error-borderline-significant.md) — related
+- [Premolar average cavity outline error was lower in the gamified training group than in the control group, but the difference was not statistically significant (p = 0.053)](overall-average-error-borderline-significant.md) — related

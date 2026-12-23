@@ -45,16 +45,10 @@ Quasi-experimental pre-test post-test non-equivalent control group study of 122 
 
 
 ## Related Claims
-- Concept mapping instruction produces significantly higher basic science achievement than conventional teaching among Nigerian junior secondary students — related
-- No significant difference in achievement between male and female students taught basic science with concept mapping — related
 - [The paired t-test on the two groups' achievement scores showed a statistically significant difference favouring the experimental group](paired-ttest-significant-difference-elearning-groups.md) — related
-- Students taught chemical bonding with the demonstration method scored higher on the post-test than students taught by lecture method — related
 - [Peer tutoring produced significantly higher overall biology posttest achievement than lecture demonstration at secondary level](peer-tutoring-biology-posttest-achievement.md) — related
-- Mutual learning approach outperforms conventional instruction in academic achievement among B.Ed Optional II English students — related
-- Demonstration method was more effective than lecture method in learning economics concepts among secondary school students in Borno State — related
 - [Concept mapping outperformed lecture instruction for first-year nursing students' critical review skills in one study, but showed no significant advantage over lecture for junior nursing students in another](concept-mapping-versus-lecture-critical-review-mixed.md) — related
 - [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](concept-maps-raise-overall-history-achievement.md) — related
 - [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](concept-maps-raise-structured-question-history-scores.md) — related
-- [Home related science activities enhanced junior secondary students' basic science performance better than utilizing only school science or classroom activities](home-related-science-activities-improve-basic-science-performance.md) — related
-- Before teaching, lecture and concept map groups did not differ significantly in puerperal sepsis learning scores — related
-- [Laboratory-based pedagogy significantly improves junior secondary students' adjusted posttest Basic Science achievement over conventional teacher-centred instruction](lbp-improves-basic-science-achievement.md) — related
+- [Junior secondary students taught science with examples and analogies from home scored higher in basic science than students taught with school science activities only](home-related-science-activities-improve-basic-science-performance.md) — related
+- [In a 30-student pilot trial, junior secondary students taught Basic Science with laboratory-based pedagogy had higher adjusted posttest scores than those taught with conventional teacher-centred instruction](lbp-improves-basic-science-achievement.md) — related

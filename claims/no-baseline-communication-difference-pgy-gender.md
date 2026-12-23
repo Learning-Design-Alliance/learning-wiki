@@ -64,5 +64,4 @@ Independent t-tests compared mean assessment ratings across reported genders. Th
 
 
 ## Related Claims
-- Competence-area ratings did not differ significantly by gender, training level or place of practice — related
 - [The association between tachypnea detection and correct video answers varies by postgraduate year and age but not by sex](tachypnea-answer-interactions-pgy-age-sex.md) — related

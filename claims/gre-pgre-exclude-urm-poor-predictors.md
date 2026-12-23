@@ -74,5 +74,3 @@ Second-hand attribution: the paper cites Miller et al. 2019, Petersen et al. 201
 - [GRE scores and undergraduate GPA do not predict PhD candidacy exam outcomes](gre-scores-gpa-no-candidacy-prediction.md) — related
 - [Greater representation of underrepresented minoritized faculty on admissions committees is associated with a more diverse matriculated student body](minoritized-faculty-admissions-committees-student-diversity.md) — related
 - [GRE score cutoffs used to triage doctoral applicants disproportionately excluded URM applicants, with triage rates for Black and Hispanic applicants roughly double to triple those of white male applicants](gre-cutoff-triage-disproportionately-excluded-urm-applicants.md) — a narrower finding that bears on this claim
-- A first-author paper is not a de facto requirement for admission to astronomy graduate programs, despite growing perception that it is — related
-- Astronomy graduate programs rate letters of recommendation, undergraduate grades, and essays as the most important application factors, while the GRE is now rarely required or weighted — related

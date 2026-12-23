@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The effect of blended teaching diminishes as learners’ language proficiency increases, with the largest gains in the lowest quantile
-description: The effect of blended teaching diminishes as learners’ language proficiency increases, with the largest gains in the lowest quantile
+title: "The overall English score advantage of students in blended teaching over traditionally taught students was largest at the low end of the score distribution and smaller at higher quantiles"
+description: "The overall English score advantage of students in blended teaching over traditionally taught students was largest at the low end of the score distribution and smaller at higher quantiles"
 id: blended-teaching-effect-declines-with-proficiency
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# The effect of blended teaching diminishes as learners’ language proficiency increases, with the largest gains in the lowest quantile
+# The overall English score advantage of students in blended teaching over traditionally taught students was largest at the low end of the score distribution and smaller at higher quantiles
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Conditional quantile regression shows the blended teaching effect is highest at the 10th percentile (12.4% overall) and declines progressively across higher quantiles. [→ Tao Y 2024](#tao-y-2024)
+`q2 i?` Conditional quantile regression shows the overall score advantage of blended teaching was highest at the 10th percentile (12.4%) and declined to 8.0% at the 90th; for listening and writing the decline was not steady. [→ Tao Y 2024](#tao-y-2024)
 `q2 i?` The distribution curve of the teaching effect across the 5–95th percentile interval shows a higher impact at lower proficiency levels and a diminishing trend as proficiency increases. [→ Tao Y 2024 (2)](#tao-y-2024-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Tao Y, Yu L, Luo L and Zhang H (2024). Effect of blended teaching on college stu
 
 `q2 · i?` · `causal · r2`
 
-Quantile regression at the 10th percentile (Table 5, QR/10 Blend coefficient 0.1239131) found the low-level group improved "overall, reading, listening, and writing skills, with increases of 12.4, 13.5, 13.1, and 7.0%" versus traditional-teaching peers at the same level.
+Quantile regression at the 10th percentile (Table 5, QR/10 Blend coefficient 0.1239131) found the low-level group ahead in "overall, reading, listening, and writing skills, with increases of 12.4, 13.5, 13.1, and 7.0%" versus traditional-teaching peers at the same level.
 
 > "Students in this group exhibited notable improvements in their overall, reading, listening, and writing skills, with increases of 12.4, 13.5, 13.1, and 7.0% respectively, when compared to their counterparts undergoing traditional classroom learning at the same language proﬁciency level."
 
@@ -64,7 +64,7 @@ Linear fitting of quantile-regression estimates across the 5–95th percentiles 
 
 
 ## Related Claims
-- [Blended teaching’s effect on writing is limited and irregular: significant at the 10th–50th percentiles but not at the 75th and 90th](blended-teaching-writing-effect-limited-high-proficiency.md) — related
+- [The writing advantage of students in blended teaching was small and irregular: significant at the 10th–50th percentiles but not at the 75th and 90th](blended-teaching-writing-effect-limited-high-proficiency.md) — related
 - [Gains from verified AI materials are concentrated in the bottom quintile, which accounts for roughly three-quarters of the average effect](gains-bottom-quintile-verified-ai.md) — related
-- [Blended teaching’s gains differ by skill: reading benefits most (11.7%), listening next (10.0%), and writing least (4.4%)](blended-teaching-skill-differential-reading-listening-writing.md) — related
-- [Blended teaching shows a range effect: learners at intermediate proficiency and below benefit more, with the overall-effect curve falling below average beyond the 49th percentile](blended-teaching-range-effect-49th-percentile.md) — related
+- [Students in blended teaching outscored traditionally taught students most in reading (11.7%), then listening (10.0%), and least in writing (4.4%)](blended-teaching-skill-differential-reading-listening-writing.md) — related
+- [The overall score advantage of blended over traditional teaching was above average for learners up to about the 49th percentile and below average beyond it](blended-teaching-range-effect-49th-percentile.md) — related

@@ -47,6 +47,5 @@ Randomized single-blind trial during an emergency medicine clerkship; 95 fourth-
 
 ## Related Claims
 - [VRNET virtual reality-based neurological examination training yields higher neurological physical examination scores than standardized patients](vrnet-higher-npe-scores-than-standardized-patients.md) — possibly the same claim (merge candidate)
-- [The VRNET study did not evaluate whether students recognized abnormal neurological findings, and its results may not transfer to actual clinical situations](vrnet-study-limitations-recognition-and-transfer.md) — related
 - [Software-based platforms generally improve examination scores, diagnostic accuracy, and decision-making performance](software-platforms-improve-knowledge-and-decision-making.md) — a broader claim this one bears on
 - [Students rated realness and satisfaction of the VRNET-supported SP scenario similar to the conventional SP scenario](vrnet-realness-satisfaction-no-difference.md) — related

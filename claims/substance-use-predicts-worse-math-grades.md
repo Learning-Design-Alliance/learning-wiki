@@ -45,6 +45,4 @@ Multiple mediation model (Fig. 9) in the adolescent observational study; substan
 
 
 ## Related Claims
-- Adolescent substance use is associated with low academic outcomes, delinquency, and risky sexual behaviors, per cited prior work — a broader claim this one bears on
 - [Mandatory-random student drug testing reduces high school students' reported past-30-day substance use relative to schools without MRSDT](mrsdt-reduces-past-30-day-substance-use.md) — related
-- Average sleep hours showed no significant association with academic outcomes or prefrontal function parameters in this adolescent sample — related

@@ -48,5 +48,4 @@ Cross-national document analysis of 81 early childhood curricular-guideline docu
 ## Related Claims
 - [Curricula recognize development and malleability of spatial skills but not sociodemographic diversity](curricula-recognize-malleability-not-sociodemographic-diversity.md) — related
 - [Most early childhood curricula include concrete pedagogical activities fostering spatial skills](most-curricula-include-concrete-spatial-activities.md) — related
-- Spatial-skills representation in early childhood curricula is widespread in both Global North and Global South — possibly the same claim (merge candidate)
 - [Extent of spatial-skills representation does not vary by curricular age level](spatial-skills-representation-no-age-level-variation.md) — related

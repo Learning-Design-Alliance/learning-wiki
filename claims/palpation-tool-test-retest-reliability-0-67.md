@@ -46,5 +46,4 @@ Test-retest study in which 31 osteopathic experts ran the 56-station tool twice.
 
 ## Related Claims
 - [Physicians without osteopathic training detected the coin better than the pre-training group at 150 sheets and were more accurate on no-coin trials](control-group-beats-pre-training-150-sheets.md) — related
-- Post-training participants outperformed osteopathic experts at 300 sheets, while experts were more accurate than post-training participants when no coin was hidden — related
 - [Osteopathic training course participants localized the hidden coin significantly more often after than before training at 200 and 300 sheet depths](post-training-improved-coin-localization-200-300-sheets.md) — related

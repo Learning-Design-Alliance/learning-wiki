@@ -53,7 +53,7 @@ Thematic analysis of six focus group discussions with the ten CBR workers at thr
 - [Initial stigma and fear towards people with schizophrenia among CBR workers was reduced through direct contact during field work, not through training alone](contact-reduces-lay-worker-stigma-schizophrenia.md) — related
 - [CBR worker competence varied between workers with consistent rankings over time, and those with prior community work experience tended to score higher](prior-community-work-experience-linked-higher-competence.md) — related
 - [CHW trainees value structured preparation, pre-briefing, and immediate SP feedback in simulation-based MI training](chws-value-structure-preparation-and-feedback-in-mi-simulation-training.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related
 - [‘Being in the patient's shoes’ is the only learning feature particularly linked to a specific modality: role-play](being-patient-role-play-empathy.md) — related
 - [Role-play with simulated patients and feedback were the most frequently used instructional methods for communicative competencies](dach-sp-roleplay-feedback-instruction.md) — related

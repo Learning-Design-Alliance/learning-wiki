@@ -45,9 +45,5 @@ Baseline comparisons between users (n=81) and nonusers (n=46) within the interve
 
 
 ## Related Claims
-- Exploratory analyses found that only nonusers' dietary behavior rose significantly from pre-test to post-test, while only users' physical activity behavior rose significantly from pre-test to post-test — related
 - [Nonusage attrition is high in a commercial web-based weight loss program: only 35% of 12 week and 30% of 52 week completing subscribers remain users, with half nonusers by week 9 or 46](nonusage-attrition-high-commercial-web-weight-loss.md) — related
-- Only 64% of intervention-group respondents used the Web-based Healthy Weight Assistant at least once, and only 3% used it as often as intended — related
-- Intention-to-treat analyses showed no meaningful significant effects of the HWA intervention on dietary or physical activity behavior — related
-- Increased age and not having a chronic condition increased the odds of using the HWA — related
 - [Dietary behavior scores improved significantly in the intervention group after the Happy Teeth intervention, but the between-group difference was not statistically significant](happy-teeth-diet-score-improved-intervention-only.md) — related

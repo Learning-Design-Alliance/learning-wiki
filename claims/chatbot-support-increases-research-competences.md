@@ -45,4 +45,3 @@ Quasi-experimental study with control and experimental groups (n = 180), measure
 
 
 ## Related Claims
-- [Students in the chatbot-assisted SRL condition reported personalized learning opportunities, enhanced reflection, and improved performance in interviews](srl-cgf-student-perceptions-interviews.md) — related

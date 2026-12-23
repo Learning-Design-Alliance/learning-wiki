@@ -45,7 +45,6 @@ Results of the pilot single-blind RCT (Table 3 problem-situation responses), wit
 Problems in the article itself, found on checking this page against it: The text and Table 1 disagree: the text says all module "objectivity" items exceeded a CVI of 0.80, but three of the five are printed as 0.71. The abstract's 100% open-debate result for the experimental group was already 100% at pretest.
 
 ## Related Claims
-- The experimental group's selection of all interpersonal skills as necessary for a leader rose from 57.14% in the pretest to 85.71% in the post-test — related
 - [Seven nursing students' self-rated leadership practice did not change significantly after an online leadership module](eg-quapeel-changes-not-significant.md) — related
 - [After a face-to-face leadership lecture, seven nursing students rated themselves higher on 2 of 20 leadership items: listening and giving guidance](cg-quapeel-significant-items-listening-guidance.md) — related
 - [Online and face-to-face interactive communication education showed no statistically significant group-by-time interaction on communication education outcomes](online-f2f-interaction-null-communication-outcomes.md) — related

@@ -46,5 +46,4 @@ From the same 12-participant user study questionnaire (RQ1), the article reports
 
 
 ## Related Claims
-- Instructors rated the collaborative metric generation step of CoGrader highly efficient (mean 6.5 on a 7-point scale) — related
 - [Nine expert SBME instructors rated the G-OSAD highly (mean 8.9 of 10) as a measure of instructors' debriefing ability, supporting content validity](gosad-expert-content-validity-rating.md) — related

@@ -66,7 +66,6 @@ Same simulation, decomposed by tier: the article reports "the within-tier correl
 
 ## Related Claims
 - [Human-LLM agreement on a complex multi-label codebook falls well below human-human agreement, while LLM-LLM agreement is comparable to human-human agreement](human-llm-agreement-gap-jaccard.md) — related
-- LLM choice significantly influences human-AI coding correspondence, with Claude Sonnet 4 performing best and GPT 4.1 Mini worst — related
 - [Human-LLM agreement is moderated by code properties, multi-model consensus, and model-reported confidence](agreement-moderators-tiers-consensus-confidence.md) — related
 - [Pooling Repeated LLM Grades Does Not Improve Agreement on Short Answers](pooling-repeated-llm-grades-does-not-improve-agreement.md) — related
 - [Showing an LLM Grader a Learner's Prior Performance Biases the Grade](showing-a-grader-a-learners-prior-performance-biases-the-grade.md) — related

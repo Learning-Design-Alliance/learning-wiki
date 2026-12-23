@@ -50,8 +50,6 @@ Pre-posttest quasi-experimental study of 261 male and 167 female SS1 students in
 ## Related Claims
 - [Male and female students taught algebra with problem-based learning show no statistically significant difference in retention scores](pbl-no-gender-retention-difference.md) — related
 - [Under cooperative learning instruction, there was no statistically significant gender difference in trigonometry achievement, though female students scored higher on average](cooperative-learning-no-gender-difference-trigonometry.md) — related
-- Male students taught algebraic expressions with games achieved significantly higher adjusted scores than female students — related
-- Within-gender comparisons showed males taught with LMM scored slightly higher than males taught with LMC, while females taught with LMM scored higher than females taught with LMC. — related
 - [Male students scored significantly higher than female students in spatial and intrapersonal intelligence](gender-differences-spatial-intrapersonal.md) — reports the opposite
 - [Female and male students' histology post-test scores did not differ significantly](no-gender-difference-histology-posttest.md) — related
 - [Female students leave more problems blank than male students, a small but significant difference](females-leave-more-blanks-than-males.md) — related

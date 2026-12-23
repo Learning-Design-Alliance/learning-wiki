@@ -64,9 +64,9 @@ Percentages of interviewees mentioning each knowledge-elaboration sub-theme: "mo
 
 
 ## Related Claims
-- [Knowledge graph-based automated assessment and feedback promoted knowledge elaboration in online collaborative learning](kg-feedback-knowledge-elaboration.md) — related
+- [Groups given knowledge graph-based automated assessment and feedback showed greater knowledge elaboration in their online discussions than groups without it](kg-feedback-knowledge-elaboration.md) — related
 - [Groups receiving knowledge graph-based feedback showed richer socially shared regulation behavioural transitions than control groups](kg-feedback-ssr-behavioural-transitions.md) — a narrower finding that bears on this claim
-- [Knowledge graph-based automated assessment and feedback improved college students' group performance on posttests and group artefacts in online collaborative learning](kg-feedback-group-performance-posttest-artefacts.md) — a narrower finding that bears on this claim
+- [College student groups given knowledge graph-based automated assessment and feedback scored higher on posttests and group artefacts than groups without it in online collaborative learning](kg-feedback-group-performance-posttest-artefacts.md) — a narrower finding that bears on this claim
 - [Evidence indicates socially shared regulation of learning occurs across SRL areas and may promote learning and performance](ssrl-empirical-evidence-occurrence-and-effects.md) — related
-- [Peer feedback promoted critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners](peer-feedback-soft-evaluative-judgement-statistics.md) — related
+- [Doctoral students described peer feedback as prompting critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners](peer-feedback-soft-evaluative-judgement-statistics.md) — related
 - [Transitions among higher-order collaborative behaviors were observed from pre-test to post-test after role design in human-GAI collaboration, among 58 students in 16 teams with no comparison group](role-design-facilitates-higher-order-behavior-transitions.md) — related

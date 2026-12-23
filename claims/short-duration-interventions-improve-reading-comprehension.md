@@ -50,7 +50,7 @@ Subgroup analysis by intervention duration for reading comprehension. The review
 - [Moderate-intensity physical activity is positively associated with mathematics and overall academic achievement](moderate-intensity-activity-improves-mathematics-and-overall-achievement.md) — related
 - [School-based physical activity significantly improves overall academic achievement (SMD = 0.22)](school-based-physical-activity-improves-overall-academic-achievement.md) — related
 - [School-based physical activity shows no significant effect on reading comprehension achievement](school-based-physical-activity-no-effect-reading-comprehension.md) — reports the opposite
-- [TBL effects on theoretical knowledge and practical skills are larger in interventions lasting more than 4 weeks](tbl-effect-larger-interventions-over-four-weeks.md) — related
+- [TBL effects on practical skills are larger in interventions lasting more than 4 weeks, but effects on theoretical knowledge are about the same](tbl-effect-larger-interventions-over-four-weeks.md) — related
 - [Interventions lasting one to two months show the largest effect, and effects do not increase consistently with longer duration](ai-effect-duration-one-to-two-months-peak.md) — related
 - [GAI-based teaching improves knowledge scores when learning duration exceeds one week](gai-knowledge-gains-extended-duration.md) — related
 - [Longer VR interventions (at least 1 day) show larger score effects than interventions under 1 day](vr-anatomy-duration-moderates-effects.md) — related

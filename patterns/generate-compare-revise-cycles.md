@@ -14,7 +14,7 @@ grain_size: lesson
 # Generate-Compare-Revise Cycles
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (11 for, 14 mixed, 4 against) · 25 studies (12 causal, 8 design, 2 qualitative, 2 theoretical, 1 review), `q1`–`q4` · 6 of 25 report an effect size · 28 claims rest on one study
+> **Evidence** · 28 claims (10 for, 14 mixed, 4 against) · 25 studies (12 causal, 8 design, 2 qualitative, 2 theoretical, 1 review), `q1`–`q4` · 4 of 25 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -111,7 +111,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [CS novices' pedagogical prompt writing improved significantly on all six prompt components from pre-test to post-test after a scenario-based pedagogical prompting intervention (single group, no control)](../claims/pedagogical-prompting-intervention-improves-prompt-writing.md) [+M]
 - [Learning-oriented prompting gains scaled monotonically with the designed ICAP engagement level of the instruction](../claims/prompting-gains-scale-icap-engagement.md) [+M]
 - [In an immediate post-test design, participants with an unrestricted chatbot achieved significantly higher learning deltas than participants with a Socratic chatbot (d = 0.80) or an EEG-adaptive exercise system (d = 0.85)](../claims/unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive.md) [-M]
-- [Perceived conceptual clarity was strongly associated with perceived helpfulness of AI-replicated practice problems](../claims/pair-clarity-replication-helpfulness-correlation.md) [+M]
 - [Live feedback tags provided only modest adaptability gains under a five-tag turn-end schema](../claims/live-feedback-tags-modest-gains.md) [-M]
 - [Feedback type shifts engagement by question type: educator feedback yields more MCQ submissions while AI feedback trends toward more open-ended revisions, with no overall difference](../claims/feedback-type-shifts-engagement-by-question-type.md) [~M]
 - [Self-regulated learners who discussed lecture material with the Feynman Bot achieved higher mean learning gains than passive learners studying the same material for the same time](../claims/feynman-bot-higher-learning-gain.md) [~M]

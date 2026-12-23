@@ -13,7 +13,7 @@ generated:
 # Perceived Stress Scale-10 (PSS-10)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (2 associational, 1 causal), `q2`–`q3` · 1 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 associational), `q2`–`q3` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 A 10-item self-administered questionnaire developed by Cohen and colleagues for measuring perceived stress during the preceding month.
@@ -23,7 +23,6 @@ A 10-item self-administered questionnaire developed by Cohen and colleagues for 
 
 ### Claims
 
-- [Religious education undergraduates showed very high baseline perceived stress with no significant difference between treatment and control groups before the intervention](../claims/ree-trial-high-baseline-stress-equivalent-groups.md) [+M]
 - [Perceived stress was negatively associated with final course grade (P < 0.05) but unrelated to either assignment grade measure](../claims/perceived-stress-negative-final-grade.md) [+W]
 - [Greater perceived stress is associated with greater emotion dysregulation in teachers](../claims/stress-correlates-emotion-dysregulation-teachers.md) [+W]
 - [While working on the assignment, positive learning-related emotions (enjoyment, hope, pride) were negatively correlated with perceived stress, and anger, anxiety, shame and hopelessness were positively correlated (P < 0.05), with no relationship for boredom](../claims/stress-emotion-correlations-assignment.md) [+W]

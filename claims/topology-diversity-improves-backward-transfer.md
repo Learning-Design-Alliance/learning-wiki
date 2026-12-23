@@ -46,6 +46,3 @@ Single-shift backward-transfer analysis in Banyan after agents trained on d1 the
 
 
 ## Related Claims
-- Across ten task distributions, increasing task diversity improves backward transfer to the first distribution — related
-- Across ten task distributions, high task diversity inhibits continued improvement on new distributions: the final success rate declines monotonically as diversity grows past n=16 — related
-- In the continuous-control PointMass domain, increasing object-assignment diversity improves forward transfer (Δ2 rising from about −0.95 to about −0.5) and backward transfer (B(2,1) rising from about −0.8 to about 0) — reports the opposite

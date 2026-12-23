@@ -47,6 +47,6 @@ Independent samples t-test on a three-item theory-practice connection scale (Ome
 ## Related Claims
 - [Students recommend integrating computer-based simulation cases into each course to make learning more concrete](students-recommend-simulation-in-each-course.md) — related
 - [Educators perceived FH2T as strongly connected to Common Core Standards for Mathematical Content and uniquely integrating the Standards for Mathematical Practice](fh2t-common-core-standards-alignment-perception.md) — related
-- [Case-based learning does not produce a larger increase in self-reported theory-based knowledge usage than studying with theoretical models](no-group-difference-theory-usage-increase.md) — related
+- [Pre-service teachers who studied with cases did not report a larger increase in theory-based knowledge usage than those who studied with theoretical models](no-group-difference-theory-usage-increase.md) — related
 - [Pre-service teachers studying with text-based cases report higher situational interest than those studying the same content with theoretical models](text-based-cases-higher-situational-interest.md) — related
-- [Studying theoretical content with text-based cases yields a small advantage in productive scientific knowledge application over studying the same content with theoretical models](text-based-cases-small-advantage-knowledge-application.md) — related
+- [Pre-service teachers who studied theory with text-based cases scored slightly higher on applying scientific knowledge than a non-randomised group who studied it with theoretical models](text-based-cases-small-advantage-knowledge-application.md) — related

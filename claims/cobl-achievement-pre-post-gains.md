@@ -46,7 +46,5 @@ Two-group time-series experiment with 30 experimental students; Table 2 reports 
 
 ## Related Claims
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
-- Both groups improved significantly from pretest to posttest on the BLAT — related
 - [Both the experimental and control classes improved significantly from pre-test to post-test in listening](otil-both-classes-significant-pre-post-gains.md) — related
 - [The CoBl model comprises four components and a three-phase instructional process with five pre-instruction steps and nine instructional steps](cobl-model-components-and-procedures.md) — related
-- Both groups improved significantly from pre-test to post-test in the local history learning activities — related

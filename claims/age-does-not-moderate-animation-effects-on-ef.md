@@ -48,4 +48,3 @@ In the 3×4 MANOVA over the three EF components, the group-by-age interaction wa
 - [Executive function component scores increased with age between four and seven years](ef-component-scores-improve-age-four-to-seven.md) — related
 - [Animation type showed no significant short-term effect on children's working memory](animation-type-no-effect-children-working-memory.md) — related
 - [Briefly watching entertainment animation lowered four- to seven-year-olds' inhibitory control compared with educational animation and drawing](entertainment-animation-lowers-children-inhibitory-control.md) — related
-- Age negatively moderates the path from executive function to mathematics achievement, while gender and age moderation is non-significant on all other paths in both models — related

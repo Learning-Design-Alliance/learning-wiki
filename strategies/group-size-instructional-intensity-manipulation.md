@@ -39,7 +39,6 @@ The study manipulates group size as a proxy of instructional intensity to examin
 
 ## Claims
 
-- Year 1 of the ROOTS efficacy trial used a classroom-blocked RCT assigning at-risk kindergartners to ROOTS-large, ROOTS-small, or no-treatment control conditions [~W] (the trial design behind these findings)
 
 ## Related Strategies
 

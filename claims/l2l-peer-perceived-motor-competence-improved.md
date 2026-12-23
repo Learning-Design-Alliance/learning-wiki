@@ -64,4 +64,4 @@ Gender moderation analysis of the RCT reported at p < 0.10 threshold. Both group
 
 
 ## Related Claims
-- [Learning to Lead student Leaders' self-reported wellbeing improved significantly versus control (d = 0.07)](l2l-leader-wellbeing-improved.md) — related
+- [Learning to Lead student Leaders' self-reported wellbeing declined less than control Leaders' over the program (d = 0.07)](l2l-leader-wellbeing-improved.md) — related

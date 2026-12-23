@@ -47,9 +47,6 @@ Descriptive analysis of CLASS Pre-K observation data provided by CPS and DFSS fo
 
 ## Related Claims
 - [The validation study sample comprised 81 Chicago ECE sites with high teacher and parent survey response rates](early-ed-essentials-validation-sample-81-sites.md) — related
-- Site-level essential scores were created by averaging standardized measure scores grouped into essentials, informed by exploratory factor analysis — related
 - [The Early Education Essentials is sensitive to site-level differences](early-education-essentials-sensitive-site-differences.md) — related
 - [Strongly organized ECE programs create contexts more supportive of teaching, learning, and family engagement than weakly organized programs](strong-essentials-programs-more-supportive-contexts.md) — related
 - [BEST in CLASS improved observed classroom quality on all three CLASS domains, with effect sizes .50 or larger](best-in-class-improved-classroom-quality.md) — related
-- Classroom quality in government-funded Chilean preschool classrooms is low, with minimal levels on all three CLASS dimensions — related
-- The UBC professional development program significantly improved prekindergarten classroom quality after the first year, with the largest effect on Emotional Support — related

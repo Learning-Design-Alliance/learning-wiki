@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Realistic video of free fall in a vacuum reduced misconception, raising understanding by around 33% from pretest scores"
-description: "Realistic video of free fall in a vacuum reduced misconception, raising understanding by around 33% from pretest scores"
+title: "After students watched a realistic video of free fall in a vacuum, their understanding of free fall was about 33% higher than at pretest"
+description: "After students watched a realistic video of free fall in a vacuum, their understanding of free fall was about 33% higher than at pretest"
 id: realistic-video-vacuum-misconception-reduction
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Realistic video of free fall in a vacuum reduced misconception, raising understanding by around 33% from pretest scores
+# After students watched a realistic video of free fall in a vacuum, their understanding of free fall was about 33% higher than at pretest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Watching a realistic video of free fall in a vacuum increased understanding by around 33% from the pretest score, reducing misconception about falling time. [→ Abdul Halim 2021](#abdul-halim-2021)
+`q2 i?` After classes watched a realistic video of free fall in a vacuum, understanding was around 33% higher than the pretest score; there was no untreated group and the same test was used again right after. [→ Abdul Halim 2021](#abdul-halim-2021)
 
 ## Evidence
 
@@ -42,10 +42,9 @@ Descriptive analysis of misconception percentages in the realistic video treatme
 > "This fact was shown by the data presented in Table 1, where the increase in understanding was around 33% from the pretest score."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The "contribution of treatment" figures (85.5%, 69.23%, 69.47%) are squared correlations of normalised gain with posttest score, which cannot show causation; the abstract ranks modules second and video third while the discussion and conclusion rank video second; class allocations are described inconsistently (narrative feedback in Phys. 4-6, yet Phys. 6 belongs to the chemistry group and Phys. 9 receives no stated treatment).
 
 ## Related Claims
-- [Narrative feedback reduced misconception percentage in free-fall motion more effectively than realistic video and e-learning modules](narrative-feedback-most-effective-misconception-reduction.md) — related
-- [Misconception reduction varied by free-fall sub-concept: narrative feedback worked best for size, shape and acceleration; realistic video for acceleration and drag; modules for weight and acceleration](subconcept-specific-misconception-reduction.md) — related
-- [Treatment contributed most to posttest scores under narrative feedback (about 85.5%), with similar contributions for realistic video (69.47%) and e-learning modules (69.23%)](treatment-contribution-to-posttest-scores.md) — related
+- [Classes given narrative feedback on a free-fall pretest showed a larger drop in misconceptions than classes given a realistic video or an e-learning module, in descriptive results](narrative-feedback-most-effective-misconception-reduction.md) — related
+- [The largest drops in free-fall misconceptions differed by sub-concept: size, shape and acceleration in narrative feedback classes, acceleration and drag in video classes, weight and acceleration in module classes](subconcept-specific-misconception-reduction.md) — related
 - [Secondary students taught with Tracker-based computer laboratory lessons showed large within-group pre-post gains on toss-up and free fall kinematics](tracker-lessons-large-kinematics-gains.md) — related

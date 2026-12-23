@@ -60,4 +60,3 @@ Descriptive statistic from the same diagnosis: the practice's systematization le
 
 
 ## Related Claims
-- [Only 16% of surveyed students considered they had developed their research skills](research-skills-largely-undeveloped.md) — related

@@ -45,6 +45,4 @@ Only three parents were available for interview; the article states "the limited
 
 
 ## Related Claims
-- Intervention parents interviewed in the process evaluation reported liking the SPOKES programme and believing it improved their children's reading — related
 - [Nearly all participating families reported using the Splash and Bubbles for Parents app and found it helpful for supporting children's science learning](splash-bubbles-app-high-uptake-perceived-learning-support.md) — related
-- Process evaluation participants perceived that Parent Academy increased parents' confidence and skills to engage with their children's learning — related

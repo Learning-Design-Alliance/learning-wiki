@@ -53,15 +53,12 @@ Quasi-experiment with 38 intermediate-level university EFL students: treatment g
 - [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
 - [PBL improves EFL writing proficiency across nine reviewed studies, including essay, paragraph, and descriptive writing](pbl-improves-efl-writing-proficiency.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Teaching the textual metafunction significantly improved Iranian EFL learners' essay coherence and cohesion ratings compared with essay-writing instruction alone](textual-metafunction-instruction-improves-efl-writing.md) — related
-- Students in the Statecraft X intervention class outperformed control class students on all four essay criteria in a summative writing task — related
 - [Clustering pre-writing technique improves descriptive writing scores more than conventional teaching](clustering-improves-descriptive-writing-scores.md) — related
 - [The process writing approach significantly improved academic writing success among first-year preschool teaching students relative to traditional instruction](process-writing-improves-academic-writing-success.md) — related
 - [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
 - [Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners](genre-based-instruction-improves-efl-writing-posttest.md) — related
-- Contextual teaching and learning produces higher argumentative writing scores than non-contextual instruction in university students — related
-- EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach. — related
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
 - [PBSL based on gugur gunung produced significantly higher ability to write scientific papers than conventional learning](pbsl-gugur-gunung-scientific-writing-effect.md) — related
 - [Scientific writing gains varied across rubric indicators: the PBSL group was higher on six indicators and the control group higher on two](pbsl-writing-indicator-differences.md) — related

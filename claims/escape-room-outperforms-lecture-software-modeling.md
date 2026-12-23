@@ -47,8 +47,8 @@ Cluster randomized controlled trial with 326 software engineering students; 164 
 ## Related Claims
 - [Software engineering students hold overwhelmingly positive perceptions of the educational escape room and prefer it over traditional lectures](positive-student-perceptions-escape-room.md) — related
 - [Statistically significant pre-to-post knowledge score gains were observed in both the escape room and traditional lecture groups](both-interventions-significant-learning-gains.md) — related
-- [An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
+- [In one study cited by a review, nursing students in an escape room scored higher on declarative mental health knowledge and reported more anxiety than a case-based learning group, and their motivation and satisfaction were negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
 - [Prior escape room research lacks robust effectiveness evidence, with very few controlled or pre-post designs](escape-room-evidence-gap-few-controlled-studies.md) — related
 - [Students who completed the escape room achieved higher academic performance than controls, with a small-medium effect](escape-room-academic-performance-advantage.md) — related
 - [The escape room intervention produced no significant difference in science academic achievement between groups, though both groups improved significantly](escape-room-no-achievement-difference.md) — reports the opposite
-- [A digital escape room on severe mental illness reduces nursing students' stigmatizing attitudes more than transmissive lecture, with large effect sizes](escape-room-reduces-stigma-nursing-students.md) — related
+- [Nursing students who played a digital escape room on severe mental illness reported less stigmatizing attitudes afterwards than classes taught by lecture, with large effect sizes](escape-room-reduces-stigma-nursing-students.md) — related

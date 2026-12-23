@@ -45,7 +45,7 @@ Post-test independent t-test (n = 26 per group) in the same randomized trial. Ef
 
 
 ## Related Claims
-- [Feedback-enhanced reflective journaling produced higher post-test self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — related
+- [Feedback-enhanced reflective journaling produced higher post-test self-reported self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — related
 - [Group × time interaction shows feedback-enhanced journaling improved perceived performance more than journaling alone](interaction-perceived-performance-feedback-journaling.md) — possibly the same claim (merge candidate)
 - [Fake social-comparative feedback combined with fictional malleability information successfully induces large changes in self-efficacy beliefs](fake-feedback-induces-self-efficacy-changes.md) — related
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related

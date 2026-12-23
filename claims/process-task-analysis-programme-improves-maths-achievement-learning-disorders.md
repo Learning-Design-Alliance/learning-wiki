@@ -46,5 +46,3 @@ Quasi-experiment with 65 female students with learning disorders (35 test, 30 co
 
 
 ## Related Claims
-- Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students — related
-- Male students taught with the Target-Task Model significantly outperformed female students on the PTCE — related

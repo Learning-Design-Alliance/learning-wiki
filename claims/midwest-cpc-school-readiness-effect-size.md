@@ -48,6 +48,5 @@ Quasi-experimental propensity-score matched analysis of the Midwest CPC expansio
 - [Full-day preschool participation in the Midwest CPC expansion is associated with higher school readiness, higher attendance, and lower chronic absence than part-day participation](cpc-full-day-preschool-higher-readiness-attendance.md) — related
 - [In the Chicago Longitudinal Study, CPC preschool participation is associated with higher school readiness, achievement, high school completion, and reduced special education placement and juvenile arrest](cpc-longitudinal-benefits-chicago-longitudinal-study.md) — related
 - [CPC families participated in far more school events than comparison families in year 1 of the Midwest expansion](cpc-parent-involvement-events-12-4-vs-2-7.md) — related
-- CPC intervention preschool sites show higher mastery across all domains at kindergarten entry compared to comparison preschool settings — related
 - [CPC preschool participation is associated with a lower rate of felony arrest by age 24 (d = .23)](cpc-preschool-lower-adult-felony-arrest.md) — related
 - [Extended Chicago Child-Parent Center participation through second or third grade is associated with higher achievement and lower remedial education than preschool and kindergarten services alone](cpc-extended-intervention-higher-achievement-lower-remediation.md) — related

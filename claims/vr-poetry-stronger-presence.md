@@ -50,4 +50,4 @@ Independent-samples t-test on the adapted Slater-Usoh-Steed presence questionnai
 - [Viewing 360° scenarios through a head-mounted display generated high presence that elicited emotional awareness and engagement perceived as supporting learning](vr-hmd-presence-elicits-emotional-awareness-learning.md) — related
 - [Middle-school students taking a virtual field trip via a 3D HMD report higher presence than students taking the same trip as a 2D video](hmd-virtual-field-trip-higher-presence-than-2d-video.md) — related
 - [360° videos create a stronger positive affect than conventional 2D videos among higher education students](360-video-stronger-positive-affect-than-2d.md) — related
-- [VR-supported Tang poetry instruction produced significantly higher student engagement than traditional instruction, with a large effect (partial η² = 0.19)](vr-tang-poetry-engagement-gain.md) — related
+- [Sixth graders in VR-supported Tang poetry classes reported higher engagement than traditionally taught classes, a large difference (partial η² = 0.19) in a non-randomised comparison](vr-tang-poetry-engagement-gain.md) — related

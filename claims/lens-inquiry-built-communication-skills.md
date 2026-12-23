@@ -45,7 +45,6 @@ Instructor-facilitators' qualitative evaluation of the lab across five sections 
 
 
 ## Related Claims
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Some student groups settled early on answers and ignored disconfirming evidence, such as attributing image effects to thickness rather than curvature](groups-ignored-disconfirming-evidence.md) — related
 - [58% of students answered a conceptual converging-lens exam question correctly, close to the lab-final average](58-percent-correct-lens-exam-question.md) — related
 - [Hypermedia learners show the lowest total engagement in learning processes, devoting most processing to superficial activities](hypermedia-lowest-total-process-engagement.md) — related

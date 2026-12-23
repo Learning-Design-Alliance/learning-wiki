@@ -46,5 +46,3 @@ Analytical demonstration (Figure 3) comparing School A (50% Latinx, 50% White) a
 
 
 ## Related Claims
-- The range and value of diversity indices are constrained by the number of racial/ethnic groups included, complicating comparisons across studies — related
-- In school racial/ethnic diversity research, mathematical diversity indices operationalizing dual-concept diversity are the dominant measure, with Simpson's D the most widely applied, and most studies assess static diversity at a single timepoint — related

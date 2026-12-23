@@ -66,4 +66,3 @@ Introduction-section barrier analysis for Latin American universities: the autho
 
 ## Related Claims
 - [Grassroots quantum organizations from the Global South shift target groups toward decision-makers due to lower investment and awareness of quantum technologies](grassroots-quantum-regional-target-shift.md) — related
-- Grassroots quantum organizations are vulnerable due to volunteer dependence and little evidence of transition structures for members in key positions — related

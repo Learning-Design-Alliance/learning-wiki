@@ -47,5 +47,4 @@ Authors' reflection within Gravin's framework on what happened during the change
 ## Related Claims
 - [Mento's model was chosen over Kotter's because it addresses stakeholder preparation, informal leadership, progress measurement, and resistance](mento-over-kotter-rationale.md) — related
 - [Facilitators report CBL carries a heavy time commitment relative to didactic teaching, with concerns about excessive workload](cbl-facilitator-time-commitment-concerns.md) — related
-- Facilitators perceive CBL as a powerful educational tool, believing active learning promotes retention of knowledge — related
 - [Teachers viewed the flipped classroom favourably overall but raised workload and student-preparation concerns, with experienced flipped teachers more receptive](fc-teacher-perception-workload-resistance.md) — related

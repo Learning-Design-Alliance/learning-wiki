@@ -43,7 +43,7 @@ Log-file analysis of eight novice designers working five days on a simulator-spe
 > "Table 4 shows that all subjects iterate. The number of iterations ranges from 10 to 30 (average: 18.6; standard deviation: 7.9)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 

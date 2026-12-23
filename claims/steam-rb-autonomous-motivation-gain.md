@@ -40,7 +40,7 @@ Autonomous motivation from CUSPAMS intrinsic and identified subscales, analyzed 
 > "The adjusted mean post-test motivation score was 4.25 (95% CI [4.05, 4.45]) in the STEAM-RB group versus 3.85 (95% CI[3.65, 4.05]) in the traditional group, yielding an adjusted mean difference of 0.40 points (95% CI [0.12, 0.68]). The group effect was significant, F(1, 64) = 7.85, p = 0.007, with partial η2 = 0.109"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed STEAM-knowledge statistics cannot be right (no claim here rests on them): the test has a 0–45 maximum yet the adjusted mean is 45.0 with a CI to 47.5, and a difference of 25.0 [21.5, 28.5] implies F of about 200, not the printed 50.12.
 
 ## Related Claims
 -

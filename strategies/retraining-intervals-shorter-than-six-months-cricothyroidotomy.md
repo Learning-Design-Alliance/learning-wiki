@@ -17,7 +17,7 @@ sources:
 # Schedule cricothyroidotomy retraining at intervals shorter than six months, such as one to three months or flash in-situ sessions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that fixed six-month retraining policies for rare critical procedures be reconsidered in favor of more individualized or stratified intervals. It reports that "our findings revealed greater and earlier skill decay" than prior studies suggested, so "retraining intervals shorter than six months may be required to maintain proficiency". It points to shorter retraining cycles of one to three months, flash in-situ sessions, and alternative formats such as e-learning modules, virtual reality platforms, low-fidelity part-task trainers and hybrid remote simulations as scalable, cost-effective options meriting further investigation.

@@ -42,7 +42,7 @@ Mann-Whitney U-test on post-test skill scores (N = 20 + 20 = 40): interventional
 > "The data presented in Table 10 demonstrated that there is a statistically significant difference between the post-test skill score on newborn care among the mothers among groups (Z = −5.144; P < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 8 prints the intervention group's hygiene skill as 6.60 ± 9.9, an SD impossible on a 7-item yes/no checklist (probably 0.99).
 
 ## Related Claims
 - [PTM knowledge gains occurred across thermoregulation, breastfeeding, and personal hygiene domains in the interventional group but not the control group](ptm-knowledge-gains-across-domains.md) — related

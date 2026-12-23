@@ -47,13 +47,4 @@ Observational analysis of linked administrative data on number of schools attend
 
 ## Related Claims
 - [Statewide testing showed an achievement gap in mathematics and reading for Arizona students in foster care](foster-care-achievement-gap-aims.md) — related
-- Arizona students in foster care attended nontraditional schools at several times the rate of other students, especially in high school — related
-- Arizona students in foster care were less likely than all students statewide to attend the state's highest-performing schools — related
-- Students in foster care in Arizona constituted an at-risk subgroup demographically distinct from low-SES students — related
-- Arizona students in foster care had the lowest statewide testing participation rate, declining sharply in later grades — related
-- Students in foster care were consistently more likely than other high-need groups to attend a low-performing school — related
-- School stability for students in foster care improved from 62 percent to 66 percent but remained far below the roughly 90 percent rate of other groups — related
-- Students in foster care had the lowest statewide testing participation, a dropout rate three times the statewide rate, and a 58 percent grade-12 graduation rate — related
-- Research confirms school stability helps students in foster care, while school placement changes from home placement changes are a powerful risk factor for poor outcomes — related
-- Teachers report that students in foster care arrive with fragmented academic histories, late records, and — in high school — no partial credits after mid-semester school changes — related
 - [Students in foster care had the lowest proficiency of any group on California's grades 2-7 mathematics test](foster-care-lowest-math-proficiency.md) — related

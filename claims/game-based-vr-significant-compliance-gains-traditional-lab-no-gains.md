@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Within-group paired comparisons showed statistically significant improvement in all compliance domains for the game-based virtual reality phone application group but no statistically significant improvement for the traditional laboratory class group.
-description: Within-group paired comparisons showed statistically significant improvement in all compliance domains for the game-based virtual reality phone application group but no statistically significant improvement for the tr...
+title: "Observed compliance with standard precautions rose in both groups, and by more with a game-based virtual reality phone application (23.5 to 42.1) than with a traditional laboratory class (20.1 to 31.6)"
+description: "Observed compliance with standard precautions rose in both groups, and by more with a game-based virtual reality phone application (23.5 to 42.1) than with a traditional laboratory class (20.1 to 31.6)"
 id: game-based-vr-significant-compliance-gains-traditional-lab-no-gains
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Within-group paired comparisons showed statistically significant improvement in all compliance domains for the game-based virtual reality phone application group but no statistically significant improvement for the traditional laboratory class group.
+# Observed compliance with standard precautions rose in both groups, and by more with a game-based virtual reality phone application (23.5 to 42.1) than with a traditional laboratory class (20.1 to 31.6)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` The game-based virtual reality phone application group improved significantly from pre-observation to post-observation in all compliance domains. [→ AL-Mugheed K 2022](#al-mugheed-k-2022)
-`q3 i?` The traditional learning group showed no statistically significant pre- to post-observation improvement in compliance domains. [→ AL-Mugheed K 2022 (2)](#al-mugheed-k-2022-2)
+`q3 i?` The article reports no statistically significant improvement in the traditional group, although its overall compliance rose from 20.1 to 31.6. [→ AL-Mugheed K 2022 (2)](#al-mugheed-k-2022-2)
 
 ## Evidence
 
@@ -56,15 +56,15 @@ AL-Mugheed K, Bayraktar N, Al-Bsheish M, AlSyouf A, Aldhmadi BK, Jarrar M, Alkha
 
 `q3 · i?` · `causal · r2`
 
-Paired t-test within the traditional laboratory class group (N = 59) comparing compliance domains from pre- to post-observation showed "no statistically significant improvement".
+Paired t-test within the traditional laboratory class group (N = 59) comparing compliance domains from pre- to post-observation showed "no statistically significant improvement". That result does not fit the printed means: overall compliance rose from 20.1 ± 5.8 to 31.6 ± 6.3 (printed p = 0.15).
 
 > "In the pre-test and post-test comparison of the mean scores of standard precautions in compliance domains in the traditional learning group, the paired t-test showed no statistically significant improvement."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: the traditional group's paired tests (n = 59) give p = 0.10 for 9.5±2.4 to 12.3±1.1, p = 0.15 for 6.1±1.4 to 9.3±2.5 and p = 0.23 for 5.4±1.6 to 9.3±2.3, where t would exceed 6 in each case; the pretest attitude p is 0.13 in the text and 0.013 in Table 2.
 
 ## Related Claims
 - [Game Based Vr App Higher Posttest Compliance Standard Precautions](game-based-vr-app-higher-posttest-compliance-standard-precautions.md)
-- [After the intervention, nursing students who received online instruction had higher mean scores on standard precautions knowledge and attitude domains than the traditional lecture group.](online-education-higher-posttest-knowledge-attitude-standard-precautions.md) — related
-- [Within-group paired comparisons showed statistically significant knowledge and attitude gains in the online education group but no statistically significant improvement in the traditional learning group.](online-group-significant-gains-traditional-no-gains-standard-precautions.md) — related
+- [Nursing students taught standard precautions online had higher post-test knowledge and attitude scores than a traditional lecture group, but they also started higher and gained no more](online-education-higher-posttest-knowledge-attitude-standard-precautions.md) — related
+- [Knowledge of standard precautions rose by the same 2.8 points in an online group and a traditional lecture group, and attitude scores rose in both, although the article reports only the online gains as significant](online-group-significant-gains-traditional-no-gains-standard-precautions.md) — related
 - [The VR sample group's scores were significantly higher at post-test than pre-test (mean 5.88 to 9.25), based on a within-group pre-test/post-test comparison](vr-sample-significant-prepost-gain.md) — related

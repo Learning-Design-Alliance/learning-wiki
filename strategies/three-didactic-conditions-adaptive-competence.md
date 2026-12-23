@@ -41,9 +41,9 @@ The article operationalizes its training model through three didactic conditions
 
 ## Claims
 
-- [Model-based instruction produced significantly larger cognitive competence gains than conventional methodology training in pre-service EFL teachers](../claims/adaptive-learning-model-cognitive-gain.md) [+W]
-- [A 15-week model-based elective course produced a significantly larger motivational gain than conventional methodology training in pre-service EFL teachers](../claims/adaptive-learning-model-motivation-gain.md) [+W]
-- [Model-based instruction produced the largest gains in instructional performance, exceeding motivational and cognitive interaction effects](../claims/adaptive-learning-model-performance-gain.md) [+W]
+- [Pre-service EFL teachers in a model-based course on digital adaptive learning gained more on a cognitive competence test than an intact cohort in conventional methodology training](../claims/adaptive-learning-model-cognitive-gain.md) [+W]
+- [Pre-service EFL teachers in a 15-week model-based elective course reported a larger motivation gain than an intact cohort in conventional methodology training](../claims/adaptive-learning-model-motivation-gain.md) [+W]
+- [Pre-service EFL teachers in a model-based course gained more on rated lesson projects than an intact cohort in conventional training, the largest group difference of the three competence domains](../claims/adaptive-learning-model-performance-gain.md) [+W]
 
 ## Related Strategies
 - 

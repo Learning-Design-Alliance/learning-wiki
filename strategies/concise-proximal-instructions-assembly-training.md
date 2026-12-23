@@ -52,4 +52,4 @@ The article's key points recommend "keeping instructional prompts concise and ea
 -
 
 ## Key Sources
-- Pharmer, R. L., Wickens, C. D., Plabst, L., Clegg, B. A., Hirshfield, L. M., Lewis, J. E., Nicoly, J. B., Spencer, C. A., & Ortega, F. R. (2023). The Impact of Simple, Brief, and Adaptive Instructions within Virtual Reality Training: Components of Cognitive Load Theory in an Assembly Task. https://www.google.com/search?q=%22The+Impact+of+Simple%2C+Brief%2C+and+Adaptive+Instructions+within+Virtual+Reality+Training%22
+- Pharmer, R. L., Wickens, C. D., Plabst, L., Clegg, B. A., Hirshfield, L. M., Lewis, J. E., Nicoly, J. B., Spencer, C. A., & Ortega, F. R. (2023). The Impact of Simple, Brief, and Adaptive Instructions within Virtual Reality Training: Components of Cognitive Load Theory in an Assembly Task. [doi:10.48550/arXiv.2507.20943](https://doi.org/10.48550/arXiv.2507.20943)

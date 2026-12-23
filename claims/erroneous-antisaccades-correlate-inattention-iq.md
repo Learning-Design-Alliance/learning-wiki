@@ -84,7 +84,5 @@ Same within-group correlational analysis: the academic performance correlation (
 
 ## Related Claims
 - [Antisaccade performance mediates the association between very preterm birth and inattention, intelligence, and academic performance](antisaccade-performance-mediates-vp-outcomes.md) — related
-- Very preterm born adolescents show larger antisaccade costs than full-term peers in saccade latency, landing error, and proportion of correct saccades — related
-- Very preterm and full-term born adolescents are not differently affected by an onset distractor in the oculomotor capture task — related
 - [Impairment on WM, STM, and/or motivation is associated with more inattention symptoms, medication use, and lower IQ scores](impairment-associated-inattention-medication-lower-iq.md) — related
 - [Very preterm birth does not affect basic oculomotor function in control conditions of either task](vp-basic-oculomotor-function-intact.md) — related

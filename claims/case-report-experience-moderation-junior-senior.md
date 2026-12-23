@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Clinical experience moderates case-report effects: junior physicians (≤5 years) show significant differences across domains, while physicians with >15 years show none"
-description: "Clinical experience moderates case-report effects: junior physicians (≤5 years) show significant differences across domains, while physicians with >15 years show none"
+title: "In exploratory subgroup analyses, case-report exposure was associated with significant rating differences among junior physicians (≤5 years), mostly on airway strategies, while none reached significance in a small subgroup with more than 15 years of practice"
+description: "In exploratory subgroup analyses, case-report exposure was associated with significant rating differences among junior physicians (≤5 years), mostly on airway strategies, while none reached significance in a small subgroup with more than 15 years of practice"
 id: case-report-experience-moderation-junior-senior
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Clinical experience moderates case-report effects: junior physicians (≤5 years) show significant differences across domains, while physicians with >15 years show none
+# In exploratory subgroup analyses, case-report exposure was associated with significant rating differences among junior physicians (≤5 years), mostly on airway strategies, while none reached significance in a small subgroup with more than 15 years of practice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Junior physicians (≤5 years) showed significant effects across all assessed clinical domains (4/5 airway items significant), whereas none of the 25 comparisons reached significance in the senior (>15 years) subgroup. [→ Porschen 2026](#porschen-2026)
+`q2 i?` Junior physicians (≤5 years, n = 27) showed significant differences on 6 of 25 items, 4 of them airway items, whereas none of the 25 comparisons reached significance in the senior (>15 years, n = 15) subgroup. [→ Porschen 2026](#porschen-2026)
 `q2 i?` Formal interaction testing revealed significant group × experience interactions for 12 variables (p < 0.05). [→ Porschen 2026 (2)](#porschen-2026-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Porschen, C., Hellenthal, K. E. M., Zarbock, A., Fujarski, M., Brauckmann, P., N
 
 `q2 · i?` · `causal · r2`
 
-Exploratory stratified analysis (junior stratum n=27, 15 case-report/12 control): significance of changes "tended to decrease with increasing experience," with junior mean effect size 0.269 overall and 0.630 among significant results (Table 3).
+Exploratory stratified analysis (junior stratum n=27, 15 case-report/12 control): significance of changes "tended to decrease with increasing experience," with junior mean effect size 0.269 overall and 0.630 among significant results (Table 3). The text says juniors showed significant effects in all domains, but the table lists only 6 significant items of 25. The authors caution that the senior null is not evidence of no association.
 
 > "Junior physicians showed significant effects across all assessed clinical domains, with airway strategies being most affected (4/5 items significant)."
 
@@ -56,7 +56,7 @@ Porschen, C., Hellenthal, K. E. M., Zarbock, A., Fujarski, M., Brauckmann, P., N
 
 `q2 · i?` · `causal · r2`
 
-Kruskal–Wallis interaction tests across the three experience strata (total analyzed n=61 after one exclusion) in the randomized survey; no effect size printed for the interaction tests themselves.
+Kruskal–Wallis interaction tests across the three experience strata (27, 20 and 15 physicians, after one exclusion) in the randomized survey; no effect size printed for the interaction tests themselves.
 
 > "Formal interaction testing revealed significant group × experience interactions for 12 variables (p < 0.05), confirming that the magnitude of case report influence systematically varies with clinical experience."
 

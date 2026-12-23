@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In one uncontrolled pre-post study, use of the term \"cancer\" remained stable at about 60% before and after, while attitudes toward resuscitation of cancer patients showed less change than other fairness items"
-description: "In one uncontrolled pre-post study, use of the term \"cancer\" remained stable at about 60% before and after, while attitudes toward resuscitation of cancer patients showed less change than other fairness items."
+title: "In one uncontrolled pre-post study, the share of residents favouring the term \"cancer\" over \"mass\" or \"tumor\" stayed at about 60%, while attitudes toward resuscitation of cancer patients improved less than other fairness items"
+description: "In one uncontrolled pre-post study, the share of residents favouring the term \"cancer\" over \"mass\" or \"tumor\" stayed at about 60%, while attitudes toward resuscitation of cancer patients improved less than other fairness items"
 id: resistant-attitude-items-cancer-term-and-resuscitation
 status: review
 generated:
@@ -13,7 +13,7 @@ sources:
   - id: alcorta-garza-a-2026
     title: Alcorta Garza A 2026
     q: 2
-    i: 0
+    i: "?"
     kind: causal
     rigour: 1
   - id: alcorta-garza-a-2026-2
@@ -24,14 +24,14 @@ sources:
     rigour: 1
 ---
 
-# In one uncontrolled pre-post study, use of the term "cancer" remained stable at about 60% before and after, while attitudes toward resuscitation of cancer patients showed less change than other fairness items
+# In one uncontrolled pre-post study, the share of residents favouring the term "cancer" over "mass" or "tumor" stayed at about 60%, while attitudes toward resuscitation of cancer patients improved less than other fairness items
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r1` · `q2` · `i0` negligible
+> **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i0` The proportion with a positive attitude toward announcing the disease as "cancer" remained stable at approximately 60% before and after the intervention. [→ Alcorta Garza A 2026](#alcorta-garza-a-2026)
+`q2 i?` The proportion with a positive attitude toward announcing the disease as "cancer" remained stable at approximately 60% before and after the intervention. [→ Alcorta Garza A 2026](#alcorta-garza-a-2026)
 `q2 i?` Attitudes toward providing resuscitation without discrimination against cancer patients showed less change from pre-test to post-test than other fairness items. [→ Alcorta Garza A 2026 (2)](#alcorta-garza-a-2026-2)
 
 ## Evidence
@@ -40,9 +40,9 @@ sources:
 
 Alcorta Garza A, Vidal Gutiérrez O, Martínez Moyano JA, González Alcorta CB, Alcorta Núñez F, Garza García ML, López Sierra PA, Galaviz Reynoso IL, Cortés Almazán AM, Martínez Roque CA and González Guerrero JF (2026) Impact of psychoeducation on oncology-related knowledge and attitudes toward truth-telling, fairness, and beneficence in oncology care among medical residents from diverse specialties. Front. Psychol. 17:1850827. https://doi.org/10.3389/fpsyg.2026.1850827
 
-`q2 · i0` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Descriptive pre-post item analysis in the discussion section; the article notes "nearly half of the participants continued to disagree" with explicitly naming cancer even when the patient exhibited anxiety, and suggests "a single psychoeducational intervention may be insuﬃcient".
+Descriptive pre-post item analysis in the discussion section; no test or effect size is printed for this item. On a separate item, explicitly naming cancer even when the patient exhibited anxiety, the article reports the greatest change of all, yet "nearly half of the participants continued to disagree" afterwards, and it suggests "a single psychoeducational intervention may be insuﬃcient".
 
 > "the proportion of participants with a positive attitude toward announcingthediseaseusingtheterm“cancer,”ratherthan“mass” or “tumor,” remained stable at approximately 60% before and after the psychoeducational intervention"
 

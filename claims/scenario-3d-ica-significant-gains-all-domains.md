@@ -48,7 +48,6 @@ Within-group pre-post comparison in the scenario-based group (n = 60) using the 
 ## Related Claims
 - [The scenario-based group's overall experience score was substantially higher than the traditional group's](overall-experience-higher-simulation-group.md) — related
 - [All five questionnaire domains improved significantly after training, with large effect sizes (r = 0.67–0.81)](us-training-all-questionnaire-domains-improved.md) — possibly the same claim (merge candidate)
-- In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures — related
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — a broader claim this one bears on
 - [Both collaborative and individual simulation-based learning produce large pre-to-post gains in physical therapy students' clinical competence, with no statistically significant difference between modalities](collaborative-sbl-clinical-competence-gains-equivalent.md) — related
 - [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — related
@@ -60,4 +59,4 @@ Within-group pre-post comparison in the scenario-based group (n = 60) using the 
 - [CS novices' pedagogical prompt writing improved significantly on all six prompt components from pre-test to post-test after a scenario-based pedagogical prompting intervention (single group, no control)](pedagogical-prompting-intervention-improves-prompt-writing.md) — related
 - [VR-based OSH training produced significantly larger knowledge gains than lecture intervention among electrical workers](vr-training-larger-knowledge-gains-than-lecture-electrical-workers.md) — related
 - [Post-session student perceptions rose from baseline in both formats, with the gamified group reporting notably higher scores across all four comparative domains in the CNS session](likert-post-session-gamified-higher-cns.md) — related
-- [VR-based instruction produced significantly higher procedural skill scores than lecture-based instruction in powder bed fusion learning among undergraduates](vr-procedural-skills-pbf-quasi-experiment.md) — related
+- [Undergraduates taught powder bed fusion in VR scored higher on procedural skills than those taught by lecture, in groups that were not randomised and took different test formats](vr-procedural-skills-pbf-quasi-experiment.md) — related

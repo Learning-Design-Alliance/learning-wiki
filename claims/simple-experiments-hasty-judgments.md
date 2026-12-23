@@ -46,8 +46,5 @@ The author's own experiential claim in the logical-reasoning section, illustrate
 
 ## Related Claims
 - [Dewey argues the scientific attitude is achieved by pupils taking a hand in the making of knowledge through inquiry](dewey-making-knowledge-through-inquiry.md) — related
-- Dewey argues that science has not justified its early promises as part of the educational curriculum — related
-- Dewey holds the aim of science teaching should be to give pupils the scientific attitude and habit of mind — related
 - [The article argues geometry teaching should target ten enumerated outcomes, with the general powers rather than the content as the chief aim](geometry-ten-aims-powers-over-content.md) — related
-- The editorial holds that the formal disciplinary idea of science as developing accuracy of method dominates science instruction and underlies claims of elementary pupils' immaturity. — related
 - [The article claims inquiry-based learning increases pupil motivation and develops practical and research skills](inquiry-learning-motivation-and-research-skills.md) — related

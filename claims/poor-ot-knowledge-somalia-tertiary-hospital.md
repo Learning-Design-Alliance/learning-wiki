@@ -50,8 +50,6 @@ Cross-sectional survey of 195 healthcare professionals (42.6% nurses, 35.9% resi
 - [No significant difference among professional groups in awareness of oxygen-related morbidity and mortality](no-group-difference-mortality-morbidity-awareness.md) — related
 - [Training sources differed by profession: nurses reported more school and orientation training; attending physicians more conferences and course programs](ot-training-sources-differ-by-profession.md) — related
 - [Knowledge of oxygen toxicity was higher among physicians than nurses](oxygen-toxicity-awareness-higher-physicians-than-nurses.md) — related
-- Guideline and protocol use for oxygen therapy was limited and similar across professional groups — related
-- Most participants believed oxygen therapy training is necessary, with no significant difference between nurses and physicians — related
 - [Nurses more often received oxygen therapy training before starting duty than resident physicians](nurses-more-pre-duty-ot-training-than-residents.md) — related
 - [Borich and importance-performance analyses ranked gavage tube feeding, oxygen therapy, and fluid therapy as the highest-priority NICU training topics](borich-ipa-priority-nicu-topics-gavage-oxygen-fluid.md) — related
 - [Nurses' total knowledge score correlates positively with their total performance score (r = 0.711, p = 0.000)](knowledge-performance-positive-correlation-oxygen-therapy.md) — related

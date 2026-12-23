@@ -42,13 +42,11 @@ Randomised study at the Medical University of Vienna in which medical students s
 > "The 3D group outperformed the control group not only in topographical understanding by 16% (p<0.0001), but also in theoretical understanding by 7% (p<0.003)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Women in the 3D animation group gained most, by 19% over the video-only control group (p<0.0001).](3d-animation-largest-gain-among-women.md) — related
 - [Medical students taught with 3D animations plus surgical videos outperformed video-only peers in theoretical understanding by 7% (p<0.003).](3d-animation-theoretical-understanding-gain.md) — related
-- [Teaching ophthalmic surgery with conventional surgical videos alone has led to poor understanding among medical students.](conventional-surgical-videos-poor-understanding.md) — related
-- [Students who viewed the 3D animations found the interactive multimedia teaching methods a valuable supplement to conventional surgical videos.](3d-animation-valued-as-supplement.md) — related
 - [Surgical novices training with 3D monitors on an open-console robotic simulator consistently outperform the 2D group on efficiency parameters](3d-monitors-outperform-2d-efficiency-hugo-ras.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [3D visualisation training outperformed traditional teaching on exam outcomes and clinical practice assessment (Shao et al.)](shao-3d-imaging-outperformed-traditional.md) — related

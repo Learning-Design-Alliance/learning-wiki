@@ -48,4 +48,3 @@ Synthesis of the 13 studies that used IVR to teach procedural skills, within the
 - [Students' learning experiences favored IVR in 67% of studies, but the binomial test did not reach statistical significance](ivr-learning-experience-favored-not-significant.md) — related
 - [IVR teaching produced learning outcomes similar to other teaching methods in undergraduate health care students, with 60% of studies showing no difference](ivr-learning-outcomes-similar-to-other-methods.md) — a broader claim this one bears on
 - [IVR's primary benefits in higher education include enhanced skill acquisition, experiences, and learning outcomes](ivr-enhanced-skill-acquisition-experiences-outcomes.md) — reports the opposite
-- IVR in undergraduate health sciences education has been applied across procedural training, anatomy learning, clinical reasoning, patient care and interprofessional education, mostly in nursing, radiography and medicine — a broader claim this one bears on

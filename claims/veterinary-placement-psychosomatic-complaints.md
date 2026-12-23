@@ -48,5 +48,4 @@ BOSS II self-assessment of physical, cognitive and emotional complaints in the s
 ## Related Claims
 - [Students with increased placement loads differ significantly in satisfaction and competence-acquisition characteristics from less-stressed students](high-load-students-differ-satisfaction-competence.md) — related
 - [More than half of veterinary students report significantly increased work placement-related stress during curative work placements](veterinary-curative-placement-increased-stress.md) — related
-- Resource values of veterinary students during curative work placements remain within the normal range — related
 - [Competence acquisition is predicted by perceived knowledge base, identification with placement content and balance of support and challenge; stress by performance pressure and work density](placement-competence-stress-predictors.md) — related

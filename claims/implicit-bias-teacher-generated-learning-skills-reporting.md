@@ -47,6 +47,5 @@ The review reports, citing Parekh et al. (2021), a Canadian study of 7,648 stude
 ## Related Claims
 - [Teachers underrefer culturally and linguistically diverse students for gifted identification](teacher-underreferral-diverse-gifted.md) — related
 - [An essay extending sociocultural theory to gifted education, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background](culturally-diverse-underrepresentation-biased-measures.md) — related
-- [The perception that language minority students bring language disadvantages and knowledge deficiencies from home has too often led to lowered academic expectations for them.](deficit-view-of-minority-households-lowers-academic-expectations.md) — related
 - [Shifting from Eurocentric to Inuit-centric assessments enhanced success and engagement outcomes for educationally disadvantaged Inuit students](inuit-centric-assessment-enhanced-success-engagement.md) — related
 - [When multimodal technology was implemented in assessment, learning was greater and the needs of educationally disadvantaged students were more often met](multimodal-technology-assessment-greater-learning.md) — related

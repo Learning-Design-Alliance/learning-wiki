@@ -76,6 +76,5 @@ Review synthesis of validity evidence: most validity evidence was content or fac
 - [All 6 instruments received only moderate-quality GRADE evidence due to single-study evidence, limited cross-context validation, and absent temporal stability data](moderate-grade-evidence-ethics-teaching-instruments.md) — related
 - [Only 16% of validated measures examined construct validity; none tested criterion validity](few-measures-construct-validity-none-criterion.md) — related
 - [Assessment of RI teaching effectiveness relies predominantly on custom in-house surveys, with validated measures used in a minority of sources](ri-teaching-assessment-in-house-surveys.md) — related
-- [The listening comprehension test measured ten sub-skills with high criterion validity and test-retest reliability](listening-comprehension-test-ten-skills-validity-reliability.md) — related
 - [The HLC-N shows high internal consistency (total α = 0.958) and temporal stability (test–retest = 0.927)](hlc-n-reliability-alpha-retest.md) — related
 - [Measurement error, criterion validity and responsiveness were almost never assessed in studies of physician-patient communication measures](measurement-error-criterion-validity-responsiveness-untested.md) — related

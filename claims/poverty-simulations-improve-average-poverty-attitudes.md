@@ -51,6 +51,6 @@ Paired-samples t-tests on survey data from 162 third-year dental students who co
 - [Baseline poverty attitudes do not predict subsequent evaluations of the poverty simulation](baseline-attitudes-do-not-predict-simulation-evaluations.md) — related
 - [Simulation evaluation scores do not change significantly between post-simulation and two-month follow-up](simulation-evaluations-stable-over-two-months.md) — related
 - [EBP attitude change depends on measurement timing: immediate post-test measures show no difference while longer-term measures show improvement](ebp-attitude-change-timing-longer-term.md) — related
-- [An in-situ simulated patient environment improved knowledge and attitude scores across all professional groups](in-situ-simulated-patient-environment-improved-knowledge-attitude.md) — related
+- [Healthcare workers' knowledge and attitude scores were higher after an in-situ simulated patient environment than before it in every professional group, in a pre-post evaluation with no comparison group](in-situ-simulated-patient-environment-improved-knowledge-attitude.md) — related
 - [A one-day clinical simulation curriculum significantly improves pre-health students' basic-science knowledge immediately after the intervention.](simulation-improves-prehealth-knowledge-immediate.md) — related
 - [Most dental students evaluate the poverty simulation positively, but agreement with intention-to-treat statements declines over time](simulation-evaluations-positive-but-intention-declines.md) — related

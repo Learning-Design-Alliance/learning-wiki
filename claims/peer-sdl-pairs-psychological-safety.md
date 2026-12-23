@@ -48,8 +48,7 @@ Thematic analysis of interviews with 21 healthcare professionals, clinical educa
 - [Safety](../learner-variables/safety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Journal writing with weekly teacher feedback fostered cooperative learning atmosphere and student-teacher rapport — related
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
 - [Integrative SDL frameworks combining individual motivation with structured organizational support yielded the best outcomes in fostering lifelong learning among healthcare professionals](integrative-sdl-frameworks-best-outcomes.md) — a broader claim this one bears on
 - [Supportive organizational cultures enhance self-directed learning practices among healthcare professionals, whereas restrictive policies hinder them](organizational-culture-enhances-sdl-hcp.md) — related
 - [Small, discussion-based course formats are described by students as fostering psychological safety, validation, and peer connection that function as a central learning mechanism](small-discussion-formats-psychological-safety.md) — related

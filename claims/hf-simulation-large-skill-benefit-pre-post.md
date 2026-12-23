@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High-fidelity simulation produces a large short-term benefit in neonatal resuscitation skill performance in single-arm pre-post studies (pooled SMD 1.34)
-description: High-fidelity simulation produces a large short-term benefit in neonatal resuscitation skill performance in single-arm pre-post studies (pooled SMD 1.34)
+title: "Neonatal resuscitation skill performance was much higher right after high-fidelity simulation than before it in single-arm pre-post studies (pooled SMD 1.34)"
+description: "Neonatal resuscitation skill performance was much higher right after high-fidelity simulation than before it in single-arm pre-post studies (pooled SMD 1.34)"
 id: hf-simulation-large-skill-benefit-pre-post
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-10
 sources:
   - id: huang-jichong-2019
     resource: "https://doi.org/10.1186/s12909-019-1763-z"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# High-fidelity simulation produces a large short-term benefit in neonatal resuscitation skill performance in single-arm pre-post studies (pooled SMD 1.34)
+# Neonatal resuscitation skill performance was much higher right after high-fidelity simulation than before it in single-arm pre-post studies (pooled SMD 1.34)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Meta-analysis of five single-arm pre-post studies shows a large benefit of high-fidelity simulation in skill performance (SMD 1.34; 95% CI 0.50–2.18) with substantial heterogeneity (I2 = 76%). [→ Huang Jichong 2019](#huang-jichong-2019)
+`q3 i3` Pooled single-arm pre-post studies show a large rise in skill performance after high-fidelity simulation (SMD 1.34; 95% CI 0.50–2.18), with substantial heterogeneity (I2 = 76%) and no control group. [→ Huang Jichong 2019](#huang-jichong-2019)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Huang Jichong, Tang Ying, Tang Jun, Shi Jing, Wang Hua, Xiong Tao, Xia Bin, Zhan
 
 `q3 · i3` · `quant-synthesis · r2`
 
-Meta-analysis of five single-arm pre-post studies of high-fidelity simulation in neonatal resuscitation training, four measuring individual scores and one team scores. The pooled skill-performance effect size was SMD = 1.34 (95% CI 0.50–2.18), a large benefit, with heterogeneity I2 = 76%.
+The review includes five single-arm pre-post studies of high-fidelity simulation in neonatal resuscitation training, four measuring individual scores and one team scores; it says each of its meta-analyses included only two or three studies, so not all five are in this estimate. Four of the five were rated low quality. The pooled skill-performance effect size was SMD = 1.34 (95% CI 0.50–2.18), a large benefit, with heterogeneity I2 = 76%.
 
 > "The pooled results by meta-analysis showed a large benefit with high-fidelity simulation in skill performance (SMD 1.34; 95% CI 0.50–2.18) and the evidence of heterogeneity with an I2 = 76% was also shown"
 

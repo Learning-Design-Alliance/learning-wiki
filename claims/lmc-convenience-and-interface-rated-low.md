@@ -45,7 +45,6 @@ Survey result from the 20-participant usability study: the lowest-rated of the f
 
 
 ## Related Claims
-- Participants rated the pseudo-hologram 3D visualization highest for learning motivation (Q10 mean 4.80) among the surveyed items — related
 - [In a 42-participant field study, Microsoft Kinect was found more useful and easier to use than the Leap Motion Controller, while the Leap Motion Controller was more accurate for manipulating CT images](kinect-more-useful-leap-more-accurate.md) — related
 - [A Leap Motion Controller-based system discriminated expert from novice surgical knot-tying performance with 100% accuracy, supporting construct validity for objective dexterity assessment](lmc-construct-validity-dexterity-assessment.md) — related
 - [Finger-motion sensor (Leap Motion Controller) operation of angiographic and radiological images was significantly faster than mouse-based operation in observational studies with radiologists and dental students](lmc-faster-than-mouse-image-manipulation.md) — related

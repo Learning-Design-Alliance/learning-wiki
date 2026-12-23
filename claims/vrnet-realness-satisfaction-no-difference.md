@@ -50,4 +50,3 @@ In the same randomized trial, all students completed a five-point scale on realn
 - [AI-VSP teaching of history-taking skills achieves learning outcomes not significantly different from conventional SP in a randomized controlled trial](ai-vsp-non-inferior-to-sp-history-taking.md) — related
 - [Both AI-VSP and SP groups improved significantly from pre-test to post-test, with no significant difference in score improvement between groups](ai-vsp-sp-post-test-improvement-similar.md) — related
 - [Student satisfaction did not differ significantly between AI-VSP and SP groups](ai-vsp-sp-satisfaction-similar.md) — related
-- [The VRNET study did not evaluate whether students recognized abnormal neurological findings, and its results may not transfer to actual clinical situations](vrnet-study-limitations-recognition-and-transfer.md) — related

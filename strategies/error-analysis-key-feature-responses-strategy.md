@@ -41,7 +41,7 @@ The article proposes that beyond aggregate scores, educators should systematical
 ## Claims
 
 - [Fourth-year medical students show a high prevalence of erroneous clinical beliefs that could place patients at risk, regardless of item format](../claims/high-prevalence-erroneous-beliefs-medical-students.md) [+W]
-- [The quantity of videos and 3D animations was related to success in remedying misconceptions: where materials were quite limited, incorrect or partly true answers remained high](../claims/material-quantity-related-to-misconception-remediation.md) [+W]
+- [The authors judged that incorrect or partly true answers stayed high in units with few videos and 3D animations, but did not test the relationship](../claims/material-quantity-related-to-misconception-remediation.md) [+W]
 - [Correct-answer-trap cases concentrate in specific question types where common flawed reasoning happens to produce the correct numerical answer, with the top two question types accounting for 71% of all TM cases](../claims/cat-failures-concentrate-in-two-question-types.md) [+W]
 
 ## Related Strategies

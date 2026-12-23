@@ -29,4 +29,4 @@ The notice describes Webb's monograph as organizing the current status of genera
 - [Continuum for classifying instructional quality frameworks: generic, subject-specific, and hybrid](continuum-for-classifying-instructional-quality-frameworks-generic-subject-specific-and-hy.md)
 
 ## Key Sources
-- New Publications. (1921). The Journal of Educational Psychology. https://www.google.com/search?q=%22New+Publications%22+%22Journal+of+Educational+Psychology%22+1921
+- New Publications. (1921). The Journal of Educational Psychology.

@@ -45,7 +45,7 @@ Arguing that socio-cognitive conflicts and productive friction are indispensable
 - [Articles edited by more heterogeneous contributors are more balanced, indicating productive friction that counters polarization](../claims/heterogeneous-contributors-balance-articles.md) [+W]
 - [Wikipedia contributors show confirmation bias by preferentially editing articles consistent with their own views](../claims/wikipedia-contributors-confirmation-bias-editing.md) [-W]
 - [PS-I fosters learning only if specific design features (contrasting cases or building instruction on student solutions) are implemented](../claims/ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) [+W]
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
 
 ## Related Patterns
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): carries out the whole pattern

@@ -42,10 +42,10 @@ Factorial repeated measures ANOVA (N = 77) testing the Trial × Debriefing inter
 > "an interaction effect of debriefing and IVR experience was found on the increasement of behavior scores (F(1, 75) = 7.627, p = 0.007, ηp2 = 0.092) rather than the knowledge test scores (F(1, 75) = 2.068, p = 0.155, ηp2 = 0.028)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: values printed as SD for the posttest differences (0.24, 0.33, 0.088, 0.057, 0.043) can only be standard errors given the printed mean differences and Cohen's d
 
 ## Related Claims
-- [Engagement in an IVR pedestrian safety experience significantly improves children's traffic knowledge and pedestrian behavior regardless of debriefing](ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior.md) — related
+- [Children's traffic knowledge and pedestrian behavior scores rose from before to after an IVR pedestrian safety session, with and without debriefing](ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior.md) — related
 - [Group effect sizes for learning gains are higher with debriefing, and the moderating effect on behavior is far greater than on knowledge](debriefing-moderating-effect-greater-on-behavior-than-knowledge.md) — related
 - [Debriefing improves pedestrian behavior in the peer-influence and backing-vehicle challenges but not significantly in the flashing-light challenge](debriefing-behavior-gains-vary-by-challenge-difficulty.md) — a narrower finding that bears on this claim
 - [Debriefing presence shows a numerical trend toward stronger knowledge gains but the subgroup difference is not significant](ivr-debriefing-knowledge-subgroup-trend.md) — related

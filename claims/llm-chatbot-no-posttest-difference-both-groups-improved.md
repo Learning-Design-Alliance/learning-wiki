@@ -43,7 +43,7 @@ Single-semester 2024 quasi-experiment with 32 experimental and 34 control studen
 > "For the post-test, the p-value was 0.9885 (Cohen's d = 0), indicating no significant difference between the groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The shares of students improving are attached to the wrong cohorts: 73.7% and 18.9% are only possible for n = 95 (2019–2022) and 65.6% and 28.1% for n = 32 (2024), the reverse of the text. The questionnaire also has 36 respondents from a 2024 experimental group of 32, and the methods say both that students were randomly allocated and that they were not.
 
 ## Related Claims
 - [Decision-tree and LLM chatbot cohorts did not differ significantly in post-test scores, though a medium effect size on improvement suggests a possibly meaningful difference](chatbot-architecture-cohort-comparison-non-significant.md) — related

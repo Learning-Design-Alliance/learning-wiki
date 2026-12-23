@@ -49,4 +49,3 @@ Written survey on vocabulary learning strategies (adapted from Neveling, 2004, o
 ## Related Claims
 - [Teaching medical vocabulary through collocations produced higher posttest scores than traditional techniques in Iranian EFL medical students](collocation-instruction-outperforms-traditional-medical-vocabulary-teaching.md) — related
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
-- The thinking loudly strategy produced statistically significant post-test gains in analytical reading over traditional teaching among second middle grade female students — related

@@ -53,5 +53,3 @@ The article's summary of interview findings states "the difficulties they experi
 - [Course implementation faced four challenge types, each addressed with targeted pedagogical solutions](implementation-challenges-heterogeneous-backgrounds-resources.md) — a narrower finding that bears on this claim
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — a narrower finding that bears on this claim
 - [Practitioner governance activity in Australian Group of Eight institutions outpaces what the published GenAI literature has documented, while Indonesian participants report less formal scaffolding](governance-practice-outpaces-genai-scholarship.md) — related
-- Metaverse adoption in education and finance faces challenges including cybersecurity, legislation needs, and digital divide issues — related
-- Positive perspectives on technology-integrated teaching may drive further integration, while course difficulty emerges as a challenge — related

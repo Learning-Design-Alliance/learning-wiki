@@ -12,8 +12,8 @@ newest_evidence: 2025
 recheck_by: 2028
 sources:
   - id: zhao-2025
-    resource: "https://scholar.google.com/scholar?q=Smartphone-Based+Undergraduate+Physics+Labs"
-    title: "Yiping Zhao. (2025). Smartphone-Based Undergraduate Physics Labs: A Comprehensive Review of Innovation, Accessibility, and Pedagogical Impact. https://scholar.google.com/scholar?q=Smartphone-Based+Undergraduate+Physics+Labs"
+    resource: "https://doi.org/10.1088/1361-6404/ae2a80"
+    title: "Yiping Zhao. (2025). Smartphone-Based Undergraduate Physics Labs: A Comprehensive Review of Innovation, Accessibility, and Pedagogical Impact. [doi:10.1088/1361-6404/ae2a80](https://doi.org/10.1088/1361-6404/ae2a80)"
     author: Yiping Zhao
     q: 1
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Zhao 2025
 
-Yiping Zhao. (2025). Smartphone-Based Undergraduate Physics Labs: A Comprehensive Review of Innovation, Accessibility, and Pedagogical Impact. https://scholar.google.com/scholar?q=Smartphone-Based+Undergraduate+Physics+Labs
+Yiping Zhao. (2025). Smartphone-Based Undergraduate Physics Labs: A Comprehensive Review of Innovation, Accessibility, and Pedagogical Impact. [doi:10.1088/1361-6404/ae2a80](https://doi.org/10.1088/1361-6404/ae2a80)
 
 `q1 · i?` · `review · r1`
 

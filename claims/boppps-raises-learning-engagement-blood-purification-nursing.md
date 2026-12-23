@@ -47,8 +47,8 @@ Problems in the article itself, found on checking this page against it: Two prin
 ## Related Claims
 - [Nursing students taught with BOPPPS reported lower learning burnout than an earlier cohort taught with traditional lectures in a blood purification nursing course](boppps-lowers-learning-burnout-blood-purification-nursing.md) — related
 - [Nursing students taught with BOPPPS reported higher academic self-efficacy than an earlier cohort taught with traditional lectures in a blood purification nursing course](boppps-raises-academic-self-efficacy-blood-purification-nursing.md) — related
-- [BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration](boppps-blended-higher-learning-engagement.md) — reports the opposite
-- [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](boppps-higher-overall-course-scores.md) — related
+- [Nursing students in BOPPPS-based blended classes reported higher learning engagement than those in lecture-based classes, across vigor, dedication and concentration](boppps-blended-higher-learning-engagement.md) — reports the opposite
+- [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](boppps-higher-overall-course-scores.md) — related
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related
 - [The ARCS + BOPPPS blended learning model significantly enhances student learning motivation across all four ARCS dimensions in Endodontics education](arcs-boppps-blended-model-enhances-learning-motivation.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related

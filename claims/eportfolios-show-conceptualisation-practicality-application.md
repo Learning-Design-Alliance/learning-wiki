@@ -46,6 +46,6 @@ Documentary analysis of group e-portfolios in the case study, tabulated across 1
 
 
 ## Related Claims
-- [Most experimental-group students (61%) showed evidence of reflection in their portfolio writing](portfolio-reflection-61-percent-experimental.md) — related
+- [Similar shares of students in the CLIL class (61%) and the textbook class (57%) showed evidence of reflection in their portfolio writing](portfolio-reflection-61-percent-experimental.md) — related
 - [Reflective entries are documented in only about half of GP trainee e-portfolios, and when present are mostly not reflective, never reaching dialogic or critical reflection](limited-shallow-reflection-in-gp-eportfolios.md) — related
 - [Portfolio analysis showed 85% of experimental-group students completed all portfolio parts versus 57% of control-group students](portfolio-completion-85-versus-57.md) — related

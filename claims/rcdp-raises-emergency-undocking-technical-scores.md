@@ -48,5 +48,4 @@ In this exploratory pilot quasi-experimental pre–post simulation study without
 - [Non-technical TEAM performance improved in Team 1 but declined in Team 2 after RCDP training](rcdp-nontechnical-team-performance-divergent.md) — related
 - [Time to the operational undocking endpoint decreased in both teams after RCDP training](rcdp-shortens-undocking-endpoint-time.md) — related
 - [Five checklist items received no positive post-intervention ratings in either team after RCDP training, in a pre-post study with no comparison group](residual-checklist-deficiencies-after-rcdp.md) — a narrower finding that bears on this claim
-- [Participants reported high satisfaction and self-confidence after RCDP-based training](high-satisfaction-self-confidence-rcdp-undocking.md) — related
 - [Within the RCDP experimental group, ACLS performance skill and team communication rose significantly from the first to the second simulation](rcdp-second-simulation-performance-communication-gains.md) — a broader claim this one bears on

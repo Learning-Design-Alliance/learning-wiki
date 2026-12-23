@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Twenty weeks of classroom PA breaks did not significantly improve children's updating or inhibition regardless of cognitive engagement or exertion level"
-description: "Twenty weeks of classroom PA breaks did not significantly improve children's updating or inhibition regardless of cognitive engagement or exertion level"
+title: "Children's updating and inhibition did not differ after 20 weeks of three types of classroom PA breaks varying in cognitive engagement and exertion"
+description: "Children's updating and inhibition did not differ after 20 weeks of three types of classroom PA breaks varying in cognitive engagement and exertion"
 id: pa-breaks-no-updating-inhibition-gains
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Twenty weeks of classroom PA breaks did not significantly improve children's updating or inhibition regardless of cognitive engagement or exertion level
+# Children's updating and inhibition did not differ after 20 weeks of three types of classroom PA breaks varying in cognitive engagement and exertion
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` ANCOVAs found no significant between-group differences in updating (p = .856) or inhibition (p = .507) after the intervention. [→ Egger Fabienne 2019](#egger-fabienne-2019)
+`q3 i?` ANCOVAs found no significant between-group differences in updating (p = .856) or inhibition (p = .507) after the intervention; there was no group without PA breaks, so whether breaks improve them at all was not tested. [→ Egger Fabienne 2019](#egger-fabienne-2019)
 
 ## Evidence
 

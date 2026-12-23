@@ -60,4 +60,4 @@ The project's guiding hypothesis is that computational thinking should be taught
 -
 
 ## Key Sources
-- Drawing on Kinship: Rurally Sustaining Computational Thinking Pathways. (2022). Presentation, Learning Design Wiki extraction. https://creativecommons.org/licenses/by/4.0/
+- Drawing on Kinship: Rurally Sustaining Computational Thinking Pathways. (2022). Presentation, Learning Design Wiki extraction.

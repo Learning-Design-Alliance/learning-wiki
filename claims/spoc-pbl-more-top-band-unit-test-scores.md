@@ -47,4 +47,4 @@ Chi-square comparison of score-band proportions between the two groups (n = 24 e
 ## Related Claims
 - [Fourth-year medical students taught with SPOC+PBL scored higher on a closed-book neurology unit test than students taught with LBL](spoc-pbl-higher-neurology-unit-test-scores.md) — related
 - [SPOC+PBL students reported higher satisfaction with teaching than LBL students across interest, participation, collaboration, interaction and clinical thinking dimensions](spoc-pbl-higher-teaching-satisfaction.md) — related
-- [The grade-level improvement under constructive alignment was significant mainly in the 'good' grade band, with a shift from low- to high-scoring bands](constructive-alignment-good-grade-band-shift.md) — related
+- [More students earned a 'good' grade in a cohort taught with constructive alignment than in the previous, traditionally taught cohort; differences in the other grade bands were not significant](constructive-alignment-good-grade-band-shift.md) — related

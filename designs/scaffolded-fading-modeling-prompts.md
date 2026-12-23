@@ -17,7 +17,7 @@ sources:
 # Scaffolded fading of explicit modeling prompts across a semester of guided labs
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A course-level design pattern in which lab guides early in the semester contain very explicit prompts for each modeling step (comparison, refinement, prediction), and later guides progressively fade this scaffolding to give students more freedom about when and how to model. The authors took "a scaﬀolding approach to developing student expertise" and rewrote all lab guides accordingly. This pattern is intended to move students from prompted engagement toward independent application of modeling practices, supported by preliminary evidence of internalization in later weeks.
@@ -37,7 +37,6 @@ A course-level design pattern in which lab guides early in the semester contain 
 - independent application of modeling to experiments
 
 ### Claims
-- [Preliminary Internalization Later Weeks](../claims/preliminary-internalization-later-weeks.md) [+W]
 
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): running its guided labs through the modeling steps—constructing a model, predicting, collecting data, comparing, and refining—with explicit prompts for each phase that fade across the semester

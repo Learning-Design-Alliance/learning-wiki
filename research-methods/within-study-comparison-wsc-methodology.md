@@ -83,7 +83,7 @@ A within-study comparison examines "whether and in what context nonexperimental 
 - Newman, D., Lazarev, V., & Zacamy, J. (2016). Comparing a Program Implemented Under the Constraints of an RCT and in the Wild. SREE Spring 2016 Conference. https://www.sree.org
 - Sternecker K, Schmitz C, Berndt M. (2026). Students’ Learning Outcomes in a Virtual Microscopic Online and Face-to-Face Anatomy Course: Cross-Over Comparative Study. JMIR Medical Education. https://doi.org/10.2196/82012
 - Diekhoff Torsten, Kainberger Franz, Oleaga Laura, Dewey Marc, Zimmermann Elke. (2020). Effectiveness of the clinical decision support tool ESR eGUIDE for teaching medical students the appropriate selection of imaging tests: randomized cross-over evaluation. European Radiology. https://doi.org/10.1007/s00330-020-06942-2
-- Ben Weidmann and Luke Miratrix. (2019). Lurking inferential monsters? Quantifying bias in non-experimental evaluations of school programs. Harvard Graduate School of Education working paper. https://www.google.com/search?q=Lurking+inferential+monsters+Quantifying+bias+in+non-experimental+evaluations+of+school+programs
+- Weidmann, B., & Miratrix, L. (2020). Lurking inferential monsters? Quantifying selection bias in evaluations of school programs. *Journal of Policy Analysis and Management, 40*, 964–986. [doi:10.1002/pam.22236](https://doi.org/10.1002/pam.22236)
 
 # Within-study comparison (WSC) methodology
 

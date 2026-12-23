@@ -42,7 +42,7 @@ A digital platform of short serious mini-games, each targeting one advertising l
 
 - [Mini Game Platform Raises Flow Enjoyment Perceived Learning](../claims/mini-game-platform-raises-flow-enjoyment-perceived-learning.md) [+M]
 - [An advertising literacy intervention increases adolescents' perceived dispositional advertising literacy and, through it, their motivation to critically reflect on advertising compared to no intervention](../claims/ad-literacy-intervention-raises-dispositional-literacy-and-critical-reflection.md) [+W]
-- [Perceived learning from the mini-game platform increased adolescents' motivation to critically reflect on advertising and to interact with the learning materials](../claims/perceived-learning-raises-motivations.md) [+W]
+- [Adolescents who felt they had learned more from an advertising literacy intervention reported more motivation to critically reflect on advertising and to interact with the learning materials](../claims/perceived-learning-raises-motivations.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

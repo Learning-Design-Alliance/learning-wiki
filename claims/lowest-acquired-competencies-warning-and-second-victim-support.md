@@ -70,5 +70,4 @@ Phase 1 descriptive ratings: the peer-support skill item scored mean 3.1, SD 1.3
 
 ## Related Claims
 - [Mentors rate psychological safety competencies as highly significant despite low trainee acquisition](high-significance-low-acquisition-gap.md) — a broader claim this one bears on
-- Institutional interventions to promote psychological safety competencies are rated as barely implemented yet highly significant — related
 - [Mentors perceive trainees' acquisition of psychological safety competencies during clinical internships as moderate to low, with skills weakest](mentor-rated-psychological-safety-competency-acquisition-moderate-low.md) — a broader claim this one bears on

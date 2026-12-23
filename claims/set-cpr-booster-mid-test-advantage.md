@@ -46,9 +46,7 @@ Between-group comparison (Mann-Whitney U test) in a quasi-experimental comparati
 
 ## Related Claims
 - [Both groups improved significantly from pre-test to post-test in overall learning trend, except for patient safety attitude](both-groups-overall-progress-except-attitude.md) — related
-- At pre-test the regular low-dose group scored higher on medical task performance, and stratification by education system showed no significant subgroup differences — related
 - [Residents with more than six resuscitation experiences scored higher on patient safety attitudes than those with fewer than five, with no significant differences on other outcomes](resuscitation-experience-patient-safety-attitude.md) — related
 - [Five months after the booster workshop, the SET-CPR group still scored significantly higher than the regular low-dose group on medical task performance and teamwork behavior performance](set-cpr-booster-post-test-retention.md) — related
 - [The SET-CPR group showed a statistically significant decline in medical task performance, team behavior performance, patient safety attitude, and time to deliver defibrillation between mid-test and post-test](set-cpr-skill-decline-mid-to-post.md) — related
-- Most students had received some CPR training and wanted to learn CPR, but fewer were willing to perform it — related
 - [Flipped learning and conventional learning show no significant difference in CPR skills retention 6 months after training in time to first chest compression or total chest compressions](flipped-learning-cpr-retention-no-difference-six-months.md) — related

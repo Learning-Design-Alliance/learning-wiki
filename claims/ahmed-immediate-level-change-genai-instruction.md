@@ -42,7 +42,7 @@ Visual analysis of Ahmed's session-level quiz percentages across baseline and in
 > "He exceeded criterion in Sessions 10–12, scoring 90% on each, yielding a clear change in level from a baseline mean of 0% to an intervention-phase mean of 67.5% (median shift: 0% → 70%)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed scores cannot come from the stated measure: five questions scored 0 or 1 can only give multiples of 20%, but the article reports 10%, 30%, 50% and 90% for single sessions.
 
 ## Related Claims
 - [Maintenance probes several weeks after intervention showed all three students performing at or above mastery without instructional support](genai-comprehension-gains-maintained-after-withdrawal.md) — related

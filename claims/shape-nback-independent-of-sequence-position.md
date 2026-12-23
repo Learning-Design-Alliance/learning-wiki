@@ -48,4 +48,3 @@ Session-by-session LMM model comparison in Experiment 1A found M1 best for both 
 - [Later sequence position worsens initial performance in low- and mid-level perceptual tasks (Experiment 1A)](anterograde-interference-initial-performance-exp1a.md) — related
 - [Experiment 2 replicates Vernier anterograde interference and Shape independence with no retrograde interference](exp2-vernier-interference-shape-independence.md) — related
 - [Later sequence position slows general learning rate in the face view discrimination task](sequence-position-slows-face-learning-rate.md) — related
-- Extreme-PGS subgroups show mostly parallel learning trajectories, with task exceptions: for N-Back the low-PGS group learned more and ultimately performed better than the high-PGS group — related

@@ -61,6 +61,5 @@ WWC systematic review of four studies meeting group design standards. Table 1 re
 - [KIPP charter middle schools produce positive, statistically significant test-score effects in reading, math, science, and social studies](kipp-middle-schools-positive-significant-achievement-effects.md) — a broader claim this one bears on
 - [Impacts of charter middle schools on achievement varied considerably across schools and students](charter-middle-school-impacts-varied-considerably.md) — related
 - [Prior research on KIPP suggested positive achievement impacts but was limited by small samples or methodological weaknesses](prior-kipp-research-limited-scope-and-methods.md) — a broader claim this one bears on
-- Students in single-discipline courses begin the year with higher achievement, roughly three or four points across subjects — related
 - [KIPP middle schools' positive effects extend to enrollment in 4-year college programs, not only middle school achievement](kipp-middle-schools-extend-effects-to-four-year-enrollment.md) — related
 - [KIPP charter school students outscore matched controls on homework time and achievement but not on self-report self-control items, illustrating reference bias across schools](kipp-self-report-reference-bias.md) — related

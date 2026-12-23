@@ -45,7 +45,5 @@ A between-subjects experiment with 30 pet dogs (10 per condition) in an A-not-B 
 
 
 ## Related Claims
-- Dogs in all conditions were more likely than chance to commit the perseveration error on the first test trial — related
-- Dogs learned to inhibit the perseveration error across the four test trials regardless of condition — related
 - [Scaffolding did not affect dogs' latency to solve the task or persistence in initial direction on the first test trial](scaffolding-no-effect-latency-direction-change-dogs.md) — related
 - [The study's results support natural pedagogy theory over simple social learning accounts of scaffolding](results-support-natural-pedagogy-over-social-learning.md) — related

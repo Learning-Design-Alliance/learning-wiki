@@ -50,7 +50,6 @@ Six-item University Lecture perception scale (α = 0.875) administered in the cr
 - [Students use online video lectures and textbooks significantly more frequently than university lectures, with 92.1% reporting often or always using OVL](ovl-tb-used-more-frequently-than-ul.md) — related
 - [Gender differences in AI perception scores appear only in the overall score and attitudes dimension, with males scoring higher](gender-differences-ai-perceptions-limited-dimensions.md) — related
 - [Female student teachers score significantly higher on performance goal orientation than male students, with no gender differences on the other dimensions](gender-performance-goal-orientation-females-higher.md) — related
-- Male participants rated TQM applicability higher than female participants in all scale dimensions — related
 - [Nursing students score higher on SOC meaningfulness than medical students; male students score higher on meaningfulness than female students](meaningfulness-subscale-group-differences.md) — related
 - [Students in a hybrid flipped medical terminology course rated all positive intrinsic motivation dimensions significantly above the neutral midpoint, with perceived tension significantly below it](positive-imi-hybrid-flipped-medical-terminology.md) — related
 - [Only one survey item showed a gender difference: females ranked prioritizing concepts to review more positively than males (97.8% vs 84.4%, p = 0.030).](gender-difference-prioritize-concepts-item.md) — related

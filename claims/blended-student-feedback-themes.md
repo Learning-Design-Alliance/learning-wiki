@@ -42,7 +42,7 @@ Thematic analysis with MAXQDA 2022 of free-text feedback; two researchers coded 
 > "Students in the blended-learning group proposed extending the course duration to provide additional practice opportunities and expanding the anatomical scope to include the neck, heart, leg veins, and pelvic organs."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The knowledge comparison prints p = 0.35, but its means, SDs and group sizes give p of about 0.63 two-sided; the conclusion (no significant difference) is unchanged.
 
 ## Related Claims
 - [Students most valued the safe simulated learning environment, hands-on practice, and learning EFAST indications in the curriculum](simulated-environment-valued-efast-training.md) — related

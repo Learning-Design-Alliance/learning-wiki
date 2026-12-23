@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Distractor analysis reveals significant conceptual learning during observation of the demonstration and during augmented-video instruction despite low total scores
-description: Distractor analysis reveals significant conceptual learning during observation of the demonstration and during augmented-video instruction despite low total scores
+title: "In one uncontrolled study of 21 physics students, answer errors about rotating frames fell after watching a demonstration, although correct answers did not rise significantly, and fell further after instruction with text and augmented videos"
+description: "In one uncontrolled study of 21 physics students, answer errors about rotating frames fell after watching a demonstration, although correct answers did not rise significantly, and fell further after instruction with text and augmented videos"
 id: distractor-analysis-hidden-conceptual-learning
 status: review
 generated:
@@ -28,11 +28,11 @@ sources:
     rigour: 1
 ---
 
-# Distractor analysis reveals significant conceptual learning during observation of the demonstration and during augmented-video instruction despite low total scores
+# In one uncontrolled study of 21 physics students, answer errors about rotating frames fell after watching a demonstration, although correct answers did not rise significantly, and fell further after instruction with text and augmented videos
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2`–`i3`
-> **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i2` The total number of errors decreased significantly from Predict (N = 3.05 ± 1.40) to Observe (N = 2.19 ± 1.29), a medium effect (Cohen's d = 0.64, p < 0.05). [→ S. Küchemann 2020](#s-kuchemann-2020)

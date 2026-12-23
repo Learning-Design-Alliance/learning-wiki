@@ -46,20 +46,7 @@ Publication bias assessment using funnel plot, Egger's regression intercept (t(1
 
 ## Related Claims
 - [Effort and monitoring judgments show a medium negative correlation (r = −.355) during learning](negative-effort-monitoring-correlation-meta-analysis.md) — related
-- [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — related
-- The text generation research field shows a small-study effect suggesting publication bias — related
-- No evidence of publication bias was found in the meta-analysis — related
-- A cluster-robust Egger-type test found no statistically detectable small-study effects, interpreted as absence of evidence rather than evidence of no publication bias — related
-- No evidence of publication bias, and extra-large-sample studies do not differ from the rest — related
 - [The pooled self-efficacy–partnership correlation appears robust to the file-drawer problem](publication-bias-robustness.md) — related
 - [Effort ratings correlate negatively with judgments of learning (r = −0.355), but the correlation disappears under a goal-driven interpretation of effort](negative-effort-jol-correlation-meta-analysis.md) — related
-- Publication-bias tests (Egger's test and trim-and-fill) indicate absence of publication bias for the overall effect and moderators — related
-- No evidence of dissemination bias was detected in the meta-analysis — related
-- No evidence of publication bias was detected in the pooled L2 gender-difference literature — related
-- No publication bias was detected among the studies included in the meta-analysis — related
-- Publication bias due to small study effects was limited, and sensitivity analyses supported Winsorizing an outlying effect size — related
-- Sensitivity and publication-bias analyses support the robustness of the pooled accuracy estimate — related
-- No significant publication bias was detected for the knowledge and skill outcomes — related
-- Publication bias tests provide mixed evidence but overall suggest bias is unlikely — related
 - [The pooled ToM training effect is robust to publication bias by fail-safe N and trim-and-fill analyses](tom-training-effect-robust-publication-bias.md) — related
 - [The pooled treatment effect is robust against publication bias (Fail-Safe N = 2,533; trim-and-fill adjusted CI overlaps observed CI)](publication-bias-robustness-early-disruptive-meta-analysis.md) — related

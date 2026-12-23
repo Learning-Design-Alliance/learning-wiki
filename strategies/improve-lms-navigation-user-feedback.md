@@ -17,7 +17,7 @@ sources:
 # Improve LMS navigation by adding missing features and simplifying navigation structure based on user feedback
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The article proposes guidelines to improve Moodle's usability based on user feedback. Suggestions include adding video tutorials for novice users, enabling/disabling links according to user requirements, including a helpful site map, highlighting important navigations, providing a fixed menu on the left side, minimizing text and links in the navigation block, adding a help feature, decreasing steps for various sections, and providing access to all pages from the HOME menu. The authors state "Navigation structure should be improved by providing access to all pages from HOME menu, and buttons should be provided according to recently used history."
@@ -42,12 +42,10 @@ The article proposes guidelines to improve Moodle's usability based on user feed
 
 ## Claims
 
-- [Ease of navigation correlates strongly with satisfaction about navigation design and efficiency of performing tasks](../claims/ease-navigation-correlates-satisfaction-efficiency.md) [+W]
+- [Users who rate Moodle as easy to navigate also report more satisfaction with its navigation design and more efficient task performance](../claims/ease-navigation-correlates-satisfaction-efficiency.md) [+W]
 - [Moodle lacks several navigational features identified as essential: back to top link, site map, proper help, powerful search, and shortcut keys](../claims/moodle-missing-navigational-features.md) [+W]
 - [Users identified seven unique navigation problems in Moodle through subjective feedback](../claims/moodle-seven-unique-navigation-problems.md) [+W]
 - [All seven navigation factors of the framework correlate positively with ease of navigation and satisfaction about navigation design](../claims/seven-navigation-factors-correlate-ease-satisfaction.md) [+W]
-- [Some missing checklist items represented important usability aspects, notably the absence of search functionality on the site](../claims/missing-search-functionality-usability-gap.md) [+W]
-- [Most students found all four Moodle tasks easy to perform in lab-based usability testing](../claims/students-found-moodle-tasks-easy.md) [+W]
 - [Teachers found quiz creation difficult while other Moodle tasks were easy](../claims/teachers-quiz-creation-difficult.md) [+W]
 
 ## Related Strategies

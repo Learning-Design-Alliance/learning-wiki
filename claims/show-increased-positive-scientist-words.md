@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The role model show increased positive words and reduced negative words used to describe scientists
-description: The role model show increased positive words and reduced negative words used to describe scientists
+title: "Children used more positive and fewer negative words to describe scientists after a role model show than before it"
+description: "Children used more positive and fewer negative words to describe scientists after a role model show than before it"
 id: show-increased-positive-scientist-words
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The role model show increased positive words and reduced negative words used to describe scientists
+# Children used more positive and fewer negative words to describe scientists after a role model show than before it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -46,6 +46,6 @@ Pre/post questionnaire word-association task: students gave three words describi
 
 
 ## Related Claims
-- [The show increased the 'helpful' perception of science and engineering for both boys and girls](show-increased-helpful-perception.md) — related
-- [The show reduced 'crazy', 'nerdy' and 'evil' stereotypes of scientists, with a larger reduction among girls](show-reduced-nerdy-crazy-evil-stereotypes.md) — related
-- [The show reduced the 'clever' perception of scientists for girls and boys, with a greater reduction among girls](show-reduced-clever-perception.md) — related
+- [Boys and girls used 'helpful' and 'important' more often to describe scientists and engineers after a role model show than before it](show-increased-helpful-perception.md) — related
+- ['Crazy', 'nerdy' and 'evil' words for scientists were less common after a role model show than before it, with a larger drop among girls](show-reduced-nerdy-crazy-evil-stereotypes.md) — related
+- ['Clever' words for scientists were less common after a role model show than before it, with a larger drop among girls](show-reduced-clever-perception.md) — related

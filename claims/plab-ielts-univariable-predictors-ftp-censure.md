@@ -46,7 +46,6 @@ Observational survival analysis linking GMC fitness to practise, PLAB and IELTS 
 
 
 ## Related Claims
-- Older age at registration and higher IELTS reading scores distinguish doctors censured for purely non-clinical (professionalism) concerns from those censured with a clinical component — related
 - [Male sex, higher IELTS speaking score and lower PLAB part 2 first-attempt score are independent multivariable predictors of eventual fitness to practise censure in PLAB international medical graduates](multivariable-independent-predictors-censure.md) — related
 - [Simulated PLAB attempt restrictions would prevent only small absolute numbers of censures: the proposed four-attempt limit reduces risk by roughly two censures per 5 years, and restricting to first-attempt passes only would approximately halve the censure rate](plab-attempt-limits-simulation-nnr.md) — related
 - [Multiple resits of PLAB part 1 (four or more attempts) and part 2 (three or more attempts) independently increase the risk of eventual fitness to practise censure](plab-resits-increase-censure-risk.md) — related

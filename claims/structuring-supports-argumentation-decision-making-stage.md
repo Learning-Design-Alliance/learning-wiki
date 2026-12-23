@@ -47,6 +47,6 @@ Qualitative discourse analysis of the Decision-making Stage discussions and pres
 
 ## Related Claims
 - [Scaffolded and unscaffolded groups showed few differences in knowledge of flu symptoms, home resources and self-care medicines during the Inquiry Stage](few-group-differences-inquiry-stage-knowledge.md) — related
-- [Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process and better argumentation in the scaffolded group](self-peer-assessment-inquiry-process-scaffolded-advantage.md) — related
+- [Self- and peer-assessment showed no big differences between groups, though the scaffolded group was rated higher on its inquiry process and its decision-making argumentation](self-peer-assessment-inquiry-process-scaffolded-advantage.md) — related
 - [Scaffolded student teachers were more effective in searching for information for their presentation, while the unscaffolded group had difficulties finding relevant information](scaffolding-improves-information-seeking-in-collaborative-inquiry.md) — related
 - [Open inquiry enhances students' science literacy and related skills such as environmental literacy, argumentation, autonomy and reflection](open-inquiry-science-literacy-skills.md) — a broader claim this one bears on

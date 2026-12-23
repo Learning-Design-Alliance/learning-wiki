@@ -46,11 +46,9 @@ Descriptive statistics by year of study (Table 1, N = 927). The article reports 
 
 ## Related Claims
 - [All student groups preferred explicit over implicit grammar instruction](efl-students-prefer-explicit-over-implicit-grammar-instruction.md) — reports the opposite
-- EFL students across all years of study prefer having grammar included as part of their lessons and course books — related
 - [Focus on form was the least preferred method of grammar instruction regardless of year of study](fonf-least-preferred-grammar-instruction.md) — related
 - [Prep School and undergraduate students differed significantly on overall beliefs, MFI-FFI and FonF-FonFs, but not on implicit-explicit or inductive-deductive preferences](prep-undergrad-belief-differences-mixed-across-constructs.md) — related
 - [Academic status shows a significant overall association with classification accuracy, but sex does not; individual status contrasts are exploratory](academic-status-omnibus-sex-null-ethical-judgment.md) — related
 - [All student groups preferred deductive over inductive grammar instruction](efl-students-prefer-deductive-over-inductive-grammar-instruction.md) — related
 - [SDL and SRL are developmental processes: senior students show more self-directed and self-regulated learning across several reviewed studies](sdl-srl-developmental-processes-pbl.md) — related
-- Median Alpha scores increase each year of high school, by about 15, 10 and 4 points across the successive year intervals — related
 - [First-year dental students showed higher preference for distance learning than their senior students](year-of-study-influences-distance-learning-preference.md) — related

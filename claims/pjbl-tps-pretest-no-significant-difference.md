@@ -47,10 +47,7 @@ Pre-test comparison in the same quasi-experimental control-group study: before t
 ## Related Claims
 - [The PjBL-TPS group outperformed the control group on the fluency, flexibility, and elaboration post-tests](pjbl-tps-fluency-flexibility-elaboration-gains.md) — related
 - [The PjBL-TPS course produced significantly higher post-course creative thinking scores than traditional teaching](pjbl-tps-higher-posttest-creative-thinking.md) — related
-- VLI and TCI groups did not differ significantly in creative thinking before instruction — possibly the same claim (merge candidate)
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
-- The two groups did not differ significantly in writing quality before the treatment — related
-- Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension — related
 - [The contextual and structural groups were statistically equivalent on the pretest before instruction](pretest-equivalence-contextual-structural-groups.md) — related
 - [Experiment and control groups did not differ significantly on pre-test scores before the critical thinking treatment](pretest-equivalence-nursing-critical-thinking-groups.md) — related
 - [High and low CT groups showed comparable prior coding knowledge before the AICA intervention](comparable-prior-knowledge-high-low-ct.md) — related

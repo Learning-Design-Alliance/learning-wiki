@@ -46,9 +46,7 @@ Correlation analysis of the 167 matched student–patient dyads. The entry repor
 
 ## Related Claims
 - [Students' General Clinical Skills competence correlates moderately with patients' Assurance and Interpersonal Relationships perceptions](general-clinical-skills-correlate-assurance-relationships.md) — related
-- Total competence score correlates strongly with total care perception (r = 0.812), with Assurance and Interpersonal Relationships showing the strongest subscale correlations — related
 - [Students' Patient Care competence shows the strongest associations with patients' Assurance and Interpersonal Relationships perceptions](patient-care-competence-correlates-assurance-relationships.md) — related
 - [Technical and cognitive competencies (Clinical Biomedical Knowledge, Critical Thinking and Reasoning, Lifelong Learning) show weaker links with patients' care perceptions](technical-competencies-weaker-links-patient-perceptions.md) — related
-- All NEBPPR subscales correlate positively with PCC competency subscales and total scores, strongest for NEBPPR Total and PCC Total — related
 - [A moderate positive correlation exists between professional competency and caring perception scores](moderate-positive-correlation-competency-caring.md) — related
 - [Nursing students rate their overall competence slightly below the scale midpoint while patients rate the care received well below its midpoint, suggesting a perceptual gap](student-competence-patient-care-perceptual-gap.md) — related

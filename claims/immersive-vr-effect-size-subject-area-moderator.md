@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The effect of immersive virtual reality on academic achievement was largest in occupational safety (d = 2.124) and STEM (d = 0.700) among subject areas
-description: The effect of immersive virtual reality on academic achievement was largest in occupational safety (d = 2.124) and STEM (d = 0.700) among subject areas
+title: "Among subject areas, immersive virtual reality had its largest point estimates on academic achievement in occupational safety (d = 2.124, not distinguishable from zero) and STEM (d = 0.700), each from two studies"
+description: "Among subject areas, immersive virtual reality had its largest point estimates on academic achievement in occupational safety (d = 2.124, not distinguishable from zero) and STEM (d = 0.700), each from two studies"
 id: immersive-vr-effect-size-subject-area-moderator
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# The effect of immersive virtual reality on academic achievement was largest in occupational safety (d = 2.124) and STEM (d = 0.700) among subject areas
+# Among subject areas, immersive virtual reality had its largest point estimates on academic achievement in occupational safety (d = 2.124, not distinguishable from zero) and STEM (d = 0.700), each from two studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` The highest effect size values based on subject area were in occupational safety (d = 2.124) and STEM (d = 0.700). [→ Akgün and & Atıcı 2022](#akgun-and-atc-2022)
+`q3 i3` The highest effect size values based on subject area were in occupational safety (d = 2.124) and STEM (d = 0.700), each from only two studies; the occupational safety interval includes zero (95% CI -1.233 to 5.482). [→ Akgün and & Atıcı 2022](#akgun-and-atc-2022)
 `q3 i2` Positive effect sizes were also determined in foreign language (d = 0.473), science, mathematics and health. [→ Akgün and & Atıcı 2022 (2)](#akgun-and-atc-2022-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Muhterem Akgün & Bünyamin Atıcı. (2022). The Effects of Immersive Virtual Re
 
 `q3 · i3` · `quant-synthesis · r2`
 
-Moderator analysis by subject area across the 31 studies, computed with a random-effects model after heterogeneity was detected (Qbetween = 70.666). Occupational safety showed the highest value (d = 2.124), followed by STEM (d = 0.700).
+Moderator analysis by subject area across the 31 studies, computed with a random-effects model after heterogeneity was detected (Qbetween = 70.666). Occupational safety showed the highest value (d = 2.124, k = 2, 95% CI -1.233 to 5.482), followed by STEM (d = 0.700, k = 2, 95% CI 0.418 to 0.981).
 
 > "It has been determined that the highest effect size values based on the subject area were in the fields of occupational safety (d = 2.124) and STEM (d = 0.700)."
 
@@ -61,7 +61,7 @@ Same subject-area moderator analysis; positive but smaller effect sizes were pri
 > "Positive effect sizes were also determined in the fields of foreign language (d = 0.473), Science (d = 0.363), Mathematics (d = 0.156), Health (d = 0.258)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 prints some confidence limits that cannot be right, apparently with minus signs lost: mathematics 0.156 [0.765, 0.454] has a lower limit above its upper limit.
 
 ## Related Claims
 - [The effect of immersive virtual reality on academic achievement was highest at secondary school (d = 0.617), university (d = 0.612) and high school (d = 0.502)](immersive-vr-effect-size-grade-level-moderator.md) — related

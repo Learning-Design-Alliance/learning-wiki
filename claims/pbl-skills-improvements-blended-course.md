@@ -47,7 +47,5 @@ Authors' observational report of the 2013 blended PBL course with 68 senior medi
 ## Related Claims
 - [Students were initially hesitant about student-led interactive sessions, with tutorial attendance 5% lower than traditional lecture delivery before engagement rose](initial-student-hesitancy-pbl-sessions.md) — related
 - [Blended PbL students attend fewer lectures on site but watch more lecture videos than conventional PbL students](bpbl-shifts-lecture-attendance-to-videos.md) — related
-- [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
-- Students and tutors positively welcomed the blended PBL course and used PBL strategies to resolve implementation issues — related
 - [Communication areas that were not taught, or taught inconsistently between lecturers, remained insufficient after the course](untaught-communication-items-remained-insufficient.md) — related
 - [I-PBL implementation improved engagement metrics: attendance rose 7%, milestone completion rose 15%, and experience ratings improved from 3.5 to 4.5](ipbl-engagement-metrics-improvements.md) — related

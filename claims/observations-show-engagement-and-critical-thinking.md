@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Classroom observations indicated that advertising film activities promoted participation and skills such as analysis, synthesis, and evaluation
-description: Classroom observations indicated that advertising film activities promoted participation and skills such as analysis, synthesis, and evaluation
+title: "Classroom observers reported active participation and reasoning such as analysis and evaluation during advertising film activities"
+description: "Classroom observers reported active participation and reasoning such as analysis and evaluation during advertising film activities"
 id: observations-show-engagement-and-critical-thinking
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# Classroom observations indicated that advertising film activities promoted participation and skills such as analysis, synthesis, and evaluation
+# Classroom observers reported active participation and reasoning such as analysis and evaluation during advertising film activities
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -41,8 +41,7 @@ Qualitative thematic analysis of semi-structured classroom observations of the e
 > "Other observers agreed that the activities encouraged skills such as analysis, synthesis, and evaluation, supporting the development of critical thinking. G2 emphasized, "The activities supported students' reasoning skills, such as analysis and evaluation.""
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed degrees of freedom (20 and 40) do not fit the stated 22 students per class (21 and 42).
 
 ## Related Claims
-- [Seventh-graders' critical thinking skills scores rose significantly from pretest to posttest after advertising film-supported activities, in one uncontrolled pre-post study (η² = 0.84)](advertising-film-activities-raise-ctss-posttest.md) — related
-- A structured 12-week program using 12 selected advertising films was implemented in weekly 2-hour sessions — related
+- [Seventh-graders' self-rated critical thinking rose from pretest to posttest over 12 weeks of advertising film-supported activities (within-group η² = 0.84)](advertising-film-activities-raise-ctss-posttest.md) — related

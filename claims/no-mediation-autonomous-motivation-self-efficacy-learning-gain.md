@@ -87,4 +87,3 @@ Even with both mediators in the standardized model, "condition had a significant
 - [Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.](sdl-and-am-partially-mediate-fc-pa.md) — related
 - [Self-efficacy partially mediates the relationship between autonomous motivation and innovative teaching](self-efficacy-partially-mediates-motivation-innovation.md) — related
 - [A chained indirect effect through self-directed learning ability then autonomous motivation significantly transmits the flipped classroom effect on physical activity.](chained-sdl-then-am-indirect-effect.md) — related
-- Change in self-efficacy was significantly related to learning performance in the mediation model — reports the opposite

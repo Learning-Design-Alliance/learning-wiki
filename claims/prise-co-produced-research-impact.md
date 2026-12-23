@@ -45,7 +45,6 @@ Case evidence from the 2016/17 MUSICS cohort at a girls' school in an area of pa
 
 
 ## Related Claims
-- Three years after participating, PRiSE students report lasting beneficial experiences they draw upon in subsequent education — related
 - [PRiSE participation moderately increases physics aspirations and confirms or maintains already-high STEM aspirations, with 80 ± 8% of students reporting positive influence](prise-aspirations-physics-stem.md) — related
 - [PRiSE students undertake physics and STEM degrees at significantly higher rates than national statistics for A-Level physics students](prise-physics-stem-degree-destinations.md) — related
 - [Teachers and schools are positively affected by PRiSE participation across eight areas, including knowledge, confidence, pedagogy, and university relationships](prise-teacher-school-impacts.md) — related

@@ -46,5 +46,4 @@ Descriptive comparison of per-feature human-machine agreement on the 100 sampled
 
 ## Related Claims
 - [gpt-4.1-mini can detect stereotypical features in AI-generated scientist images with 79% average human-machine agreement on the same 100 images](gpt-mini-detects-dast-stereotypes-79-mha.md) — related
-- Machine scoring of an additional 1,000 Midjourney images replicates the stereotype pattern (lab coat 97%, eyeglasses 95%, male gender 82%, Caucasian 67%) — related
 - [Generative AI (Midjourney v 6.1) produces stereotypical images of scientists, with lab coat in 97%, eyeglasses in 97%, male gender in 81% and Caucasian in 85% of the 100 human-scored images](midjourney-scientist-images-stereotyped-dast.md) — related

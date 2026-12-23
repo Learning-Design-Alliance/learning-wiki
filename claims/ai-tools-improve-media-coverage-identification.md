@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "AI tool training significantly improved students' identification of the nature of media coverage"
-description: "AI tool training significantly improved students' identification of the nature of media coverage"
+title: "Students' identification of the nature of media coverage rose significantly from pre-test to post-test after AI tool training, in one uncontrolled pre-post study"
+description: "Students' identification of the nature of media coverage rose significantly from pre-test to post-test after AI tool training, in one uncontrolled pre-post study"
 id: ai-tools-improve-media-coverage-identification
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# AI tool training significantly improved students' identification of the nature of media coverage
+# Students' identification of the nature of media coverage rose significantly from pre-test to post-test after AI tool training, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -41,11 +41,11 @@ McNemar tests on nature-of-media-coverage identification. DW rose from 22 (40%) 
 > "Both DW and BBC channels: The number of the correct responses was 39 (that is, 35.45%) before using AI tools in media content analysis. It increased to 74 (that is, 67.27%) after using the AI tools. McNemar test value is 24.01"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables and figures disagree: combined counts are not the sums of the two channels (topic 31 + 21 = 52 but 60 printed; language 41 + 18 = 59 but 69 printed), the BBC table counts differ from Figures 3 and 4 (topic 21 against 29), a table row prints 334 wrong responses for 55 students, and target audience after training is 74 in Figure 6 but 85 in Table 3.
 
 ## Related Claims
-- [AI tool training significantly improved students' identification of active forces in media programs](ai-tools-improve-active-forces-identification.md) — related
+- [Students' identification of active forces in media programs rose significantly from pre-test to post-test after AI tool training, in one uncontrolled pre-post study](ai-tools-improve-active-forces-identification.md) — related
 - [Students' assessment of balance in media presentation rose significantly from pre-test to post-test after AI tool training, in one uncontrolled pre-post study](ai-tools-improve-balance-assessment.md) — related
 - [Overall media content analysis scores rose from pre-test to post-test after AI tool training, in one uncontrolled pre-post study of mass communication students, with large reported Cohen's d values](ai-tools-improve-media-content-analysis-performance.md) — a broader claim this one bears on
-- [AI tool training significantly improved students' identification of the nature of media topics](ai-tools-improve-media-topic-identification.md) — related
-- [AI tool training significantly improved students' identification of target audiences, an inferentially demanding skill](ai-tools-improve-target-audience-identification.md) — related
+- [Students' identification of the nature of media topics rose significantly from pre-test to post-test after AI tool training, in one uncontrolled pre-post study](ai-tools-improve-media-topic-identification.md) — related
+- [Students' identification of target audiences rose significantly from pre-test to post-test after AI tool training, in one uncontrolled pre-post study](ai-tools-improve-target-audience-identification.md) — related

@@ -46,4 +46,4 @@ Cross-case synthesis of the three case descriptions, reporting qualitatively tha
 
 ## Related Claims
 - [Student hat activities and planning-reflection tools support teachers' curricular sensemaking, content understanding, and empathy with student experiences](student-hat-planning-tools-support-sensemaking.md) — related
-- [All 35 reviewed studies used models or modeling, and curriculum without PD support yielded worse outcomes than older curriculum with none](pd-models-and-curriculum-support.md) — related
+- [All 35 reviewed studies used models or modeling; in one quasi-experiment, students whose teachers used a new curriculum without PD scored below those on the older curriculum](pd-models-and-curriculum-support.md) — related

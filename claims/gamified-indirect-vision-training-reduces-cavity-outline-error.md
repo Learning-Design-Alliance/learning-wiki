@@ -43,9 +43,9 @@ Parallel-group randomized controlled trial (n = 68; 34 per group) at a preclinic
 > "Statistically significant reductions in percentage error were observed in four of the six parameters (66.7%) favoring the training group: molar average error (9.2 vs. 5.41; p = 0.015), premolar right error (8.45 vs. 5.23; p = 0.012)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text calls U = 420, p = 0.053 the overall average error, but Table 2 gives it for the premolar average (total error p = 0.013); CADEP is scored 0 = appropriate to 2 = inappropriate, yet higher scores are reported as better.
 
 ## Related Claims
 - [Total cavity outline error is significantly lower in the gamified training group than in the control group](gamified-training-lower-total-error.md) — related
-- [Overall average cavity outline error is lower in the gamified training group, but the difference is only borderline significant](overall-average-error-borderline-significant.md) — related
+- [Premolar average cavity outline error was lower in the gamified training group than in the control group, but the difference was not statistically significant (p = 0.053)](overall-average-error-borderline-significant.md) — related
 - [Premolar left cavity outline error does not differ significantly between gamified training and control groups](premolar-left-error-null-result.md) — related

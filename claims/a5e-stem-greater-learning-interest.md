@@ -66,8 +66,8 @@ LSD post-hoc comparison of the A-5E-STEM class (6A3) and 5E-STEM class (6A4) on 
 
 
 ## Related Claims
-- [Teaching science using the A-5E-STEM model yielded higher learning achievements than 5E-STEM and conventional didactic methods](a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) — related
-- [A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods](a5e-stem-greater-learning-attention.md) — related
+- [A sixth-grade class taught with the A-5E-STEM model scored higher on a science unit posttest than classes taught with 5E-STEM or conventional didactic methods](a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) — related
+- [A class taught with A-5E-STEM reported greater learning attention than a 5E-STEM class, which reported more than a conventional didactic class](a5e-stem-greater-learning-attention.md) — related
 - [Students taught with A-5E-STEM rated their higher-order thinking (collaboration tendency, critical thinking awareness, problem-solving tendency) higher than students taught with 5E-STEM or conventional didactic methods](a5e-stem-greater-higher-order-thinking-skills.md) — related
-- [A-5E-STEM raised learning relevance, confidence, and satisfaction, whereas 5E-STEM did not differ from conventional didactic methods](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — related
+- [A class taught with A-5E-STEM reported greater learning relevance, confidence and satisfaction than 5E-STEM and conventional didactic classes, which did not differ from each other](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — related

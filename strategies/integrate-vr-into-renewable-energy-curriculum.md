@@ -17,7 +17,7 @@ sources:
 # Integrate VR technology into the higher-education renewable energy curriculum
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 Based on the finding that VR-based learning significantly outperformed conventional methods on both outcome measures, the article recommends that "Higher education institutions need to consider the integration of VR technology into the renewable energy curriculum to improve the quality and effectiveness of learning." The strategy positions immersive tours as a complement to lectures for teaching complex technical concepts where site access is limited.
@@ -44,7 +44,6 @@ Based on the finding that VR-based learning significantly outperformed conventio
 - [Gains in conceptual understanding and learning motivation were strongly positively correlated in the VR group](../claims/understanding-motivation-positive-correlation-vr.md) [+M]
 - [A VR tour of renewable energy installations produced significantly larger learning-motivation gains than conventional instruction](../claims/vr-tour-improves-learning-motivation.md) [+M]
 - [A VR tour of renewable energy installations produced significantly larger conceptual-understanding gains than conventional lecture-based instruction](../claims/vr-tour-improves-renewable-energy-conceptual-understanding.md) [+M]
-- [Most VR-group students reported the tour as immersive, confidence-building, and helpful for visualising abstract concepts](../claims/vr-tour-qualitative-feedback-themes.md) [+W]
 
 ## Related Strategies
 

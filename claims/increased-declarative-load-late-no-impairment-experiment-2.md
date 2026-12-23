@@ -52,4 +52,3 @@ Experiment 2: 105 undergraduates; the cued-recall group studied and was tested o
 - [An intervening declarative cued-recall task placed late in finger-tapping training does not reduce the post-rest performance gain (Experiment 1)](late-declarative-task-no-impairment-experiment-1.md) — possibly the same claim (merge candidate)
 - [No significant association exists between intervening-task performance and post-rest motor gain in any experiment](no-association-declarative-performance-motor-gain.md) — related
 - [The timing of acute exercise relative to learning modulates memory consolidation](acute-exercise-timing-memory.md) — related
-- Neither consolidation-disruption nor breakdown-of-inhibition hypotheses are supported for the finger-tapping task; only tenuous support exists for the resource hypothesis — a broader claim this one bears on

@@ -49,7 +49,6 @@ Narrative synthesis attributing this conclusion to a cited meta-analysis (Han et
 - [Early adopters use immersive VR simulation primarily to teach cognitive skills, with psychomotor skill teaching limited by haptic technology](vr-simulation-teaches-cognitive-skills-limited-psychomotor.md) — related
 - [Moulage is rated an important contributor to immersion and engagement in simulation, with VR delivery showing human-interaction trade-offs](moulage-immersion-engagement-contribution.md) — related
 - [Uptake of immersive VR training is limited by health-related headset unsuitability while AR achieves full uptake](immersive-vr-uptake-health-limits.md) — related
-- AI-enhanced VR platforms offer immersive learning environments in three-dimensional space — related
 - [Immersive procedural training in VR shows a significant medium positive effect on learning outcomes compared to less immersive environments (Hedges' g = 0.58)](ivr-procedural-training-medium-positive-effect.md) — related
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
 - [Extended immersive ward-based simulation may improve preparedness and self-confidence of nursing students](immersive-ward-simulation-improves-preparedness.md) — related

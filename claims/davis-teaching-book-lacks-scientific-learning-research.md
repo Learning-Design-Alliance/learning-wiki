@@ -46,4 +46,3 @@ Reviewer's evaluative judgment of Davis' Technique of Teaching (Macmillan, New Y
 
 ## Related Claims
 
-- The reviewer argues that general teaching-technique manuals of his era make little or no use of the psychological facts available from measurement-based studies of school subjects — possibly the same claim (merge candidate)

@@ -48,5 +48,4 @@ Review synthesis of validation studies of gamified assessment tasks. The review 
 ## Related Claims
 - [Gamification boosts participant motivation and engagement, and gamelike training tasks can increase training trial completion and accuracy in children with ADHD](gamification-increases-motivation-and-engagement.md) — related
 - [Mixed-domain measurement is a recurring validity problem for gamified cognitive tests, as when Space Code's correlations proved unstable across studies](mixed-domain-measurement-problem-gamified-tests.md) — related
-- Both interns and expert surgeons rated the gamified test as relevant and acceptable, though the Dotto game was perceived as very to extremely difficult — related
 - [Spatial orientation skills can be measured reliably with a gamified virtual-environment battery, with average test–retest reliability r = 0.74](vr-battery-reliably-measures-spatial-orientation.md) — related

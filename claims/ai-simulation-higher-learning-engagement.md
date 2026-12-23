@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The experimental group showed significant group effects on emotional, behavioral, and cognitive learning engagement
-description: The experimental group showed significant group effects on emotional, behavioral, and cognitive learning engagement
+title: "Nursing students in multimodal AI-supported simulation reported higher emotional, behavioral and cognitive engagement than those in conventional role-play"
+description: "Nursing students in multimodal AI-supported simulation reported higher emotional, behavioral and cognitive engagement than those in conventional role-play"
 id: ai-simulation-higher-learning-engagement
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The experimental group showed significant group effects on emotional, behavioral, and cognitive learning engagement
+# Nursing students in multimodal AI-supported simulation reported higher emotional, behavioral and cognitive engagement than those in conventional role-play
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -45,7 +45,7 @@ ANCOVA on the 15-item University Student Engagement Inventory, with each 5-item 
 
 
 ## Related Claims
-- [ODST yielded significantly higher post-intervention behavioral, emotional, and cognitive engagement than conventional instruction](odst-engagement-dimensions-gains.md) — a narrower finding that bears on this claim
+- [Grade 7 EFL learners in an online digital storytelling class reported higher behavioral, emotional and cognitive engagement than a class given conventional instruction](odst-engagement-dimensions-gains.md) — a narrower finding that bears on this claim
 - [In one quasi-experiment in EFL writing classes, students given AI-peer integrated feedback reported higher posttest cognitive engagement than students given conventional peer feedback](ai-peer-feedback-higher-cognitive-engagement.md) — related
 - [Combining synchronous online discussion with online flipped learning yields an interaction effect on behavioral and cognitive engagement](synchronous-flipped-interaction-engagement.md) — related
 - [Survey measures of peer interaction, student–teacher interaction, and course satisfaction showed no statistically significant difference between the MIM and AOD groups](mim-aod-no-survey-emotional-difference.md) — related

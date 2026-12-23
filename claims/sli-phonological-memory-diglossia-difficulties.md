@@ -47,4 +47,3 @@ Cross-sectional study comparing 50 children with Speech and Language Impairments
 ## Related Claims
 - [Children with language or attention disorders and second-language learners are more impaired by noise in speech perception than age-matched controls](vulnerable-children-more-noise-impaired-speech-perception.md) — related
 - [ASTM improves speech perception at high frequencies (4,000 and 3,000 Hz) in preschool children with SLI beyond both control groups](astm-improves-speech-perception-high-frequencies.md) — related
-- Working memory is sensorimotor in nature, with parallel modality effects in sign language and speech-based rehearsal — related

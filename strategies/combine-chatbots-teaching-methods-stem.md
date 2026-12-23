@@ -39,7 +39,7 @@ The article recommends pairing educational chatbots with established teaching me
 
 ## Claims
 
-- [Chatbot-based learning environments act as drivers of student engagement and instruments for educational inclusiveness](../claims/chatbot-environments-engagement-inclusiveness.md) [+W]
+- [A literature review reports that chatbot-based learning environments are seen as drivers of student engagement and instruments for educational inclusiveness](../claims/chatbot-environments-engagement-inclusiveness.md) [+W]
 - [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](../claims/chatbots-continuous-interaction-tailored-feedback.md) [+W]
 - [Educational chatbots provide targeted, immediate assistance and constant access to online STEM content at any time](../claims/chatbots-targeted-immediate-assessment-stem.md) [+W]
 

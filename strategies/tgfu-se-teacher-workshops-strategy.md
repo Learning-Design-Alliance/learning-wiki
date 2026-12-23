@@ -17,7 +17,7 @@ sources:
 # Hold teaching workshops and pre-service programs so PE teachers learn to integrate TGfU into the SE model
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 3 studies (3 causal), `q2` · 2 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (3 causal), `q2` · 2 of 3 report an effect size
 
 ## Description
 The authors' implementation recommendation following the findings: "we suggest that schools hold teaching workshops for PE teachers to learn how to integrate TGfU into the SE model to improve the learning effect in PE lessons." They also recommend that "the TGfU, SE, and TGfU-SE models should be incorporated into pre-service PE teacher education programs" to build pre-service teachers' professional teaching competence in the models.
@@ -40,11 +40,10 @@ The authors' implementation recommendation following the findings: "we suggest t
 
 ## Claims
 
-- [Hybrid TGfU-SE improved learning motivation more than TGfU alone in junior high physical education](../claims/tgfu-se-better-learning-motivation-tgfu.md) [+M]
-- [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](../claims/tgfu-se-better-sport-enjoyment-tgfu.md) [+M]
-- [TGfU-SE improved game performance only in decision-making, while skill execution and support showed no significant difference from TGfU](../claims/tgfu-se-game-performance-decision-making-only.md) [+M]
-- [Video-based fidelity checks indicated both teachers implemented TGfU and TGfU-SE with all fit means above 0.80](../claims/tgfu-se-model-fidelity-checks.md) [~W]
-- [TGfU-SE improved responsibility more than TGfU on effort, self-direction, helping others and following class rules, but not on respect for others or cooperation](../claims/tgfu-se-responsibility-mixed-components.md) [+M]
+- [Junior high classes taught with hybrid TGfU-SE reported higher learning motivation after 10 weeks of physical education than classes taught with TGfU alone](../claims/tgfu-se-better-learning-motivation-tgfu.md) [+M]
+- [Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components](../claims/tgfu-se-better-sport-enjoyment-tgfu.md) [+M]
+- [Junior high classes taught with TGfU-SE made better decisions in games than classes taught with TGfU alone, but did not differ significantly in skill execution or support](../claims/tgfu-se-game-performance-decision-making-only.md) [+M]
+- [Junior high classes taught with TGfU-SE reported more effort, self-direction, helping others and following class rules than classes taught with TGfU alone, but not more respect for others or cooperation](../claims/tgfu-se-responsibility-mixed-components.md) [+M]
 
 ## Related Strategies
 

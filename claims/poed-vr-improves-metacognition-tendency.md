@@ -46,8 +46,8 @@ One-way ANCOVA on a five-item 5-point Likert metacognition tendency questionnair
 
 
 ## Related Claims
-- [The POED-based VR approach improved eighth graders' chemistry learning achievement more than the POEE-based VR approach](poed-vr-better-chemistry-achievement-than-poee.md) — related
+- [Eighth graders in a class using POED-based VR scored higher on a chemistry achievement test than a class using POEE-based VR](poed-vr-better-chemistry-achievement-than-poee.md) — related
 - [The POED-based VR approach improved students' problem-solving tendency more than the POEE-based VR approach](poed-vr-improves-problem-solving-tendency.md) — related
-- [POED diagnostic feedback led students to read supplementary materials after incorrect answers and then answer correctly, while POEE students repeated errors](poed-diagnostic-feedback-drives-supplementary-material-use.md) — related
-- [Chatbot-guided feedback SRL improved university students' meta-cognition tendency and self-regulated learning more than conventional SRL](srl-cgf-improves-metacognition-and-srl.md) — related
+- [Students given POED two-tier diagnostic feedback read supplementary materials after incorrect answers and then answered correctly, while POEE students tended to retry and repeat errors](poed-diagnostic-feedback-drives-supplementary-material-use.md) — related
+- [University students in a class using self-regulated learning with chatbot-guided feedback rated their meta-cognition tendency and self-regulated learning higher than a class using conventional self-regulated learning](srl-cgf-improves-metacognition-and-srl.md) — related
 - [Interviewed POED students reported the two-tier test fostered deep learning, self-checking, and reflection on misconceptions](poed-interviews-deep-learning-reflection.md) — related

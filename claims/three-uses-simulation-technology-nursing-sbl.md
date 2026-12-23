@@ -46,4 +46,4 @@ Authors' synthesis in the Principal Results section of the qualitative pilot int
 
 ## Related Claims
 - [Realism of technology is a prominent enabler of critical thinking development in technologically supported SBL, mapped to the information quality dimension of the D&M IS Success Model](realism-enabler-critical-thinking-sbl.md) — related
-- [Educational programs incorporating realistic simulations, virtual technologies, and interprofessional exercises are most effective in improving technical skills, confidence, and crisis management](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — related
+- [A rapid review of 36 disaster-education studies judges programs combining realistic simulation, virtual technologies and interprofessional exercises most effective for technical skills, confidence and crisis management, while finding no single strategy universally superior](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — related

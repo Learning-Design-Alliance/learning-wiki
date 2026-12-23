@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gesture-based instruction produced a significant posttest advantage in spatial reasoning for EFL learners over traditional instruction.
-description: Gesture-based instruction produced a significant posttest advantage in spatial reasoning for EFL learners over traditional instruction.
+title: "EFL learners in classes taught with gesture-based technology scored higher on a spatial reasoning post-test than those in traditionally taught classes, in a non-randomised comparison (d = 1.34)"
+description: "EFL learners in classes taught with gesture-based technology scored higher on a spatial reasoning post-test than those in traditionally taught classes, in a non-randomised comparison (d = 1.34)"
 id: gesture-based-efl-spatial-reasoning-gains
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     title: "Wei Chang and Amhara Aberash. (2026). Embodied learning in the digital age: assessing the impact of gesture-based educational technology on working memory capacity, spatial reasoning, and engagement. BMC Psychology. https://doi.org/10.1186/s40359-026-04089-1"
     author: Wei Chang and Amhara Aberash
     q: 3
-    i: "?"
+    i: 3
     kind: causal
     rigour: 2
 ---
 
-# Gesture-based instruction produced a significant posttest advantage in spatial reasoning for EFL learners over traditional instruction.
+# EFL learners in classes taught with gesture-based technology scored higher on a spatial reasoning post-test than those in traditionally taught classes, in a non-randomised comparison (d = 1.34)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Wei Chang and Amhara Aberash 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i?` Experimental-group students showed a significant posttest advantage in spatial reasoning with a large effect size compared with control-group students. [→ Wei Chang and Amhara Aberash 2026](#wei-chang-and-amhara-aberash-2026)
+`q3 i3` Experimental-group students showed a significant posttest advantage in spatial reasoning with a large effect size compared with control-group students (d = 1.34). [→ Wei Chang and Amhara Aberash 2026](#wei-chang-and-amhara-aberash-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Wei Chang and Amhara Aberash. (2026). Embodied learning in the digital age: assessing the impact of gesture-based educational technology on working memory capacity, spatial reasoning, and engagement. BMC Psychology. https://doi.org/10.1186/s40359-026-04089-1
 
-`q3 · i?` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
-Results section report for the Spatial Reasoning Inventory comparison in the six-week quasi-experimental study of 143 Grade 12 EFL students. The article states "a significant posttest advantage for EG in spatial reasoning, with a large effect size"; the specific coefficient appears in Table 4.
+Results section report for the Spatial Reasoning Inventory comparison in the six-week quasi-experimental study of 143 Grade 12 EFL students. The article states "a significant posttest advantage for EG in spatial reasoning, with a large effect size"; Table 4 gives posttest means of 23.55 and 19.69, d = 1.34.
 
 > "Table 4 shows a significant posttest advantage for EG in spatial reasoning, with a large effect size."
 
@@ -49,6 +49,6 @@ Results section report for the Spatial Reasoning Inventory comparison in the six
 - [Spatial Ability](../learner-variables/spatial-ability.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Gesture-based instruction produced higher posttest engagement among EFL learners than traditional instruction.](gesture-based-efl-engagement-gains.md) — related
-- [Gesture-based Leap Motion instruction improved Grade 12 EFL learners' working memory capacity more than traditional instruction over six weeks.](gesture-based-efl-working-memory-gains.md) — related
+- [EFL learners in classes taught with gesture-based technology reported higher engagement at post-test than those in traditionally taught classes, in a non-randomised comparison (d = 1.49)](gesture-based-efl-engagement-gains.md) — related
+- [Grade 12 EFL learners in classes taught with gesture-based Leap Motion activities scored higher on working memory after six weeks than those in traditionally taught classes, in a non-randomised comparison (d = 0.99)](gesture-based-efl-working-memory-gains.md) — related
 - [Air Anatomy hand gestures raised recall and applied-knowledge post-test scores, with the largest benefit for students of low to moderate spatial ability](air-anatomy-gestures-posttest-gains-low-spatial-ability.md) — related

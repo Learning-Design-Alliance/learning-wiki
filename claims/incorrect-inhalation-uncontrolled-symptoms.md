@@ -51,4 +51,3 @@ Background claims from the Introduction, attributed by the article to cited prio
 - [Most professionals prefer reviewing inhalation technique over changing the device when patients report difficulties](review-technique-before-changing-device-preference.md) — related
 - [Structured education significantly improves health care providers' asthma crisis management and inhaler technique scores over 12 months](structured-education-improves-hcp-inhaler-technique-scores.md) — related
 - [Baseline inhaler technique knowledge among Northern Greek health care providers was inadequate, with nurses scoring lowest](baseline-it-knowledge-inadequate-nurses-lowest.md) — related
-- The planned study measures symptom control, quality of life, and inhalation-technique execution at baseline and 3-month follow-up — related

@@ -48,4 +48,3 @@ The review's narrative synthesis of satisfaction findings, attributed to the pri
 - [In a randomised trial of 80 first-year postgraduate oncology trainees, a CBL group that also had PowerPoint teaching reported significantly higher examination scores and satisfaction than lecture-based teaching, though confidence intervals crossed the null for examination results](bi-rct-cbl-higher-posttest-scores-satisfaction.md) — related
 - [Urology trainees prefer virtual didactics, which are associated with better exam performance than non-use](virtual-didactics-preference-and-exam-performance.md) — related
 - [Most surveyed medical students preferred pre-class online videos with in-class case discussion over traditional lecture](students-prefer-flipped-video-case-format.md) — related
-- 72% of students preferred CBPD-CM over didactic lectures, with majorities reporting increased interest, satisfaction, and active learning — a narrower finding that bears on this claim

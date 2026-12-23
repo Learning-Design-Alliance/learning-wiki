@@ -47,8 +47,6 @@ A statewide study of North Carolina high school students over four years; initia
 ## Related Claims
 - [A Florida study found experience effects in elementary and middle school math and reading up to 0.16 SD for teachers with 15–24 years, but no returns to experience for high school teachers](florida-experience-effects-no-high-school-returns.md) — reports the opposite
 - [In a North Carolina middle school study, a teacher with 12 years of experience raised scores 0.08 SD in ELA and 0.18 SD in math versus a novice teacher, with returns persisting through 21–27 years](ladd-sorensen-middle-school-experience-returns.md) — related
-- Teachers improve faster when they teach the same grade level and subject for multiple years — related
-- Teacher improvement is fastest in the first five years of teaching — a broader claim this one bears on
 - [Teaching experience is positively and significantly associated with student achievement gains throughout a teacher's career, per a review of 30 studies](teaching-experience-positive-achievement-gains-review.md) — a broader claim this one bears on
 - [Evidence of experience gains is weaker for math: the first two years raise math computation scores about 0.1 SD, with no significant relationship for math concepts](experience-gains-weaker-for-math.md) — reports the opposite
 - [Teaching experience significantly raises student test scores, particularly in reading](teaching-experience-raises-reading-scores.md) — related

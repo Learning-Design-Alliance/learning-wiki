@@ -57,7 +57,6 @@ Authors' experiential finding from the 13-week online course, concerning the pla
 - [Teacher-mediated interaction in the online laboratory did not encourage constant active student participation, with students fearing teacher judgement](teacher-mediated-interaction-limited-participation.md) — related
 - [QEP's debut Perimeter Institute workshop produced anecdotal evidence of student engagement and takeaways about quantum ethics](qep-workshop-anecdotal-engagement.md) — related
 - [User experience is a major intervening condition: positive experiences increase GenAI usage while poor experiences decrease it](user-experience-intervening-condition-genai-usage.md) — related
-- Virtual teams generate more ideas than face-to-face teams due to reduced production blocking — related
 - [Focus group interviews indicated higher engagement in GBL and gamification conditions than in traditional teaching](fgi-higher-engagement-gbl-gamification.md) — related
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](reduced-anxiety-voice-chat-rooms.md) — related
 - [Authors report deeper student engagement with immediate, interactive feedback from Poll Everywhere's dashboard in inquiry-based science, but print no engagement measure](poll-everywhere-feedback-deepened-engagement.md) — related

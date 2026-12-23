@@ -47,7 +47,4 @@ Questionnaire results (Table 4) from the 210-pediatrician congress sample: 61.6%
 
 ## Related Claims
 - [At least half of surveyed pediatricians gave incorrect answers on physical activity to fight obesity in youth](pediatricians-incorrect-obesity-pa-answers.md) — related
-- Fewer than 40% of surveyed pediatricians correctly identified the maximum daily screen time for youth, and nearly half did not recognize active video games as activity helpers — related
-- More than two thirds of surveyed pediatricians incorrectly reported that children cannot do strength training — related
-- Most surveyed pediatricians report including physical activity guidance in prescriptions despite limited specific knowledge — related
 - [Most surveyed pediatricians were unaware of ACSM physical activity recommendations for the pediatric population](pediatricians-unaware-acsm-pediatric-recommendations.md) — related

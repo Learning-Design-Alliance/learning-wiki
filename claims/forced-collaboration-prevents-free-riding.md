@@ -74,4 +74,4 @@ Same qualitative analysis of the four cohorts' feedback forms and team reports; 
 - [Secondary students in CSCL devote much of their communication to regulating task performance, especially planning the task and monitoring task progress](cscl-groups-mostly-regulate-task-performance.md) — related
 - [Cooperative learning, computer-supported collaborative learning, and digital games probably improve learning.](cooperative-learning-cscl-and-digital-games-probably-improve-learning.md) — related
 - [Teamwork and collaboration emerge as a powerful, previously unanticipated outcome of the NITARP research experience](nitarp-teamwork-powerful-motivator.md) — related
-- [Positive interdependence experienced as responsibility toward group members was present in all groups, and uneven contribution was not perceived as free riding](positive-interdependence-responsibility-no-free-riding.md) — related
+- [All nine groups experienced positive interdependence as needing one another, six discussed responsibility, and uneven contribution was not perceived as free riding](positive-interdependence-responsibility-no-free-riding.md) — related

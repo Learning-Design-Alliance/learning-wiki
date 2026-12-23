@@ -57,5 +57,3 @@ Same multiple logistic regression model of baseline LSTCP trainee data. Printed 
 - [Simulated raise of rural head teacher praise frequency to the urban level is estimated to narrow urban–rural gaps in adolescent non-cognitive skills](raising-rural-praise-to-urban-level-narrows-gaps.md) — related
 - [Neuroticism, Conscientiousness, Agreeableness, and Extraversion did not significantly moderate the stress–achievement relationship](other-big-five-traits-no-moderation-stress-achievement.md) — related
 - [About two-thirds of LSTCP trainees had a high level of life skills before training](high-life-skills-prevalence-lstcp-trainees.md) — related
-- Higher physical, social and environmental quality of life scores are associated with high life skills among trainees — related
-- High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'. — related

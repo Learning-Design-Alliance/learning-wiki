@@ -53,7 +53,6 @@ The review reports, from Sakowitz et al.'s randomized controlled trial comparing
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](vr-anatomy-teaching-improves-test-scores.md) — reports the opposite
 - [VR design review simulation improves construction students' error detection compared with 2D drawings](vr-design-review-improves-error-detection.md) — related
 - [VR and conventional teaching produce equivalent short-term learning success in a quasi-randomized field experiment](vr-unit-equivalent-short-term-learning-success.md) — possibly the same claim (merge candidate)
-- No significant difference was found between the traditional-method control group and the VRS experimental group on any of five phlebotomy performance metrics measured on actual patients — related
 - [Metaverse-based interactive VR instruction is associated with higher overall anatomy test performance than a conventional 2D online lecture](metaverse-vr-higher-overall-anatomy-test-performance.md) — reports the opposite
 - [No clear differences in ALS performance metrics in the asystole scenario between groups](app-no-asystole-performance-difference.md) — related
 - [Improvement in overall scores did not differ significantly between digital and conventional training groups](no-group-session-interaction-overall-scores.md) — related
@@ -72,10 +71,8 @@ The review reports, from Sakowitz et al.'s randomized controlled trial comparing
 - [Prior study: VR metric visualization yielded accuracy comparable to 2D dashboards with an edge on intricate tasks (as reported by the article, citing Moreno-Lumbreras et al.)](prior-vr-comparable-accuracy-intricate-task-advantage.md) — related
 - [Prior studies report computer groups outperforming textbook or lecture groups on test scores, contrasting with this study's null between-group findings](prior-studies-computer-learning-outperformed-traditional.md) — reports the opposite
 - [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — related
-- Treatment and control groups differed significantly in ability at both pre-unit and post-unit tests, despite the non-significant difference-in-differences — related
 - [A 3D presentation of drug-receptor interactions significantly enhanced students' understanding compared with conventional 2D graphics in an included randomized controlled trial](3d-drug-receptor-presentation-enhanced-understanding.md) — reports the opposite
 - [Video-based interventions outperformed conventional teaching methods in 7 of 9 comparison studies](video-beats-conventional-surgical-teaching.md) — reports the opposite
-- [Students who viewed the 3D animations found the interactive multimedia teaching methods a valuable supplement to conventional surgical videos.](3d-animation-valued-as-supplement.md) — related
 - [Structured education with hands-on practice outperformed no training and theory-only instruction](hands-on-pocus-practice-beats-theory-only.md) — related
 - [Both conventional and conventional-plus-VR teaching significantly improve written and practical examination scores from baseline](both-teaching-modes-improve-pelvic-exam-scores.md) — possibly the same claim (merge candidate)
 - [VR-supported and control groups show no significant difference in overall normalized learning gain on a 14-item 3D vectors questionnaire](vr-vectors-no-overall-gain-difference.md) — related
@@ -83,9 +80,9 @@ The review reports, from Sakowitz et al.'s randomized controlled trial comparing
 - [VR-based hand hygiene training performs at least as well as traditional lectures, with one trial showing significantly higher post-test scores for the VR group](vr-at-least-as-effective-as-lectures-hand-hygiene.md) — related
 - [No significant difference between VR drawing and conventional drawing in improving learner behavior](no-difference-vr-conventional-drawing-behavior.md) — related
 - [The review reports a comparison finding no statistically significant difference in assessment scores between a VR metaverse environment and traditional lectures, with higher motivation in the metaverse group](review-metaverse-lecture-null-scores-higher-motivation.md) — related
-- [VR-based 3D visualisation significantly enhanced CRC patients' comprehension of surgical procedures in preoperative education](vr-3d-visualisation-improves-surgical-comprehension.md) — related
+- [A review reports better understanding of surgery among CRC patients shown VR-based 3D visualisations before their operation, but the evidence is thin and its figures conflict](vr-3d-visualisation-improves-surgical-comprehension.md) — related
 - [A VR module and conventional document-based instruction produced no statistically significant difference in declarative knowledge gain for CECT brain imaging (test × group interaction not significant)](vr-vs-document-no-knowledge-gain-difference-cect.md) — related
 - [Prior VR biology research reports improved conceptual understanding and performance, but effectiveness compared to traditional teaching is mixed and depends on implementation](vr-biology-literature-mixed-effectiveness.md) — related
-- [Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities](vr-lecture-declarative-no-difference.md) — related
-- [Multi-sensory VR simulation improved spatial understanding and reconstruction accuracy substantially more than traditional instruction (Cohen's d = 0.91)](vr-multisensory-spatial-understanding-gains.md) — related
+- [Declarative (conceptual) knowledge scores after instruction did not differ significantly between VR and lecture groups](vr-lecture-declarative-no-difference.md) — related
+- [Students taught with multi-sensory VR simulation gained more in spatial understanding and reconstruction accuracy than traditionally instructed students (Cohen's d = 0.91)](vr-multisensory-spatial-understanding-gains.md) — related
 - [VR shows no advantage over traditional lectures for learning sailboat structure](vr-no-advantage-sailboat-structure.md) — possibly the same claim (merge candidate)

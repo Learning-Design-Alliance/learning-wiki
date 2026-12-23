@@ -40,13 +40,11 @@ Mixed ANOVA (group × time) in the randomized controlled trial summarized in Tab
 > "ERC_Emotional regulation 26.57 ± 1.94 29.45 ± 2.23 26.47 ± 1.68 26.99 ± 1.60 11.698 0.001 0.128 89.174 p < 0.001 0.527 43.472 p < 0.001 0.352"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: Table 2 and the figure captions show lability/negativity rising in the intervention group while the discussion reports a reduction, and SDQ baseline gaps (emotional symptoms 6.41 ± 0.54 vs 5.43 ± 0.76) are too large to be plausible under individual randomisation.
 
 ## Related Claims
-- [Repeated-measures ANOVA shows significant time, group, and time × group interaction effects on emotional regulation and cognitive outcomes](time-group-interaction-picture-book-outcomes.md) — possibly the same claim (merge candidate)
 - [The combined intervention improves teacher-rated emotional regulation in young primary school children](soroban-motor-games-intervention-improves-emotional-regulation.md) — possibly the same claim (merge candidate)
 - [Mixed-design ANOVA on FCT acquisition shows large main effects of time and treatment and a large time-by-group interaction favoring differential change](vr-fct-anova-interaction-effect.md) — related
-- In linear mixed-effects models, the GROUP × TIME interaction was not significant for most outcomes, indicating similar temporal patterns of change — related
 - [A 12-week traditional culture picture book intervention improves preschool children's emotional regulation indicators versus routine teaching](picture-book-intervention-improves-emotion-regulation.md) — related
 - [The intervention's effect on psychological resilience significantly interacted with group membership, indicating effectiveness varied between the CBGC and control groups](cbgc-resilience-intervention-group-interaction.md) — related
 - [Anxiety trajectories diverge over time between VR and control groups, with a significant group × time interaction and immediate, sustained VR-group reduction](mrmr-group-time-interaction-anxiety-trajectory.md) — a narrower finding that bears on this claim

@@ -51,7 +51,6 @@ The article asserts this in its scenario on supporting basic skills development,
 - [Seasonal comparisons can test whether schooling exacerbates, reduces, or reproduces overall skill inequality](seasonal-comparisons-test-schooling-inequality-mechanism.md) — related
 - [Contrary to claims that AI will automatically engender a more democratic, equal, and sustainable world, the editorial argues these technologies tend to exacerbate existing inequalities, environmental degradation, and labour precarity](ai-exacerbates-inequalities-environmental-degradation.md) — a broader claim this one bears on
 - [Do-it-yourself digital learning alone can exacerbate digital inequalities because learners hit a wall requiring direct guided instruction](diy-digital-learning-hits-wall.md) — a narrower finding that bears on this claim
-- Affordances of technology for collaborative learning are created through design to the extent that appropriate principles have been applied in an effective way — related
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — related
 - [Advanced technology's hyperinteractivity can intensify social inequality in education](hyperinteractivity-can-intensify-inequality.md) — possibly the same claim (merge candidate)
 - [Existing health equity frameworks often lack implementation guidance and treat equity as distributive rather than addressing how inequity is produced](equity-frameworks-lack-implementation-guidance.md) — related
@@ -61,4 +60,3 @@ The article asserts this in its scenario on supporting basic skills development,
 - [OER are a mixed blessing for equity: without purposeful use toward equity and justice they can reinforce inequities](oer-mixed-blessing-for-equity.md) — a narrower finding that bears on this claim
 - [The review finds digital environments produce disparate, even counterproductive effects during abrupt transitions and in low-resource communities](abrupt-transition-disparate-counterproductive-effects.md) — a narrower finding that bears on this claim
 - [GenAI-enabled relief from content delivery is argued to set off a chain reaction addressing resistance to change, insufficient resources, overreliance on standardized testing, and practitioner-expertise gaps](genai-chain-reaction-secondary-challenges.md) — related
-- AI chatbots improve student engagement in under-resourced rural schools, supporting equitable technology-enhanced learning — reports the opposite

@@ -48,5 +48,3 @@ Multinomial logistic regression of overestimation (Δ > 0) versus agreement for 
 
 ## Related Claims
 - [Lower linguistic quality of physics explanations is associated with higher odds that AI-based scoring underestimates conceptual understanding, across all eleven examined AI-based scoring approaches](ai-scoring-underestimates-linguistically-weak-physics-explanations.md) — related
-- Expert-assigned conceptual understanding and linguistic quality scores are moderately correlated (r = .50) in the student explanation dataset — related
-- ML-based scoring approaches more often overestimated expert-assigned scores, whereas LLM-based approaches more often underestimated them — related

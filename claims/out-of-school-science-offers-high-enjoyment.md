@@ -46,5 +46,4 @@ The article cites a survey series at the Institute of Teacher Education Geneva c
 
 ## Related Claims
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
-- Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation — related
 - [Students across all school levels rated the iBuddy session as enjoyable, useful and important, with importance highest (M = 8.96)](ibuddy-session-high-satisfaction-ratings.md) — a narrower finding that bears on this claim

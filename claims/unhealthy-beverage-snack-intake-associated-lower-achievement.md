@@ -45,7 +45,6 @@ Cross-sectional logistic regression of unhealthy food and beverage intake (more 
 
 
 ## Related Claims
-- The study's cross-sectional self-report design does not allow causal inference about lifestyle habits and academic achievement — related
 - [High intake of fruit and berries is associated with increased odds of high academic achievement in girls and boys, and high vegetable intake in girls](fruit-berries-vegetable-intake-associated-academic-achievement.md) — related
 - [Regular breakfast consumption is associated with increased odds of high academic achievement in Norwegian adolescent girls and boys, most strongly in girls](regular-breakfast-associated-high-academic-achievement-norwegian-adolescents.md) — related
 - [Regular lunch consumption is associated with increased odds of high academic achievement in both girls and boys, and regular dinner and an all-meals pattern in boys](regular-lunch-dinner-meal-pattern-associated-achievement-boys.md) — related
@@ -56,15 +55,12 @@ Cross-sectional logistic regression of unhealthy food and beverage intake (more 
 - [Game-based instruction significantly improved students' food and drink habits relative to PowerPoint instruction](game-based-instruction-improves-food-drink-habits.md) — related
 - [Lower BMI, higher healthy diet score, and better sleep quality are associated with high language performance in girls but not boys](bmi-diet-sleep-quality-girls-language-performance.md) — related
 - [Snacking on vegetables and fruits is associated with higher subjective academic achievement, though the association is weaker than other dietary factors](fruit-vegetable-snacks-higher-saas.md) — related
-- Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement — related
 - [The dietary pattern of physically active adolescents is mixed: they report lower daily fruit or fruit juice and legume consumption yet higher daily sweets consumption, alongside the healthier items](pa-diet-pattern-mixed-exceptions.md) — related
 - [Consuming one or more sugar-sweetened beverages per day is associated with higher odds of poor ELA performance](sugar-sweetened-beverage-poor-ela-performance.md) — related
 - [Boys show slightly better cognitive performance than girls, with girls less likely to achieve high cognitive performance after adjustment](gender-gap-cognitive-performance-taabo-children.md) — related
 - [Undergraduate students with A or B GPAs were more likely than D/F students to report healthy dietary behaviors, with no significant difference between C and D/F students](gpa-dietary-behaviors-prevalence-undergraduates.md) — related
-- Breakfast, scheduled eating, snacks, fruit, mate, energy drinks, and vitamin C show no significant association with grades — reports the opposite
 - [Better adherence to diet quality indices such as the Baltic Sea Diet Score, DASH score, and Healthy Eating Index is associated with better cognition and academic achievement in children, though not all indices show associations](diet-quality-indices-cognition-children.md) — related
 - [Healthier dietary habits are associated with better academic performance in middle school students, while chips, sweets and soft drink consumption are associated with worse performance](dietary-habits-associated-academic-performance-adolescents.md) — related
-- Fruit intake may act as a marker of overall sweet consumption, possibly explaining its inverse association with English scores — related
 - [Greater intake of less healthful food groups (sweet snacks, salty snacks, sugar-sweetened beverages) is associated with lower math and English standardized test scores in lower-income schoolchildren](less-healthful-food-groups-lower-mcas-scores.md) — related
 - [Across all analyzed lifestyle habits, students maintaining a healthier lifestyle obtained better academic results in this sample](overall-healthy-lifestyle-associated-academic-performance.md) — a broader claim this one bears on
 - [Consuming more than one cup of soft drink per week and takeaway foods at least weekly are each associated with lower GPA](soft-drink-takeaway-lower-gpa-university-students.md) — related

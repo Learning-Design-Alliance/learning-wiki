@@ -50,7 +50,6 @@ Table 6 shows ML measures correlate with hand-coded measures (e.g., "MLCONN .56*
 - [Machine learning detects five of eight reflective-writing categories with substantial or almost perfect reliability and three with moderate reliability (Cohen's κ .53–.85)](ml-detects-reflection-categories-kappa-053-085.md) — related
 - [ML scoring models for scientific argumentation items achieved good to almost perfect agreement with human consensus scores (mean Cohen's kappa = 0.60)](ml-scoring-argumentation-mean-kappa-060.md) — related
 - [AI-based analyses of student learning may perform unevenly across student populations, limiting comparability of findings across settings](ai-uneven-performance-across-student-populations.md) — a broader claim this one bears on
-- A structured negotiated-coding process reached nearly 98% interrater agreement before machine learning — related
 - [A fine-tuned BERT model achieves almost perfect agreement with human coders when classifying student self-affirmation essays, matching human-human reliability](fine-tuned-bert-matches-human-coders-self-affirmation-essays.md) — related
 - [Argument-structure measures (propositions, links, easy chain) predict explanation quality and comprehension](argument-structure-measures-predict-quality-and-comprehension.md) — related
 - [Hand-coded causal-model measures (target concepts, connections) predict comprehension test scores](hand-coded-causal-model-measures-predict-comprehension.md) — related

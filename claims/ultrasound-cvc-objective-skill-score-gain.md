@@ -42,10 +42,10 @@ Objective evaluation of the core steps of ultrasound-guided CVC placement, with 
 > "Additionally, evaluation of their skill improved, and scores were markedly different (5.79 ± 0.78 vs. 7.64 ± 0.49, p < 0.001; Table 5)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed percentage cannot be right: 3 of 33 is 9.09%, not the printed 4.52% (the claim quoting it is marked for removal).
 
 ## Related Claims
 - [Residents' self-rated understanding of central venous catheterization theory did not change significantly after the workshop](cvc-theory-knowledge-no-significant-gain.md) — related
-- [A simulation workshop with a pork-based model improved anaesthesiology residents' self-perceived competency and confidence in ultrasound-guided central venous catheterization](ultrasound-cvc-workshop-confidence-competency-gains.md) — related
+- [After a simulation workshop with a pork-based model, anaesthesiology residents rated their competency and confidence in ultrasound-guided central venous catheterization higher than before](ultrasound-cvc-workshop-confidence-competency-gains.md) — related
 - [Simulation-based training with deliberate practice improves residents' ultrasound-guided central venous catheter placement performance regardless of process-oriented supplementation](deliberate-practice-improves-cvc-performance-both-groups.md) — a broader claim this one bears on
 - [In the authors' prior study, self-assessment was not sufficient for acquiring ultrasound-guided vascular access skills and objective skill testing proved crucial](self-assessment-insufficient-skill-testing-crucial.md) — related

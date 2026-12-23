@@ -17,7 +17,7 @@ sources:
 # Adopt metaverse-enhanced learning approaches to raise engagement, performance, and collaboration in higher education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends implementing integrated metaverse-enhanced learning in higher education, based on its trial evidence of improved scores, time on task, retention, and peer interaction. It states that "the Metaverse shows promise in expanding access to quality education and financial services," while cautioning that "careful management is crucial to prevent exacerbating inequalities." Stakeholders are urged to address critical challenges to ensure equitable implementation.
@@ -44,7 +44,6 @@ The article recommends implementing integrated metaverse-enhanced learning in hi
 
 ## Claims
 
-- [Students rated the metaverse course's enhancement of team collaboration skills above 80% across all eight dimensions](../claims/metaverse-teamwork-satisfaction-above-80.md) [+M]
 - [VR/AR and metaverse-based approaches were more frequently associated with favorable findings than screen-based virtual patient approaches, which yielded mixed findings with no clear advantage over non-technology-based simulation](../claims/vr-ar-more-favorable-than-screen-based-vps-communication.md) [+M]
 
 ## Related Strategies

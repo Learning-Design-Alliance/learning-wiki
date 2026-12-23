@@ -47,5 +47,3 @@ In the coursework comparison section, the author reports that limited TA positio
 ## Related Claims
 - [Japan's mandatory fourth-year senior thesis laboratory year is students' first experience of self-directed learning, and professors support low performers rather than enforcing attrition](japan-senior-thesis-year-self-directed-learning.md) — related
 - [First-year physics TAs initially grade mainly on correct application of physics and final answer rather than on explication of the problem-solving process](tas-initially-grade-on-final-answer-not-explication.md) — related
-- US research-university departments command roughly ten times the financial resources of comparable Japanese departments, with most of the difference directed to student support — related
-- US PhD enrollment capacity is determined almost entirely by professors' available funding, while lack of financial support is one reason Japan has significantly fewer PhD students — related

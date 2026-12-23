@@ -17,7 +17,7 @@ sources:
 # Pair traditional quantum computation lecture topics with hands-on activities on real quantum systems
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends supplementing traditional quantum computation course topics with hands-on supplementary materials that incorporate real quantum systems, as shown in Figure 1. A typical introductory course "can easily integrate those resources by pairing lecture topics with hands -on activities". As students learn introductory concepts they check understanding with Qiskit lessons, and students learning quantum algorithms can implement them on simulated or real quantum computers and see how the algorithms solve real problems.
@@ -39,7 +39,6 @@ The article recommends supplementing traditional quantum computation course topi
 ## Claims
 
 - [Hands-on QIST approaches are associated with deeper understanding and more rapid uptake of quantum concepts, based on self-reported skill gains at a 2020 remote global summer school](../claims/hands-on-qist-self-reported-skill-gains-summer-school.md) [+W]
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
 
 ## Related Strategies
 

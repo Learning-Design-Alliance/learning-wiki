@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The role-play group scored higher than the mannequin group on the OSCE at post-test and at one-month follow-up
-description: The role-play group scored higher than the mannequin group on the OSCE at post-test and at one-month follow-up
+title: "The role-play group scored higher than the mannequin group on the OSCE after training and again one month later"
+description: "The role-play group scored higher than the mannequin group on the OSCE after training and again one month later"
 id: role-play-higher-osce-post-and-one-month
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# The role-play group scored higher than the mannequin group on the OSCE at post-test and at one-month follow-up
+# The role-play group scored higher than the mannequin group on the OSCE after training and again one month later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Group B (role play) scored higher than Group A (mannequin) on the post-test OSCE, a statistically significant difference (p = 0.015). [→ Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain 2026](#jeevan-pereira-adam-zaneen-s-b-kaushik-rashmi-jain-2026)
-`q2 i?` At one-month follow-up the role-play group's OSCE scores remained higher than the mannequin group's, indicating better skill retention. [→ Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain 2026 (2)](#jeevan-pereira-adam-zaneen-s-b-kaushik-rashmi-jain-2026-2)
+`q2 i?` Group B (role play) scored higher than Group A (mannequin) on the one-month OSCE, which the article also calls the post-test (8.54 vs 8.00, p = 0.015). [→ Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain 2026](#jeevan-pereira-adam-zaneen-s-b-kaushik-rashmi-jain-2026)
+`q2 i?` The role-play group had also scored higher on the first OSCE after training (8.00 vs 7.36, p = 0.046), and both groups rose by a similar amount over the month. [→ Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain 2026 (2)](#jeevan-pereira-adam-zaneen-s-b-kaushik-rashmi-jain-2026-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain. (2026). Assessment 
 
 `q2 · i?` · `causal · r2`
 
-Independent-sample t-test of post-test OSCE scores between the two training groups (n = 33 per group, Table 2). Group B scored "8.54 ± 1.09" versus Group A's 8.00 ± 0.61, a "statistically significant difference ... (p = 0.015)"; no effect size printed.
+Independent-sample t-test of the one-month post-test OSCE scores between the two training groups (n = 33 per group, Table 2). Group B scored "8.54 ± 1.09" versus Group A's 8.00 ± 0.61, a "statistically significant difference ... (p = 0.015)"; no effect size printed.
 
 > "The OSCE score of Group A in the post-test was 8.00 ± 0.61, whereas in Group B, the mean OSCE score in the Post-test was 8.54 ± 1.09. OSCE score was high in Group B compared to OSCE score in Group B. There was a statistically significant difference in the mean OSCE scores in the post-test between Groups A and B (p = 0.015) (Table 2)."
 
@@ -61,9 +61,8 @@ Between-group comparison of OSCE scores at initial test and one-month reassessme
 > "The mean OSCE score of Group A was 7.36 ± 1.08, and the post- 1 month was 8.00 ± 0.61, whereas in Group B, the mean OSCE score was 8.00 ± 1.44, and the post- 1 month was 8.55 ± 1.09."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two different sets of post-test MCQ means are printed for the same groups (8.73 vs 8.67, p = 0.70; and 8.24 vs 8.82, p = 0.001) with no label separating them, and the results text swaps group and time means; the second set may be the one-month test. The study calls itself quasi-experimental but describes envelope randomisation.
 
 ## Related Claims
-- The two training groups did not differ significantly in pre-test MCQ scores — related
-- [The role-play group scored higher than the mannequin group on the post-test MCQ](role-play-higher-post-test-mcq.md) — related
+- [The role-play group scored higher than the mannequin group on one of two reported post-test MCQ comparisons; the other showed no difference](role-play-higher-post-test-mcq.md) — related
 - [Skills and knowledge acquired through either simulation fidelity were retained at 3 months with no significant between-group difference](three-month-retention-similar-both-groups.md) — related

@@ -64,5 +64,4 @@ In the same regression model summary, the article states "Theme 4 was removed fr
 
 ## Related Claims
 - [Ethiopian university EFL instructors show a mismatch between their reported practice and the actual implementation of integral teaching of listening and speaking](efl-mismatch-reported-practice-integral-listening-speaking.md) — related
-- The study reports an eta-squared value of 75% indicating the variance in integral practice accounted for by the main themes — possibly the same claim (merge candidate)
 - [Qualitative findings show EFL teachers frequently relied on non-authentic listening materials in integral lessons](efl-teachers-rely-on-non-authentic-listening-materials.md) — related

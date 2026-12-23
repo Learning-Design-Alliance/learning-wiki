@@ -49,4 +49,4 @@ Post-reading questionnaire item on text preference administered to the 72 partic
 - [Saudi EFL learners in glossed-text groups scored significantly higher on reading comprehension than learners in the no-gloss control group.](gloss-groups-outperform-no-gloss-saudi-efl.md) — related
 - [A one-way ANOVA reveals a statistically significant difference in reading comprehension among Saudi EFL students reading under four gloss conditions (L1, L2, combined L1 and L2, no gloss).](gloss-conditions-omnibus-anova-reading-comprehension.md) — related
 - [Gloss groups recalled significantly more ideas from the passage than the no-gloss group, with the L1 Arabic gloss group recalling the most ideas.](gloss-groups-recall-more-ideas-saudi-efl.md) — related
-- [Learners hold positive attitudes toward glosses, but their perceptions of which gloss type works best do not match measured performance](gloss-perceptions-mismatch-performance.md) — related
+- [Learners hold positive attitudes toward glosses, but whether they can judge which gloss type works best was not established](gloss-perceptions-mismatch-performance.md) — related

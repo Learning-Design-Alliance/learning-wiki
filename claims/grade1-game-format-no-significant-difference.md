@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both online and offline game-based instruction produced measurable math and geography gains in Grade 1 classes, with no statistically significant between-group difference
-description: Both online and offline game-based instruction produced measurable math and geography gains in Grade 1 classes, with no statistically significant between-group difference
+title: "Grade 1 classes gained in math and geography with either online or offline games, and post-test scores did not differ significantly between the two formats"
+description: "Grade 1 classes gained in math and geography with either online or offline games, and post-test scores did not differ significantly between the two formats"
 id: grade1-game-format-no-significant-difference
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Both online and offline game-based instruction produced measurable math and geography gains in Grade 1 classes, with no statistically significant between-group difference
+# Grade 1 classes gained in math and geography with either online or offline games, and post-test scores did not differ significantly between the two formats
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible

@@ -61,7 +61,7 @@ Same quasi-experiment with pre-test post-test comparison group design for knowle
 > "there is statistically significant variation in post-test knowledge scores on newborn care between groups (Z = −5.345; P < 0.05)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 8 prints the intervention group's hygiene skill as 6.60 ± 9.9, an SD impossible on a 7-item yes/no checklist (probably 0.99).
 
 ## Related Claims
 - [PTM knowledge gains occurred across thermoregulation, breastfeeding, and personal hygiene domains in the interventional group but not the control group](ptm-knowledge-gains-across-domains.md) — possibly the same claim (merge candidate)

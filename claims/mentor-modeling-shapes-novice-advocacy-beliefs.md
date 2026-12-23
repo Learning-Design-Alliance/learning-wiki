@@ -49,13 +49,7 @@ Participants' reported actions were coded with a [two-dimensional advocacy frame
 
 
 ## Related Claims
-- Nearly all reported advocacy actions were tactical; the single strategic example was enacted at the school level by an experienced teacher — related
-- Some novice ESL teachers framed advocacy willingness as a personality trait — being a \"fighter\" — reports the opposite
 - [Mentor modelling and a school-wide behaviour program's strategies transferred to the mentee's classroom management practices](mentor-modelling-strategies-transfer-mentee-behaviour-management.md) — related
-- Novice ESL teachers in this study reported advocacy actions most often at the school level, not the classroom — related
-- School hierarchy and lack of seniority made advocacy challenging for novice ESL teachers, who relied on relationship building — related
-- Students most often attributed their grammar-learning beliefs to their use of English outside the classroom, followed by high-school teachers and classmates — related
 - [Literacy coaching responsibilities fall into two major areas: teacher mentoring and literacy program advocacy](coaching-responsibilities-mentoring-and-advocacy.md) — related
-- Students who declined follow-up with a summer mentor most often cited being on-track and not needing additional help — related
 - [Mentoring interventions modestly predict positive youth outcomes, effects do not deteriorate over time, and programs are more effective when mentors take advocacy and teaching roles and youth are matched on similarity of interests.](mentoring-interventions-modest-effects-sustained-with-advocacy.md) — related
 - [Participants described developing a clinical teacher identity, growing confidence, and taking on new educational roles after the program.](pedagogical-internship-track-clinical-teacher-identity.md) — related

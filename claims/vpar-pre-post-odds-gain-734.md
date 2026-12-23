@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Clinical decision-making accuracy rose more than sevenfold from pre-test to post-test among students, indicating improvement over the intervention period
-description: Clinical decision-making accuracy rose more than sevenfold from pre-test to post-test among students, indicating improvement over the intervention period
+title: "The odds of a correct diagnostic answer rose from pre-test to post-test across both groups (OR 7.34), with a larger rise in mean accuracy in the AR virtual patient group"
+description: "The odds of a correct diagnostic answer rose from pre-test to post-test across both groups (OR 7.34), with a larger rise in mean accuracy in the AR virtual patient group"
 id: vpar-pre-post-odds-gain-734
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Clinical decision-making accuracy rose more than sevenfold from pre-test to post-test among students, indicating improvement over the intervention period
+# The odds of a correct diagnostic answer rose from pre-test to post-test across both groups (OR 7.34), with a larger rise in mean accuracy in the AR virtual patient group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 > **Design limits** · Chahartangi F 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Chahartangi F 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` Post-test correct responses were 7.34 times more likely than pre-test (OR 7.34, 95% CI: 2.35–22.95, p = 0.0018), attributed by the authors to the intervention over time. [→ Chahartangi F 2026](#chahartangi-f-2026)
+`q2 i?` The odds of a correct response were 7.34 times higher at post-test than at pre-test across both groups (95% CI: 2.35–22.95, p = 0.0018), attributed by the authors to the intervention over time. [→ Chahartangi F 2026](#chahartangi-f-2026)
 `q2 i?` Descriptively, the intervention group's mean accuracy rose from 0.27 (SD = 0.44) to 0.79 (SD = 0.40) while the control group rose from 0.28 (SD = 0.45) to 0.58 (SD = 0.49). [→ Chahartangi F 2026 (2)](#chahartangi-f-2026-2)
 
 ## Evidence
@@ -66,5 +66,5 @@ Descriptive statistics (Table 3) of the same study report the intervention group
 
 ## Related Claims
 - [The authors attribute VPAR's success to problem-based structure, immediate feedback, and clinical task specificity, contrasting studies where AR showed no learning gain](vpar-design-specificity-moderator.md) — related
-- [Occupational therapy students taught with an AR-based virtual patient app were nearly four times more likely to answer diagnostic questions correctly than students receiving traditional lecture instruction](vpar-intervention-beats-lecture-nerve-diagnosis.md) — related
+- [Occupational therapy students taught with an AR-based virtual patient app had higher odds of answering diagnostic questions correctly than lecture-taught students at another university (OR 3.75)](vpar-intervention-beats-lecture-nerve-diagnosis.md) — related
 - [Among GPs and internists, test-based clinical decision-making scores and pass rates rose from pre-test to post-test after informed AI use following a tailored AI training course, in one uncontrolled pre-post study](informed-ai-use-raises-clinical-competence-scores.md) — related

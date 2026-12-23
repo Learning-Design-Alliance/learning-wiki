@@ -51,9 +51,7 @@ The fact sheet states growth measures "can be combined with other educator perfo
 - [Early-adopting districts used alternative student growth measures alongside other measures in formal teacher evaluations](early-adopters-used-alternative-growth-measures-in-formal-evaluations.md) — a narrower finding that bears on this claim
 - [Evaluation systems including alternative student growth measures showed a wider range of teacher performance than previous systems lacking growth measures](growth-measures-widen-teacher-performance-range.md) — related
 - [Evidence on reliability and validity of alternative student growth measures, especially student learning objectives, is limited](limited-reliability-validity-evidence-alternative-growth-measures.md) — related
-- Eight early-adopting districts use alternative measures of teacher effectiveness in evaluation or performance-related compensation systems — related
 - [The most extreme district disparity: District A's high-poverty middle schools had about 1 in 20 highest-performing math teachers versus about 12 in 20 in the lowest-poverty quintile](district-a-extreme-middle-school-math-disparity.md) — related
 - [The reliability of a teacher evaluation system determines the proportion of teachers who can be identified as exceptional](evaluation-reliability-determines-exceptional-teacher-proportion.md) — related
-- The paper compares the reliability of teacher evaluation systems that include value-added with those that do not — related
 - [Alternative student growth measures, especially student learning objectives, were used for many purposes beyond teacher evaluation](slos-used-for-purposes-beyond-evaluation.md) — related
 - [Other measures of teacher quality produce similar or lower persistence estimates](other-teacher-quality-measures-similar-or-lower-persistence.md) — related

@@ -47,4 +47,3 @@ Regression discontinuity study in a compulsory English reading and writing cours
 
 ## Related Claims
 - [Few lower-scoring first-year students used optional gamified practice quizzes despite repeated email nudges](low-voluntary-gamified-participation.md) — related
-- The study demonstrates the effectiveness of nudging students to complete L2 learning activity — a broader claim this one bears on

@@ -51,7 +51,5 @@ Paired-samples T-test on self-reported weekly listening practice time of the exp
 - [Experimental-group students' listening comprehension scores rose significantly from pre-test to post-test after interactive whiteboard instruction with visual materials](iwb-visual-within-group-gain.md) — related
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related
 - [The share of students choosing interleaved practice rose from 13% to 40% across the session, but the visual feedback prompt did not further increase interleaved practice choices](vfp-did-not-improve-strategy-choices.md) — related
-- Students spent only one to two hours weekly on out-of-class study, using video watching, revision, and summarization strategies — related
-- [PBL participants spent significantly more weekly time reading English texts than non-PBL participants during the treatment](pbl-increases-out-of-class-reading-time.md) — related
-- Average weekly time spent in the system increased from 15 minutes to 45 minutes for languages and 25 minutes for societal and science subjects over the study period — related
+- [PBL participants reported spending significantly more weekly time reading English texts than non-PBL participants during the treatment](pbl-increases-out-of-class-reading-time.md) — related
 - [Listening scores showed large gains from pre-test to post-test in the experimental class after 14 weeks of ChatGPT-4-based IDLE listening practice, in one uncontrolled pre-post study](chatgpt4-idle-listening-within-group-gains.md) — related

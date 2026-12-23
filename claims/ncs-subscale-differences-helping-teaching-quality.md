@@ -45,7 +45,5 @@ Subscale-level comparison from the same cross-sectional study (nurses n = 162, m
 
 
 ## Related Claims
-- Both nurses and charge nurses rated overall nurse competence as excellent — related
 - [Individualized care items show the largest self–manager gaps among the highest-scored items](highest-item-gaps-individualized-care.md) — related
-- Educational level shows no significant effect on total clinical competence except a higher ensuring-quality score among master's-degree nurses — related
 - [Nurses rate their own competence higher than charge nurses rate their competence (total VAS 85.81 vs 82.40)](nurse-self-competency-higher-than-charge-nurse-assessment.md) — related

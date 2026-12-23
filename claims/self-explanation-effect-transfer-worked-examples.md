@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Generating more self-explanations while studying worked-out problems improves transfer performance (the self-explanation effect)
-description: Generating more self-explanations while studying worked-out problems improves transfer performance (the self-explanation effect)
+title: "College students who generated more self-explanations while studying worked-out problems solved more transfer problems than those who generated few (the self-explanation effect)"
+description: "College students who generated more self-explanations while studying worked-out problems solved more transfer problems than those who generated few (the self-explanation effect)"
 id: self-explanation-effect-transfer-worked-examples
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Generating more self-explanations while studying worked-out problems improves transfer performance (the self-explanation effect)
+# College students who generated more self-explanations while studying worked-out problems solved more transfer problems than those who generated few (the self-explanation effect)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

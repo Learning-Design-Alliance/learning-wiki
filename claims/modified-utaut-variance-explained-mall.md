@@ -51,7 +51,6 @@ The path model fitted to Rasch-calibrated measures of 293 learners explained "62
 - [The model explains 62.50% of variance in AI teaching innovation behavior, with moderate predictive relevance and good fit](model-explains-variance-in-ai-teaching-innovation-behavior.md) — related
 - [Behavioral intention has a statistically significant but weak positive effect on actual MALL usage behavior in EFL learning](bi-weak-effect-actual-mall-use.md) — related
 - [ARCS motivation did not significantly predict behavioral intention but exerted a strong direct effect on use behavior, dominating its explanation](arcs-motivation-drives-use-behavior-not-intention.md) — related
-- The structural model explains 71.6% of variance in GenAI-assisted learning procrastination and 58.5% in behavioral intention — related
 - [Facilitating condition has no direct effect on actual use of MALL, departing from prior literature.](facilitating-condition-no-direct-effect-use.md) — related
 - [Performance expectancy significantly predicts both behavioral intention and actual use of MALL.](performance-expectancy-predicts-intention-and-use.md) — related
 - [The modified UTAUT-2 model with computer literacy explains 68% of variance in intention to use eLearning-based CPD](model-explains-68-percent-variance-intention.md) — related

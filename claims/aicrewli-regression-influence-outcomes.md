@@ -47,6 +47,5 @@ Single-predictor regression in the same 70-student quasi-experiment relating AI-
 Problems in the article itself, found on checking this page against it: The tables do not add up: the sample is 78 in the abstract and 70 in the methods; mean gains are 11.68 and 9.04 from Table 3 but 9.80 and 9.12 in Table 5; the ANOVA's mean square (2076.478) is not its sum of squares divided by its df (5229.736 / 3 = 1743), so F is wrong; Table 9's sums of squares do not sum to the total.
 
 ## Related Claims
-- Using AI-CreWLi for eight weeks significantly improved creative-writing skills and strengthened 21st-century skills — related
 - [Students who used the AI-CreWLi writing app more also rated it more positively (R = 0.786)](aicrewli-perception-variance-explained.md) — related
 - [University students using the AI-CreWLi writing app rose from 73.91 to 85.59 in creative writing over eight weeks, and a conventionally taught group from 66.09 to 75.13](aicrewli-greater-creative-writing-gains.md) — related

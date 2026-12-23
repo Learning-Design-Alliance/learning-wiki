@@ -17,7 +17,7 @@ sources:
 # AI-driven Smart Learning Platform (Chaoxing-based) for cardiopulmonary physiotherapy education
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A Smart Learning Platform built on the Chaoxing Learning System, organised as a "One Core, Two Wings" ecosystem: a multimodal knowledge-graph core mapping cardiopulmonary patient management concepts, a Technology-Driven wing of AI-assisted tools for "personalised recommendations, intelligent tutoring, and precise monitoring", and a Data-Driven wing of learning analytics supporting "a dynamic response to teaching needs based on an analysis of a student's learning profile". It includes digitised textbooks linked to graph nodes, an AI teaching assistant Q&A function, tracking maps of student learning patterns, and a decision-making dashboard for data-driven teaching.
@@ -43,7 +43,6 @@ A Smart Learning Platform built on the Chaoxing Learning System, organised as a 
 
 ### Claims
 - [Slp Seeq Learning Interaction Breadth Gains](../claims/slp-seeq-learning-interaction-breadth-gains.md) [+M]
-- [Slp High Engagement Satisfaction 2022 Cohort](../claims/slp-high-engagement-satisfaction-2022-cohort.md) [+M]
 
 ## Related Designs
 - 

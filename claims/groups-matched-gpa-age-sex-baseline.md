@@ -64,10 +64,8 @@ The Results report that "The difference between the two groups was not significa
 
 
 ## Related Claims
-- The P2 face-to-face and virtual cohorts differed significantly in age, race/ethnicity distribution, and cumulative GPA before the course — related
 - [Students in the PBL-online group had significantly higher grade point averages in their internship semester than the traditional group, but the two groups were not equivalent at baseline](pbl-online-group-gpa-difference.md) — related
 - [Randomization produced comparable demographic baselines between the flipped and traditional classroom groups](fc-tc-baseline-demographics-comparable.md) — related
-- Baseline characteristics (age, sex, pre-rotation theoretical scores) did not differ significantly between the PBL and lecture cohorts — related
 - [Virtual education produced higher theoretical test scores than traditional education for radiographic interpretation of bony lesions of the jaw](virtual-education-higher-theoretical-test-score-bony-lesions.md) — related
 - [No significant cohort or sex differences in self-confidence, anxiety, or satisfaction with the learning experience](tem-training-self-confidence-anxiety-no-significant-difference.md) — related
 - [GPA was significantly higher in the video lectures cohort, a baseline difference limiting causal interpretation](gpa-higher-video-lectures-cohort.md) — related

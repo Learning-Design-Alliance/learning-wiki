@@ -52,7 +52,6 @@ Item analysis of one case-study course's IF-AT-scored midterm (20 items, 51 stud
 - [Point-biserial item-total correlation is negatively related to test discriminating value and can be expressed via item and test difficulty and discrimination parameters](point-biserial-negative-test-discrimination-relation.md) — related
 - [Partial credit under the IF-AT is granted in a discriminating manner: top final-exam scorers earned 65% ± 23% of available partial credit versus 39% ± 10% for bottom scorers](if-at-partial-credit-discriminating.md) — related
 - [Undergraduate physics students react highly positively to the IF-AT format](students-highly-positive-reaction-to-if-at.md) — related
-- Item discrimination screening removed eight items using a critical-ratio criterion above 3 — related
 - [Cumulative correct answers on blended-workshop activities relate to final exam score, but number of attempts does not](activity-accuracy-not-attempts-predicts-final-exam.md) — related
 - [Intra-testlet items were slightly more difficult than stand-alone questions (p′ = 0.69 ± 0.15 vs 0.75 ± 0.15)](intra-testlet-items-slightly-more-difficult.md) — related
 - [Survey items show good discrimination overall, but several items exhibit ceiling effects that limit measuring change over time](survey-item-discrimination-and-ceiling-effects.md) — related
@@ -61,4 +60,3 @@ Item analysis of one case-study course's IF-AT-scored midterm (20 items, 51 stud
 - [Constructed-response questions discriminate slightly better between stronger and weaker students than integrated testlets](cr-more-discriminating-than-it.md) — related
 - [Integrated testlet and constructed-response scores correlate more closely with each other than ITs correlate among themselves, suggesting the formats measure the same construct](it-cr-measure-same-construct.md) — related
 - [The final 25-item test shows good reliability and item discrimination, with post-test item difficulty ranging from 0.2 to 0.8 and point biserial discrimination from 0.21 to 0.48](test-psychometrics-difficulty-discrimination.md) — related
-- [Knowledge-test items showed uneven discrimination, with one pre-test and two post-test items negatively discriminating](uneven-item-discrimination-echo-knowledge-tests.md) — related

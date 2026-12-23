@@ -48,4 +48,3 @@ Program director survey (1578 responses, 29 specialties). 81.9% (95% CI, 78.8–
 ## Related Claims
 - [Program directors report no preferential selection between residency applicants from tiered and pass/fail core clerkship grading systems](no-pd-selection-preference-tiered-vs-pf-applicants.md) — related
 - [Residency program directors disagree with pass/fail core clerkship grading, chiefly because it would make it more difficult to objectively compare residency applicants](pds-disagree-pf-core-clerkships-comparison-difficulty.md) — related
-- Program directors agree pass/fail clerkships would improve grade inflation and grading-distribution variation but not gender, racial/ethnic disparities or burnout — related

@@ -46,8 +46,5 @@ Job confidence ratings on 22 skills across 5 domains from the same 2017 survey o
 
 
 ## Related Claims
-- Confidence in dispensing skills increases significantly with age among Eritrean optometry technicians, with no other characteristic–confidence associations significant — related
-- Eritrean optometry technicians are unevenly distributed, with four of six Zobas below the WHO-recommended ratio of one refractionist per 50,000 population — related
-- Eritrea's optometry technician cadre shows high attrition, with 75.5% of graduates still active in the country's eye care services — related
 - [Two-year trained Eritrean optometry technicians routinely provide refraction for all clients but practice dispensing, clinical examination, diagnostics and low vision at much lower rates](eritrea-ot-limited-practice-scope-beyond-refraction.md) — related
 - [Eritrean optometry technicians report especially low confidence in pediatric refraction and ocular emergency management](eritrea-ot-low-confidence-pediatric-emergency.md) — a narrower finding that bears on this claim

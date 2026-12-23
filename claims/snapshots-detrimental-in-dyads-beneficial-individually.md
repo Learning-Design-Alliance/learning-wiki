@@ -42,7 +42,7 @@ Reported finding of the same three-factor experiment, which manipulated the pres
 > "Contrary to our expectations, the snapshots were marginally beneficial to learners studying individually and significantly detrimental to learners studying in dyads."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Collaboration facilitates learning only under specific knowledge and experience conditions; with advanced learners it can be detrimental via the expertise reversal effect](collaboration-beneficial-conditions-expertise-reversal.md) — a broader claim this one bears on

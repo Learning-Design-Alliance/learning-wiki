@@ -42,7 +42,7 @@ HLM analysis of the operational knowledge subscale in the same classroom experim
 > "On operational effectiveness, we found no significant main effect of condition, F(1,100) ¼ 2.05, p > .10."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text and Table 4 swap the statistics for representational effectiveness and efficiency (F, partial eta squared and d), and Table 5 shows almost no delayed efficiency difference (0.45 vs 0.43) although the text prints d = .88 for it.
 
 ## Related Claims
 - [Interleaving task types while blocking representations outperforms interleaving representations on representational knowledge effectiveness](int-types-beats-int-reps-representational-effectiveness.md) — related

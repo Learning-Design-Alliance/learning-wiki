@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Video evidence in VAD increased participants' acceptance of feedback and its credibility, reducing disputes over whether critical observations were correct"
-description: "Video evidence in VAD increased participants' acceptance of feedback and its credibility, reducing disputes over whether critical observations were correct"
+title: "Participants and facilitators felt that video evidence in VAD made feedback more credible and easier to accept, with fewer disputes over whether critical observations were correct"
+description: "Participants and facilitators felt that video evidence in VAD made feedback more credible and easier to accept, with fewer disputes over whether critical observations were correct"
 id: video-evidence-increases-feedback-acceptance
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Video evidence in VAD increased participants' acceptance of feedback and its credibility, reducing disputes over whether critical observations were correct
+# Participants and facilitators felt that video evidence in VAD made feedback more credible and easier to accept, with fewer disputes over whether critical observations were correct
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
@@ -66,5 +66,5 @@ Facilitator interview on video evidence: FA 4 felt feedback was better accepted 
 - [All interviewed facilitators preferred video-assisted debriefing over verbal debriefing because video allowed precise, objective feedback that they felt participants accepted more readily across differences in hierarchy](facilitators-prefer-vad-objective-feedback.md) — related
 - [The outside perspective of video-assisted debriefing helped participants observe teammates and see how individual actions related to team performance, though most participants focused mainly on themselves](vad-outside-view-observational-learning.md) — related
 - [High-tech VAD equipment made some participants feel under observation and stressed, and viewing recorded mistakes before teammates was seen as critical in both VAD forms, a potential threat to psychological safety](vad-stress-psychological-safety-threat.md) — related
-- [Most simulation participants preferred high-tech video-assisted debriefing over lower-tech VAD and verbal debriefing, mainly for its better audio/video quality and focused review](participants-prefer-high-tech-vad-debriefing.md) — related
+- [The largest share of simulation participants (20 of 42) preferred high-tech video-assisted debriefing over lower-tech VAD and verbal debriefing, mainly for its better audio/video quality and focused review](participants-prefer-high-tech-vad-debriefing.md) — related
 - [Video-assisted debriefing enhances precision but risks psychological safety and narrows reflection to individual performance](video-debriefing-precision-safety-tradeoffs.md) — a broader claim this one bears on

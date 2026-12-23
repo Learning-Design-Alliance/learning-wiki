@@ -42,10 +42,11 @@ In the same Experiment 2, the abstract reports that "subjects who solved source 
 > "More surprisingly, subjects who solved source problems learned more than subjects who studied source examples, a reversal of Experiment 1."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The text is a preview (abstract and part of the introduction). Its abstract contradicts itself on Experiment 1: it says sources as problems were best, then calls the same result in Experiment 2 a reversal of Experiment 1.
 
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
-- [Experiment1 Sources As Problems Beat Examples](experiment1-sources-as-problems-beat-examples.md)
 - [The review reports that worked examples benefit inexperienced learners but become redundant with increased experience, when problem solving proves superior](expertise-reversal-worked-examples-review.md) — related
 - [Low variability materials enhanced learning regardless of guidance; expertise reversal found for variability in Experiment 2](variability-effect-expertise-reversal-two-experiments.md) — related
 - [Access to previous source problems made target problem solving more efficient (Experiment 2)](experiment2-source-access-improves-efficiency.md) — related

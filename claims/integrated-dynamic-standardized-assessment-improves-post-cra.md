@@ -46,6 +46,5 @@ A quasi-experimental study with 30 first-year Japanese university students in th
 
 
 ## Related Claims
-- Integrating dynamic and standardized assessments produces positive washback and higher task-intrinsic motivation — related
 - [The CEA learning model has a significant simultaneous effect on EFL students' speaking performance and feedback literacy](cea-simultaneous-effect-speaking-feedback-literacy.md) — related
 - [Criterion-referenced tests indicate whether a particular skill or objective has been achieved rather than comparing performance to other test takers](criterion-referenced-tests-measure-mastery-not-relative-standing.md) — a broader claim this one bears on

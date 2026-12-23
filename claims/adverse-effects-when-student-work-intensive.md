@@ -10,18 +10,18 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2018
 sources:
-  - id: brecht-2018
-    resource: "https://scholar.google.com/scholar?q=Does+Student+Work+Really+Affect+Educational+Outcomes+A+Review+of+the+Literature"
-    title: "Brecht, N., Omey, E., Verhaest, D., & Baert, S. (2018). Does Student Work Really Affect Educational Outcomes? A Review of the Literature. Journal of Economic Surveys, forthcoming. https://scholar.google.com/scholar?q=Does+Student+Work+Really+Affect+Educational+Outcomes+A+Review+of+the+Literature"
-    author: "Brecht, N., Omey, E., Verhaest, D., & Baert, S."
+  - id: neyt-et-al-2018
+    resource: "https://doi.org/10.1111/joes.12301"
+    title: "Neyt, B., Omey, E., Verhaest, D., & Baert, S. (2018). Does student work really affect educational outcomes? a review of the literature. *Journal of Economic Surveys, 33*(3), 896-921. [doi:10.1111/joes.12301](https://doi.org/10.1111/joes.12301)"
+    author: "Neyt, B., Omey, E., Verhaest, D., & Baert, S."
     q: 3
     i: "?"
     kind: review
     rigour: 3
-  - id: brecht-2018-2
-    resource: "https://scholar.google.com/scholar?q=Does+Student+Work+Really+Affect+Educational+Outcomes+A+Review+of+the+Literature"
-    title: "Brecht, N., Omey, E., Verhaest, D., & Baert, S. (2018). Does Student Work Really Affect Educational Outcomes? A Review of the Literature. Journal of Economic Surveys, forthcoming. https://scholar.google.com/scholar?q=Does+Student+Work+Really+Affect+Educational+Outcomes+A+Review+of+the+Literature"
-    author: "Brecht, N., Omey, E., Verhaest, D., & Baert, S."
+  - id: neyt-et-al-2018-2
+    resource: "https://doi.org/10.1111/joes.12301"
+    title: "Neyt, B., Omey, E., Verhaest, D., & Baert, S. (2018). Does student work really affect educational outcomes? a review of the literature. *Journal of Economic Surveys, 33*(3), 896-921. [doi:10.1111/joes.12301](https://doi.org/10.1111/joes.12301)"
+    author: "Neyt, B., Omey, E., Verhaest, D., & Baert, S."
     q: 3
     i: "?"
     kind: review
@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Many previous studies find adverse effects of student employment on educational attainment only when students work intensively. [→ Brecht 2018](#brecht-2018)
-`q3 i?` Reported intensity thresholds range from more than eight to more than 25 hours of work per week. [→ Brecht 2018 (2)](#brecht-2018-2)
+`q3 i?` Many previous studies find adverse effects of student employment on educational attainment only when students work intensively. [→ Neyt et al. 2018](#neyt-et-al-2018)
+`q3 i?` Reported intensity thresholds range from more than eight to more than 25 hours of work per week. [→ Neyt et al. 2018 (2)](#neyt-et-al-2018-2)
 
 ## Evidence
 
-### Brecht 2018
+### Neyt et al. 2018
 
-Brecht, N., Omey, E., Verhaest, D., & Baert, S. (2018). Does Student Work Really Affect Educational Outcomes? A Review of the Literature. Journal of Economic Surveys, forthcoming. https://scholar.google.com/scholar?q=Does+Student+Work+Really+Affect+Educational+Outcomes+A+Review+of+the+Literature
+Neyt, B., Omey, E., Verhaest, D., & Baert, S. (2018). Does student work really affect educational outcomes? a review of the literature. *Journal of Economic Surveys, 33*(3), 896-921. [doi:10.1111/joes.12301](https://doi.org/10.1111/joes.12301)
 
 `q3 · i?` · `review · r3`
 
@@ -50,9 +50,9 @@ Section 4.3.4 moderator on student job characteristics: many studies find harm t
 
 > "Many previous studies only find adverse effects of student employment on educational attainment when students work intensively."
 
-### Brecht 2018 (2)
+### Neyt et al. 2018 (2)
 
-Brecht, N., Omey, E., Verhaest, D., & Baert, S. (2018). Does Student Work Really Affect Educational Outcomes? A Review of the Literature. Journal of Economic Surveys, forthcoming. https://scholar.google.com/scholar?q=Does+Student+Work+Really+Affect+Educational+Outcomes+A+Review+of+the+Literature
+Neyt, B., Omey, E., Verhaest, D., & Baert, S. (2018). Does student work really affect educational outcomes? a review of the literature. *Journal of Economic Surveys, 33*(3), 896-921. [doi:10.1111/joes.12301](https://doi.org/10.1111/joes.12301)
 
 `q3 · i?` · `review · r3`
 

@@ -49,5 +49,4 @@ Quasi-experimental comparison of two randomly selected university sections (n = 
 
 ## Related Claims
 - [Inductive grammar teaching produced significantly higher post-test grammar achievement than deductive teaching among Jordanian elementary-stage EFL students](inductive-beats-deductive-grammar-elementary-jordan.md) — related
-- Inductive and deductive groups were statistically equivalent on grammar pre-tests at both university and elementary levels before the experiment — related
 - [The literature review of a comparative grammar-teaching study concludes the inductive method has proved effective in most reviewed university- and school-level cases, whereas the deductive method has not](review-inductive-effective-most-cases.md) — a broader claim this one bears on

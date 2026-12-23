@@ -45,6 +45,5 @@ Randomized controlled trial of 13 NICU nurse practitioners (5 intervention, 7 co
 ## Related Claims
 - [Independent of workshop participation, some communication skills are used far more often than others in simulated difficult conversations](baseline-skill-frequency-variation-simulated-conversations.md) — related
 - [Participation in the simulation based Difficult Conversations Workshop increases neonatal NPs' empathy score in a simulated clinical encounter](dc-workshop-increases-empathy-score-nicu-nps.md) — related
-- Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale — related
 - [Among individual communication skills, only asking parents open-ended questions was significantly higher after the workshop](only-open-ended-questions-individually-significant.md) — a narrower finding that bears on this claim
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — a broader claim this one bears on

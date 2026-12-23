@@ -61,17 +61,16 @@ ANCOVA adjusting for pre-test scores compared the two groups after the intervent
 > "Results showed there was a significant difference between the means in the self-confidence, stress and academic progress before and after intervention with adjusted pre- test score (before intervention) (Table 3)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text reports standardized Betas (-0.520, 0.220, 0.212) as unstandardized B values; Table 4 gives B = -5.47, 1.90 and 12.11. "Academic progress" was measured with a self-report motivation questionnaire.
 
 ## Learner Variables
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Operating room students entered internship with high stress, anxiety and depression and low self-confidence](or-students-high-stress-low-confidence-at-internship-start.md) — related
-- [Peer mentoring improved academic progress of operating room students compared with traditional clinical training](peer-mentoring-improves-academic-progress-or-students.md) — related
+- [Operating room students trained with peer mentoring reported greater academic progress on a motivation questionnaire than students given traditional clinical training](peer-mentoring-improves-academic-progress-or-students.md) — related
 - [Peer mentoring reduced stress levels of operating room students compared with traditional clinical training](peer-mentoring-reduces-stress-or-students.md) — related
-- [Higher stress is associated with lower academic progress among operating room students](stress-associated-lower-academic-progress-or-students.md) — related
+- [Higher stress is associated with lower self-reported academic progress among operating room students](stress-associated-lower-academic-progress-or-students.md) — related
 - [In the same RCT, the experimental group showed greater score gains than the control group in both written examination (22.24 ± 5.20 vs. 10.64 ± 5.96) and practical operation (21.80 ± 4.71 vs. 12.12 ± 4.79) outcomes](pbl-virtual-simulation-greater-score-gains-trauma-orthopedics.md) — related
 - [Peer mentoring did not significantly reduce anxiety or depression in operating room students](peer-mentoring-no-anxiety-depression-reduction-or-students.md) — related
 - [Near-peer mentoring participation is associated with a significant increase in resilience scores among medical students compared to controls](near-peer-mentoring-increases-resilience-medical-students.md) — related
-- [Mentorship was reported to improve academic progress, satisfaction with clinical education, learning-environment quality, and self-confidence versus traditional faculty-led instruction](mentorship-benefits-academic-progress-satisfaction-environment-confidence.md) — a broader claim this one bears on
+- [Single studies in a review reported higher student ratings of motivation (labelled academic progress), clinical-education satisfaction, learning environment and self-confidence with mentorship than with faculty-led instruction](mentorship-benefits-academic-progress-satisfaction-environment-confidence.md) — a broader claim this one bears on

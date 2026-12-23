@@ -50,12 +50,12 @@ The authors' concluding interpretation of the three-condition experiment (open p
 |---|---|---|---|
 | [Berthold 2009](https://doi.org/10.1007/s11251-008-9051-z) | q2 · causal · r? | i? | this claim; [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect med](assisting-prompts-foster-conceptual-knowledge.md) (supports); [Both open and assisting self-explanation prompts foster procedural knowledge when learning](self-explanation-prompts-foster-procedural-knowledge.md) (qualifies) |
 | [Bethany Rittle-Johnson & Abbey M. Loehr 2017](https://doi.org/10.3758/s13423-016-1079-5) | q2 · review · r2 | i? | [Explanation prompts direct attention to targeted information and can reduce attention to o](explanation-prompts-redirect-attention-with-hidden-costs.md) (qualifies) |
-| [Bisra 2018](https://doi.org/10.1007/s10648-018-9434-x) | q1 · quant-synthesis · r? | i? | [Instructor-scripted self-explanation prompts have limitations, motivating computer-generat](computer-generated-self-explanation-prompts-recommendation.md) (qualifies) |
-| [Renkl 2004](https://doi.org/10.1023/b:truc.0000021815.74806.f6) | q2 · causal · r? | i? | [Faded steps were hypothesized to trigger specific self-explanation activities, tested via ](faded-steps-hypothesized-trigger-self-explanations.md) (qualifies); [No effect of fading on productive learning events including self-explanations was found in](fading-no-effect-productive-learning-events.md) (qualifies) |
+| [Bisra 2018](https://doi.org/10.1007/s10648-018-9434-x) | q1 · quant-synthesis · r? | i? | Instructor-scripted self-explanation prompts have limitations, motivating computer-generat (qualifies) |
+| [Renkl 2004](https://doi.org/10.1023/b:truc.0000021815.74806.f6) | q2 · causal · r? | i? | Faded steps were hypothesized to trigger specific self-explanation activities, tested via  (qualifies); [No effect of fading on productive learning events including self-explanations was found in](fading-no-effect-productive-learning-events.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — a broader claim this one bears on
@@ -65,6 +65,5 @@ The authors' concluding interpretation of the three-condition experiment (open p
 - [Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
 - [Both open and assisting self-explanation prompts foster procedural knowledge when learning with multiple representations, an effect mediated by self-explanations directed to domain principles](self-explanation-prompts-foster-procedural-knowledge.md) — related
 - [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect mediated by self-explanations on the rationale of a principle](assisting-prompts-foster-conceptual-knowledge.md) — a narrower finding that bears on this claim
-- [Instructor-scripted self-explanation prompts have limitations, motivating computer-generated prompts](computer-generated-self-explanation-prompts-recommendation.md) — related
 - [Children rarely gave conceptual rationales in their self-explanations, which the author offers as a reason self-explanation did not improve conceptual knowledge](self-explanations-rarely-conceptual.md) — related
-- [Computer-delivered content-free prompts elicited effective self-explanations, with human and automatic prompting equally effective](computer-prompted-self-explanation-human-automatic-equivalent.md) — related
+- [College students gave self-explanations and learned under both human and automatic computer content-free prompting, with no difference between the two](computer-prompted-self-explanation-human-automatic-equivalent.md) — related

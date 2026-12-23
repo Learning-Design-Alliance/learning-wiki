@@ -46,7 +46,7 @@ Blind video assessment of 75 recorded sutures by two experienced VATS surgeons u
 
 ## Related Claims
 - [Technical skills (OSATS) scores rose non-significantly from pre-test to post-test after the same intervention, in one single-group pre-post study with no comparison group](osats-gains-non-significant-nts-specificity.md) — related
-- [Simulation-based training improves global rating scores in laparoscopic surgery](simulation-training-improves-global-ratings.md) — a broader claim this one bears on
+- [Simulation-based training raised global rating scores in laparoscopic surgery in some studies but not in others](simulation-training-improves-global-ratings.md) — a broader claim this one bears on
 - [Global OSATS ratings did not differ significantly among groups, but subscores favored VOA over control on overall subscore and both feedback arms on tissue respect and economy of movement](osats-global-null-subscore-differences.md) — related
 - [Global GOALS, global OSATS, and task-specific OSATS scores rose from pre-test to post-test in three PT/CL training groups of MIS novices](three-pt-cl-mixes-improve-lche-performance-scores.md) — related
 - [From pre-test to post-test, fellows' global rating scale scores rose in all domains except Preparation, while the most senior group continues to lead in Time and Motion, Flow, and Overall performance](global-rating-improvements-seniority-gaps-persist.md) — related

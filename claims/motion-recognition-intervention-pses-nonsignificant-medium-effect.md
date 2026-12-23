@@ -44,6 +44,6 @@ Pilot RCT ANCOVA on PSES mean score (5-point scale); d = 0.44 [95% CI (-0.36, 1.
 
 
 ## Related Claims
-- [The AI chatbot produced significant improvements over textual support across every post-test variable, with small-to-medium effects](chatbot-affective-gains-over-textbook-physics.md) — related
+- [Ninth-graders using an AI chatbot reported lower cognitive load and more positive affect than those using textbook-style support on every post-test scale, with small-to-medium effects](chatbot-affective-gains-over-textbook-physics.md) — related
 - [Physical literacy scores showed a significant time-by-condition interaction favouring the intervention, though post-hoc within-group changes did not reach significance](plus-physical-literacy-interaction.md) — related
 - [In one small non-randomised waitlist-controlled study, MBSR improved teachers' self-reported self-efficacy and emotion regulation, with mixed effects across self-regulation competences](mbsr-improves-self-regulation-competences.md) — related

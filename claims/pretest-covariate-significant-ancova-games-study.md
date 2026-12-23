@@ -49,17 +49,10 @@ Secondary analysis within the same ANCOVA of the three groups (n = 90 as printed
 
 ## Related Claims
 - [English recall posttest scores differed significantly across three groups (video games with English language concepts, games without them, and no games) after controlling for pretest scores; the English-concept games group scored highest, but no pairwise comparisons were reported](linguistic-video-games-improve-english-recalling.md) — related
-- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
-- The pretest covariate showed no significant effect on posttest statistical reasoning scores in the ANCOVA model — reports the opposite
 - [Seminar group membership remained a significant predictor of improvement after controlling for pretest scores (η²p = 0.075)](seminar-ancova-group-effect.md) — related
-- Pretest and posttest scores correlated significantly (r=0.21, p<0.05), justifying the pretest covariate — possibly the same claim (merge candidate)
-- Pre-test achievement significantly predicted post-test achievement in the ANCOVA model — possibly the same claim (merge candidate)
-- The pre-test covariate had no statistically significant effect on post-test concept acquisition — reports the opposite
 - [Group (AR vs non-AR) had no significant impact on math post-test scores when pre-test was the covariate](ancova-group-no-significant-impact-math-posttest.md) — related
 - [Pretest, quiz 1, and quiz 2 scores significantly predict posttest, while female and English-language-learner indicators do not](prior-scores-predict-posttest-gender-ell-do-not.md) — a broader claim this one bears on
 - [Aislados produced a small significant improvement in adolescent health-related quality of life (d = 0.22)](aislados-increased-health-related-quality-of-life.md) — related
-- Pretest (initial achievement) covariate significantly predicted posttest physics achievement — possibly the same claim (merge candidate)
-- [Pretest and posttest metacognitive scores correlated significantly (r = 0.359), supporting use of the pretest as covariate](pretest-posttest-correlation-metacognitive-covariate.md) — possibly the same claim (merge candidate)
 - [Posttest learning outcomes and religious character correlate with pretest scores, with the pretest covariate significant for both outcomes](pretest-covariate-significant-both-outcomes.md) — a narrower finding that bears on this claim
 - [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related
 - [After adjusting for pre-test scores, students in VR-supported sports training still had higher test scores and self-reported motivation and engagement than traditionally taught students (p < .001)](ancova-vr-training-significant-controlling-pretest.md) — related

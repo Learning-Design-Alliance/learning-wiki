@@ -63,5 +63,4 @@ Problems in the article itself, found on checking this page against it: The t-te
 
 ## Related Claims
 - [Reflective diaries indicate students with engagement-style and information-seeking-style CT articulated different forms of growth in VaKE forums, while reporting insufficient teacher-student interaction](vake-forum-diaries-style-differences-and-facilitation-gaps.md) — related
-- Baseline gender, age, and major showed no significant variation with CT competence scores in this sample — related
 - [Teachers' diaries reported student improvement in critical thinking and metacognitive skills, while contradictions in texts were often missed by students](teacher-diaries-engagement-and-missed-contradictions.md) — related

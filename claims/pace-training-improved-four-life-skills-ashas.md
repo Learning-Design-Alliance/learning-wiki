@@ -46,4 +46,3 @@ Pre- and post-test assessments in a quasi-experimental, non-randomized controlle
 
 ## Related Claims
 - [Financial literacy increased in both groups while control-group problem-solving and decision-making scores significantly decreased](financial-literacy-rose-control-problem-solving-decreased.md) — related
-- Most intervention ASHAs attended the P.A.C.E. sessions and about 80% rated session quality ≥7 of 10 — related

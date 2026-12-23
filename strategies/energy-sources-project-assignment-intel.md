@@ -42,7 +42,7 @@ The experimental group's project assignment on Energy Sources ran over two weeks
 - [After project-based INTe-L teaching, experimental-group pupils were more interested in physics and its everyday applications than control-group pupils](../claims/intel-eg-increased-interest-physics.md) [+W]
 - [Post-test scores of the project-based INTe-L experimental group were significantly better than those of the traditionally taught control group in 9th-grade physics](../claims/intel-project-posttest-significantly-higher.md) [+W]
 - [Pupils' negative attitudes towards physics were attributed mainly to the lack of practical examples during traditional learning and boredom during classes](../claims/negative-physics-attitudes-lack-practical-examples.md) [+W]
-- [Permanent group membership over a six-week course may cause students to lose motivation, and rotating group members is recommended.](../claims/permanent-groups-reduce-motivation-rotation-recommended.md) [+W]
+- [A few students in a six-week jigsaw course disliked staying in the same group, and the authors suggest rotating group membership](../claims/permanent-groups-reduce-motivation-rotation-recommended.md) [+W]
 
 ## Related Strategies
 

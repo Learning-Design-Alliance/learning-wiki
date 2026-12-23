@@ -66,7 +66,5 @@ Caterpillar plots of the 465 predicted school means and variances of student adj
 
 ## Related Claims
 - [Adjusting for student background leaves school means and variances highly correlated across models but changes the rank ordering of schools whose intakes differ most from average](background-adjustment-changes-variance-rank-ordering.md) — related
-- Random slopes on prior achievement are statistically significant but practically insignificant in the London value-added data — related
-- Residual variance in student adjusted achievement increases significantly but only weakly with student prior achievement — related
 - [The variance of school effects shrinks substantially as more student and school adjustments are added, with the biggest drop from adjusting for prior achievement](vam-adjustments-shrink-school-effect-variance.md) — related
 - [School means and variances of student adjusted achievement are negatively correlated, so high-mean schools tend to be low-variance schools](negative-school-mean-variance-association-london.md) — related

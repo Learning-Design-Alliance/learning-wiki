@@ -46,6 +46,5 @@ School-level randomized experiment in 11 Rising Academies schools in Ghana: 241 
 
 ## Related Claims
 - [Ambient consumer AI use in the holdout did not close the structured-tutor gap](ambient-consumer-ai-did-not-close-tutor-gap.md) — related
-- Treatment and control groups were statistically equivalent at baseline on math scores, gender, and age — related
 - [Students who dropped out before endline had lower baseline math scores than completers, though age and gender did not differ](rori-study-attrition-baseline-difference.md) — related
 - [Students whose tutors have access to Tutor CoPilot are 4 percentage points more likely to master lesson topics (pass exit tickets) in live K-12 math tutoring](tutor-copilot-raises-exit-ticket-mastery-4pp.md) — related

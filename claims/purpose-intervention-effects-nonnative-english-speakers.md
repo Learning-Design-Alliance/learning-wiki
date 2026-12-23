@@ -80,7 +80,7 @@ Subgroup analysis of native English speakers (N = 91) in the same field experime
 > "Within the group of native English speakers (N = 91), the two-way interaction and the simple effects within each note condition were all nonsignificant (ps > 0.3)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The main effect of the purpose intervention is printed as SMD = −0.050 with 95% CI [−.171, 0.271], an interval centred on +0.050; the sign of the estimate is probably a misprint. The size (negligible) is unaffected.
 
 ## Related Claims
 - [A conservative Bayesian causal forest analysis supported the moderation by nonnative English speaker status](bcf-robustness-moderation-nonnative-speakers.md) — possibly the same claim (merge candidate)
@@ -88,4 +88,4 @@ Subgroup analysis of native English speakers (N = 91) in the same field experime
 - [The purpose intervention showed no significant main effect on writing scores against an active pro-learning control](no-main-effect-purpose-intervention-active-control.md) — related
 - [A purpose lay theory intervention improved writing performance only when paired with a purpose-affording teacher note](purpose-intervention-note-interaction-writing-scores.md) — related
 - [In theme-set courses, L2 students outperform native-speaking peers on unit surveys, reversing the control-group gap](theme-sets-reverse-l2-native-comprehension-gap.md) — related
-- [Wise interventions show larger or lasting effects only when the context is also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — related
+- [In two studies, a wise intervention had its main effect only when the context was also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — related

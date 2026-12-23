@@ -15,7 +15,7 @@ sources:
     title: "Anna Apostolidi, Sotirios P. Fortis, Sofia Liossi, Effie G. Papageorgiou, Anastasios G. Kriebardis (2026). Differentiated Instruction and Learning Outcomes in Vocational Pharmacy Education: A Quasi-Experimental Study. Educ. Sci. 16(10), 1578. https://doi.org/10.3390/educsci16101578"
     author: Anna Apostolidi, Sotirios P. Fortis, Sofia Liossi, Effie G. Papageorgiou, Anastasios G. Kriebardis
     q: 2
-    i: 0
+    i: 1
     kind: causal
     rigour: 1
   - id: anna-apostolidi-2026-2
@@ -31,12 +31,12 @@ sources:
 # Perceived cognitive load was not significantly lower under differentiated instruction after correction in either grade level
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i0`–`i2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1`–`i2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Anna Apostolidi 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i0` In first-year classes the load difference was not statistically significant (p_adj = 0.963, r = −0.13). [→ Anna Apostolidi 2026](#anna-apostolidi-2026)
+`q2 i1` In first-year classes the load difference was not statistically significant (p_adj = 0.963, r = −0.13). [→ Anna Apostolidi 2026](#anna-apostolidi-2026)
 `q2 i2` In second-year classes load was lower under differentiated instruction but did not remain significant after correction (p_adj = 0.071, r = −0.32). [→ Anna Apostolidi 2026 (2)](#anna-apostolidi-2026-2)
 
 ## Evidence
@@ -45,7 +45,7 @@ sources:
 
 Anna Apostolidi, Sotirios P. Fortis, Sofia Liossi, Effie G. Papageorgiou, Anastasios G. Kriebardis (2026). Differentiated Instruction and Learning Outcomes in Vocational Pharmacy Education: A Quasi-Experimental Study. Educ. Sci. 16(10), 1578. https://doi.org/10.3390/educsci16101578
 
-`q2 · i0` · `causal · r1`
+`q2 · i1` · `causal · r1`
 
 Cognitive load measured with a single-item nine-point Paas-style mental-effort rating scale administered after each session. The article reports the first-year difference "was not statistically significant ( p _adj = 0.963, r = −0.13)"; equivalence was not tested.
 
@@ -65,5 +65,5 @@ Second-year cognitive-load comparison on the single-item mental-effort scale. Th
 
 
 ## Related Claims
-- [Differentiated instruction produced significantly better application exercise performance than traditional instruction among second-year students, with the study's largest effect size](di-application-exercises-second-year-largest-effect.md) — related
+- [Second-year vocational pharmacy students scored higher on application exercises after a differentiated session than after the traditional session that preceded it (r = 0.52)](di-application-exercises-second-year-largest-effect.md) — related
 - [First-year students showed no statistically significant differences between differentiated and traditional instruction in quiz performance](di-quiz-no-significant-first-year.md) — related

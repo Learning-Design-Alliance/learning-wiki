@@ -47,7 +47,7 @@ Simulation benchmark over 390 simulated scenarios comparing the frozen routing m
 
 ## Related Claims
 - [In simulation the router matches the empirically optimal subject strategy in 8 of 13 subjects, but retreats to a safe strategy where gains are marginal](router-subject-strategy-alignment-simulation.md) — related
-- [A stochastic (exploration) router yields a higher exercise conversion rate than the static baseline, while the greedy router is comparable](stochastic-router-higher-conversion-rate.md) — related
+- [In a live A/B test, an adaptive prompt router did not significantly change exercise conversion against a static baseline; its exploration mode had a higher observed rate (28.1% vs. 19.6%)](stochastic-router-higher-conversion-rate.md) — related
 - [The adaptive router reduces turns in long conversations (turns≥5) but not across the unfiltered dataset](router-reduces-turns-long-conversations.md) — related
 - [Live feedback shifts the router's strategy from the Feynman prompt favored in simulation to the scaffolding Coach prompt, with superior live performance](sim-to-real-strategy-shift-feynman-to-coach.md) — related
 - [A pedagogically informed Tutor Prompt yields higher Success@N and lower Telling@N than MathDial's Base Prompt in simulated tutor-student dialogues](tutor-prompt-outperforms-base-prompt-mathdial.md) — related

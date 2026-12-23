@@ -64,4 +64,4 @@ A half-day (3-hour) lab session, run 2012–2016 with about forty students, stag
 -
 
 ## Key Sources
-- K Hammani, J. Fatome, and C Finot. (2018). Applications of sinusoidal phase modulation in temporal optics to highlight some properties of the Fourier transform. https://www.google.com/search?q=%22Applications+of+sinusoidal+phase+modulation+in+temporal+optics%22
+- K Hammani, J. Fatome, and C Finot. (2018). Applications of sinusoidal phase modulation in temporal optics to highlight some properties of the Fourier transform. [doi:10.1088/1361-6404/ab1a54](https://doi.org/10.1088/1361-6404/ab1a54)

@@ -46,7 +46,7 @@ Correlational analysis within the same spontaneous self-explanation condition of
 
 ## Related Claims
 - [No Learning Benefit Spontaneous Typed Self Explaining](no-learning-benefit-spontaneous-typed-self-explaining.md)
-- [Content-free prompting increased typed self-explanations and both prompted groups improved their vocabularies](prompting-increases-typed-self-explanation-and-learning.md) — related
+- [Prompted students typed more self-explanations than unprompted students in a separate experiment, and both prompted groups scored higher on vocabulary after the session than before](prompting-increases-typed-self-explanation-and-learning.md) — related
 - [Laptop note-takers transcribed more verbatim and did worse on conceptual questions than longhand note-takers in one set of experiments, but a direct replication found no consistent difference in test performance](laptop-notes-verbatim-shallower.md) — related
 - [Discussion-based active learning produced significantly higher paraphrased- and verbatim-question performance than lecture-based passive learning](discussion-beats-lecture-paraphrased-verbatim.md) — related
 - [Discussion-based active learning produced significantly higher transfer-question performance than lecture-based passive learning](discussion-beats-lecture-transfer-items.md) — related

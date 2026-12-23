@@ -46,6 +46,5 @@ Session attendees shared experiences of detention, handcuffing, citizenship ques
 
 
 ## Related Claims
-- POC conference attendees face racism from businesses, individuals, and authorities at multiple stages of conference travel — related
 - [POC in PER report expectations to take on undervalued service work and incidents of professional disparagement](poc-per-undervalued-service-disparagement.md) — related
 - [POC in PER report being denied collaboration and professional network development opportunities](poc-per-collaboration-network-denial.md) — related

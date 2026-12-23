@@ -10,7 +10,6 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2009
-source_checked: 2026-12-05
 sources:
   - id: murphy-2009
     resource: "https://doi.org/10.19173/irrodl.v10i3.579"
@@ -26,13 +25,13 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2009 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
 `q2 i?` E-teachers in a distributed online high-school program expanded the object of their activity to involve more independent and engaged forms of learning, moving away from the teacher as source of knowledge. [→ Murphy 2009](#murphy-2009)
 
-`q2 i?` E-teachers described evolving from lecturing as in face-to-face classrooms toward facilitating student-controlled learning online. [→ Murphy 2009](#murphy-2009)
+`q2 i?` One e-teacher described evolving from lecturing as in a face-to-face classroom toward facilitating student-controlled learning online. [→ Murphy 2009](#murphy-2009)
 
 ## Evidence
 
@@ -66,10 +65,10 @@ In the Findings (Object section), one e-teacher's interview statement describes 
 
 - [Creating community and interacting with students online required deliberate, planned effort unlike spontaneous face-to-face co-presence](online-community-requires-conscious-effort.md) — related
 - [The change in tools caused the most disruption in e-teachers' activity system, replacing body language and visual cues with text and voice mediation](tool-change-most-disruption-online-teaching.md) — related
-- [Fortnightly web conferences with open-ended discussion supported students' academic and social engagement and community formation](web-conferences-support-online-community.md) — related
+- [Teachers of one redesigned online unit judged that fortnightly web conferences with open-ended discussion engaged students in the content and helped form their learning community](web-conferences-support-online-community.md) — related
 - [Blended teaching shifted the teacher's self-identity from facilitator to co-facilitator and co-designer with students](blended-teaching-shifts-identity-to-co-facilitator.md) — related
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
-- [Online peer assessment shifts instructional assessment from teacher-controlled to a combination of teacher assessment and student peer assessment](online-peer-assessment-shifts-assessment-control-to-students.md) — related
+- [A 2007 report on online peer assisted learning asserts, without data, that online instruction has been shifting from teacher-controlled assessment to a combination of teacher and peer assessment](online-peer-assessment-shifts-assessment-control-to-students.md) — related
 - [Across TARDIS's three project stages, practitioners' roles progressed from willing informants to advisors and co-designers, and ultimately to independent lead-practitioners](tardis-practitioner-role-progression.md) — related
 - [Virtual-world teaching shifts perceived classroom power, with students becoming more independent than in face-to-face contexts.](vw-teaching-shifts-power-toward-student-autonomy.md) — related
 - [Instructors reported role transformation toward facilitation, shifted assessment toward performance-based formats, and identified professional development and integrity needs](instructor-adaptation-themes-genai.md) — related

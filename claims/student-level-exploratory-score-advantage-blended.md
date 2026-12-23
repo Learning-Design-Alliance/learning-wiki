@@ -43,9 +43,9 @@ Exploratory student-level analysis of the quasi-experimental study (194 valid po
 > "For completeness, exploratory unadjusted analyses yielded Mann-Whitney U = 6004.0 (p < 0.001), a Welch mean difference of 0.78 points (95% CI 0.43 to 1.12; p < 0.001), and Hedges' g = 0.64."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The post-test is described as five one-point items, yet the article prints half-point scores (subgroup F, n = 31, median 4.5; quartiles of 3.5 and 4.5), which that scoring cannot give.
 
 ## Related Claims
 - [Subgroup-level comparison of blended versus traditional teaching favored the blended arm but was highly imprecise and not statistically conclusive (p = 0.247)](blended-model-subgroup-comparison-inconclusive.md) — related
-- [A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)](high-mcq-score-proportions-blended-arm.md) — related
+- [A larger share of blended-arm than traditional-arm dental students scored 4 or higher out of 5 (88.7% vs. 61.9%), in an exploratory comparison of non-randomized groups that ignores subgroup allocation](high-mcq-score-proportions-blended-arm.md) — related
 - [All 4 principal between-group comparisons remain statistically significant after exploratory Holm correction, and bootstrap confidence intervals are consistent with conventional estimates](spoc-blended-package-sensitivity-analyses-robust.md) — related

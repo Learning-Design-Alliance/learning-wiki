@@ -50,7 +50,6 @@ The article's meta-analysis of the quantitative literature on parental involveme
 ## Related Claims
 - [Parental aspiration/expectation for children's educational achievement has the strongest relationship with academic achievement among involvement components](parental-aspiration-expectation-strongest-relationship.md) — a narrower finding that bears on this claim
 - [Parental home supervision has the weakest relationship with students' academic achievement among involvement components](parental-home-supervision-weakest-relationship.md) — a narrower finding that bears on this claim
-- The quantitative literature on parental involvement and achievement is sparse and inconsistent compared with a largely qualitative and nonempirical literature — related
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](parent-involvement-improves-achievement.md) — a narrower finding that bears on this claim
 - [The parental involvement–achievement relationship is stronger for global achievement indicators (e.g., GPA) than for subject-specific indicators (e.g., math grade)](involvement-stronger-with-global-achievement-indicators.md) — a narrower finding that bears on this claim
 - [The relationships among perceived parental involvement in homework, student homework behaviors, and academic achievement differ among elementary, junior high, and high school students.](parental-homework-involvement-homework-behaviors-achievement-grade-differences.md) — a narrower finding that bears on this claim
@@ -59,7 +58,6 @@ The article's meta-analysis of the quantitative literature on parental involveme
 - [Current ideas about the home/school relation and parent involvement may inhibit justice, equity, and excellence in education](parent-involvement-ideas-inhibit-equity.md) — related
 - [Children show high unassisted home engagement with the training, comparable to supervised settings](prosodiya-high-home-engagement.md) — related
 - [Training in parental school involvement at home, positive reinforcement, psychoeducation, and use of explicit goals showed positive frequency values across reading, math, and GPA outcomes](parental-involvement-positive-fv-all-outcomes.md) — a narrower finding that bears on this claim
-- Texting parents about tests, homework and lesson content produced a small positive effect on maths attainment (ES 0.067) in a cluster RCT — a narrower finding that bears on this claim
 - [Home-based involvement in intellectual enrichment not directly related to school foreshadows enhanced achievement, but homework assistance shows inconsistent links](home-based-involvement-mixed-effects.md) — a narrower finding that bears on this claim
 - [Parental involvement shows a positive, significant meta-analytic effect on high school achievement](parental-involvement-positive-achievement.md) — possibly the same claim (merge candidate)
 - [Parental academic involvement is associated with stronger maths achievement of children in disadvantaged localities](parental-academic-involvement-disadvantaged-maths.md) — a narrower finding that bears on this claim

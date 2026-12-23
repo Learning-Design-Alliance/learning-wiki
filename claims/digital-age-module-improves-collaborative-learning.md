@@ -44,6 +44,8 @@ highly signiﬁcant, F
 collaborative learning skills."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 3 prints identical pre-test and post-test means and SDs for the control group in all four domains (for example 16.32 ± 6.48 both times), which cannot be right for 139 people measured twice eight weeks apart.
+
 The article prints the same control-group mean and standard deviation before and after the course in Table 3, so the control comparison is doubtful.
 
 

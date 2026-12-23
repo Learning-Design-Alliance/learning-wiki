@@ -42,10 +42,8 @@ Randomized controlled trial with 30 participants per group; knowledge was measur
 > "Post-intervention, personal protection knowledge scores improved significantly from baseline in both groups(within-group P<0.05). The intervention group scored significantly higher than the control group(91.33±6.29 vs. 86.83±6.36, P<0.05; Table 4)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Satisfaction means (22.22 and 20.10) exceed the stated 0-20 maximum. The within-group skills P values (0.021, 0.016) are also far too large for a 13-point rise with SDs of 2-7 and n=30 per group.
 
 ## Related Claims
-- [At baseline the two randomized groups showed no significant differences in demographics, PPE protection knowledge, or skills](baseline-comparability-sparid-trial.md) — related
-- [Both the SPARID hybrid and the passive-video groups significantly improved PPE skills and protection knowledge from baseline after training](both-groups-improved-ppe-outcomes.md) — related
+- [PPE skills and protection knowledge scores were higher after training than before in both the SPARID hybrid group and the passive-video group](both-groups-improved-ppe-outcomes.md) — related
 - [Medical staff trained with the SPARID virtual hybrid format scored significantly higher on PPE donning and doffing skills than staff trained with passive video self-learning, both groups sharing the same face-to-face practice](sparid-hybrid-higher-ppe-skills.md) — related
-- [Training satisfaction was significantly higher among medical staff in the SPARID virtual hybrid group than in the passive-video control group](sparid-hybrid-higher-satisfaction.md) — related

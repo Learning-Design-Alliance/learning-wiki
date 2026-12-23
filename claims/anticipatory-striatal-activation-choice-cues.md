@@ -42,7 +42,7 @@ Whole-brain GLM contrast of cue phases in the fMRI study: "the choice cue compar
 > "the choice cue compared with the fixed cue was associated with greater BOLD activation in the left striatum and bilateral anterior temporal lobes (p < 0.05, whole-brain corrected"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right: the laterality x condition interaction is given as F(1) = 33.74 with p = 0.04 (that F implies p < 0.001 with about 20 participants), and the eye-tracking study of 16 participants reports paired tests with 19 degrees of freedom, the same as the fMRI study.
 
 ## Related Claims
 - [Striatal activation to choice cues correlates with later memory for choice-condition objects across participants, but not with fixed-condition memory](striatal-activation-predicts-choice-memory.md) — related

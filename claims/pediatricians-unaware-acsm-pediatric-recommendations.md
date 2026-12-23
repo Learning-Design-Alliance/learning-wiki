@@ -47,7 +47,4 @@ Results section and Table 2 of the questionnaire study: 83.8% (165/197) answered
 
 ## Related Claims
 - [Most surveyed pediatricians incorrectly reported 30 min as the minimum daily physical activity for youth instead of 60 min](pediatricians-mistake-30min-youth-pa-recommendation.md) — related
-- Most surveyed pediatricians report including physical activity guidance in prescriptions despite limited specific knowledge — a broader claim this one bears on
-- More than two thirds of surveyed pediatricians incorrectly reported that children cannot do strength training — related
-- Fewer than 40% of surveyed pediatricians correctly identified the maximum daily screen time for youth, and nearly half did not recognize active video games as activity helpers — related
 - [At least half of surveyed pediatricians gave incorrect answers on physical activity to fight obesity in youth](pediatricians-incorrect-obesity-pa-answers.md) — related

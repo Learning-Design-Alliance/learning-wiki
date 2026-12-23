@@ -50,10 +50,8 @@ Quasi-experiment with two-group pretest-posttest design; experimental class used
 
 ## Related Claims
 - [Nigerian SS II physics students taught with computer-assisted STAD cooperative learning achieved significantly higher post-test scores than students taught with Individualized Computer Instruction](computer-assisted-stad-beats-ici-physics-achievement.md) — related
-- Students taught with the Target-Task Problem-Solving Model significantly outperformed lecture-method students on the Performance Test on Current Electricity — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
-- [Problem solving strategy is more effective than the scientific approach for students' ability to solve mathematical problems](problem-solving-strategy-more-effective-problem-solving.md) — related
-- Students taught with the scientific approach based learning program (P2BPS) achieve better generic science skills than students taught conventionally in general physics II — related
+- [10th-grade students taught with a problem solving strategy scored higher in mathematical problem solving than students taught with the scientific approach in a quasi-experiment](problem-solving-strategy-more-effective-problem-solving.md) — related
 - [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](student-centred-methods-outperform-teacher-centred.md) — related
 - [Inquiry learning combined with an advance organizer improves high-school students' physics problem-solving skills more than inquiry alone](inquiry-advance-organizer-improves-problem-solving.md) — related
 - [High school students taught with the SSCS model show higher mathematical problem-solving ability than students taught conventionally](sscs-improves-problem-solving-ability.md) — related

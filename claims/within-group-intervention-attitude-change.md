@@ -48,4 +48,3 @@ Within-group paired t-test comparison (intervention group, n = 46 completers) ac
 ## Related Claims
 - [Fogg model-based conflict management education yields higher post-test total attitude scores and subscale 2 and 3 scores than conventional teaching in second-year medical students](fogg-model-conflict-management-attitude-posttest.md) — related
 - [ANCOVA with pre-test as covariate confirms significant post-intervention increases in total attitude score and subscales 2 and 3](ancova-conflict-attitude-adjusted.md) — related
-- [Control-group residents showed no significant change in total attitude or total skill scores under routine training](routine-training-no-change-medical-law-reasoning.md) — related

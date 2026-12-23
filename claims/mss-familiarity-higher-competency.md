@@ -45,7 +45,6 @@ Wilcoxon two-sample comparisons between PTs with (n = 160) and without (n = 177)
 
 
 ## Related Claims
-- Interprofessional collaboration in MSS care is limited, particularly in malnutrition care, where 65% of PTs report little-to-no cooperation — related
 - [MSS knowledge, skills, and attitudes correlate positively with each other and with malnutrition interprofessional collaboration](mss-competency-correlations.md) — related
 - [PTs who collaborate with other healthcare professionals in sarcopenia management show higher knowledge, skills, and attitudes than non-collaborators](sarcopenia-collaborators-higher-competency.md) — related
 - [Physical therapists show very low familiarity with MSS diagnostic guidelines (EWGSOP2 3.6%, GLIM 0.6%) despite 52.5% familiarity with the MSS concept](pt-low-familiarity-mss-diagnostic-guidelines.md) — related

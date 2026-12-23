@@ -39,7 +39,7 @@ The Swedish läroplan is "a consensually constructed document and a symbol of br
 ### Claims
 
 - [Pragmatic values of keeping order counteracted the democratic values teachers were mandated to realise](../claims/pragmatic-values-counteract-democratic-values.md) [-W]
-- [Teachers' spontaneous in-the-moment reactions draw on internalised earlier values rather than the curriculum's constitutive values](../claims/spontaneous-reactions-draw-on-internalised-values.md) [-W]
+- [One teacher said that in-the-moment reactions draw on deeply internalised values from upbringing rather than on professional learning, which the author reads as values of last resort](../claims/spontaneous-reactions-draw-on-internalised-values.md) [-W]
 
 ## Related Theories
 - 

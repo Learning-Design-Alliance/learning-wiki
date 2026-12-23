@@ -12,7 +12,7 @@ newest_evidence: 2026
 sources:
   - id: anna-maria-velentza-2026
     resource: "https://doi.org/10.1109/ro-man72286.2026.11714558"
-    title: "Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. https://www.google.com/search?q=%22What+Robots+Do+Matters+More+Than+What+They+Look+Like%22 [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)"
+    title: "Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)"
     author: Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis
     q: 3
     i: 3
@@ -34,7 +34,7 @@ sources:
 
 ### Anna-Maria Velentza 2026
 
-Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. https://www.google.com/search?q=%22What+Robots+Do+Matters+More+Than+What+They+Look+Like%22 [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)
+Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)
 
 `q3 · i3` · `causal · r2`
 
@@ -48,7 +48,6 @@ Pearson correlation analysis of mean trust scores across all robot–task combin
 ## Related Claims
 - [Task type strongly determines trust in educational robots, with highest trust for procedural instruction, moderate trust for teaching, and lowest trust when robots request personal information](task-type-strong-determinant-robot-trust.md) — reports the opposite
 - [The interaction between robot appearance and task on trust was only marginal, suggesting appearance may slightly modulate expectations without determining trust](marginal-robot-task-interaction-trust.md) — related
-- The three technology-integrated TPACK domains intercorrelate so strongly (r = .81–.91) that they may function as a single factor in this faculty population — related
 - [Robot appearance showed no meaningful effect on trust: pairwise robot differences did not reach significance after Bonferroni adjustment](robot-appearance-no-meaningful-trust-effect.md) — related
 - [Hypotheses that specific robot appearances would be trusted more in matching tasks (humanoids for teaching, task-oriented robots for instructions, soft robots for personal disclosure) were not confirmed](appearance-task-matching-hypotheses-not-confirmed.md) — related
 - [A conceptual framework paper reports, citing a meta-analysis (Roesler et al., 2021), that anthropomorphism benefits human-robot interaction with effects varying across task contexts and design implementations](anthropomorphism-benefits-vary-by-context.md) — related

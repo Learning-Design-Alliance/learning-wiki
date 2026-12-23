@@ -12,8 +12,8 @@ evidence_strength: moderate
 newest_evidence: 2012
 sources:
   - id: nathan-2001
-    resource: "https://www.google.com/search?q=%22Expert+Blind+Spot%22+Nathan+Koedinger+Alibali"
-    title: "Nathan, M. J., Koedinger, K. R., & Alibali, M. W. (2001). Expert Blind Spot: When Content Knowledge Eclipses Pedagogical Content Knowledge. Proceeding of the Third International Conference on Cognitive Science. https://www.google.com/search?q=%22Expert+Blind+Spot%22+Nathan+Koedinger+Alibali"
+    resource: "https://website.education.wisc.edu/~mnathan/Publications_files/2001_NathanEtAl_ICCS_EBS.pdf"
+    title: "Nathan, M. J., Koedinger, K. R., & Alibali, M. W. (2001). Expert Blind Spot: When Content Knowledge Eclipses Pedagogical Content Knowledge. Proceeding of the Third International Conference on Cognitive Science. https://website.education.wisc.edu/~mnathan/Publications_files/2001_NathanEtAl_ICCS_EBS.pdf"
     author: "Nathan, M. J., Koedinger, K. R., & Alibali, M. W."
     q: 3
     i: "?"
@@ -45,7 +45,7 @@ sources:
 
 ### Nathan 2001
 
-Nathan, M. J., Koedinger, K. R., & Alibali, M. W. (2001). Expert Blind Spot: When Content Knowledge Eclipses Pedagogical Content Knowledge. Proceeding of the Third International Conference on Cognitive Science. https://www.google.com/search?q=%22Expert+Blind+Spot%22+Nathan+Koedinger+Alibali
+Nathan, M. J., Koedinger, K. R., & Alibali, M. W. (2001). Expert Blind Spot: When Content Knowledge Eclipses Pedagogical Content Knowledge. Proceeding of the Third International Conference on Cognitive Science. https://website.education.wisc.edu/~mnathan/Publications_files/2001_NathanEtAl_ICCS_EBS.pdf
 
 `q3 · i?` · `theoretical · r3`
 
@@ -78,7 +78,6 @@ Contrast-based assessment analysis reported by the article (Koedinger and Nathan
 - [Bilinguals may have a specific advantage in transferring understanding of novel symbolic rules to new contexts](bilingual-transfer-novel-symbolic-rules.md) — related
 - [The presence of even a single symbolic variable presents a significant obstacle to engineering students' algebraic reasoning, and symbolizing of proportional verbal statements shows no improvement after one semester of mechanics](single-variable-symbolizing-obstacle-introductory-physics.md) — related
 - [Algebra I students showed no significant accuracy difference between proportion equations and proportion word problems, bounding the verbal advantage to other problem types](proportions-verbal-advantage-null.md) — reports the opposite
-- High school teachers' rankings of algebra problem difficulty were uncorrelated with student performance, while middle school teachers' rankings were accurate — related
 - [Students are significantly worse at translating two-step algebra story problems than matched one-step problems, implicating a hidden integrative knowledge component](integrative-kc-two-step-algebra-translation.md) — related
 - [Eyetracking showed students often answer word problems without looking at the algebraic expression, leading the curriculum to treat expression-writing as an induction task with the formula row moved to the bottom of the table](eyetracking-word-problem-gaze-patterns.md) — related
 - [Beginning algebra students performed worse on equations than word problems, contrary to teachers' beliefs](beginning-algebra-equations-worse-than-word-problems.md) — possibly the same claim (merge candidate)

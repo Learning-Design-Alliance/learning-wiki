@@ -50,4 +50,4 @@ Scoping review synthesis of participant studies on psychological and emotional s
 - [Technological and scenic novelty sustained learners' situational interest across repeated VR lessons, contrary to the expectation that novelty fades](scenic-technological-novelty-sustains-interest.md) — related
 - [Gamifying the overtaking task engaged almost all learners, including those initially uninterested](gamification-overtaking-engagement.md) — a narrower finding that bears on this claim
 - [VR tour-based English lessons enhanced adult online learners' motivation, with spatial presence a key driver of situational interest](vr-tours-boost-adult-online-language-motivation.md) — related
-- [Affective outcomes are the most consistently reported benefit of VR-based learning, appearing in 48.6% of primary studies](vr-affective-outcomes-most-consistently-reported.md) — a broader claim this one bears on
+- [In a review of VR-based learning, 18 of 37 primary studies (48.6%) reported affective benefits such as motivation and engagement, fewer than reported cognitive benefits (24, 64.9%)](vr-affective-outcomes-most-consistently-reported.md) — a broader claim this one bears on

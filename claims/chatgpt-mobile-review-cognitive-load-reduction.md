@@ -52,4 +52,3 @@ Problems in the article itself, found on checking this page against it: Some pri
 - [Tablet-PC-supported video analysis reduces intervention-induced extraneous cognitive load compared with traditional experimental tools in regular physics lessons](video-analysis-reduces-extraneous-cognitive-load.md) — related
 - [The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load](chat-melody-mental-effort-not-mental-load.md) — related
 - [ChatGPT-supported personalized adaptive learning improves learning efficiency compared with traditional teaching in undergraduate political science](chatgpt-pal-learning-efficiency-gain.md) — related
-- The authors report that the task-guided, immediate-feedback chatbot system increased learning engagement and reduced cognitive load for AI terminology learners. — related

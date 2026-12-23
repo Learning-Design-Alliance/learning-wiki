@@ -51,4 +51,3 @@ Cross-sectional questionnaire of 227 undergraduate dental students (68 fourth, 7
 - [Just over half of students report confidence discussing an endodontic emergency case with their teacher](half-confident-discussing-case-with-teacher.md) — related
 - [Students feel least confident in communication with difficult patient profiles and in specific technical procedures (crack detection, lymph node palpation, nerve block anaesthesia, intraoral drainage)](least-confident-situations-endodontic-emergencies.md) — related
 - [Clinical training environment is not associated with stress or confidence in managing endodontic emergencies](training-site-not-associated-stress-confidence-endodontic-emergencies.md) — related
-- Fifth-year dental students achieved higher total knowledge scores of contemporary endodontic materials and techniques than fourth-year students — related

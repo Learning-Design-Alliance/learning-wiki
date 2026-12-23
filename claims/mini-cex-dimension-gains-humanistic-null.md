@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mini-CEX dimensional scores improve across most competencies from first to final encounter, except humanistic qualities and professionalism
-description: Mini-CEX dimensional scores improve across most competencies from first to final encounter, except humanistic qualities and professionalism
+title: "In the group taught with the flipped classroom and Mini-CEX, Mini-CEX ratings rose from first to final encounter on every dimension except humanistic qualities and professionalism, where the rise was not significant"
+description: "In the group taught with the flipped classroom and Mini-CEX, Mini-CEX ratings rose from first to final encounter on every dimension except humanistic qualities and professionalism, where the rise was not significant"
 id: mini-cex-dimension-gains-humanistic-null
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Mini-CEX dimensional scores improve across most competencies from first to final encounter, except humanistic qualities and professionalism
+# In the group taught with the flipped classroom and Mini-CEX, Mini-CEX ratings rose from first to final encounter on every dimension except humanistic qualities and professionalism, where the rise was not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q3 i?` In the intervention group, paired first-to-final Mini-CEX scores improved significantly in medical interviewing, clinical judgment, counseling, physical examination, organization and efficiency, and overall clinical competence, but humanistic qualities and professionalism improved only modestly (P = 0.072). [→ Langen Zhuang 2026](#langen-zhuang-2026)
+`q2 i?` In the intervention group, paired first-to-final Mini-CEX scores improved significantly in medical interviewing, clinical judgment, counseling, physical examination, organization and efficiency, and overall clinical competence, but humanistic qualities and professionalism did not improve significantly (P = 0.072). [→ Langen Zhuang 2026](#langen-zhuang-2026)
 
 ## Evidence
 

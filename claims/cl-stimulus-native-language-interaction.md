@@ -65,4 +65,4 @@ Sidak-adjusted post hoc analyses of the stimulus × native language interaction:
 
 ## Related Claims
 - [At a one-year delayed follow-up, misconception reduction differed between stimulus groups, with GBL trending toward better retention than baseline](cl-delayed-retention-gbl.md) — related
-- [Game-based learning resolved more misconceptions than baseline while the interactive simulation showed only a trending improvement, with no difference between the two interventions](cl-gbl-immediate-misconception-resolution.md) — related
+- [Students who played a learning game resolved more misconceptions than a non-randomised baseline group, simulation users only tended to, and the randomised game and simulation groups did not differ](cl-gbl-immediate-misconception-resolution.md) — related

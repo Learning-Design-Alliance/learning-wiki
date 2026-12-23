@@ -43,11 +43,11 @@ Live experiment removing the Math Agent's verbose guidance section, hypothesizin
 > "Tutor giving away final answer decreased by 85.5% ± 5.56% ● Cognitive engagement decreased by 18.09% ± 7.45% ● Time to first token latency (P50) decreased by 7.85% ± 0.57% ● Behavioral engagement increased by 7.66% ± 2.25%"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The problem-attempt-history results are listed as significant, but both printed 95% intervals include zero (3.37% ± 3.79%; 2.49% ± 2.69%).
 
 ## Related Claims
 - [Model selection experiments show newer models are not strict improvements, with component-specific effects on quality metrics](model-migration-component-specific-metric-effects.md) — related
-- [Providing the tutor with student mastery and practice-history context improved engagement and next-item correctness](student-context-personalization-improves-tutor-metrics.md) — related
+- [Giving an AI tutor student mastery data slightly raised conversation turns or next-item correctness, depending on the data given; gains from attempt-history summaries were within the margin of error](student-context-personalization-improves-tutor-metrics.md) — related
 - [Reducing Math Agent output and disabling it for non-math courses reduced latency and increased behavioral engagement](math-agent-reduction-livelatency-engagement-gains.md) — related
 - [Prompting is a major source of AI-assisted cognitive effort: copying prompts reduces effort but not time, and verbose model responses can make AI-assisted completion slower than predicted](prompting-effort-and-verbose-response-costs.md) — related
 - [Instances occurred where the Teacher LLM directly provided the final answer, bypassing the intended cognitive process, and can be programmatically filtered](collaborative-cheating-teacher-provides-answer.md) — related

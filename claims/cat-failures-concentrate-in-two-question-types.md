@@ -49,7 +49,6 @@ Analysis of the Eedi benchmark of 20,964 real student responses, with 343 TM cas
 - [On the PRM800K validation dataset, detection rates dropped by 10.5 percentage points when final answers were correct, consistent with the correct answer trap extending beyond the Eedi data](cat-extends-to-prm800k-validation.md) — related
 - [A task-specific prompt with explicit guidance about correct-answer cases significantly outperforms literature-based PedCoT prompting on TM test cases (84% vs 59% accuracy)](task-specific-prompt-beats-pedcot-prompting.md) — related
 - [LLMs systematically underestimate fraction items whose difficulty is driven by misconceptions (the \"Easy Trap\")](easy-trap-fraction-items-underestimated-by-llms.md) — related
-- A student's incorrect 1/3 response to a shaded-region task still shows correct command of fraction notation — related
 - [Student errors on underestimated fraction items reflect systematic misconception patterns rather than random error](fraction-errors-systematic-misconception-patterns.md) — related
 - [Knowledge gaps concentrate in technically demanding veneer topics: preparation classification (45.5%) and cement thickness effects on shade selection (28.4%)](knowledge-gaps-technical-veneer-topics.md) — a narrower finding that bears on this claim
 - [Within the intervention cohort, 71.9% of residents completed all required standard views, with failures concentrated in technically demanding views](standard-view-acquisition-bottlenecks-phantom-module.md) — related

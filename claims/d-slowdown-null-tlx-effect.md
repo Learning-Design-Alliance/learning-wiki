@@ -46,7 +46,7 @@ TLX analysis in the 16-participant study (three clip pairs for D-Slowdown); Tabl
 
 ## Related Claims
 - [D-Align and D-Declutter improved learning satisfaction alone, with no significant effects on mental, physical, or temporal demands](d-align-d-declutter-satisfaction-only.md) — related
-- [D-Illustrate shows the most consistent impact, significantly reducing multiple types of cognitive demand and enhancing satisfaction](d-illustrate-most-consistent-tlx-gains.md) — reports the opposite
+- [Deaf and hard-of-hearing learners rated D-Illustrate clips as less demanding and more satisfying than the originals, the most consistent rating gains of four design ideas](d-illustrate-most-consistent-tlx-gains.md) — reports the opposite
 - [Cognitive load did not differ significantly between chatbot conditions, with trends toward lower performance and effort scores in the ChatGPT condition](cognitive-load-no-difference-chatbot-conditions.md) — related
 - [Motion-driven video revisions significantly reduce mental demand, physical demand, and temporal pressure and increase learning satisfaction for DHH learners](motion-driven-design-reduces-task-load-dhh.md) — related
-- [D-Illustrate is rated best among the four design ideas for supporting multimedia learning cognitive demands](d-illustrate-best-lcd-ratings.md) — related
+- [Deaf and hard-of-hearing learners rated replacing irrelevant visuals with caption-matched ones (D-Illustrate) above slowed visuals for focusing on essentials and above decluttered text for connecting text and image](d-illustrate-best-lcd-ratings.md) — related

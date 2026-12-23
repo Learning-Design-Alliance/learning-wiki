@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years
-description: A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years
+title: "Medical students' Berlin questionnaire and Fresno test scores rose significantly over two and three years of a longitudinal multifaceted EBM curriculum"
+description: "Medical students' Berlin questionnaire and Fresno test scores rose significantly over two and three years of a longitudinal multifaceted EBM curriculum"
 id: west-longitudinal-ebm-curriculum-knowledge-gains
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years
+# Medical students' Berlin questionnaire and Fresno test scores rose significantly over two and three years of a longitudinal multifaceted EBM curriculum
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3`
@@ -72,7 +72,6 @@ Same longitudinal curriculum evaluation; Fresno test scores increased from basel
 - [A multifaceted EBM course for pharmacy students significantly improved overall EBM test scores (11.4 vs. 12.6, P<0.0001)](pharmacy-ebm-workshop-test-score-gain.md) — related
 - [Medical students who received multifaceted EBM training and searched PubMed or Medline more than three times per week increased from 9.7% to 31.7% (P<0.001)](search-frequency-increased-after-ebm-training.md) — related
 - [All but seven of the 20 included studies reported using valid and reliable instruments, including the Fresno test, Berlin questionnaire, and EBP competence questionnaire](validated-instruments-used-in-most-studies.md) — related
-- A single experiment-based session within a lecture-dominated course produces no significant overall learning gains on a post-experiment questionnaire — related
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
 - [The EBP course significantly improved Fresno Test scores in the intervention group, with a 24.2% gain](ebp-course-improves-fresno-scores.md) — related
 - [First-year medical students completing an 8-week critical appraisal worksheet intervention showed an average 4% improvement in Berlin questionnaire correct answers](caw-pbl-4-percent-berlin-improvement.md) — related
@@ -80,4 +79,4 @@ Same longitudinal curriculum evaluation; Fresno test scores increased from basel
 - [Family medicine residents' EBP knowledge and skills measured by the Fresno test rose from 63.9 to 111.6 after a four half-day EBP short course, in one uncontrolled pre-post study](ebp-short-course-improves-resident-knowledge-fresno.md) — related
 - [Both e-learning and lecture-based EBM courses improve basic EBM knowledge from pre- to post-course](both-formats-improve-ebm-knowledge-post-course.md) — related
 - [Students' pooled grade average at the end of first year, not teaching method, was the sole significant predictor of critical appraisal performance](grade-average-sole-predictor-berlin-score.md) — related
-- [Team-based learning and group discussions produced equivalent Berlin Questionnaire scores for critical appraisal in preclinical medical students, with no significant difference between the two formats](tbl-equivalent-to-group-discussions-critical-appraisal.md) — related
+- [Preclinical medical students randomised to team-based learning or group discussions for critical appraisal did not differ significantly on the Berlin Questionnaire (80.4 vs 80.1); equivalence was not tested](tbl-equivalent-to-group-discussions-critical-appraisal.md) — related

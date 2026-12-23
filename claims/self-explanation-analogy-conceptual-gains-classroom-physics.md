@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-explanation and analogical comparison of worked examples each improved multiple-choice conceptual understanding beyond the traditional worked example (reading) condition in classroom physics
-description: Self-explanation and analogical comparison of worked examples each improved multiple-choice conceptual understanding beyond the traditional worked example (reading) condition in classroom physics
+title: "Among the upper half of learners in each condition, prompted self-explanation and analogical comparison of worked examples each gave higher multiple-choice conceptual scores than reading worked examples in classroom physics"
+description: "Among the upper half of learners in each condition, prompted self-explanation and analogical comparison of worked examples each gave higher multiple-choice conceptual scores than reading worked examples in classroom physics"
 id: self-explanation-analogy-conceptual-gains-classroom-physics
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2008
-source_checked: 2026-12-22
 sources:
   - id: nokes-and-vanlehn-2008
     resource: "https://doi.org/10.22318/icls2008.3.100"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Self-explanation and analogical comparison of worked examples each improved multiple-choice conceptual understanding beyond the traditional worked example (reading) condition in classroom physics
+# Among the upper half of learners in each condition, prompted self-explanation and analogical comparison of worked examples each gave higher multiple-choice conceptual scores than reading worked examples in classroom physics
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2008 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Students prompted to self-explain or to compare and contrast worked examples showed higher multiple-choice conceptual scores than the reading condition, with Cohen's d of .45 and .48 respectively; these comparisons are of the upper half of learners in each condition (a median split on practice-problem scores, n = 13 per group), not of all participants. [→ Nokes and VanLehn 2008](#nokes-and-vanlehn-2008)
@@ -71,4 +70,4 @@ Table 1 reports mean test performance for high learners in the explanation condi
 - [Self-explanation prompts improve undergraduates' conceptual learning of fraction division from worked examples](self-explanation-prompts-improve-conceptual-fraction-division-learning.md) — related
 - [Static self-explanation prompts in the Geometry Cognitive Tutor produced greater gains on Reason and Not Enough Info test items than problem-solving practice alone](self-explanation-prompts-geometry-tutor-robust-learning.md) — related
 - [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](erroneous-examples-build-conceptual-knowledge.md) — related
-- [Problem-solving transfer showed a mixed pattern: the reading and explanation groups held an advantage over the analogy group on one transfer problem, while the explanation and analogy groups performed better on the other](mixed-problem-solving-transfer-worked-example-conditions.md) — related
+- [Among the upper half of learners in each condition, problem-solving transfer was mixed: the reading and explanation groups held an advantage over the analogy group on one problem, while the explanation and analogy groups did better on the other](mixed-problem-solving-transfer-worked-example-conditions.md) — related

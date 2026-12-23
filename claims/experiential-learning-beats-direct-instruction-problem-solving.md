@@ -49,7 +49,7 @@ Quasi-experimental post-test-only study of 120 third-grade diploma vocational ac
 - [Polya Method students outscore Dahmus Method students on the equation criterion for verbal problems](polya-method-beats-dahmus-on-equation-criterion.md) — related
 - [Sharing task based on CPS produced better problem-solving ability than conventional lecture-based instruction](sharing-task-cps-better-than-conventional.md) — related
 - [Students with high adversity quotient show better problem-solving ability than students with low adversity quotient](high-adversity-quotient-better-problem-solving.md) — related
-- [Problem solving strategy is more effective than the scientific approach for 10th-grade students' mathematical communication ability](problem-solving-strategy-more-effective-communication.md) — related
+- [10th-grade students taught with a problem solving strategy scored higher in mathematical communication than students taught with the scientific approach in a quasi-experiment](problem-solving-strategy-more-effective-communication.md) — related
 - [Ninth graders taught pre-vocational education with practical presentations had higher raw post-test means than peers taught by lecturing, but the pre-test-adjusted difference was reported at p = 0.053](practical-presentations-higher-achievement-than-lecturing.md) — related
 - [Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other](active-training-best-for-problem-solving.md) — related
 - [Jumping task based on CPS produces higher problem-solving ability than sharing task based on CPS, which in turn outperforms conventional instruction, in eighth-grade mathematics](jumping-task-cps-beats-sharing-task-cps-and-conventional.md) — related

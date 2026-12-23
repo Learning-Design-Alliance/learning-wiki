@@ -42,7 +42,7 @@ Error-frequency analysis of the same six-student crossover pilot across 104 ques
 > "Only 1 question was answered incorrectly three times, 3 questions were answered incorrectly twice, and 18 questions were answered incorrectly once.In contrast,82 questions were answered correctly by all students, increasing the proportion of items answered correctly by all students to 78.8%"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 1 and 2 cannot both be right: accuracy on the two halves of the question set (DeepSeek-V3 94.2% and 88.5%; ChatGPT-4o 84.6% and 80.8%) averages well below the whole-set figures (96.2% and 92.6%).
 
 ## Related Claims
 - [LLM-assisted gains were nominally significant across all four AHTQS question domains](llm-assistance-gains-all-four-domains.md) — related

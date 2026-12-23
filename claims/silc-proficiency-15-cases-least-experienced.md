@@ -64,4 +64,3 @@ Five-case cohort analysis of operative times (Figure 2). Surgeon 4's drop-off wa
 
 ## Related Claims
 - [Experienced general surgeons (>5 years' laparoscopic experience) show no significant learning curve when transitioning from conventional to single-incision laparoscopic cholecystectomy](no-learning-curve-experienced-surgeons-silc.md) — related
-- Increasing patient body mass index is associated with slightly longer SILC operative times, significantly so for 2 of the 4 surgeons — related

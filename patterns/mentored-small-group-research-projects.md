@@ -105,7 +105,7 @@ This pattern is scoped to a course-length project design. It is not a substitute
 ## Further evidence, not yet read against this model
 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [A majority of students voluntarily took part in the research-proposal element, and the computer exercises and proposals gave students insights into research processes](../claims/research-proposal-participation-and-insights.md) [+M]
+- [A majority of students in one small course took up a voluntary research-proposal task that earned exam bonus points, and students reported that it and the computer exercises gave them insights into research processes](../claims/research-proposal-participation-and-insights.md) [+M]
 - [Repeating one short lesson six times with small groups gave the mentee repeated opportunities to review and modify her classroom management strategies and build confidence](../claims/repeated-short-lessons-scaffold-mentee-behaviour-management.md) [~M]
 - [Across TARDIS's three project stages, practitioners' roles progressed from willing informants to advisors and co-designers, and ultimately to independent lead-practitioners](../claims/tardis-practitioner-role-progression.md) [~W]
 - [A second cohort given a peer-teaching task appeared to understand the module better, and the authors recommend the approach](../claims/second-cohort-peer-teaching-better-understanding.md) [+W]

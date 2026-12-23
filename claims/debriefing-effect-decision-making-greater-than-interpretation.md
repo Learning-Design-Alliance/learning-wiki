@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Debriefing raises both interpretation and decision-making knowledge scores, with a larger effect on decision making
-description: Debriefing raises both interpretation and decision-making knowledge scores, with a larger effect on decision making
+title: "After an IVR pedestrian lesson, debriefed children scored higher on interpretation and especially decision-making questions, but their overall knowledge gain from pretest was not significantly larger"
+description: "After an IVR pedestrian lesson, debriefed children scored higher on interpretation and especially decision-making questions, but their overall knowledge gain from pretest was not significantly larger"
 id: debriefing-effect-decision-making-greater-than-interpretation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Debriefing raises both interpretation and decision-making knowledge scores, with a larger effect on decision making
+# After an IVR pedestrian lesson, debriefed children scored higher on interpretation and especially decision-making questions, but their overall knowledge gain from pretest was not significantly larger
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -37,12 +37,12 @@ Qinna Feng, Heng Luo, Wenhao Li, Ying Chen, Jiakai Zhang. (2021). The Moderating
 
 `q3 · i3` · `causal · r2`
 
-Independent samples t-tests on posttest sub-scores of the 10-item knowledge test (4 interpretation, 6 decision-making items). The article reports "the effect size of the mean difference in decision-making scores was considered large (Cohen's d = 0.87)" and d = 0.66 for interpretation.
+Independent samples t-tests on posttest sub-scores of the 10-item knowledge test (4 interpretation, 6 decision-making items). The article reports "the effect size of the mean difference in decision-making scores was considered large (Cohen's d = 0.87)" and d = 0.66 for interpretation. These are posttest differences: the groups already differed by 1.12 points on the knowledge pretest (p = 0.052), and the debriefing by time interaction on knowledge scores was not significant (p = 0.155).
 
 > "the treatment group showed significantly higher scores in both the interpretation and decision-making sections of the knowledge test (MD(interpretation) = 0.7, SD = 0.24, p = 0.005; MD(decision making) = 1.27, SD = 0.33, p = 0.000), in comparison with the control group"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: values printed as SD for the posttest differences (0.24, 0.33, 0.088, 0.057, 0.043) can only be standard errors given the printed mean differences and Cohen's d
 
 ## Related Claims
 - [The decision-making sub-item of the ANTS score was significantly better in the observer-tool group than in the control group](observer-tool-decision-making-better.md) — related

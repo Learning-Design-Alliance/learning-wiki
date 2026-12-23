@@ -39,8 +39,8 @@ Drawing on the recent primary studies, the article recommends attending to usabi
 
 ## Claims
 
-- [Recent representative primary studies report mixed VR learning outcomes: gains on some measures and non-significant results on others](../claims/recent-vr-studies-mixed-outcomes.md) [~W]
-- [Umbrella reviews report VR learning benefits with small to moderate effects on student motivation and academic performance, while research quality varies a great deal](../claims/vr-learning-small-moderate-effects-umbrella-reviews.md) [+W]
+- [Recent representative publications report mixed VR learning outcomes: gains on some measures and non-significant results on others](../claims/recent-vr-studies-mixed-outcomes.md) [~W]
+- [One umbrella review reports that VR can motivate students and improve academic performance with small to moderate effects, while umbrella reviews find that VR research quality varies a great deal](../claims/vr-learning-small-moderate-effects-umbrella-reviews.md) [+W]
 - [Long-term evidence of VR intervention effectiveness remains scarce, with novelty effects and insufficient durations as named gaps](../claims/vr-long-term-evidence-scarce.md) [~W]
 
 ## Related Strategies

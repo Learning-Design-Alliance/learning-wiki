@@ -46,7 +46,5 @@ SEM path analysis on the 1624-student Guizhou survey found SES did not predict V
 
 ## Related Claims
 - [Out-of-school visual art participation in private training centers and parent-supported activities predicts primary students' academic performance](oos-visual-art-predicts-academic-performance.md) — related
-- Parental SES components differentially relate to parent-supported art participation and academic performance — a broader claim this one bears on
 - [SES does not mediate the effect of private-center visual art participation on academic performance, challenging the social inequality gap reduction model](ses-mediation-visual-art-effects.md) — related
-- Children's SES substantially predicts academic performance in the Guizhou sample — related
 - [Parent-supported visual art participation correlates strongly with academic performance, SES, and private-center participation](vap2-correlations-academic-ses.md) — related

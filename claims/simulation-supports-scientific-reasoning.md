@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Thematic analysis found the simulation supported scientific, quantitative reasoning aligned with formal physics representations
-description: Thematic analysis found the simulation supported scientific, quantitative reasoning aligned with formal physics representations
+title: "Students described a photoelectric-effect simulation as supporting scientific, quantitative reasoning aligned with formal physics representations"
+description: "Students described a photoelectric-effect simulation as supporting scientific, quantitative reasoning aligned with formal physics representations"
 id: simulation-supports-scientific-reasoning
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Thematic analysis found the simulation supported scientific, quantitative reasoning aligned with formal physics representations
+# Students described a photoelectric-effect simulation as supporting scientific, quantitative reasoning aligned with formal physics representations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
@@ -45,7 +45,7 @@ Qualitative theme from reflections across both groups: the electron-energy–fre
 
 
 ## Related Claims
-- [Thematic analysis found the game fostered intuitive, explorative learning of abstract photoelectric-effect concepts](game-enables-intuitive-explorative-learning.md) — related
+- [Students described an educational game as supporting intuitive, explorative learning of abstract photoelectric-effect concepts](game-enables-intuitive-explorative-learning.md) — related
 - [Engaging in level 2 quantitative Pattern sensemaking appears critical for transitioning to level 3](level-2-pattern-engagement-critical-for-level-3-transition.md) — a narrower finding that bears on this claim
 - [A student’s belief that intuition need not be reconciled with mathematical formalism may have prevented her from checking representational consistency](epistemological-beliefs-block-consistency-check.md) — related
 - [During the evaluation move the student could not make sense of her final numerical answer despite earlier sense-making](evaluation-move-sense-making-breakdown.md) — related

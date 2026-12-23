@@ -81,7 +81,7 @@ In the same Karpicke and Bauernschmidt (2011) experiment, as the chapter reports
 > "Overall, increasing the absolute or total spacing across repeated trials enhanced long-term retention."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
@@ -107,7 +107,6 @@ In the same Karpicke and Bauernschmidt (2011) experiment, as the chapter reports
 - [Spaced recall quizzing improves long-term retention even when immediate feedback is not provided](testing-effect-persists-without-immediate-feedback.md) — related
 - [Relearning-to-criterion designs confound distribution of practice with amount of second-session practice](relearning-confound-distributed-practice-designs.md) — related
 - [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — possibly the same claim (merge candidate)
-- Spaced practice produces a robust small-to-medium retention advantage over massed practice for mathematics learning overall (g = 0.26). — related
 - [Distributed practice outperforms massed practice for long-term learning, with a possible foreign-language exception](distributed-practice-beats-massed-with-exception.md) — a broader claim this one bears on
 - [Spaced quizzing increases end-of-semester retention of calculus learning objectives relative to massed quizzing](spacing-increases-calculus-retention.md) — a narrower finding that bears on this claim
 - [End-of-semester recall of course material was better for relearning than for restudying](successive-relearning-better-semester-end-recall.md) — related

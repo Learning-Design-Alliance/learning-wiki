@@ -65,7 +65,7 @@ Overall assessment of the role play on a six-point scale from 1 (insufficient) t
 
 ## Related Claims
 - [Medical students' self-rated competency in all seven CanMEDS roles rose significantly from pre-test to post-test after role plays in a preclinical biochemistry seminar, in a within-group analysis](role-play-biochemistry-canmeds-self-appraisal-gain.md) — related
-- [Students role-playing with standardised patients report larger learning gains in the CanMEDS roles Scholar and Professional than students role-playing with peers](sp-group-higher-scholar-professional-gains.md) — related
+- [Students role-playing with standardised patients report larger gains in self-rated competency in the CanMEDS roles Scholar and Professional than students role-playing with peers](sp-group-higher-scholar-professional-gains.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — a broader claim this one bears on
 - [OSCE scores and fail rates did not differ pairwise between standardised patient scenario groups and the peer role play group, with Intervention B scoring lowest](sp-vs-peer-role-play-osce-no-difference.md) — reports the opposite
 - [Students reported very high satisfaction with the standardised patient interactions, valuing realism, SP feedback and debrief sessions](sp-workshop-high-satisfaction.md) — related

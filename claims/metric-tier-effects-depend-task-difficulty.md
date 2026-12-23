@@ -47,4 +47,3 @@ Metric-tiered training on Llama3-8B (Section 3.3, Figure 2): the training set is
 ## Related Claims
 - [No curriculum strategy dominates universally: the advantage of forward versus reverse ordering depends jointly on model capability, task complexity, and the difficulty metric](no-universal-curriculum-strategy-llm.md) — related
 - [Harder practice questions disproportionately benefit students with prior Python skill but do not help beginners (pilot study)](difficulty-interaction-prior-python-pilot.md) — related
-- Under tailored curriculum learning, the proportion of harder training data rises from 0% in stage one to 34.6% in stage two and 55.1% in stage three — related

@@ -50,4 +50,4 @@ MANCOVA among 121 undergraduates found a significant multivariate interaction, W
 - [Online flipped learning improves self-regulation more than online learning in a basic math course](online-flipped-learning-improves-self-regulation.md) — related
 - [Synchronous online discussions produce higher behavioral, emotional, and cognitive engagement than asynchronous online discussions in online math courses](synchronous-discussion-increases-engagement.md) — related
 - [Adopting a clinician's perspective yields greater emotional engagement than a patient's (parents') perspective](clinician-perspective-emotional-engagement.md) — related
-- [The experimental group showed significant group effects on emotional, behavioral, and cognitive learning engagement](ai-simulation-higher-learning-engagement.md) — related
+- [Nursing students in multimodal AI-supported simulation reported higher emotional, behavioral and cognitive engagement than those in conventional role-play](ai-simulation-higher-learning-engagement.md) — related

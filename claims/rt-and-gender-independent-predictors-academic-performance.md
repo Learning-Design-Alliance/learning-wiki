@@ -48,7 +48,6 @@ Multiple regression with CFFF, VRT, ART, BMI and gender as predictors of academi
 - [Processing Speed](../learner-variables/processing-speed.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Visual reaction time differed across BMI groups, with normal-weight students faster than underweight students, while auditory reaction time showed no effect — related
 - [Critical flicker fusion frequency shows only a very weak positive correlation with academic performance and is not an independent predictor](cfff-very-weak-correlation-academic-performance.md) — related
 - [Female students had faster visual reaction times and better academic performance than male students](female-faster-vrt-better-academic-performance.md) — related
 - [Low achievers had significantly slower reaction times than mid and high achievers, but mid and high achievers did not differ](low-achievers-slower-rt-than-mid-high.md) — related

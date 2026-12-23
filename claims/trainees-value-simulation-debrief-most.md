@@ -46,7 +46,6 @@ Thematic analysis of qualitative feedback questionnaires from trainees; the arti
 
 ## Related Claims
 - [Self-rated knowledge of post-laryngectomy resuscitation requirements rose significantly after training, and the resuscitation scenario was the most valued training element](resuscitation-knowledge-significant-gain.md) — possibly the same claim (merge candidate)
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [Participants most cited improved teamwork and exposure to rare clinical scenarios as key benefits](simulation-participants-valued-teamwork-and-rare-scenario-exposure.md) — related
 - [Group reflection and debriefing after VR simulation is perceived by students as the aspect providing the most learning benefits](group-reflection-debriefing-most-learning-benefit-students.md) — related
 - [Participant takeaways from the simulation emphasize clear communication, practical orientation to the physical environment and equipment, real-time correction of techniques, and early action before the code team arrives](rcdp-simulation-takeaways-communication-environment-early-action.md) — related

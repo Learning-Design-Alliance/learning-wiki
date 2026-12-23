@@ -17,7 +17,7 @@ sources:
 # Address the student perception of disjointed courses by deliberately integrating curricula into a cohesive learning block
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article identifies students' compartmentalized perception of courses as a learning bottleneck, building on Pace's notion of places where the stream of learning is apt to be obstructed. Its proposed remedy is to deliberately integrate the curriculum of courses so as to explicitly pull course subjects that may appear disjointed into a cohesive learning block with a unified mission and objective. The authors pose guiding questions about whether students grasp interrelatedness of courses, the purpose of non-engineering courses, and the relevance of content to real-world engineering problems.
@@ -41,8 +41,6 @@ The article identifies students' compartmentalized perception of courses as a le
 ## Claims
 
 - [The authors report that first-year students in the CDIO-ILB showed professional skills such as project and time management, critical thinking, creativity, and innovation](../claims/cdio-ilb-first-year-professional-skills-observation.md) [+W]
-- [Sheridan implemented a first-year CDIO-ILB integrating a design course with programming and physics courses, run as twelve three-student design teams choosing among three projects](../claims/first-year-cdio-ilb-twelve-teams-three-projects.md) [+W]
-- [Weekly faculty meetings throughout fall 2019 were used to prepare the first CDIO-ILB, refining curriculum mapping, evaluation plans, rubrics, group-size schemes, and project scope](../claims/weekly-faculty-meetings-ilb-preparation.md) [+W]
 - [Students heavily compartmentalized the linked binary and computational parts, failing to use the binary answer to build an expectation for the computation](../claims/compartmentalization-expectation-building-failure.md) [+W]
 
 ## Related Strategies

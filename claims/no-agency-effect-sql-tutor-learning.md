@@ -43,7 +43,7 @@ Repeated measures mixed effects model on pre/post-test scores of 40 participants
 > "There was no significant interaction between the test scores and the group, F(1,37) = .002, p = .963. There was a significant difference in test scores between the pre- and post-test, F(1,37) = 55.56, p < .001, partial ƞ2 = .661"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The between-group test is printed as F(1,37) = 1968.506, p = .094, partial eta squared = .074, which cannot be right (that eta squared implies F of about 2.96); the claims do not use it.
 
 ## Related Claims
 - [HPK students improved significantly only in the Low-Agency condition, with a large post-test advantage over HPK peers in High-Agency (d = .95)](hpk-improved-only-low-agency.md) — reports the opposite

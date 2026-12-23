@@ -43,7 +43,9 @@ Experiment 2 manipulated the activity of source problems and whether subjects ha
 > "Subjects that had access to previous sources were more efficient at solving problems than subjects who did not have access to sources, suggesting that the memory of past problems is an important aspect of learning how to solve future problems."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The text is a preview (abstract and part of the introduction). Its abstract contradicts itself on Experiment 1: it says sources as problems were best, then calls the same result in Experiment 2 a reversal of Experiment 1.
 
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied

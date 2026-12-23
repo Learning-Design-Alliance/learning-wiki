@@ -53,5 +53,4 @@ The review's cross-study moderator finding, attributed to Flook et al. (2015), V
 - [MBIs had positive effects on cognitive self-regulation in almost all reviewed studies of young children](mbi-positive-cognitive-regulation.md) — related
 - [MBIs show mixed effects on young children's emotion regulation, with significant pre/post gains but small between-group effects in some studies](mbi-mixed-effects-emotion-regulation-young-children.md) — related
 - [All reviewed studies examining behavioral regulation reported positive change in children who participated in MBIs](mbi-positive-behavioral-regulation.md) — a narrower finding that bears on this claim
-- Executive regulation at baseline showed a moderate level of regulatory limitations in part of the sample, without severe difficulties — related
-- [Post-intervention, the experimental group showed positive changes across all key parameters, with the most pronounced growth in cognitive interest and learning-behavioral engagement and more moderate executive regulation dynamics](constructive-play-intervention-positive-changes-experimental-group.md) — related
+- [Preschoolers in a 12-week constructive-play programme had larger adult-rated gains in cognitive interest and learning behaviour than a non-randomised comparison group](constructive-play-intervention-positive-changes-experimental-group.md) — related

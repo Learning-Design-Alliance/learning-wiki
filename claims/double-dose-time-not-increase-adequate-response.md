@@ -46,7 +46,6 @@ The review reports Wanzek and Vaughn (2008), who randomly assigned two cohorts o
 
 ## Related Claims
 - [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](tier2-dosage-scheduling-mixed-findings.md) — related
-- [In Wanzek and Vaughn (2008), doubling Tier 3 dosage to two daily 30-min sessions did not produce positive effects, while one daily session showed mixed effects for grade 1 inadequate responders versus at-risk controls](wanzek-vaughn-2008-tier3-dosage-mixed.md) — related
-- [Studies intensified Tier 3 interventions in varied ways: duration most often (66.7%), group size reduction (58.3%), session length (50%), frequency (33%), and instructor expertise or data-based decision making (25% each)](tier3-intensification-methods-variability.md) — related
+- [In Wanzek and Vaughn (2008), neither one nor two daily 30-min Tier 3 sessions improved word identification or oral reading fluency for grade 1 inadequate responders versus at-risk controls; one session raised word attack scores, two did not](wanzek-vaughn-2008-tier3-dosage-mixed.md) — related
 - [Extended daily intervention of approximately two hours over 8-16 weeks produced dramatic gains for students with severe reading difficulties](extended-daily-sessions-dramatic-gains-severe-readers.md) — related
 - [VR intervention dosage varied enormously across CRC studies, reflecting the absence of an evidence-based dose-recommendation system](vr-dosing-heterogeneity-no-dose-recommendation.md) — related

@@ -48,7 +48,6 @@ Multiple regression using mean ratings from two communication-skill OSCE station
 - [First impression ratings formed a moderately internally consistent scale across MMI stations (α = 0.71), about equal to the internal consistency of MMI performance ratings (α = 0.69)](fir-internal-consistency-alpha-071.md) — related
 - [MMI performance did not significantly increment prediction of psychosocial OSCE performance above first impression, and first impression did not increment above MMI performance](no-incremental-validity-fir-mmi.md) — related
 - [Prediction of OSCE performance did not depend on whether first impression and MMI performance were rated by the same rater or by different raters](prediction-independent-rater-identity.md) — related
-- Total scores for first impression and MMI performance correlated at r = 0.49 in the 2012 selection cohort — related
 - [First impression correlated with MMI performance slightly more strongly when both were rated by the same rater (r = 0.44) than by different raters (r = 0.37), but the correlation persisted across raters](fir-mmi-correlation-persists-across-raters.md) — related
 - [MMI performance significantly predicted OSCE communication station performance (r = 0.17) but was not significantly related to OSCE overall performance (r = 0.06)](mmi-predicts-osce-communication-not-overall.md) — related
 - [MMI scores show no significant correlation with specific OSCE communication and history-taking stations](hamburg-mmi-null-osce-communication-stations.md) — related

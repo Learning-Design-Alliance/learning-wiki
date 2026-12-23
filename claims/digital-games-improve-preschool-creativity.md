@@ -42,7 +42,6 @@ Quasi-experimental pre/post-test study of 60 children aged 5-6 (experimental n=3
 > "Also a statistically significant group × time interaction effect was observed creativity (F = 89.20; p = 0.001). Post-hoc analysis showed a difference between the groups in the assessment after the intervention (p = 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed results do not hold together: executive function was measured with the BRIEF, where higher scores mean more impairment, yet a rise from 120.70 to 200.14 is reported as improvement; the interaction result is labelled 'artificial intelligence literacy learning achievement'; the text calls the post-intervention increases 'statistically insignificant' while reporting p = 0.001; mean ages differ between the sample description and Table 1.
 
 ## Related Claims
-- [A 16-session Lumosity and Tetris game program produced higher post-test executive function scores than control in Saudi preschool children aged 5-6](digital-games-improve-executive-functions-preschool.md) — related

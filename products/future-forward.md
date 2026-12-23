@@ -37,7 +37,6 @@ Future Forward is a branded early-literacy tutoring and family-engagement progra
 - **Future Forward literacy program model**: Future Forward is an early elementary literacy program administered by Education Analytics that "leverages community agencies and combines one-on-one intensive tutoring with parent engagement to promote students’ literacy development both at school and at home." Within sites, a site manager (typically a certified teacher) oversees tutoring by paraprofessionals or volunteers, and a family engagement coordinator handles family outreach including monthly family events. Students participate for one school year with a minimum of two 30-minute tutoring sessions per week and at least two family contacts per month. (Curtis J. Jones et al. (2021))
 
 ### Claims
-- The family engagement component of Future Forward did not fully scale up, with only about 30% of families receiving intended contacts [-W] — (also cited [~W])
 - [Prior randomized studies of Future Forward/SPARK met WWC standards Without Reservations and found positive impacts on literacy and attendance](../claims/future-forward-prior-rct-evidence.md) [+W]
 
 ## Related Products and Programmes

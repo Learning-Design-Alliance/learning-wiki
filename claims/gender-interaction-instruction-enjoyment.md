@@ -68,4 +68,3 @@ Vincent Hoogerheide, Sofie M. M. Loyens, Tamara van Gog. (2016). Learning from v
 - [Observing a male model enhances perceived competence more from pretest to posttest than observing a female model, for both male and female observers](male-model-boosts-perceived-competence.md) — related
 - [Students across all genders perceive scientific citizenship positively](scientific-citizenship-positive-across-genders.md) — related
 - [The effect of raising the Year-1 standard on pass rates was greater for male than for female students](standard-raising-effect-stronger-male-students.md) — related
-- Gender differences appear in gaze-based reading and preference studies — related

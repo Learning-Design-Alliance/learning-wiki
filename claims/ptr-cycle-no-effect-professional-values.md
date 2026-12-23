@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Training the Plan–Teach–Reflect Cycle of ePCK shows no effect on pre-service biology teachers' professional values regarding multilingualism and responsibility for language education"
-description: "Training the Plan–Teach–Reflect Cycle of ePCK shows no effect on pre-service biology teachers' professional values regarding multilingualism and responsibility for language education"
+title: "Pre-service biology teachers' professional values regarding multilingualism and responsibility for language education did not change over a seminar training the Plan–Teach–Reflect Cycle of ePCK"
+description: "Pre-service biology teachers' professional values regarding multilingualism and responsibility for language education did not change over a seminar training the Plan–Teach–Reflect Cycle of ePCK"
 id: ptr-cycle-no-effect-professional-values
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Training the Plan–Teach–Reflect Cycle of ePCK shows no effect on pre-service biology teachers' professional values regarding multilingualism and responsibility for language education
+# Pre-service biology teachers' professional values regarding multilingualism and responsibility for language education did not change over a seminar training the Plan–Teach–Reflect Cycle of ePCK
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -42,10 +42,9 @@ Mixed ANOVA in the two-month quasi-experimental study found "no effect of time" 
 > "no effect of time on their (b) professional values (F(1,24) = 0.05, p = 0.41)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed p values do not match their F as ordinary F tests: F(1,28) = 3.51 gives p = .07, not .04, and F(1,28) = 2.92 gives p = .10, not .04 (they look halved); the pretest t(26) = −0.63 is printed with p = .001 and d = 1.37. The two pPCK effects are not significant at .05 on the usual test.
 
 ## Related Claims
-- Pre-service biology teachers' pPCK, professional values, and motivational orientations show no significant pre-test correlations — related
 - [Replacing the Teach component with oral presentations shows no interaction effect on pre-service biology teachers' professional values](teach-component-no-effect-professional-values.md) — related
-- [Training the Plan–Teach–Reflect Cycle of ePCK produces a strong increase in pre-service biology teachers' motivational orientations to implement language-sensitive biology instruction](ptr-cycle-training-enhances-motivational-orientations.md) — related
-- [Training the Plan–Teach–Reflect Cycle of ePCK, as a whole or in parts, enhances pre-service biology teachers' pPCK in the field of academic and scientific language](ptr-cycle-training-enhances-ppck.md) — related
+- [Pre-service biology teachers' self-reported motivational orientations to implement language-sensitive biology instruction rose strongly from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK](ptr-cycle-training-enhances-motivational-orientations.md) — related
+- [Pre-service biology teachers' pPCK in academic and scientific language rose from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK, in whole or in part](ptr-cycle-training-enhances-ppck.md) — related

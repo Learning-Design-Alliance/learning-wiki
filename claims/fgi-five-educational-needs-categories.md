@@ -47,7 +47,7 @@ Qualitative content analysis of focus group interviews with 34 personnel coded e
 ## Related Claims
 - [Multiple barriers hinder infectious disease training, including lack of standardized scenarios, insufficient hands-on training, unclear guidelines, and low accessibility across roles](fgi-barriers-standardized-scenarios-hands-on-guidelines.md) — related
 - [Educational needs vary by occupational group, supporting differentiated role-based training modules](fgi-role-differentiated-training-needs.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Nursing students express needs for optimized VS technology and cases: more diverse scenarios, greater realism, multilingual support, flexible training content, and culturally contextualized cases](vs-student-needs-optimization.md) — related
 - [Training programs at designated infectious disease institutions improved confidence, role clarity, and interdepartmental collaboration among personnel](fgi-training-improved-confidence-role-clarity-collaboration.md) — related
 - [Response competency is a multidimensional construct combining technical skills with psychological resilience, collaboration, leadership, communication, and professional identity](response-competency-multidimensional-construct.md) — related

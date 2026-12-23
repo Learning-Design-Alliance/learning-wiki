@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The effect of social persuasion on student teacher efficacy depends on its form: verbal feedback from cooperating teachers is positive while structured communication tools and peer pairing show no benefit"
-description: "The effect of social persuasion on student teacher efficacy depends on its form: verbal feedback from cooperating teachers is positive while structured communication tools and peer pairing show no benefit"
+title: "How social persuasion relates to student teacher efficacy depends on its form: verbal feedback from cooperating teachers goes with higher efficacy, a structured communication tool went with lower efficacy, and pairing with a peer made no difference"
+description: "How social persuasion relates to student teacher efficacy depends on its form: verbal feedback from cooperating teachers goes with higher efficacy, a structured communication tool went with lower efficacy, and pairing with a peer made no difference"
 id: social-persuasion-form-moderates-efficacy-effect
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# The effect of social persuasion on student teacher efficacy depends on its form: verbal feedback from cooperating teachers is positive while structured communication tools and peer pairing show no benefit
+# How social persuasion relates to student teacher efficacy depends on its form: verbal feedback from cooperating teachers goes with higher efficacy, a structured communication tool went with lower efficacy, and pairing with a peer made no difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -70,5 +70,4 @@ The review reports Edgar, Roberts, and Murphy's 2007 quasi-experimental study in
 - [Vicarious experiences are positively related to agriculture student teachers' general teaching efficacy, with observing a first year teacher explaining 11% of variance](vicarious-experiences-positive-teaching-efficacy.md) — related
 - [Agriculture teachers' self-efficacy is positively related to career persistence indicators such as career commitment and job satisfaction](self-efficacy-positive-career-persistence-agriculture-teachers.md) — related
 - [The MTIS treatment did not significantly change preservice agricultural teachers' personal teaching efficacy](mtis-no-effect-personal-teaching-efficacy.md) — related
-- Journal writing with weekly teacher feedback fostered cooperative learning atmosphere and student-teacher rapport — related
 - [The 'structure for learning' school climate subscale explained the greatest variance (63.78%) in teachers' perceived collective efficacy in a Stepwise model explaining 73.57%](structure-for-learning-explains-collective-efficacy-variance.md) — related

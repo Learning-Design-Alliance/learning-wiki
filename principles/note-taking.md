@@ -26,7 +26,7 @@ sources:
 # Note-taking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (13 for, 15 mixed) · 39 studies (15 causal, 10 review, 8 quant-synthesis, 3 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 11 of 39 report an effect size · 18 claims rest on one study
+> **Evidence** · 26 claims (13 for, 13 mixed) · 39 studies (15 causal, 10 review, 8 quant-synthesis, 3 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 11 of 39 report an effect size · 16 claims rest on one study
 
 ## Conditional relationship
 
@@ -157,10 +157,8 @@ Note completeness, note accuracy, immediate performance, delayed retention, tran
 - [Taking notes by hand is reported as superior to using laptops for learning](../claims/handwritten-notes-superior-laptop-notes.md) [~W]
 - [Guided notes produce a moderate positive effect on post-secondary student achievement overall](../claims/guided-notes-moderate-overall-effect.md) [+W]
 - [Guided-notes effects do not differ significantly by research design, assessment type, or study source](../claims/guided-notes-null-moderators-design-assessment.md) [~W]
-- [Increased student engagement is proposed as the mechanism for guided notes' achievement effect, but remains untested](../claims/guided-notes-engagement-mechanism-untested.md) [~W]
-- [Guided-notes effect sizes differ by study sample size, with the smallest and largest samples showing the largest effects](../claims/guided-notes-sample-size-moderator.md) [~W]
 - [Guided notes benefit achievement more relative to student-generated notes than relative to professor-provided full lecture notes](../claims/guided-notes-vs-note-type-moderator.md) [~W]
-- [Students perceive lecturer-generated summaries in video lectures as helpful for review, note-taking, and maintaining attention](../claims/student-perceptions-of-video-summaries-positive.md) [+W]
+- [Some students found summaries in video lectures helpful for review, note-taking and attention, while others found them redundant in short or simple videos, or distracting](../claims/student-perceptions-of-video-summaries-positive.md) [+W]
 
 ## Related Principles
 - [Graphic Organizers](graphic-organizers.md) — graphic note formats can make structure and relationships more visible.

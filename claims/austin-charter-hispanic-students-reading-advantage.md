@@ -52,4 +52,3 @@ Subgroup analysis of Hispanic students' growth for SY 2018-19, comparing Austin 
 - [Austin CMO-affiliated charters outperformed independent Austin charters in both subjects](austin-cmo-vs-independent-charter-growth.md) — related
 - [Fort Worth charter school Hispanic students significantly outgrew Fort Worth district school Hispanic students in reading growth](fort-worth-hispanic-students-charter-advantage-reading.md) — related
 - [Fort Worth charter school ELL students significantly outgrew district-school ELL students in reading growth](fort-worth-ell-students-charter-advantage-reading.md) — related
-- Fort Worth charter school students in poverty significantly outgrew district-school students in poverty in reading growth — related

@@ -46,4 +46,3 @@ Numerical analysis of failure counts per element for the Spelling, Arithmetic, S
 
 
 ## Related Claims
-- Prior spelling test lists (Ayres, Buckingham) are too easy for better pupils, with more than half of eighth-graders spelling all Buckingham list words correctly — related

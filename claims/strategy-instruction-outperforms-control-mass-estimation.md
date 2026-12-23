@@ -64,7 +64,6 @@ Descriptive comparison of pretest-posttest changes across the three treatment gr
 
 
 ## Related Claims
-- Fifth graders' mass estimation skills are severely limited at baseline, with average overestimation of 460% — related
 - [Explanations using benchmark comparison rose with both highly structured (7% to 28%) and regular scaffolds (7% to 23%) on one mass-estimation item; guessing fell significantly only with highly structured scaffolds](highly-structured-scaffolds-explanation-quality-mcnemar.md) — a narrower finding that bears on this claim
 - [Highly structured scaffolds do not significantly outperform regular scaffolds for overall estimation learning gains](highly-structured-scaffolds-no-significant-overall-advantage.md) — related
 - [Intervention groups gain substantially in benchmark knowledge, explaining strategies, and estimation accuracy across sub-scales](subscale-gains-benchmarks-explaining-accuracy.md) — related

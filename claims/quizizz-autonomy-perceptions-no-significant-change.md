@@ -42,11 +42,10 @@ Paired-sample t-tests on the same pre/post surveys found autonomy perceptions di
 > "their perceptions of the use of gamification for enhancing learner autonomy in vocabulary learning did not significantly change before and after the interventions (t(1, 49) = 1.652, p = 1.05) with a very small effect size: Cohen's d = (3.6067 − 3.73)/0.706969 = 0.174407."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The autonomy t-test prints p = 1.05, which is impossible; t(49) = 1.652 gives about 0.105.
 
 ## Related Claims
 - [Gamification positively and significantly affects students' perceptions of autonomy](gamification-enhances-perceived-autonomy.md) — related
 - [Students' perceptions of gamification as a facilitator of vocabulary training significantly decreased after the intervention](quizizz-training-perceptions-significant-decrease.md) — related
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related
-- [Students rated Quizizz favorably for vocabulary training and autonomy, with all means above 3.5](quizizz-favorable-perception-means-above-3-5.md) — related
 - [Quizizz practice scores correlated significantly and favorably with in-class vocabulary test scores](quizizz-practice-test-score-correlations.md) — related

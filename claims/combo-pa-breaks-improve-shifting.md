@@ -9,7 +9,6 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-22
 sources:
   - id: egger-fabienne-2019
     resource: "https://doi.org/10.1371/journal.pone.0212482"
@@ -25,11 +24,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Egger Fabienne 2019: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-09)
 
 ## Subclaims
-`q3 i2` After 20 weeks, the combo group showed significantly greater improvement in shifting than the aerobic group (ηp2 = .064 for the group contrast), while not differing significantly from the cognition group. [→ Egger Fabienne 2019](#egger-fabienne-2019)
+`q3 i2` After 20 weeks, the combo group showed significantly greater improvement in shifting than the aerobic group (p = .003; ηp2 = .064 for the three-group comparison), while not differing significantly from the cognition group. [→ Egger Fabienne 2019](#egger-fabienne-2019)
 
 ## Evidence
 
@@ -48,7 +47,7 @@ ANCOVAs on pre-post data from a 20-week three-group cluster-randomized classroom
 
 ## Related Claims
 - [Both cognitively engaging PA break programs (combo and cognition) improve children's mathematics performance more than an aerobic PA break program](cognitively-engaging-pa-breaks-improve-math.md) — related
-- [Twenty weeks of classroom PA breaks did not significantly improve children's updating or inhibition regardless of cognitive engagement or exertion level](pa-breaks-no-updating-inhibition-gains.md) — related
+- [Children's updating and inhibition did not differ after 20 weeks of three types of classroom PA breaks varying in cognitive engagement and exertion](pa-breaks-no-updating-inhibition-gains.md) — related
 - [The three PA break conditions were successfully differentiated on physical exertion and perceived cognitive engagement, with equal pleasure across groups](pa-break-manipulation-check-validated.md) — related
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — a broader claim this one bears on
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related

@@ -50,5 +50,4 @@ Multiple linear regression (Table 3) on the 537-child survey: academic performan
 - [Increases in learning duration and screen time predict change in academic grades over 2 years, while BMI change has no main effect](learning-duration-screen-time-main-effects-grades.md) — reports the opposite
 - [Academic screen use is positively associated with self-perceived academic performance, while work-related screen use is negatively associated, in the full regression model](academic-screen-use-positive-work-related-negative-aps.md) — related
 - [School children's screen time is positively correlated with behavioral problems (PSC total r = 0.504)](screen-time-positively-correlated-behavioral-problems.md) — related
-- School children's weekly screen time is positively correlated with their BMI (r = 0.522) — related
 - [School children's screen time is positively correlated with anxiety (SCAS total r = 0.526)](screen-time-positively-correlated-anxiety-scas.md) — related

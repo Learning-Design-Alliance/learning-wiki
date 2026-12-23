@@ -45,6 +45,5 @@ The review's social-relationship categorization reports "17 (50%) of the reviewe
 
 
 ## Related Claims
-- Adventure is the dominant genre among spatial games for cultural heritage, with 22 of 34 reviewed games (64.7%) belonging to it — related
 - [Playing games in a variety of modes (local and online multiplayer; cooperative and team-based) is associated with higher adaptability and communication scores](variety-of-play-modes-higher-adaptability.md) — related
 - [Time dependence, cascading events, and distinct player roles added to a redesigned AR engine fostered collaboration between teams in subsequent game iterations](ar-gen2-features-foster-between-team-collaboration.md) — related

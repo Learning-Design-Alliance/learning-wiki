@@ -41,7 +41,7 @@ The article's closing recommendation is that teachers or lecturers "provide more
 
 ## Claims
 
-- [Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation](../claims/cirgi-mean-differences-all-metacognitive-indicators.md) [+W]
+- [CirGI students scored higher than conventionally taught students on planning and evaluation, while monitoring post-test means were almost the same (60.71 vs 60.51) despite a reported significant difference](../claims/cirgi-mean-differences-all-metacognitive-indicators.md) [+W]
 - [CirGI students' metacognitive skills increased on all indicators, with the largest gain in evaluation and the smallest in planning](../claims/cirgi-metacognitive-gains-evaluation-highest-planning-lowest.md) [+W]
 - [After controlling for pretest scores, students taught with the CirGI model achieved higher posttest metacognitive skills scores than students taught with conventional learning](../claims/cirgi-raises-metacognitive-skills-versus-conventional.md) [+W]
 

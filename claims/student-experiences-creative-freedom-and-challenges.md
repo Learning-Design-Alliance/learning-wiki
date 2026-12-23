@@ -66,7 +66,6 @@ The same follow-up interviews surfaced challenges: "it could be difficult to cho
 
 ## Related Claims
 - [Students valued the independence, real-world relevance, hands-on work, and collaboration in challenge based lessons](students-valued-independence-and-real-world-relevance.md) — a broader claim this one bears on
-- Interviewed students reported that rubric use, though initially stressful, helped them appreciate the qualities of good writing — related
 - [Students reported that the creative freedom of the computational-essay project was motivating, and about half spent substantially more time on it than the assignment it replaced](computational-essay-creative-freedom-motivating.md) — related
 - [Students found the openness of the computational-essay project challenging, particularly choosing a topic, but appreciated the provided guidelines and scaffolds, such as starter simulations](computational-essay-openness-challenging-scaffolds-appreciated.md) — possibly the same claim (merge candidate)
 - [Students in a pilot computational-essay project reported that open-ended programming offered creative freedom at both a micro level (varied approaches to sub-tasks) and a macro level (choice of topics and projects)](computational-essays-creative-freedom-micro-macro.md) — related

@@ -46,10 +46,10 @@ Observation of student teams during the uniform circular motion modelling activi
 
 
 ## Related Claims
-- [Modelling with Modellus helped students distinguish and correctly interpret multiple representations such as trajectories versus coordinate graphs](modellus-multiple-representations-interpretation.md) — related
+- [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](modellus-multiple-representations-interpretation.md) — related
 - [Modellus activities surfaced specific student difficulties, such as defining direction angles in the navigation convention and choosing appropriate time steps](modellus-activity-identified-student-difficulties.md) — related
 - [Computational modelling activities with Modellus identified and resolved student difficulties with key physical and mathematical concepts during class](modellus-activities-identify-resolve-student-difficulties.md) — a broader claim this one bears on
-- [Real-time correspondence between Modellus animations and model mathematics helped students resolve cognitive conflicts and difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — a broader claim this one bears on
+- [Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — a broader claim this one bears on
 - [Students reacted positively to the Modellus workshops and preferred team work with guidance, and Modellus enabled students to act as authors of models](modellus-workshops-positive-student-reactions.md) — related
 - [Students generally have difficulty distinguishing the concepts of velocity and acceleration](students-difficulty-velocity-acceleration-discrimination.md) — related
 - [Hands-on accelerator construction activities engaged learners with energy transfer, forces, and acceleration concepts](hands-on-accelerator-activities-asp2024.md) — related

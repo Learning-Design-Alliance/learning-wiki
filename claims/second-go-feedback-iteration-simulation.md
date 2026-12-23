@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Two included studies allowed participants to act on feedback from an earlier simulation attempt, enabling a 'second go'"
-description: "Two included studies allowed participants to act on feedback from an earlier simulation attempt, enabling a 'second go'"
+title: "In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and better performance was noted on later attempts"
+description: "In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and better performance was noted on later attempts"
 id: second-go-feedback-iteration-simulation
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-06
 sources:
   - id: terry-julia-2025
     resource: "https://doi.org/10.1007/s10459-025-10452-5"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Two included studies allowed participants to act on feedback from an earlier simulation attempt, enabling a 'second go'
+# In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and better performance was noted on later attempts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Anderson et al. (2020) and Yuksel and Unver (2016), participants could act on feedback from an earlier part of the simulation experience, enabling skill and knowledge development and a 'second go'. [→ Terry Julia 2025](#terry-julia-2025)

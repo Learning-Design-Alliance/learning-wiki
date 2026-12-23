@@ -48,6 +48,5 @@ Within-participants experiment (N = 32) using computer-animated events with five
 - [The Bayesian inference model also positively predicted judgments in Experiment 2 with deviant behaviors present, and the frequency-tracking model failed the rigorous test](bayesian-model-predicts-judgments-with-deviant-behaviors.md) — related
 - [A Bayesian inference model positively predicted participants' judgmental posterior probabilities in Experiment 1, outperforming a frequency-tracking baseline under a rigorous test](bayesian-model-predicts-norm-judgments.md) — related
 - [Updating degrees of norm-related belief (DKL) increased with the number of norm-consistent behaviors in Experiment 1](dkl-updating-increases-norm-consistent-behaviors.md) — related
-- In Experiment 3, norm and desire posterior probabilities followed distinct patterns, and the Independent Effect model best predicted judgments, indicating norm inference is independent of desire inference — related
 - [In Experiment 2, norm inference remained consistent with Bayesian updating in the presence of deviant behaviors, though 25% norm-consistent behavior pushed posteriors below 0.5](norm-inference-robust-to-deviant-behaviors.md) — related
 - [The intervention did not significantly reduce the predicted probability of reading failure](intervention-no-reduction-reading-failure-probability.md) — related

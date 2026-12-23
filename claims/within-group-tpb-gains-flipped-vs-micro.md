@@ -47,5 +47,5 @@ Paired t-test comparisons at baseline and four weeks post-intervention in the sa
 
 
 ## Related Claims
-- [The flipped classroom produced significantly higher post-intervention scores than microlearning for attitude, perceived behavioral control, and behavioral intention regarding sexual counseling](flipped-beats-microlearning-tpb-midwifery.md) — a broader claim this one bears on
+- [Midwifery students at a flipped-classroom campus reported higher post-intervention attitude, perceived behavioral control and behavioral intention toward sexual counseling than students at a microlearning campus](flipped-beats-microlearning-tpb-midwifery.md) — a broader claim this one bears on
 - [Midwifery students' self-reported perceived behavioral control scores did not change significantly from pre-test to post-test in the microlearning group](microlearning-no-pbc-effect.md) — related

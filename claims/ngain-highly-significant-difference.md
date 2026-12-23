@@ -47,6 +47,5 @@ Normalized gain score analysis of the author-designed universal learning activit
 
 ## Related Claims
 - [Meta Subject Tasks Post Test Advantage](meta-subject-tasks-post-test-advantage.md)
-- N-gain score distributions differed in normality between classes: the experimental class's N-gain was not normally distributed while the control class's was — related
 - [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](writing-task-variation-critical-thinking-gains.md) — related
 - [Normalized gain in mathematical critical thinking was 0.83 in the e-book class versus 0.76 in the conventional-textbook class](n-gain-083-ebook-vs-076-control.md) — related

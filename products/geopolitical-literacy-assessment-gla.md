@@ -24,7 +24,7 @@ A tailored four-section assessment developed by Myrzaly et al. to measure Grade 
 
 ### Claims
 - [Grade 11 students in the MUN programme roughly doubled the skills-component gain of conventionally taught peers (22.5 vs 11.1 percentage points)](../claims/mun-skills-gain-double-control.md) [+M]
-- [The largest educational effect of the MUN programme appeared in the affective component (gain 28.4 vs 15.7 percentage points)](../claims/mun-affective-gain-largest.md) [+M]
+- [Affective-component scores rose more in the MUN class than in the conventionally taught class (28.4 vs 15.7 percentage points), the largest gain of the three components](../claims/mun-affective-gain-largest.md) [+M]
 
 ## Related Products and Programmes
 -

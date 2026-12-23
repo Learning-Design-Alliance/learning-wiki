@@ -48,16 +48,12 @@ A key takeaway from the virtual discussion groups with state apprenticeship admi
 
 - [Training providers and instructors faced logistical challenges moving in-person apprenticeship training online but adapted quickly](providers-adapted-in-person-training-online.md) — related
 - [Online professional development offers potential advantages of reduced travel costs, increased convenience, and community building among participants](online-pd-reduces-travel-supports-community.md) — related
-- State apprenticeship administrators leveraged technology to pivot work online, streamline processes, and expand reach and responsiveness during the pandemic — related
 - [Reliable Internet access was a larger barrier to remote and hybrid learning than device access, especially in urban areas](internet-access-larger-barrier-than-devices.md) — related
 - [Virtual meeting options gave parents more flexible scheduling opportunities to communicate with educators during remote schooling](virtual-meetings-flexible-parent-communication.md) — a narrower finding that bears on this claim
-- Local leaders supported student learning in similar and different ways across in-person, hybrid, and remote instructional modalities — related
 - [Virtual pre-K observations posed substantial logistical challenges despite being practical](virtual-pre-k-observations-logistical-challenges.md)
 - [In its first 3-year grant cycle, 21CSLA served approximately 8,300 California leaders through 333 communities of practice and localized professional learning offerings plus coaching for hundreds of leaders](21csla-served-8300-leaders-first-cycle.md) — related
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
-- Two educational modalities were identified: face-to-face classes using PowerPoint presentations and online training accessible 24/7 via institutional websites. — related
 - [Some learners found aspects of remote and hybrid instruction during the COVID-19 pandemic more inclusive and accessible than traditional in-person modes](remote-hybrid-more-accessible-some-learners.md) — related
 - [Post-test performance was comparable between online and in-person implementations despite reduced peer discussion online](comparable-posttest-online-in-person.md) — related
 - [Qualitative feedback indicated instructor guidance and flexibility benefits of e-service learning, alongside reported challenges with workload, online interactivity, and remote communication for some students](esl-qualitative-feedback-benefits-challenges.md) — a narrower finding that bears on this claim
 - [Students expressed positive motivation for e-learning despite access challenges, while noting it lacked teacher interaction](positive-motivation-elearning-zambia-students.md) — related
-- Online learning offers flexible scheduling, access to educational content, and communication with instructors and other students via the Internet — related

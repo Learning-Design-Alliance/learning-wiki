@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-generation of learning issues improves studied materials, self-study time, and reporting time in PBL
-description: Self-generation of learning issues improves studied materials, self-study time, and reporting time in PBL
+title: "In one PBL experiment, students who generated their own learning issues studied more materials and spent more time on self-study and on reporting the literature"
+description: "In one PBL experiment, students who generated their own learning issues studied more materials and spent more time on self-study and on reporting the literature"
 id: self-generated-learning-issues-benefit-pbl
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2008
-source_checked: 2026-12-10
 sources:
   - id: loyens-2008
     resource: "https://doi.org/10.1007/s10648-008-9082-7"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Self-generation of learning issues improves studied materials, self-study time, and reporting time in PBL
+# In one PBL experiment, students who generated their own learning issues studied more materials and spent more time on self-study and on reporting the literature
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2008 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In an experiment comparing two PBL student groups, self-generating learning issues positively affected number of studied materials, self-study time, and time spent reporting literature. [→ Loyens 2008](#loyens-2008)
@@ -46,4 +45,3 @@ Experimental study by Verkoeijen et al. reviewed here: two PBL student groups re
 
 
 ## Related Claims
-- [The PBL assumption that student-generated learning issues guide self-directed learning had never been empirically tested before this study](pbl-learning-issues-assumption-untested.md) — related

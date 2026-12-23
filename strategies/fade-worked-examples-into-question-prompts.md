@@ -41,11 +41,11 @@ The article recommends a hybrid, faded scaffolding sequence for primary science 
 
 ## Claims
 
-- [Worked examples benefit low-prior-knowledge primary students more, supporting the expertise reversal effect](../claims/worked-examples-advantage-low-prior-knowledge-students.md) [+W]
-- [Worked examples outperform question prompts for improving primary students' evidence skills in scientific argumentation](../claims/worked-examples-beat-question-prompts-evidence-skills.md) [+W]
-- [Worked examples outperform question prompts for improving primary students' reasoning skills in scientific argumentation](../claims/worked-examples-beat-question-prompts-reasoning-skills.md) [+W]
+- [With worked examples, primary students with low prior knowledge gained more in evidence skills than those with high prior knowledge, but not in claim or reasoning skills](../claims/worked-examples-advantage-low-prior-knowledge-students.md) [+W]
+- [Primary students taught with worked examples gained more in evidence skills for scientific argumentation than a class taught with question prompts](../claims/worked-examples-beat-question-prompts-evidence-skills.md) [+W]
+- [Primary students taught with worked examples were reported to gain more in reasoning skills for scientific argumentation than a class taught with question prompts](../claims/worked-examples-beat-question-prompts-reasoning-skills.md) [+W]
 - [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](../claims/expertise-reversal-support-should-fade.md) [+W]
-- [Worked examples impose lower extraneous cognitive load than question prompts, with equal intrinsic load](../claims/worked-examples-lower-extraneous-cognitive-load.md) [+W]
+- [Primary students taught with worked examples reported lower extraneous cognitive load than a class taught with question prompts, with no significant difference in intrinsic load](../claims/worked-examples-lower-extraneous-cognitive-load.md) [+W]
 - [Methods for novice learners need to differ from methods for more advanced learners (guidance-fading effect)](../claims/guidance-fading-effect-expertise-reversal.md) [+W]
 
 ## Related Strategies

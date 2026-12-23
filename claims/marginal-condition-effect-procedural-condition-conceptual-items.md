@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: olsen-2014
-    resource: "https://scholar.google.com/scholar?q=Using+an+Intelligent+Tutoring+System+to+Support+Collaborative+as+well+as+Individual+Learning"
-    title: "Olsen, J. K., Belenky, D. M., Aleven, V., & Rummel, N. (2014). Using an Intelligent Tutoring System to Support Collaborative as well as Individual Learning. 12th International Conference on Intelligent Tutoring Systems, Honolulu, Hawaii. https://scholar.google.com/scholar?q=Using+an+Intelligent+Tutoring+System+to+Support+Collaborative+as+well+as+Individual+Learning"
+    resource: "https://doi.org/10.1007/978-3-319-07221-0_16"
+    title: "Olsen, J. K., Belenky, D. M., Aleven, V., & Rummel, N. (2014). Using an Intelligent Tutoring System to Support Collaborative as well as Individual Learning. 12th International Conference on Intelligent Tutoring Systems, Honolulu, Hawaii. [doi:10.1007/978-3-319-07221-0_16](https://doi.org/10.1007/978-3-319-07221-0_16)"
     author: "Olsen, J. K., Belenky, D. M., Aleven, V., & Rummel, N."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Olsen 2014
 
-Olsen, J. K., Belenky, D. M., Aleven, V., & Rummel, N. (2014). Using an Intelligent Tutoring System to Support Collaborative as well as Individual Learning. 12th International Conference on Intelligent Tutoring Systems, Honolulu, Hawaii. https://scholar.google.com/scholar?q=Using+an+Intelligent+Tutoring+System+to+Support+Collaborative+as+well+as+Individual+Learning
+Olsen, J. K., Belenky, D. M., Aleven, V., & Rummel, N. (2014). Using an Intelligent Tutoring System to Support Collaborative as well as Individual Learning. 12th International Conference on Intelligent Tutoring Systems, Honolulu, Hawaii. [doi:10.1007/978-3-319-07221-0_16](https://doi.org/10.1007/978-3-319-07221-0_16)
 
 `q3 · i?` · `causal · r2`
 

@@ -42,7 +42,7 @@ Theoretical/editorial exposition of alpha's properties, citing prior psychometri
 > "However, a high coefficient alpha does not always mean a high degree of internal consistency. This is because alpha is also affected by the length of the test. If the test length is too short, the value of alpha is reduced."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's worked example (reliability 0.80 squared, giving 0.36 error variance) cannot be right: a reliability coefficient is not squared, so error variance is 0.20. The claim resting on it is marked remove although it quotes the article correctly.
 
 ## Related Claims
 - [A high Cronbach's alpha across items measuring distinct knowledge aspects indicates the test is not working as intended](high-alpha-indicates-domain-knowledge-test-failure.md) — related

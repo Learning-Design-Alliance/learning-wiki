@@ -47,7 +47,6 @@ Baseline and secondary analysis in the randomized case-control study; a sociodem
 ## Related Claims
 - [Demographic characteristics (age, gender, education, institution type, tenure) show no statistically significant difference in new nurse managers' competence scores](demographics-no-competence-difference-nurse-managers.md) — related
 - [Univariable differences across competency profiles concentrate in career-stage and psychological variables, while sex, education and specialist nurse status show no significant differences](profile-differences-career-stage-psychological-variables.md) — reports the opposite
-- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
 - [Program participants showed no sociodemographic differences from controls but worse initial teacher-reported adjustment](la-classe-enchantee-worse-initial-teacher-reported-adjustment.md) — related
 - [Third-year students and students who had only attended the Clinical Methodology course showed the greatest self-perceived gains](lower-baseline-students-greatest-self-perceived-gains.md) — reports the opposite

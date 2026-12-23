@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CREATE meta-creative pedagogy produces a significant omnibus intervention effect on creative thinking components simultaneously in elementary students
-description: CREATE meta-creative pedagogy produces a significant omnibus intervention effect on creative thinking components simultaneously in elementary students
+title: "CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility"
+description: "CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility"
 id: create-omnibus-immediate-effect-creative-thinking
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# CREATE meta-creative pedagogy produces a significant omnibus intervention effect on creative thinking components simultaneously in elementary students
+# CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Nurit Paz-Baruch 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i3` A repeated-measures MANOVA showed a statistically significant intervention effect on fluency, flexibility, and originality simultaneously, with Time × Intervention interaction also significant. [→ Nurit Paz-Baruch 2025](#nurit-paz-baruch-2025)
+`q3 i3` A repeated-measures MANOVA showed a statistically significant intervention effect on fluency, flexibility, and originality simultaneously, with Time × Intervention interaction also significant; followed up separately, the interaction held for fluency and originality but not for flexibility (p = .19). [→ Nurit Paz-Baruch 2025](#nurit-paz-baruch-2025)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ Two-factor repeated-measures MANOVA on the London Bridge Task with N = 100 sixth
 > "The repeated measures MANOVA indicated that the intervention effect on all three creative thinking components simultaneously was statistically significant, F(3, 96) = 6.47, p < .001. ηp² = 0.17"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: One printed statistic cannot be right: the MANOVA time effect F(3, 96) = 2.66 is given p < .001 and partial eta squared 0.16, but that F gives p of about .05 and 0.08. No claim uses it.
 
 ## Related Claims
 

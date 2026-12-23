@@ -46,5 +46,4 @@ The synthesis reports, citing Cabell et al., a study of 492 preschool children i
 
 
 ## Related Claims
-- Interest profiles combine homogeneous and heterogeneous patterns across the six dimensions — related
 - [Early childhood education programs often yield larger benefits for children most in need, such as low-income children, children of color, and those with fewer educational resources](ece-larger-benefits-children-most-in-need.md) — a broader claim this one bears on

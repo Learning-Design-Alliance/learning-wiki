@@ -50,7 +50,6 @@ Cross-sectional secondary analysis of CEPS 2013–2014 baseline data (n = 12,960
 ## Related Claims
 - [Adolescents exercising 0–3.5 h/week showed the highest academic scores, mental health and cognitive ability, while those above 3.5 h/week showed the highest physical fitness](descriptive-group-differences-activity-duration-groups.md) — related
 - [Physical activity promotes academic achievement significantly among boys but shows no significant positive effect among girls, whose duration coefficient was negative in linear models](physical-activity-gender-heterogeneity-boys-girls.md) — a narrower finding that bears on this claim
-- Urban and rural adolescents show similarly small differences in physical activity achievement returns, with the rural inflection point (3.964 h/week) slightly higher than the urban one (3.453 h/week) — a narrower finding that bears on this claim
 - [The well-being–achievement association is approximately linear, with no threshold level of depression or well-being where performance benefits or suffers most](linear-wellbeing-achievement-association.md) — related
 - [Linearized school mathematics contributed to a resilient clockwork-reality worldview](linearized-curriculum-clockwork-worldview.md) — related
 - [A mega-analysis found no nonlinear relationship between in-person and online exam scores beyond a robust linear association](no-curvilinear-online-exam-cheating-pattern.md) — related

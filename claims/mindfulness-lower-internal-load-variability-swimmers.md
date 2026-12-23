@@ -61,7 +61,7 @@ Variability was computed as coefficients of variation (CV%) with 95% CIs for the
 > "Despite these higher values, the intra-subject and inter-session variability of HRpeak and RPE were markedly lower in the EG (all p < 0.05), indicating more stable internal-load regulation."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints η²p = 123 for the swim-time interaction (evidently 0.123).
 
 ## Related Claims
 - [A three-week pre-swim mindfulness program was followed by larger gains in self-reported basic and psychosomatic mental skills than standard training in youth swimmers](mindfulness-gains-basic-psychosomatic-skills-swimmers.md) — related

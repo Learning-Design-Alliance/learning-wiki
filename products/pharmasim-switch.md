@@ -27,4 +27,4 @@ PharmaSim Switch is a scenario-based pharmacy-assistant training application dev
 -
 
 ## Key Sources
-- Güres, F. B., Nazaretsky, T., & Käser, T. (2026). Tailoring Scaffolding to Diagnostic Strategies: Theory-Informed LLM-Based Agents. Companion Proceedings of the 16th International Conference on Learning Analytics & Knowledge (LAK26), Strengthening the Use of Learning Theories for Personalization of Learning Analytics Workshop. https://creativecommons.org/licenses/by-nc-nd/3.0/
+- Gures, F. B., Nazaretsky, T., & Kaser, T. (2026). Tailoring Scaffolding to Diagnostic Strategies: Theory-Informed LLM-Based Agents. arXiv. [doi:10.48550/arXiv.2605.04996](https://doi.org/10.48550/arXiv.2605.04996)

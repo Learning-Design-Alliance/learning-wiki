@@ -52,7 +52,7 @@ Reassessment leverages the testing effect a second time: the initial response fu
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Error correction supports learning when it requires substantive cognitive work such as explanation and reconstruction](../claims/error-correction-effort-supports-learning.md) [~W]
+- [Error correction may support learning when it requires substantive cognitive work such as explanation and reconstruction](../claims/error-correction-effort-supports-learning.md) [~W]
 - [Most students participated in in-class quiz retakes and most retakers improved their quiz scores across five course offerings](../claims/retake-participation-and-improvement-quantitative.md) [+W] — attached 2026-11-07 from Tripp Brie et al. (2025), which proposed "In-class quiz retakes integrated into a two-part final exam"; tests this page's relationship.
 - [In-class quiz retakes improved undergraduate students' perceptions of their competence in STEM course material](../claims/quiz-retakes-improve-perceived-competence.md) [+W] — attached 2026-11-07 from Tripp Brie et al. (2025), which proposed "In-class quiz retakes integrated into a two-part final exam".
 - [Reassessment and relearning information improves assessment of student long-term knowledge in mathematics](../claims/reassessment-relearning-improves-long-term-assessment.md) [+M] — attached 2026-12-10 from Wang et al. (2014), which proposed "Automatic reassessment and relearning system in a mathematics intelligent tutoring system"; tests this page's relationship.

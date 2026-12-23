@@ -65,6 +65,5 @@ Descriptive mean-rank ordering from the same Kruskall-Wallis analysis (Table 4):
 
 ## Related Claims
 - [Gender did not significantly affect post-training FLRA scores in the experiment group](gender-not-related-to-flra-increase.md) — related
-- Parents' educational level was not significantly related to post-training FLRA scores in the experiment group — related
 - [Reading strategy training was followed by a statistically significant increase in FLRA levels in the experiment group, while the control group's change was not significant](strategy-training-increased-flra-experiment-group.md) — related
 - [Age did not significantly influence post-training FLRA scores in the experiment group](age-not-related-to-flra-increase.md) — related

@@ -49,4 +49,4 @@ ANCOVA of post-test motivation on the Electronic Storybook Motivation Scale, wit
 - [The gamified e-book flipped group outperformed both comparison groups on Chinese character writing and lexical comprehension](giefc-higher-writing-and-comprehension.md) — related
 - [On lexical usage, the traditional teaching classroom group outperformed the traditional flipped classroom group](ttc-outperformed-tfc-lexical-usage.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
-- [Flipped learning increases both intrinsic and extrinsic learning motivation compared with traditional teaching in high school language learning](flipped-learning-increases-intrinsic-extrinsic-motivation-language.md) — related
+- [High school students taught language with flipped learning reported higher intrinsic and extrinsic learning motivation than students taught traditionally](flipped-learning-increases-intrinsic-extrinsic-motivation-language.md) — related

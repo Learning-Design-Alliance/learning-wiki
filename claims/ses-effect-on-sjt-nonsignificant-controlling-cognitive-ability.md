@@ -42,9 +42,9 @@ Three-way ANOVA followed by ANCOVA with the cognitive composite as covariate on 
 > "the results of the subsequent ANCOVAs showed a non-significant main effect of SES when cognitive ability was controlled for (F(1,15572) = 0.043, p = 0.835). There were still main effects of Ethnicity (F(1,15572) = 261.958, p < 0.001, g2 = 0.02) and Gender"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 (SES simulation) cannot be literal shares of admitted students: lower-SES applicants are 23.2% of the 2012 pool, so they cannot be 47.2% of the top 85%, and the "All" row (76.8% and 33.2%) sums to 110%. The claim sjt-weighting-simulation-increases-lower-ses-female-admits rests on this table.
 
 ## Related Claims
 - [SJT scores show smaller socio-economic status subgroup differences than cognitive ability test scores in UKCAT applicant cohorts](sjt-smaller-ses-effect-than-cognitive-tests.md) — related
-- [Simulated admissions scenarios show weighting the SJT at 50% with a stringent selection ratio admits more lower-SES and female students](sjt-weighting-simulation-increases-lower-ses-female-admits.md) — related
+- [Simulated admissions scenarios show weighting the SJT at 50% with a stringent selection ratio admits slightly more lower-SES students and more female students](sjt-weighting-simulation-increases-lower-ses-female-admits.md) — related
 - [Female gender, increasing age, white ethnicity and more affluent IMD quintile were significantly and positively associated with all four UKFPO outcome measures](sociodemographic-factors-predict-ukfpo-outcomes.md) — related

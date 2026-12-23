@@ -50,7 +50,7 @@ Quasi-experimental pilot with pre/post CAPL-2 assessments; of 57 schoolchildren,
 ## Related Claims
 - [The active-break program improved the physical competence domain of physical literacy except the plank test](active-breaks-improve-physical-competence-not-plank.md) — a narrower finding that bears on this claim
 - [A 4-week structured playful activity program during schoolyard breaks improves kindergarten children's total social skills](structured-playfulness-program-improves-kindergarten-social-skills.md) — related
-- [Classroom-based physical activity interventions improve attention and/or on-task behavior in most reviewed studies of schoolchildren aged 4–18](cbpa-improves-attention-on-task-schoolchildren.md) — related
+- [In most reviewed studies (16 of 20), attention and/or on-task behavior was significantly better after classroom-based physical activity in students aged 7–16](cbpa-improves-attention-on-task-schoolchildren.md) — related
 - [A 12-week classroom-based physical activity break program significantly improves physical fitness on standing long jump, Harvard step, push-up and sit-and-reach tests](active-breaks-improve-physical-fitness.md) — related
 - [Classroom active breaks show no statistically significant effect on attention in schoolchildren](active-breaks-no-significant-effect-attention.md) — related
 - [A 12-week TPSR-based basketball program increases primary school students' total physical literacy more than usual physical education](cl-tpsr-improves-physical-literacy-total.md) — related

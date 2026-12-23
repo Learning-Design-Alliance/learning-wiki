@@ -44,9 +44,7 @@ Independent-samples t-test on post-test scores from a quasi-experimental non-equ
 
 
 ## Related Claims
-- [The DCI model produced a statistically significant between-group difference in ESP post-test scores over conventional instruction, with a very large effect size (Cohen's d = -1.933)](dci-model-improves-esp-posttest-scores.md) — possibly the same claim (merge candidate)
-- [Paired pre-to-post analysis showed a statistically significant overall gain with Cohen's d = 2.25, though the authors note gains were driven disproportionately by the experimental group](paired-within-group-gain-dci-study.md) — related
-- [The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — related
-- Within-group ESP scores rose significantly from pre-test to post-test across the six-week intervention — related
+- [An intact class taught with the DCI model scored higher on an ESP post-test than an intact class taught conventionally, with a very large difference (Cohen's d = 1.93)](dci-model-improves-esp-posttest-scores.md) — possibly the same claim (merge candidate)
+- [Post-test scores were less spread out in an intact class taught with DCI than in a conventionally taught class, an untested difference the authors read as a narrower gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — related
 - [Post-test ESP scores were descriptively less spread out in a corpus-based (DCI) class than in a conventional class, but the variances did not differ significantly](dci-outcomes-more-homogeneous-lower-cv.md) — related
-- [DCI shifted classroom engagement from passive reception to active, data-driven inquiry](dci-shifts-passive-to-active-inquiry.md) — related
+- [Observers recorded active, data-driven inquiry in a class taught with DCI, where the conventionally taught class mostly took notes and responded to the instructor](dci-shifts-passive-to-active-inquiry.md) — related

@@ -48,7 +48,6 @@ Thematic analysis of interviews with 40 international MBBS students (18 high ach
 - [Social Supports](../learner-variables/social-supports.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- International medical students in China were pushed by high cost and competitive admission at home and pulled by recommendations, perceived education quality, and safety — related
 - [Facebook acted as part of the 'social glue' helping first-year students settle into university life, though most students did not see it as crucial to overcoming loneliness.](facebook-social-glue-settling-in.md) — related
 - [The most strongly endorsed student needs are more sleep, time with friends, and help coping with stress](top-endorsed-student-needs-sleep-friends-stress.md) — related
 - [First-year students specifically joined Facebook before university registration to make new face-to-face friends at university while keeping in touch with friends and family from home.](facebook-pre-registration-friend-making.md) — related

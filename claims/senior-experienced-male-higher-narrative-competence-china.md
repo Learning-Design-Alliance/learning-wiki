@@ -90,4 +90,3 @@ Pooled between-group NCS comparisons for narrative medicine familiarity and trai
 - [Clinical nurses in Hunan province score above average on narrative medicine competence, with attentive listening the lowest-scoring dimension](hunan-nurses-nm-competence-above-average.md) — related
 - [Nurses' clinic communication competency differs significantly by age, gender, nursing years, professional title, and department](ncccs-demographic-differences-tertiary-nurses.md) — related
 - [Married nurses score significantly higher on NM competence than unmarried and divorced nurses, and nurses with children score higher than nurses without children](family-status-higher-nm-competence-nurses.md) — related
-- Nationality was significantly associated with The Science dimension and monthly income with The Art dimension, but not with overall competency — related

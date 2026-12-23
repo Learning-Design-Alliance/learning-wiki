@@ -57,4 +57,4 @@ The review reports this finding from Carpenter et al.'s longitudinal mixed-metho
 - [Confidence scores continued to increase from immediately after the course to long-term follow-up](hds-e-curriculum-confidence-gains-long-term.md) — reports the opposite
 - [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — a narrower finding that bears on this claim
 - [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — related
-- [Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention](vr-affective-gain-attenuation-follow-up.md) — related
+- [Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study](vr-affective-gain-attenuation-follow-up.md) — related

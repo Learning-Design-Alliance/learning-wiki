@@ -46,5 +46,4 @@ Paired sample t-test on first-draft scores in the 44-student two-group experimen
 
 ## Related Claims
 - [Control and experimental groups did not differ significantly in writing proficiency or English proficiency before treatment](pretest-homogeneity-efl-writing-groups.md) — possibly the same claim (merge candidate)
-- Experimental and control classes had equivalent pretest narrative writing scores before treatment — related
 - [Tertiary L1 Malay learners given online corrective feedback via email outperformed the conventional corrective feedback control group on the final draft](ocf-outperforms-ccf-final-draft.md) — related

@@ -46,5 +46,4 @@ Joint-distribution analysis of context by cognitive intent across the full corpu
 
 ## Related Claims
 - [Most student–AI interactions occur at the understand and apply Bloom levels, with analyze appearing rarely](cognitive-intent-mostly-understand-apply.md) — related
-- Task-directed turns account for roughly half of interactions, with AI-output references about 30% and own-work references about 20% — related
 - [Student–AI interactions in authentic coursework concentrate in a small number of recurring patterns rather than idiosyncratic use](student-ai-interactions-concentrate-recurring-patterns.md) — a broader claim this one bears on

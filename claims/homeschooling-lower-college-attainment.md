@@ -45,7 +45,6 @@ GEE analysis of the GUTS cohort comparing homeschooled versus public school atte
 
 
 ## Related Claims
-- E-value analyses indicate homeschooling associations are moderately robust to unmeasured confounding, whereas private and religious school associations are fragile — related
 - [Parental emotional rejection in early adolescence significantly and negatively predicts successful college graduation of immigrant youths in young adulthood](parental-emotional-rejection-lowers-college-graduation.md) — related
 - [Perceived parental rejection in pre-adolescence is not significantly associated with educational attainment in early adulthood](parental-rejection-not-related-to-educational-attainment.md) — related
 - [Homeschooling versus public schooling is associated with more frequent volunteering, greater forgiveness, and more frequent religious service attendance in young adulthood](homeschooling-volunteering-forgiveness-attendance.md) — related

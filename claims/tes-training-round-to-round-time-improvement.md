@@ -46,5 +46,4 @@ Prospective analytical validation study of 40 surgeons (12 young residents, 16 s
 
 ## Related Claims
 - [More experienced surgeons complete the training exercises faster, with specialists fastest, followed by senior residents and young residents](tes-training-experience-gradient-completion-time.md) — related
-- Participants reported positive impressions of the training program and increased involvement in transanal surgery cases afterwards — related
 - [The synthetic exercises differ in difficulty, with Teddy bears and Circles easiest, Matches and Glove finger intermediate, and Beans hardest](tes-exercise-difficulty-ordering.md) — related

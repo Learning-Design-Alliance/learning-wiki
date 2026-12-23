@@ -48,5 +48,4 @@ Posttest analysis of the standard-computation items in the training study found 
 - [The motivationally enhanced supervisory-role format does not significantly improve posttest knowledge scores compared with the standard format](supervisory-format-no-knowledge-gain.md) — related
 - [CBT condition was not meaningfully related to RBA posttest scores, with the largest predicted effect (E&M, 2.2 points) not statistically reliable](cbt-condition-nonsignificant-posttest-hlm.md) — related
 - [Post hoc analysis suggests OSCE equivalence and non-inferiority of AI-VSP for other learning outcomes and satisfaction](ai-vsp-equivalence-non-inferiority-post-hoc.md) — related
-- The embedded design and applied experience groups did not differ significantly on the pretest of pedagogical content knowledge — related
-- [CLIL applications helped an initially disadvantaged experimental group become statistically similar to the control group in English test scores](clil-experimental-group-levels-with-control-posttest.md) — related
+- [Nursing students taught with CLIL activities started behind a comparison group in English and no longer differed significantly from it at post-test, though both groups gained similar amounts](clil-experimental-group-levels-with-control-posttest.md) — related

@@ -46,7 +46,6 @@ Authors' interpretation in the Discussion, drawing on Rogers' (2003) stages of a
 
 ## Related Claims
 - [Principal burnout is negatively related to job satisfaction and self-efficacy and co-occurs with stress](burnout-correlates-satisfaction-efficacy-stress.md) — related
-- Burnout is the strongest predictor of principals' motivation to quit and mediates other predictors — related
 - [Early self- and task-related concerns are maintained alongside later impact concerns as adoption of complex technologies advances, modifying the sequential CBAM conception](early-concerns-maintained-alongside-later-concerns.md) — related
 - [Teacher self-efficacy shows negative associations with burnout factors](tse-negative-associations-burnout.md) — related
 - [Baseline burnout correlates with fewer MTP coaching cycles, but the association does not hold in regression models](burnout-bivariate-fewer-coaching-cycles.md) — related

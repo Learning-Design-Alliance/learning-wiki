@@ -47,5 +47,4 @@ Logistic regression on the 4,990-school sample relating PSPA classification to c
 ## Related Claims
 - [Among low-SES schools, those promoting physical activity showed larger reading and maths gains than non-promoting low-SES schools](low-ses-pspa-larger-delta-gains.md) — related
 - [Schools that promoted physical activity in 2018 reported greater improvements in reading and maths scores from 2017 to 2018 than schools that did not](pspa-schools-greater-academic-delta-changes.md) — related
-- PSPA partially mediated the relationship between schools' SES and school climate, with a larger mediated proportion than for academic achievement — related
 - [Schools that promoted physical activity reported better school climate than schools that did not](pspa-schools-better-school-climate.md) — related

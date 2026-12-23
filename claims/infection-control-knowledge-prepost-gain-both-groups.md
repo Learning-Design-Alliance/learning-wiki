@@ -45,7 +45,6 @@ Pre-post analysis of the 10-item infection control written test across the poole
 
 
 ## Related Claims
-- Both groups improved from pretest to posttest, with the blended group's posttest means exceeding the control group's — related
 - [VRS teaching produced significantly higher posttest infection control knowledge scores than traditional teaching in undergraduate nursing students](vrs-higher-posttest-infection-control-knowledge.md) — related
 - [Both VR and lecture groups improved respiratory infectious disease knowledge pre-to-post, with no significant difference between groups](vr-covid19-knowledge-gains-no-group-difference.md) — related
 - [Theoretical knowledge and practical skills scores rose from pretest to posttest under both traditional teaching and debriefing-based simulation in bone marrow aspiration training](both-methods-improve-pre-post-bone-marrow.md) — related

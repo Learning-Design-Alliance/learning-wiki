@@ -45,7 +45,6 @@ Cue-locked ERP analysis at FCz in the preparatory interval of the Stroop task. T
 
 
 ## Related Claims
-- CNV and P2/N2 amplitudes are correlated in old high performers but not in other groups — related
 - [Executive-control tasks discriminate old performance groups while speed, attention and memory tests show less consistent or no differences](executive-control-tasks-discriminate-old-groups.md) — related
 - [Old high performers reach a Stroop performance level comparable to middle-aged or even young adults](old-high-performers-comparable-middle-aged-young.md) — related
 - [Old high performers show larger target-locked P2/N2 amplitudes than old low performers, exceeding middle-aged or young adults in some conditions](old-high-performers-larger-p2n2-reactive-control.md) — related

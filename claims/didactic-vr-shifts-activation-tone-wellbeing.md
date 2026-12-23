@@ -105,4 +105,3 @@ Problems in the article itself, found on checking this page against it: The abst
 - [Self-rated mental-state changes after didactic VR were smaller in separate groups using monitors than in the group using Vive headsets](vr-immersion-dose-mental-state-change.md) — related
 - [Highly immersive didactic VR significantly improves mental states in young adulthood, raising activation, excitement, tone and euphoria and reducing asthenia](high-immersion-vr-improves-mental-states.md) — possibly the same claim (merge candidate)
 - [In a low-immersion didactic VR environment, no statistically significant changes in tone, excitement or well-being were found](low-immersion-vr-no-mental-state-changes.md) — related
-- Changes across multiple mental-state parameters after didactic VR are correlated and show large Cohen-effect magnitudes, indicating a systemic intellectual event — related

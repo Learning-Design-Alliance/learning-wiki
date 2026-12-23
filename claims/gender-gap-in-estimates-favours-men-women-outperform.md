@@ -45,12 +45,10 @@ Gender comparison of estimated and actual scores in the cross-sectional study of
 
 
 ## Related Claims
-- Women outperform men in first-year GPA, with no heterogeneous personality-trait effects by gender — related
 - [Female participants significantly outperformed male participants in total scores, specimen preparation, and microscopic examination](sex-differences-competency-hainan.md) — related
 - [Non-UK-trained doctors overestimated their knowledge test performance relative to UK-trained doctors, while UK-trained doctors outperformed non-UK-trained doctors on the OSCE](pmq-region-estimates-versus-actual-performance.md) — related
 - [Pre-exam anxiety did not correlate with OSCE score, and women reported higher pre-exam anxiety than men](pre-exam-anxiety-no-score-link-gender-difference.md) — related
 - [Only about a third of students correctly estimated their OSCE performance, and self-assessment correlated only weakly with actual score (r=0.26)](self-assessment-overestimation-osce-r-026.md) — related
-- Gender-stratified analyses showed only marginal differences: women reported slightly higher significant learning progress only on confidence in approaching new patients (0.8 vs 0.5, p=.032) — related
 - [Men's overestimation of women's representation predicts lower support for gender equality initiatives](overestimation-predicts-lower-equality-support.md) — related
 - [Post-test scientific-writing knowledge differences by gender and age were not statistically significant in the gamified platform study](no-gender-age-differences-writing-knowledge-gains.md) — related
 - [Gender differences in self-assessed sustainability competences: women scored significantly higher on valuing sustainability, cultural openness, political agency and individual initiative, while men scored significantly higher on critical evaluation of information](greencomp-gender-differences-sustainability-competences.md) — related

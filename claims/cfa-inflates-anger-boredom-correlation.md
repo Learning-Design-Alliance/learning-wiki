@@ -48,4 +48,3 @@ Problems in the article itself, found on checking this page against it: Enjoymen
 - [The CAEQ-M shows longitudinal measurement invariance of thresholds, loadings, and intercepts across four waves in elementary school children](caeq-m-longitudinal-invariance-four-waves.md) — related
 - [Within-domain emotions are differentiated along valence and activation, but anger relates more strongly to boredom than to anxiety, with boredom–anger correlations of .81 to .90](within-domain-emotion-differentiation-anger-boredom.md) — related
 - [Within-domain emotion structure only partially matches the valence–activation model: anger relates more strongly to boredom than to anxiety, and enjoyment–boredom and anger–boredom correlations are conspicuously strong](within-domain-structure-anger-boredom-enjoyment-patterns.md) — related
-- The CAEQ-M's cross-loading pattern is congruent with a bipolar valence dimension of achievement emotions — related

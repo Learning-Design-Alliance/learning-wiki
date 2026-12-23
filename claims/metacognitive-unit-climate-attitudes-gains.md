@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The metacognitively guided unit improves climate-change attitudes more than traditional instruction
-description: The metacognitively guided unit improves climate-change attitudes more than traditional instruction
+title: "Self-reported climate-change attitudes rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally"
+description: "Self-reported climate-change attitudes rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally"
 id: metacognitive-unit-climate-attitudes-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The metacognitively guided unit improves climate-change attitudes more than traditional instruction
+# Self-reported climate-change attitudes rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
@@ -46,8 +46,8 @@ Same repeated-measures ANOVA (N = 59); the quoted fragment reports "a large effe
 
 
 ## Related Claims
-- [A metacognitively guided food–climate unit improves ninth-grade students' sustainable food literacy knowledge more than traditional instruction](metacognitive-guidance-unit-sfl-knowledge-gains.md) — related
-- [The metacognitively guided unit improves climate-change perceptions substantially more than traditional instruction](metacognitive-unit-climate-perceptions-gains.md) — related
-- [The metacognitively guided unit improves students' constructive hope toward climate action more than traditional instruction](metacognitive-unit-constructive-hope-gains.md) — related
-- [Guided inquiry-based laboratory instruction (GIBLEI) produced significantly higher overall attitudes toward biology than traditional laboratory instruction among Ethiopian grade 10 students](giblei-overall-attitude-posttest-advantage.md) — related
+- [A ninth-grade class taught a metacognitively guided food–climate unit gained more in sustainable food literacy knowledge than a class taught the same content traditionally](metacognitive-guidance-unit-sfl-knowledge-gains.md) — related
+- [Self-reported climate-change perceptions rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally](metacognitive-unit-climate-perceptions-gains.md) — related
+- [Students' self-reported constructive hope about climate rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally](metacognitive-unit-constructive-hope-gains.md) — related
+- [Ethiopian grade 10 students taught with guided inquiry-based laboratory instruction (GIBLEI) reported significantly more positive overall attitudes toward biology than those in traditional laboratory instruction](giblei-overall-attitude-posttest-advantage.md) — related
 - [Within-group gains over time occurred in both groups for academic performance, but only the embodied learning group showed significant within-group gains in attitudes and self-efficacy.](el-within-group-gains-three-outcomes.md) — related

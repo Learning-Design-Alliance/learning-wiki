@@ -69,10 +69,7 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 - [Eleventh graders who learned mathematics with AI chatbots rated their learning independence higher than a conventionally taught class (posttest M=85.40 vs 72.15, p < .001)](ai-chatbots-increase-learning-independence-grade-11.md) — related
-- Descriptive gains of roughly 11–14 points appeared on all four oral expression indicators from pretest to posttest, with communicative interaction showing the largest rise — related
-- The authors report differential chatbot effects across oral expression dimensions, with greater gains in fluency and communicative interaction than in pronunciation — related
 - [EFL students who practised with AI chatbots scored much higher on post-test oral fluency than a conventionally taught group in a quasi-experiment (partial η² = 0.433)](chatbot-large-fluency-anova-effect.md) — related
-- Confirmatory factor analysis validated a unidimensional structure for the oral expression rubric, with excellent fit indices and loadings from 0.562 to 0.707 — related
 - [Eighth graders who practised pronunciation with a drill chatbot for three sessions gained about as little as a conventionally taught class (N-Gain 0.25 vs 0.21)](drill-practice-chatbot-improves-pronunciation-low-ngain.md) — related
 - [An AI-supported reading progress tool produced large effect sizes for speed and accuracy but not significant prosody gains for third-grade EFL learners](ai-reading-progress-speed-accuracy-large-effects-prosody-null.md) — related
 - [EFL teacher trainees' oral achievement scores in fluency, pronunciation and total grades rose after self-study with text-to-speech websites, in one uncontrolled pre-post study](tts-self-study-improved-pronunciation-scores.md) — related

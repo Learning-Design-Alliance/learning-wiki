@@ -51,9 +51,7 @@ A one-group pre-posttest quasi-experimental study with 34 third-year EFL majors 
 
 ## Related Claims
 - [The flipped classroom intervention was implemented through planning, implementation, and evaluation stages over 12 weeks](flipped-classroom-three-stage-implementation.md) — related
-- [The listening comprehension test measured ten sub-skills with high criterion validity and test-retest reliability](listening-comprehension-test-ten-skills-validity-reliability.md) — related
-- [Ahmad (2016) identified blended learning, student-centered learning, and active learning as theoretical foundations of the flipped classroom](flipped-classroom-theoretical-foundations.md) — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related
-- [Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not](flipped-efl-listening-significant-gain.md) — related
+- [EFL listening scores rose significantly in the flipped classroom group but not in the active-learning group, though the groups' adjusted means overlapped](flipped-efl-listening-significant-gain.md) — related
 - [Theme-based blended learning is associated with a statistically significant pre/post gain in overall oral performance (η² = 0.960) among Egyptian EFL university students](tbl-oral-performance-overall-gain.md) — related

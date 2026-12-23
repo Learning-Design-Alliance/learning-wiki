@@ -40,9 +40,9 @@ Combined-study repeated-measures ANOVAs on the four non-significant IA Survey it
 > "Non-significant results were seen on AI Survey Question 2 ("I know how to make myself feel better when I'm feeling down"), with F(1,233) = 0.74, p = 0.39, and ηp2 = 0.003; Question 4 ("When I'm playing sports, I lose my temper and get angry a lot"), with F(1,233) = 0.08, p = 0.82, and ηp2 = 0.001;"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: the CD-RISC-2 means in the IA group (5.12, SD 1.29, to 6.41, SD 1.18) imply d of about 1.0 and the GAD-2 means (2.31 to 1.62) about 0.5, but both are printed as d = 0.28 with t(70) of about 2.0; post hoc p values are one-tailed although the methods say two-tailed; and pooled F tests carry 233 error df for 277 students.
 
 ## Related Claims
-- [The IA play-based curriculum increases elementary-to-middle-school students' persistence under challenge relative to an activity-matched control](ia-curriculum-increases-persistence-under-challenge.md) — related
-- [The IA curriculum increases students' perceived control during sport challenges relative to controls, with a small effect](ia-curriculum-increases-perceived-control-sport.md) — related
-- [IA students transfer regulation skills to home settings, using them more often and perceiving them as more effective relative to controls](ia-skills-transfer-to-home-settings.md) — related
+- [Elementary and middle school students taught the play-based IA curriculum reported larger gains in persistence under challenge than controls given activity without the mental skills training](ia-curriculum-increases-persistence-under-challenge.md) — related
+- [Students taught the IA curriculum reported larger gains than controls in perceived control during sport challenges, a small difference](ia-curriculum-increases-perceived-control-sport.md) — related
+- [Students taught the IA curriculum reported larger gains than controls on items about using and benefiting from regulation skills at home](ia-skills-transfer-to-home-settings.md) — related

@@ -45,8 +45,6 @@ Retrospective comparison of joint written exam grades across four winter semeste
 
 
 ## Related Claims
-- The article concludes the negative cohort trends are likely in part attributable to pandemic-related schooling restrictions, while acknowledging attribution cannot be fully confirmed — related
-- Mean exam scores after remote-teaching semesters were at the lower end of the historical range in summer 2020 and at the higher end in winter and summer 2021, with attribution withheld — reports the opposite
 - [University students perform worse on their second end-of-semester exam than their first](second-exam-lower-grades-period-effect.md) — related
 - [Remote online exam grade distributions did not deviate significantly from preceding traditional on-site exams, showing neither excessive best grades indicative of cheating nor excess failures](online-exam-distribution-comparable-to-traditional.md) — reports the opposite
 - [In 16 of 17 comparable courses, the pandemic online cohort was equally or more likely to earn an A grade than the pre-pandemic face-to-face cohort](online-cohort-equivalent-or-better-a-grades-16-of-17.md) — reports the opposite

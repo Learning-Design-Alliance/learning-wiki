@@ -79,9 +79,7 @@ Authors' interpretation in the Discussion of the null graduation finding from th
 - [Long-term outcomes showed few benefits: slight increases in upper-level math credits for low-ability students but slightly lower final GPAs and reduced 4-year college enrollment for others](long-term-outcomes-few-benefits.md) — related
 - [Overall policy effects: lowest-ability students earned more ninth-grade credits but also failed more, and long-term outcomes were small to non-existent, with no increase in college entrance](college-prep-policy-effects-small-long-term-no-college-gain.md) — related
 - [Reinstating high-stakes testing to measure learning loss narrows the curriculum and does not benefit long-term achievement](high-stakes-testing-narrows-curriculum.md) — related
-- Completing the recommended number of core academic courses does not ensure college preparation because the New Basics curriculum does not specify course content — related
 - [Taking Algebra I instead of remedial math raised Algebra credit attainment but increased failure rates and lowered math grades, with no test-score benefit](algebra-enrollment-raises-credit-and-failure.md) — related
-- Subject-matter-centered reform that ignores climate may raise achievement scores while increasing dropout rates — related
 - [Grade retention and tracking students into remedial instruction undermine achievement, while formative assessment with acceleration strategies improves learning](retention-and-downtracking-undermine-achievement.md) — related
 - [College enrollment and persistence did not improve after the science requirement, and college-going declined in later years](cps-science-requirement-no-college-gains.md) — related
 - [HA implementation increased diversity without decreasing academic metrics at UIC College of Nursing](uic-ha-diversity-without-academic-decline.md) — related

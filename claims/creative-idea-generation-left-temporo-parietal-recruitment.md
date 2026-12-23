@@ -46,6 +46,5 @@ Whole-brain voxel-wise t-tests on the contrast AU > OC across all 43 participant
 
 ## Related Claims
 - [Adults show larger left IFG/MFG condition effects (AU relative to baseline) than adolescents, indicating adolescents do not yet recruit left lateral PFC at an adult level for creative thinking](adolescents-immature-left-lateral-pfc-recruitment.md) — related
-- Divergent thinking performance (AU-score) positively correlates with left IFG/MFG activation for AU relative to OC trials — related
 - [Generating multiple alternative uses (AU2+ > OC2+) additionally recruits left inferior frontal gyrus and middle frontal gyrus beyond the temporo-parietal network](multiple-solutions-additional-left-lateral-pfc-activation.md) — a narrower finding that bears on this claim
 - [Males show larger AU > OC activation discrepancies than females in left SMG and left MTG, with no age-related differences in these gender effects](gender-differences-smg-mtg-activation.md) — related

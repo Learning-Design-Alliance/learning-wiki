@@ -46,8 +46,6 @@ Qualitative survey excerpt from the pilot under the theme of well-designed lesso
 
 ## Related Claims
 - [Students scored above 96% on simple vernier caliper reading questions and above 81% on zero-error questions](simple-readings-outperformed-zero-error-questions.md) — related
-- Students reported that interactive engagement with the simulations was fun, engaging, and helped them remember how to read the scales — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — a broader claim this one bears on
 - [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](phase-appropriate-guidance-benefits-inquiry-labs.md) — related
 - [In the authors' Physics Practical I course, intensive retrieval with interleaved station-rotation practice significantly enhanced students' experimental skills](station-rotation-interleaved-practice-enhanced-experimental-skills.md) — related

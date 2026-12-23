@@ -64,5 +64,5 @@ Bonferroni-adjusted post hoc comparisons of estimated marginal means probing the
 
 
 ## Related Claims
-- [Course access significantly increased evaluation self-efficacy, with GPT access alone showing a marginal, non-significant effect](course-access-increased-evaluation-self-efficacy.md) — related
-- [The combined Course + GPT condition produced the smallest self-efficacy gain among treatment groups, with post-test means below both single-modality groups](combined-condition-smallest-self-efficacy-gain.md) — related
+- [Course access significantly increased evaluation self-efficacy; the overall effect of GPT access was marginally non-significant, and an interaction qualified both](course-access-increased-evaluation-self-efficacy.md) — related
+- [In a randomized pilot, the combined Course + GPT group had the smallest self-efficacy gain of the three treatment groups, but differences among those groups were not statistically significant](combined-condition-smallest-self-efficacy-gain.md) — related

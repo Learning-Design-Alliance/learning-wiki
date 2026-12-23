@@ -64,6 +64,6 @@ Retrospective pre/post-test study in three non-trauma rural hospitals cited by t
 
 
 ## Related Claims
-- [Structured trauma resuscitation team training augmented by simulation improved teamwork domain ratings and reduced time to CT scanner, intubation, and operating room](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
+- [After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
 - [Trauma team training reduces time-related outcomes, especially time to CT, though findings are not uniform across settings](ttt-reduces-time-to-ct-mixed.md) — a broader claim this one bears on
 - [Evidence that NTS training improves clinical or process outcomes in EDs is limited but generally favourable in single-centre studies, including shorter resuscitation times and improved protocol adherence (low to very low certainty).](nts-training-clinical-outcomes-limited-evidence.md) — a broader claim this one bears on

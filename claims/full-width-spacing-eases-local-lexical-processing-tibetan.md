@@ -44,6 +44,6 @@ Local LMM analysis of two interest areas per sentence (two-character words) in t
 
 ## Related Claims
 - [Full-width spaces provided a stronger facilitative effect on lexical recognition for low-proficiency Tibetan readers](full-width-spaces-stronger-facilitation-low-proficiency-readers.md) — related
-- [Word-spaced Chinese text was the easiest for intermediate CSL learners to process, showing the fewest fixations and regressions and the shortest regression path durations](word-spaced-text-easiest-csl-eye-movements.md) — related
-- [Interword spacing facilitates Tibetan sentence reading, and the facilitative effect increases as spacing size increases](spacing-facilitates-tibetan-reading-increasing-with-size.md) — related
+- [Word-spaced Chinese text drew the fewest fixations and regressions from intermediate CSL learners, significantly fewer than nonword-spaced and pinyin text but not than normal unspaced text](word-spaced-text-easiest-csl-eye-movements.md) — related
+- [Full-width interword spacing gave Tibetan readers shorter fixations and longer saccades, but did not shorten total sentence reading time](spacing-facilitates-tibetan-reading-increasing-with-size.md) — related
 - [Tibetan reading shows a cross-linguistic difference from Chinese: full-width spaces facilitated Tibetan reading, whereas full-character spaces disrupt Chinese reading](tibetan-versus-chinese-spacing-size-divergence.md) — a broader claim this one bears on

@@ -42,7 +42,7 @@ Exploratory subgroup analysis of the eeriness scale: the European subset showed 
 > "Analyzing the non-European group (n = 14) shows no statistically significant interaction or main effects."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics do not agree with each other: the arousal and valence rows are swapped between Tables 1 and 2; F(1, 41) = .450 for body ownership is printed with p = .833 (it gives about .51); and F(1, 41) = 6.08 is printed with p < .001 (it gives about .02). None changes which results are significant.
 
 ## Related Claims
 - [Anatomical skeleton avatars and visible virtual injuries each significantly increase users' feelings of eeriness in VR](anatomical-injured-avatars-increase-eeriness.md) — a broader claim this one bears on

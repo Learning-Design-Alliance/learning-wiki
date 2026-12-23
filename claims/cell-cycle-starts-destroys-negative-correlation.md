@@ -47,6 +47,4 @@ Cycle-specific analysis of play data from 39 students (Table 2, α = .10): # of 
 
 ## Related Claims
 
-- Aggregate play-efficiency measures in Progenitor X were not correlated with pre-post learning gains, except for efficiency in the final organ boss level (r = .3219) — related
-- Upper-quartile and lower-quartile learning-gain players showed opposite correlations between cell-cycle activity and learning, and lower-quartile players had more far failures (7 vs 2.3 average cycles) — related
-- [Pre-to-post gains in cooperative science learning occur for listing cell organelles (d = 0.70) but not for describing their functions](structure-gains-not-function-gains.md) — related
+- [After a short lecture and a cooperative model-building task, students listed more cell organelles than before (d = 0.70) but described their functions no better](structure-gains-not-function-gains.md) — related

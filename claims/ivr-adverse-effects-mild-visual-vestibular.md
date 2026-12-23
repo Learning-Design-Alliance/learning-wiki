@@ -51,7 +51,6 @@ Narrative synthesis of adverse-effect reporting across 7 included RCTs. The most
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
 - [Computer-based simulation and immersive VR platforms differ in their primary limitations: feedback timeliness versus physiological discomfort](vs-platform-specific-limitations.md) — related
 - [Motion sickness remains a disagreeable side effect of IVR serious games for a minority of participants](ivr-sgs-motion-sickness-side-effect.md) — related
-- Reviews of eduXR experiences reveal human interface issues, motion sickness, and problems with interaction affordances — a broader claim this one bears on
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — a narrower finding that bears on this claim
 - [SVVR training is well tolerated, with only mild discomfort and no discontinuation due to adverse effects](svvr-training-well-tolerated-mild-discomfort.md) — a narrower finding that bears on this claim
 - [VR participants report more technical issues and cybersickness symptoms than slideshow participants](vr-technical-issues-cybersickness.md) — a narrower finding that bears on this claim
@@ -76,11 +75,10 @@ Narrative synthesis of adverse-effect reporting across 7 included RCTs. The most
 - [External factors including usability, cyber sickness, prior experience, and individual differences moderate IVR learning](external-factors-moderate-ivr-learning.md) — a broader claim this one bears on
 - [VR firearms training was generally well tolerated, though several officers exceeded simulator sickness thresholds](simulator-sickness-ssq-thresholds-exceeded.md) — a narrower finding that bears on this claim
 - [No participants reported headaches, dizziness, or other motion sickness after the fully immersive VR session](vr-session-no-motion-sickness-reported.md) — related
-- [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
+- [Retail trainees reported moderate motion sickness symptoms after IVR lessons, with means below the scale midpoint at all three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
-- Patients with M-NCD report moderate-to-high satisfaction with non-immersive VRT and report no adverse events — related
 - [The VRTS receives acceptable usability (SUS above 70 in both groups), tolerable cybersickness (SSQ 43.5) and high presence (PQ 180.3)](vrts-acceptable-usability-cybersickness-presence.md) — related
-- [Perceived adverse effects of the VRADA dual-task VR training were minimal, indicating satisfactory tolerability](vrada-tolerability-minimal-adverse-effects.md) — a narrower finding that bears on this claim
+- [Nausea, dizziness or other physical symptoms during VRADA dual-task VR training were reported by 7% of older people with MCI but 38% of university students](vrada-tolerability-minimal-adverse-effects.md) — a narrower finding that bears on this claim
 - [Cybersickness is the most frequently reported human-centric factor affecting VR experience quality in nursing education, cited in 25 of 45 studies](cybersickness-prevalent-vr-nursing-quality.md) — related
 - [Discomfort such as dizziness or vertigo was reported more often in the immersive VR condition than in the desktop condition, though the difference was not statistically significant](vr-flight-sim-discomfort-nonsignificant.md) — a narrower finding that bears on this claim
 - [A minority of pupils permanently discontinued headset use because of discomfort in IVR lessons](ivr-discomfort-discontinuation.md) — related

@@ -45,13 +45,10 @@ Moderator analysis by educational level (Table 3): primary (33 studies, ES = 0,7
 
 
 ## Related Claims
-- The 43 studies on constructivism and attitudes are highly heterogeneous (I² = 92.562%), requiring a random effects model — related
 - [Education level does not significantly moderate the effect of formative assessment on student learning](education-level-no-moderation-formative-assessment.md) — related
 - [Type of publication does not significantly moderate the effect of constructivism on attitudes towards lessons](publication-type-not-significant-moderator-constructivism-attitudes.md) — related
 - [Geographical region does not significantly moderate the effect of constructivism on attitudes towards lessons](geographical-region-not-significant-moderator-constructivism-attitudes.md) — related
 - [Year of publication does not significantly moderate the effect of constructivism on attitudes towards lessons](publication-year-not-significant-moderator-constructivism-attitudes.md) — related
-- Attitude effects of STEM practices differ significantly by education level but not by publication type or lesson type — related
 - [Lesson subject significantly moderates the effect of constructivism on attitudes: positive for science and technology and other subjects, not significant for mathematics](lesson-subject-moderates-constructivism-attitude-effect.md) — related
 - [The pooled effect of self-regulated learning does not differ significantly by school level](srl-effect-no-school-level-difference.md) — related
-- Effect sizes differ significantly by educational level, with the highest effect at university level (ES = 2.254) and the lowest at primary level (ES = 0.936). — reports the opposite
 - [AR effect sizes do not differ significantly across grade levels, although the descriptive undergraduate effect (0.839) exceeds high school (0.623) and primary (0.303)](ar-effect-grade-level-no-significant-difference.md) — related

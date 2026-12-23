@@ -53,7 +53,6 @@ Observational recess data collected alongside accelerometer measurement in the 2
 - [Girls in Playworks schools had significantly higher accelerometer intensity counts and spent more time in vigorous physical activity than girls in control schools](playworks-girls-higher-activity-counts-vigorous.md) — a broader claim this one bears on
 - [In a randomized controlled trial, children in Playworks schools spent more time in vigorous physical activity at recess than students at non-Playworks schools, and more teachers in Playworks schools reported students engaged in intense recess activity](playworks-rct-more-vigorous-recess-activity.md) — related
 - [Teachers in Playworks schools reported significantly better student behavior at recess and readiness for class](playworks-better-recess-behavior-and-class-readiness.md) — related
-- British children spend more daily time on videogames while Turkish children spend more on traditional games — related
 - [Pokémon Go increases physical activity for otherwise sedentary players, but gains do not persist after play ends and do not exceed active non-players](pokemon-go-activity-sedentary-nonpersistent.md) — related
 - [No significant accelerometer-based differences in physical activity were found for boys in Playworks schools compared with control schools](playworks-no-boys-accelerometer-effect.md) — related
 - [First-graders using Kid Space showed physical activity during play-based learning, in an exploratory case study without a comparison](kid-space-more-physical-activity.md) — related

@@ -46,7 +46,7 @@ The article recommends adopting immersive VR to address the lack of structured s
 - [Across three unguided iVR assessments in one single-group pre-post study, scrub nurses' operative time fell by 47%, assistive prompts by 75%, dominant hand motion by 28%, head motion by 36% and procedural errors by 47% from the first to the third assessment](../claims/ivr-session-improvement-scrub-nurses.md) [+W]
 - [Real-world simulated-assessment scores for scrub nurses in revision TKA rose from 11.3% to 83.5% correct after an iVR curriculum in a single-group pre-post study with no comparison group](../claims/ivr-transfer-real-world-scrub-nurse-rtka.md) [+W]
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](../claims/vs-positive-emotional-experiences.md) [+W]
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](../claims/ai-simulation-safe-practice-environments.md) [+W]
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](../claims/ai-simulation-safe-practice-environments.md) [+W]
 - [Simulation-based BLS training evokes strong emotional engagement and builds nursing students' confidence through repeated practice in a safe, mistake-tolerant environment](../claims/simulation-bls-emotional-engagement-confidence.md) [+W]
 
 ## Related Patterns

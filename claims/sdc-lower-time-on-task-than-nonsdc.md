@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Time-on-task of socially disadvantaged children was lower than that of non-SDC during regular classroom lessons at three of four observation moments
-description: Time-on-task of socially disadvantaged children was lower than that of non-SDC during regular classroom lessons at three of four observation moments
+title: "Socially disadvantaged children were less on task than their peers in regular lessons in three of six observation sets, with no significant difference at the end of the programme"
+description: "Socially disadvantaged children were less on task than their peers in regular lessons in three of six observation sets, with no significant difference at the end of the programme"
 id: sdc-lower-time-on-task-than-nonsdc
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Time-on-task of socially disadvantaged children was lower than that of non-SDC during regular classroom lessons at three of four observation moments
+# Socially disadvantaged children were less on task than their peers in regular lessons in three of six observation sets, with no significant difference at the end of the programme
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -38,7 +38,7 @@ Marijke J Mullender-Wijnsma, Esther Hartman, Johannes W de Greeff, Roel J Bosker
 
 `q2 · i?` · `causal · r2`
 
-Independent-samples t-tests compared observed time-on-task of socially disadvantaged (SDC) and non-disadvantaged children (non-SDC) in the F&V within-subject study; differences were "significant at the start post-control (t(65) = 2.39, p < 0.05)" and at two further moments, with no significant difference at the end observation.
+Independent-samples t-tests compared observed time-on-task of socially disadvantaged (SDC) and non-disadvantaged children (non-SDC) in the F&V within-subject study; differences were "significant at the start post-control (t(65) = 2.39, p < 0.05)", start post-intervention and midway post-control observations, but not at the midway post-intervention or either end observation.
 
 > "Figure 1 shows that the time-on-task of SDC was lower than that of non-SDC during the post-control and during post-intervention lessons. Differences were significant at the start post-control (t(65) = 2.39, p < 0.05) and post-intervention (t(71) = 2.75, p < 0.05) observation and at the midway post-control (t(68) = 2.45, p < 0.05) observation."
 

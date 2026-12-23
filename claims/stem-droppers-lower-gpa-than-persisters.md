@@ -46,7 +46,6 @@ Descriptive analysis of 10 years of institutional GPA data plotted in Figure 1 (
 
 ## Related Claims
 - [By years 3 and 4, women who dropped computer science, engineering, mathematics, and physical science majors earned GPAs nearly the same as men who persisted in those majors.](dropping-women-gpa-matches-persisting-men.md) — related
-- GPA differences between degree-earners and major-droppers vary by major cluster, from roughly 0.6 grade points in the first STEM cluster to roughly 0.2 in the second — a narrower finding that bears on this claim
 - [In the second STEM major cluster, URM students who earn a degree earn on average the same grades as Asian and White students who drop the major](urm-degree-earners-grades-match-non-urm-droppers.md) — related
 - [Students who drop a major have lower GPAs than those who earn a degree in it, with gaps of roughly 0.6 grade points in the first STEM cluster and 0.2 in the second, widening over time in non-STEM](droppers-lower-gpa-than-degree-earners-gap-varies-by-cluster.md) — related
 - [Women who drop the first cluster of STEM majors earn significantly lower grades than men who persist, while women who drop the second cluster earn the same grades as men who persist](women-drop-cluster1-grades-midway-men-drop-persist.md) — related

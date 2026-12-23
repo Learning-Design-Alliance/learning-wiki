@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-12
 evidence_strength: weak
-newest_evidence: 1994
+newest_evidence: 1995
 sources:
   - id: del-soldato-and-boulay-1994
-    resource: "https://scholar.google.com/scholar?q=Implementation+of+motivational+tactics+in+tutoring+systems"
-    title: "TERESA DEL SOLDATO and BENEDICT DU BOULAY. (1994). Implementation of motivational tactics in tutoring systems. https://scholar.google.com/scholar?q=Implementation+of+motivational+tactics+in+tutoring+systems"
+    resource: "https://eric.ed.gov/?id=EJ523171"
+    title: "TERESA DEL SOLDATO and BENEDICT DU BOULAY. (1995). Implementation of motivational tactics in tutoring systems. https://eric.ed.gov/?id=EJ523171"
     author: TERESA DEL SOLDATO and BENEDICT DU BOULAY
     q: 1
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 1994 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1995 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The planner gives the tactic increase confidence priority over the tactic increase control, on the assumption that a less confident student is not really annoyed by excessive help and attention from the tutor. [→ del Soldato and Boulay 1994](#del-soldato-and-boulay-1994)
@@ -33,7 +33,7 @@ sources:
 
 ### del Soldato and Boulay 1994
 
-TERESA DEL SOLDATO and BENEDICT DU BOULAY. (1994). Implementation of motivational tactics in tutoring systems. https://scholar.google.com/scholar?q=Implementation+of+motivational+tactics+in+tutoring+systems
+TERESA DEL SOLDATO and BENEDICT DU BOULAY. (1995). Implementation of motivational tactics in tutoring systems. https://eric.ed.gov/?id=EJ523171
 
 `q1 · i?` · `design · r2`
 
@@ -45,5 +45,5 @@ Design rationale from the motivational planner rules: increasing confidence and 
 
 
 ## Related Claims
-- [Motivational planning deliberately avoids advancing to a harder topic for low-confidence students who succeed, disagreeing with the domain-based planner](motivational-planner-overrides-domain-traversal-low-confidence.md) — related
+- [MORE's motivational planner avoids advancing to a harder topic when a low-confidence student succeeds only with considerable effort, disagreeing with the domain-based planner](motivational-planner-overrides-domain-traversal-low-confidence.md) — related
 - [A tutoring system can adjust its behaviour in response to a dynamically modelled motivational state, though some motivational rules are not appreciated by learners](more-system-adjusted-behavior-to-motivational-state.md) — related

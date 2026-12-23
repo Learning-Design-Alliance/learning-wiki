@@ -47,7 +47,6 @@ The authors searched Scopus (2020–2024, open access, English) and analysed 31 
 
 ## Related Claims
 - [Immersive environments such as virtual and augmented reality enhance knowledge retention in practical disciplines, particularly through surgical simulations and 3D prototyping](immersive-vr-ar-enhance-retention-practical-disciplines.md) — a broader claim this one bears on
-- Metaverse-enhanced learning produced 15% higher average final exam scores than traditional digital methods in a randomized controlled trial — a narrower finding that bears on this claim
 - [VR/AR and metaverse-based approaches were more frequently associated with favorable findings than screen-based virtual patient approaches, which yielded mixed findings with no clear advantage over non-technology-based simulation](vr-ar-more-favorable-than-screen-based-vps-communication.md) — related
 - [Adult learners expect AI to support transformative and experiential learning through assumption-challenging simulations, role play, and authentic virtual contexts](ai-supports-transformative-experiential-learning.md) — related
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related

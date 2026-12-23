@@ -1,7 +1,7 @@
 ---
 type: claim
-title: EPE yields greater pre–post gains in athletic ability than conventional PE (partial η² = 0.08)
-description: EPE yields greater pre–post gains in athletic ability than conventional PE (partial η² = 0.08)
+title: "Students at a school offering elective PE reported larger pre-post gains in perceived athletic ability than students at a school keeping conventional PE (partial η² = 0.08)"
+description: "Students at a school offering elective PE reported larger pre-post gains in perceived athletic ability than students at a school keeping conventional PE (partial η² = 0.08)"
 id: epe-greater-athletic-ability-gains
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# EPE yields greater pre–post gains in athletic ability than conventional PE (partial η² = 0.08)
+# Students at a school offering elective PE reported larger pre-post gains in perceived athletic ability than students at a school keeping conventional PE (partial η² = 0.08)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` The intervention group showed a clear differential gain in athletic ability favoring EPE over conventional PE. [→ Wang X 2026](#wang-x-2026)
+`q2 i2` The intervention group showed a larger gain in self-rated athletic ability than the conventional PE group at another school. [→ Wang X 2026](#wang-x-2026)
 
 ## Evidence
 
@@ -43,6 +43,5 @@ The repeated-measures ANOVA on the same 196-student quasi-experiment reported a 
 
 
 ## Related Claims
-- [EPE yields greater pre–post gains in sport morals than conventional PE (partial η² = 0.06)](epe-greater-sport-morals-gains.md) — related
-- [EPE yields greater pre–post gains in health behaviors than conventional PE (partial η² = 0.05)](epe-greater-health-behaviors-gains.md) — related
-- [EPE and conventional PE groups showed no baseline differences in CCPE or any domain before the intervention](epe-study-baseline-equivalence-ccpe.md) — related
+- [Students at a school offering elective PE reported larger pre-post gains in sport morals than students at a school keeping conventional PE (partial η² = 0.06)](epe-greater-sport-morals-gains.md) — related
+- [Students at a school offering elective PE reported larger pre-post gains in health behaviors than students at a school keeping conventional PE (partial η² = 0.05)](epe-greater-health-behaviors-gains.md) — related

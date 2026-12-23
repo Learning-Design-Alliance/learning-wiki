@@ -46,5 +46,5 @@ Post-activity questionnaire in a second-year undergraduate mechanics course, n=1
 
 ## Related Claims
 - [Comparing analytic with Euler and Euler-Cromer numerical solutions led students to quantify iteration error, which affected position but not velocity](analytic-versus-numerical-solution-error-activity.md) — related
-- [Initial findings suggest video modeling pedagogy is suitable for active and deep learning through predicting, observing and explaining](video-modeling-suits-active-deep-learning.md) — related
+- [A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain](video-modeling-suits-active-deep-learning.md) — related
 - [Student explanations of the tautochrone property revealed numerous misconceptions, including constant-acceleration beliefs and velocity-acceleration confusion](tautochrone-question-misconceptions.md) — related

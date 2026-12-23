@@ -64,8 +64,6 @@ Model 5 of the multiple linear regression including all study variables concurre
 
 
 ## Related Claims
-- Availability of general routines to support IPV victims is associated with higher service-provider self-perceived competence — related
-- Sufficient employer support for supporting women with disabilities exposed to IPV is associated with higher service-provider self-perceived competence — related
 - [Service providers with disability-specific IPV routines rarely use them, with most reporting no use in the previous 12 months](low-use-of-disability-specific-ipv-routines.md) — related
 - [More hours of IPV-and-disability training are associated with higher self-perceived competence among service providers, with the highest competence among those with more than 20 hours of training](ipv-disability-training-hours-higher-self-perceived-competence.md) — related
 - [Police officers report higher self-perceived competence in providing IPV support to women with disabilities than healthcare workers across regression models](police-officers-higher-self-perceived-competence.md) — related

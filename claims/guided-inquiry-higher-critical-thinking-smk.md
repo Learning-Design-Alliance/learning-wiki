@@ -48,7 +48,7 @@ Independent sample t-tests on posttest critical thinking scores (Table 5) in the
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Guided inquiry outperforms conventional learning on interpreting, exemplifying, inferring, and explaining indicators of concept understanding, but not on comparing](guided-inquiry-concept-indicators-null-comparing.md) — related
+- [A guided inquiry class scored higher than a conventional class on interpreting, exemplifying, inferring, and explaining physics concepts, but not significantly on comparing](guided-inquiry-concept-indicators-null-comparing.md) — related
 - [POGIL instruction produces significantly higher posttest critical thinking skills than traditional lecture among preservice elementary teachers](pogil-raises-posttest-critical-thinking-preservice-elementary-teachers.md) — related
 - [Open inquiry-based worksheets in plant physiology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](open-inquiry-worksheets-critical-creative-thinking.md) — related
 - [Guided inquiry-based worksheets in plant ecology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — related

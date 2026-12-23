@@ -49,14 +49,10 @@ Secondary analysis within the robust ANCOVA of the five-group experiment: the co
 
 ## Related Claims
 - [Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning](pre-task-planning-improves-essay-organization.md) — related
-- The pretest covariate showed no significant effect on posttest statistical reasoning scores in the ANCOVA model — related
 - [Collaborative pre-task planning produces better essay structural organization and clarity than individual planning](collaborative-planning-beats-individual-planning.md) — related
 - [After treatment, demonstration-method students significantly outperform conventional-approach students in financial accounting achievement, with a large effect](demonstration-method-posttest-advantage-financial-accounting.md) — related
-- Pretest computation score was a large predictor of posttest computation competence, indicating high continuity in performance — related
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related
-- Pretest (initial achievement) covariate significantly predicted posttest physics achievement — related
 - [Pretest argumentation competence significantly predicts posttest argumentation competence after the intervention (Matthew effect).](prior-argumentation-competence-predicts-posttest.md) — a narrower finding that bears on this claim
 - [Posttest learning outcomes and religious character correlate with pretest scores, with the pretest covariate significant for both outcomes](pretest-covariate-significant-both-outcomes.md) — a narrower finding that bears on this claim
 - [Higher pretest scores predict significantly better performance on all five assessment measures](pretest-scores-predict-assessment-performance.md) — a broader claim this one bears on
 - [Prior knowledge of probability calculation significantly predicts retention and transfer performance in the learning task.](prior-knowledge-predicts-probability-performance.md) — related
-- [Pretest achievement significantly predicted posttest Basic Science achievement](pretest-predicts-posttest-basic-science.md) — related

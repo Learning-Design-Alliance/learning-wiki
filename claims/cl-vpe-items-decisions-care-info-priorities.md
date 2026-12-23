@@ -48,5 +48,5 @@ Item-level Wilcoxon tests (Bonferroni α=.008) on VPE responses showed five of s
 - [Interactive video simulation was perceived as more authentic than noninteractive video simulation by nursing students](cl-vpe-higher-interactive-than-video.md) — a broader claim this one bears on
 - [Interactive simulation scored higher on technology acceptance items covering learning, time, and clinical practice](cl-tam-items-learning-time-clinical-practice.md) — related
 - [Interactive video simulation yielded higher overall technology acceptance than noninteractive video simulation in undergraduate nursing students](cl-tam-higher-interactive-than-video.md) — related
-- [Local interactive simulation may yield higher technology acceptance and authenticity than remote delivery (exploratory)](cl-local-int-simulation-higher-acceptance-authenticity.md) — related
+- [Nursing students rated an interactive simulation higher on acceptance and authenticity when it was run locally than an earlier group did remotely (exploratory, procedures differed)](cl-local-int-simulation-higher-acceptance-authenticity.md) — related
 - [Nursing students overwhelmingly preferred interactive over noninteractive simulation](cl-students-prefer-interactive-simulation.md) — related

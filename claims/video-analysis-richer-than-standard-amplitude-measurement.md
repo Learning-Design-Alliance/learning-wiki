@@ -45,5 +45,4 @@ Authors' assessment (type e) in Section 4 of the video-analysis procedure develo
 
 
 ## Related Claims
-- Most students reported the open-ended thermal inversion experiment helped them better understand damped harmonic oscillation — related
 - [Students struggled to transfer knowledge from the thermal inversion experiment to an argumentative test on damped harmonic motion](transfer-difficulty-argumentative-test.md) — related

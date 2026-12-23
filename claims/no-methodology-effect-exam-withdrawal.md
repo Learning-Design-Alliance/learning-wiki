@@ -46,6 +46,6 @@ Analysis including all 1,236 registered students, with non-attendees included ag
 
 ## Related Claims
 - [No significant difference in distinction grades by teaching methodology](no-methodology-difference-distinction-grades.md) — related
-- [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
-- [Probability of notable grades is substantially higher under flipped classroom methodology](flipped-classroom-notable-grade-odds.md) — related
+- [Failing is more common under traditional teaching than under the flipped classroom](traditional-methodology-higher-failure-probability.md) — related
+- [Notable grades were far more common in the cohorts taught with the flipped classroom than in earlier cohorts taught traditionally (39% vs 6%)](flipped-classroom-notable-grade-odds.md) — related
 - [Probability of a passing grade (5–7) is higher under traditional methodology](traditional-methodology-higher-pass-band-probability.md) — related

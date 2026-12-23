@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The integrated intervention produced differential effects on the five resilience dimensions, improving Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition but not Family Support
-description: The integrated intervention produced differential effects on the five resilience dimensions, improving Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition but not Family Support
+title: "After PE with integrated situational frustration education, one class's self-reported Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition rose but Family Support did not, and no dimension differed significantly from the control class at post-test"
+description: "After PE with integrated situational frustration education, one class's self-reported Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition rose but Family Support did not, and no dimension differed significantly from the control class at post-test"
 id: sfe-differential-dimension-effects
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 2
 ---
 
-# The integrated intervention produced differential effects on the five resilience dimensions, improving Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition but not Family Support
+# After PE with integrated situational frustration education, one class's self-reported Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition rose but Family Support did not, and no dimension differed significantly from the control class at post-test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i2` medium
@@ -32,7 +32,7 @@ sources:
 > **Design limits** · Yu Q 2026: groups were assigned but students were analysed as independent · Yu Q 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i2` Experimental-group scores on Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition improved significantly, with effects ranging from d = 0.32 to 0.76, while Family Support did not change significantly. [→ Yu Q 2026](#yu-q-2026)
+`q3 i2` Experimental-group self-ratings on Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition rose significantly from pre-test to post-test, with within-group effects ranging from d = 0.32 to 0.76, while Family Support did not change significantly. [→ Yu Q 2026](#yu-q-2026)
 `q3 i?` Post-test dimension scores did not differ significantly between the two groups, though the experimental group scored higher on all dimensions. [→ Yu Q 2026 (2)](#yu-q-2026-2)
 
 ## Evidence
@@ -58,13 +58,13 @@ Independent-samples t-tests comparing post-test dimension scores between the two
 > "In terms of dimensions, the differences between the two classes did not reach statistical significance (p > 0.05), but students in the experimental group had higher scores on all dimensions (Emotion Control, Goal Focus, Interpersonal Assistance, Positive Cognition, and Family Support) than those in the control group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's post-test Goal Focus d = 0.30 does not fit its own means and t (17.35 vs 16.95, t = 0.575 gives about 0.11); no claim uses it.
 
 ## Related Claims
-- [In the conventional PE control group, total resilience and the dimensions Emotion Control, Goal Focus, and Positive Cognition rose significantly from pre-test to post-test, while Interpersonal Assistance and Family Support did not change significantly](conventional-pe-also-improves-resilience.md) — related
+- [In the conventional PE control group, self-reported total resilience and the dimensions Emotion Control, Goal Focus, and Positive Cognition rose significantly from pre-test to post-test, while Interpersonal Assistance and Family Support did not change significantly](conventional-pe-also-improves-resilience.md) — related
 - [Cognitive behavioral group counseling significantly increased psychological resilience from pre-test to post-test in the experimental group](cbgc-increases-psychological-resilience.md) — related
-- [The intervention effect does not differ by gender: both male and female students improved significantly, with no significant gender difference](sfe-no-gender-difference-effect.md) — related
+- [In the class taught PE with situational frustration education, self-reported resilience rose in both male and female students, with no significant gender difference at post-test](sfe-no-gender-difference-effect.md) — related
 - [Integrating structured formative assessment into peer-assisted learning produced significant group × time interactions favoring the intervention group on all primary outcomes](pal-fa-group-time-interactions-all-outcomes.md) — related
 - [A school-based social-emotional skills program produced significant pre-post gains in interpersonal relationships and defining goals, while a waiting-list group showed no significant change](isc-program-improves-interpersonal-relationships-and-goal-definition.md) — related
-- [Integrating situational frustration education into PE significantly improves overall psychological resilience of junior high school students (within-group effect)](sfe-improves-total-resilience.md) — a broader claim this one bears on
-- [A significant Time × Group interaction shows the integrated situational frustration education group improved total psychological resilience more than the conventional PE control group](sfe-pe-greater-resilience-gain-than-conventional.md) — a broader claim this one bears on
+- [Self-reported psychological resilience rose from pre-test to post-test in a junior high school class whose PE integrated situational frustration education (within-group change)](sfe-improves-total-resilience.md) — a broader claim this one bears on
+- [A significant Time × Group interaction shows the integrated situational frustration education class improved self-reported total psychological resilience more than the conventional PE control class](sfe-pe-greater-resilience-gain-than-conventional.md) — a broader claim this one bears on

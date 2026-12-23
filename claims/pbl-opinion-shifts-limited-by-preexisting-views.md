@@ -69,6 +69,4 @@ The review's synthesis of two included studies (Agrawal et al.; Colenda et al.) 
 - [Elementary students expressed significantly more opinion statements supporting the other-side when reading the other-side historical account than when reading their own-side account](more-other-side-support-reading-other-side-text.md) — related
 - [After the intervention, some students shifted from one-sided to two-sided reasoning: comments against their own side doubled and own-side support halved when reading the other-side text](shift-to-two-sided-reasoning-after-intervention.md) — related
 - [Facebook-based digital storytelling helped cross-national students overcome stereotypes and share opinions](facebook-digital-storytelling-overcame-stereotypes.md) — related
-- Comedic and authoritative scientific videos produced no significant difference in students' climate change knowledge or attitudes — a narrower finding that bears on this claim
-- A substantial share of participating students reported changed values and opinions about other cultures and the situation of migrants after the course — a narrower finding that bears on this claim
 - [What students were taught in high school shapes their views on what should be taught in high school](high-school-experience-shapes-should-be-taught-views.md) — related

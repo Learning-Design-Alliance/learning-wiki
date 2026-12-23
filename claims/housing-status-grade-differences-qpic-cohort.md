@@ -45,7 +45,6 @@ Socioeconomic correlational analysis in the QPic cohort reported in Results. The
 
 
 ## Related Claims
-- Male participants scored significantly higher than female participants in Mathematics and Physics grades in the QPic cohort — related
 - [In this cohort, females scored significantly higher in Chinese, English, and Politics, whereas males outperformed females in Mathematics, Physics, Chemistry, Geography, and overall achievement](gender-gap-subject-grades-chinese-cohort.md) — related
 - [Parental education, but not family income, predicts STEM GPA in high school students](parental-education-predicts-stem-gpa.md) — related
 - [Girls report higher academic performance than boys, by about 5 percentage points in mathematics and 13 in language](girls-outperform-boys-math-language-grades.md) — related

@@ -43,9 +43,6 @@ Logistic regression rows in Table 2 with less than 30 min as reference; the more
 
 
 ## Related Claims
-- Children in backbone families had lower adjusted odds of gross motor developmental delay than children in nuclear families (OR = 0.594) — related
-- Providing supplementary food was associated with lower adjusted odds of gross motor developmental delay (OR = 0.238) — related
-- Instrumental delivery was associated with increased prevalence of gross motor developmental delay compared to natural delivery (OR = 3.65) — related
 - [Screen time predicts gross motor movement total score after controlling for age and gender (β = -0.689)](screen-time-predicts-gross-motor-regression-left-behind-children.md) — related
 - [The likelihood of gross motor developmental delay increased with age in multivariable regression (OR = 2.8 and OR = 6.635)](age-increases-gmd-delay-risk-or-6-635.md) — related
 - [Seven variables were prioritized based on their significance for gross motor developmental delay, led by age (importance = 233.66), and the model showed 70.96% test-set accuracy](seven-factors-prioritized-gmd-delay-age-top.md) — related

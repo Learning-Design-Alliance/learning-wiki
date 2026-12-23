@@ -43,7 +43,7 @@ Meta-analysis of 21 RCTs measuring skill performance at course conclusion. The p
 > "A total of twenty-one RCTs [18–20, 22–31, 33, 36–42] measured skill performance at the course conclusion. No significant difference was observed between the HF and control groups (SMD = 0.63; 95% CI: 0.21–1.04, P = 0.003, I2 = 92%)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed results conflict: skill SMD = 0.63 (I2 = 92%) lies outside both its comparator subgroups (0.36 and -0.08, each I2 = 0%); the text calls it non-significant with P = 0.003; and knowledge versus traditional training is 0.71 in the results but 0.51 in the abstract.
 
 ## Related Claims
 - [HF simulation improves ALS knowledge at course conclusion more than LF simulation or traditional training (pooled SMD = 0.38)](hf-simulation-improves-als-knowledge-course-conclusion.md) — related
@@ -54,7 +54,7 @@ Meta-analysis of 21 RCTs measuring skill performance at course conclusion. The p
 - [The effect of high-fidelity simulation on practising nurses' self-confidence is inconclusive, varying by study design](hfs-self-confidence-inconclusive-design-dependent.md) — related
 - [HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](hf-simulation-null-secondary-outcomes.md) — related
 - [HF simulation is associated with moderate benefit for retaining ALS skills at three months, based on two RCTs](hf-skill-retention-three-months.md) — related
-- [High-fidelity simulation produces a large short-term benefit in neonatal resuscitation skill performance in single-arm pre-post studies (pooled SMD 1.34)](hf-simulation-large-skill-benefit-pre-post.md) — related
+- [Neonatal resuscitation skill performance was much higher right after high-fidelity simulation than before it in single-arm pre-post studies (pooled SMD 1.34)](hf-simulation-large-skill-benefit-pre-post.md) — related
 - [Effects of high-fidelity simulation on teamwork performance are mixed: one RCT found improved teamwork behaviors while three found no significant difference](hf-simulation-teamwork-mixed.md) — related
 - [High-fidelity simulation shows only small-to-moderate benefits over low-fidelity simulation in skill performance (SMD 0.64) and knowledge (SMD 0.39)](hf-vs-lf-small-moderate-benefit.md) — related
 - [High-fidelity simulation outperforms traditional training in skill performance (SMD 1.63) and knowledge (SMD 0.69) immediately after training](hf-vs-traditional-skill-knowledge-benefit.md) — related

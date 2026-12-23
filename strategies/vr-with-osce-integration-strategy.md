@@ -17,7 +17,7 @@ sources:
 # Integrate immersive VR simulation with OSCE-based evaluation into emergency-medicine curricula for mass casualty preparedness
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The authors recommend that emergency-medicine training programs pair fully immersive VR mass casualty simulations with OSCE-style structured assessment, because the combination "offers a powerful tool for assessing both cognitive knowledge and clinical performance in disaster scenarios". The strategy delivers the same curriculum content as lectures but through experiential practice with real-time feedback and debriefing, followed by objectively scored stations covering scene evaluation, triage, and injury assessment. The article frames this as a route to "enhancing medical education focused on emergency medicine and disaster response".
@@ -44,7 +44,6 @@ The authors recommend that emergency-medicine training programs pair fully immer
 
 ## Claims
 
-- [Pre-training OSCE and knowledge-test performance did not differ significantly between the VR and lecture groups](../claims/vr-lecture-baseline-comparable-mci.md) [+W]
 - [Learning gain from pre- to post-test is significantly greater for VR-trained trainees than for lecture-trained trainees in mass casualty management](../claims/vr-training-greater-learning-gain-mci.md) [+W]
 - [VR-trained trainees outperform lecture-trained trainees on all three post-training OSCE stations and on total OSCE score in mass casualty management](../claims/vr-training-higher-osce-all-stations.md) [+W]
 - [Medical trainees receiving two-hour VR-based mass casualty training score higher on a post-training written knowledge test than lecture-trained peers](../claims/vr-training-higher-post-test-knowledge-mci.md) [+W]

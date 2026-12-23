@@ -48,6 +48,5 @@ Attitudinal survey results from the authors' prior deployment of PEMT in the eme
 - [Users of Visual Clot report high acceptance: feeling better prepared, easy to learn, and willingness to use it clinically](visual-clot-high-user-acceptance-ratings.md) — a broader claim this one bears on
 - [Participants rate the vENC app positively, with ease of navigation lower and some VR-mode discomfort reported](venc-participant-feedback-acceptable.md) — related
 - [Medical emergency cognitive aids show high self-reported acceptance among residents](meca-high-acceptance-residents.md) — a broader claim this one bears on
-- [Participants rated SOPHIE 2.0 as engaging, easy to use, and clinically relevant in a self-service format](sophie2-high-perceived-usability-and-value.md) — related
 - [Interface changes based on the heuristic evaluation added user feedback, an exit option, and a help mechanism](pemt-revision-feedback-exit-help.md) — related
 - [Most participants found first VR engagement exciting and easy to use, though a minority reported discomfort and initial difficulty](vtracs-excitement-with-minority-adverse-experiences.md) — related

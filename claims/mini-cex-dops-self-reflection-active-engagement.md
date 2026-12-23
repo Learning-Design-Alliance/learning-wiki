@@ -51,5 +51,5 @@ Interview finding from the novice nurse growth theme; one novice reported a habi
 - [GenAI's immediate answers reduce engineering students' teacher-student interactions for generalizable tasks, while teachers remain preferred for complex problem-solving](genai-immediacy-reduces-teacher-interactions.md) — related
 - [Using CMODS is argued to shift teaching from passive to active methods and activate students' learning activity](cmods-passive-to-active-shift.md) — related
 - [The authors observed a qualitative shift toward self-driven, on-the-spot data analysis during experimentation after introducing computation](on-the-spot-data-analysis-engagement.md) — related
-- [DCI shifted classroom engagement from passive reception to active, data-driven inquiry](dci-shifts-passive-to-active-inquiry.md) — related
-- [Personalized VR heatmap-plus-verbal feedback produces an immediate, strong improvement in novice visual scanning, with PND exceeding 70% in many participants and phases](vr-eye-tracking-feedback-improves-novice-scanning.md) — related
+- [Observers recorded active, data-driven inquiry in a class taught with DCI, where the conventionally taught class mostly took notes and responded to the instructor](dci-shifts-passive-to-active-inquiry.md) — related
+- [In four novices, visual scanning of a patient video broadened immediately after personalized VR heatmap-plus-verbal feedback, with PND above 70% in many participants and phases](vr-eye-tracking-feedback-improves-novice-scanning.md) — related

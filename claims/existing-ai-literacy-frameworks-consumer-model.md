@@ -46,14 +46,10 @@ Theoretical analysis of four publicly available AI literacy frameworks spanning 
 
 ## Related Claims
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
-- Existing scholarship examines AI–SDG connections in a fragmented way without an integrative literacy framework — related
-- The competency model of AI literacy functions as a Freirean banking model, training users to adapt rather than transform — a broader claim this one bears on
 - [Surveyed professionals show strong technical AI awareness but limited ethical and governance readiness](strong-technical-awareness-limited-ethical-governance-readiness.md) — related
 - [The agent/consumer distinction is not primarily technical sophistication but capacity to interrogate the assumptions of AI outputs](agent-consumer-distinction-epistemic-agency.md) — related
 - [Reviewed GenAI literacy literature concentrates on knowledge and skills while equity and agency receive thin treatment](genai-literature-equity-agency-thin.md) — related
 - [AI systems are non-neutral socio-technical artifacts embedding cultural assumptions and power relations](ai-non-neutral-embeds-power-relations.md) — related
-- The debt is incurred by deploying organizations but paid by users, patients, and citizens, making it an AI ethics problem — related
 - [Teacher professional judgement is represented in AI ethics literature as an ethical and interpretive capacity central to responsible AI use, not a technical skill to be replaced](teacher-judgement-ethical-interpretive-capacity.md) — reports the opposite
 - [Technical assistance functions as a structural constraint that embeds World Bank frameworks in national policymaking, not merely as advice](world-bank-technical-assistance-structural-constraint.md) — related
-- Technical reframings of AIED criticism fail to address the fundamental political questions — a broader claim this one bears on
 - [Existing AI literacy frameworks predate public Gen-AI tools, leaving a gap the socio-technical curriculum addresses](ai-literacy-frameworks-predate-genai-gap.md) — a broader claim this one bears on

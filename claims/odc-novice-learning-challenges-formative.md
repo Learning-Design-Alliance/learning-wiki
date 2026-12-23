@@ -65,5 +65,4 @@ Same formative study: challenge C4 emerged from interviews, with participants no
 
 
 ## Related Claims
-- Blog commenting promoted interaction among participants but did not achieve collaboration for social construction of knowledge or higher-order competencies such as coaching — related
 - [In a within-subjects experiment with 24 participants, DesignQuizzer improved efficiency in exploring helpful UI examples and comments, engagement, and the number of visual-element points produced in critique compared with the r/UI_Design baseline](designquizzer-experiment1-efficiency-engagement.md) — related

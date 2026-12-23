@@ -47,4 +47,3 @@ Y-intercept comparisons from the 2007–2012 linear regression analyses (Table 2
 
 ## Related Claims
 - [Under multitiered holistic review, committee assessments showed no differences by gender or URM status, but residual differences in correlations and thresholds remained for URM and international applicants](multitiered-review-uniform-assessments-residual-differences.md) — related
-- Under metrics-based review, admissions committee scores correlated with Verbal Reasoning GRE scores but not Quantitative Reasoning scores, independent of applicant gender, race/ethnicity, and citizenship status — related

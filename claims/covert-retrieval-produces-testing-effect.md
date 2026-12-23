@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The testing effect is driven by the covert act of retrieval rather than the outward production of a response
-description: The testing effect is driven by the covert act of retrieval rather than the outward production of a response
+title: "Covert retrieval followed by feedback, with no overt response, is enough to produce a testing effect over restudy"
+description: "Covert retrieval followed by feedback, with no overt response, is enough to produce a testing effect over restudy"
 id: covert-retrieval-produces-testing-effect
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The testing effect is driven by the covert act of retrieval rather than the outward production of a response
+# Covert retrieval followed by feedback, with no overt response, is enough to produce a testing effect over restudy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

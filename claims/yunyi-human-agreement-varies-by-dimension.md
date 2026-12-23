@@ -68,7 +68,7 @@ Dimension-level agreement on the 40 pilot recordings was strongest for logical c
 - [Each of the 12 human raters' scores correlates significantly with AEEGS scores, with coefficients ranging from 0.604 to 0.864](aeegs-pearson-correlations-range-0604-0864.md) — related
 - [Automated judging aligns strongly with three domain experts (r = 0.82 for role fidelity) but exhibits a conservative bias, scoring ethical deviation 0.08 points lower than humans](automated-judge-human-alignment-conservative-bias.md) — related
 - [Human raters' preferences align with the LLM judge on TutorBench (Pearson r = 0.82 across metric-level win rates)](human-llm-judge-preference-alignment-deeptutor.md) — related
-- [LLM scoring performance is dimension-specific: Reasoning shows the strongest agreement and Terminology the weakest across all three strategies](dimension-specific-scoring-reasoning-strongest-terminology-weakest.md) — a narrower finding that bears on this claim
+- [LLM scoring performance is dimension-specific: Terminology shows the weakest agreement with teachers under all three strategies, and Reasoning generally the strongest (level with Form under Fs+CoT)](dimension-specific-scoring-reasoning-strongest-terminology-weakest.md) — a narrower finding that bears on this claim
 - [Automated metrics and LLM judges can misalign with expert human preferences in non-verifiable educational evaluation](non-verifiability-crisis-llm-judges-misalign.md) — a broader claim this one bears on
 - [LLM-based rubric scores agreed with expert ratings at the total-score level and on cognitive-process dimensions, but agreement was low for more subjective dimensions](ai-expert-agreement-cognitive-versus-subjective-dimensions.md) — related
 - [Grammatical Accuracy is the most stable and objective scoring dimension for LLMs, while Task Response is the most challenging](grammatical-accuracy-most-stable-llm-scoring-dimension.md) — a narrower finding that bears on this claim
@@ -87,5 +87,3 @@ Dimension-level agreement on the 40 pilot recordings was strongest for logical c
 - [Peer rating accuracy in interpreting varies by directionality, rating domain, rater experience, and interpretation quality](peer-rating-accuracy-varies-direction-domain-experience.md) — related
 - [ChatGPT-based automated scoring correlates strongly with human ratings of L2 writing accuracy, surpassing Grammarly in one comparison](chatgpt-writing-accuracy-assessment-human-correlation.md) — related
 - [Rater reliability varies widely with scoring rubric specificity, scale points, and administrative conditions](claim-rater-reliability-varies-with-rubrics-and-conditions.md) — related
-- Expert validators showed strong agreement on the website’s pedagogical validity, technical quality, and curriculum alignment under the LRMDS framework — related
-- Rubric-based task ratings correlated moderately-to-strongly with objective post-intervention test scores — related

@@ -45,7 +45,6 @@ Authors' conclusion from the pragmatic cluster-RCT in existing LQICs; the proces
 
 
 ## Related Claims
-- Beneficial effects of audit and feedback with peer review from earlier well-controlled trials were not replicated in large-scale field implementation — related
 - [Audit and feedback with peer review in existing local quality improvement collaboratives showed no intention-to-treat effect on GPs' test ordering or prescribing volumes](itt-null-audit-feedback-peer-review-lqic.md) — related
 - [Training uptake was greater when teaching could be integrated with trainers' everyday working patterns and when trainers had ring-fenced time](workflow-integrated-teaching-greater-engagement.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related

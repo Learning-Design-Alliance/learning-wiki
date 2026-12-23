@@ -13,7 +13,7 @@ generated:
 # Belief Reframing Message
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (9 for, 5 mixed, 1 against) · 7 studies (4 causal, 2 design, 1 theoretical), `q1`–`q3` · 3 of 7 report an effect size · 15 claims rest on one study
+> **Evidence** · 14 claims (8 for, 5 mixed, 1 against) · 6 studies (3 causal, 2 design, 1 theoretical), `q1`–`q3` · 2 of 6 report an effect size · 14 claims rest on one study
 
 ## Description
 
@@ -80,7 +80,7 @@ The element is the first move in a belief-reframing intervention. Its job is to 
 - [Pilot A/B findings on mindset content](../claims/ab-testing-mindset-content-findings.md) [~M]: indirect framing beat direct framing and celebrity endorsement increased adoption, but refuting the fixed mindset backfired for strong fixed-mindset holders.
 - [Positive error-belief effect faded](../claims/error-belief-manipulation-positive-effect-faded.md) [-M]: beliefs shifted immediately, but the positive effect faded within 50 minutes with no adaptive-response benefit.
 - [Negative error beliefs reduce adaptive responses](../claims/negative-error-beliefs-reduce-adaptive-responses.md) [~M]: inducing negative error beliefs reduced action-related responses, persistence and metacognitive control. This shows that messages about errors can matter, and in the negative direction.
-- [Fixed vs. malleable excellence messages shift giftedness perception](../claims/excellence-manipulation-check-giftedness-perception.md) [+M]: fixed messages led students to imagine a typical scholarship holder as more gifted than malleable messages did. This confirms the manipulation changed perception.
+- Fixed vs. malleable excellence messages shift giftedness perception [+M]: fixed messages led students to imagine a typical scholarship holder as more gifted than malleable messages did. This confirms the manipulation changed perception.
 - [Feedback helped one student reframe struggle](../claims/taylor-feedback-struggle-reframe.md) [+W]: after instructor feedback normalizing struggle, one student wrote that struggle means learning.
 - [Micro-interventions target the appraisal sequence](../claims/micro-intervention-targets-cognitive-appraisal-sequence.md) [+W]: a theoretical account of why reframing could work.
 

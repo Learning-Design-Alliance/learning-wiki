@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2026
 sources:
   - id: lumban-gaol-et-al-2026
-    resource: "https://scholar.google.com/scholar?q=%22A+Synthesis+of+the+ADDIE+Model+and+Pustekkom%22"
-    title: "Sahat Patar Lumban Gaol, Novri Youla Kandowangko, Novianty Djapri, and Nina Lamatenggo. (2026). A Synthesis of the ADDIE Model and Pustekkom: Development of the \"SAHAT\" Interactive Multimedia Tool for Christian Religious Education in Elementary Schools. FIKROTUNA: Jurnal Pendidikan dan Manajemen Islam, Volume 15, Nomor 02. https://scholar.google.com/scholar?q=%22A+Synthesis+of+the+ADDIE+Model+and+Pustekkom%22"
+    resource: "https://doi.org/10.32806/jf.v15i02.2295"
+    title: "Sahat Patar Lumban Gaol, Novri Youla Kandowangko, Novianty Djapri, and Nina Lamatenggo. (2026). A Synthesis of the ADDIE Model and Pustekkom: Development of the \"SAHAT\" Interactive Multimedia Tool for Christian Religious Education in Elementary Schools. FIKROTUNA: Jurnal Pendidikan dan Manajemen Islam, Volume 15, Nomor 02. [doi:10.32806/jf.v15i02.2295](https://doi.org/10.32806/jf.v15i02.2295)"
     author: Sahat Patar Lumban Gaol, Novri Youla Kandowangko, Novianty Djapri, and Nina Lamatenggo
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Lumban Gaol et al. 2026
 
-Sahat Patar Lumban Gaol, Novri Youla Kandowangko, Novianty Djapri, and Nina Lamatenggo. (2026). A Synthesis of the ADDIE Model and Pustekkom: Development of the "SAHAT" Interactive Multimedia Tool for Christian Religious Education in Elementary Schools. FIKROTUNA: Jurnal Pendidikan dan Manajemen Islam, Volume 15, Nomor 02. https://scholar.google.com/scholar?q=%22A+Synthesis+of+the+ADDIE+Model+and+Pustekkom%22
+Sahat Patar Lumban Gaol, Novri Youla Kandowangko, Novianty Djapri, and Nina Lamatenggo. (2026). A Synthesis of the ADDIE Model and Pustekkom: Development of the "SAHAT" Interactive Multimedia Tool for Christian Religious Education in Elementary Schools. FIKROTUNA: Jurnal Pendidikan dan Manajemen Islam, Volume 15, Nomor 02. [doi:10.32806/jf.v15i02.2295](https://doi.org/10.32806/jf.v15i02.2295)
 
 `q2 · i?` · `design · r3`
 

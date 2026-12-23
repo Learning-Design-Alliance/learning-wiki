@@ -114,6 +114,7 @@ The chapter reports Lindsey et al. (2014), whose personalized review system impl
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Related Claims
 - [Review scheduled by a model of each student's memory improved end-of-semester retention in a middle-school language course more than massed or uniformly spaced review of the same duration](personalized-spaced-review-improves-course-retention.md) — the primary study this claim cites at second hand
@@ -128,7 +129,7 @@ The chapter reports Lindsey et al. (2014), whose personalized review system impl
 - [Benefits of retrieval practice have persisted for 6 months in medical students and 9 months in middle-school students](retrieval-practice-benefits-persist-six-to-nine-months.md) — related
 - [Students rate clicker questions and lecture as more helpful than the textbook](clickers-and-lecture-rated-above-textbook.md) — related
 - [HOCS clicker questions during learning improve performance on LOCS exam questions more than LOCS clicker questions do](hocs-clickers-improve-locs-exam-performance.md) — a narrower finding that bears on this claim
-- [After the TBL module, students were better prepared to design and implement independent final research projects](tbl-module-prepares-independent-projects.md) — related
+- [Instructors of one behavioural genetics laboratory course judged students better prepared for independent final research projects after a two-week TBL module; no measure or comparison is reported](tbl-module-prepares-independent-projects.md) — related
 - [Quiz-level first-attempt performance analysis across cohorts identifies persistently challenging topics in online biomedical science courses](quiz-level-cross-cohort-analysis-identifies-persistent-challenging-topics.md) — related
 - [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](classroom-pretesting-exam-gains.md) — related
 - [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](testing-effect-generalizes-education-levels.md) — related
@@ -148,10 +149,8 @@ The chapter reports Lindsey et al. (2014), whose personalized review system impl
 - [Clicker-group students scored consistently higher on all three chapter objective tests in Geometry](clickers-higher-objective-test-scores.md) — a narrower finding that bears on this claim
 - [Clicker use improved high school Geometry students' scores on warm-up and homework quizzes reviewing previously learned content](clickers-improve-review-quiz-scores-geometry.md) — related
 - [Quiz-and-reflection and extended-quiz conditions show no significant difference in unit exam performance](quiz-reflection-vs-extended-quiz-unit-exam-no-difference.md) — related
-- After approximately 12 weeks of embedded support, underprepared students significantly outperformed college-ready peers on late-semester common questions — a narrower finding that bears on this claim
 - [Replacing daily homework with daily assessments improved course grade distributions in principles of financial accounting](daily-assessments-improved-course-grades.md) — a narrower finding that bears on this claim
 - [Daily assessments improved final exam performance on five of eight topics](daily-assessments-improved-final-exam-topics.md) — a narrower finding that bears on this claim
-- [Before-class online quizzes were used to increase the likelihood that students came prepared and to launch class discussion](pre-class-quizzes-launch-discussion.md) — related
 - [Engagement with online quizzes is associated with higher practical exam scores](quiz-engagement-linked-to-practical-exam.md) — a narrower finding that bears on this claim
 - [Undergraduate biology students performed significantly better on quiz questions covering cartooned subtopics than on questions covering non-cartooned subtopics](cartooned-subtopics-better-quiz-performance.md) — related
 - [Across five units and 15 objectives, students scored higher on the examination question for the objective they had prepared and taught than students who taught other objectives, in non-randomised groups analysed per student](peer-teachers-outperform-peer-learners-assigned-objective.md) — a narrower finding that bears on this claim
@@ -166,7 +165,6 @@ The chapter reports Lindsey et al. (2014), whose personalized review system impl
 - [Benefits of testing extend to classroom settings, including daily exams, online quizzes, and end-of-lecture recall (review-reported)](testing-benefits-extend-to-classroom.md) — a narrower finding that bears on this claim
 - [Clicker participation correlates positively with final course grade, with A students participating at about twice the rate of D/F students](clicker-participation-correlates-with-grade.md) — related
 - [In paired individual-then-group quizzes, group quiz grades exceeded the individual grades of term high achievers, and matched the daily top performer's grades](group-quiz-grades-exceed-high-achievers.md) — a narrower finding that bears on this claim
-- The Buddy Quiz was deployed twice weekly-scale in two Physics First sections without curving grades — related
 - [Introducing clickers raised attendance from 40% to 85% and evaluations by 30% but produced no significant difference in exam and quiz scores](clickers-raise-attendance-not-scores-astronomy.md) — reports the opposite
 - [In-class quizzes taken directly from homework problems produced about 15% greater homework completion than conceptually related open-journal quizzes](homework-based-quizzes-15-percent-greater-completion.md) — related
 - [Engineering students struggle with end-of-semester exam load, attributed by lecturers to a lack of semester-accompanying learning and of systematic preparation of and follow-up on courses](student-preparation-deficits-prerequisite-for-icm.md) — related
@@ -183,11 +181,11 @@ The chapter reports Lindsey et al. (2014), whose personalized review system impl
 - [Use of frequent low-stakes quizzes in real classes is moderately associated with students' academic performance in those classes (d = .42)](low-stakes-quizzes-associated-with-class-performance.md) — related
 - [Performance on quizzes is strongly correlated with later academic performance (r = .57)](quiz-performance-predicts-exam-performance.md) — related
 - [Middle school students' clicker scores improve from individual answer to post-discussion answer and to a matched-pair question](middle-school-clicker-scores-improve-after-peer-discussion.md) — related
-- [The retention benefit of additional retrieval practice is time-limited: it improves within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
+- [Among students who went on to calculus, extra retrieval practice improved within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
 - [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related
 - [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — a narrower finding that bears on this claim
-- [Repeated review raised exam scores by about a letter grade, with an exception on the first exam](repeated-review-raises-exam-scores-letter-grade.md) — a narrower finding that bears on this claim
+- [Students scored about a letter grade higher on exam questions linked to review or quiz questions than on unreviewed questions, except on the first exam](repeated-review-raises-exam-scores-letter-grade.md) — a narrower finding that bears on this claim
 - [In an actual college course, both short-answer and multiple-choice quizzes raised unit-exam performance relative to unquizzed content, while focused reading of the facts did not](classroom-quizzing-boosts-unit-exams.md) — a narrower finding that bears on this claim
 - [The benefits of short-answer quizzing extended to a cumulative final about 40 days later, whereas the benefits of multiple-choice quizzes did not continue to the final examination](short-answer-benefits-persist-to-cumulative-final.md) — a narrower finding that bears on this claim
-- [Grading clicker questions for right/wrong answers improved performance on the clicker questions themselves but did not carry over to written exam performance](right-wrong-grading-clicker-questions-no-exam-carryover.md) — reports the opposite
+- [Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams](right-wrong-grading-clicker-questions-no-exam-carryover.md) — reports the opposite
 - [Learners in a VR lecture where virtual peers asked pre-generated questions scored higher on an immediate quiz than learners in a passive VR lecture with the same instructor explanations](vr-peer-questioning-quiz-performance.md) — a narrower finding that bears on this claim

@@ -39,7 +39,7 @@ Among the article's future research directions, the authors propose that "it wou
 ## Claims
 
 - [Self-reported amotivation (Am) scores fell from pre-test to post-test among university physical-activity students in the gamified group (ES = 0.400)](../claims/classcraft-gamification-amotivation-decrease.md) [+W]
-- [A 5-week ClassCraft gamification programme significantly increased intrinsic motivation (IM) in university physical-activity students (ES = 0.431)](../claims/classcraft-gamification-intrinsic-motivation-increase.md) [+W]
+- [University physical-activity students' self-reported intrinsic motivation rose over a 5-week ClassCraft-gamified course (ES = 0.431), while the non-gamified group showed no significant change](../claims/classcraft-gamification-intrinsic-motivation-increase.md) [+W]
 - [Extrinsic motivation changed in both groups, with identified and introjected regulation rising in the gamified group and introjected and external regulation rising in the control group](../claims/extrinsic-regulation-changes-both-groups.md) [+W]
 - [Most students credited FantasyClass with greater involvement and interest: 89.2% agreed it made them more involved and 80.0% disagreed that interest would have been the same without gamification](../claims/fantasyclass-items-engagement-motivation.md) [+W]
 

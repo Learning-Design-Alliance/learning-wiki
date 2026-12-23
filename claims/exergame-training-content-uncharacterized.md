@@ -45,4 +45,4 @@ The article reports, citing Torre and Temprado's systematic review, that "the ov
 
 
 ## Related Claims
-- [Meta-analytic evidence finds exergames do not outperform cognitively demanding control conditions or conventional exercise for cognition in older adults](exergames-no-advantage-over-conventional-training.md) — related
+- [Published reviews find no evidence that exergames outperform cognitively demanding control conditions or conventional exercise for cognition](exergames-no-advantage-over-conventional-training.md) — related

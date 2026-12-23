@@ -47,4 +47,3 @@ In the CCLPM for the putting-into-perspective strategy, the adaptive CERQ strate
 ## Related Claims
 - [Contemporaneous effects modeling captures test anxiety-emotion regulation dynamics that twelve-month lagged models miss](contemporaneous-modeling-captures-er-dynamics.md) — a broader claim this one bears on
 - [Test anxiety precedes subsequent emotion regulation in unidirectional relations: positive to acceptance and self-blame, negative to refocus on planning and positive reappraisal](test-anxiety-predicts-subsequent-regulation-strategies.md) — related
-- School-related wellbeing positively predicts subsequent cognitive reappraisal, making the relation reciprocal — related

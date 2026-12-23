@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The role-play simulation module was judged more flexible and low-cost than mannequin simulation, with lower realism ratings from the mannequin group
-description: The role-play simulation module was judged more flexible and low-cost than mannequin simulation, with lower realism ratings from the mannequin group
+title: "The authors describe role-play simulation as flexible in cost and scenarios, and more role-play than mannequin students agreed the training felt realistic"
+description: "The authors describe role-play simulation as flexible in cost and scenarios, and more role-play than mannequin students agreed the training felt realistic"
 id: role-play-flexibility-low-cost-mannequin-realism
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# The role-play simulation module was judged more flexible and low-cost than mannequin simulation, with lower realism ratings from the mannequin group
+# The authors describe role-play simulation as flexible in cost and scenarios, and more role-play than mannequin students agreed the training felt realistic
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The role-play module required little preparation and allowed practice of multiple emergency scenarios at low cost, while feedback on realism favoured the role-play group. [→ Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain 2026](#jeevan-pereira-adam-zaneen-s-b-kaushik-rashmi-jain-2026)
+`q1 i?` The role-play module required little preparation and allowed practice of multiple emergency scenarios with flexible cost, while feedback on realism favoured the role-play group. [→ Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain 2026](#jeevan-pereira-adam-zaneen-s-b-kaushik-rashmi-jain-2026)
 `q1 i?` In Table 3 feedback, fewer mannequin-group students agreed the training felt realistic than role-play-group students. [→ Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain 2026 (2)](#jeevan-pereira-adam-zaneen-s-b-kaushik-rashmi-jain-2026-2)
 
 ## Evidence
@@ -61,10 +61,10 @@ Descriptive Table 3 feedback row for the realism item: mannequin group (A) 18 st
 > "It Felt realistic A 18 11 3 1"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two different sets of post-test MCQ means are printed for the same groups (8.73 vs 8.67, p = 0.70; and 8.24 vs 8.82, p = 0.001) with no label separating them, and the results text swaps group and time means; the second set may be the one-month test. The study calls itself quasi-experimental but describes envelope randomisation.
 
 ## Related Claims
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — related
 - [Students judge conventional simulation training unrealistic, confined to pre-established scenario behaviors, and variable in effectiveness across instructors](conventional-simulation-unrealistic-instructor-variability.md) — related
 - [Students identified mannequin realism limitations, technical and operational issues, and restricted access to simulation labs as barriers to SBL in oral radiology](barriers-sbl-oral-radiology-realism-technical-access.md) — related
-- [Role-play training fostered empathy toward patients, with more favourable feedback on patient-perspective items than mannequin training](role-play-fostered-empathy-patient-perspective.md) — related
+- [More role-play than mannequin students agreed that they attended to patients' emotions and perspectives, which the authors read as greater empathy](role-play-fostered-empathy-patient-perspective.md) — related

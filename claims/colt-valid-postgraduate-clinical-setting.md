@@ -46,5 +46,4 @@ Confirmatory factor analysis of survey data from 172 postgraduate clinical teach
 
 
 ## Related Claims
-- Fifty-one percent of surveyed postgraduate clinical teachers belong to a teacher-centered (transmission) cluster, with three distinct teacher profiles identified — related
 - [Longer-serving clinical faculty show lower preference for teacher-centeredness, suggesting teaching conceptions shift with experience](longer-serving-faculty-less-teacher-centered.md) — related

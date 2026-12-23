@@ -51,9 +51,7 @@ Pre/post comparison of the Attitude toward science Test found "no significant ev
 - [Both a VR application and a traditional lesson increased students' self-appraised knowledge about the Amazon rainforest and biodiversity](vr-and-traditional-lesson-increase-self-appraised-knowledge.md) — related
 - [Both mobile learning and control groups held high attitudes toward mobile learning with no significant pre-post differences](mobile-learning-attitudes-high-both-groups-no-change.md) — related
 - [Attitudes towards the teacher did not change notably in either group during the semester](teacher-attitude-no-change.md) — related
-- No significant association was found between students' achievement and their attitudes toward the science lesson in either group — related
 - [Neither PD approach changed teacher perceptions of teaching or attitudes towards teaching](pd-no-change-teacher-perceptions.md) — related
-- A one-year PD program emphasizing IBI significantly increased middle school science teachers' overall belief about IBI from pre- to post-survey. — related
 - [Learning attitudes toward caring for patients with infectious diseases did not differ significantly between the VRS and control groups at either time point](vrs-no-attitude-difference-between-groups.md) — related
 - [Neither intervention produced significant changes in stress perception or general teacher self-efficacy compared to control](no-significant-effects-stress-self-efficacy.md) — related
 - [Control groups taught with traditional instruction showed no statistically significant change in beliefs about physics and learning physics in either country](stem-pjbl-control-no-belief-change.md) — related

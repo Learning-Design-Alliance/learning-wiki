@@ -49,4 +49,3 @@ Narrative review attributing these findings to Patros et al. (2016) and Dekkers 
 - [A majority of young children make choices consistent with hyperbolic discounting, preferring immediate over larger delayed rewards](children-hyperbolic-discounting-bettinger-slonim.md) — related
 - [Delay discounting is negatively correlated with children's addictive use of digital devices, with the LDR proportion the only significant predictor in a controlled regression](delay-discounting-addictive-digital-use-children.md) — related
 - [Inhibitory and attentional control deficit, delay aversion, and time perception/working memory deficit are three dissociable neuropsychological factors in preschoolers](three-dissociable-neuropsychological-factors-preschool-adhd.md) — related
-- Impulsivity, risk-taking, and response disinhibition are distinct although overlapping breakdowns of self-regulation — a broader claim this one bears on

@@ -49,7 +49,5 @@ Questionnaire ratings on a 4-point difficulty scale from 12 HLLs and 11 NHLLs in
 - [Heritage and non-heritage learners perceive textbook listening activities in reversed ways: no HLL found them difficult and no NHLL found them easy](reversed-perceptions-textbook-listening-activities.md) — related
 - [Heritage learners scored only slightly higher than non-heritage learners on listening tasks, with no statistically significant group difference](hll-nhll-listening-scores-not-significant.md) — related
 - [Successful and unsuccessful listening performance in this study is associated with learners' strategic behaviour rather than with heritage or non-heritage status](strategy-use-not-group-status-explains-listening-success.md) — related
-- Listening is the most frequently used of the four language skills, consuming the largest share of communication time — related
-- [All participants believed heritage learners perform better in classroom listening, but dialectal differences posed difficulties for HLLs that NHLLs did not notice](perceived-hll-advantage-and-dialect-difficulty.md) — related
+- [All participants believed heritage learners perform differently in classroom listening, generally better or faster, but some heritage learners reported trouble with unfamiliar dialects that non-heritage learners did not seem to notice](perceived-hll-advantage-and-dialect-difficulty.md) — related
 - [The effect of CMC on L2 learning was not equal across the four language skills (listening, speaking, reading, writing)](cmc-effect-unequal-across-language-skills.md) — related
-- Language skills are the most frequent scope of bilingualism research, examined in 21 of the sample studies — related

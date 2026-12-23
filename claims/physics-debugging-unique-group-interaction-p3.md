@@ -45,7 +45,6 @@ Qualitative case-study analysis of observational video plus synchronized screenc
 
 
 ## Related Claims
-- Physics debugging in P3 is bounded by two phases, bug recognition and bug resolution, identified around (60 ± 5) minutes into the group's problem — a narrower finding that bears on this claim
 - [In the physics-debugging phase, the P3 group used a more strategic strategy, self-consistency: confirming individual fundamental physics principles, the links between them, and the corresponding lines of code](self-consistency-strategy-physics-debugging.md) — a narrower finding that bears on this claim
 - [The P3 group's less strategic strategy, play, involved haphazard changes to the initial momentum that eventually resolved the bug](play-strategy-haphazard-code-changes.md) — a narrower finding that bears on this claim
 - [During bug recognition, the P3 group attributed unexpected simulation output to their understanding of Python rather than to their understanding of physics](bug-recognition-blame-python-not-physics.md) — a narrower finding that bears on this claim

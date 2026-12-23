@@ -45,6 +45,6 @@ Main effect of the between-subjects proficiency factor (NCEE Tibetan scores ≥1
 ## Related Claims
 - [Easy-to-Read format produces larger average saccade amplitudes than both control and hard-to-read formats](e2r-larger-saccade-amplitudes.md) — related
 - [Full-width spaces provided a stronger facilitative effect on lexical recognition for low-proficiency Tibetan readers](full-width-spaces-stronger-facilitation-low-proficiency-readers.md) — related
-- [Interword spacing facilitates Tibetan sentence reading, and the facilitative effect increases as spacing size increases](spacing-facilitates-tibetan-reading-increasing-with-size.md) — related
+- [Full-width interword spacing gave Tibetan readers shorter fixations and longer saccades, but did not shorten total sentence reading time](spacing-facilitates-tibetan-reading-increasing-with-size.md) — related
 - [Reading skill and language proficiency differences are reflected in children's eye movements](reading-skill-eye-movement-differences.md) — a broader claim this one bears on
 - [Non-university adults are slower at sentence processing than university adults](non-university-adults-slower-sentence-processing.md) — related

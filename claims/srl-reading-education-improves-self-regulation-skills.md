@@ -51,5 +51,5 @@ Independent samples t-test on the Motivated Strategies for Learning Questionnair
 ## Related Claims
 - [Self-regulation based strategic reading education produces significantly higher reading comprehension post-test scores than the current program in 5th grade students](srl-reading-education-improves-comprehension.md) — related
 - [Self-regulation based reading education significantly raises 5th graders' reading motivation relative to the current program](srl-reading-education-improves-reading-motivation.md) — related
-- [Self-regulation based reading education significantly increases 5th graders' use of reading strategies relative to the current program](srl-reading-education-improves-reading-strategies.md) — related
+- [Self-regulation based reading education significantly increases 5th graders' self-reported awareness and use of reading strategies relative to the current program](srl-reading-education-improves-reading-strategies.md) — related
 - [Fifth-graders taught Social Studies with self-monitoring strategies differed significantly from a formal-curriculum group on a self-monitoring post-test, which the authors read as scores closer to the scale's ideal value](self-monitoring-strategies-improve-self-monitoring-levels.md) — related

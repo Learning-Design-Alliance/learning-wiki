@@ -46,8 +46,6 @@ Quasi-experimental pre-test/post-test study with purposively sampled Grade 11 AB
 
 
 ## Related Claims
-- AI chatbots foster active participation and motivation in entrepreneurship learning, acting as complementary tools alongside traditional instruction — related
-- AI chatbots improve student engagement in under-resourced rural schools, supporting equitable technology-enhanced learning — related
 - [AI-equipped writing instruction improves behavioral engagement more than the same instruction without the AI tool at post-intervention](grammarly-ai-improves-behavioral-engagement.md) — a broader claim this one bears on
 - [More students practising with an AI chatbot than conventionally taught students reported increased motivation to learn a foreign language (78% vs 42%)](ai-chatbot-confidence-active-participation.md) — related
 - [Self-rated cognitive engagement rose with AI chatbot-assisted instruction but was higher among students given standard instruction](cognitive-engagement-higher-under-standard-instruction.md) — related

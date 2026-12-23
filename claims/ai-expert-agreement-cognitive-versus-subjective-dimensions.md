@@ -86,5 +86,3 @@ Validation subset of 40 dialogues spanning all 8 agents, independently rescored 
 - [LLM-derived rubric scores show strong agreement with expert judgments in a field study of middle school students](llm-rubric-scores-agree-with-expert-judgments.md) — reports the opposite
 - [A hosting platform's built-in session-review feature rated every simulated cheater as honest, while rubric-based transcript review discriminated](platform-review-tools-rate-cheaters-honest.md) — related
 - [Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity](software-expert-score-agreement-poor.md) — related
-- Expert validators showed strong agreement on the website’s pedagogical validity, technical quality, and curriculum alignment under the LRMDS framework — related
-- Ratings indicate the system appeared likely to support practice, not that learning occurred; the evidence is limited to simulated transcripts and a small rater group — related

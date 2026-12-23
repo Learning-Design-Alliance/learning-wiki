@@ -45,10 +45,9 @@ Randomised experiment assigning 66 second-year pre-service special education tea
 Problems in the article itself, found on checking this page against it: The "t" values are F values: t = 11.797 with 64 df would give eta squared of about 0.68, while F = 11.797 gives the printed 0.158 (likewise 0.270, p = 0.605).
 
 ## Related Claims
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — a broader claim this one bears on
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — a broader claim this one bears on
 - [Integrating flipped learning with ICT tools produced significantly higher academic achievement than traditional instruction in a secondary ADT computing module](flipped-learning-ict-higher-adt-achievement.md) — a broader claim this one bears on
 - [Second-year nursing students taught with blended learning combined with a flipped classroom design achieved significantly higher course grades than students taught by traditional teacher-centred learning](blended-flipped-learning-higher-nursing-course-grades.md) — a broader claim this one bears on
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — a broader claim this one bears on
 - [IEP quality scores are not significantly correlated with academic achievement or IEP efficacy among pre-service special education teachers](iep-quality-uncorrelated-achievement-efficacy.md) — related
 - [The flipped IEP course did not produce a statistically significant improvement in pre-service teachers' IEP competency perceptions compared with traditional instruction](flipped-iep-course-no-competency-gain.md) — related
-- Pre-service teachers viewed the flipped IEP course as supporting permanence, understandability, enjoyable practice-based learning and increased classroom interaction — related

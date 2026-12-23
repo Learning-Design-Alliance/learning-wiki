@@ -51,7 +51,6 @@ One-way ANOVA on point biserial values from the mock bellringer exam after exclu
 - [A post-search study found no significant difference in item difficulty between AI- and human-generated MCQs, but higher discriminatory power for human questions](laupichler-difficulty-equal-discrimination-human-higher.md) — related
 - [The VR-based OSCE station shows higher item discrimination and discrimination index than the matched physical station](vrs-higher-discrimination-than-phs.md) — reports the opposite
 - [VR-based and physical OSCE stations testing identical emergency content show comparable item difficulty within the ideal reference range](vrs-item-difficulty-comparable.md) — related
-- Students' entrepreneurial-intention attributes differ across three pocket-money groups, though the discriminant model shows low discrimination power — related
 - [Most protoPIQL questions show acceptable CTT difficulty and discrimination once thresholds are adjusted for item difficulty](protopiql-ctt-item-statistics.md) — related
 - [The QMFPS is reliable and shows good item discrimination for low-stakes assessment](qmfps-reliable-kr20-item-discrimination.md) — related
 - [CTT parameters on the protoPIQL identified weak items (too easy or low discrimination), driving item removal and addition across versions](protopiql-ctt-weak-items-removed.md) — related

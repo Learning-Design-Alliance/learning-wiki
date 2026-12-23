@@ -42,9 +42,7 @@ User testing across three interface conditions (visual-only, visual-audio, and f
 > "Findings suggest that haptic integration significantly enhances user engagement (a mean increase of 1.4 points on a seven-point scale) and cultural comprehension (material identification accuracy improved by 34%)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
-- [Ethnographic interviews with fifteen traditional craftsmen inform how tactile simulation represents traditional craftsmanship](craftsman-ethnographic-interviews-inform-tactile-simulation.md) — related
-- [Tactile simulation can bridge the sensory gap between physical and virtual heritage experiences](tactile-simulation-bridges-sensory-gap-virtual-heritage.md) — related
 - [Haptic integration improves cultural comprehension, with material identification accuracy improving by 34%](haptic-integration-improves-material-identification-accuracy.md) — related

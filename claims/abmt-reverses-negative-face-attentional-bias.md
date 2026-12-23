@@ -62,5 +62,4 @@ Problems in the article itself, found on checking this page against it: Abstract
 ## Related Claims
 - [Attentional bias correction training does not significantly change athletes' attentional bias toward positive-neutral face pairs](abmt-no-change-positive-neutral-bias.md) — related
 - [Attentional bias correction training reduces self-rated pre-competition anxiety in high-level basketball athletes, whereas a neutral star-search control does not](abmt-reduces-pre-competition-anxiety-basketball.md) — related
-- The three-way interaction of group, test time and emotion type on attentional bias scores was not significant — related
 - [CSRP-treated adolescents showed faster reaction times to angry and sad faces, suggesting heightened sensitivity to negative emotional stimuli](csrp-heightened-emotional-sensitivity.md) — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Occupational therapy students taught with an AR-based virtual patient app were nearly four times more likely to answer diagnostic questions correctly than students receiving traditional lecture instruction
-description: Occupational therapy students taught with an AR-based virtual patient app were nearly four times more likely to answer diagnostic questions correctly than students receiving traditional lecture instruction
+title: "Occupational therapy students taught with an AR-based virtual patient app had higher odds of answering diagnostic questions correctly than lecture-taught students at another university (OR 3.75)"
+description: "Occupational therapy students taught with an AR-based virtual patient app had higher odds of answering diagnostic questions correctly than lecture-taught students at another university (OR 3.75)"
 id: vpar-intervention-beats-lecture-nerve-diagnosis
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Occupational therapy students taught with an AR-based virtual patient app were nearly four times more likely to answer diagnostic questions correctly than students receiving traditional lecture instruction
+# Occupational therapy students taught with an AR-based virtual patient app had higher odds of answering diagnostic questions correctly than lecture-taught students at another university (OR 3.75)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Chahartangi F 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` The intervention group had an adjusted odds ratio of 3.75 for correct diagnostic responses versus the control group (95% CI: 1.77–7.95, p = 0.0004). [→ Chahartangi F 2026](#chahartangi-f-2026)
+`q2 i?` The intervention group had an adjusted odds ratio of 3.75 for correct diagnostic responses versus the control group (95% CI: 1.77–7.95, p = 0.0004); mean post-test accuracy was 0.79 against 0.58. [→ Chahartangi F 2026](#chahartangi-f-2026)
 
 ## Evidence
 
@@ -52,4 +52,4 @@ Quasi-experimental two-group pre/post study of 44 occupational therapy students 
 - [Log analysis showed only 42.7% of virtual patient answers were correctly allocated, with system errors dominating (75%)](vr-speech-recognition-error-analysis.md) — related
 - [PBL interns formulate more differential diagnosis items and higher-quality case presentations than lecture-taught interns](pbl-differential-diagnosis-case-presentation-esophageal.md) — related
 - [Computer-assisted learning (virtual patients, digital lectures, video demonstration) is well received and may improve understanding, while eVoting shows no significant exam impact](computer-assisted-learning-dental-materials.md) — related
-- [Clinical decision-making accuracy rose more than sevenfold from pre-test to post-test among students, indicating improvement over the intervention period](vpar-pre-post-odds-gain-734.md) — related
+- [The odds of a correct diagnostic answer rose from pre-test to post-test across both groups (OR 7.34), with a larger rise in mean accuracy in the AR virtual patient group](vpar-pre-post-odds-gain-734.md) — related

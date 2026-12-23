@@ -66,7 +66,6 @@ Problems in the article itself, found on checking this page against it: Several 
 ## Related Claims
 - [Pre-to-post change in simple reaction time did not differ significantly between VR and video training (p = .054), and neither group became faster on average](rt-group-interaction-not-significant.md) — reports the opposite
 - [After 4 weeks without training, SFV participants sustained dual-task walking gains while VR participants' performance declined toward baseline](sfv-sustains-twt-gains-vr-declines.md) — related
-- VR exergaming produced greater gains than video training on the Fitts3 pointing task, and VR responses were faster at retention — related
 - [Dual-task walking (TWT3) was faster after eight weeks of either VR or video-based training in a subgroup of completers, but not in the intention-to-treat analysis](both-programs-improve-dual-task-walking.md) — related
 - [VR exergaming was followed by greater Trail Making Test gains than matched video training among participants who completed the program, but not in the intention-to-treat analysis](vr-greater-tmt-gains-than-sfv.md) — related
 - [Both training groups were faster on the critical trials of a visual scanning test after training than before, with no difference between VR and PC training and no untrained group](visual-scanning-time-effect-whole-sample.md) — related

@@ -52,4 +52,3 @@ Statistical analysis of ACI post-test response data from the 2014 and 2015 Physi
 - [Administering the ACI to 61 ANU physicists: the group did significantly better than first-year students on most questions but much worse than post-instruction students on a valid path-concept question, suggesting expert groups can help identify question validity](aci-physicist-administration-question-validity.md) — related
 - [Quantum-based concept inventories developed since the Force Concept Inventory have had far less impact, attributed to existing standards, shortcut development processes, and jargon use](quantum-inventories-limited-impact-causes.md) — related
 - [Both versions of DIRECT are reliable and valid for assessing DC circuit conceptual understanding](direct-reliable-and-valid.md) — related
-- The 20-item science test used with the SSB achieved KR-20 = 0.746 in an independent pilot (n = 80) — related

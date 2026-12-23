@@ -46,12 +46,8 @@ Quasi-experimental classroom study with a non-equivalent control group: 413 lear
 
 ## Related Claims
 - [Cooperative learning students significantly outperformed conventional-approach students in financial accounting achievement after a four-week treatment](cooperative-learning-improves-financial-accounting-achievement.md) — related
-- Group learning produced significantly higher mathematics achievement than conventional teaching among rural grade-nine students after a 15-week intervention — related
 - [Descriptive post-test means showed cooperative learning students scoring substantially higher than control students](posttest-descriptive-means-cooperative-vs-control.md) — related
-- Internet-based teaching of 8th-grade triangles via the Vitamin Program produced higher post-test achievement than conventional teaching — related
 - [All three experimental approaches were equally effective for spelling achievement and significantly better than conventional instruction](three-approaches-equal-spelling-achievement.md) — related
-- Small-group problem-based instruction (PBIS) produced the highest adjusted mathematics achievement among the four treatment conditions — related
-- Paired sample t-test confirms significantly higher post-test scores for the experimental group — related
 - [A cooperative/cooperative-learning-and-projects intervention significantly improves primary students' overall academic performance in language and mathematics in vulnerable-context schools](cooperative-learning-intervention-improves-academic-performance.md) — related
 - [A nine-month MEP intervention produced significantly higher mathematics post-test scores in Jamaican grade one students after adjusting for pre-test scores, with a large effect (η² = 0.215)](mep-higher-post-test-scores-jamaican-grade-one.md) — related
 - [A 12-session school-based SRL training improved elementary students' overall academic performance at post-test (d = 0.25) and 3-month follow-up (d = 0.33)](rainbow-srl-training-overall-performance-gains.md) — related

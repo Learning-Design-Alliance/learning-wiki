@@ -49,6 +49,3 @@ Secondary gender analysis of the experimental group's language test results in t
 
 ## Related Claims
 - [Students using the busuu mobile app alongside lessons improved language test performance (+2.2%) while the control group declined (-3.1%), a statistically significant post-measurement difference (p=.013)](busuu-experimental-group-gains-control-declines.md) — related
-- Male students taught with the Target-Task Model significantly outperformed female students on the PTCE — reports the opposite
-- Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students — possibly the same claim (merge candidate)
-- Achievement differences favor females over males under both teaching conditions, with a small effect — a broader claim this one bears on

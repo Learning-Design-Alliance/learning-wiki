@@ -50,5 +50,4 @@ Delphi survey ratings of 15 themes by 70 international experts. The article repo
 - [Evolved teacher roles with AI agents rank high in impact but are rated among the most challenging themes, with a negative priority indicator](evolved-teacher-roles-high-impact-high-challenge.md) — related
 - [Experts rate AI-related competences for learners and educators as the highest-impact and most important AI-in-education trend](ai-competences-highest-rated-delphi-trend.md) — related
 - [Explainability/trustworthiness and accessibility/equal access of AI agents rank prominently in impact and importance but carry high challenge ratings](responsible-equitable-ai-themes-prominent-high-challenge.md) — related
-- Experts rated overall importance of AI in education higher than impact and challenge, but the differences were not statistically significant — related
 - [Feedback direction moderates effects: student-to-student feedback is most effective (d = 0.85), teacher-to-student d = 0.47, student-to-teacher d = 0.35](feedback-direction-moderator-student-student-highest.md) — related

@@ -48,8 +48,6 @@ ANCOVA on collocation production counts from mid-term (pre) and final (post) exa
 - [The corpus-tool production advantage is bounded: findings are limited to verb-noun collocations in one Turkish ELT setting](corpus-tool-collocation-findings-scope-limits.md) — related
 - [Corpus-tool instruction produces no statistically significant advantage over traditional instruction on EFL student teachers' verb-noun collocation knowledge](corpus-tools-no-significant-collocation-knowledge-gain.md) — related
 - [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](corpus-based-activities-improve-verb-noun-collocation-learning.md) — related
-- The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction — related
-- Corpus-based collocation findings align with prior concordancing and data-driven learning studies — a broader claim this one bears on
 - [Written corrective feedback reduces grammatical errors in EFL post-test writing](wcf-reduces-grammatical-errors-posttest.md) — related
 - [EFL student teachers hold positive views of concordancing for collocation learning and most intend future use](student-teachers-positive-views-concordancing.md) — related
 - [Corpus-based lexical instruction using the Wikipedia Corpus produced significantly higher lexical gains than conventional instruction for medium-level (Level II) learners.](wikipedia-corpus-medium-level-learners-significant-gains.md) — related
@@ -61,4 +59,4 @@ ANCOVA on collocation production counts from mid-term (pre) and final (post) exa
 - [Corpus-based DDL shows large effects on L2 learning outcomes in meta-analytic evidence](ddl-meta-analysis-large-effects.md) — related
 - [Simulation-based flipped instruction produced significantly greater progress in EFL written production than traditional instruction, regardless of pre-treatment level](simulation-instruction-greater-writing-progress.md) — related
 - [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](chatbot-srl-improves-collocation-knowledge.md) — related
-- [Corpus-based high-frequency word instruction produced gains across multiple writing subskills, largest in discourse coherence, cohesive device density, and collocational accuracy](corpus-intervention-multidimensional-subskill-gains.md) — related
+- [Scores on multiple writing subskills rose from pre-test to post-test during corpus-based high-frequency word instruction, notably in discourse coherence, cohesive device density, and collocational accuracy, in one group with no comparison group](corpus-intervention-multidimensional-subskill-gains.md) — related

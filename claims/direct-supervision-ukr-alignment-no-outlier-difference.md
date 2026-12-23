@@ -47,5 +47,4 @@ In the supervision-stratified radiographic analysis of consultant- and trainee-p
 ## Related Claims
 - [Femoral component flexion/extension outliers were more frequent among indirectly supervised trainees than consultants in Oxford UKR](indirect-supervision-trainees-femoral-flexion-outliers.md) — related
 - [The authors interpret the femoral flexion difference as possibly reflecting varying learning curves across different parts of the procedure](femoral-flexion-difference-learning-curve-visualization.md) — related
-- Posterior tibial slope medians differed significantly between trainees and consultants, yet both groups' values fell within the optimum range — related
 - [All-cause reoperation risk did not differ significantly between trainee- and consultant-performed Oxford UKR, with one intra-operative complication overall](no-reoperation-risk-difference-trainee-consultant-ukr.md) — related

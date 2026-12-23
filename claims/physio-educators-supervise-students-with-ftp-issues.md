@@ -49,6 +49,5 @@ Cross-sectional online survey of 79 physiotherapy clinical educators across eigh
 ## Related Claims
 - [Clinical educators report less confidence and comfort supporting student mental health issues than other fitness to practise domains](educators-less-confident-supporting-mental-health-ftp.md) — related
 - [Educators report student FTP issues affect client care, most commonly through increased length of stay and reduced quality of care](ftp-issues-affect-client-care.md) — related
-- Most educators report work satisfaction is affected by supervising students with FTP issues — related
 - [Years of clinical experience significantly increase educator confidence in supporting FTP issues but not comfort](experience-increases-confidence-not-comfort-ftp.md) — related
 - [Educators perceive roughly half of student FTP issues as avoidable through early disclosure, education, competency preparation and resourcing](half-of-ftp-issues-perceived-avoidable.md) — related

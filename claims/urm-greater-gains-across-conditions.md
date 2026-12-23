@@ -65,7 +65,6 @@ LCAS iteration subscale showed a significant URM main effect (p = 0.005), "indic
 
 ## Related Claims
 - [Students from racial or ethnic groups historically marginalized in STEM reported less interest in quantum careers than white and Asian students, and this difference persisted when only physical science and computer science majors were analyzed](race-ethnicity-interest-quantum-careers-persists.md) — reports the opposite
-- Enrollment patterns differ by race/ethnicity mainly in that Asian students more often choose biological sciences, economics, and other STEM, while URM and White students choose similar major distributions — related
 - [Full-semester CURE students report greater STEM support, career interest, importance, and course satisfaction than mCURE and control students](ccure-stem-career-attitudes-advantage.md) — related
 - [URM students in module CUREs are more likely than White/Asian classmates to plan future research, a difference absent in control and full-semester CURE conditions](urm-mcure-plans-future-research-advantage.md) — related
 - [Societal stereotypes, strongest in physics, contribute to lower sense of belonging for women and ERM students in physics](stereotypes-lower-belonging-women-erm-physics.md) — related

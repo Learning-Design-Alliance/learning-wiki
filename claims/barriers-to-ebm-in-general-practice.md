@@ -48,8 +48,6 @@ Systematic review synthesis of survey and qualitative findings on barriers to EB
 ## Related Claims
 - [Barriers to nurses' diabetes knowledge acquisition include lack of guidelines, inadequate staffing, salary and training resources](barriers-nurse-diabetes-knowledge-ssa.md) — related
 - [Contextual resource constraints in low- and middle-income settings may limit implementation of structured, feedback-intensive clinical teaching models](resource-constraints-limit-model-transferability.md) — related
-- GPs widely believe evidence must be integrated with clinical experience and tailored to individual patients — related
 - [Direct observation found GPs rarely engaged in the traditional five-step EBM process, relying instead on 'mindlines'](gps-rely-on-mindlines-not-five-step-ebm.md) — related
-- Self-reported frequent engagement with traditional EBM steps is low among UK GPs — related
 - [Resident EBM log activity led to real-time changes in ED patient care in 3.7% of logs and planned future care changes in 18.7% of logs](pbl-logs-real-time-ebm-care-change.md) — related
 - [Lack of knowledge, resources, and time were the most reported barriers to utilizing EBM among trainees](knowledge-resources-time-top-ebm-barriers.md) — a narrower finding that bears on this claim

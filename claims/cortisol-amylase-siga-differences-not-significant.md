@@ -45,9 +45,7 @@ In the 55-student observational study, salivary biomarkers were assayed at T0, T
 
 
 ## Related Claims
-- Simple regressions between salivary stress biomarkers and clinical or demographic data show no clinically relevant associations — related
 - [Team leaders show lower cortisol and alpha-amylase than other team members during high-fidelity simulation](team-leaders-lower-cortisol-alpha-amylase.md) — related
 - [Testosterone concentration is significantly higher 120 minutes after high-fidelity simulation than before and immediately after](testosterone-higher-at-t2-after-hfs.md) — related
 - [Salivary alpha-amylase activity decreased from the evening before the exam to exam morning after both auricular stimulation and expressive writing, but not after no intervention](saa-decreased-after-as-and-ew-not-ni.md) — related
-- Teacher burnout is associated with inflammatory markers (lower IL-4, higher TNF-alpha/IL-4 ratio) but not with salivary alpha-amylase — related
 - [Reductions in burnout and secondary traumatic stress and increased empathy toward patients were observed but did not reach statistical significance](burnout-sts-empathy-nonsignificant-changes-cand.md) — related

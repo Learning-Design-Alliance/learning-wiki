@@ -57,8 +57,6 @@ Seasonal learning analysis comparing achievement-gap growth when school is in ve
 - [Schooling has a compensatory effect on inequality in reading, language, and science skills](schooling-compensatory-reading-language-science-inequality.md) — related
 - [The study frames schooling as a candidate explanation for the development of racial and ethnic inequalities in academic skills](schooling-role-racial-ethnic-inequality-development.md) — related
 - [A seasonal analysis of roughly 2 million students examines racial/ethnic disparities in learning from kindergarten through eighth grade](seasonal-analysis-2m-students-racial-ethnic-disparities-k-8.md) — related
-- The seasonal analysis of racial/ethnic disparities spans kindergarten through eighth grade — a broader claim this one bears on
-- North Carolina achievement has declined since 2013 and the Black-White NAEP gap widened between 2015 and 2017 in both eighth grade mathematics and reading — related
 - [Non-linear within-year growth has implications for extending the school year, summer learning loss, and racial/ethnic achievement gaps](nonlinear-growth-implications-school-year-summer-gaps.md) — related
 - [Prior summer learning findings on SES, black-white, and gender gaps are mixed across studies, with some showing summer gap growth and others showing none or the opposite](mixed-gap-findings-prior-literature.md) — reports the opposite
 - [Racial/ethnic score gaps are present at the start of kindergarten and mostly shrink over the next two to three years, with inconsistent seasonality](racial-ethnic-gaps-shrink-mostly-after-kindergarten.md) — reports the opposite

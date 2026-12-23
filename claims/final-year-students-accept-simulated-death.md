@@ -46,7 +46,6 @@ Census questionnaire of 1,263 final-year students (98.7% participation) after a 
 
 ## Related Claims
 - [Acceptance of simulated patient death remained above 90% across eight consecutive cohorts, including the COVID-19 pandemic years](acceptance-stable-across-eight-cohorts.md) — related
-- The study's findings characterise attitudinal acceptance of the possibility of simulated death, not the lived reaction to an experienced death — a broader claim this one bears on
 - [More than 90% of participating second-year medical students endorsed each objective on the post-simulation Likert survey](pidd-simulation-likert-90-percent-endorsement.md) — related
 - [Students reported high satisfaction with Simroid robot training across multiple dimensions](simroid-robot-high-student-satisfaction.md) — related
 - [More than 90% of respondents agreed or strongly agreed that JIT simulation participation would impact their future clinical practice](jit-simulation-perceived-impact-future-practice.md) — related

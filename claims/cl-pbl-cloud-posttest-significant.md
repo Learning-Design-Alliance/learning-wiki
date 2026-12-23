@@ -45,7 +45,7 @@ Post-test comparison in a semester experiment in which students were randomly di
 
 
 ## Related Claims
-- [PBL students showed significantly greater post-test gains in conceptual understanding and problem-solving than lecture-based controls, with a very large effect size (Cohen's d = 1.85) versus a moderate one (d = 0.72)](pbl-physics-large-gains-conceptual-problem-solving.md) — a broader claim this one bears on
+- [PBL students gained more from pre- to post-test in conceptual understanding and problem-solving than lecture-taught controls (19.9 versus 6.6 points)](pbl-physics-large-gains-conceptual-problem-solving.md) — a broader claim this one bears on
 - [Integrating the Medical Cloud Dictionary with PBL yielded significantly higher overall module scores than traditional PBL](mcd-pbl-higher-overall-scores.md) — related
 - [In a randomized trial of physiotherapy students, AI-supported PBL produced greater two-week knowledge retention than traditional PBL, with a very large within-group effect from post-test to follow-up (Cohen's d = 3.14)](ai-pbl-greater-knowledge-retention-two-weeks.md) — related
 - [AI-supported PBL produced significantly greater gains in AI self-efficacy than traditional PBL, with a very large between-group effect (Cohen's d = 1.78)](ai-pbl-greater-ai-self-efficacy-gains.md) — related

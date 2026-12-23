@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Educational escape rooms increase medical students' engagement, motivation, knowledge, and confidence"
-description: "Educational escape rooms increase medical students' engagement, motivation, knowledge, and confidence"
+title: "Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms"
+description: "Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms"
 id: er-engagement-motivation-knowledge-gains
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Educational escape rooms increase medical students' engagement, motivation, knowledge, and confidence
+# Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across the studies the review synthesised, ERs increased student engagement, motivation, and knowledge, with improvements in performance, confidence, and interest in specific medical areas. [→ Nowbuth 2024](#nowbuth-2024)
+`q2 i?` Across the studies the review synthesised, ERs were reported to increase student engagement, motivation, and knowledge, mostly in single-group designs, with improvements in performance, confidence, and interest in specific medical areas. [→ Nowbuth 2024](#nowbuth-2024)
 `q2 i?` Students reported increased confidence in patient assessment and equipment use, systematic skin examination, and applying patient safety learning after ER participation. [→ Nowbuth 2024 (2)](#nowbuth-2024-2)
 
 ## Evidence
@@ -65,10 +65,9 @@ Across the review's included studies, students reported increased confidence in 
 
 ## Related Claims
 - [Medical students found curriculum-aligned digital escape rooms exciting, engaging, and motivating in a pilot implementation](escape-rooms-exciting-medical-students.md) — a narrower finding that bears on this claim
-- [A virtual escape room improved EM residents' knowledge more than a lecture, but motivation advantages varied by site](virtual-escape-room-versus-lecture-resident-knowledge.md) — a narrower finding that bears on this claim
+- [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](virtual-escape-room-versus-lecture-resident-knowledge.md) — a narrower finding that bears on this claim
 - [In the review's included dermatology study, the medical escape room was equally effective as case-based learning, with a significant post-test increase in the ER group](faysal-er-vs-cbl-dermatology-posttest.md) — a narrower finding that bears on this claim
 - [Educational escape rooms are reported to improve critical thinking, clinical reasoning, teamwork, communication, and soft skills in healthcare students](escape-rooms-improve-healthcare-student-outcomes.md) — related
-- A narrative review identifies four main outcome areas of VR, gamification, and escape rooms in medical and nursing education from 25 reviewed studies — related
 - [Paediatric radiology escape room knowledge gains were sustained at a two-week follow-up in the review's included study](liu-pediatric-radiology-sustained-retention.md) — a narrower finding that bears on this claim
-- [An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — a narrower finding that bears on this claim
+- [In one study cited by a review, nursing students in an escape room scored higher on declarative mental health knowledge and reported more anxiety than a case-based learning group, and their motivation and satisfaction were negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — a narrower finding that bears on this claim
 - [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and engagement — linked to the escape-room experience](escape-room-qualitative-motivation-cohesion-engagement.md) — a narrower finding that bears on this claim

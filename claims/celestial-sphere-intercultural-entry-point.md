@@ -45,5 +45,4 @@ Synthesis of publications from 2018–2023 on intercultural science education re
 
 
 ## Related Claims
-- Practical implementation experiences of intercultural science education involving physics or astronomy are scarce, with none found at compulsory schooling levels and only two teacher-training instances at higher level — related
 - [Documented student difficulties included moon-phase diagrams, Kepler's second law triangle areas, parallax math, and celestial-sphere visualization](astronomy-student-difficulty-areas-documented.md) — related

@@ -42,8 +42,8 @@ In self-study time, students in small groups of up to four voluntarily sketch a 
 
 ## Claims
 
-- [The interactive elements, especially the computer exercises and the research proposal, raised students' interest in lecture-related research questions and showed how lecture content is applied in research](../claims/interactive-elements-raise-research-interest.md) [+W]
-- [A majority of students voluntarily took part in the research-proposal element, and the computer exercises and proposals gave students insights into research processes](../claims/research-proposal-participation-and-insights.md) [+W]
+- [Seven students in one course reported that the interactive elements, especially the computer exercises and the research proposal, increased their interest in lecture-related research questions and showed them how lecture content is applied in research](../claims/interactive-elements-raise-research-interest.md) [+W]
+- [A majority of students in one small course took up a voluntary research-proposal task that earned exam bonus points, and students reported that it and the computer exercises gave them insights into research processes](../claims/research-proposal-participation-and-insights.md) [+W]
 
 ## Related Strategies
 

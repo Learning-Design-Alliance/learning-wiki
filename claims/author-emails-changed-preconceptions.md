@@ -45,5 +45,4 @@ Analysis of coded exam responses (n = 15) from the Spring Biology 10050 class to
 
 
 ## Related Claims
-- In 2015, 70% of respondents said the event is useful to promote the researcher's role and 40% said it could encourage young people toward scientific careers — related
 - [The European Researchers' Night was judged positively by about 85% of participants, with about 98% willing to participate again](ern-high-satisfaction-repeat-intent.md) — related

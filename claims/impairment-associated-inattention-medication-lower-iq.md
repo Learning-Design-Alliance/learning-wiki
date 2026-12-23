@@ -52,5 +52,4 @@ Secondary analysis linking neuropsychological impairment status (WM, STM, and/or
 - [Children with ADHD-C show impaired visuospatial STM and CE relative to typically developing controls, whereas children with ADHD-I show impaired CE but intact STM](adhd-subtype-stm-ce-dissociation.md) — related
 - [The inattentive ADHD subtype has the worst learning ability score among ADHD subtypes](inattentive-adhd-worst-learning-score.md) — related
 - [Boys born preterm show more inattention symptoms, reading flaws and operational-memory IQ alterations than girls](preterm-boys-inattention-reading-working-memory.md) — related
-- Early neonatal sepsis is associated with parent-rated inattention and hyperactivity symptoms, and severe intraventricular hemorrhage with altered Piaget operational stage — related
 - [Within the very preterm sample, more erroneous antisaccades correlate with more inattention and lower IQ, but not significantly with academic performance](erroneous-antisaccades-correlate-inattention-iq.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Treatment effects were moderated by site and age, with Tier 2 students in the smaller site making gains particularly when younger and with higher pretest scores
-description: Treatment effects were moderated by site and age, with Tier 2 students in the smaller site making gains particularly when younger and with higher pretest scores
+title: "Tier 2 treatment effects varied by site and age depending on the measure: Word Attack gains appeared in the smaller site for younger students with higher pretest scores, TAKS gains in the larger site"
+description: "Tier 2 treatment effects varied by site and age depending on the measure: Word Attack gains appeared in the smaller site for younger students with higher pretest scores, TAKS gains in the larger site"
 id: site-age-moderation-tier2-effects
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Treatment effects were moderated by site and age, with Tier 2 students in the smaller site making gains particularly when younger and with higher pretest scores
+# Tier 2 treatment effects varied by site and age depending on the measure: Word Attack gains appeared in the smaller site for younger students with higher pretest scores, TAKS gains in the larger site
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`

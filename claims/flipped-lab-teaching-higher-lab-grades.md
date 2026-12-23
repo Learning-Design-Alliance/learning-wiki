@@ -70,6 +70,6 @@ Orthogonal contrasts on the same four-group comparison confirmed the FT advantag
 - [Flip teaching's effect size on laboratory performance varies by course and grade level, being medium for low-grade Physics and high-grade Electricity students and lesser for the other groups.](ft-effect-size-varies-by-subgroup.md) — related
 - [Individual normalized gains of analogous students show significant low-vs-high subgroup differences, with higher gain for low-grade Physics and high-grade Electricity groups.](analogous-students-gain-subgroup-differences.md) — related
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
-- [Probability of notable grades is substantially higher under flipped classroom methodology](flipped-classroom-notable-grade-odds.md) — related
-- [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
+- [Notable grades were far more common in the cohorts taught with the flipped classroom than in earlier cohorts taught traditionally (39% vs 6%)](flipped-classroom-notable-grade-odds.md) — related
+- [Failing is more common under traditional teaching than under the flipped classroom](traditional-methodology-higher-failure-probability.md) — related
 - [Flipped and traditional groups do not differ in educational material development scores](flipped-classroom-no-material-development-difference.md) — related

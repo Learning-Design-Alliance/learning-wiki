@@ -46,7 +46,6 @@ Lesson observation analysis of the fourteen EG lessons using a five-point Likert
 
 ## Related Claims
 - [During the cooperative learning program, students developed social and group-work skills, with high performers guiding teammates and low performers succeeding with peer help](cooperative-program-social-skill-development-observation.md) — related
-- Teacher interview confirmed that students' positive attitudes toward cooperative learning were genuine — related
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — related
 - [All three structured interdependence conditions produce higher agreement that team members' sense of obligation to contribute aided learning, compared with no structured interdependence](structured-interdependence-contribution-obligation-attitude.md) — related
 - [Positive interdependence and individual accountability within Cooperative Learning structures support active participation and student self-management](cl-pe-team-participation-elements.md) — related

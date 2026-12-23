@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The escape room improves cooperative-learning dimensions relative to lecture, with small-to-medium effect sizes and no difference in group processing
-description: The escape room improves cooperative-learning dimensions relative to lecture, with small-to-medium effect sizes and no difference in group processing
+title: "Nursing students who played the escape room rated their cooperative learning higher than lecture-taught classes on every dimension except group processing, with small-to-medium effects"
+description: "Nursing students who played the escape room rated their cooperative learning higher than lecture-taught classes on every dimension except group processing, with small-to-medium effects"
 id: escape-room-cooperative-learning-gains
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The escape room improves cooperative-learning dimensions relative to lecture, with small-to-medium effect sizes and no difference in group processing
+# Nursing students who played the escape room rated their cooperative learning higher than lecture-taught classes on every dimension except group processing, with small-to-medium effects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Post-test cooperative learning favored the experimental group on all dimensions except group processing, with small effects for social skills and positive interdependence and medium effects for promoter interaction and individual responsibility. [→ Rodríguez-Ferrer 2022](#rodriguez-ferrer-2022)
+`q3 i2` Post-test self-reported cooperative learning favored the experimental group on all dimensions except group processing, with small effects for social skills and positive interdependence and medium effects for promoter interaction and individual responsibility. [→ Rodríguez-Ferrer 2022](#rodriguez-ferrer-2022)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Independent-samples t-tests on post-test Cooperative Learning Questionnaire scor
 > "Small effect sizes (d < .50) can be observed for "Social skills" and "Positive interdependence" and medium (0.50 < d < 0.80) for the variables "Promoter interaction" and "Individual responsibility"."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The gender MANOVA is reported as Pillai F = 1.421, p = .000 and read as no difference by sex; the p value contradicts both the F value and the conclusion.
 
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied

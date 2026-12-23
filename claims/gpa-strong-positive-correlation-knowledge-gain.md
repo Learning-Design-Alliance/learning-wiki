@@ -45,7 +45,6 @@ Pearson correlation analysis across the full randomized sample relating GPA to p
 
 
 ## Related Claims
-- Students' GPA shows a high positive correlation with their SLPAT physics achievement scores — related
 - [Higher physical activity is strongly positively correlated with GPA while worse sleep quality is moderately negatively correlated](pa-sleep-gpa-bivariate-correlations.md) — related
 - [Lower-GPA ('Satisfactory') students performed worse in the live lecture setting, with trends favoring flipped formats for lower-GPA subgroups](satisfactory-gpa-students-worse-live-lecture.md) — related
 - [Prior knowledge was strongly inversely correlated with knowledge gain, with a more predictable prior-knowledge-to-gain relationship in the VR group than the lecture group](prior-knowledge-inverse-learning-gain.md) — related

@@ -15,7 +15,7 @@ sources:
     title: "Romain Puech, Dewang Kumar Agarwal, Antonio Santamaría Escobar, Dimitris Bertsimas. (2026). Bespoke: Generating MOOC-Quality Industry-Personalized Lecture Videos at Scale. arXiv preprint. https://arxiv.org/abs/2609.26540 [doi:10.48550/arxiv.2609.26540](https://doi.org/10.48550/arxiv.2609.26540)"
     author: Romain Puech, Dewang Kumar Agarwal, Antonio Santamaría Escobar, Dimitris Bertsimas
     q: 2
-    i: 2
+    i: 3
     kind: design
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Pedagogy and production dimensions associated most strongly with global quality (Spearman ρ = 0.68 and 0.66), while content was relatively independent (ρ = 0.46)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2` · `i2` medium
+> **Evidence** · 1 study · design `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Spearman correlations between rubric dimensions and global quality were ρ = 0.68 for pedagogy (C) and ρ = 0.66 for production (D), versus ρ = 0.46 for content (A). [→ Romain Puech 2026](#romain-puech-2026)
+`q2 i3` Spearman correlations between rubric dimensions and global quality were ρ = 0.68 for pedagogy (C) and ρ = 0.66 for production (D), versus ρ = 0.46 for content (A). [→ Romain Puech 2026](#romain-puech-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Romain Puech, Dewang Kumar Agarwal, Antonio Santamaría Escobar, Dimitris Bertsimas. (2026). Bespoke: Generating MOOC-Quality Industry-Personalized Lecture Videos at Scale. arXiv preprint. https://arxiv.org/abs/2609.26540 [doi:10.48550/arxiv.2609.26540](https://doi.org/10.48550/arxiv.2609.26540)
 
-`q2 · i2` · `design · r2`
+`q2 · i3` · `design · r2`
 
 Correlational analysis of the 92 expert ratings, relating rubric dimension scores to the global item G. The article reports Spearman ρ = 0.68 between C and G and ρ = 0.66 between D and G, and notes this matches the free-text emphasis on pacing, reveal timing, and voice.
 

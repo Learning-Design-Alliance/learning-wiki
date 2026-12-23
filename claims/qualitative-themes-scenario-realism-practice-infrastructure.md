@@ -52,7 +52,4 @@ Thematic analysis of open-ended survey responses following Braun and Clarke, fro
 - [Qualitative feedback from 20.5% of post-course survey respondents yielded five themes, with recommendations for scenario-based videos, more challenging quizzes, and offline resources](rush-mooc-qualitative-themes.md) — related
 - [Thematic analysis of open-ended feedback finds roughly twice as many positive as negative comments on the VR station, dominated by realism and fairness](vrs-thematic-realism-fairness.md) — related
 - [Students most valued the safe simulated learning environment, hands-on practice, and learning EFAST indications in the curriculum](simulated-environment-valued-efast-training.md) — related
-- Thematic analysis of student comments identified 'experience' as the primary theme in student feedback on SBE — related
 - [Qualitative feedback identified challenge, realism, clinical value, educator value, absence of context and physical environment as themes, with the virtual patient seen as more challenging but yielding similar benefit](qualitative-themes-placement-experience.md) — related
-- Students identified SBL strengths of practice opportunity (86%), protected learning environment (77%), and knowledge retention (75%) — related
-- VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education — related

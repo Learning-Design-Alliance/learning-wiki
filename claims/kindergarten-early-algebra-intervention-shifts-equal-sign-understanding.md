@@ -70,11 +70,8 @@ Same earlier single-group study (Sung et al., 2021), summarised in this article:
 
 ## Related Claims
 - [Collaborative critique-and-redesign instruction shifts students from a value-free view of objectivity toward a procedural one](collaborative-evidence-critique-shifts-students-toward-procedural-objectivity.md) — related
-- The kindergarten teacher explicitly discussed the forms an equation can take (FORM) with the goal of expanding the range of equations students would accept as valid — related
-- A combined language-gesture move, saying \"is the same as\" while pointing to the sides of an equation (ISA + GSIDES), occurred rather frequently in the kindergarten lessons where students wrote equations — related
 - [Across seven kindergarten equivalence lessons, the teacher's sides-of-equation gesture (GSIDES) was coded 38 times, the most of any language or gesture code](gsides-gesture-most-frequent-teacher-code-in-kindergarten-equal-sign-lessons.md) — related
 - [A procedural \"answer is coming\" interpretation of the equals sign leads students to chain arithmetic and errors on missing-number equations](answer-coming-equals-sign-misconception.md) — related
 - [Relational understandings of the equals sign are associated with middle grades mathematics success](relational-equals-sign-understanding-middle-grades-success.md) — related
 - [Only low-working-memory-capacity students benefited from making pointing gestures when explaining number equations (review attributes this to Marstaller & Burianová, 2013)](low-wmc-students-benefit-from-pointing-gestures.md) — related
-- The authors conclude that elementary students are capable of sophisticated functional thinking and that this calls into question the lack of focus on covarying quantities in many elementary curricula and standards — related
-- [Instruct–practice children were much more likely to give a relational definition of the equal sign, with no instruction-type differences on intervention knowledge measures](relational-definition-order-effect-math-equivalence.md) — related
+- [During the lesson, children already taught about the equal sign (instruct–practice) were much more likely to define it relationally than children not yet taught (solve–instruct), and instruction type made no difference](relational-definition-order-effect-math-equivalence.md) — related

@@ -17,7 +17,7 @@ sources:
 # Provide a manageable, easy-to-use e-learning offer and enable prompt practical application in small groups with instructor feedback
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The authors' design recommendation for maximizing knowledge transfer from e-learning to practical application: "it is important to provide a manageable, easy-to-use e-learning offer and to enable the prompt practical application of the knowledge in small groups with feedback from the instructor." In this study the e-learning was deliberately limited to about one hour of learning time, completion was communicated as obligatory in advance, and application followed promptly in small simulation groups. The authors also recommend checking that all students have the technical means to use digital formats.
@@ -45,7 +45,6 @@ The authors' design recommendation for maximizing knowledge transfer from e-lear
 - [NKLM learning objectives for shoulder dystocia were achieved by most participants, with recognition of the turtle phenomenon the weakest objective](../claims/nklm-objectives-achieved-turtle-phenomenon-weakest.md) [+W]
 - [Medical students and midwifery trainees did not differ significantly in simulation performance after e-learning](../claims/no-significant-difference-students-trainees-simulation.md) [+W]
 - [Prior vocational education, prior obstetric emergency experience, and gender showed no significant influence on simulation performance](../claims/no-significant-influence-prior-experience-gender-simulation.md) [+W]
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn, Practice

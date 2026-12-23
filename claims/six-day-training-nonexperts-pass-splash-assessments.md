@@ -45,6 +45,4 @@ Training outcomes reported in the Results section (Echocardiography Training) of
 
 
 ## Related Claims
-- Agreement between nonexpert practitioners and external expert review of SPLASH images was moderate (kappa 0.42), and expert review did not improve screening accuracy — related
-- Nonexpert SPLASH sensitivity was 90.6% for moderate or severe RHD, higher than for all definite or borderline disease — related
 - [Nonexpert practitioners who performed more than 200 scans showed better sensitivity and specificity than those with fewer scans](scan-volume-associated-with-better-diagnostic-accuracy.md) — related

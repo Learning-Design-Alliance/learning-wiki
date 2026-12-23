@@ -50,4 +50,3 @@ Random effects meta-analysis of 13 randomized trials of generalized stress-direc
 - [Positive thinking training increased resilience in Iranian older adults (randomized controlled trial)](pt-training-resilience-iranian-older-adults.md) — related
 - [Planned subgroup analyses found no significant difference in intervention effect by attention-control use or chronic disease status for generalized programs](subgroups-attention-control-chronic-disease-null.md) — related
 - [In non-randomised controlled trials, teacher programs show moderate effects on stress (g=0.50) and small effects on anxiety and wellbeing (g=0.38 each) at post-intervention, with non-significant effects at short-term follow-up](teacher-programs-nrct-effects.md) — related
-- [The stress reduction achieved by the REE program was maintained at 3-month follow-up, with treatment-group scores remaining far below control-group scores](ree-stress-reduction-maintained-followup.md) — related

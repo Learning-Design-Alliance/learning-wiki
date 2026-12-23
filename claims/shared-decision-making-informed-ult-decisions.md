@@ -49,6 +49,4 @@ Interview theme 4: participants shared preferences, goals and values while nurse
 - [Periodic nurse contact, monitoring and ongoing dialogue encouraged participants to persist with ULT during up-titration](ongoing-dialogue-monitoring-encouraged-persistence.md) — related
 - [Some prescribers reported intended or actual practice changes toward involving patients in decisions and safety-netting](prescriber-practice-changes-patient-involvement-safety-netting.md) — related
 - [Hispanic adults preferred clear, friendly, direct, and nonjudgmental communication for lung cancer screening shared decision-making](hispanic-adults-prefer-clear-friendly-sdm-communication.md) — related
-- Treatment uncertainty and concerns about long-term medication use led one participant to discontinue ULT and another to halve the dose — related
 - [Intervention physicians engaged in better shared decision-making with standardized patients despite no between-group difference in shared decision-making knowledge](shared-decision-making-behavior-better-web-group.md) — related
-- [The authors report that role-play helped learners develop self-confidence, decision-making, and persistence during dialogue sessions](role-play-observed-self-confidence-decision-persistence.md) — related

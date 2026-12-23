@@ -49,8 +49,5 @@ A national survey statistic reported in the in-service career development sectio
 ## Related Claims
 - [Teachers receiving 11 or more hours of training on integrating digital content report almost double the reliance on software and the Internet compared with untrained teachers](pd-integration-training-doubles-reliance.md) — related
 - [Schools spend far less per student on teacher technology training than on hardware, software, and connectivity, below the recommended 30 percent share](technology-training-spending-inadequate.md) — related
-- Between the 1997 and 1999 STaR assessments, the share of schools effectively using technology rose from 15 to 24 percent, and almost 80 percent of schools had Internet connections — related
 - [Teachers' access to and professional use of technology improved considerably from 2001 to 2003, but did not translate into proportionate increases in technology-rich student assignments](teacher-access-use-rose-assignments-modest.md) — related
-- Pre-study survey found most art teachers spend 1-3 hours daily planning and struggle to integrate and assess teaching resources across platforms — related
-- The teacher welcomed AR integration but did not feel prepared to create AR content and preferred publisher-provided materials — related
 - [More experimental-group than control-group pre-service teachers felt sufficiently prepared to teach and assess writing](hybrid-feedback-greater-perceived-assessment-preparedness.md) — related

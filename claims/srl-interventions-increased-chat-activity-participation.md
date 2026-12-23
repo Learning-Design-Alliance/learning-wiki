@@ -43,14 +43,13 @@ Kruskal–Wallis H test on course-log participation counts across the three cond
 > "This post hoc analysis indicated statistically significant differences in student participation between the control (mean rank = 116.70) and the general intervention condition (mean rank = 204.18; p < 0.01)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed exit-quiz statistics do not agree with each other: group means 8.46, 11.46 and 11.71 give differences of 3.00 and 3.25, but the Tukey differences are printed as 3.74 and 3.72, and those means and SDs with n=120 a group give F of about 8.2, not the printed 13.65. The ANOVA also counts all 360 students although 84 dropped out.
 
 ## Related Claims
 - [This issue's MOOC study is reported to demonstrate that an intervention delivered outside chat activities promotes student participation in chat-based collaborative activities](mooc-outside-intervention-promotes-chat-participation.md) — possibly the same claim (merge candidate)
-- [Personalized SRL email interventions increased post-course self-regulation scores relative to control in a MOOC, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — related
+- [Personalized SRL email interventions produced higher self-reported self-regulation after a MOOC than control, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — related
 - [Pre-course SRL level statistically significantly predicted participation in collaborative chat activities](pre-course-srl-predicts-collaborative-participation.md) — related
 - [Both SRL intervention modes produced higher course exit quiz scores than control in a programming MOOC](srl-interventions-raised-exit-quiz-scores-mooc.md) — related
 - [SRL intervention groups had significantly lower dropout than control in a MOOC, with no difference between the two intervention modes](srl-interventions-reduced-mooc-dropout.md) — related
-- [The intervention did not increase students' SRL aptitude, yet supported higher course grades](regulatory-support-no-increase-srl-aptitude.md) — related
+- [Programming course groups given regulatory support had higher course grades than a no-support group, but showed no significant gain in self-reported SRL aptitude](regulatory-support-no-increase-srl-aptitude.md) — related
 - [Participation in Bazaar synchronous chat sessions is associated with roughly a 50 percent lower risk of dropout in an edX MOOC](chat-participation-halves-dropout-risk.md) — related
-- Feedback and control groups were comparable at baseline in conversation length and sociodemographics before the feedback intervention — related

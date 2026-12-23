@@ -47,5 +47,4 @@ Problems in the article itself, found on checking this page against it: The text
 ## Related Claims
 - [After a face-to-face leadership lecture, seven nursing students rated themselves higher on 2 of 20 leadership items: listening and giving guidance](cg-quapeel-significant-items-listening-guidance.md) — related
 - [In a 14-student pilot, self-identification as a leader rose in both the online leadership module and the lecture group, with no sign of an advantage for the module](online-module-increases-leader-self-identification-nursing-students.md) — related
-- [Wilcoxon Signed-Rank testing confirms a statistically significant positive median shift in theoretical scores after the WPMV module (p = 0.001)](wpmv-wilcoxon-median-shift-significant.md) — related
 - [Gamified activities did not significantly change students' perceived engagement in the online course](gamification-no-engagement-change.md) — related

@@ -12,7 +12,7 @@ generated:
 # Individually linked, allocation-controlled, fidelity-measured multisite evaluation design
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article states that future studies of partnered learning "should incorporate individual-level longitudinal tracking, stronger allocation procedures, objective implementation measures, and multicentre evaluations." This follows directly from the design limits it identifies: unlinked survey waves, preference-based course allocation, unquantified instructional fidelity, and single-centre scope precluded causal conclusions and within-person change estimates in the present evaluation.
@@ -22,7 +22,6 @@ The article states that future studies of partnered learning "should incorporate
 - **Future evaluations of partnered learning should use individually linked assessments, stronger allocation procedures and objective implementation measures**: The article states that future studies of partnered learning "should incorporate individual-level longitudinal tracking, stronger allocation procedures, objective implementation measures, and multicentre evaluations." This follows directly from the design limits it identifies: unlinked survey waves, preference-based course allocation, unquantified instructional fidelity, and single-centre scope precluded causal conclusions and within-person change estimates in the present evaluation. (Gao Yu et al. (2026))
 
 ### Claims
-- [Baseline teamwork perceptions and stress differed significantly across the three self-selected course groups, with marked sex imbalance between partnered dance and football](../claims/baseline-imbalance-selection-bias.md) [~M]
 - [The interpersonal trust group-by-wave interaction across partnered Latin dance, conventional Latin dance, and football was statistically significant after Holm adjustment, with a small effect size](../claims/partnered-dance-its-interaction-significant.md) [~M]
 
 ## Related Research Methods

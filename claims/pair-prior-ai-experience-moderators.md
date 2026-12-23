@@ -64,7 +64,6 @@ Spearman correlation between prior self-rated confidence in using AI effectively
 
 
 ## Related Claims
-- [Perceived conceptual clarity was strongly associated with perceived helpfulness of AI-replicated practice problems](pair-clarity-replication-helpfulness-correlation.md) — related
 - [Students in the generative AI-supported condition reported favorable perceptions of the instruction, with feedback for correcting mistakes rated highest](genai-geometry-favorable-perceptions.md) — related
 - [Chatbot users held more positive attitudes and reported greater perceived knowledge gains than non-users](chatbot-users-more-positive-than-non-users.md) — related
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related

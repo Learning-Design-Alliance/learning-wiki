@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 1986
 sources:
   - id: kessler-and-anderson-1986
-    resource: "https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
-    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
+    resource: "https://doi.org/10.1207/s15327051hci0202_2"
+    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)"
     author: Claudius M. Kessler and John R. Anderson
     q: 3
     i: "?"
     kind: causal
     rigour: 2
   - id: kessler-and-anderson-1986-2
-    resource: "https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
-    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
+    resource: "https://doi.org/10.1207/s15327051hci0202_2"
+    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)"
     author: Claudius M. Kessler and John R. Anderson
     q: 3
     i: "?"
@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 1986 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In Experiment 1, the difference in speed-up between the iteration-recursion and recursion-iteration conditions was significant, with the recursion-iteration condition slowing down in transfer. [→ Kessler and Anderson 1986](#kessler-and-anderson-1986)
+`q3 i?` In Experiment 1, the difference in speed-up between the iteration-recursion and recursion-iteration conditions was significant, with the iteration-recursion condition speeding up and the recursion-iteration condition showing no significant change (slightly slower, p = .34). [→ Kessler and Anderson 1986](#kessler-and-anderson-1986)
 `q3 i?` In Experiment 2, groups that changed constructs between training and transfer took significantly longer in the transfer phase than groups that kept the same construct. [→ Kessler and Anderson 1986 (2)](#kessler-and-anderson-1986-2)
 
 ## Evidence
 
 ### Kessler and Anderson 1986
 
-Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures
+Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)
 
 `q3 · i?` · `causal · r2`
 
@@ -52,7 +52,7 @@ Experiment 1: ANCOVA on solution times of novices learning programming construct
 
 ### Kessler and Anderson 1986 (2)
 
-Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures
+Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)
 
 `q3 · i?` · `causal · r2`
 

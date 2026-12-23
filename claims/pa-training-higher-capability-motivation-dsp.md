@@ -45,7 +45,4 @@ Cross-sectional multivariate linear regression in a sample of 217 direct support
 
 
 ## Related Claims
-- Working in an activity centre is associated with higher capability, opportunity and motivation to provide physical activity support than working in a living unit — related
-- Availability of physical activity plans for all people supported is associated with higher capability and opportunity, and moderates the relation between professionals' age and motivation — related
-- Direct support professionals' age has a significantly positive effect on capability and opportunity scores; profession, educational level and internal support show no effect in the final models — related
 - [Teachers receiving 11 or more hours of training on integrating digital content report almost double the reliance on software and the Internet compared with untrained teachers](pd-integration-training-doubles-reliance.md) — related

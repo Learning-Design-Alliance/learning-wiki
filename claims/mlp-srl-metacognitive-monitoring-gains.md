@@ -47,7 +47,7 @@ Qualitative content analysis of semi-structured interviews with seven experiment
 
 ## Related Claims
 - [Mlp Srl Increases Self Regulation](mlp-srl-increases-self-regulation.md)
-- [An eight-week MLP-SRL intervention significantly increases high school students’ mathematics motivation relative to a control group](mlp-srl-increases-math-motivation.md) — related
+- [High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in mathematics motivation than a comparison class](mlp-srl-increases-math-motivation.md) — related
 - [Interviewed students reported that the SRL intervention elicited self-regulated learning behaviors across goal setting, strategic planning, self-observation, and self-reflection](srl-intervention-elicited-srl-behaviors.md) — related
 - [Students reported initial adaptation difficulties, cognitive load from reflective questioning, and fatigue from constant activity during the MLP-SRL program](mlp-srl-implementation-cognitive-load.md) — related
 - [Students in the MLP-SRL program reported reduced mathematics anxiety and more positive feelings toward mathematics](mlp-srl-reduced-math-anxiety-reports.md) — related

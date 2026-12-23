@@ -45,7 +45,6 @@ Multidimensional evaluation of discussion content from the post-discussion quest
 
 
 ## Related Claims
-- Across all eight cases, the Integration dimension achieved the highest grand mean (4.61) while the Interest dimension received the lowest rating (4.15) with the smallest standard deviation. — related
 - [Instructors' facilitation skills, theory-practice integration, and case typicality were ranked as the top three factors influencing SCL learning effectiveness](scl-key-factors-facilitation-theory-practice-case-typicality.md) — related
 - [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-group deliberation](subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) — related
 - [Perceived gains from SCL followed a U-shaped curve relative to clinical experience, with the 50–80 cases group reporting the lowest satisfaction](scl-perceived-gains-u-shaped-clinical-experience.md) — related

@@ -64,6 +64,5 @@ Regression table for O&M Training on Pro-Social Behavior (N=125): B = .499, SE =
 
 
 ## Related Claims
-- Self-Personality and Pro-Social Behavior are strongly positively correlated among visually impaired children — related
 - [O&M training is positively and strongly correlated with Self-Personality of visually impaired children and positively predicts it in regression](om-training-correlates-self-personality.md) — related
 - [The study sample was predominantly male and drawn mostly from public special education institutes in Islamabad](sample-composition-male-public-institutes.md) — related

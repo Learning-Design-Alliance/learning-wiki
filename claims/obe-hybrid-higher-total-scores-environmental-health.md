@@ -1,7 +1,7 @@
 ---
 type: claim
-title: OBE-based hybrid online-offline teaching produced higher total course scores than traditional face-to-face instruction in environmental health
-description: OBE-based hybrid online-offline teaching produced higher total course scores than traditional face-to-face instruction in environmental health
+title: "Preventive medicine cohorts taught with OBE-based hybrid online-offline teaching had higher total course scores in environmental health than an earlier cohort taught face to face"
+description: "Preventive medicine cohorts taught with OBE-based hybrid online-offline teaching had higher total course scores in environmental health than an earlier cohort taught face to face"
 id: obe-hybrid-higher-total-scores-environmental-health
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# OBE-based hybrid online-offline teaching produced higher total course scores than traditional face-to-face instruction in environmental health
+# Preventive medicine cohorts taught with OBE-based hybrid online-offline teaching had higher total course scores in environmental health than an earlier cohort taught face to face
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -44,10 +44,8 @@ Non-randomized controlled trial with a historical control design: 107 control st
 
 
 ## Related Claims
-- Within the hybrid cohorts, the Class of 2020 achieved the highest total scores, which the authors link to iterative curriculum improvement under OBE — related
 - [In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA](blended-learning-raises-course-point-total-d-0-57.md) — a broader claim this one bears on
-- [OBE-based hybrid teaching produced substantially higher written examination scores than traditional instruction, with all three reform classes outperforming the control class](obe-hybrid-higher-written-exam-scores.md) — related
-- Class of 2018 students reported high satisfaction (94.51%) with the OBE-based hybrid teaching model, and 80.22% said it contributed to effective learning — related
+- [Three cohorts taught with OBE-based hybrid teaching each scored higher on the written environmental health examination than an earlier cohort taught traditionally](obe-hybrid-higher-written-exam-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related

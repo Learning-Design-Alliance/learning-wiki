@@ -85,12 +85,10 @@ Single cross-sectional simulation study (Silva et al. 2011) comparing a six-stat
 
 
 ## Related Claims
-- Canada (excluding Quebec) is the only country of 17 requiring a clinical competency examination for licensure of domestic physical therapy graduates — related
 - [Written knowledge tests, OSCEs and situational judgement tests all show predictive validity for later clinical performance](assessments-predictive-validity-later-clinical-performance.md) — a broader claim this one bears on
 - [Oral exam scores correlate only modestly with written exams and OSCEs (r = 0.10–0.74), suggesting oral exams assess distinct skills](oral-exam-distinct-validity-correlations.md) — related
 - [Improvement in Orthopaedic In-Training Examination scores showed no significant correlation with OSCE scores](oite-improvement-no-osce-correlation.md) — related
 - [The correlation between number of questions answered and attainment shift was only very slight (r = 0.13; r = 0.10), so the relationship was not clearly linear](weak-correlation-questions-attainment-shift.md) — related
-- The GISA shows moderately strong convergent validity with the six RISE subtests (r = .71 to .77) — related
 - [The indicator system's predictive validity — whether scores correlate with clinical performance and patient outcomes — remains unverified and requires future multi-center testing](indicator-system-predictive-validity-unverified.md) — related
 - [A significant positive correlation exists between OSCE performance and self-reported knowledge and skill levels](osce-correlates-self-reported-competence.md) — related
 - [Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers](simulator-assessment-scores-correlate-with-real-patient-performance.md) — related
@@ -105,7 +103,5 @@ Single cross-sectional simulation study (Silva et al. 2011) comparing a six-stat
 - [All P1–P6 exam question scores correlated positively and relatively strongly with the overall CSR exercise grade](pearson-correlations-question-exercise-grade.md) — related
 - [MPI total scores show moderate correlations with first-year OSCE performance (r = 0.24 physical examination, r = 0.33 communication, r = 0.30 total), supporting the extrapolation inference](mpi-predictive-validity-first-year-osce.md) — related
 - [Criterion validity of the mini-CEX and the clinical encounter card is supported by strong and significant correlations with other valid assessments](mini-cex-clinical-encounter-card-criterion-validity-correlations.md) — related
-- [Integrative achievement test scores correlated at roughly 0.90 with exam scores, indicating high validity of both context-based and traditional test formats](cbt-traditional-test-validity-correlations.md) — related
 - [Adding the AMTES platform score to two prior physical-examination course scores increases cross-validated prediction of OSCE scores (ΔR2=0.096)](amtes-incremental-prediction-prior-exams.md) — related
-- [The researcher-developed English achievement test shows strong criterion-related validity against prior semester examination scores](achievement-test-criterion-validity-r598.md) — related
 - [v-OSCE scores correlate positively and significantly with students' overall clinical practical skills scores in emergency medicine (criterion validity)](vosce-criterion-validity-clinical-scores.md) — related

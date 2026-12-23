@@ -65,11 +65,10 @@ Bootstrap mediation for task type in the same model: only the autonomy pathway w
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on
 - [Thinking-based instruction produces higher AI literacy performance than skills-based instruction in an AIGC image-generation task](tbi-outperforms-sbi-ai-literacy-performance.md) — related
 - [The instructional manipulation check confirmed that TBI and SBI videos were perceived as intended](manipulation-check-tbi-sbi-differentiation.md) — related
-- [Autonomy, diversity, interactivity, openness and Web 2.0 showed a positive significant effect on students' achievement in a structural model](connectivist-principles-positive-effect-achievement.md) — related
+- [Autonomy, diversity, interactivity, openness and Web 2.0 were significant positive predictors of students' achievement in one structural model](connectivist-principles-positive-effect-achievement.md) — related
 - [Open-ended tasks produce higher AI literacy performance than structured tasks](oet-outperforms-stt-ai-literacy-performance.md) — related
 - [Teacher beliefs about individual students relate to differentiated need support: students with higher teacher-reported expectations perceive more need support](teacher-expectations-relate-to-perceived-need-support.md) — related
 - [Task performance mediated the reward contrast's effect on task interest but failed to mediate its effect on continuing motivation for the task](task-performance-mediation-task-interest-not-continuing.md) — related
-- Design for learning works indirectly: designed tasks are resources for activity, not determinants of it — related
 - [The authors attribute the motivation decrease to researcher-selected applications limiting autonomy, low technological literacy undermining competence, and weak relatedness](sdt-explanation-motivation-decrease-digital-workshop.md) — related
 - [The effect of cooperative games on enjoyment is partly mediated by social relatedness and by perceived competence](relatedness-competence-mediate-enjoyment.md) — related
-- [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](gen-ai-reading-sdt-needs-mechanisms.md) — related
+- [Students and their teacher described more interest, understanding, and personalized guidance in Gen-AI integrated reading, which the authors interpret as support for autonomy, competence, and relatedness](gen-ai-reading-sdt-needs-mechanisms.md) — related

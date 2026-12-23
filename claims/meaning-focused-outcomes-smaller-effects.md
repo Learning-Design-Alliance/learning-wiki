@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Effects of K-3 reading interventions are smaller for meaning-focused skills than for code-focused skills
-description: Effects of K-3 reading interventions are smaller for meaning-focused skills than for code-focused skills
+title: "On standardized measures, effects of K-3 reading interventions are smaller for meaning-focused skills than for code-focused skills"
+description: "On standardized measures, effects of K-3 reading interventions are smaller for meaning-focused skills than for code-focused skills"
 id: meaning-focused-outcomes-smaller-effects
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Effects of K-3 reading interventions are smaller for meaning-focused skills than for code-focused skills
+# On standardized measures, effects of K-3 reading interventions are smaller for meaning-focused skills than for code-focused skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3` · `i1` small
@@ -46,7 +46,7 @@ Al Otaiba, S., McMaster, K., Wanzek, J., & Zaru, M. W. (2023). What We Know and 
 
 `q3 · i1` · `review · r2`
 
-Same K-3 meta-analysis: meaning-focused effects were "smaller for standardized measures (0.36) and larger for non-standardized measures (1.02)" (ES = 0.36 standardized; ES = 1.02 non-standardized), confirming smaller gains for language and comprehension than for code skills.
+Same K-3 meta-analysis: meaning-focused effects were "smaller for standardized measures (0.36) and larger for non-standardized measures (1.02)" (ES = 0.36 standardized; ES = 1.02 non-standardized), against 0.54 and 0.62 for code-focused skills, so the smaller effect holds on standardized measures only.
 
 > "The overall average ES of interventions on meaning-focused skills (language and comprehension) were smaller for standardized measures (0.36) and larger for non-standardized measures (1.02)."
 

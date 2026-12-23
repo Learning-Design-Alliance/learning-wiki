@@ -70,7 +70,6 @@ The review reports this workforce modelling estimate, attributed to Segal et al.
 - [Integration of psychological care appears most effective when it operates on multiple levels: routine distress assessment, frontline psycho-education and access to specialist interventions](layered-psychological-care-model-diabetes.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [In the SWEET pediatric registry, centres with ready access to psychological services showed lower rates of ketoacidosis and slightly lower HbA1c levels](sweet-registry-psychological-access-outcomes.md) — related
-- The current learning ecosystem serving frontline workers is siloed and does not support the flow of data between stakeholders or workers — related
 - [Whole-person initiatives often fail to achieve desired outcomes because they operate in fragmented, uncoordinated siloes](whole-person-initiatives-fragmented-siloes-fail.md) — related
 - [Mixed delivery early care systems experience fragmentation that creates barriers such as siloed funding, inefficient subsidies, and workforce turnover](mixed-delivery-fragmentation-barriers.md) — related
 - [Foundations can serve more people by identifying and supporting effective interventions that are ready to be scaled](foundations-scale-by-supporting-ready-interventions.md) — related
@@ -80,4 +79,3 @@ The review reports this workforce modelling estimate, attributed to Segal et al.
 - [Systemic barriers to supporting diabetes distress persisted, with only access to screening questionnaires significantly reduced in the e-learning group at both follow-ups (r = 0.52), and no barrier changes in the active control group](systemic-barriers-persist-post-training.md) — related
 - [Primary care nurses struggled to acquire and deliver MI and CBT skills to a high level despite intensive, manualised training with ongoing supervision](nurse-psychological-skills-training-not-high-competency.md) — related
 - [Siloed, competitive professional environments that avoid shared decision-making produce poor communication, fragmented care and error-prone systems](siloed-teamwork-fragments-care.md) — related
-- [The review proposes the testable hypothesis that mixed-financing, open-access health system structures inhibit multi-institutional and higher-level outcome research](mixed-financing-system-structure-research-feasibility-hypothesis.md) — related

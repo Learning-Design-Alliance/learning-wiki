@@ -45,7 +45,7 @@ LMM on publisher-provided open-ended comprehension questions in the same within-
 
 
 ## Related Claims
-- [Control experiment shows streamlined-book effects are not due to enhanced text saliency and replicate the negative gaze-comprehension association](control-experiment-rules-out-text-saliency.md) — related
+- [Control experiment suggests streamlined-book effects are not solely due to enhanced text saliency, and replicates the negative gaze-comprehension association](control-experiment-rules-out-text-saliency.md) — related
 - [Beginning readers make more gaze shifts away from text when reading a book with extraneous illustrations than a streamlined version](extraneous-illustrations-increase-gaze-shifts-away-from-text.md) — related
 - [Children most prone to looking away from text and fixating extraneous details gain the most comprehension from the streamlined book](greatest-comprehension-gains-for-attentionally-vulnerable-children.md) — a narrower finding that bears on this claim
 - [In the Standard condition, gaze shifts away from text and fixations to extraneous details are negatively associated with reading comprehension](extraneous-fixations-negatively-associated-comprehension.md) — related

@@ -48,5 +48,4 @@ Comparison of participants' peer assessment attitudes with their web page design
 - [Visual Processing](../learner-variables/visual-processing.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- Undergraduate students with a visual learning style hold highly positive attitudes toward and understanding of peer assessment — related
 - [Peer assessment agrees with expert evaluation for concise web page designs, but consistency decreases when page content is too diverse](peer-expert-consistency-concise-vs-diverse-designs.md) — related

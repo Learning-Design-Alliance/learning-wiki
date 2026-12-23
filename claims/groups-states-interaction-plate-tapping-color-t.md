@@ -47,4 +47,3 @@ RM ANOVA interaction tests (Groups × States) in the randomized controlled trial
 ## Related Claims
 - [Plate Tapping Yoga Balance Worsened Physical Exercise](plate-tapping-yoga-balance-worsened-physical-exercise.md)
 - [Three months of yoga or physical exercise improved Stroop word, color and color-word scores in both groups, with altered interference scores in the physical exercise group](stroop-improvement-both-groups-interference-physical-exercise.md) — related
-- No significant group differences in Stroop color and word card times or in error rates on any Stroop card — related

@@ -56,4 +56,3 @@ Grounded-theory analysis of a one-hour focus group with 10 experimental-conditio
 - [Focus group interviews identify motivation (fun, attractiveness, clarity) and knowledge transfer (real life, speaking) as student themes about UbD](ubd-student-views-motivation-knowledge-transfer.md) — related
 - [A virtual tour of a manufacturing plant increased students' intrinsic motivation compared to a slide-based control condition](vt-increases-intrinsic-motivation-business-production.md) — related
 - [VR tour participants described positive experiences of autonomy and immersiveness, desired a wider range of actions, and at times reported motion sickness and discomfort](vr-tour-perceptions-autonomy-immersion.md) — related
-- [Most VR-group students reported the tour as immersive, confidence-building, and helpful for visualising abstract concepts](vr-tour-qualitative-feedback-themes.md) — related

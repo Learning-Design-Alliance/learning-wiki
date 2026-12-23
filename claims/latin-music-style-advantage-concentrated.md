@@ -39,7 +39,7 @@ sources:
 ## Subclaims
 `q3 i3` The Latin music subgroup (E3) scored significantly higher than control at posttest and follow-up on inhibitory control. [→ Wu Z 2026](#wu-z-2026)
 `q3 i3` The Latin music subgroup scored significantly higher than control at follow-up on working memory. [→ Wu Z 2026 (2)](#wu-z-2026-2)
-`q3 i?` Other experimental subgroups showed improvement trends that were non-significant after Bonferroni correction, indicating selective rather than uniform style effects. [→ Wu Z 2026 (3)](#wu-z-2026-3)
+`q3 i?` Apart from a nursery-rhyme advantage on inhibitory control at follow-up, other experimental subgroups showed improvement trends that were non-significant after Bonferroni correction, indicating selective rather than uniform style effects. [→ Wu Z 2026 (3)](#wu-z-2026-3)
 
 ## Evidence
 
@@ -69,7 +69,7 @@ Wu Z, Li Y, Yan K, Xu P, Yao C, Zhong D and Wang F (2026) Differential effects o
 
 `q3 · i?` · `causal · r2`
 
-In the same style-level ANOVA analyses, the remaining music-style groups improved within-group but their between-group contrasts against control did not remain significant after multiple-comparison correction; non-significance is not evidence of equivalence.
+In the same style-level ANOVA analyses, the remaining music-style groups improved within-group on inhibitory control and working memory, but, apart from nursery rhymes on inhibitory control at follow-up, their between-group contrasts against control did not remain significant after multiple-comparison correction; non-significance is not evidence of equivalence.
 
 > "Other experimental subgroups showed non-significant improvement trends after Bonferroni correction (all ps > 0.05) with small-to-medium effect sizes (Cohen's d = 0.31–0.87)"
 
@@ -82,4 +82,3 @@ In the same style-level ANOVA analyses, the remaining music-style groups improve
 - [Music intervention produces smaller and less robust gains in preschool cognitive flexibility than in inhibitory control or working memory](music-intervention-modest-cognitive-flexibility-gains.md) — related
 - [The nursery rhyme group showed a significant inhibitory-control advantage over control only at follow-up, possibly reflecting its simple, repetitive rhythmic structure](nursery-rhyme-inhibitory-control-follow-up-effect.md) — related
 - [The music intervention improves preschool children's working memory relative to control, with gains maintained at follow-up](music-clapping-improves-preschool-working-memory.md) — related
-- [Joint phonological-awareness and executive-function training improves the executive functions themselves, with persistent one-year effects](combined-training-improves-executive-functions.md) — related

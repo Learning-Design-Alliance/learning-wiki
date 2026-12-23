@@ -68,4 +68,3 @@ Cohort ANOVA in Results §3.3. The class of 2022, taught online in preclinical y
 - [Post-COVID clinical skills scores declined significantly among dental students on community rotations](covid-decline-clinical-skills-dental-rotations.md) — related
 - [Post-COVID community rotation scores for diagnosis and treatment planning declined significantly for both students and faculty evaluations](covid-decline-diagnosis-treatment-planning-dental-rotations.md) — related
 - [Post-COVID interprofessional collaboration scores declined significantly among students, while faculty cohort differences were not significant](covid-decline-interprofessional-collaboration-dental-rotations.md) — related
-- Professionalism scores increased after COVID-19, but the increase was not statistically significant — related

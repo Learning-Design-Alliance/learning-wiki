@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Supporting resources concurrently yielded significantly higher learning gains in mathematical strategic knowledge than the sequential approach
-description: Supporting resources concurrently yielded significantly higher learning gains in mathematical strategic knowledge than the sequential approach
+title: "Students taught the resources concurrently had significantly higher posttest mathematical strategic knowledge, adjusted for pretest, than students in a self-chosen sequential group"
+description: "Students taught the resources concurrently had significantly higher posttest mathematical strategic knowledge, adjusted for pretest, than students in a self-chosen sequential group"
 id: msk-concurrent-advantage
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Supporting resources concurrently yielded significantly higher learning gains in mathematical strategic knowledge than the sequential approach
+# Students taught the resources concurrently had significantly higher posttest mathematical strategic knowledge, adjusted for pretest, than students in a self-chosen sequential group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Undergraduate mathematics students in the concurrent condition showed significantly higher posttest learning gains in mathematical strategic knowledge than students in the sequential condition (η2 = 0.112). [→ Sommerhoff D 2021](#sommerhoff-d-2021)
+`q2 i2` Undergraduate mathematics students in the concurrent condition had significantly higher posttest scores in mathematical strategic knowledge, adjusted for pretest and conditional reasoning, than students in the sequential condition (η2 = 0.112). [→ Sommerhoff D 2021](#sommerhoff-d-2021)
 `q2 i2` Both conditions showed significant longitudinal gains in mathematical strategic knowledge (gav = 1.36 sequential, 1.73 concurrent), but the between-condition interaction was not significant (η2 = 0.060). [→ Sommerhoff D 2021 (2)](#sommerhoff-d-2021-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Sommerhoff D, Kollar I and Ufer S (2021). Supporting Mathematical Argumentation 
 
 `q2 · i2` · `causal · r2`
 
-Quasi-experimental intervention study with 45 undergraduate mathematics students (21 sequential, 24 concurrent). ANCOVA on posttest mathematical strategic knowledge controlling for conditional reasoning and pretest found a 'signiﬁcant diﬀerence on mathematical strategic knowledge' favoring the concurrent condition (F(1,41) = 5.19, p = 0.028, η2 = 0.112).
+Quasi-experimental intervention study with 45 undergraduate mathematics students (21 sequential, 24 concurrent), who chose between two parallel groups without knowing how they differed. ANCOVA on posttest mathematical strategic knowledge controlling for conditional reasoning and pretest found a 'signiﬁcant diﬀerence on mathematical strategic knowledge' favoring the concurrent condition (F(1,41) = 5.19, p = 0.028, η2 = 0.112).
 
 > "Results revealed a signiﬁcant diﬀerence on mathematical strategic knowledge [F(1,41) = 5.19, p = 0.028, η2 = 0.112], conﬁrming signiﬁcantly higher learning gains in the concurrent condition."
 
@@ -66,4 +66,4 @@ Longitudinal paired-samples analyses in the same quasi-experimental study show s
 ## Related Claims
 - [Sequential and concurrent approaches did not differ significantly on mathematical topic knowledge, methodological knowledge, or problem-solving skills](no-condition-differences-other-resources.md) — related
 - [Descriptive longitudinal gains in methodological knowledge were larger in the sequential condition (gav = 0.90) than the concurrent condition (gav = 0.35), but the interaction was not significant](mk-sequential-descriptive-advantage.md) — related
-- [Both approaches produced pronounced pre–post learning gains on most resources, but problem-solving skills showed small to no gains](resource-gains-pss-null.md) — related
+- [Students in both the sequential and concurrent conditions scored higher at posttest than pretest on most proof-related resources, but problem-solving skills showed small to no gains](resource-gains-pss-null.md) — related

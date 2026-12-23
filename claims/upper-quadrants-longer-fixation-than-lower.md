@@ -42,7 +42,7 @@ Conover post hoc tests with Bonferroni correction on fixation duration across AO
 > "Significantly longer fixation durations were found in the upper left quadrant compared to the lower left quadrant (p < 0.001), and similarly between the upper right and lower quadrants. The right lower quadrant and the text section below attracted the least fixation time."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Knowledge means of 6.0 to 7.0 are printed as the number of incorrect answers on a five-item test, which allows at most 5.
 
 ## Related Claims
 - [Visual attention differs significantly across areas of interest within the graphical alcohol intervention, with the most fixation and visit time on upper quadrants](eye-tracking-aoi-attention-differences-graphical-intervention.md) — possibly the same claim (merge candidate)

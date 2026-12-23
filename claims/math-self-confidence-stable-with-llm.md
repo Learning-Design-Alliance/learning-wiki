@@ -47,4 +47,4 @@ Null result from the Prolific experiment (N=356): participants' math self-confid
 ## Related Claims
 - [Learners' self-reported confidence in using LLMs rose after guidance and fell significantly after task use, measured within conditions from pre-test to post-test](guidance-confidence-boost-then-drop.md) — related
 - [Self-rated trust in LLM responses declined significantly from pre-test to post-test after learners completed a problem-solving task with the LLM, in one group with no comparison group](trust-in-llm-declines-after-task.md) — related
-- [In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
+- [In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related

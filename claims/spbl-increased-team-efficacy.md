@@ -48,4 +48,4 @@ One-group pretest–posttest quasi-experimental study of the same S-PBL course; 
 - [Simulation problem-based learning significantly increased health profession undergraduates' attitudes toward the elderly](spbl-increased-attitudes-toward-elderly.md) — related
 - [Perspective taking, empathic concern, and personal distress did not change significantly after simulation problem-based learning](no-significant-empathy-subscale-change-after-spbl.md) — related
 - [Self-rated general self-efficacy scores rose modestly from before to after the BOPPPS-PBL course among newly recruited nurses in one uncontrolled pre-post study](boppps-pbl-course-self-efficacy-increase.md) — related
-- [VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation](vr-noninferior-live-simulation-team-communication.md) — related
+- [VR-based nurse-physician team training led to communication performance similar to live simulation, with similar gains in interprofessional attitudes](vr-noninferior-live-simulation-team-communication.md) — related

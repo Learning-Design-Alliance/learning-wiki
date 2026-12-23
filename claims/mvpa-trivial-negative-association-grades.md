@@ -64,16 +64,13 @@ Covariate-adjusted linear mixed models with random intercepts controlling for ba
 
 
 ## Related Claims
-- BMI moderates the indirect effect of physical activity on grades through interference-task reaction time variability — related
 - [Meeting national physical activity guidelines is prospectively associated with slightly lower, trivially so, English and Math grades](pa-guidelines-trivial-negative-grades.md) — related
 - [A 10-minute increase in daily school-day MVPA has a significant positive indirect association with math, writing, and spelling grades through cardiorespiratory fitness](mvpa-indirect-positive-cardiorespiratory-fitness.md) — reports the opposite
 - [Students attaining 30+ minutes of daily school-day MVPA had lower reading, spelling, and writing grades than students under 15 minutes, only in Grade 4 Fall cross-sectional analyses](mvpa-30-plus-versus-under-15-grade4-fall.md) — related
 - [Within-semester school-day MVPA shows small negative cross-sectional associations with Grade 4 course grades, strongest in Grade 4 Fall](mvpa-cross-sectional-negative-grade-associations.md) — related
 - [Grade 4 school-day MVPA does not predict Grade 5 Fall course grades in residualized longitudinal analyses](mvpa-longitudinal-null-grade5.md) — related
-- Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement — reports the opposite
 - [The overall prospective relationship between physical activity and academic achievement is effectively null in this population sample](pa-academic-relationship-effectively-null.md) — a broader claim this one bears on
 - [Organized sport participation shows slight positive but trivial associations with academic achievement, with varsity sport the most reliable](sport-participation-trivial-positive-grades.md) — related
-- Pre-adolescents in the higher-fitness cluster show higher academic performance than those in the lower-fitness cluster — related
 - [MVPA at 14.5y is not significantly associated with GCSE academic performance at 16y in British adolescents](mvpa-not-associated-gcse-performance.md) — related
 - [The negative association between vigorous-intensity physical activity and academic performance disappears after adjusting for school fixed effects](vigorous-activity-association-school-fixed-effects.md) — related
 - [Accelerometer-measured vigorous physical activity at age 13 shows no significant adjusted association with academic performance at age 16](vigorous-physical-activity-null-association-grades.md) — related

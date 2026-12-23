@@ -42,7 +42,7 @@ Moderator analysis by science subject across the 55 datasets (random effects mod
 > "the heterogeneity test displays that the effect sizes of these three science areas exhibited a homogeneous distribution (Q=0.263; Ρ > 0.5)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Text and tables disagree: conference papers called 'significant and in the negative direction' though the 95% CI is -0.533 to 0.261; educational level given as p > 0.5 in the text and 0.346 in Table 6; science subject Q is 0.263 in the text and 0.233 in Table 5; middle and high school values are swapped in the text.
 
 ## Related Claims
 - [Scientific discipline does not significantly moderate PBL’s effect on secondary science achievement](pbl-discipline-moderator-no-significant-difference.md) — a broader claim this one bears on

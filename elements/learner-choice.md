@@ -27,7 +27,7 @@ Learner choice is the element in which learners are given meaningful options abo
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [In one extreme case, two sixth-graders with a choice-rich, ungraded STEAM infrastructure extended a game-design challenge into a year-long self-directed project well beyond its designed scope](../claims/choice-rich-infrastructure-supports-productive-deviation-and-learning.md) [+W]
-- [Meaningful choice about learning tasks increases interest, but only under boundary conditions](../claims/meaningful-choice-increases-interest-limited.md) [~W]
+- [Meaningful choice about learning tasks can increase interest, though the effect may be limited to students who already have good interest and enough prior knowledge about the choices](../claims/meaningful-choice-increases-interest-limited.md) [~W]
 - [Nearly all reviewed serious games include game mechanics providing freedom of gameplay, most commonly choice options, interactive elements, and free exploration](../claims/freedom-of-gameplay-mechanics-common.md) [+W]
 - [When given the choice, fourth graders doing math exercises online request help from classmates about three times more often than from their teacher](../claims/classmates-chosen-over-teacher-threefold.md) [+W] — attached 2026-12-01 from Araya Schulz et al. (2021), which proposed "Online math platform with student choice of face-to-face helper (teacher or classmate tutor)".
 

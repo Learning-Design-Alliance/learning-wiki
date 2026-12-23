@@ -48,7 +48,5 @@ Null findings from the linear mixed model analysis of the three-wave Lebanese ad
 - [Higher self-efficacy and stronger intention at baseline are each associated with higher academic achievement six months later, while attitude and social norms are not](self-efficacy-intention-correlate-achievement.md) — related
 - [Self-efficacy and intention sequentially mediate the relationship between parenting style and academic achievement six months later](serial-mediation-self-efficacy-intention-parenting-achievement.md) — related
 - [Increases in adherence to the Mediterranean diet are associated with increases in academic achievement among Lebanese adolescents at both 6- and 12-month follow-up](mediterranean-diet-adherence-increase-associated-academic-achievement.md) — related
-- GenAI use is positively associated with attitude, subjective norm, perceived behavioral control, and behavioral intention toward GenAI-assisted learning — related
-- Prior comparative evidence shows small intention–norm and intention–control associations and a TPB model significant in Thailand but not South Africa — related
 - [Increases in academic self-efficacy are associated with higher academic achievement at 12 months but not at 6 months in Lebanese adolescents](self-efficacy-increase-achievement-12-months-only.md) — related
 - [Among the extended TPB's additional measures, only past behaviour correlated significantly with intention; social pressure and modelling did not](social-pressure-modelling-no-intention-correlation.md) — related

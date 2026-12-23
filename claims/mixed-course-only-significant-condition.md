@@ -45,5 +45,5 @@ Within-group t-tests comparing pretest with posttest and follow-up for each cond
 
 
 ## Related Claims
-- [Teacher education interventions can promote student teachers' reflective CRK for teaching systems thinking, with a significant improvement emerging at follow-up](intervention-promotes-reflective-crk-systems-thinking-followup.md) — a broader claim this one bears on
+- [Student teachers' reflective knowledge for teaching systems thinking differed across three courses and an untaught control group at a two-week follow-up, but not right after the courses](intervention-promotes-reflective-crk-systems-thinking-followup.md) — a broader claim this one bears on
 - [The posttest increase in reflective CRK across conditions was marginally non-significant](posttest-crk-increase-marginal-nonsignificant.md) — related

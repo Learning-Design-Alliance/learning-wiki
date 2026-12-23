@@ -58,4 +58,4 @@ The authors propose support programs for serving non-specialist teachers, arguin
 -
 
 ## Key Sources
-- Robert Fischer, Elton Fireman, José Renan Gomes. (2013). Who teaches science in Alagoas? A quantitative analysis of non-specialist teaching at primary and secondary schools in Brazil. https://www.google.com/search?q=%22Who+teaches+science+in+Alagoas%22
+- Robert Fischer, Elton Fireman, José Renan Gomes. (2013). Who teaches science in Alagoas? A quantitative analysis of non-specialist teaching at primary and secondary schools in Brazil. [doi:10.48550/arXiv.1304.8055](https://doi.org/10.48550/arXiv.1304.8055)

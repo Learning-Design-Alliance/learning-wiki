@@ -42,11 +42,10 @@ Paired-sample t-tests on the experimental group's pre/post surveys found percept
 > "significant changes occurred in students' perceptions of the application of gamification as a means for facilitating training (t(1, 49) = 2.269, p = 0.03) with a modest effect size: Cohen's d = (3.81 − 3.9425)/0.63649 = 0.208173."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The autonomy t-test prints p = 1.05, which is impossible; t(49) = 1.652 gives about 0.105.
 
 ## Related Claims
 - [Perceptions of gamification for enhancing learner autonomy in vocabulary learning did not significantly change](quizizz-autonomy-perceptions-no-significant-change.md) — related
-- [Students rated Quizizz favorably for vocabulary training and autonomy, with all means above 3.5](quizizz-favorable-perception-means-above-3-5.md) — reports the opposite
 - [Quizizz practice scores correlated significantly and favorably with in-class vocabulary test scores](quizizz-practice-test-score-correlations.md) — related
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related
 - [IMI motivation ratings after four weeks of Mangomon play were moderate (all sub-scale means below 4.00), highest for effort/importance and lowest for perceived choice](moderate-motivation-imi-mangomon.md) — related

@@ -45,4 +45,3 @@ Qualitative think-aloud transcript and interaction analysis from the n=5 usabili
 
 
 ## Related Claims
-- [Overall usability of the community-co-designed ePST prototype was high (CAUSLT mean 4.25/5) among 5 adults with TBI](epst-high-causlt-overall-usability.md) — related

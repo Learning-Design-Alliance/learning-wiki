@@ -65,6 +65,5 @@ The review reports, citing Lindsay and Good (2005), that simulation-lab students
 
 ## Related Claims
 - [Hands-on labs produce earlier and greater group cohesion than remote or simulated labs](hands-on-labs-greater-group-cohesion.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Older distance students agree more that virtual and remote experiments make practical science enjoyable, while younger students prefer co-location with equipment](age-trend-remote-lab-enjoyment.md) — related
 - [Students using simulations achieve conceptual understanding similar to students in hands-on labs when both can manipulate variables](simulation-similar-conceptual-understanding-zacharia.md) — related

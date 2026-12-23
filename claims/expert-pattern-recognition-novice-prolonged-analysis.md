@@ -46,7 +46,6 @@ This is the article's theoretical characterization (drawing on Eraut's mode-of-c
 
 ## Related Claims
 - [Experts respond to classroom events predictively and proactively via precursor detection, while novices are either unaware or reactively aware](expert-predictive-novice-reactive-decisions.md) — related
-- Classroom events occur at different time scales requiring different modes of cognition — a broader claim this one bears on
 - [Experts detect and correct small changes before events become full-blown, while novices are distracted by possibly irrelevant phenomena](expert-monitoring-prevents-full-blown-events.md) — related
 - [Expert teachers' classroom perception appears knowledge-driven while novices' appears image-driven, guided by salient visual features](knowledge-driven-vs-image-driven-classroom-perception.md) — related
 - [Experts perceive classroom situations in terms of groups of students while novices devote more visual attention to individual students](experts-perceive-groups-novices-individuals.md) — related

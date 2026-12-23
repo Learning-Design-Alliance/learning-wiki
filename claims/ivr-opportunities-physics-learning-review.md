@@ -1,7 +1,7 @@
 ---
 type: claim
-title: IVR supports physics learning through complementary visualizations, optimized cognitive load, haptic learning, time savings, and collaborative inquiry
-description: IVR supports physics learning through complementary visualizations, optimized cognitive load, haptic learning, time savings, and collaborative inquiry
+title: "IVR can support physics learning through complementary visualizations, optimized cognitive load, haptic learning, time savings, and collaborative inquiry, according to a thematic review"
+description: "IVR can support physics learning through complementary visualizations, optimized cognitive load, haptic learning, time savings, and collaborative inquiry, according to a thematic review"
 id: ivr-opportunities-physics-learning-review
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# IVR supports physics learning through complementary visualizations, optimized cognitive load, haptic learning, time savings, and collaborative inquiry
+# IVR can support physics learning through complementary visualizations, optimized cognitive load, haptic learning, time savings, and collaborative inquiry, according to a thematic review
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review's synthesis of 34 studies identifies visualizations, cognitive load optimization, haptic learning, time savings, and collaborative inquiry as key opportunities of IVR in physics education. [→ Vidak 2026](#vidak-2026)
+`q2 i?` The review's synthesis of 34 studies (with advantages judged from the 23 empirical ones) identifies visualizations, cognitive load optimization, haptic learning, time savings, and collaborative inquiry as key opportunities of IVR in physics education. [→ Vidak 2026](#vidak-2026)
 
 ## Evidence
 

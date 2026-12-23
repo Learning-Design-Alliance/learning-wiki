@@ -17,7 +17,7 @@ sources:
 # Seed discussions with simpler related questions when small groups are missing a critical idea
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A facilitation strategy used within Modeling Discourse Management: when student groups lack a needed idea, the teacher poses simpler, related questions that act as stepping stones. The article writes that "teachers should attempt to \"seed\" discussions by asking simpler, related questions that could serve as stepping stones to the main result." Students worked in groups of four with small whiteboards, supported by Think-Pair-Share.

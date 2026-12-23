@@ -46,5 +46,3 @@ A comparison study of standard KERMIT versus e-KERMIT, which added skill meters 
 
 ## Related Claims
 - [KERMIT observes students' actions and adapts to their knowledge and learning abilities](kermit-adapts-to-student-actions.md) — related
-- Students enjoyed KERMIT's adaptability and found it a valuable asset to their learning — related
-- KERMIT was effective in two evaluation studies with university database-course students — related

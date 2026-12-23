@@ -1,7 +1,7 @@
 ---
 type: claim
-title: With explicit prompting, students universally engage in the expert-like practice of refining measurement models
-description: With explicit prompting, students universally engage in the expert-like practice of refining measurement models
+title: "In a transformed electronics course whose guide explicitly prompted each modeling step, all 44 students' write-ups of one voltage-divider lab refined the measurement model"
+description: "In a transformed electronics course whose guide explicitly prompted each modeling step, all 44 students' write-ups of one voltage-divider lab refined the measurement model"
 id: universal-engagement-with-prompting
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# With explicit prompting, students universally engage in the expert-like practice of refining measurement models
+# In a transformed electronics course whose guide explicitly prompted each modeling step, all 44 students' write-ups of one voltage-divider lab refined the measurement model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · H. J. Lewandowski and Noah Finkelstein 2015: the intervention came bundled with another change (read from the study by two models, 2026-11-17)
 
 ## Subclaims
-`q2 i?` With explicit prompting in the transformed lab guide, all coded students engaged in refining their measurement model (100%). [→ H. J. Lewandowski and Noah Finkelstein 2015](#h-j-lewandowski-and-noah-finkelstein-2015)
+`q2 i?` With explicit prompting in the transformed course's lab guide, all 44 coded students refined their measurement model in one voltage-divider lab (100%). [→ H. J. Lewandowski and Noah Finkelstein 2015](#h-j-lewandowski-and-noah-finkelstein-2015)
 
 ## Evidence
 
@@ -48,5 +48,4 @@ Authors' summary of the transformed-course coding results (N = 44), where 100% o
 ## Related Claims
 - [Students in a transformed electronics course whose lab guides explicitly prompted modeling identified the measurement-model discrepancy in a voltage-divider experiment more often than the previous year's traditional cohort](explicit-prompting-increases-discrepancy-identification.md) — related
 - [Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course](explicit-prompting-increases-model-refinement.md) — possibly the same claim (merge candidate)
-- [Authors report a preliminary, unquantified indication that students in the transformed course compare and refine models in later weeks, with internalization left for future study](preliminary-internalization-later-weeks.md) — related
-- [Without explicit prompting, students do not resolve discrepancies between model and measurement even when aware of them](students-do-not-resolve-discrepancies-unprompted.md) — reports the opposite
+- [In a traditional electronics lab whose guide did not explicitly prompt model revision, most students identified why model and measurement disagreed but only 27% refined the model](students-do-not-resolve-discrepancies-unprompted.md) — reports the opposite

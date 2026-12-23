@@ -9,7 +9,6 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 1979
-source_checked: 2026-12-23
 sources:
   - id: eylon-1979
     resource: "https://eric.ed.gov/?id=ED171804"
@@ -33,11 +32,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 1979 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 1979 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` In Experiment 2 free-recall summaries, recall scores declined from highest to lowest hierarchy levels, with the steepest drop for information placed low by the acquired organization. [→ Eylon 1979](#eylon-1979)
+`q2 i?` In Experiment 2 free-recall summaries, recall was 50%, 50%, 27% and about 5% from the highest to the lowest level for subjects given organization A, and 65%, 47% and 44% for the first three levels for those given organization B. [→ Eylon 1979](#eylon-1979)
 `q2 i?` In Experiment 3 oral-recall protocols, the highest level was recalled best in both organizations ("Higher levels ... were usually recalled better than lower levels"): recall declined across levels in the deductive organization (63%, 45%, 9%), but in the historical organization the third level (43%) was recalled better than the second (36%). [→ Eylon 1979 (2)](#eylon-1979-2)
 
 ## Evidence
@@ -67,7 +66,6 @@ Experiment 3: eight paid volunteers from an introductory college physics course,
 
 ## Related Claims
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — related
-- The g-factor's relationship to the higher taxonomy levels declines across grade levels — related
 - [A hierarchical internal knowledge organization facilitates performance on complex recall and problem-solving tasks more than a single-level organization of the same knowledge](hierarchical-organization-improves-complex-task-performance.md) — a broader claim this one bears on
 - [In one physics experiment, the hierarchical-organization advantage was significant for medium-ability but not low-ability subjects; no ability-by-treatment interaction was reported](ability-moderates-hierarchical-organization-benefit.md) — related
 - [No hierarchical organization is best for every task: students given organization A did better on deductive tasks and those given organization B on historical tasks](organization-task-match-determines-benefit.md) — related
@@ -77,5 +75,4 @@ Experiment 3: eight paid volunteers from an introductory college physics course,
 - [Participants in higher hierarchy positions were more active and showed better learning performance than those at lower levels](higher-hierarchy-position-more-active-better-performance.md) — related
 - [Strong acquisition tasks explicating the organization produce better internalization than weak tasks asking only for a structured summary](strong-acquisition-tasks-improve-internalization.md) — related
 - [Adding a teachable agent to the standard science curriculum improved fourth-graders' learning gains on both curriculum tests and researcher-designed hierarchical reasoning tests](ta-improves-basic-and-added-value-gains-fourth-grade.md) — related
-- Mental set acquired for one task persists and impairs performance in spelling recall and in geography problem-solving — related
 - [Concept maps suit deep hierarchical integration tasks while mind maps suit organization and rapid recall, with mean score gains of 5–15%](concept-versus-mind-maps-fit-learning-goal.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Meta-learning tasks increased university students' use of self-regulatory strategies when studying (review-reported)"
-description: "Meta-learning tasks increased university students' use of self-regulatory strategies when studying (review-reported)"
+title: "University students given meta-learning tasks increased their use of self-regulatory strategies when studying (review-reported)"
+description: "University students given meta-learning tasks increased their use of self-regulatory strategies when studying (review-reported)"
 id: meta-learning-tasks-increased-self-regulatory-strategies
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Meta-learning tasks increased university students' use of self-regulatory strategies when studying (review-reported)
+# University students given meta-learning tasks increased their use of self-regulatory strategies when studying (review-reported)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`

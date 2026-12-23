@@ -42,11 +42,9 @@ In the same RCT's knowledge-test results, learning gain (post minus pre) average
 > "the learning gain, calculated as the difference between pre- and post-test scores, was significantly greater in the VR-based Training Group (40.26 ± 15.61) than in the Lecture-based Training Group (28.26 ± 17.04), with p = 0.02."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The OSCE effect size of d = 0.6 in the power analysis does not fit the printed OSCE totals (66.70 SD 2.45 vs 58.61 SD 3.73), which give a d above 2.
 
 ## Related Claims
 - [Medical trainees receiving two-hour VR-based mass casualty training score higher on a post-training written knowledge test than lecture-trained peers](vr-training-higher-post-test-knowledge-mci.md) — related
-- [Pre-training OSCE and knowledge-test performance did not differ significantly between the VR and lecture groups](vr-lecture-baseline-comparable-mci.md) — related
 - [VR-trained trainees outperform lecture-trained trainees on all three post-training OSCE stations and on total OSCE score in mass casualty management](vr-training-higher-osce-all-stations.md) — related
 - [VR-trained trainees report greater confidence and perceived competence in mass casualty tasks, but not higher ratings of session structure or overall management understanding](vr-training-questionnaire-confidence-mixed.md) — related
-- VR training increased reflective thinking and decision-making more than traditional training in ECE trainees — related

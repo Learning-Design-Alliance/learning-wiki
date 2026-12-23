@@ -69,4 +69,3 @@ Figure 3 presents the global distribution of Facebook likes per post for the DES
 - [The popularity of individual DES social media posts was unpredictable, with the most popular posts featuring science-art and popular-culture intersections and observatory photographs](des-post-popularity-unpredictable-science-art-popular-culture.md) — related
 - [Social-media close-up picture game posts reached on average 1400 people, with a maximum of 43301](closer-look-social-media-reach.md) — related
 - [DES Facebook and Twitter followings grew roughly linearly (about 5 new followers per day), and daily original content alone did not build the following exponentially](des-social-media-following-linear-growth.md) — related
-- The dominant motivation for EPO engagement among DES researchers is a desire to educate the general public, followed by personal enjoyment — related

@@ -50,9 +50,7 @@ Multiple linear regression (Model 3) among the 220 surveyed students; physical a
 - [Physical activity, anxiety, and depression scores are not independent predictors of GPA category after demographic adjustment](pars3-gad7-phq9-not-independent-gpa-predictors.md) — related
 - [GPA differs significantly across physical activity levels among male university students, rising stepwise from low to high activity](pa-category-gpa-dose-response-male-students.md) — related
 - [Physical activity appears to partially offset the adverse association between poor sleep and GPA](pa-offsets-sleep-gpa-association.md) — related
-- Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating — related
 - [Abnormal mental health scores on the Strengths and Difficulties Questionnaire are independently associated with lower GPA](abnormal-sdq-scores-lower-gpa-palestinian-students.md) — related
 - [Daily sweet consumption is associated with lower GPA among Palestinian university medical students, remaining significant after full covariate adjustment](daily-sweet-consumption-lower-gpa-palestinian-students.md) — related
 - [Sleep duration, exercise, and most dietary habits show no significant association with average grades among Palestinian medical students during exam periods](sleep-exercise-diet-no-significant-association-grades.md) — reports the opposite
-- The inverse sweet–GPA association contrasts with a reported positive association among Mongolian schoolchildren, possibly due to socioeconomic confounding differences — related
 - [Average physical activity shows no significant association with learning goal achievement during an examination period](average-physical-activity-not-related-to-learning-goal-achievement.md) — reports the opposite

@@ -72,7 +72,6 @@ SVM subject classification with leave-one-pair-out cross-validation (1000 repeat
 ## Related Claims
 - [No white-matter structural connectivity differences between adults with dyscalculia and controls in the examined tracts](dyscalculia-no-structural-connectivity-differences.md) — related
 - [Adults with dyscalculia show less distinct non-symbolic number representations than matched controls in anterior parietal, frontal and temporal cortex](dyscalculia-impaired-nonsymbolic-representations-adults.md) — related
-- Neuroimaging shows adults with DD exhibit stronger frontal activations during number semantics, reduced right parietal grey matter, and altered functional connectivity during non-symbolic magnitude comparison — reports the opposite
 - [Adults with dyscalculia perform the number comparison task as accurately as controls but respond significantly more slowly](dyscalculia-equal-accuracy-slower-reaction-time.md) — related
 - [No group difference in the quality of symbolic number representations between adults with dyscalculia and controls](dyscalculia-symbolic-representations-not-impaired.md) — related
 - [Adults with dyscalculia show hyper-connectivity between primary visual cortex and inferior occipital cortex and fusiform gyrus](dyscalculia-visual-hyperconnectivity.md) — related

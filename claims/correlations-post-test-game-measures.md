@@ -15,7 +15,7 @@ sources:
     title: "Nergiz Ercil Cagiltay, Erol Ozcelik, Nese Sahin Ozcelik. (2015). The effect of competition on learning in games. Computers & Education. https://doi.org/10.1016/j.compedu.2015.04.001"
     author: Nergiz Ercil Cagiltay, Erol Ozcelik, Nese Sahin Ozcelik
     q: 2
-    i: 1
+    i: 3
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Post-test scores correlate with motivation, response time, reading time and in-game accuracy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i1` Accuracy in the game was positively correlated with post-test scores (r = .51), and motivation, response time and reading time also correlated positively with post-test. [→ Nergiz Ercil Cagiltay 2015](#nergiz-ercil-cagiltay-2015)
+`q2 i3` Accuracy in the game was positively correlated with post-test scores (r = .51), and response time (r = .32), motivation (r = .25) and reading time (r = .17) correlated more weakly with post-test. [→ Nergiz Ercil Cagiltay 2015](#nergiz-ercil-cagiltay-2015)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Nergiz Ercil Cagiltay, Erol Ozcelik, Nese Sahin Ozcelik. (2015). The effect of competition on learning in games. Computers & Education. https://doi.org/10.1016/j.compedu.2015.04.001
 
-`q2 · i1` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
 Pearson correlation analysis (Table 2) among the study measures; post-test correlated with reading time (r = .17), response time (r = .32), accuracy (r = .51) and motivation (r = .25); motivation and reading time were not significantly correlated (r = -.07).
 

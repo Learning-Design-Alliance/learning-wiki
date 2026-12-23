@@ -48,4 +48,3 @@ Three independent-samples t-tests at the initial measurement (e.g., hostile fact
 - [An eight-week Greek traditional dance program taught with the team-cooperative method significantly reduced hostile social skills in elementary pupils compared with order-style teaching](traditional-dance-cooperative-reduces-hostile-skills.md) — related
 - [The cooperative traditional dance program significantly increased appropriate social skills in the experimental group while the control group was unchanged](traditional-dance-cooperative-increases-appropriate-skills.md) — related
 - [The cooperative traditional dance program significantly reduced inappropriately assertive/overconfident social skills in the experimental group while the control group was unchanged](traditional-dance-cooperative-reduces-inappropriate-assertive.md) — related
-- Experimental and control groups were statistically equivalent on the deep understanding pretest before the intervention — related

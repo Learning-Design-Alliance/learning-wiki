@@ -43,9 +43,9 @@ Preliminary study in which two existing fire safety games were tested on prescho
 > "Few interaction styles issues in the existing games of “Help Mikey Make It Out” and “Fire Safety Challenge” were being investigated by using tablet technology."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Text and table disagree: the article says colour, fonts and button use were judged suitable, but its Table 5 prints 50% disagreement on colour and fonts and 67% on controller button use.
 
 ## Related Claims
-- [Expert evaluators judged APi's features suitable for preschool children in colour, fonts and buttons, but button position and background theme needed changes](api-features-suitable-button-position-changes.md) — related
+- [Six expert evaluators all rejected the controller button position in the APi fire safety game prototype for preschool children, and were split on its background colour and fonts](api-features-suitable-button-position-changes.md) — related
 - [A Cognitive Walkthrough with six expert evaluators identified interface design and functionality problems in the low-fidelity APi fire safety game prototype](cognitive-walkthrough-six-experts-api-prototype.md) — related
 - [Teachers and students report that existing biology textbooks and inquiry-based materials pose identifiable challenges: simplistic inquiry steps, missing safety warnings, weak student self-learning and experimental skills, and limited life experience](inquiry-biology-teaching-challenges-teachers-students.md) — related

@@ -42,7 +42,7 @@ Secondary outcome from the RCT's repeated-measures ANOVA. Table 3 prints the Dec
 > "Decision Latency was substantially reduced over time, again showing a more favorable trajectory in the individualized training group (F(2,156) = 8.89, p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on the statistics these claims rest on: Decision Latency Time × Group is F = 8.89, η² = 0.10 in the results but F = 6.73, η² = 0.08 in the conclusions; the same F values carry df (2,156) in the text and (2,340) in Table 3; the age moderation is β = −0.278 in Table 4 and −0.21 in the conclusions; 184 less 7 withdrawals is given as 171; ages are 18–25 but 18% of the sample is listed as 26–29.
 
 ## Related Claims
 - [Decision accuracy improved significantly faster and more consistently in the individualised training group than in the standard training group](decision-accuracy-faster-gain-individualised-training.md) — related

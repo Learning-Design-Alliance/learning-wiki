@@ -68,5 +68,4 @@ Time-on-tutor analysis in the Pittsburgh classroom experiment, reported as a nul
 - [Adaptively fading worked-out examples yields higher immediate transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-immediate-transfer-advantage.md) — related
 - [Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving](adaptive-fading-worked-examples-benefits.md) — related
 - [In the classroom study, adaptive fading beat pure problem solving on the delayed posttest, but its advantage over fixed fading was not significant](adaptive-fading-classroom-delayed-transfer-mixed.md) — related
-- [Fixed and adaptive fading conditions received a comparable overall number of worked-out example steps](fading-conditions-similar-worked-step-counts.md) — related
 - [Both hint conditions took more time-on-task than control, but ChatGPT and human tutor conditions did not differ in session time](hint-conditions-time-on-task.md) — related

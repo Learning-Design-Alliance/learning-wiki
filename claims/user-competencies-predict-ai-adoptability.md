@@ -61,10 +61,10 @@ Regression analysis predicting adoptability of AI among study participants (Tabl
 > "User Competencies 0.445 0.049 0.486 < 0.001** 0.348–0.542"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The overall AI-group score is printed as 68.70% in the text and abstract but 70.60% in Table 3.
 
 ## Related Claims
 - [User perception was the strongest positive correlate of adoptability of AI-based learning](user-perception-strongest-adoptability-correlate.md) — related
-- [Ethical concerns about AI did not reduce students' willingness to adopt AI-based learning despite students reporting strong ethical concerns](ethical-dissonance-ai-adoptability.md) — related
+- [Medical students' ethical concerns about AI were not associated with their willingness to adopt AI-based learning](ethical-dissonance-ai-adoptability.md) — related
 - [A tailored AI training course plus informed AI use significantly improved physicians' perceptions of AI accuracy, time efficiency, training value, and willingness to adopt AI](ai-training-improves-physician-perceptions-of-ai.md) — related
 - [Teachers' attitudes toward GenAI tools significantly predict their behavioural intention to integrate them](attitude-predicts-intention-genai.md) — related

@@ -47,5 +47,4 @@ This is the authors' interpretation offered in the Discussion, not a tested resu
 ## Related Claims
 - [Nursing and midwifery students show moderate knowledge (73.58%) of fluid monitoring in burn care, with Parkland formula calculation a marked weakness (28.4% correct)](nursing-students-moderate-knowledge-parkland-weakness.md) — related
 - [Most nursing and midwifery students had received no prior training in burn management or IV fluid resuscitation for burn patients](students-lacked-prior-burn-fluid-training.md) — related
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [Students report satisfactory self-reported practice (94.89%) in burn fluid monitoring, with rule-of-nines assessment the lowest-performed item (85.7%)](students-satisfactory-self-reported-practice-rule-of-nines-lowest.md) — related

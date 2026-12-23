@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tailored supportive and procedural information predicted faster scenario completion, with opposite effects on time to vital interventions (exploratory)
-description: Tailored supportive and procedural information predicted faster scenario completion, with opposite effects on time to vital interventions (exploratory)
+title: "Tailored supportive information predicted faster scenario completion and faster vital interventions, while tailored procedural information had no clear effect on either (exploratory)"
+description: "Tailored supportive information predicted faster scenario completion and faster vital interventions, while tailored procedural information had no clear effect on either (exploratory)"
 id: tailored-scaffolding-faster-scenario-completion
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Tailored supportive and procedural information predicted faster scenario completion, with opposite effects on time to vital interventions (exploratory)
+# Tailored supportive information predicted faster scenario completion and faster vital interventions, while tailored procedural information had no clear effect on either (exploratory)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Tailored supportive information decreased time to vital interventions while tailored procedural information slowed participants down. [→ Faber 2024](#faber-2024)
+`q2 i?` Tailored supportive information decreased time to vital interventions while the slowing estimated for tailored procedural information was not distinguishable from zero. [→ Faber 2024](#faber-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Faber, T. J. E., Dankbaar, M. E. W., van den Broek, W. W., Bruinink, L. J., Hoge
 
 `q2 · i?` · `causal · r2`
 
-The same exploratory models for time to vital interventions. Tailored supportive information "strongly decreased time to vital interventions" (β = -0.82) while tailored procedural information slowed participants (β = 0.32).
+The same exploratory models for time to vital interventions. Tailored supportive information "strongly decreased time to vital interventions" (β = -0.82) while the estimate for tailored procedural information pointed the other way but its interval includes zero (β = 0.32, 95% CI [-0.18 – 0.83]). For scenario completion time, supportive information shortened it (β = -90.57 s, 95% CI [-160.13 – -21.02]); the estimate for procedural information again includes zero (β = -36.76, 95% CI [-90.23 – 16.72]).
 
 > "Tailored supportive information strongly decreased time to vital interventions (β = -0.82, SE = 0.32, 95% CI [-1.45 – -0.19]) while tailored procedural information had a weaker opposite effect, slowing the participants down (β = 0.32, SE = 0.25, 95% CI [-0.18 – 0.83])."
 

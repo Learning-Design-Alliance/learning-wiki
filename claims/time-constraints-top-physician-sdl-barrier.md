@@ -9,13 +9,12 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-05
 recheck_by: 2023
 sources:
-  - id: dahn-j-2018
+  - id: jeong-d-2018
     resource: "https://doi.org/10.1097/ACM.0000000000002237"
-    title: "Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237"
-    author: Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S.
+    title: "Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237"
+    author: Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S.
     q: 3
     i: "?"
     kind: review
@@ -26,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
 
 ## Subclaims
-`q3 i?` The highest number of physician barriers was reported in the environmental context and resources domain, led by time constraints, alongside limited access to tools/programs, competing demands, cost, technological problems, and lack of faculty expertise in team training. [→ Dahn J 2018](#dahn-j-2018)
+`q3 i?` The highest number of physician barriers was reported in the environmental context and resources domain, led by time constraints, alongside limited access to tools/programs, competing demands, cost, technological problems, and lack of faculty expertise in team training. [→ Jeong D 2018](#jeong-d-2018)
 
 ## Evidence
 
-### Dahn J 2018
+### Jeong D 2018
 
-Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237
+Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237
 
 `q3 · i?` · `review · r2`
 
@@ -44,7 +43,7 @@ Review synthesis of the 17 articles (Table 3 frequencies); the discussion adds t
 > "the highest number of barriers was reported in the environmental context and resources domain; these included time constraints, limited access to tools/programs, competing demands/interests, cost, technological problems, and lack of faculty with expertise and experience in team training."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The citation reverses the first author's name: the article is by Dahn Jeong (Jeong D), not Dahn J.
 
 ## Related Claims
 - [Barriers and facilitators to SDL in CPD occur at five levels: individual, program, technological, environmental, and workplace/organizational](sdl-cpd-five-barrier-facilitator-levels.md) — related
@@ -56,8 +55,6 @@ Review synthesis of the 17 articles (Table 3 frequencies); the discussion adds t
 - [Item-level analysis identifies personal responsibility for learning as the top enabler and difficulty learning in a culturally diverse milieu as the top barrier to SDL](sdl-enablers-barriers-item-analysis.md) — related
 - [Six months after courses, reported barriers to behavior adoption mapped most often to the TDF domain of environmental context and resources, while facilitators mapped most often to beliefs about capabilities and skills](tdf-barriers-resources-facilitators-capabilities-skills.md) — related
 - [Imminent clinical skills examinations were the dominant incentive for SDL engagement, with students practising mainly equipment-dependent skills](imminent-exams-incentivise-sdl.md) — related
-- Polled MICA members who discontinued VW use most often cited lack of time, with avatar stigma and user-experience quality as additional factors — a narrower finding that bears on this claim
-- Clinician barriers to insomnia recognition in family practice fall mainly on the Knowledge, Skills, and Environmental Context and Resources domains — related
 - [The top five global challenges to IVE implementation were time and effort to develop VE, technology incompatibility, lack of incentives, political regulation, and lack of processes for curricular change](ive-top-five-global-implementation-challenges.md) — related
 - [Teacher role in team collaboration is the highest-impact factor for social skill development through IBL (88% relevance), with teacher preparedness and limited technology access as barriers](teacher-role-team-collaboration-highest-relevance.md) — related
 - [Time constraints are among the most frequently cited barriers to CPD implementation](cpd-time-constraints-barrier.md) — related

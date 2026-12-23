@@ -57,4 +57,4 @@ A revised group project approach optimized for remote delivery: every student fi
 -
 
 ## Key Sources
-- Daniel Howard and Mariel Meier (2020). Meeting Laboratory Course Learning Goals Remotely via Custom Home Experiment Kits. https://scholar.google.com/scholar?q=Meeting+Laboratory+Course+Learning+Goals+Remotely+via+Custom+Home+Experiment+Kits
+- Daniel Howard and Mariel Meier (2020). Meeting Laboratory Course Learning Goals Remotely via Custom Home Experiment Kits. [doi:10.1119/5.0021600](https://doi.org/10.1119/5.0021600)

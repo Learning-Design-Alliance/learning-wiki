@@ -45,4 +45,3 @@ The authors' concluding argument, offered without empirical data, is that gradua
 
 
 ## Related Claims
-- The article argues that universities could create a generalist graduate program, analogous to MD/PhD programs, in which PhD students complete five or more qualifying examinations across subjects. — related

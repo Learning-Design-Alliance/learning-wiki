@@ -48,4 +48,3 @@ Discussion section contrasts this student study with teacher-based eye-tracking 
 ## Related Claims
 - [Joint-display integration showed strong convergence on acceptability but partial divergence on usability, where the 4.13/5 rating contrasted with concerns about slow video uploads](medifeeding-joint-display-convergence-usability-divergence.md) — related
 - [Several teachers found the eBooks not user friendly, citing issues with images covering the text.](hero-elementary-ebooks-not-user-friendly-images-covering-text.md) — related
-- [All 10 secondary school students completed all 10 analysed authentic tasks on the Education Informatics Network portal](eba-students-100-task-success.md) — related

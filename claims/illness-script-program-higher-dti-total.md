@@ -70,5 +70,4 @@ Sensitivity analysis using a generalized linear model with normal distribution, 
 - [An eight-week illness script worksheet approach in flipped learning significantly improved preclinical students' total diagnostic thinking inventory scores](illness-script-worksheet-flipped-learning-improved-total-dti.md) — related
 - [Flexibility in thinking scores rose significantly from pre-test to post-test, while structure in memory subscale scores did not change significantly, in one group with no comparison group](ft-improved-sm-did-not-illness-script-flipped.md) — related
 - [Both high and low baseline-ability groups improved significantly, with larger raw gains in the low group but no statistically significant between-group difference](low-group-gained-more-than-high-group-dti.md) — related
-- Students rated the flipped illness script worksheet course positively overall (3.11 of 4), valuing peer learning and reasoning gains but citing time constraints — related
 - [Diagnostic Thinking Inventory for Optometry scores improved significantly after studying for the Clinical Diagnosis Assessment](dti-o-significant-improvement-after-cda.md) — related

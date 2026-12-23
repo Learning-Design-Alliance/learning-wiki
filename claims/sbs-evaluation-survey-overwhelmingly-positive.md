@@ -46,12 +46,8 @@ Anonymous end-of-semester evaluation with 21 closed-ended 5-point items and four
 
 ## Related Claims
 - [Buddies reported that the SBS scheme gave reassurance of not being alone and a friendly, non-intimidating learning environment](buddies-reported-reassurance-and-non-intimidating-environment.md) — related
-- Buddy Leaders reported consolidation of their own learning, developing networks, and improved team and leadership skills as benefits of leading SBS groups — related
-- After implementation of the SBS scheme, course withdrawal rates in Human Body 1 dropped for both internal and external students — related
-- At-risk first-year Bioscience students who participated in the Study Buddy Support scheme passed at a higher rate (72%) than at-risk students who did not participate (49%) — related
 - [About 63% of responding first-year students agreed the CRE course contributed to their ability to demonstrate initiative and self-direction in learning](cre-satisfaction-self-direction-agreement.md) — related
 - [Survey respondents' benefit reports did not differ significantly across the three course sessions](no-session-differences-in-responses.md) — related
 - [Students in one Physics First section predominantly reported liking Buddy Quizzes more than regular quizzes](buddy-quiz-student-feedback-predominantly-positive.md) — related
 - [Students evaluated the Learning Assistant role positively, with 88% agreeing LAs were valuable team members and 92% understanding and appreciating the role](positive-student-evaluations-of-las.md) — related
-- The Buddy Quiz was deployed twice weekly-scale in two Physics First sections without curving grades — related
 - [Students responded very positively to the course's content arrangement, with progression as the guiding design principle](progression-principle-well-received.md) — related

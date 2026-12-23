@@ -64,15 +64,12 @@ A countervailing comparison reported in the review's Table 6: on the photosynthe
 
 
 ## Related Claims
-- Guided inquiry learning yields higher fifth-grade science achievement than conventional teaching — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related
-- Guided inquiry's advantage over conventional teaching holds for reflective but not impulsive students — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
-- Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — related
 - [Guided inquiry learning produced higher science learning achievement than conventional teaching in fifth-grade science](guided-inquiry-beats-conventional-science-achievement.md) — a narrower finding that bears on this claim
 - [Guided inquiry significantly outperformed conventional teaching among reflective-style students (simple effect)](guided-inquiry-favors-reflective-simple-effect.md) — related
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related
 - [The three levels of inquiry sequence is more effective than conventional teaching for scientific reasoning overall](three-levels-inquiry-more-effective-than-conventional.md) — related
-- [Guided inquiry outperforms conventional learning on interpreting, exemplifying, inferring, and explaining indicators of concept understanding, but not on comparing](guided-inquiry-concept-indicators-null-comparing.md) — related
+- [A guided inquiry class scored higher than a conventional class on interpreting, exemplifying, inferring, and explaining physics concepts, but not significantly on comparing](guided-inquiry-concept-indicators-null-comparing.md) — related
 - [Conventional teacher-explanation learning produced the lowest gains in both science process skills and cognitive learning outcomes compared with the three inquiry-based models](conventional-learning-lowest-sps-and-cognitive-gains.md) — related

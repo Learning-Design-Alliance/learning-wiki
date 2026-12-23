@@ -42,7 +42,7 @@ Sign-test sensitivity analysis of the same paired confidence outcomes, based sol
 > "Among 155 nonzero score differences, 104 (67.1%) were increases, with an exact 95% binomial CI of 59.1%–74.4% and two‐sided p < 0.001."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article gives two different data-collection periods (1 October to 30 December 2025 in the design section, 1 March to 15 May 2026 in the ethics section), and the ethics approval letter (10 February 2026) postdates the first. The printed statistics are consistent.
 
 ## Related Claims
 - [Self-confidence questionnaire totals were higher after high-fidelity simulation than before it among 177 complete pairs](post-simulation-confidence-endorsement-increase-nursing-simulation.md) — related

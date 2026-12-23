@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Working memory moderates feedback effects: higher working memory children gain more from tutoring feedback and no feedback, but gains in the multiple-try condition are unrelated to working memory"
-description: "Working memory moderates feedback effects: higher working memory children gain more from tutoring feedback and no feedback, but gains in the multiple-try condition are unrelated to working memory"
+title: "Working memory moderates feedback effects: children with higher working memory gain more with no feedback and, marginally, with tutoring feedback, but gains in the multiple-try condition are unrelated to working memory"
+description: "Working memory moderates feedback effects: children with higher working memory gain more with no feedback and, marginally, with tutoring feedback, but gains in the multiple-try condition are unrelated to working memory"
 id: wm-moderates-feedback-effects-analogy
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-10
 sources:
   - id: stevenson-2017
     resource: "https://doi.org/10.1007/s40593-016-0129-5"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Working memory moderates feedback effects: higher working memory children gain more from tutoring feedback and no feedback, but gains in the multiple-try condition are unrelated to working memory
+# Working memory moderates feedback effects: children with higher working memory gain more with no feedback and, marginally, with tutoring feedback, but gains in the multiple-try condition are unrelated to working memory
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A significant three-way interaction between working memory, feedback condition, and pretest-to-posttest progression: higher WM scores were (marginally) related to larger gains in the ITF and NF conditions, while the effect of feedback did not differ by WM level in the MTF condition. [→ Stevenson 2017](#stevenson-2017)
@@ -49,7 +48,7 @@ Model M2 in the explanatory IRT analysis, run on the 738 of the study's 999 chil
 - [Working Memory](../learner-variables/working-memory.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, especially with tutoring feedback](non-analogical-reasoners-gain-more-feedback.md) — related
+- [Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, with a marginally larger difference under tutoring feedback](non-analogical-reasoners-gain-more-feedback.md) — related
 - [Interactive tutoring feedback leads to greater progression in children's analogy solving than multiple-try feedback, which is more effective than no feedback](tutoring-feedback-greatest-analogy-gains-children.md) — related
 - [Working memory capacity is related to initial analogical reasoning ability in children](wm-related-initial-analogy-ability.md) — related
 - [Math performance improved from pretest to posttest in all conditions, with no condition differences in progression](math-gains-all-conditions-no-condition-differences.md) — related

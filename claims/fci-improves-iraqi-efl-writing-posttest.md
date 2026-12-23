@@ -66,26 +66,20 @@ Descriptive statistics (Table 2) for the same quasi-experiment show the experime
 
 
 ## Related Claims
-- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
-- Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability — related
 - [Iraqi EFL learners reported infrastructure, technology, and social barriers to flipped classroom implementation](fci-implementation-barriers-iraq.md) — related
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
-- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
 - [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
-- Descriptive means showed a small decrease in the flipped group's scores and a small increase in the control group's scores — reports the opposite
 - [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
 - [Flipped classroom instruction produces higher functional writing skills than traditional teaching among third-year ESP business majors](flipped-classroom-improves-functional-writing-esp-business-majors.md) — related
 - [Experimental-group students' achievement scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-achievement-gain.md) — related
 - [Students taught by a teacher with no flipped-learning experience showed statistically significant improvements in EFL composition writing proficiency over a 15-week flipped course](flipped-learning-significant-writing-gains-nfe-group.md) — related
 - [Posttest writing means favored the discussion group descriptively but the difference was not statistically significant](posttest-descriptive-means-not-significant.md) — related
 - [Wiki-based instruction improved business writing more than traditional instruction among 60 second-year Business Administration EFL students at one Saudi university](wikis-improve-business-writing-skills-efl.md) — related
-- Contextual teaching and learning produces higher argumentative writing scores than non-contextual instruction in university students — related
 - [Prior EFL flipped-classroom studies report positive but partly non-significant performance effects](prior-flipped-efl-studies-mixed-performance-evidence.md) — related
-- In the experimental stage, FCM was implemented with 64 teacher candidates in a pretest–posttest control-group quasi-experimental design — related
-- [A project-based flipped learning model raised translation competence test scores in a Business English Translation course over one 16-week semester](flipped-translation-competence-posttest-gain.md) — related
+- [A class taught with a project-based flipped model averaged higher on a Business English translation test than a traditionally taught class after one 16-week semester (84.4 vs 79.8)](flipped-translation-competence-posttest-gain.md) — related
 - [Interactive learning technologies produced greater gains in foreign language communicative competence than traditional instruction in a 54-student quasi-experiment](interactive-technologies-greater-flcc-gains-kfu.md) — related
 - [Egyptian EFL students' listening comprehension scores rose from pre-test to post-test in a one-group pre-posttest study of the flipped classroom model](flipped-classroom-improves-efl-listening-comprehension.md) — related
 - [Both groups improved significantly from pretest to posttest, but improvement was significantly greater in the flipped classroom condition](flipped-rct-greater-within-group-gain.md) — related
@@ -105,11 +99,11 @@ Descriptive statistics (Table 2) for the same quasi-experiment show the experime
 - [Flipped classroom implementation improves grade 9 students' Math achievement but not Science, English or IT achievement](fc-improves-math-not-other-subjects.md) — related
 - [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — related
 - [WeChat Public Platform-based instruction yields significantly higher Business English Writing post-test scores than traditional instruction for Chinese EFL undergraduates](wechat-wpp-improves-bew-posttest-performance.md) — related
-- [Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not](flipped-efl-listening-significant-gain.md) — related
+- [EFL listening scores rose significantly in the flipped classroom group but not in the active-learning group, though the groups' adjusted means overlapped](flipped-efl-listening-significant-gain.md) — related
 - [Flipped BBCALL participants made statistically outstanding progress in reading comprehension compared with non-flipped participants (d = 0.55)](cl-flipped-bbcall-reading-comprehension-outperformance.md) — related
-- [Flipped classroom produced significantly higher English proficiency than traditional teacher-centered teaching in first-year Chinese pre-service teachers](flipped-classroom-main-effect-english-proficiency.md) — related
-- [The online pre-reading flipped format (Format B) produced significantly higher reading comprehension outcomes than the in-class pre-reading format (Format A)](format-b-online-prereading-outperformed-format-a.md) — related
+- [First-year Chinese pre-service teachers in a flipped classroom scored significantly higher on an English proficiency post-test than those in a traditional teacher-centered classroom](flipped-classroom-main-effect-english-proficiency.md) — related
+- [EFL students taught with online pre-reading (Format B) had higher reading comprehension scores than a non-randomised group taught with in-class pre-reading (Format A)](format-b-online-prereading-outperformed-format-a.md) — related
 - [Urban pre-service teachers significantly outperformed their urban peers in the traditional classroom under the flipped approach, while rural pre-service teachers showed no significant difference between approaches](urban-benefit-flipped-rural-no-difference.md) — related
-- [The flipped classroom strategy significantly increased motivation to learn mathematics among 9th-grade female students compared with traditional instruction](fcs-motivation-9th-grade-female-amman.md) — related
+- [9th-grade female students in a flipped mathematics class reported higher motivation to learn mathematics than a class taught traditionally](fcs-motivation-9th-grade-female-amman.md) — related
 - [ChatBot-assisted instruction improved EFL students' writing proficiency more than traditional writing instruction, with post-test scores rising from 55.84 to 88.92](chatbot-assisted-instruction-improves-efl-writing-proficiency.md) — related
 - [An AI–VR enhanced flipped classroom improves English achievement in primary EFL learners more than a traditional video-based flipped classroom](ai-vr-flipped-classroom-achievement-gains.md) — related

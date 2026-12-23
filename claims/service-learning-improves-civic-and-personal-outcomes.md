@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-23
 sources:
   - id: naval-2022
     resource: "https://doi.org/10.3390/educsci12040240"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in integrated quality projects using service-learning reported improvements in self-efﬁcacy, self-esteem, positive attitudes towards school, and increased community-participation behaviors. [→ Naval 2022](#naval-2022)
@@ -57,7 +56,7 @@ Naval, C.; Villacís, J.L.; Ibarrola-García, S. (2022). The Transversality of C
 
 `q2 · i?` · `theoretical · r2`
 
-A second reviewed finding attributes greater social responsibility, community awareness, teamwork skills, and peer cohesion to participation in well-deﬁned projects with structured activities promoting democratic values. Reported second-hand; no effect sizes printed.
+A second reviewed finding reports greater social responsibility, community awareness, teamwork skills and commitment to the community among students in service-learning projects; the article separately credits well-deﬁned projects with structured activities promoting democratic values with favoring cohesion between peers. Reported second-hand; no effect sizes printed.
 
 > "Students also showed greater social responsibility, community awareness, teamwork skills, commitment to their community, self-esteem, and personal satisfaction [41]. At the same time, participation in well-deﬁned projects, with structured activities promoting democratic values, has been shown to favor cohesion and relationship between peers"
 
@@ -83,7 +82,6 @@ A second reviewed finding attributes greater social responsibility, community aw
 - [Project-based learning improves achievement](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](cooperation-versus-individualistic-effort-outcomes.md) — related
 - [Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — related
-- Properly conducted LRE programs can reduce delinquent tendencies and improve citizenship attitudes — related
 - [Conflict and antagonism with community partners negatively correlate with social justice and diversity attitudes](community-partner-conflict-negatively-correlates-social-justice.md) — related
 - [Positive relationships with professors, community partners, and peer mentors are associated with increased intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
 - [Professor-student relationship quality correlates with multiple civic engagement outcomes in both directions](professor-relationship-quality-civic-engagement-bidirectional.md) — related

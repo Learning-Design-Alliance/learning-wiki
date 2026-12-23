@@ -46,4 +46,4 @@ Paired analysis of group prompting counts across the two same-day encounters; si
 
 ## Related Claims
 - [The video-prior cohort required fewer facilitator prompts than the video-between cohort in both simulations](video-prior-fewer-prompts.md) — related
-- [Video instruction between simulations improved SPE-2 total performance, driven by the HPI subcategory, while the video-prior cohort showed no significant change](video-between-spe2-improvement-hpi.md) — related
+- [The cohort shown a video between simulations scored higher in SPE-2 than in SPE-1, mainly in HPI, while the video-prior cohort did not change significantly and the two cohorts did not differ significantly in SPE-2](video-between-spe2-improvement-hpi.md) — related

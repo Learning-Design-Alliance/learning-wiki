@@ -46,11 +46,9 @@ The executive summary's framing paragraph reports national prevalence figures, a
 
 
 ## Related Claims
-- The 2013 SCS report also covers gangs, weapons, drugs, alcohol, bullying, cyberbullying, and avoidance behaviors at school — related
 - [Peer programs, including cooperative learning strategies, were concluded to be the single most effective school-based approach for reducing youth alcohol and drug use](peer-programs-most-effective-drug-use-prevention.md) — related
 - [Recovery high school attendance may improve absenteeism, abstinence, and reduce marijuana and other drug use, based on a single quasi‐experimental study with serious risk of bias](rhs-improves-absenteeism-abstinence-drug-use-single-qed.md) — related
 - [Recovery high schools were no better or worse than comparison high schools on grade point average, truancy, or alcohol use in the single included study](rhs-no-difference-gpa-truancy-alcohol.md) — related
 - [Mandatory-random student drug testing reduces high school students' reported past-30-day substance use relative to schools without MRSDT](mrsdt-reduces-past-30-day-substance-use.md) — related
 - [No school-based intervention model for students already using substances was found: all examined models were preventive or protective in approach](no-corrective-school-substance-model-exists.md) — related
-- Stressful life events were highly prevalent in this suburban sample, exceeding national prevalence estimates — related
 - [Bullying victimization shows probable causal association with tobacco and illicit drug use, but mixed evidence for alcohol use](bullying-victimization-substance-use-probable.md) — related

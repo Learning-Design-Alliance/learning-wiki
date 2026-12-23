@@ -48,9 +48,6 @@ The review attributes this to Carson (2003), who gives five points explaining MI
 
 
 ## Related Claims
-- A large psychometric data review supports a hierarchical model of intelligence headed by g, which MI theory does not fit — related
-- Gardner never laid down a detailed plan for applying MI theory in schools, and classroom implementations operate independently of him — related
-- A century of psychometric data consistently shows performances on intellectual tests are correlated, which MI must account for — related
 - [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — related
 - [The Theory of Multiple Intelligences is weak in stressing science and social sciences as fields of talent, and existing subject categories could nurture pupils' talents](multiple-intelligences-weak-on-science-talent.md) — related
 - [Children scoring highly on one intelligence tend to score highly on others, consistent with general intelligence](high-scorers-across-intelligences-support-g.md) — related

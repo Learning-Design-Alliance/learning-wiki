@@ -46,7 +46,7 @@ Quasi-experimental comparison of MUSIC Inventory responses between Fall 2025 (n 
 
 ## Related Claims
 - [High implementation of trauma-engaged practices was associated with higher elementary students' caring-others perceptions](implementation-associated-elementary-caring-others.md) — related
-- [Office hours attendance and Piazza posting declined over prior semesters and rose in Fall 2025 when LLMs and retakes were allowed](help-seeking-decline-then-rise-dura-semester.md) — related
+- [In one CS2 course, office hours visits fell over prior semesters and partly recovered in Fall 2025, when LLMs and test retakes were allowed, while Piazza posting stayed near its low](help-seeking-decline-then-rise-dura-semester.md) — related
 - [Alternative grading practices with retakes strengthened students' feelings of relatedness to instructors, while rigid traditional grading harmed them](quiz-retakes-increase-relatedness.md) — related
 - [End-of-year course evaluations showed student satisfaction did not diminish after GAI integration, with a 1 sigma increase versus the prior non-GAI year](course-evaluations-unchanged-after-gai-integration.md) — related
-- [The AI upgrade shifted top-ranked help-seeking from classmates (2024) to experimenting on one's own (2025), with online-resource and AI consultation rising and instructor help falling to last place](a3-help-seeking-shift-toward-autonomy.md) — related
+- [The cohort with upgraded AI tools (2025) ranked experimenting on one's own first for help-seeking, where the 2024 cohort ranked classmates first; online resources and AI ranked higher and the instructor last](a3-help-seeking-shift-toward-autonomy.md) — related

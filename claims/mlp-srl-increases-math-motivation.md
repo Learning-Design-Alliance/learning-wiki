@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An eight-week MLP-SRL intervention significantly increases high school students’ mathematics motivation relative to a control group
-description: An eight-week MLP-SRL intervention significantly increases high school students’ mathematics motivation relative to a control group
+title: "High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in mathematics motivation than a comparison class"
+description: "High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in mathematics motivation than a comparison class"
 id: mlp-srl-increases-math-motivation
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# An eight-week MLP-SRL intervention significantly increases high school students’ mathematics motivation relative to a control group
+# High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in mathematics motivation than a comparison class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
@@ -65,8 +65,8 @@ Simple main effects for motivation in the same mixed ANOVA. The experimental gro
 
 
 ## Related Claims
-- [An eight-week MLP-SRL intervention significantly increases high school students’ attitudes toward mathematics relative to a control group](mlp-srl-increases-math-attitude.md) — related
-- [An eight-week MLP-SRL intervention significantly increases high school students’ self-regulation scores relative to a control group following the existing curriculum](mlp-srl-increases-self-regulation.md) — related
+- [High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in attitudes toward mathematics than a comparison class](mlp-srl-increases-math-attitude.md) — related
+- [High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in self-regulation than a comparison class following the existing curriculum](mlp-srl-increases-self-regulation.md) — related
 - [Students in the MLP-SRL program reported reduced mathematics anxiety and more positive feelings toward mathematics](mlp-srl-reduced-math-anxiety-reports.md) — related
 - [Students in the MLP-SRL program reported improved metacognitive monitoring and more realistic time planning](mlp-srl-metacognitive-monitoring-gains.md) — related
 - [Students reported transferring goal setting and error analysis strategies from the MLP-SRL math program to other school subjects and daily life](mlp-srl-strategy-transfer-science.md) — related

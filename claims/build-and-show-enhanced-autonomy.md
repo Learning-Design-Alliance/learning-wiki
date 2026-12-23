@@ -46,4 +46,4 @@ The editorial reports, citing Yeh and Lan, a 4-month study in which 29 fifth gra
 
 ## Related Claims
 - [Virtual-world teaching shifts perceived classroom power, with students becoming more independent than in face-to-face contexts.](vw-teaching-shifts-power-toward-student-autonomy.md) — a broader claim this one bears on
-- [Situational comic play creation improved elementary students' English performance and expressed learning autonomy](comic-drama-creation-improved-english-autonomy.md) — related
+- [Fifth graders in classes that created situational comic plays outperformed a conventionally taught class in English and reported greater learning autonomy](comic-drama-creation-improved-english-autonomy.md) — related

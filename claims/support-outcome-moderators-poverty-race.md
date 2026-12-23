@@ -64,7 +64,6 @@ Moderation analysis interacting support changes with a race indicator (≥ 20% B
 
 
 ## Related Claims
-- Most schools improved attendance and academic benchmarks from 2021-2022 to 2022-2023 — related
 - [Increases in MHC referrals are associated with improvements in the percentage of high school students on-track with A-G requirements](mhc-referrals-ag-ontrack-association.md) — related
 - [Increases in individual mental health supports, MHC referrals, and attendance counseling are associated with improvements in school-wide average attendance rate](mhwb-support-increases-attendance-association.md) — related
 - [District support for principals’ continuous improvement varies by school poverty and racial composition](district-support-varies-school-characteristics.md) — related

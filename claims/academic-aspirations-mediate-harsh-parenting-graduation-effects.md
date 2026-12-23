@@ -72,4 +72,3 @@ Table 5 mediational models; the article also reports emotional rejection mediate
 - [Higher academic aspirations in late adolescence raise immigrant youths' odds of college graduation by roughly 2.2 to 2.3 times](academic-aspirations-raise-college-graduation-odds.md) — related
 - [Parental emotional rejection in early adolescence significantly and negatively predicts successful college graduation of immigrant youths in young adulthood](parental-emotional-rejection-lowers-college-graduation.md) — related
 - [Parental hostility in early adolescence significantly and negatively predicts successful college graduation of immigrant youths in young adulthood](parental-hostility-lowers-immigrant-youth-college-graduation.md) — related
-- Family composition, parental SES, school type, and school location consistently predict immigrant youths' college graduation and academic aspirations — related

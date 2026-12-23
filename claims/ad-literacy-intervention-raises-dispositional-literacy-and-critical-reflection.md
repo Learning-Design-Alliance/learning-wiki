@@ -50,5 +50,5 @@ Three-level between-subjects experiment (control vs. informational booklet vs. s
 - [Academic and Critical Literacy](../learner-variables/academic-and-critical-literacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The serious mini-game platform increased adolescents' flow experience more than an informational booklet, which in turn raised enjoyment and perceived learning](mini-game-platform-raises-flow-enjoyment-perceived-learning.md) — related
-- [Perceived learning from the mini-game platform increased adolescents' motivation to critically reflect on advertising and to interact with the learning materials](perceived-learning-raises-motivations.md) — related
+- [The serious mini-game platform increased adolescents' flow more than an informational booklet, but did not significantly raise enjoyment or perceived learning except indirectly through flow](mini-game-platform-raises-flow-enjoyment-perceived-learning.md) — related
+- [Adolescents who felt they had learned more from an advertising literacy intervention reported more motivation to critically reflect on advertising and to interact with the learning materials](perceived-learning-raises-motivations.md) — related

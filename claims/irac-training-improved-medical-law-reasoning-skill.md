@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "IRAC-based education significantly improved residents' total scenario-based medical law reasoning skill scores versus controls"
-description: "IRAC-based education significantly improved residents' total scenario-based medical law reasoning skill scores versus controls"
+title: "Residents who took IRAC-based medical law training gained significantly more on a scenario-based medical law reasoning test than a non-randomized control group"
+description: "Residents who took IRAC-based medical law training gained significantly more on a scenario-based medical law reasoning test than a non-randomized control group"
 id: irac-training-improved-medical-law-reasoning-skill
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# IRAC-based education significantly improved residents' total scenario-based medical law reasoning skill scores versus controls
+# Residents who took IRAC-based medical law training gained significantly more on a scenario-based medical law reasoning test than a non-randomized control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` The intervention group improved total medical law reasoning skill change scores significantly more than controls, Hedges' g = 2.77. [→ Mohammad Abdi 2026](#mohammad-abdi-2026)
+`q2 i3` The self-selected intervention group had significantly larger gains in total medical law reasoning skill scores than non-randomized controls, Hedges' g = 2.77. [→ Mohammad Abdi 2026](#mohammad-abdi-2026)
 
 ## Evidence
 
@@ -60,8 +60,7 @@ Posttest results section: all skill subscales and total score favored the interv
 > "At posttest, the intervention group had significantly higher scores than the control group for all skill subscales and the total skill score"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7's subgroup statistics cannot be right: for skill it prints t = -1.647 with P = 0.211 (18 vs 9 residents gives P of about 0.11), and the printed means and SDs give t of about -0.7; for attitude t = 0.787 is printed with P = 0.383 (about 0.44). The main results are consistent.
 
 ## Related Claims
-- [IRAC-based medical law education significantly improved residents' total attitude toward medical law reasoning versus a non-randomized control group](irac-training-improved-medical-law-attitude.md) — related
-- [Control-group residents showed no significant change in total attitude or total skill scores under routine training](routine-training-no-change-medical-law-reasoning.md) — related
+- [Residents who took IRAC-based medical law training gained significantly more on self-reported attitude toward medical law reasoning than a non-randomized control group](irac-training-improved-medical-law-attitude.md) — related

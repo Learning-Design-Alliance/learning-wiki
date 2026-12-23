@@ -43,7 +43,7 @@ Same quasi-experimental MANOVA study (64 students, control vs. experimental grou
 
 
 ## Related Claims
-- [Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ critical thinking skills compared with conventional materials](tee-cultural-materials-improve-critical-thinking.md) — related
-- [The culturally integrated TEE-model teaching materials had a statistically significant simultaneous (multivariate) effect on critical thinking and cultural literacy](tee-materials-simultaneous-manova-effect.md) — related
+- [Junior secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials scored higher on critical thinking than students taught with conventional materials](tee-cultural-materials-improve-critical-thinking.md) — related
+- [Students taught with culturally integrated TEE-model materials and students taught with conventional materials differed significantly on tested critical thinking and self-reported cultural literacy taken together](tee-materials-simultaneous-manova-effect.md) — related
 - [Male secondary students showed higher cultural literacy N-gain than female students in both experimental and control groups](gender-gap-cultural-literacy-n-gain.md) — related
 - [Male secondary students showed higher critical thinking N-gain than female students in both experimental and control groups](gender-gap-critical-thinking-n-gain.md) — related

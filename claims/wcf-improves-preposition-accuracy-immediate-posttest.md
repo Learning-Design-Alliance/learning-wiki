@@ -48,13 +48,12 @@ Quasi-experiment with 25 experimental and 25 control students in intact classes;
 ## Related Claims
 - [Most students judge written corrective feedback alone insufficient and want accompanying metalinguistic explanation](wcf-alone-insufficient-need-metalinguistic-explanation.md) — related
 - [Preposition accuracy gains from written corrective feedback are retained two weeks after treatment](wcf-gains-retained-delayed-posttest.md) — related
-- [Metalinguistic feedback outperforms recasts on the immediate post-test, but the two do not differ significantly on the delayed post-test](metalinguistic-beats-recasts-immediate-not-delayed.md) — related
+- [In a study of four intact EFL classes, the class given metalinguistic feedback outscored the class given recasts on an immediate wh-question grammaticality test, but not significantly on the delayed test](metalinguistic-beats-recasts-immediate-not-delayed.md) — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [Child EFL learners receiving recasts in task-based lessons improve their production of third person singular -s from pretest to posttest, in a study with no no-recast comparison group](recasts-facilitate-child-efl-third-person-s-development.md) — related
-- [Metalinguistic feedback and recasts, but not clarification requests, significantly improve Iranian EFL learners' wh-question performance on an immediate post-test](metalinguistic-recasts-effective-immediate-wh-questions.md) — related
+- [Iranian EFL classes given metalinguistic feedback or recasts scored higher than a control class on an immediate wh-question grammaticality test, while a class given clarification requests did not](metalinguistic-recasts-effective-immediate-wh-questions.md) — related
 - [Planned focus on form via corrective feedback on simple past tense errors improves Iranian EFL learners' oral accuracy by the final treatment session](planned-focus-on-form-improves-oral-accuracy-session-six.md) — related
 - [Metalinguistic feedback's gains on wh-question performance decline over a ten-day delay while recast gains hold, leaving the two no different](recasts-more-enduring-than-metalinguistic-feedback.md) — related
 - [Delayed explicit and metalinguistic feedback outperforms no feedback on oral accuracy in the final session (p = .044)](delayed-explicit-metalinguistic-feedback-outperforms-no-feedback.md) — related
-- Explicit form focus instruction with metalinguistic corrective feedback significantly improves adult ESL learners' explicit grammatical knowledge — related
 - [Accuracy gains from unfocused WCF during revision do not extend to a new piece of writing after a one-month interval at the elementary level](unfocused-wcf-gains-do-not-extend-to-delayed-posttest.md) — related
 - [Incidental focus on form has no effect on the accuracy of prepositions](incidental-fof-no-effect-on-prepositions.md) — related

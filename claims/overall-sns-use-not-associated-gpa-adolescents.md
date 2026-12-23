@@ -48,5 +48,4 @@ Cross-sectional analysis of 583 adolescents from the EHDLA study using robust ge
 - [Higher addictive behaviors related to social network use are significantly associated with lower GPA in adolescents](sns-addictive-behaviors-lower-gpa-adolescents.md) — related
 - [Instagram, Snapchat, and Facebook use, but not TikTok, Twitter, or WhatsApp use, are significantly negatively associated with adolescent GPA](platform-specific-sns-use-gpa-associations.md) — related
 - [Social networking use relates to GPA differently by user profile: engaged users show higher GPA, addicted users lower](sns-user-profile-gpa-moderation-qatar.md) — related
-- Social network characteristics show no statistically significant associations with sleep patterns, though students with larger networks consistently slept slightly less — related
 - [Meta-analyses find SNS use weakly associated with higher adolescent ill-being, with effect sizes ranging from very small to moderate (r = .05 to r = .17)](sns-use-weak-ill-being-association-meta-analyses.md) — related

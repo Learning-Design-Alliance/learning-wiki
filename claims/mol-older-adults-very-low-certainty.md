@@ -64,5 +64,5 @@ Risk-of-bias assessment of the review's older-adult effectiveness experiments fo
 
 
 ## Related Claims
-- [The method of loci shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88)](mol-large-effect-immediate-serial-recall-adults.md) — related
+- [A meta-analysis found a large pooled effect of the method of loci on immediate serial recall compared with rehearsal in adults (d = 0.88), but with strong publication bias and small-study effects](mol-large-effect-immediate-serial-recall-adults.md) — related
 - [About 89.2% of experiments on MoL effectiveness in young adults have a high risk of bias, and GRADE rates this evidence very low certainty](mol-young-adults-high-risk-of-bias.md) — related

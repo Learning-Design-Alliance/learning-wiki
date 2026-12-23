@@ -64,5 +64,4 @@ The individual think-aloud sessions with five junior oncologists produced the op
 
 
 ## Related Claims
-- In individual user testing, four of five junior oncologists expressed a willingness to use a digital training tool to acquire information-provision skills — related
 - [Video-based peer feedback and expert coaching were valued features of the digital training prototypes, with privacy safeguards and expert involvement recommended](video-peer-feedback-and-expert-coaching-valued.md) — related

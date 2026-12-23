@@ -45,9 +45,6 @@ Fine-tuning experiment comparing the ZPD-based curriculum against a random basel
 
 
 ## Related Claims
-- Early in fine-tuning, strategies exposing difficult examples (D2E, PME, PMD, SMD) show a clear accuracy advantage at the first checkpoint on SST-2 — related
-- Selective ICL (SELICL), applying demonstrations only to predicted-ZPD queries, dominates full ICL for 6 of 8 LLaMA models on the accuracy-cost trade-off — related
 - [A fine-tuned 8B model outperforms a zero-shot LLaMA-70B baseline on context-dependent components like Evidence and Conclusion, though the 70B excels on self-contained components like Position](fine-tuned-8b-outperforms-70b-on-context-dependent-components.md) — related
-- Query difficulty under direct prompting and in-context learnability are not always aligned: positive Pearson correlations on GSM8K but negative correlations on EZStance — related
 - [Sequential curriculum fine-tuning yields the strongest overall AES performance, achieving the highest or tied-for-highest F1 on Claim, Evidence, and Conclusion](sequential-curriculum-strongest-aes-performance.md) — related
 - [ZPDs of different LLMs differ significantly: Z✗→✓ and Z✗→✗ examples overlap little across models while Z✓ examples are largely shared](zpd-overlap-low-across-models.md) — related

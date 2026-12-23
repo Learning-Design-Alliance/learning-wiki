@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual patient design-variant comparisons rarely show significant differences, with feedback and scaffolding exceptions
-description: Virtual patient design-variant comparisons rarely show significant differences, with feedback and scaffolding exceptions
+title: "Virtual patient design variants rarely differed in knowledge outcomes (1 of 8 studies), while 3 of 4 studies found a design difference in skills outcomes"
+description: "Virtual patient design variants rarely differed in knowledge outcomes (1 of 8 studies), while 3 of 4 studies found a design difference in skills outcomes"
 id: vp-design-variants-mostly-null
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 3
 ---
 
-# Virtual patient design-variant comparisons rarely show significant differences, with feedback and scaffolding exceptions
+# Virtual patient design variants rarely differed in knowledge outcomes (1 of 8 studies), while 3 of 4 studies found a design difference in skills outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Most comparisons of virtual patient design variants (linear vs branched, scaffolded vs not, worked vs unworked, spaced vs nonspaced, solving vs constructing) showed no significant differences in knowledge or skills outcomes. [→ Kononowicz AA 2019](#kononowicz-aa-2019)
-`q2 i?` Exceptions: empathic human feedback improved communication skills (P<.03), narrative design beat problem-solving for communication skills (P=.03), and representational scaffolding improved diagnostic efficiency (P=.045). [→ Kononowicz AA 2019 (2)](#kononowicz-aa-2019-2)
+`q2 i?` Most comparisons of virtual patient design variants (linear vs branched, scaffolded vs not, worked vs unworked, spaced vs nonspaced, solving vs constructing) showed no significant differences in knowledge outcomes; one of eight studies did. [→ Kononowicz AA 2019](#kononowicz-aa-2019)
+`q2 i?` In skills outcomes three of four studies found a difference: empathic human feedback improved communication skills (P<.03), narrative design beat problem-solving for communication skills (P=.03), and representational scaffolding improved diagnostic efficiency (P=.045). [→ Kononowicz AA 2019 (2)](#kononowicz-aa-2019-2)
 
 ## Evidence
 
@@ -69,7 +69,6 @@ Skills-domain design comparisons: human empathic feedback and narrative structur
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related
 - [Related-case overlap between MedGame Bench train and test splits shows no significant performance difference](no-related-case-overlap-inflation-medgame-bench.md) — a narrower finding that bears on this claim
 - [AI-generated virtual patients in HPE are used mainly for teaching and learning communication skills, diagnostic reasoning and management reasoning, with assessment a minority use case](ai-virtual-patients-hpe-use-case-range.md) — related
-- Outcome evaluation of AI-generated virtual patients in HPE is concentrated at Kirkpatrick level 1, with no studies reporting level 3 or 4 outcomes — related
 - [In the Harris RCT, neither e-learning strategy improved substance abuse management outcomes versus no training](harris-rct-no-p-csat-difference.md) — related
 - [Evidence comparing virtual patient design variants is too sparse to give clear recommendations, with only isolated significant design effects](vp-design-variants-insufficient-evidence.md) — possibly the same claim (merge candidate)
 - [Interactivity level in virtual patients is related to the navigation model, with branching allowing the highest level](vp-authenticity-interactivity-feedback.md) — related

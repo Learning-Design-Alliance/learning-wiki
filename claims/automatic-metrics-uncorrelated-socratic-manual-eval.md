@@ -56,5 +56,4 @@ Automatic evaluation over the full benchmark using bipartite maximum matching (E
 - [GPT-4 (CoT) prompting achieves the highest recall but the lowest F1 score among GPT baselines because most of its generated questions do not match ground truth](gpt4-cot-highest-recall-lowest-f1.md) — related
 - [High-utility questions are weakly related to exam-question similarity and Bloom's cognitive depth, suggesting they are not paraphrases of exam questions](high-utility-questions-not-exam-paraphrases.md) — related
 - [Generated content averaged BLEU 0.688, cultural relevance 4.4/5 and fluency 4.2/5 across tested African languages, with isiZulu highest and Amharic lowest](multilingual-quality-african-languages.md) — related
-- NLP metrics indicate the chatbot's response quality reached BLEU 75% and ROUGE-L 82% — related
 - [The Ukrainian-T5-based chatbot achieved high automated and human-evaluated response quality in deployed use](ukrainian-chatbot-high-response-quality.md) — reports the opposite

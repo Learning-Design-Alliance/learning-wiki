@@ -46,9 +46,7 @@ In the same micro-randomized trial, a "categorical rubric to rate plan quality" 
 
 
 ## Related Claims
-- Evening planning prompts increased fifth- and sixth-graders' likelihood of studying with a vocabulary learning app the next day — related
 - [Transformative feedback on planning improved next-day planning in exploratory analyses](transformative-planning-feedback-next-day-planning.md) — related
-- A micro-randomized trial tested the within-person effect of a mobile planning intervention on children's app engagement over 42 days — related
 - [Confirmative and transformative feedback predicted better next-day SRL, whereas informative feedback largely did not](feedback-type-differential-next-day-effects.md) — related
 - [In two studies of children aged 10–12 and 9–13, students were more likely to study vocabulary on days they received a mobile-app study reminder than on days they did not](reminder-days-boost-same-day-study-probability.md) — related
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on

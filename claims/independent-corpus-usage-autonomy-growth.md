@@ -44,7 +44,7 @@ Corpus usage log analysis across early, mid, and late intervention stages (Table
 
 ## Related Claims
 - [Lower-proficiency learners showed proportionally higher growth rates than high achievers from pre-test to post-test in a single-group pre-post study with no comparison group](compensatory-effect-lower-proficiency-learners.md) — related
-- [Corpus engagement behaviors—self-correction frequency, complex query ratio, and independent usage—correlated with specific writing subskill gains](engagement-behaviors-subskill-gain-correlations.md) — related
+- [Corpus engagement behaviors (self-correction frequency, complex query ratio, and independent usage) correlated positively with writing improvement in one group of 47 learners](engagement-behaviors-subskill-gain-correlations.md) — related
 - [Student utterances requiring instructional scaffolding rose from about 16.1% early in the consultation to about 34.8% late](scaffolding-need-rises-late-consultation.md) — reports the opposite
 - [The IW-supported group needed less teacher scaffolding in the late problem-solving stage, where nurse and instructor discourse decreased, while scaffolding increased from early to late stage in the TW condition](iw-group-less-late-stage-scaffolding.md) — related
 - [Within a single LLM session, students' help-seeking shifts toward answer- and verification-seeking while explicit self-regulation modestly increases](within-session-hs-shifts-toward-closure-srl-increases.md) — related

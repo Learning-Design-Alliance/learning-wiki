@@ -53,4 +53,3 @@ Review synthesis of the high-fidelity simulator studies; the review reports this
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related
 - [Blind OSATS global rating scoring of simulator sessions showed high interrater agreement between two expert observers](osats-high-interrater-agreement-bg-pdt-simulator.md) — related
 - [Checklist scores converge strongly with Global Rating Scale ratings (ρ = 0.838; ρ = 0.794 between independent raters)](checklist-grs-convergent-validity-rho.md) — related
-- ANTS and MHPTS show high inter-rater reliability for video-based CRM assessment of pediatric resuscitation simulations (ICC 0.83 and 0.79) — related

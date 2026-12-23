@@ -47,4 +47,4 @@ Cross-study comparison summarized in Table 6 of spoken self-explanation frequenc
 ## Related Claims
 - [The amount of self-explanation correlated with deep (Integration) learning, most strongly for the upper quartile of explainers](self-explanation-amount-correlates-with-integration-learning.md) — related
 - [Spontaneous typed self-explaining produced no learning advantage over a time-controlled read-only condition](no-learning-benefit-spontaneous-typed-self-explaining.md) — related
-- [Content-free prompting increased typed self-explanations and both prompted groups improved their vocabularies](prompting-increases-typed-self-explanation-and-learning.md) — related
+- [Prompted students typed more self-explanations than unprompted students in a separate experiment, and both prompted groups scored higher on vocabulary after the session than before](prompting-increases-typed-self-explanation-and-learning.md) — related

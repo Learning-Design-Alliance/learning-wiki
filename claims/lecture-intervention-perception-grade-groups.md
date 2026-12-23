@@ -66,6 +66,4 @@ Discussion of open-ended questionnaire responses about the lecture intervention;
 ## Related Claims
 - [All teams rated the feedback intervention above average, and students preferred real-time online feedback sessions over written feedback](feedback-intervention-online-sessions-preferred.md) — related
 - [In an online cybersecurity course, students attribute learning benefits, teamwork support, and maintained participation and interest to a series of integrated online hackathon interventions](hackathon-interventions-perceived-learning-teamwork.md) — related
-- [All analyzed teams reported higher-than-average perceived learning, with high grade teams reporting the highest learning outcome values](learning-outcome-perception-by-grade-groups.md) — related
-- [All teams rated the team management plan intervention above average, though middle grade teams reported the lowest values and described its added value as minimal](team-management-plan-perception.md) — related
 - [Teams were largely unfamiliar with each other, and high grade teams reported relatively higher team familiarity than teams in other grade groups](team-familiarity-higher-high-grade-teams.md) — related

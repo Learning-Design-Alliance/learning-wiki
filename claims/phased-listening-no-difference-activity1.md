@@ -48,6 +48,4 @@ Quasi-experimental post-test-only comparison of two B1 classes (12 per group) on
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
 
 ## Related Claims
-- Students associate length difficulty with forgetting beginning content by the end of long listening texts — related
-- Dividing long listening texts into phases does not significantly improve comprehension scores compared with listening all at once (2nd activity) — possibly the same claim (merge candidate)
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — related

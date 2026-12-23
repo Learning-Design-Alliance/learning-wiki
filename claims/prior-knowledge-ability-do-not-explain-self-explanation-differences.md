@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2000 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` High and low explainers showed no significant differences in prior domain-specific knowledge (biology pretest 39% vs 42%). [→ Chi 2000](#chi-2000)
+`q2 i?` The chapter reports no differences between high and low explainers in prior domain-specific knowledge in either study; the biology pretest figures it prints (39% vs 42%) compare the prompted and unprompted groups. [→ Chi 2000](#chi-2000)
 `q2 i?` Differences in initial misconceptions and false beliefs between high and low explainers did not reach statistical significance. [→ Chi 2000 (2)](#chi-2000-2)
 
 ## Evidence

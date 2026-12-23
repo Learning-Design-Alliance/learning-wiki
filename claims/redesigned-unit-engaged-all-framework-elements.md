@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The redesigned unit promoted engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 on SETL
-description: The redesigned unit promoted engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 on SETL
+title: "Students in one redesigned online unit showed or reported engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 out of 5"
+description: "Students in one redesigned online unit showed or reported engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 out of 5"
 id: redesigned-unit-engaged-all-framework-elements
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# The redesigned unit promoted engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 on SETL
+# Students in one redesigned online unit showed or reported engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 out of 5
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
@@ -65,7 +65,7 @@ Formal University Student Evaluation of Teaching and Learning for the redesigned
 
 ## Related Claims
 - [Online learning communities do not simply emerge; they must be designed for and scaffolded through teaching and assessment activities](online-communities-must-be-designed-and-scaffolded.md) — possibly the same claim (merge candidate)
-- [Fortnightly web conferences with open-ended discussion supported students' academic and social engagement and community formation](web-conferences-support-online-community.md) — a narrower finding that bears on this claim
+- [Teachers of one redesigned online unit judged that fortnightly web conferences with open-ended discussion engaged students in the content and helped form their learning community](web-conferences-support-online-community.md) — a narrower finding that bears on this claim
 - [Participants identified assessment redesign approaches for helping all students feel successful, centering relevance, lowered stakes, choice, emotional support, and preparation](assessment-redesign-insights-tlc-convening.md) — related
 - [Students were more engaged in SDL when it was an assessed activity with anticipated outcomes and relevance to their future profession](assessment-relevance-engage-sdl.md) — related
 - [Agreement that assignments contributed to learning was high for the TED-style Talk and Reflective assignments but lower for the Journal Article assignment, where a third of students were neutral or disagreed](journal-article-assignment-lower-agreement.md) — related

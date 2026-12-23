@@ -33,7 +33,6 @@ A school-improvement framework developed by the Consortium on Chicago School Res
 - **Model of Essential Supports for Student Learning as framework for assessing school improvement**: The report uses the Model of Essential Supports for Student Learning as its organizing framework, assessing seven areas of school improvement: "quality of classroom instruction; student learning climate; school leadership; teacher professional community; parent and community support; relational trust; and instructional program coherence." Survey measures, field research indicators, and achievement analyses were organized around these supports, with figures tracking each from 1994 or 1997 to 2001. (Smylie et al. (2003))
 
 ### Claims
-- Initial improvements in Annenberg schools' organizational capacity by 1999 largely disappeared by 2001, leaving little net change [+M] — (also cited [~W])
 - Breakthrough Schools Sustained Professional Community Leadership Trust [+M]
 - More Essential Supports Higher Improvement Likelihood [+M]
 

@@ -47,6 +47,5 @@ Observational analysis of 60 CS degree maps grouped by women's representation (G
 - [Required CS credits and math credits do not differ significantly across women-representation groups](cs-math-credits-not-significant-across-groups.md)
 - [Blocking factors of CS 1 and CS 2 differ significantly across women-representation groups, with lower-blocking programs having higher representation of women](cs1-cs2-blocking-factor-differs-by-women-representation.md) — a narrower finding that bears on this claim
 - [Programs with higher representation of women require a smaller share of core CS credits (26% vs 33%) and offer more flexibility](core-requirements-share-lower-in-high-representation-programs.md) — a narrower finding that bears on this claim
-- School rank shows little correlation with percentage of women CS graduates (r = -0.36), suggesting prestige does not explain the complexity–representation relationship — related
 - [The authors' data supports that Calculus 1 need not be a prerequisite for lower-level CS courses](calculus1-need-not-prerequisite-lower-level-cs.md) — related
 - [Perceived quality of engineering programs is inversely correlated with their structural complexity](inverse-correlation-program-quality-structural-complexity.md) — related

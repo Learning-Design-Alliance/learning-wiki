@@ -46,7 +46,6 @@ Pre- and post-course survey of 11 MPH students rating 12 EOH competencies on a 5
 
 ## Related Claims
 - [2013 NextGenU/flipped classroom students rated their overall course experience more highly (4.7/5) than students in prior lecture-based years (3.7–4.3)](flipped-course-ratings-higher-than-lecture-years.md) — related
-- Student perceptions of the NextGenU/flipped classroom model were highly favorable, with 82% preferring a flipped course and all students comfortable with self-directed online learning — related
 - [The course contributed to greater student interest in environmental and occupational health despite initially low interest in the field](flipped-course-increased-eoh-interest.md) — related
 - [Undergraduate MSUS course participants' self-rated ultrasound competency rose significantly from course start to end within the course group during a blended-learning course](msus-course-self-perceived-competency-gain.md) — related
 - [Examination scores did not differ significantly between 2013 NextGenU/flipped classroom students and 2011 lecture-based students](flipped-exam-scores-no-significant-difference.md) — related

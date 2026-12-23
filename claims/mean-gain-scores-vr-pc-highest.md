@@ -48,5 +48,4 @@ Descriptive comparison of pre- and post-test means and gain scores (Fig. 4) for 
 ## Related Claims
 - [Sidak post hoc tests show VR-MQ (p = 0.0371) and VR-PC (p = 0.0015) each significantly outperformed conventional instruction, with VR-PC showing the larger mean difference](sidak-posthoc-vr-versus-ci.md) — a narrower finding that bears on this claim
 - [AI-supported immersive VR instruction (Meta Quest or PC) produces significantly higher engineering workshop practice achievement than conventional instruction](vr-workshop-outperforms-conventional-instruction.md) — a broader claim this one bears on
-- [No statistically significant difference between the VR-Meta Quest and VR-PC groups, suggesting the learning gains derive from the immersive VR environment rather than the hardware platform](vr-mq-vs-vr-pc-no-significant-difference.md) — related
-- [Overall learning gains were observed across all three instructional groups, with mean post-test score of 6.37 (SD = 1.608) versus pre-test 3.8 (SD = 1.157)](all-groups-improved-pre-post.md) — related
+- [A virtual workshop used on a Meta Quest headset and on a PC gave post-test scores that did not differ significantly](vr-mq-vs-vr-pc-no-significant-difference.md) — related

@@ -48,6 +48,5 @@ Repeated-measures ANOVAs on during-learning GCL ratings. Increasing condition: F
 ## Related Claims
 - [Delayed post-learning assessments of ICL, ECL, and GCL do not differ between increasing and decreasing complexity sequences](delayed-assessments-invariant-to-sequence.md) — related
 - [ECL ratings also follow the complexity sequence, rising in the increasing condition and falling in the decreasing condition, though ECL was not manipulated](ecl-ratings-follow-complexity-sequence.md) — related
-- [ICL ratings track the manipulated complexity sequence: increasing across units in the increasing condition and decreasing in the decreasing condition](icl-ratings-track-complexity-sequence.md) — related
-- [Delayed cognitive load assessments after learning exceed the average of during-learning assessments only when complexity decreases across the learning material](delayed-icl-exceeds-average-only-decreasing-complexity.md) — related
+- [Delayed ratings of intrinsic cognitive load exceed the average of ratings made during learning only when complexity decreases across the learning material](delayed-icl-exceeds-average-only-decreasing-complexity.md) — related
 - [Pre-study verified that the three learning units differ in perceived complexity in the intended low, medium, and high ordering](prestudy-verified-complexity-gradient.md) — related

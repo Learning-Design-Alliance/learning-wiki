@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students valued critically engaging with AI feedback over accepting it, and 47% wished they could choose which utterances to reflect on"
-description: "Students valued critically engaging with AI feedback over accepting it, and 47% wished they could choose which utterances to reflect on"
+title: "Six of 10 students using AI feedback with utterance reflection valued critically engaging with it rather than accepting it, and 7 of 15 using utterance reflection without feedback wished they could choose the utterances"
+description: "Six of 10 students using AI feedback with utterance reflection valued critically engaging with it rather than accepting it, and 7 of 15 using utterance reflection without feedback wished they could choose the utterances"
 id: student-agency-over-reflection-utterances
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Students valued critically engaging with AI feedback over accepting it, and 47% wished they could choose which utterances to reflect on
+# Six of 10 students using AI feedback with utterance reflection valued critically engaging with it rather than accepting it, and 7 of 15 using utterance reflection without feedback wished they could choose the utterances
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -47,6 +47,6 @@ End-of-course survey (RQ4) with multi-select and free-text items. Of the 10 stud
 
 
 ## Related Claims
-- [AI feedback shifted revision behavior: 88% revised after seeing AI alternatives, with most students creating hybrid integrations rather than adopting AI responses verbatim](ai-feedback-hybrid-revision-patterns.md) — related
+- [With AI feedback, 15 of 17 utterance reflections (88%) revised the original response against 5 of 10 without it, and most revisions blended the student's words with the AI alternative rather than adopting it verbatim](ai-feedback-hybrid-revision-patterns.md) — related
 - [In a 5-week classroom MRT, AI feedback with utterance-level reflection raised perceived learning utility by +1.29 (p < 0.05) over the no-feedback, session-reflection baseline](ai-feedback-utterance-reflection-learning-utility-mrt.md) — related
 - [The highest-utility condition was associated with a significant decrease in strong question use in the next session (CEE -0.129)](ai-feedback-utterance-reflection-decreased-question-use.md) — related

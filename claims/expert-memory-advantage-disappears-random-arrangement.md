@@ -12,7 +12,7 @@ newest_evidence: 1995
 sources:
   - id: ericsson-1993
     resource: "https://doi.org/10.1037/0033-295x.102.2.211"
-    title: "K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)"
+    title: "K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)"
     author: K. Anders Ericsson and Walter Kintsch
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ericsson 1993
 
-K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)
+K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)
 
 `q2 · i?` · `theoretical · r3`
 

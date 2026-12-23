@@ -50,16 +50,12 @@ The review summarizes Offner's analysis of factors other than fatigue that condi
 - [Demanding maximal speed in fatigue tests obscures each individual's normal work rhythm, testing an abnormal psychophysical condition (Yoakum)](maximal-speed-demand-obscures-normal-rhythm.md) — related
 - [Psychological methods of fatigue measurement afford useful average values and reliable information about the course and effect of fatigue (Offner)](psychological-methods-useful-fatigue-information.md) — related
 - [Not every hour of study time is equally productive; the benefit of an additional hour depends on the student's position on their learning curve](comsa-study-hours-unequal-productivity.md) — related
-- [In one group with no comparison group, mean per-question learning delta in the adaptive mode rose progressively across the session, from Δ = 3.16 on Q1 to Δ = 19.97 on Q9](adaptive-mode-per-question-delta-increase-warm-up.md) — related
-- Under extreme fatigue, mental multiplication efficiency ends at a definite, relatively abruptly appearing point rather than tailing off by degrees — related
+- [In the EEG-adaptive mode, mean learning gain per question rose from Δ = 3.16 on Q1 to Δ = 19.97 on Q9, which the authors read as a warm-up effect of an unfamiliar system](adaptive-mode-per-question-delta-increase-warm-up.md) — related
 - [Studies on the mental fatigue of school children assist in arranging the daily program, including order of subjects and recess periods](fatigue-studies-inform-daily-program.md) — related
-- Performance on difficult mental multiplication improves during a continuous work period of about two hours — a narrower finding that bears on this claim
 - [Thirty to forty-eight hours of sleep loss produced no greater efficiency loss than the gain due to practice, despite reported feelings of fatigue](sleep-loss-efficiency-no-worse-than-practice-gain.md) — related
 - [Individual learning curves rise by irregular increments with occasional losses, with plateau-like periods attributed to changes in method and waning interest](irregular-individual-learning-increments-plateaus.md) — related
-- The data cannot be used to investigate end spurt because subjects were not told when each test would end — related
 - [Initial spurt takes place as a general rule in addition, which the author argues chance variation cannot explain](initial-spurt-general-rule-addition.md) — a narrower finding that bears on this claim
 - [Addition efficiency drops sharply from the first to the second two-minute period, indicating initial spurt](initial-spurt-in-addition-two-minute-periods.md) — a narrower finding that bears on this claim
-- Prior initial-spurt experiments failed because test periods were too lengthy and subjects too few — related
 - [General skill learning appears to occur during rest periods, but fatigue release cannot be excluded as an explanation](general-skill-learning-offline-fatigue-caveat.md) — a narrower finding that bears on this claim
 - [The VR group scored significantly lower than controls at week 2, reflecting an initial learning curve with the VR system](vr-initial-learning-curve-week-2.md) — a narrower finding that bears on this claim
 - [Second console times were slower on average by the end of the intensive simulation protocol, potentially due to fatigue](fatigue-slows-second-console-times.md) — a narrower finding that bears on this claim

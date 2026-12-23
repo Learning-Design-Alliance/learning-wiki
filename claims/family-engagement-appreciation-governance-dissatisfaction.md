@@ -50,7 +50,6 @@ Qualitative case study finding on family engagement across the three study schoo
 - [Home Learning Environment](../learner-variables/home-learning-environment.md) — outcome: instruction changes it
 
 ## Related Claims
-- Female principals empowered others through shared ownership, committee involvement, and staff development — related
 - [PKTP family learning activities created opportunities for informal teacher-family relationships and a greater sense of community](pktp-family-activities-built-informal-relationships.md) — related
 - [Strong local community connections and commitment can provide one of the biggest boosts to rural school turnaround efforts](rural-community-commitment-boosts-turnaround.md) — related
 - [Professional development from CHSRI and CPS is valued by some small-school staff but viewed by others as irrelevant, hard to schedule, and poorly connected to school needs](chsri-professional-development-mixed-reception.md) — related
@@ -58,4 +57,3 @@ Qualitative case study finding on family engagement across the three study schoo
 - [ParentCorps improves family engagement measures (Inclusive Leadership, Trust in School Leader, Communication and Trust in Teacher) in a 61-school trial](parentcorps-family-engagement-school-survey.md) — related
 - [Deliberative policy proposals center on inclusive decision making governed by nonrepression and nondiscrimination principles](deliberative-policy-nonrepression-nondiscrimination.md) — related
 - [Dialogic leadership is democratic: every participating individual has agency and power in decision-making](dialogic-leadership-democratic-decision-making.md) — related
-- Action research created opportunities for teachers to become more complete members of their communities of practice — related

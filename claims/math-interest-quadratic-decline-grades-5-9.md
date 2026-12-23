@@ -48,6 +48,5 @@ Latent growth curve modeling (HLM) of annual assessments of 3,193 students from 
 ## Related Claims
 - [Time-aggregated family and classroom mathematics values relate positively to average interest levels, but none of the socializer variables relate to growth parameters](aggregated-values-predict-levels-not-growth.md) — related
 - [Math self-concept declined then leveled off (U-shaped), L1 self-concept declined slightly, math interest declined while L1 interest increased across Grades 7–9](domain-divergent-motivation-trends-lower-secondary.md) — related
-- Adolescents' math and L1 self-concept and interest development across Grades 7–9 is best described by a single homogeneous trajectory profile — related
 - [Students' enjoyment of mathematics classes decreased significantly but very slightly from Grade 7 to Grade 8](enjoyment-decline-grade7-8-small.md) — related
 - [Mathematics enjoyment decreases and boredom increases from first to third grade, while mean enjoyment stays fairly high and boredom low](enjoyment-decreases-boredom-increases-grades-1-3.md) — related

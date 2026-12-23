@@ -45,5 +45,5 @@ Combined data from Experiments 1 and 2, in which each subject studied one chapte
 
 
 ## Related Claims
-- [Study form and question type interact: direct questions are answered better after summary study, indirect questions better after text study](summary-text-question-type-interaction.md) — related
+- [The advantage of summaries over full text is larger for direct than for indirect questions](summary-text-question-type-interaction.md) — related
 - [Sentence recognition was best when text format matched the writing task in Experiment 1, with no significant writing-task effect in Experiment 2](format-match-sentence-recognition.md) — related

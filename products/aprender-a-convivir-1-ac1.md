@@ -22,8 +22,8 @@ A puppet-based universal preschool social-emotional learning curriculum develope
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](../claims/ac1-trained-skills-improvement.md) [+M]
-- [AC1 transferred to untrained social skills, with a high effect on social interaction (d = 0.94) and medium effects on social cooperation (d = 0.68) and social independence (d = 0.73)](../claims/ac1-transfer-social-skills.md) [+M]
+- [Children in a preschool using AC1 scored higher than a comparison preschool on trained social-emotional skills, but had started higher, and gained significantly more only in communication and problem solving among these](../claims/ac1-trained-skills-improvement.md) [+M]
+- [After AC1, children in the program preschool showed more social interaction (d = 0.94) and social independence (d = 0.73) than a comparison preschool, while the group contrast for social cooperation was not significant](../claims/ac1-transfer-social-skills.md) [+M]
 
 ## Related Products and Programmes
 -

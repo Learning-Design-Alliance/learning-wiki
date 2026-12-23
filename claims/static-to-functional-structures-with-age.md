@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1916
 sources:
   - id: kelley-1916
-    resource: "https://www.google.com/search?q=Kelley+1916+A+Constructive+Ability+Test+Journal+of+Educational+Psychology"
-    title: "Kelley, Truman Lee. (1916). A constructive ability test. The Journal of Educational Psychology, Vol. VII, No. 1. https://www.google.com/search?q=Kelley+1916+A+Constructive+Ability+Test+Journal+of+Educational+Psychology"
+    resource: "https://doi.org/10.1037/h0070426"
+    title: "Kelley, Truman Lee. (1916). A constructive ability test. The Journal of Educational Psychology, Vol. VII, No. 1. [doi:10.1037/h0070426](https://doi.org/10.1037/h0070426)"
     author: Kelley, Truman Lee
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kelley 1916
 
-Kelley, Truman Lee. (1916). A constructive ability test. The Journal of Educational Psychology, Vol. VII, No. 1. https://www.google.com/search?q=Kelley+1916+A+Constructive+Ability+Test+Journal+of+Educational+Psychology
+Kelley, Truman Lee. (1916). A constructive ability test. The Journal of Educational Psychology, Vol. VII, No. 1. [doi:10.1037/h0070426](https://doi.org/10.1037/h0070426)
 
 `q1 · i?` · `design · r2`
 

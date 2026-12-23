@@ -39,12 +39,12 @@ This strategy trains students to use AI browser extensions—YouTube Scripter, R
 
 ## Claims
 
-- [AI tool training significantly improved students' identification of active forces in media programs](../claims/ai-tools-improve-active-forces-identification.md) [+W]
+- [Students' identification of active forces in media programs rose significantly from pre-test to post-test after AI tool training, in one uncontrolled pre-post study](../claims/ai-tools-improve-active-forces-identification.md) [+W]
 - [Students' assessment of balance in media presentation rose significantly from pre-test to post-test after AI tool training, in one uncontrolled pre-post study](../claims/ai-tools-improve-balance-assessment.md) [+W]
-- [AI tool training significantly improved students' identification of language used in media content](../claims/ai-tools-improve-language-identification.md) [+W]
+- [Students' identification of the language used in media content rose significantly from pre-test to post-test after AI tool training, in one uncontrolled pre-post study](../claims/ai-tools-improve-language-identification.md) [+W]
 - [Overall media content analysis scores rose from pre-test to post-test after AI tool training, in one uncontrolled pre-post study of mass communication students, with large reported Cohen's d values](../claims/ai-tools-improve-media-content-analysis-performance.md) [+W]
-- [AI tool training significantly improved students' identification of the nature of media coverage](../claims/ai-tools-improve-media-coverage-identification.md) [+W]
-- [AI tool training significantly improved students' identification of the nature of media topics](../claims/ai-tools-improve-media-topic-identification.md) [+W]
+- [Students' identification of the nature of media coverage rose significantly from pre-test to post-test after AI tool training, in one uncontrolled pre-post study](../claims/ai-tools-improve-media-coverage-identification.md) [+W]
+- [Students' identification of the nature of media topics rose significantly from pre-test to post-test after AI tool training, in one uncontrolled pre-post study](../claims/ai-tools-improve-media-topic-identification.md) [+W]
 
 ## Related Strategies
 - 

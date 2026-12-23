@@ -67,4 +67,3 @@ Qualitative finding on diagnostic practice: when equipment was unavailable, CHEW
 - [LHW confidence and access to screening equipment for pre-eclampsia tasks are low: only 34% are confident in measuring blood pressure and only 9% have a BP apparatus](lhw-bp-confidence-equipment-gaps.md) — reports the opposite
 - [CHEWs claimed comfort managing pre-eclampsia and referring when necessary, while supervisors and SOGON representatives called for comprehensive clinical-skills training](chew-comfort-managing-and-training-demands.md) — related
 - [LHWs do not carry blood pressure devices or antihypertensive medications and refer women with suspected hypertension to the nearest public facility](lhw-no-bp-device-refer-hypertension.md) — related
-- Community-based health care providers in Ogun State were capable of identifying pre-eclampsia symptoms, initiating care and referring women with the condition — a broader claim this one bears on

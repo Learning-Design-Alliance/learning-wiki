@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Metaverse-based training produced significantly higher OSCE clinical competency scores than traditional training across emergency skill stations
-description: Metaverse-based training produced significantly higher OSCE clinical competency scores than traditional training across emergency skill stations
+title: "Healthcare trainees in a metaverse-based training group scored higher on OSCE clinical competency stations than a traditional-training group, in a quasi-experimental comparison"
+description: "Healthcare trainees in a metaverse-based training group scored higher on OSCE clinical competency stations than a traditional-training group, in a quasi-experimental comparison"
 id: metaverse-training-higher-osce-scores-than-traditional
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Metaverse-based training produced significantly higher OSCE clinical competency scores than traditional training across emergency skill stations
+# Healthcare trainees in a metaverse-based training group scored higher on OSCE clinical competency stations than a traditional-training group, in a quasi-experimental comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -42,7 +42,7 @@ Quasi-experimental clinical effectiveness assessment with an experimental group 
 > "Overall, OSCE scores in the experimental and control groups were significantly higher in all the stations namely; spinal injury transport, treatment of composite injuries, CPR and tracheal intubation, and bronchoscopic lung segment recognition (80.31±11.15 vs. 70.50±10.76; p = 0.002)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Metaverse immersive teaching produced higher scores than traditional simulation-based teaching at all four OSCE stations, with statistically significant differences](metaverse-osce-outperforms-traditional-simulation.md) — possibly the same claim (merge candidate)
@@ -51,4 +51,3 @@ Quasi-experimental clinical effectiveness assessment with an experimental group 
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related
 - [Modified Peyton’s four-step approach yields higher immediate post-training OSCE scores than traditional Peyton in resident clinical skills training](modified-peyton-higher-immediate-osce.md) — related
 - [OBE-PBL teaching improves total practical assessment scores, with no difference at the neurological examination station](obe-pbl-practical-assessment-station-pattern.md) — related
-- [Pre-training OSCE and knowledge-test performance did not differ significantly between the VR and lecture groups](vr-lecture-baseline-comparable-mci.md) — related

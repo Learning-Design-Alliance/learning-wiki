@@ -50,4 +50,3 @@ Post-hoc pairwise comparisons following a significant Kruskal-Wallis test on cor
 - [Inter-student diagnostic agreement was moderate for third-year and moderate-good for fifth-year students (Fleiss' Kappa 0.42 and 0.48)](fleiss-kappa-moderate-student-diagnostic-agreement.md) — related
 - [Students scored higher on the EBM topics taught in their current course year, suggesting knowledge depends on recency and context of learning](students-score-higher-recently-taught-topics.md) — related
 - [Total endodontic knowledge scores differed by number of completed endodontic cases, but year of study and case experience were structurally confounded](cl-case-experience-knowledge-association-confounded.md) — related
-- Fifth-year dental students achieved higher total knowledge scores of contemporary endodontic materials and techniques than fourth-year students — related

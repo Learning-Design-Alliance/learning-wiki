@@ -45,8 +45,5 @@ Robustness test redefining village-head education as three binary dummies (unive
 
 
 ## Related Claims
-- Parents' educational expectations mediate the association between village heads' education and adolescent academic performance — related
-- Public goods provision and village living-environment management mediate the association between village heads' education and adolescent academic performance — related
-- The positive association between village heads' education and adolescent academic performance remains significant in two-stage least squares estimates using county- and provincial-level mean education instruments — related
 - [The association between village heads' education and adolescent academic performance is stronger for girls and low-income families and is not significant for middle-income families](village-head-education-heterogeneity-gender-income.md) — related
 - [Village heads' educational level is significantly positively associated with rural adolescents' academic performance in OLS models](village-head-education-adolescent-academic-performance-ols.md) — a broader claim this one bears on

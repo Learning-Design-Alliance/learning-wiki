@@ -51,7 +51,6 @@ Observational analysis of five cohorts in the same nationwide dataset, comparing
 - [Cumulative aerobic fitness is associated with exam performance: students highly fit in all three junior high years score higher than those highly fit for fewer years across all five subjects](cumulative-aerobic-fitness-bctjh-exam-scores.md) — related
 - [The final-year fitness advantage equals the two-year advantage in language-based subjects: F3 students were not significantly different from 2F students in language, foreign language and social science](f3-not-inferior-to-2f-language-subjects.md) — related
 - [The fitness–achievement association is subject-dependent: stronger for math, science and social science than for language and foreign language](subject-dependent-fitness-achievement-association.md) — related
-- Sex, BMI and urbanization correlate with fitness patterns and with exam scores, justifying their use as ANCOVA covariates — related
 - [BMI and aerobic fitness were eliminated from the regression models and showed no effect on mathematics scores](bmi-aerobic-fitness-no-math-effect.md) — reports the opposite
 - [Aerobic and muscular fitness do not independently predict future academic achievement.](fitness-no-independent-prediction-gpa.md) — reports the opposite
 - [The authors propose aerobic fitness as a possible predictor of developmental cortical thinning and a pathway to enhanced cognition and scholastic performance](aerobic-fitness-possible-predictor-cortical-maturation-pathway.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Following the intervention, experimental-group students scored higher than controls on all four social skills and total social skills, with effects from small to medium
-description: Following the intervention, experimental-group students scored higher than controls on all four social skills and total social skills, with effects from small to medium
+title: "After social-emotional skills training in physical education, students rated their own social skills higher than controls on all four skills and in total, with small to medium effects"
+description: "After social-emotional skills training in physical education, students rated their own social skills higher than controls on all four skills and in total, with small to medium effects"
 id: sel-training-pe-social-skills-outcomes
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Following the intervention, experimental-group students scored higher than controls on all four social skills and total social skills, with effects from small to medium
+# After social-emotional skills training in physical education, students rated their own social skills higher than controls on all four skills and in total, with small to medium effects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -26,7 +26,7 @@ sources:
 > **Design limits** · Malinauskas R and Malinauskiene V 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
-`q3 i2` Univariate RM-MANOVA tests showed the experimental group outperformed the control group posttest on empathy (η2 p = 0.076), cooperation (η2 p = 0.066), assertion (η2 p = 0.093, medium), self-control (η2 p = 0.043), and total social skills (η2 p = 0.163, medium). [→ Malinauskas R and Malinauskiene V 2021](#malinauskas-r-and-malinauskiene-v-2021)
+`q3 i2` Univariate RM-MANOVA tests showed the experimental group reported higher scores than the control group posttest on empathy (η2 p = 0.076), cooperation (η2 p = 0.066), assertion (η2 p = 0.093, medium), self-control (η2 p = 0.043), and total social skills (η2 p = 0.163, medium). [→ Malinauskas R and Malinauskiene V 2021](#malinauskas-r-and-malinauskiene-v-2021)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Univariate RM-MANOVA follow-up tests on the SSRS-S social skills dimensions for 
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Following the intervention, experimental-group students scored higher than controls on all four emotional skills and total emotional skills, with effects from small to medium](sel-training-pe-emotional-skills-outcomes.md) — related
+- [After social-emotional skills training in physical education, students rated their own emotional skills higher than controls on all four skills and in total, with small to medium effects](sel-training-pe-emotional-skills-outcomes.md) — related
 - [Within the experimental group, FSS-PSV significantly decreased total problem behaviors from pretest to posttest and follow-up](fss-psv-experimental-group-problem-behavior-decrease.md) — related
 - [Youth school students' self-reported social-emotional skills developed more favorably with a Social-Emotional Skills Training Program in physical education classes than without it (significant Group × Time interaction, η2 p = 0.33)](sel-training-pe-youth-schools-significant-interaction.md) — a broader claim this one bears on
 - [Post-program, the experimental group scored significantly higher than controls on all nine measured MTQ48 scales, with small effects on commitment, challenge, emotional and life control, and overall control, and medium effects on overall self-confidence and total MTQ48](mental-toughness-program-significant-gains-all-mtq48-scales.md) — related

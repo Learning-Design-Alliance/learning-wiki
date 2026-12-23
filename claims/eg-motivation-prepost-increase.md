@@ -42,10 +42,9 @@ Pre-post comparison of the EG's (n = 75) tennis motivation questionnaire before 
 > "EG showed significant differences in different motivation evaluation variables, among which “vitality interest” and “active input” showed very significant differences, and p < 0.01."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: the t and p values of Table 12 (EG vs CG) are identical to those of Table 11 (EG pre-post); control-group footwork rises 15.36 to 18.62 with t = -0.06; external encouragement 7.66 vs 7.51 (SD 2.43, 3.26, n = 75 each) is given t = 2.46; Table 1 gives 110 control and 90 experimental students, which after the stated exclusions leaves 87 and 63, not 75 and 75.
 
 ## Related Claims
-- Before the intervention, the experimental and control groups were homogeneous, with no significant differences in motivation or skill measures — related
-- [After game-based tennis teaching, the experimental group showed significantly better motivation evaluation variables than the control group, with active input (introjected regulation) most significant](sports-gamification-eg-motivation-better-than-cg.md) — related
-- [Within the game-based group, all tested tennis skills improved significantly from pre- to post-test, with forehand and backhand drives very significant](eg-skills-prepost-improvement.md) — related
+- [After game-based tennis teaching, the experimental group reported higher motivation than the control group on a questionnaire, most clearly for active input (introjected regulation)](sports-gamification-eg-motivation-better-than-cg.md) — related
+- [In the game-based group, footwork and forehand and backhand drive scores rose significantly from pre- to post-test, while serve scores fell](eg-skills-prepost-improvement.md) — related
 - [The intervention improved measured vitality for non-URM faculty but appeared to have no effect on vitality for URM faculty](peer-mentoring-vitality-urm-non-urm-difference.md) — related

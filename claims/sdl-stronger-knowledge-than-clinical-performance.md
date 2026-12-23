@@ -47,5 +47,4 @@ Meta-regression of outcome type (test scores, clinical performance, behavioral o
 ## Related Claims
 - [SDL modality and teacher role do not significantly moderate SDL effectiveness](sdl-modality-teacher-role-no-significant-moderation.md) — related
 - [No included SDL studies measured Kirkpatrick Level 4 (patient/system) outcomes](sdl-no-kirkpatrick-level-4-outcomes.md) — related
-- Aggregated effect sizes differ by outcome type: behavior highest (g = 2.38), performance large (g = 0.91), motivation small and negative (g = -0.39), none statistically significant — related
 - [Among five self-rated components of self-directed learning, students' ratings rose most for help-seeking (d = 0.93) and reflection and evaluation (d = 0.92) after a STEAM platform programme](help-seeking-reflection-largest-sdl-gains.md) — related

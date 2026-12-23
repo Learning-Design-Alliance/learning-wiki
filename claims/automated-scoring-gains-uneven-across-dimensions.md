@@ -47,13 +47,10 @@ Four dimension-level ANOVAs on pre/post sub-scores found significant interaction
 
 ## Related Claims
 - [The automated scoring system's agreement with human raters varied widely by dimension, with information fidelity showing a weak, non-significant correlation](yunyi-human-agreement-varies-by-dimension.md) — related
-- Empirical gains from AI tools in Arab EL2 classrooms are most consistent for surface-level outcomes, while higher-order writing quality and speaking proficiency show mixed results contingent on teacher mediation — a broader claim this one bears on
-- [AI-peer integrated feedback yields significant gains on all four writing dimensions, with the group × dimension interaction showing differential improvement favoring task achievement and lexical resource over coherence and cohesion](ai-peer-feedback-writing-gains-differential.md) — related
+- [In one quasi-experiment with intact EFL classes, students given AI-peer integrated feedback scored higher on all four writing dimensions than students given peer feedback alone, with larger gains in task achievement and lexical resource than in coherence and cohesion](ai-peer-feedback-writing-gains-differential.md) — related
 - [Automated scoring practice produced a significant time × group interaction on total interpreting scores](automated-scoring-time-group-interaction-total-scores.md) — a broader claim this one bears on
-- Gains concentrated in proposed-question scores rather than diagnosis scores, with the largest improvement on Hazard C diagnosis — a narrower finding that bears on this claim
 - [Higher education students' interactions with an AI automated feedback tool can support the development of their feedback literacy capabilities](ai-feedback-tool-supports-feedback-literacy-development.md) — related
 - [Current AI instructional-video systems score higher on content dimensions (Accuracy, Logic) than on delivery dimensions (Engagement, Adaptability), with Adaptability lowest](ai-video-systems-content-stronger-than-delivery.md) — related
 - [Student interpreters who practiced with an automated scoring system outperformed the control group on total interpreting scores at post-test](automated-scoring-improves-interpreting-total-scores.md) — a broader claim this one bears on
 - [GenAI benefits vary across writing sub-tasks: organization and style improve marginally while policy logic shows no improvement](genai-subtask-differential-benefits.md) — related
-- [The article reports significant improvement specifically in coherence and APA-style citation in the AI-trained group](coherence-citation-significant-improvement.md) — related
-- [Differential improvements favoured the experimental group across all four communicative dimensions, most pronounced for communicative effectiveness and fluency](ai-lms-model-all-four-dimensions-improved.md) — related
+- [Pre-service language teachers taught with an AI-integrated LMS model gained more than a conventional-LMS group on all four communicative dimensions, most in communicative effectiveness and fluency](ai-lms-model-all-four-dimensions-improved.md) — related

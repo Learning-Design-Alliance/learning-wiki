@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Longitudinal studies of agriculture student teachers found perceived efficacy increased during a four-week on-campus experience, declined to its lowest level at the mid-point of student teaching, and rebounded to its highest level by the end. [→ McKim 2016](#mckim-2016)
+`q2 i?` A study of agriculture student teachers at four institutions found perceived efficacy increased during a four-week on-campus experience, declined to its lowest level at the mid-point of student teaching, and rebounded to its highest level by the end; an earlier single-institution study found a similar rise, drop and rebound. [→ McKim 2016](#mckim-2016)
 
 ## Evidence
 
@@ -49,8 +49,7 @@ The review's Table 2 summarizes Harlin, Roberts, Briers, Mowen, and Edgar's 2007
 - [Mastery experiences may not be the optimal method for initially increasing preservice agriculture teachers' self-efficacy](mastery-experiences-not-optimal-initially-preservice-efficacy.md) — related
 - [Agriculture teachers' self-efficacy is positively related to career persistence indicators such as career commitment and job satisfaction](self-efficacy-positive-career-persistence-agriculture-teachers.md) — related
 - [Vicarious experiences are positively related to agriculture student teachers' general teaching efficacy, with observing a first year teacher explaining 11% of variance](vicarious-experiences-positive-teaching-efficacy.md) — related
-- [The effect of social persuasion on student teacher efficacy depends on its form: verbal feedback from cooperating teachers is positive while structured communication tools and peer pairing show no benefit](social-persuasion-form-moderates-efficacy-effect.md) — related
-- The Transtheoretical Model of Change applies to the adoption of improved study skills: decisional balance pros and cons follow the TTM pattern across stages, self-efficacy rises from contemplation to maintenance, and action/maintenance students use more deep achieving strategies. — related
+- [How social persuasion relates to student teacher efficacy depends on its form: verbal feedback from cooperating teachers goes with higher efficacy, a structured communication tool went with lower efficacy, and pairing with a peer made no difference](social-persuasion-form-moderates-efficacy-effect.md) — related
 - [Ruediger's statistical study of teacher merit found no correlation with health, with teaching skill and order-keeping correlating highest, and the experience correlation rising to ten years then declining](ruediger-teacher-merit-correlations.md) — related
 - [The MTIS treatment did not significantly change preservice agricultural teachers' mathematics teaching efficacy, though experimental-group scores descriptively declined](mtis-no-effect-mathematics-teaching-efficacy.md) — related
 - [Integrating spelling games with visualisation strategies can re-motivate students when performance dips mid-intervention.](spelling-games-reinforce-visualisation-strategies.md) — related

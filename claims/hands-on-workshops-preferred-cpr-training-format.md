@@ -48,4 +48,3 @@ Descriptive chi-square analyses of training preferences in the 500-student surve
 - [Clinical-year students at Syrian medical schools have higher CPR knowledge than pre-clinical students after adjustment](clinical-year-higher-cpr-knowledge-syria.md) — related
 - [Students at public Syrian universities show higher CPR and MI knowledge than private-university peers after adjustment](public-university-higher-cpr-mi-knowledge-syria.md) — related
 - [Syrian medical students show moderate CPR knowledge (mean 5.03/11) and MI symptom knowledge (mean 11.50/18) with the largest CPR gaps in AED timing and defibrillation parameters](syrian-medical-students-moderate-cpr-mi-knowledge-aed-gaps.md) — related
-- Greater self-reported willingness to intervene in emergencies is associated with higher CPR knowledge among Syrian medical students — related

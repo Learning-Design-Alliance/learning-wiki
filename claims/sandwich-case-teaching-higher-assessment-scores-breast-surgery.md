@@ -52,4 +52,4 @@ Comparison of 80 breast surgery interns (40 per group) taught by traditional ver
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [Sandwich teaching did not significantly improve final exam scores compared with traditional lecture teaching](sandwich-teaching-no-significant-exam-gain.md) — related
 - [Both experimental groups outperformed the lecture-only control group in overall scores combining theoretical and clinical skills assessments](combined-mode-overall-score-superiority.md) — related
-- [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related
+- [Nursing interns taught with the I3E program scored higher on comprehensive clinical assessment and theoretical examinations than an earlier cohort taught conventionally](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related

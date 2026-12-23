@@ -46,6 +46,4 @@ Synthetic two-run rehearsal of the two-provider scoring pipeline on three machin
 
 
 ## Related Claims
-- Across two release runs, all eight retrieved synthetic audio files were byte-identical to their inputs by SHA-256 hash — related
 - [Two of three spoken fixtures were flagged for provider disagreement in each run, with maximum provider differences of 0.60 and 0.80](calliope-provider-disagreement-flags.md) — related
-- Duplicate evaluation requests in the final release reported an already-submitted state without repeat evaluation in the exercised path — related

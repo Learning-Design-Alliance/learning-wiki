@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Successive small-bites presentation performed equivalently to concurrent presentation and better than successive large bites on most learning measures
-description: Successive small-bites presentation performed equivalently to concurrent presentation and better than successive large bites on most learning measures
+title: "Successive small-bites presentation did not differ significantly from concurrent presentation, and beat successive large bites, on most learning measures"
+description: "Successive small-bites presentation did not differ significantly from concurrent presentation, and beat successive large bites, on most learning measures"
 id: small-bites-equivalent-to-concurrent-multimedia
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Successive small-bites presentation performed equivalently to concurrent presentation and better than successive large bites on most learning measures
+# Successive small-bites presentation did not differ significantly from concurrent presentation, and beat successive large bites, on most learning measures
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
@@ -54,7 +54,7 @@ Mayer, R. E., Moreno, R., Boire, M., & Vagge, S. (1999). Maximizing constructivi
 
 `q3 · i?` · `causal · r2`
 
-Experiment 1 ANOVA on retention (60 undergraduates; AN/NA and ANAN/NANA collapsed into large-bites and small-bites groups) gave F(2,57) = 6.90, p = .002; the large bites group was "significantly lower than the other two groups, which did not differ significantly from each other".
+Experiment 1 ANOVA on retention (60 undergraduates; AN/NA and ANAN/NANA collapsed into large-bites and small-bites groups) gave F(2,57) = 6.90, p = .002; the large bites group was "significantly lower than the other two groups, which did not differ significantly from each other"; the authors note low power for anything but large effects.
 
 > "There was a statistically significant main effect for group, F(2,57) = 6.90, MSE = 3.19,p = .002, in which the succesive large bites group scored significantly lower than the other two groups, which did not differ significantly from each other."
 

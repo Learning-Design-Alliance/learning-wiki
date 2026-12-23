@@ -49,4 +49,3 @@ Subgroup propensity score weighting analysis splitting the anchor parent's ISEI�
 - [Comparable students attending non‐academic track schools show significantly lower seventh‐grade math competence than peers at academic track schools (ATT = 0.272)](att-0272-academic-track-math-advantage.md) — related
 - [A few decision-tree splits identify very high-risk students, such as low-SES students who doubt they will reach college](few-splits-identify-high-risk-students.md) — related
 - [Socio-economic inequality in learning increased during the pandemic for most estimates, across subjects, grades and pandemic stages](covid-learning-inequality-increased-low-ses.md) — related
-- Before tracking, students who subsequently transferred to academic track schools already performed significantly better on the fourth‐grade math competence test — related

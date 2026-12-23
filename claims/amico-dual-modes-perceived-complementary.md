@@ -47,9 +47,7 @@ Descriptive analysis of post-interaction questionnaires and qualitative feedback
 ## Related Claims
 - [Preferred emphasis between the two Amico modes differed by context: Italian participants emphasized reflective dialogue while Chinese participants emphasized relational harmony, with AmicoMio valued for technical reliability](amico-cross-context-mode-preferences-differ.md) — related
 - [Observable indicators showed micro-action completion was higher with structured task-clarity prompts and communicative autonomy improved particularly after AmicoTuo sessions, while transition-to-human follow-through was not quantified](amico-indicator-patterns-micro-actions-autonomy.md) — related
-- Clarity, task orientation, time on task, criterion-material learning, and structuring correlate positively with learning — a broader claim this one bears on
 - [Students accurately perceive differences between clear and unclear lessons regardless of concept structure](students-perceive-lesson-clarity.md) — related
 - [In an exploratory Italy–China pilot, participants engaged with the Amico system as a bounded supportive mediation and no major misunderstandings of system identity were observed](amico-pilot-identity-transparency-accepted.md) — related
-- [Structured prompting raises perceived interaction clarity and dependability but reduces perceived novelty of AI-supported learning](prompting-raises-perspicuity-dependability-lowers-novelty.md) — related
+- [Students rated AI-supported review clearer but less novel than slide-based review, with structured prompting rated slightly higher than unprompted AI on clarity and dependability](prompting-raises-perspicuity-dependability-lowers-novelty.md) — related
 - [Students in MAIC tend to prefer the passive continuous mode over interactive mode](students-prefer-continuous-mode.md) — related
-- Comparing how activation signatures develop can identify harmonious interventions for integration — related

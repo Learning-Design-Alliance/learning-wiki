@@ -86,5 +86,4 @@ Survey of formal teaching methods across responding programs found "didactic lec
 - [Seventy-three percent of responding programs assess goals of care conversation skills, most commonly through direct observation and feedback](gcc-skills-assessed-73-percent-programs.md) — related
 - [Most program directors are interested in incorporating further goals of care conversation teaching and assessment into their programs](program-director-interest-gcc-teaching-resources.md) — related
 - [Thematic analysis of program director comments yields four themes, with many directors identifying formal goals of care teaching as a curricular gap](gcc-teaching-themes-program-director-survey.md) — related
-- Program directors believe most clinical faculty are at least somewhat prepared to teach goals of care conversations — related
 - [Informal goals of care conversation teaching occurs in 86% of programs, involving discussion, direct observation and role modeling in the clinical setting](gcc-informal-clinical-teaching-86-percent.md) — related

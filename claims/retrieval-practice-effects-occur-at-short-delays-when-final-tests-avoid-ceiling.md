@@ -61,6 +61,7 @@ The chapter's own methodological argument: because restudy reexposes the whole s
 > "Because of differences in reexposure to the materials across conditions, comparisons of retrieval practice and repeated study conditions are biased in favor of repeated studying."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Related Claims
 
@@ -77,7 +78,6 @@ The chapter's own methodological argument: because restudy reexposes the whole s
 - [The retrieval (TTST) advantage appeared at both short (5 min) and long (24 h) retention delays, with no reliable evidence that it differed between them](ttst-advantage-not-different-at-5min-24h.md) — related
 - [Repeated test-restudy trials produced higher final cued recall than study-only or single test-restudy controls across both experiments](test-restudy-beats-controls.md) — related
 - [The retrieval benefit occurs at the level of individual items, not through general practice at retrieval](retrieval-benefit-item-level.md) — a narrower finding that bears on this claim
-- Retrieval interval length may moderate the testing effect in mathematics: restricting to intervals over one day raises the effect to g = 0.378 (exploratory). — related
 - [Testing effect disappears for a coherent complex text but reappears, as reduced forgetting, when the same sentences are scrambled](testing-effect-disappears-coherent-text-reappears-scrambled.md) — related
 - [Retrieval practice yields better delayed test performance than restudy (the testing effect) in both experiments](testing-effect-confirmed-anatomical-image-name-pairs.md) — related
 - [Retrieval-practice-first sequences show small advantages over generative-first in some conditions](retrieval-first-sequence-small-advantage.md) — related
@@ -89,4 +89,4 @@ The chapter's own methodological argument: because restudy reexposes the whole s
 - [Classroom retrieval practice benefits occur regardless of whether final test performance counted toward grades](grades-moderator-benefits-regardless.md) — related
 - [Retrieval practice with longer intervals between retrievals yields better retention, and five to seven successful retrievals seem optimal in that paradigm](retrieval-interval-and-count-conditions-pyc-rawson.md) — related
 - [Benefits of prior experience with one text editor emerged on the second day of learning a second editor, beyond what one-shot tests detect](delayed-transfer-emergence-text-editor.md) — related
-- [Delay does not favor text over summaries; some summary advantage persists even at delays up to 1 year](no-text-retention-advantage-over-summaries.md) — related
+- [Full text shows no retention advantage over summaries, and by 6 to 12 months the summary advantage is no longer significant](no-text-retention-advantage-over-summaries.md) — related

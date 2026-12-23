@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Leaderboard gains in completion taper over time, and repeated identical quiz formats produce wear-out and speeded guessing
-description: Leaderboard gains in completion taper over time, and repeated identical quiz formats produce wear-out and speeded guessing
+title: "Leaderboard gains in completion taper over time, and over-repeated quiz cycles can lead to small wear-out patterns and guessing under strict timers"
+description: "Leaderboard gains in completion taper over time, and over-repeated quiz cycles can lead to small wear-out patterns and guessing under strict timers"
 id: leaderboard-gains-taper-repeated-use-wear-out
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 3
 ---
 
-# Leaderboard gains in completion taper over time, and repeated identical quiz formats produce wear-out and speeded guessing
+# Leaderboard gains in completion taper over time, and over-repeated quiz cycles can lead to small wear-out patterns and guessing under strict timers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Log-based studies show leaderboards initially increase completion before tapering, while alternating paper and gamified e-quizzes is linked to rising performance and engagement. [→ Fahad Ameen 2025](#fahad-ameen-2025)
+`q2 i?` Log-based studies show leaderboards initially increase completion before tapering, while alternating paper and gamified e-quizzes is linked to rising performance and higher self-reported engagement. [→ Fahad Ameen 2025](#fahad-ameen-2025)
 `q2 i?` Brief quiz cycles can backfire when over-repeated, producing small wear-out patterns and guessing under strict timers. [→ Fahad Ameen 2025 (2)](#fahad-ameen-2025-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Fahad Ameen. (2025). Evidence Without Hype, Gamified Quizzing in EFL and ESL Cla
 
 `q2 · i?` · `review · r2`
 
-Log-based studies reported in the review's RQ2 section: "Leaderboards initially increase completion before tapering" (Cigdem et al., 2024); alternating paper and gamified e-quizzes linked to rising performance and engagement (Zainuddin et al., 2020).
+Log-based studies reported in the review's RQ2 section: "Leaderboards initially increase completion before tapering" (Cigdem et al., 2024); alternating paper and gamified e-quizzes linked to rising performance and higher self-reported engagement (Zainuddin et al., 2020).
 
 > "Log-based studies add objective signals. Leaderboards initially increase completion before tapering (Cigdem et al., 2024). Alternating paper and gamified e-quizzes is linked to rising performance and higher self-reported engagement, with anonymity drawing out shy students (Zainuddin et al., 2020)."
 

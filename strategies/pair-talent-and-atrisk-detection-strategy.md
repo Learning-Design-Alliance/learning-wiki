@@ -39,7 +39,7 @@ To address the ethical concern that focusing only on talented students may cause
 ## Claims
 
 - [Teachers underrefer culturally and linguistically diverse students for gifted identification](../claims/teacher-underreferral-diverse-gifted.md) [+W]
-- [Culturally and linguistically diverse students are underrepresented in gifted identification nationwide](../claims/gifted-underrepresentation-diverse-students.md) [+W]
+- [Culturally and linguistically diverse students, except Asian students, are underrepresented in gifted identification nationwide](../claims/gifted-underrepresentation-diverse-students.md) [+W]
 
 ## Related Patterns
 - [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening

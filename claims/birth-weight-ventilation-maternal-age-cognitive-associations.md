@@ -49,5 +49,3 @@ Same multiple regression analysis on the preterm cohort; the printed p-values fo
 
 ## Related Claims
 - [Lower gestational age at birth is associated with lower classic mini-mental, total IQ, perceptual reasoning and processing speed scores in multivariate analysis](gestational-age-associated-cognitive-scores-regression.md) — related
-- Several neonatal and sociodemographic variables show no association with school-age outcomes in this cohort — reports the opposite
-- Birth weights of 2.5–3.9 kg and ≥ 4.0 kg were associated with reduced odds of good academic performance compared with < 2.5 kg — related

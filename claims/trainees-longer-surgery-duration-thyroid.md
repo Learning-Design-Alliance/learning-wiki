@@ -46,7 +46,5 @@ Results-section comparison of operative duration across the same 208-patient ret
 
 
 ## Related Claims
-- Consultants managed significantly heavier thyroid tissue than trainees, indicating a selection bias toward experienced surgeons for larger goiters — related
-- Postoperative hemorrhage rates are similar for trainees and consultants after sutureless thyroid surgery — related
 - [Trainee-performed sutureless thyroidectomy shows no significant difference in postoperative complications compared with consultant-performed surgery](trainee-thyroid-surgery-complications-no-difference.md) — related
 - [Median operative duration of TT cases was 65 minutes, comparable to published attending-supervised and consultant times](tt-operative-duration-65-minutes.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Observed pleasure increased and sadness decreased during and after VR exposure in the personalized-environment prototypes, but not in the first prototype
-description: Observed pleasure increased and sadness decreased during and after VR exposure in the personalized-environment prototypes, but not in the first prototype
+title: "Observed pleasure was higher and sadness lower after VR exposure than before it in the second and third prototypes, but not in the first"
+description: "Observed pleasure was higher and sadness lower after VR exposure than before it in the second and third prototypes, but not in the first"
 id: vr-dementia-oers-emotion-changes
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 3
 ---
 
-# Observed pleasure increased and sadness decreased during and after VR exposure in the personalized-environment prototypes, but not in the first prototype
+# Observed pleasure was higher and sadness lower after VR exposure than before it in the second and third prototypes, but not in the first
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r3` · `q2`
@@ -80,7 +80,7 @@ Prototype 1 OERS ratings showed no significant differences in any of the five em
 > "Friedman test indicated that there was no significant difference in ratings of pleasure χ2 (2) = 1.333, p = 0.513, anger χ2 (2) = 0.286, p = 0.867, anxiety/fear χ2 (2) = 0.000, p = 1.000, sadness χ2 (2) = 2.000, p = 0.368, or general alertness χ2 (2) = 2.000, p = 0.368, before, during and after VR exposure"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: r(6) = 0.534 cannot have p = 0.001, nor r(6) = 0.118 p = 0.069, at 6 degrees of freedom; and the test values for the two exercises in the text are swapped or differ from Tables 2 and 4.
 
 ## Related Claims
 - [Patients' self-reported mood (VAS emoji scale) improved after VR exposure in prototypes 2 and 3 but not prototype 1](vr-dementia-vas-mood-improvement.md) — possibly the same claim (merge candidate)

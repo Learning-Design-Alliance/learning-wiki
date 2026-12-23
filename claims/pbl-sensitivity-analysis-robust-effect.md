@@ -46,6 +46,4 @@ Sensitivity analysis performed by sequentially excluding studies with inadequate
 
 ## Related Claims
 - [Removing 5 heterogeneous studies leaves the PBL advantage intact (SMD 0.79) with reduced heterogeneity, and the Liu et al study most affects stability](sensitivity-analysis-pbl-pooled-smd-stable.md) — related
-- [No single study affected the statistically significant PBL advantage in sensitivity analysis](pbl-advantage-robust-to-single-study-removal.md) — related
-- [Sensitivity analysis and funnel plot indicate the pooled PBL effect is robust with no significant publication bias](pbl-meta-analysis-robust-no-publication-bias.md) — related
 - [Sensitivity analysis excluding Rickard et al. (2012) leaves the overall effect modest (d = 0.20) but makes the mathematics effect significantly positive](sensitivity-analysis-rickard-exclusion-mathematics.md) — related

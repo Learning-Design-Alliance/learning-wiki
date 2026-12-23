@@ -1,7 +1,7 @@
 ---
 type: claim
-title: FBI training with either 3D-printed difficult airway models or AirSim manikins significantly improved global rating scale operative performance, with no significant between-group difference in improvement
-description: FBI training with either 3D-printed difficult airway models or AirSim manikins significantly improved global rating scale operative performance, with no significant between-group difference in improvement
+title: "Residents' self-rated operative performance on a global rating scale rose from before to after FBI training with either 3D-printed difficult airway models or AirSim manikins, with no significant difference in improvement between the randomised groups"
+description: "Residents' self-rated operative performance on a global rating scale rose from before to after FBI training with either 3D-printed difficult airway models or AirSim manikins, with no significant difference in improvement between the randomised groups"
 id: grs-fbi-improvement-both-models-no-group-difference
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# FBI training with either 3D-printed difficult airway models or AirSim manikins significantly improved global rating scale operative performance, with no significant between-group difference in improvement
+# Residents' self-rated operative performance on a global rating scale rose from before to after FBI training with either 3D-printed difficult airway models or AirSim manikins, with no significant difference in improvement between the randomised groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Each item of the global rating scale of operative performance improved significantly after training in both groups, and the improvement did not significantly differ between the two groups. [→ Lee CT 2026](#lee-ct-2026)
+`q3 i?` Each item of the self-rated global rating scale of operative performance was significantly higher after training than before in both groups, and the improvement did not significantly differ between the two groups. [→ Lee CT 2026](#lee-ct-2026)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Lee CT, Lin KF, Lee CW, Tai WH, Wu CY, Chen YY, Sun WZ, Chan KC. (2026). The edu
 
 `q3 · i?` · `causal · r2`
 
-Randomised controlled study of 28 anaesthesia residents (14 per arm) comparing within-group pre/post global rating scale change (Wilcoxon signed-rank) and between-group improvement (Mann–Whitney U); "improved with statistical significance in both groups" with no significant between-group difference.
+Randomised controlled study of 28 anaesthesia residents (14 per arm) comparing within-group pre/post global rating scale change (Wilcoxon signed-rank) and between-group improvement (Mann–Whitney U); "improved with statistical significance in both groups" with no significant between-group difference. The Discussion describes these ratings as self-rated, and there was no untrained group.
 
 > "Each item from the global rating scales of operative performance in FBI improved with statistical significance in both groups after the assigned model FBI training (Table 1). The improvement of the global rating scales of operative performance in FBI did not significantly differ between the two groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right as printed: the non-novice AirSim change is a median of 4 with an interquartile range of 8-9 (the median lies outside it, probably a lost minus sign), and trainee-rated realism in the 3D-printed group has a standard deviation of 0.0.
 
 ## Related Claims
 - [Exploratory post-hoc analysis: among non-novice residents, FBI time improved significantly only in the 3D-printed model group](non-novice-fbi-time-improved-only-3d-printed.md) — related

@@ -48,6 +48,5 @@ Baseline and post-session surveys in the crossover study. Willingness to train e
 - [Participants express high satisfaction with VR MCI training and motivation to repeat it](vr-mci-training-satisfaction-motivation-repeat.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Nontechnical decision-making and communication scores are similar between VR and HFS, but situational awareness scores are lower in VR](vr-nontechnical-scores-mixed-versus-hfs.md) — related
-- Most medical students were eager to be instructed through VRBSG despite low prior familiarity with e-learning and virtual reality serious games — related
 - [Most students perceived VR positively for medical education despite low prior familiarity and experience with it](vr360-positive-perceptions-low-familiarity.md) — related
 - [Treatment satisfaction was higher with the VR adjunct at 3 months but not at 6 months, and willingness to recommend did not differ](vr-adjunct-satisfaction-three-months-only.md) — related

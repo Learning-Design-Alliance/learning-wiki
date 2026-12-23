@@ -81,7 +81,7 @@ Chi-square tests on reasoning strategies during post-test transfer tasks found a
 > "In the ABM group, 85% of students spontaneously used gestures to facilitate their mental simulations, while only 8% did so in the video group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit each other: F(1, 24) = 83.841 is given with p = .007 and partial eta squared = .269, which imply F of about 8.8 (a likely misplaced decimal point); several chi-square values for a 2 x 2 table with n = 27 are about 29.6, above the maximum of 27, and phi = 1 is given where the text says "a few" video students also made causal inferences.
 
 ## Learner Variables
 - [Inferencing](../learner-variables/inferencing.md) — outcome: instruction changes it

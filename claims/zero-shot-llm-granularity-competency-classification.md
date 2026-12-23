@@ -71,7 +71,6 @@ Same zero-shot benchmark at binary granularity: the article prints accuracies of
 - [ChatGPT zero-shot relevance extraction for instruction-quality assessment retrieves mostly irrelevant utterances and overestimates instruction quality](chatgpt-zero-shot-relevance-extraction-unreliable.md) — related
 - [AI tools collected and organized a previously unavailable granularity of data, including individual student exchanges and classroom discussion data, to generate actionable recommendations](ai-granular-data-collection-actionable-recommendations.md) — related
 - [Gemma and LLaMA produce higher-quality responses than GPT-2 by TIGERSCORE, with accuracy and comprehension gaps remaining](gemma-llama-outperform-gpt2-tigerscore.md) — related
-- Agentic frameworks built on GPT-3.5 and GPT-4 show significant performance gains on the HumanEval benchmark over zero-shot baselines — related
 - [LLMs perform competently at comparing item difficulty but fall below random chance on comparing item discrimination](llms-below-chance-item-discrimination.md) — related
 - [Reviewed studies reported good algorithm accuracy and efficiency for AI in STEM, with performance varying by algorithm and granularity](ai-stem-technological-effects-algorithm-accuracy.md)
 - [Prior difficulty collections mostly lack fine-grained classification of student difficulties](prior-difficulty-collections-lack-fine-grained-classification.md) — related
@@ -82,6 +81,5 @@ Same zero-shot benchmark at binary granularity: the article prints accuracies of
 - [Few-shot LLaMA significantly underperforms even the traditional bag of words approach for skill classification](few-shot-llama-underperforms-trained-models.md) — related
 - [LLMs outperform a PoS-based baseline and a random baseline on word-level CEFR prediction in OneStopEnglish sentences graded for L2 learners, with the largest gains on ambiguous words](llms-beat-pos-baseline-word-level-cefr.md) — related
 - [CLIP-RN50x64 is the best zero-shot model on STEM, outperforming GPT-3.5-Turbo by 5.9 percentage points, but math improves only marginally](clip-best-zero-shot-math-hardest.md) — related
-- Zero-shot LLMs struggle to identify lazy thinking classes, and target-segment-only input generally outperforms review-plus-target input — related
 - [ChatGPT outperforms InstructGPT by 8.15% on average and both prior LLMs on all four datasets, while GPT-3 performs near random chance](chatgpt-outperforms-instructgpt-gpt3.md) — related
 - [A question classification model achieves 87% balanced accuracy distinguishing open-ended from closed-ended interview questions, surpassing the prior 72% state of the art](question-classification-87-balanced-accuracy.md) — related

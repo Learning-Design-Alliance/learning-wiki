@@ -66,6 +66,5 @@ Baseline survey short-answer and application results: "success rates typically f
 
 ## Related Claims
 - [After instruction, more than two-thirds of CADOP students reported feeling confident solving projection problems, compared to fewer than half of Monge students](cadop-higher-post-training-confidence-than-monge.md) — related
-- Brazilian high-school graduating students answer on average only about one third of Enem Natural Sciences items correctly, with the mean slowly decreasing from 2009 to 2014 — related
 - [Students show severe difficulty interpreting graphical representations of vector fields, succeeding on fewer than a quarter of the harder fields before instruction](students-fail-graphical-vector-field-interpretation.md) — related
 - [Only about a third of first-year engineering students correctly compute moment of inertia in a two-ball system, and around a quarter give reductionist single-variable explanations](moment-of-inertia-first-year-categories.md) — related

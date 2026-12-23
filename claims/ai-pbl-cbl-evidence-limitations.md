@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Evidence for AI-powered PBL/CBL is limited: small study count, some concerns risk of bias, and no long-term effectiveness data"
-description: "Evidence for AI-powered PBL/CBL is limited: small study count, some concerns risk of bias, and no long-term effectiveness data"
+title: "Evidence for AI-powered PBL/CBL is limited: six RCTs, all with some concerns about risk of bias, and insufficient evidence of long-term effectiveness"
+description: "Evidence for AI-powered PBL/CBL is limited: six RCTs, all with some concerns about risk of bias, and insufficient evidence of long-term effectiveness"
 id: ai-pbl-cbl-evidence-limitations
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Evidence for AI-powered PBL/CBL is limited: small study count, some concerns risk of bias, and no long-term effectiveness data
+# Evidence for AI-powered PBL/CBL is limited: six RCTs, all with some concerns about risk of bias, and insufficient evidence of long-term effectiveness
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review reports that only six RCTs were included, all judged at overall risk of bias of 'some concerns', and that 4 of 6 studies evaluated outcomes immediately after a single session, leaving long-term effectiveness untested. [→ Wei H 2025](#wei-h-2025)
+`q2 i?` The review reports that only six RCTs were included, all judged at overall risk of bias of 'some concerns', and that 4 of 6 studies evaluated outcomes immediately after a single session, so evidence on long-term effectiveness is insufficient. [→ Wei H 2025](#wei-h-2025)
 
 ## Evidence
 
@@ -42,12 +42,10 @@ The review's own quality appraisal of the six included RCTs using RoB 2; all stu
 > "It should also be noted that the overall risk of bias for all included studies was judged to have ‘some concerns’. Furthermore, there is insufficient evidence supporting the long-term effectiveness of AI-powered learning."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The AI versus AI-free PBL/CBL subgroup interval is printed as [-0.33 to 0.66] beside a difference of 31% and P = .07; those fit [-0.03 to 0.66], so the lower limit is probably a misprint.
 
 ## Related Claims
 
-- Evidence quality is limited: high risk of bias in allocation concealment and blinding, small samples, subjective outcome measures, and limited generalizability — a broader claim this one bears on
 - [AI-powered PBL/CBL significantly improves students' knowledge acquisition compared with PBL/CBL without AI or traditional lectures](ai-pbl-cbl-improves-knowledge-acquisition.md) — related
 - [Students report generally high satisfaction with AI-powered PBL/CBL](ai-pbl-cbl-high-satisfaction.md) — related
-- The RCTs showed some concern or high overall risk of bias and the non-randomized studies moderate to serious risk, making the evidence base uncertain — related
 - [Included RCT evidence is of generally low methodologic quality with high heterogeneity, limiting confidence in the PBL advantage](pbl-pediatric-rct-evidence-low-quality-heterogeneous.md) — related

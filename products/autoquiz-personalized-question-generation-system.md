@@ -36,5 +36,5 @@ AutoQuiz is a personalized computer-aided question-generation and quiz-selection
 
 ## Key Sources
 - Yi-Ting Huang, Meng Chang Chen, and Yeali S. Sun. (2014). Development and Evaluation of a Personalized Computer-aided Question Generation for English Learners to Improve Proficiency and Correct Mistakes. IEEE Transactions on Emerging Topics in Computing. http://www.ceec.edu.tw/research/paper_doc/ce37/5.pdf
-- Yi-Ting Huang, Meng Chang Chen, and Yeali S. Sun. (2012). Bringing personalized learning into computer-aided question generation. https://scholar.google.com/scholar?q=Bringing+personalized+learning+into+computer-aided+question+generation
+- Yi-Ting Huang, Meng Chang Chen, and Yeali S. Sun. (2012). Bringing personalized learning into computer-aided question generation. [doi:10.48550/arxiv.1808.09735](https://doi.org/10.48550/arxiv.1808.09735)
 - Devan Walton. (2023). Personalized Cognitive Tutoring using Davinci-003 API for Adaptive Question Generation and Assessment. https://make.powerapps.com/

@@ -61,7 +61,7 @@ The same Results section reports per-dimension contrasts, e.g., truth-seeking 51
 > "The experimental group exhibited significantly higher scores across all seven dimensions of the Critical Thinking Disposition Inventory compared to the control group (all P < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: written exam 84.72 ± 2.39 vs 79.52 ± 2.21 gives d of about 2.3, not 1.02; critical thinking totals 361.36 ± 11.46 vs 256.96 ± 8.89 imply d of about 10 and a 95% CI of about 98.6 to 110.2, not 95.1 to 113.7; the control dimensions sum to 256.00, not 256.96.
 
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied

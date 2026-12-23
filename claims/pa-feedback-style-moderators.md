@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Feedback style effects are moderated by learner knowledge and preferences: politeness helped low-knowledge learners only, and elaborate feedback outperformed simple feedback"
-description: "Feedback style effects are moderated by learner knowledge and preferences: politeness helped low-knowledge learners only, and elaborate feedback outperformed simple feedback"
+title: "Elaborate pedagogical-agent feedback outperformed simple feedback, while a politeness benefit for low-knowledge learners was not replicated"
+description: "Elaborate pedagogical-agent feedback outperformed simple feedback, while a politeness benefit for low-knowledge learners was not replicated"
 id: pa-feedback-style-moderators
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Feedback style effects are moderated by learner knowledge and preferences: politeness helped low-knowledge learners only, and elaborate feedback outperformed simple feedback
+# Elaborate pedagogical-agent feedback outperformed simple feedback, while a politeness benefit for low-knowledge learners was not replicated
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The politeness effect worked for low knowledge students but not for high knowledge students, and students who received elaborate feedback scored significantly higher in learning outcomes than students who received simple feedback. [→ Sikström 2022](#sikstrom-2022)
+`q2 i?` In one study the politeness effect worked for low knowledge students but not for high knowledge students, a difference a follow-up study did not find; students who received elaborate feedback scored significantly higher in learning outcomes than students who received simple feedback. [→ Sikström 2022](#sikstrom-2022)
 
 ## Evidence
 

@@ -45,5 +45,4 @@ The review's aggregated analysis of 9 studies correlating logins with outcomes f
 
 
 ## Related Claims
-- Module completion correlates with outcomes in e-therapies targeting smoking, depression, and anxiety disorders — related
 - [In weight management e-therapies, all measured adherence measures correlated with outcomes](weight-management-all-adherence-measures-correlate.md) — related

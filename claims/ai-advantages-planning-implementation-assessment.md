@@ -67,5 +67,4 @@ Frequency analysis across the reviewed studies. Timely monitoring (f = 12) was t
 - [Teacher roles vary by orchestration type, with content-related and ethical roles prominent when the teacher intervenes in AI-generated feedback, and a knowledge-transmitter role emerging in explain-the-screen](teacher-roles-vary-by-orchestration-type.md) — related
 - [Teachers report a need for automated grading and assessment to free time and prevent exhaustion](teachers-need-automated-grading-assessment.md) — related
 - [Most experts judged the AI-generated plans conditionally applicable, endorsing use only after correction rather than direct classroom use](experts-judge-ai-plans-applicable-after-correction.md) — related
-- LDA topic modeling of 242 LDT syntheses reveals eight thematic areas, with computational tools most prevalent (21.7%) and generative AI integration emerging (8.2%) — related
 - [Usability evaluation of children's m-learning apps is prominent only during the implementation phase of development](usability-evaluation-implementation-phase-only.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A Jigsaw-based laboratory approach develops student teachers' scientific process skills more than a confirmatory laboratory approach"
-description: "A Jigsaw-based laboratory approach develops student teachers' scientific process skills more than a confirmatory laboratory approach"
+title: "Student teachers in a Jigsaw-based laboratory scored higher on a science process skills test, adjusted for pre-test, than those in a confirmatory laboratory"
+description: "Student teachers in a Jigsaw-based laboratory scored higher on a science process skills test, adjusted for pre-test, than those in a confirmatory laboratory"
 id: jigsaw-laboratory-higher-science-process-skills
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A Jigsaw-based laboratory approach develops student teachers' scientific process skills more than a confirmatory laboratory approach
+# Student teachers in a Jigsaw-based laboratory scored higher on a science process skills test, adjusted for pre-test, than those in a confirmatory laboratory
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -42,9 +42,8 @@ Quasi-experimental pre-test post-test control group study of 48 third-grade scie
 > "there is a statistically  significant difference between the average SPST post-test scores of the control and experimental groups (F(1,45)=62,947; p=0,001). The analysis of the aver age SPST post-test scores revealed that the difference was o n the favor of the experimental group"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA in Table 2 gives the group effect 2 degrees of freedom for two groups, yet the text reports F(1,45) = 62.947. That F does not test the difference between the two adjusted means; the printed means and error term suggest a much smaller, still significant, F of about 20.
 
 ## Related Claims
 - [ADI-based laboratory instruction improves science process skills more than traditional laboratory instruction](adi-lab-instruction-improves-science-process-skills.md) — a broader claim this one bears on
-- The Jigsaw and control groups differed significantly in scientific process skills before treatment — related
 - [Teaching physics in a science teaching laboratory practice course via the Jigsaw method based on cooperative learning yields higher achievement than the confirmatory laboratory method](jigsaw-lab-higher-physics-achievement-than-confirmatory.md) — related

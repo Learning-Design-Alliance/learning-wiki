@@ -54,4 +54,4 @@ A lesson-level instructional pattern in which swimming instruction is differenti
 -
 
 ## Key Sources
-- Yermahanova, A., Nurmakhambetova, D., Bozhig, Z., & Imanbetov, A. (2016). Evaluation of Features of Development of Sports Way of Swimming of Students of Various Sports Specialization. International Journal of Environmental & Science Education, 11(18), 10895-10904. http://creativecommons.org/licenses/by/4.0/
+- Yermahanova, A., Nurmakhambetova, D., Bozhig, Z., & Imanbetov, A. (2016). Evaluation of Features of Development of Sports Way of Swimming of Students of Various Sports Specialization. International Journal of Environmental & Science Education, 11(18), 10895-10904. https://eric.ed.gov/?id=EJ1120588

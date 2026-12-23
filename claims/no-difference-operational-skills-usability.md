@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability
-description: No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability
+title: "Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training"
+description: "Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training"
 id: no-difference-operational-skills-usability
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability
+# Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Kakimoto Akihiro 2026: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Operational understanding and technical skills (B: 3.60 vs 3.55, P=.83, r=0.049) and system usability (E: 4.24 vs 4.05, P=.29, r=0.239) did not differ significantly between modalities. [→ Kakimoto Akihiro 2026](#kakimoto-akihiro-2026)
+`q2 i?` Self-rated operational understanding and technical skills (B: 3.60 vs 3.55, P=.83, r=0.049) and system usability (E: 4.24 vs 4.05, P=.29, r=0.239) did not differ significantly between modalities. [→ Kakimoto Akihiro 2026](#kakimoto-akihiro-2026)
 
 ## Evidence
 
@@ -48,10 +48,10 @@ Primary outcome domains B and E in the within-participants comparison of 20 stud
 
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — the general claim this finding bears on, with the studies behind it
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
-- [Qualitative analysis found radiation became perceptible in VR for all participants, while all reported operability differences favoring conventional training](qualitative-themes-visualization-versus-operability.md) — related
+- [In open-ended responses, all 20 students said radiation became perceptible in VR, and all 20 described operability differences between VR and conventional training](qualitative-themes-visualization-versus-operability.md) — related
 - [VR-based training with radiation field visualization received significantly higher ratings for radiation understanding and visualization than conventional training (r=0.878)](vr-radiation-visualization-higher-understanding-ratings.md) — related
-- [Students' ratings for medical safety awareness and radiation protection rose significantly from pre-test to post-test after VR-based training in one single-group pre-post study with no comparison group (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
-- [In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training](vr-training-higher-satisfaction-self-evaluation.md) — related
+- [Students rated their medical safety awareness and radiation protection higher after VR-based training than after conventional training, which all of them completed first (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
+- [Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first](vr-training-higher-satisfaction-self-evaluation.md) — related
 - [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related
 - [Both systems were usable with no significant differences in technical difficulties, practicality, or reading of messages](anchored-vs-forum-usability-comparable.md)
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — related
@@ -79,6 +79,4 @@ Primary outcome domains B and E in the within-participants comparison of 20 stud
 - [End-of-workshop evaluation scores did not differ between the VR and conventional groups](vr360-workshop-evaluation-no-difference.md) — related
 - [Surveys of FCT knowledge and confidence did not favor the VR-trained group over controls](vr-fct-knowledge-confidence-no-group-advantage.md) — related
 - [Teaching sequence (simulation-first vs. conventional-first) was not associated with self-perceived endoscopy-related competence](endoscopy-sbme-sequence-not-associated-competence.md) — related
-- The VR group rated engagement and usability higher than the traditional training group — reports the opposite
 - [Secondary physics students in a class using VR simulations scored higher on a conceptual post-test than a class doing conventional laboratory work](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — reports the opposite
-- VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students — related

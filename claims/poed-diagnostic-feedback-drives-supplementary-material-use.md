@@ -1,7 +1,7 @@
 ---
 type: claim
-title: POED diagnostic feedback led students to read supplementary materials after incorrect answers and then answer correctly, while POEE students repeated errors
-description: POED diagnostic feedback led students to read supplementary materials after incorrect answers and then answer correctly, while POEE students repeated errors
+title: "Students given POED two-tier diagnostic feedback read supplementary materials after incorrect answers and then answered correctly, while POEE students tended to retry and repeat errors"
+description: "Students given POED two-tier diagnostic feedback read supplementary materials after incorrect answers and then answered correctly, while POEE students tended to retry and repeat errors"
 id: poed-diagnostic-feedback-drives-supplementary-material-use
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: kuanfu-chen-2025
     resource: "https://doi.org/10.1007/s11423-025-10527-5"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# POED diagnostic feedback led students to read supplementary materials after incorrect answers and then answer correctly, while POEE students repeated errors
+# Students given POED two-tier diagnostic feedback read supplementary materials after incorrect answers and then answered correctly, while POEE students tended to retry and repeat errors
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Kuan‑Fu Chen 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-29)
 
 ## Subclaims
@@ -47,7 +46,7 @@ Lag sequence analysis with GSEQ software of VR learning behavior logs from both 
 
 
 ## Related Claims
-- [The POED-based VR approach improved eighth graders' chemistry learning achievement more than the POEE-based VR approach](poed-vr-better-chemistry-achievement-than-poee.md) — related
+- [Eighth graders in a class using POED-based VR scored higher on a chemistry achievement test than a class using POEE-based VR](poed-vr-better-chemistry-achievement-than-poee.md) — related
 - [Curiosity predicted knowledge exploration after both correct and incorrect answers, while surprise predicted exploration only after incorrect answers](curiosity-drives-exploration-regardless-of-accuracy.md) — related
 - [Without feedback, people are more curious about high-confidence errors than about equally high-confidence correct answers, replicated across experiments](no-feedback-high-confidence-errors-more-curiosity.md) — related
 - [The POED-based VR approach improved students' metacognition tendency more than the POEE-based VR approach](poed-vr-improves-metacognition-tendency.md) — related

@@ -48,4 +48,3 @@ Authors' interpretation of the four-group cluster results in the Discussion; e.g
 ## Related Claims
 - [Group D, composed primarily of pharmacists, centers its activities on medication dosage and administration instruction and reports lacking reference materials](coordinator-group-d-pharmacist-medication-type.md) — a narrower finding that bears on this claim
 - [Educational needs vary by occupational group, supporting differentiated role-based training modules](fgi-role-differentiated-training-needs.md) — related
-- Group A, composed primarily of public health nurses, performs information-provision and testing-recommendation activities — related

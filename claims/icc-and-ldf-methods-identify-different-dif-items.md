@@ -51,7 +51,7 @@ Applied comparison on a state-level performance-based assessment with approximat
 |---|---|---|---|
 | Holweger 1998 | q1 / q2 · associational · r2 | i? | this claim; [The assessment violates IRT assumptions of unidimensionality and local independence, which](irt-assumption-violations-cause-dif-method-discrepancy.md) (qualifies) |
 | Srdjan Verbić & Boris Tomić 2008 | q2 · associational · r1 | i? | [DIF was found for four items but could not be anticipated from differential response times](dif-not-predictable-from-differential-response-times.md) (qualifies) |
-| [Soysal 2021](https://doi.org/10.21449/ijate.779963) | q2 · associational · r2 | i? | [Item purification made both DIF methods more sensitive, flagging more items](item-purification-increases-dif-detection-sensitivity.md) (supports); [Some items positioned close together across booklets were also flagged as DIF, possibly du](close-positioned-items-also-flagged-dif-possible-type-i-error.md) (supports) |
+| [Soysal 2021](https://doi.org/10.21449/ijate.779963) | q2 · associational · r2 | i? | [Item purification tended to flag more items as DIF with both methods, though not in every booklet comparison](item-purification-increases-dif-detection-sensitivity.md) (supports); [Some items positioned close together across booklets were also flagged as DIF, possibly du](close-positioned-items-also-flagged-dif-possible-type-i-error.md) (supports) |
 | Flowers 1996 | q2 · causal · r2 | i? | [The chi-square significance test for NC-DIF is overly sensitive at large sample sizes, req](nc-dif-chi-square-overly-sensitive-large-samples.md) (supports) |
 | Flowers 1997 | q2 · causal · r2 | i? | [Type I error rates of all three polytomous DIF indices increase as the number of DIF items](dif-type-i-error-increases-with-dif-items-and-magnitude.md) (supports) |
 <!-- synthesis:end -->
@@ -60,11 +60,7 @@ Applied comparison on a state-level performance-based assessment with approximat
 
 
 ## Related Claims
-- [Items flagged as DIF in booklet comparisons displayed non-uniform DIF in their item characteristic curves](flagged-dif-items-displayed-non-uniform-dif.md) — related
-- Seven items exhibit absolute gender DIF by the LDF method, flagged when the total-score line falls outside .95 confidence bands — related
-- Given assumption violations and the uniformity factor, the authors judge the LDF method more likely accurate and superior to ICC for this performance assessment — related
-- ICC method flags seven items with the largest DIF indices, two of which show slight nonuniform DIF that the unsigned-area measure understates — related
+- [The four items flagged as DIF under every method and purification condition displayed non-uniform DIF in their item characteristic curves](flagged-dif-items-displayed-non-uniform-dif.md) — related
 - [The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as a likely cause of the method discrepancy](irt-assumption-violations-cause-dif-method-discrepancy.md) — related
 - [Some 2003 MCAS fourth-grade math word problems exhibited differential item functioning for English-language learners versus non-ELLs](mcas-math-word-problems-dif-for-ells.md) — related
 - [DIF was found for four items but could not be anticipated from differential response times between boys and girls alone](dif-not-predictable-from-differential-response-times.md) — related
-- Institutional context showed the most extensive differential item functioning, with significant direct effects on all 12 resource-use indicators. — related

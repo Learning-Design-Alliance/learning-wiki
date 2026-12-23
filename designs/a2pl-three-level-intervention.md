@@ -58,4 +58,4 @@ The A2PL intervention operates at three levels. At the Person level, learners re
 -
 
 ## Key Sources
-- Qianrun Mao. (2024). Fostering Self-Directed Growth with Generative AI: Toward a New Learning Analytics Framework. https://www.google.com/search?q=Fostering+Self-Directed+Growth+with+Generative+AI+Toward+a+New+Learning+Analytics+Framework
+- Qianrun Mao. (2024). Fostering Self-Directed Growth with Generative AI: Toward a New Learning Analytics Framework. [doi:10.48550/arXiv.2504.20851](https://doi.org/10.48550/arXiv.2504.20851)

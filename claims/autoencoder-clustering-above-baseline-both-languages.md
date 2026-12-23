@@ -46,5 +46,4 @@ Unsupervised clustering evaluation (Kmeans, 256 clusters) of hidden representati
 
 ## Related Claims
 - [Bottom-up models trained on context-free acoustic input do not distinguish phonemes from allophones](allophony-not-captured-bottom-up.md) — related
-- On the general ABX test over all phone pairs, models discriminate exposed-language phones significantly better than foreign-language phones — related
 - [On specific minimal phonetic contrasts, models show no significant exposed-vs-foreign difference regardless of the contrast's distribution in the training language](minimal-contrasts-no-native-advantage.md) — related

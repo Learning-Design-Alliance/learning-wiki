@@ -60,7 +60,6 @@ Synthesis of acceptance evidence from 8 studies using standardized instruments (
 - [93% of students rated usability and control as important to their learning](usability-and-control-rated-important-by-93-percent.md) — a narrower finding that bears on this claim
 - [Adapted SUS scores indicated above-average usability, with the round 2 median of 77.5 exceeding the industry average of 68](sus-median-77-5-above-average-usability.md) — related
 - [The DCBL platform achieved marginal-to-average usability (mean SUS 62.4) with moderate cognitive workload](dcbl-platform-usability-sus-workload.md) — a narrower finding that bears on this claim
-- [Student perceptions of peer instruction were generally favorable.](pi-favorable-student-perceptions.md) — related
 - [Providers are highly receptive to AKI guideline implementation, with acceptability scores averaging 29.1/30 and 89.8% expressing willingness to follow guidelines.](high-guideline-acceptability-aki-rwanda.md) — related
 - [AR participants rated the remote AR system usable, with an average SUS score of 73.8](remote-ar-sus-usability-73-8.md) — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
@@ -69,7 +68,6 @@ Synthesis of acceptance evidence from 8 studies using standardized instruments (
 - [Students report high acceptance of the virtual system: 98.9% improved comprehension, 89.3% willing to adopt it, and 97.2% overall satisfaction](high-satisfaction-and-willingness-virtual-simulation.md) — a narrower finding that bears on this claim
 - [Fourth-year medical students rated the interdisciplinary simulation system 'excellent' on a modified SUS (mean 80.77)](sus-80-77-interdisciplinary-simulation-system.md) — related
 - [Platform usability was rated high marginal (SUS 64.04) with no age-group difference, and chatbot usability was poor for older adults](epa-coach-usability-sus-cuq-ratings.md) — a narrower finding that bears on this claim
-- First-semester medical students evaluate the IC-MD procedure positively, with acceptance scores ranging from 3.9 (quality of measurement) to 5.4 (controllability) — related
 - [Nursing students rate the VR oral health learning system as a good experience, and satisfaction does not differ by prior VR game experience](vr-system-satisfaction-sus.md) — related
 - [The VR trauma simulation is well accepted by medical students, with good usability, moderate immersion, balanced workload, and high satisfaction and technology acceptance.](vr-trauma-simulation-well-accepted.md) — related
 - [The TV-based home telehealth technology was easy to learn and use, with a mean System Usability Scale score of 94.4](high-usability-tv-based-rehab-technology.md) — related
@@ -78,12 +76,8 @@ Synthesis of acceptance evidence from 8 studies using standardized instruments (
 - [Metabook enables novice users to create 3D books with high usability, and usability and time satisfaction are uncorrelated with education level and waiting time](metabook-high-usability-novice-creation.md) — a narrower finding that bears on this claim
 - [Usability was comparable between modalities, and most participants enjoyed the simulation and believed it could enhance their study materials](usability-and-attitudes-survey-results.md) — a narrower finding that bears on this claim
 - [In a virtual-gallery philosophy course with an AI mediator, 80% of participating first-year students achieved a good or excellent grade on the final test, significantly above an assumed 50% chance baseline](virtual-gallery-ai-mediator-80-percent-good-excellent-grades.md) — a narrower finding that bears on this claim
-- 98.7% of participants were willing to apply the virtual-environment technology in other subjects, and 93.5% rated the material as excellent or good — a narrower finding that bears on this claim
-- Most medical students were eager to be instructed through VRBSG despite low prior familiarity with e-learning and virtual reality serious games — related
-- [Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes](field-trial-satisfaction-recovery-difficulty.md) — related
+- [Field-trial participants were generally satisfied, but only 39% agreed they could easily and quickly correct a mistake](field-trial-satisfaction-recovery-difficulty.md) — related
 - [Students rate the AVARES virtual world with embodied agents as more usable and a better learning experience (SUS 79 vs 72)](sus-usability-higher-with-agents.md) — a narrower finding that bears on this claim
-- [Final BeatHealth system rated 78.6 on SUS after three-month field trials with 37 PwPD](final-system-sus-78-6-field-trials.md) — a narrower finding that bears on this claim
-- [Users showed a good level of attitude toward the e-learning environment, indicating satisfaction](positive-attitudes-e-learning-satisfaction.md) — related
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
 - [AIvaluate achieved an overall SUS score in the acceptable usability range, surpassing the face-to-face assessment format](aivaluate-sus-acceptable-usability.md) — related
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related

@@ -85,4 +85,4 @@ Post-test pairwise comparison from Results §3.3.3 of the mixed MANOVA: multicom
 
 ## Related Claims
 - [No significant differences were observed between the direct contact and multicomponent intervention groups at post-test](no-difference-direct-vs-multicomponent.md) — related
-- [An inclusive Sports Day produced significant pre-to-post gains in both general and specific attitudes towards inclusion in PE](sports-day-improved-inclusive-attitudes-pre-post.md) — related
+- [Self-reported attitudes towards inclusion in PE rose from before to after a school Sports Day, across the intervention and control groups combined](sports-day-improved-inclusive-attitudes-pre-post.md) — related

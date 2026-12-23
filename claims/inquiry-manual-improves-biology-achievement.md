@@ -46,12 +46,11 @@ Quasi-experimental comparison of two parallel classes of 30 students each at a C
 Problems in the article itself, found on checking this page against it: Table 6's t = -11.00 does not fit its own means and SDs (3.48 ± .201 vs 3.74 ± .154, 30 per class), which give about -5.6.
 
 ## Related Claims
-- Five biology experts rated the developed inquiry-based laboratory manual as highly acceptable across five evaluation aspects with an overall mean of 4.89 — related
 - [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](inquiry-labs-significantly-higher-learning-gains.md) — a broader claim this one bears on
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [Grade 10 biology students taught with the GIBLEI guided-inquiry laboratory approach scored significantly higher on science process skills post-tests than students taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
 - [The inquiry-based instruction group scored significantly higher than the traditional-approach group on the post-test of scientific process skills](inquiry-group-higher-post-test-spst.md) — related
 - [Students using the inquiry laboratory manual showed a significantly more positive attitude toward biology after the intervention than the control group](inquiry-manual-improves-biology-attitude.md) — related
 - [Students using the inquiry laboratory manual showed significantly higher interest in biology after the intervention than the control group](inquiry-manual-improves-biology-interest.md) — related
-- [Virtual-laboratory-supported Grade 7 biology instruction produced higher post-test achievement than instruction without the platform in all six schools (Cohen's d = 0.80–1.80)](virtual-lab-grade7-biology-higher-posttest.md) — related
+- [In six Uzbek schools, Grade 7 classes taught biology with a virtual laboratory platform scored higher on the post-test than classes taught without it (Cohen's d = 0.80–1.80)](virtual-lab-grade7-biology-higher-posttest.md) — related
 - [Teachers and students report that existing biology textbooks and inquiry-based materials pose identifiable challenges: simplistic inquiry steps, missing safety warnings, weak student self-learning and experimental skills, and limited life experience](inquiry-biology-teaching-challenges-teachers-students.md) — related

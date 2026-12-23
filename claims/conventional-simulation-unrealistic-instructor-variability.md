@@ -70,4 +70,4 @@ Theme cluster 'Difference in effectiveness according to the instructor' from the
 - [Residents found mannequins unrealistic in physical characteristics but acknowledged simulation allowed verification of technique](mannequin-realism-technique-verification.md) — related
 - [Students reported MASK-ED™ simulation was an enjoyable way to learn and more realistic than practising on peers, though some found the character unrealistic](masked-ed-enjoyable-realistic-themes.md) — related
 - [Students reported the group setting limited individual practice time with the MASK-ED™ character, preferring one-on-one encounters](masked-ed-group-setting-limited-individual-practice.md) — related
-- [The role-play simulation module was judged more flexible and low-cost than mannequin simulation, with lower realism ratings from the mannequin group](role-play-flexibility-low-cost-mannequin-realism.md) — related
+- [The authors describe role-play simulation as flexible in cost and scenarios, and more role-play than mannequin students agreed the training felt realistic](role-play-flexibility-low-cost-mannequin-realism.md) — related

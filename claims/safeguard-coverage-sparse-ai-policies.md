@@ -50,8 +50,6 @@ Safeguard-coverage coding across the 30-institution corpus, counting eight safeg
 - [University AI policies score higher on delegation boundaries than on evidence standards](boundary-evidence-asymmetry-ai-policy-audit.md) — related
 - [Output-verification support is the least covered scenario in policy guidance](output-verification-thinnest-scenario.md) — related
 - [Current district privacy and security approaches foster superficial compliance over rigorous safeguards and provide minimal visibility into how student data are used](privacy-compliance-over-rigorous-safeguards.md) — related
-- Policy packages fall into four archetypes defined by which design element is missing — related
-- In one institution's early-stage learning analytics implementation, inductive coding of interviews and documents surfaced three privacy themes: FERPA compliance, role-based access and security measures, and students' relationship with their data — related
 - [Privacy capacity was unevenly distributed, distinguishing resource scarcity from strategic deprioritization of privacy](uneven-privacy-capacity-scarcity-versus-deprioritization.md) — related
 - [Policy guidance is most actionable for final-output substitution scenarios](substitution-most-actionable-scenario.md) — related
 - [In a 48-platform policy audit, data-collection disclosure was strongest while AI and accountability disclosures were weak](policy-audit-collection-strong-ai-accountability-weak.md) — related

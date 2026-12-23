@@ -58,4 +58,3 @@ Trial test of the AEEGS software with twenty examinees' written essay responses 
 - [The self-developed evaluation instrument showed high internal consistency across its three parts (Cronbach's α = 0.941, 0.973, 0.953)](self-developed-training-evaluation-instrument-reliability.md) — related
 - [The European Prescribing Exam demonstrates adequate reliability and content validity in pilot administration](european-prescribing-exam-psychometric-quality.md) — related
 - [IAFEE-ECS® demonstrated high internal consistency with Cronbach's alpha of 0.993](iafee-ecs-cronbach-alpha-reliability.md) — related
-- [The study's performance and engagement instruments showed high reliability and content validity](vr-study-instrument-reliability-validity.md) — related

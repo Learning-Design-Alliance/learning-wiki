@@ -64,7 +64,6 @@ Between-format comparison from the Results section using ANOVA/Kruskal-Wallis wi
 
 
 ## Related Claims
-- Examiner characteristics relate to workload: male gender and longer preparation time increase it, while multiple specialties and another diploma are associated with lower task load — related
 - [A smaller proportion of hybrid-format examiners reported very high workload (TLX ≥ 80) compared with the other formats](hybrid-format-lower-very-high-workload-proportion.md) — related
 - [Frustration is the NASA-TLX component that differs by format, associated with the online examination](frustration-drives-online-examination-workload-difference.md) — related
 - [Student and examiner satisfaction is high for structured and virtual oral formats (72–96% agreement), with preference for SOEs over traditional viva](high-satisfaction-structured-oral.md) — related

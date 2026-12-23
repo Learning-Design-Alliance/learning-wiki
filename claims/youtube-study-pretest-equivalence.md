@@ -45,14 +45,8 @@ Independent-sample t-test on pre-test Vocabulary Knowledge Scale scores before t
 
 
 ## Related Claims
-- The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test — possibly the same claim (merge candidate)
-- The treatment and control groups had equivalent vocabulary sizes at pre-test — possibly the same claim (merge candidate)
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — possibly the same claim (merge candidate)
-- The flipped and control groups did not differ significantly on pre-test achievement scores — related
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related
 - [Control group students began the study with significantly higher pre-test scores than intervention group students (28.4 vs 23.6, p = 0.004)](control-group-higher-pretest-scores.md) — related
 - [No significant pre-test difference between the flipped and traditional instruction groups at the start of the study](no-baseline-difference-flipped-traditional-grade6-science.md) — related
-- Before the intervention, the treatment and control groups did not differ significantly in collaboration level — related
-- The IVR and control groups showed equivalent social studies prior knowledge before the intervention, with no significant pre-test difference — related
-- [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related

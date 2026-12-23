@@ -51,4 +51,4 @@ In the preregistered multisite RCT (N = 98), the multiple regression model predi
 - [A 10-week inquiry-based science intervention improved elementary school children's certainty, development, and justification of knowledge beliefs versus a treated control group](science-intervention-improves-three-eb-dimensions.md) — related
 - [The intervention increased elementary students' content knowledge about soil](cs-intervention-increases-soil-content-knowledge.md) — related
 - [The intervention increased children's epistemic curiosity relative to the control group](science-intervention-increases-epistemic-curiosity.md) — related
-- [The intervention showed no effects on measures assessing epistemic beliefs and a number of motivational outcomes](cs-intervention-no-motivational-effects.md) — related
+- [A citizen science soil course had no significant effect on elementary students' beliefs about the source of scientific knowledge or on any of nine motivation measures](cs-intervention-no-motivational-effects.md) — related

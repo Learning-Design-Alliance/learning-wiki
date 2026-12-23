@@ -47,13 +47,9 @@ NTFD phenotypic assortment model fitting in the TwinLife sample, where phenotypi
 
 ## Related Claims
 
-- Adjusting published twin-study ACE estimates for assortative mating raises mean heritability by about 17 points and lowers shared environmental estimates by about 16 points — related
 - [A Classical Twin Design model of educational attainment in the TwinLife sample estimates shared environmental influence at 43% and additive genetic influence at 34%](ctd-ea-ace-twinlife-43-c.md) — related
 - [The best-fitting NTFD model estimates heritability of educational attainment at 51% and total shared environmental influence at 26%, disaggregated into twin-specific (16%) and sibling-shared (10%) components](ntfd-best-fit-aste-51-26.md) — related
 - [Twin-specific shared environments account for a substantial portion of CTD shared-environment estimates for educational attainment and cannot be interpreted as between-family environmental differences](twin-specific-environments-not-between-family.md) — related
-- Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects — related
-- Genetic and environmental variance components of educational achievement decrease with increasing parental SES — related
 - [Associations between the rearing environment and children's outcomes can be partly or fully due to genetic confounding rather than causal environmental transmission](genetic-confounding-rearing-environment-causal-claims.md) — a broader claim this one bears on
 - [The declining ability–attainment correlation persists in robustness checks addressing reverse causality and parental SES](ability-attainment-decline-robust-to-reverse-causality-and-ses.md) — related
-- For women in the middle HES stratum, the shared family environment made an outsized contribution to variability in educational attainment — related
 - [Both genetic transmission and phenotypic effects of parental education explain roughly half each of the association between parental education and child academic problems](parental-education-academic-problems-dual-mechanism.md) — related

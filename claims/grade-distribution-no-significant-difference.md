@@ -44,9 +44,9 @@ Chi-square comparison of grade-category distributions between the 121-student co
 
 
 ## Related Claims
-- [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
-- [The three-step teaching cohort achieved higher clinical performance ratings across all five core pediatric dentistry procedures, with lower fail rates](three-step-clinical-skills-improved.md) — reports the opposite
+- [Failing is more common under traditional teaching than under the flipped classroom](traditional-methodology-higher-failure-probability.md) — related
+- [The three-step teaching cohort had more excellent or good ratings and fewer fails than the previous year's cohort on five pediatric dentistry procedures, with no significance test reported](three-step-clinical-skills-improved.md) — reports the opposite
 - [The flipped classroom group obtained better qualitative exam grade distributions, with more merit and outstanding grades and fewer failures, than the lecture-based group](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
-- [Probability of notable grades is substantially higher under flipped classroom methodology](flipped-classroom-notable-grade-odds.md) — related
+- [Notable grades were far more common in the cohorts taught with the flipped classroom than in earlier cohorts taught traditionally (39% vs 6%)](flipped-classroom-notable-grade-odds.md) — related
 - [Probability of a passing grade (5–7) is higher under traditional methodology](traditional-methodology-higher-pass-band-probability.md) — related
 - [Students taught with the project-driven offline–chairside–digital three-step model achieved higher overall pediatric dentistry course grades than students taught with traditional instruction](three-step-model-higher-course-grades.md) — reports the opposite

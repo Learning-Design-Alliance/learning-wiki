@@ -1,7 +1,7 @@
 ---
 type: claim
-title: During the intervention the conceptual task was novel and very challenging, and iterative-condition students outperformed concepts-first students on the later conceptual lessons
-description: During the intervention the conceptual task was novel and very challenging, and iterative-condition students outperformed concepts-first students on the later conceptual lessons
+title: "Students taught in iterative order did somewhat better on the later conceptual lessons than concepts-first students, but the difference was not statistically reliable"
+description: "Students taught in iterative order did somewhat better on the later conceptual lessons than concepts-first students, but the difference was not statistically reliable"
 id: iterative-advantage-later-conceptual-lessons
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 1
 ---
 
-# During the intervention the conceptual task was novel and very challenging, and iterative-condition students outperformed concepts-first students on the later conceptual lessons
+# Students taught in iterative order did somewhat better on the later conceptual lessons than concepts-first students, but the difference was not statistically reliable
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
@@ -45,7 +45,7 @@ sources:
 
 ## Subclaims
 `q2 i?` The conceptual task of representing a number in many different ways was novel to the students and very challenging. [→ Rittle-Johnson 2002](#rittle-johnson-2002)
-`q2 i?` Although not a statistically reliable difference, iterative-condition students outperformed concepts-first students on the second and third conceptual lessons. [→ Rittle-Johnson 2002 (2)](#rittle-johnson-2002-2)
+`q2 i?` Although not a statistically reliable difference, iterative-condition students did better than concepts-first students on the second and third conceptual lessons. [→ Rittle-Johnson 2002 (2)](#rittle-johnson-2002-2)
 `q2 i?` On those later conceptual lessons, iterative-condition students took less time per problem (7 vs. 8.2 min), made fewer errors (6.2 vs. 8.3 per problem) and asked for less help (2.1 vs. 2.7 requests per problem). [→ Rittle-Johnson 2002 (3)](#rittle-johnson-2002-3)
 
 ## Evidence
@@ -86,4 +86,4 @@ Descriptive log data from the same later conceptual lessons: iterative students 
 ## Related Claims
 - [Intervention transfers to an integrative number knowledge task with ES = 0.27](intervention-transfer-number-knowledge-es-027.md) — related
 - [Iterating between concept and procedure lessons supported equivalent conceptual and greater procedural knowledge than a conceptual-then-procedural sequence](iterative-order-beats-concepts-then-procedures-decimals.md) — related
-- [Money contexts and iterative lesson ordering each reduced digit alignment errors when adding and subtracting decimals](money-context-and-iterative-ordering-reduce-alignment-errors.md) — related
+- [Students made fewer digit alignment errors on decimal problems set in money contexts, and classes taught in iterative order made fewer at posttest than concepts-first classes](money-context-and-iterative-ordering-reduce-alignment-errors.md) — related

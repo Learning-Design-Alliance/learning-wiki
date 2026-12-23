@@ -42,6 +42,7 @@ Moderator meta-regression on subset 2 (54 effect sizes comparing expanding and u
 > "Moderator analyses on this subset showed that the number of exposures of an item during retrieval practice explains inconsistencies between studies: the more learners are tested, the more beneficial the expanding schedule is compared with the uniform one."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 

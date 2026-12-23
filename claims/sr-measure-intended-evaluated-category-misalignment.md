@@ -48,4 +48,3 @@ Analysis of the actual self-regulation categories evaluated by each measure, com
 ## Related Claims
 
 - [Association strength between self-regulation and developmental outcomes varies by measurement type (review-attributed)](sr-outcome-associations-vary-by-measurement-type.md)
-- Systematic review identified 19 adult-reported self-regulation measures, 138 unique terms, 62 codes, and 25 facets — related

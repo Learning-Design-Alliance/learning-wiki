@@ -14,7 +14,7 @@ grain_size: lesson
 # Collaborative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 76 claims (30 for, 41 mixed, 5 against) · 62 studies (24 causal, 9 review, 7 theoretical, 6 quant-synthesis, 6 associational, 6 qualitative, 4 design), `q1`–`q4` · 13 of 62 report an effect size · 74 claims rest on one study
+> **Evidence** · 74 claims (28 for, 41 mixed, 5 against) · 61 studies (24 causal, 9 review, 7 theoretical, 6 quant-synthesis, 6 associational, 6 qualitative, 3 design), `q1`–`q4` · 13 of 61 report an effect size · 72 claims rest on one study
 
 ## Description and scope
 
@@ -121,7 +121,6 @@ Read 2026-10-19 (wave 2): the claims linked since the conversion were read from 
 
 - [Inquiry-based physics discussion supported peer co-construction of mechanistic explanations, distributing authority of knowledge and language among students](../claims/third-space-distributes-authority-among-students.md) [+M] — read 2026-10-19: one session of Grade 3 English learners taking up each other's conjectures about sound (qualitative); a picture of distributed authority, with no outcome or comparison.
 - [Embodied collaborative construction can build shared geometric reasoning](../claims/embodied-collaborative-construction-can-build-shared-geometric-reasoning.md) [+W] — read 2026-10-19: one case of four graduate students; a mechanism to look for (named insights becoming shared terms), carried in the [principle](../principles/collaborative-learning.md#evidence-and-qualifications); changes no decision here.
-- [A six-step C/I cycle administered in a sophomore engineering physics class and a graduate physics class guided a group to select a conveyor-belt power-calibration method via a co-constructed decision metric](../claims/ci-cycle-metric-guided-solution-quarry-problem.md) [+M] — read 2026-10-19: a whole-class case report of a creativity cycle, with no individual outcome or comparison.
 - [Knowledge creation occurred in neither fixed nor opportunistic collaboration groups; interactions were mostly knowledge sharing](../claims/knowledge-creation-absent-fixed-and-opportunistic-groups.md) [-W] — read 2026-10-19: an editorial's report of one study; consistent with the observation table (members sharing rather than building), and carried in the principle's observation table; adds no design move.
 - [Interference during tabletop use can play a productive role, but small-group collaboration processes primarily influence learning](../claims/tabletop-interference-productive-collaboration-processes-primary.md) [+W] — read 2026-10-19: an editorial's reading of an interaction study, no data here; consistent with judging the group's process rather than the interface.
 - [Leadership moves are distributed among members of children's collaborative learning groups rather than concentrated in a single leader](../claims/leadership-moves-distributed-among-group-members.md) [~W] — read 2026-10-19: coding of Year 6 groups found leadership shared in some groups and held by one or two members in others, with most moves accepted; a process description with no learning outcome. It tells an observer to record who leads, as step 4 does.
@@ -160,7 +159,6 @@ This pattern is scoped to pairs and small groups where each member's individual 
 - [When supportive information was presented before the learning task clusters, online discussion led to better knowledge construction than personal discussion](../claims/online-discussion-better-than-personal-under-information-before.md) [~W]
 - [An individual preparation phase before collaborative concept mapping yields significantly more clarification and positioning statements and less non-task talk in the epistemic dimension](../claims/wip-more-clarification-positioning-epistemic.md) [+W]
 - [An individual preparation phase yields significantly more types of cross-links in collaborative concept maps, with a large effect size](../claims/wip-significant-types-of-cross-links.md) [+W]
-- [Quality of knowledge construction after the first individual task significantly predicted quality after the subsequent collaborative task](../claims/test1-covariate-significant-predictor-test2.md) [+W]
 - [Representational scripting produced no individual learning gains: overall post-test scores did not exceed pre-test scores](../claims/no-individual-learning-gains.md) [-W]
 - [Collaborative learning has a large positive effect on academic success in Turkish language instruction (REM ES = 0.816)](../claims/collaborative-learning-large-effect-turkish.md) [~W]
 - [Collaboration is rarely explicitly designed or measured in virtual-laboratory physics studies despite group work being the norm](../claims/collaboration-rarely-designed-or-measured.md) [~W]
@@ -198,7 +196,6 @@ Collaborative learning is the short-form canonical pattern for shared work, disc
 - [Inquiry-based physics discussion supported peer co-construction of mechanistic explanations, distributing authority of knowledge and language among students](../claims/third-space-distributes-authority-among-students.md) [+M]
 - [In one observed session, six five-year-olds composing text with their teacher as scribe exercised autonomy of composition and judgement and stayed on task for 240 turns](../claims/co-construction-scribe-teacher-fosters-composition-autonomy.md) [+W]
 - [Embodied collaborative construction can build shared geometric reasoning](../claims/embodied-collaborative-construction-can-build-shared-geometric-reasoning.md) [+W]
-- [A six-step C/I cycle administered in a sophomore engineering physics class and a graduate physics class guided a group to select a conveyor-belt power-calibration method via a co-constructed decision metric](../claims/ci-cycle-metric-guided-solution-quarry-problem.md) [+M]
 
 -->
 

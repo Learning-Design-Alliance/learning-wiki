@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The intervention produces large immediate gains in taught Welsh expressive vocabulary (d = 0.71) that persist at follow-up as a timing advantage (d = 0.44)
-description: The intervention produces large immediate gains in taught Welsh expressive vocabulary (d = 0.71) that persist at follow-up as a timing advantage (d = 0.44)
+title: "The intervention improves taught Welsh expressive vocabulary at posttest (d = 0.71), and children treated earlier still score higher at follow-up than children treated later (d = 0.44)"
+description: "The intervention improves taught Welsh expressive vocabulary at posttest (d = 0.71), and children treated earlier still score higher at follow-up than children treated later (d = 0.44)"
 id: welsh-vocabulary-gains-rill
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# The intervention produces large immediate gains in taught Welsh expressive vocabulary (d = 0.71) that persist at follow-up as a timing advantage (d = 0.44)
+# The intervention improves taught Welsh expressive vocabulary at posttest (d = 0.71), and children treated earlier still score higher at follow-up than children treated later (d = 0.44)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Intervention children defined taught Welsh words far better at posttest than waitlist controls. [→ Manon Jones 2026](#manon-jones-2026)
+`q3 i2` Intervention children defined taught Welsh words better at posttest than waitlist controls. [→ Manon Jones 2026](#manon-jones-2026)
 `q3 i2` Children treated earlier still showed higher Welsh vocabulary at follow-up than children treated later. [→ Manon Jones 2026 (2)](#manon-jones-2026-2)
 
 ## Evidence
@@ -61,7 +61,7 @@ Timing contrast at t3 for Welsh expressive vocabulary in the cross-over RCT. Ear
 > "The difference in marginal means from the ANCOVA model = 2.85, 95% CI [0.04, 5.65], t = 2.01, p = .047, d = 0.44"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The vocabulary effect sizes do not follow from the article's own formula (adjusted difference over pooled raw SD): 4.53 with SDs 10.18 and 8.14 gives about 0.49, not 0.71, and 2.85 with SDs 8.66 and 10.64 gives about 0.29, not 0.44; the reading effect sizes do check out. The posttest n (147) is also lower than the stated withdrawal of 64 of 258 explains.
 
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied

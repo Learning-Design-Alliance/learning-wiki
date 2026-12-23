@@ -45,7 +45,6 @@ Quasi-experimental pretest-posttest control group study of 60 purposively sample
 Problems in the article itself, found on checking this page against it: The printed p values cannot be right. The control group rose from 63.7 (SD 6.4) to 74.2 (SD 6.8), n = 30: a paired t-test on that gain gives p below 0.001 whatever the pre-post correlation, not the printed 0.045. The post-test comparison (82.5, SD 5.4 against 74.2, SD 6.8) gives t of about 5.2, p below 0.0001, not 0.002. The abstract says junior high students; the method says grade XI high school.
 
 ## Related Claims
-- Within-group pretest-posttest gains were significant in both the chatbot group and the conventional-learning control group — related
 - [Students' positive perception of chatbot visual features correlated positively with their posttest learning outcomes (r = 0.69)](perception-posttest-correlation-069-visual-chatbot.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — a broader claim this one bears on
 - [WhatsApp-delivered vocabulary instruction produced significantly higher post-test vocabulary scores than traditional classroom instruction among Iranian junior high school EFL learners](whatsapp-vocabulary-instruction-outperformed-traditional-classroom-instruction.md) — a broader claim this one bears on

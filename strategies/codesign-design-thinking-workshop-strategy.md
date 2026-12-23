@@ -44,4 +44,4 @@ A co-design strategy in which vocational lecturers and researchers collaborative
 -
 
 ## Key Sources
-- Amir Yunus, Gay Peng Rend, Lee Oon Teng (2025). From Co-Design to Metacognitive Laziness: Evaluating Generative AI in Vocational Education. https://scholar.google.com/scholar?q=From+Co-Design+to+Metacognitive+Laziness+Evaluating+Generative+AI+in+Vocational+Education
+- Amir Yunus, Gay Peng Rend, Lee Oon Teng (2025). From Co-Design to Metacognitive Laziness: Evaluating Generative AI in Vocational Education. [doi:10.48550/arXiv.2512.12306](https://doi.org/10.48550/arXiv.2512.12306)

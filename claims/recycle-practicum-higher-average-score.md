@@ -48,8 +48,6 @@ Descriptive results from the randomized posttest-only study (Table 2): experimen
 - [Using recycle materials for science practicum has a statistically significant effect on Open University students' basic science process skills](recycle-materials-practicum-effect-science-process-skills.md) — related
 - [Studies report experiment classes using JAS achieve higher average study results than control classes](jas-experiment-class-higher-than-control.md) — a broader claim this one bears on
 - [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
-- In the PBL class all students reached the minimum standard score on statistics outcomes, while fewer than half did in the conventional class — related
 - [Class X students taught geography principles with the make a match model scored higher on the post-test than students taught with the conventional model](make-a-match-higher-posttest-geography-principles.md) — related
 - [Students responded positively to using recycle materials in science practicum (questionnaire mean 2.82 of 3)](recycle-materials-practicum-positive-student-feedback.md) — related
-- The experimental class XI AP1 averaged 90 on the posttest after using the media, versus 79.7 for control class XI AP2 — related
 - [Among Malay students, PBL through practicum with authentic assessment significantly exceeded both PBL and conventional learning](malay-group-combined-model-significant-gains.md) — related

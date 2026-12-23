@@ -46,6 +46,6 @@ The review reports, citing Kornell and Bjork (2008), that English-speaking parti
 
 ## Related Claims
 - [A 23-item-ISI dropout schedule achieved final cued-recall performance similar to conventional schedules while using significantly fewer test-restudy trials in two experiments](dropout-long-isi-similar-performance-fewer-trials.md) — related
-- [When total learning time is fixed, permitting learners to skip feedback after retrieval improves delayed final recall compared with mandatory feedback](skipping-feedback-fixed-time-improves-recall.md) — related
+- [When total learning time is fixed, allowing feedback after retrieval to be skipped, by the learner or by a computer, improves delayed final recall compared with mandatory feedback](skipping-feedback-fixed-time-improves-recall.md) — related
 - [Relations between SRL phase frequency/diversity and illness script activation were mixed across cases: more frequent and diverse transitions were sometimes beneficial (Cases 2, 4) and sometimes detrimental (Cases 1, 3, 5)](srl-transitions-mixed-effects-illness-script-activation.md) — related
-- [Allowing learners to drop flashcards they deem learned impairs later recall, and dropped items receive low judgments of learning](dropping-flashcards-hurts-recall.md) — a narrower finding that bears on this claim
+- [Allowing learners to drop flashcards they deem learned slightly lowered later recall (59% vs. 63%), and learners rated dropped items only about 50% likely to be recalled](dropping-flashcards-hurts-recall.md) — a narrower finding that bears on this claim

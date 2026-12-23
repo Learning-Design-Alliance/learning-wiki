@@ -17,7 +17,7 @@ sources:
 # Design adaptations for PwPD: simplified menus, reduced multitasking, motivation elements, and accessibility guidelines
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article distils a set of design characteristics for interfaces used by Persons with Parkinson's Disease, derived from ethnographic observation and iterative evaluation. These include applying "guidelines related to button size, space between buttons, letter size, and contrast for mobile applications targeted at older persons and PwPD", avoiding scrolling, breaking evaluation processes into short sections with breaks, reducing multitasking moments, minimising data entry, simplifying set-up, and including "elements of motivation and goal setting". The final application also minimised steps and screens to reduce cognitive load.
@@ -41,7 +41,6 @@ The article distils a set of design characteristics for interfaces used by Perso
 - Pwpd Froze Multitasking Walking Observation [+M]
 - [Second Iteration Sus 75 Improvement](../claims/second-iteration-sus-75-improvement.md) [+M]
 - [First mobile application iteration scored 59 on SUS with no participant succeeding at WiFi connection](../claims/first-iteration-sus-59-wifi-failure.md) [+W]
-- [Final BeatHealth system rated 78.6 on SUS after three-month field trials with 37 PwPD](../claims/final-system-sus-78-6-field-trials.md) [+W]
 - [Most interviewed PwPD preferred independent use of the gait training system over clinical supervision](../claims/pwpd-prefer-independent-system-use.md) [+W]
 
 ## Related Designs

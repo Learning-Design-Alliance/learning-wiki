@@ -45,7 +45,6 @@ Correlational analysis (Pearson/Spearman) in the survey of 70 midwifery students
 
 
 ## Related Claims
-- Residents' interest in the field correlated with their self-assessed practical abilities but not with self-assessed theoretical knowledge, and theoretical knowledge showed no correlation with practical abilities — related
 - [Overall stress level correlates strongly and negatively with readiness for clinical practice among first-year nursing students (r = −0.85)](stress-readiness-strong-negative-correlation.md) — related
 - [All four stressor domains negatively and significantly predict first-year nursing students' readiness for clinical practice, together explaining 73.5% of its variance](stressors-negatively-predict-nursing-clinical-readiness.md) — related
 - [First-year nursing students before clinical practice reported mild-to-moderate overall stress, highest for education-related stressors](first-year-nursing-stress-mild-moderate-education-highest.md) — related

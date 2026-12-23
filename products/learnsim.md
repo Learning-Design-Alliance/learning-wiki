@@ -28,4 +28,4 @@ LearnSim is a Transformer-based learner-simulation environment developed by Chao
 - [StudentSimEval](studentsimeval.md)
 
 ## Key Sources
-- Chaofan Zhai, Yicheng Song, Ravi Bapna, Junyao Ye. (2025). Towards Sustainable Learning in Online Education: A Reinforcement Learning Approach. https://scholar.google.com/scholar?q=Towards+Sustainable+Learning+in+Online+Education+A+Reinforcement+Learning+Approach
+- Chaofan Zhai, Yicheng Song, Ravi Bapna, Junyao Ye. (2025). Towards Sustainable Learning in Online Education: A Reinforcement Learning Approach. [doi:10.48550/arxiv.2608.11245](https://doi.org/10.48550/arxiv.2608.11245)

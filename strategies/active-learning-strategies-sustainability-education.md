@@ -39,11 +39,11 @@ The authors recommend that sustainability education employ interactive teaching 
 
 ## Claims
 
-- [Nearly all intervention-group students reached good overall knowledge, attitude, and behavior levels, versus very few control students](../claims/intervention-group-mostly-good-sustainability-levels.md) [+W]
-- [A structured educational training program produced significantly higher total sustainability attitude scores among nursing students than the standard curriculum](../claims/structured-sustainability-training-increased-nursing-students-attitudes.md) [+W]
-- [A structured educational training program produced significantly higher total sustainability knowledge scores among nursing students than the standard curriculum](../claims/structured-sustainability-training-increased-nursing-students-knowledge.md) [+W]
-- [A structured educational training program produced significantly higher self-reported sustainable behavior scores among nursing students than the standard curriculum](../claims/structured-sustainability-training-increased-self-reported-behaviors.md) [+W]
-- [Knowledge, attitude, and behavior scores were strongly positively intercorrelated, with the strongest link between knowledge and behavior](../claims/sustainability-knowledge-attitude-behavior-positive-correlations.md) [+W]
+- [After a 12-week sustainability programme, over 92% of nursing students fell in the "good" band on self-rated knowledge, attitude and behavior questionnaires, against 5% or fewer of non-randomised controls measured only at post-test](../claims/intervention-group-mostly-good-sustainability-levels.md) [+W]
+- [Nursing students who took a structured sustainability programme reported more positive sustainability attitudes at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline](../claims/structured-sustainability-training-increased-nursing-students-attitudes.md) [+W]
+- [Nursing students who took a structured sustainability programme agreed more strongly with sustainability knowledge statements at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline](../claims/structured-sustainability-training-increased-nursing-students-knowledge.md) [+W]
+- [Nursing students who took a structured sustainability programme reported more sustainable behaviors at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline](../claims/structured-sustainability-training-increased-self-reported-behaviors.md) [+W]
+- [Nursing students’ self-rated sustainability knowledge, attitude and behavior scores were strongly intercorrelated when trained and untrained groups were pooled, most strongly knowledge with behavior](../claims/sustainability-knowledge-attitude-behavior-positive-correlations.md) [+W]
 
 ## Related Strategies
 

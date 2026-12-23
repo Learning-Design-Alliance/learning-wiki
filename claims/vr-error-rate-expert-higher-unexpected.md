@@ -46,6 +46,5 @@ Analysis of negative headset events (errors) from 16 participants in the main st
 
 ## Related Claims
 - [Task completion duration did not differ significantly between novice and expert firefighters, though participants appeared faster on their second trial regardless of scenario](vr-task-duration-no-group-difference.md) — related
-- Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher — related
 - [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related
 - [In VR, performance of novice and expert surgeons did not differ significantly in errors or time, unlike in cross-sectional viewing](no-group-differences-in-vr-performance.md) — related

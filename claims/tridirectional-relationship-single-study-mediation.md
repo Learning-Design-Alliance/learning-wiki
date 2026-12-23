@@ -50,5 +50,4 @@ Narrative synthesis of the single included study (Kayani et al., cross-sectional
 ## Related Claims
 - [Individual studies found significant PA–stress associations pointing in opposite directions](pa-stress-opposite-directions-individual-studies.md) — related
 - [Pooled association between physical activity and academic performance in university students is small and non-significant (r = 0.07)](pa-ap-pooled-null-university-students.md) — related
-- Pooled association between physical activity and stress in university students is near-zero and non-significant (r = −0.05) with considerable heterogeneity — related
 - [Pooled association between stress and academic performance in university students is small, negative, and non-significant (r = −0.18)](stress-ap-pooled-small-negative-university-students.md) — related

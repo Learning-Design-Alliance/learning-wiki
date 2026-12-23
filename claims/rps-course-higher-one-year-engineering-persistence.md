@@ -48,4 +48,3 @@ Observational comparison of institutional major records one year after an introd
 ## Related Claims
 - [RPS students had higher odds of persisting in engineering after controlling for semester, an association attenuated and non-significant when controlling for final grade](rps-persistence-odds-logistic-regression.md) — related
 - [RPS students earned final course grades 0.52 standard deviations higher than lecture students controlling for pre-diagnostic scores](rps-higher-final-grades-controlling-prediagnostic.md) — related
-- Students who enrolled in the RPS course had lower pre-diagnostic scores than lecture-course students — related

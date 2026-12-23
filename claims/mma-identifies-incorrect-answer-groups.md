@@ -45,7 +45,6 @@ Bootstrapped correlation-matrix community detection applied to incorrect FCI res
 
 
 ## Related Claims
-- Most FCI incorrect-answer groups were shared across gender (6 pretest and 8 post-test groups), and instruction changed the gendered group structure: two male-only pretest groups disappeared while three post-test groups were new — a broader claim this one bears on
 - [MAMCR fails to replicate for large FCI samples: Infomap with LANS sparsification consistently identified only one large community of incorrect answers](mamcr-fails-large-fci-samples.md) — reports the opposite
 - [FCI incorrect-answer communities divide into two classes: those from consistently applied incorrect reasoning (misconceptions) and those from the blocked structure of items sharing a common stem](fci-incorrect-communities-blocking-versus-misconceptions.md) — related
 - [Relaxing sparsification thresholds did not merge FCI misconceptions into a coherent non-Newtonian framework; they appear to exist relatively independently as small groups of consistent answers](fci-misconceptions-independent-small-groups.md) — related

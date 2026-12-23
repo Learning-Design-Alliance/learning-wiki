@@ -48,7 +48,5 @@ Cross-sectional pilot study using a structured questionnaire based on the Kirkpa
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Nearly all respondents agreed the simulator class increased theoretical knowledge and problem-solving ability, and 29 of 31 reported decreased anxiety or stress — possibly the same claim (merge candidate)
-- A majority of respondents (19 of 31) reported being able to solve a clinical problem after the simulator course, with midwives and residents citing real hemorrhage, dystocia, and perineal repair cases — a narrower finding that bears on this claim
 - [Involving apprentices in handmaking the simulators deepened knowledge and taught extracurricular skills, an innovation the authors report finding in no similar literature](apprentice-involvement-in-simulator-making.md) — related
 - [Simulation dominates the literature on obstetric emergency knowledge-building, but evidence for sustained behaviour change and clinical impact remains limited](simulation-dominates-oe-training-limited-clinical-impact.md) — a broader claim this one bears on

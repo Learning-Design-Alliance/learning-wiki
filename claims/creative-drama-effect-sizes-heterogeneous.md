@@ -45,11 +45,8 @@ Quantitative meta-analysis of 40 studies: the heterogeneity test indicated "the 
 
 
 ## Related Claims
-- Effect sizes across creative drama studies in Social Studies are highly heterogeneous (Q = 90.019, p < .05; I² = 78.893%) — related
 - [The effect sizes of drama-based social studies instruction are highly heterogeneous across studies](drama-social-studies-effect-sizes-heterogeneous.md) — related
 - [Effect sizes across the included studies are highly heterogeneous (I² = 91.37%), indicating moderating factors](high-heterogeneity-innovative-models-critical-thinking.md) — related
-- Individual studies of digital story effects are highly heterogeneous, requiring a random effects model — related
-- Effect sizes across the 38 comparisons are highly heterogeneous, requiring a random-effects model — related
-- [Thematic analysis of 14 studies of student views found creative drama produced influential outcomes across cognitive, creative/critical-thinking, learning-environment, and social-affective domains, along with negative aspects](creative-drama-thematic-outcomes-domains.md) — related
+- [In 14 studies of student views, students described benefits of creative drama for cognition, creative and critical thinking, the learning environment, and social-affective growth, along with drawbacks such as confusion and time cost](creative-drama-thematic-outcomes-domains.md) — related
 - [Effects of CT instruction are heterogeneous across studies (Q-Total = 5,275.62; I2 = 83.58), motivating moderator analysis.](ct-effect-collection-heterogeneous.md) — a narrower finding that bears on this claim
 - [The primary-outcome effect is reliable despite high heterogeneity (I2 = 78%)](self-concept-effect-reliable-despite-heterogeneity.md) — related

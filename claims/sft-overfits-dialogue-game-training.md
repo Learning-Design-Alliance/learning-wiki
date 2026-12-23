@@ -45,7 +45,4 @@ Results section reporting clemscore evaluations of Llama-3.1-8B, Llama-3.1-70B a
 
 
 ## Related Claims
-- DPO variants improve in-domain gameplay over the baseline but fail to outperform the best SFT model and degrade out-of-domain games — related
-- GRPO applied to the base model gives consistent clemscore gains on both in-domain and out-of-domain games without degrading other skills — related
-- Scaling the backbone to Llama-3.1-70B nearly doubles clemscore, with diminishing SFT returns in-domain — related
 - [Post-training on dialogue games causes a substantial drop in instruction-following ability as measured by IFEval](dialogue-game-training-drops-ifeval.md) — related

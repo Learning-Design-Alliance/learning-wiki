@@ -47,9 +47,7 @@ Survey subgroup comparison across experience levels (Table 3) in the 16,314-resp
 
 ## Related Claims
 - [Educators who participated in TPE-related training agree more with positive statements about TPE than those without training or information](tpe-training-linked-to-more-positive-educator-perceptions.md) — related
-- Educator agreement with positive TPE statements rose from the 2013 to the 2014 survey, with the strongest increases on SLO support items — related
 - [Elementary teachers view TPE more positively than middle school teachers, who in turn view it more positively than high school teachers](elementary-teachers-most-positive-about-tpe-by-school-level.md) — related
-- Educators' positive perceptions of Maryland's TPE system increased year by year from 2013 to 2016 on every measure tracked — related
 - [Educator perceptions of TPE become more positive with each year of implementation](tpe-perceptions-improve-with-experience.md) — related
 - [Principals and teachers increasingly agree that school and district support for TPE implementation is helpful, with principals more positive than teachers](school-district-support-tpe-helpful.md) — related
 - [Principals are generally more positive about TPE than teachers, but perception gaps are narrowing](principal-teacher-perception-gap-narrowing.md) — related

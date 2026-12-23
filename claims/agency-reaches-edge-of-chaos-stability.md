@@ -47,10 +47,7 @@ Authors' interpretation of the final five weeks of the semester, in which self-r
 
 ## Related Claims
 - [Teacher agency development proceeds through temporal phases in which different subsystems dominate](agency-subsystems-dominate-temporally.md) — related
-- Complex systems function properly only when self-assertive and integrative tendencies are in equilibrium — a broader claim this one bears on
 - [Challenges of blended delivery catalyse opportunities for teacher agency growth](blended-challenges-catalyse-agency-growth.md) — related
 - [Reflexive noticing shifts teacher discourse from stabilization to possibility, while surprises alone often re-stabilize it](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
 - [The better the five foundations are integrated, the greater the probability of success in the designed setting](foundation-integration-predicts-environment-success.md) — related
-- Dynamic self-regulation of brain subsystems enables simultaneous multisource learning beyond conscious attention — related
-- Dynamic systems theory and sociocultural theory are incommensurable because language is a complex adaptable, not adaptive, system — related
 - [Switching to an updated synchronous platform catalysed the teacher's ongoing teaching innovation](platform-switch-catalyses-teaching-innovation.md) — related

@@ -36,15 +36,15 @@ Wang YL, Shen Y, Du Y, Kao T and Ching HS (2026) Effects of gamified mobile lear
 
 `q2 · i3` · `causal · r2`
 
-Comparison of experimental post-test means with large-scale secondary normative data (Table 5); "Eﬀect sizes were large (Cohen's d = 0.82–1.15), particularly in Chinese mainland" — e.g., TGMD-3 mainland 68.2 vs. norm 47.2, d = 1.15.
+Comparison of experimental post-test means with large-scale secondary normative data (Table 5); "Eﬀect sizes were large (Cohen's d = 0.82–1.15), particularly in Chinese mainland" — e.g., TGMD-3 mainland 68.2 vs. norm 47.2, d = 1.15. The printed means and SDs (9.1 and 9.0) imply a larger d, about 2.3, and secondary norms are not a control group.
 
 > "Independent samples t-tests conﬁrmed that the experimental groups signiﬁcantly exceeded the normative means in both regions (all p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Cohen's d values in Table 5 (0.82-1.15) cannot be right: the printed means and SDs give about 2.3 and 1.6 for TGMD-3 and about 1.6 for self-efficacy in both regions. The total indirect effect in Table 4 (0.31) is also not the product of the printed paths (0.68 x 0.54 x 0.42 = 0.15).
 
 ## Related Claims
-- [Motor skill gains from the gamified app are stronger in Chinese mainland than in China's Taiwan region](fms-gains-stronger-mainland-than-taiwan.md) — related
+- [Motor skill gains with the gamified app, relative to standard activities, were larger in Chinese mainland than in China's Taiwan region](fms-gains-stronger-mainland-than-taiwan.md) — related
 - [Post-test critical-thinking means differed (82.61 vs 74.66) after near-identical pretest means (50.18 vs 49.57)](stim-hots-posttest-means-8261-vs-7466.md) — related
 - [Experimental class writing quality exceeded control class writing quality across both assignments](writing-quality-experimental-exceeds-control.md) — related
 - [The experimental group's gains exceeded the control group's on each CAF measure — fluency, accuracy, and complexity (between-group d = 0.93, 0.94, and 0.96)](ai-flashcards-caf-gains-exceed-control.md) — related

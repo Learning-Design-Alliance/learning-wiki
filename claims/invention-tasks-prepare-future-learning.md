@@ -60,7 +60,6 @@ Open questions include how much scaffolding invention tasks should provide, how 
 - [Cognitive disequilibrium motivates conceptual change.](cognitive-disequilibrium-motivates-conceptual-change.md) — failed invention creates the disequilibrium that makes canonical solutions feel necessary.
 - [Worked examples can become redundant or counterproductive for advanced learners.](worked-examples-less-effective-with-expertise.md) — expertise reversal may similarly moderate the benefit of exploration-before-instruction for advanced learners.
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — a broader claim this one bears on
-- Rapid prototyping methods can amplify novice designers' tendency to commit to a solution too early. — related
 - [Lesson variability benefits transfer only in combination with worked-example instruction, as shown by a variability-by-instruction interaction](example-variability-interaction-with-cognitive-load.md) — related
 - [Providing both a simple and a complex example facilitates transfer better than a single example or an example plus procedures](multiple-examples-per-problem-type.md) — related
 - [Worked-example preparation leads to more application of canonical criteria during future learning, which mediates higher transfer](canonical-criteria-application-mediates-transfer-advantage.md) — a narrower finding that bears on this claim
@@ -79,13 +78,11 @@ Open questions include how much scaffolding invention tasks should provide, how 
 - [Presenting primary knowledge first and then secondary knowledge was more efficient in both performance and motivation](primary-first-sequencing-benefits.md) — reports the opposite
 - [The three laboratory-devised production tests (Economic Prophecies, Sheet Music Invention, Novel Situations) tied in average merit among the most effective tests.](laboratory-devised-tests-tie-in-merit.md) — related
 - [Theoretical understanding is preceded by an awareness of insufficient knowledge](awareness-of-insufficient-knowledge-precedes-understanding.md) — related
-- DAA students showed superior transfer to a variant design task even after controlling for relevant prior knowledge of the spring mechanism — a narrower finding that bears on this claim
-- Students exposed to the heuristic approach developed invented strategies and extended knowledge to unfamiliar situations, per the author's interpretation — related
 - [Struggling with navigation before debrief instruction preceded students' understanding of integrated care concepts, supporting productive struggle as a mechanism](productive-struggle-mechanism-gps-care.md) — related
 - [Extending the Atwood's machine with the rope analogy is claimed to probe students' understanding more deeply and prepare them to model analogous problems](atwood-extension-probes-understanding-deeper.md) — related
 - [Net force performance declined from pre-test to post-test in one uncontrolled pre-post study; classroom-analogous questions were answered correctly, distant transfer questions were answered incorrectly, and the context-bound state of reasoning was absent by post-test](net-force-context-bound-decline.md) — related
 - [Third-grade students' criteria for a good measurement shifted from socially defined (class vote) to sociomathematically defined (mathematical accuracy) after the heel-to-toe convention failed](step-size-norm-social-to-sociomathematical-shift.md) — related
-- [Direct transfer often fails across distant contexts, so cross-disciplinary learning foregrounds transformative and integrative processes](far-transfer-failure-motivates-transformation-focus.md) — related
+- [Assessments often fail to detect direct transfer across distant contexts, so the cross-disciplinary learning construct foregrounds transformative and integrative processes](far-transfer-failure-motivates-transformation-focus.md) — related
 - [Inventing with contrasting cases before being told produces more spontaneous transfer to semantically unrelated ratio phenomena than being told first](icc-greater-ratio-transfer.md) — a narrower finding that bears on this claim
 - [Inventing students transition among contrasting cases far more often than told-then-practicing students, who apply the formula case by case](icc-pairs-transition-among-cases.md) — a narrower finding that bears on this claim
 - [Invention activities lead to greater mastery-related goal adoption during learning than tell-and-practice activities](invention-activities-increase-mastery-goal-adoption.md) — related

@@ -46,5 +46,3 @@ Authors' interpretation in Section V, applying the communities of practice frame
 
 ## Related Claims
 - [Experiencing authentic research shifts the perceived threshold from doing research to doing independent research](authentic-research-shifts-threshold-to-independent-research.md) — a narrower finding that bears on this claim
-- Students' perceptions of being a physicist cluster around research, mindset differences, and exclusivity of accomplishments — related
-- In AdLab observations, a centrally-positioned student's positive affect toward physics became spontaneous and unsolicited — related

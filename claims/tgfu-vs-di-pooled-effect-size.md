@@ -49,4 +49,4 @@ Subgroup result of the article's meta-analysis: the study which compared the TGf
 - [Studies of traditional sport content lessons using different supportive-climate contexts obtained a weighted effect size of d = 1.740](supportive-climate-sport-lessons-pooled-effect-size.md) — related
 - [The study analyzing the TARGET strategy with DI showed a weighted effect size of d = 0.921](target-strategy-pooled-effect-size.md) — related
 - [Two studies comparing hybridizations of several MsBP showed a weighted effect size of d = 0.344](msbp-hybridization-pooled-effect-size.md) — related
-- [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
+- [Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related

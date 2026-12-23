@@ -47,5 +47,3 @@ Participant-classification component of the lesion-mapping study: 27 stroke surv
 
 ## Related Claims
 
-- Distinct neural substrates selectively support orthographic long-term memory and orthographic working memory in spelling — related
-- Lesion evidence links written-language processes to language, working memory, and other cognitive skills — related

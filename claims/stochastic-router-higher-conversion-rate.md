@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A stochastic (exploration) router yields a higher exercise conversion rate than the static baseline, while the greedy router is comparable
-description: A stochastic (exploration) router yields a higher exercise conversion rate than the static baseline, while the greedy router is comparable
+title: "In a live A/B test, an adaptive prompt router did not significantly change exercise conversion against a static baseline; its exploration mode had a higher observed rate (28.1% vs. 19.6%)"
+description: "In a live A/B test, an adaptive prompt router did not significantly change exercise conversion against a static baseline; its exploration mode had a higher observed rate (28.1% vs. 19.6%)"
 id: stochastic-router-higher-conversion-rate
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A stochastic (exploration) router yields a higher exercise conversion rate than the static baseline, while the greedy router is comparable
+# In a live A/B test, an adaptive prompt router did not significantly change exercise conversion against a static baseline; its exploration mode had a higher observed rate (28.1% vs. 19.6%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Po-Chin Chang 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i?` The exploitation router's conversion rate is comparable with the static baseline (19.1% vs. 19.6%), while the exploration router yields a higher conversion rate (28.1%); the downstream improvement does not reach statistical significance. [→ Po-Chin Chang 2026](#po-chin-chang-2026)
+`q3 i?` The exploitation router's conversion rate is comparable with the static baseline (19.1% vs. 19.6%), while the exploration router had a higher observed conversion rate (28.1%); the downstream improvement does not reach statistical significance. [→ Po-Chin Chang 2026](#po-chin-chang-2026)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ Live A/B test (N=656 sessions, 359 Dutch high-school students) comparing convers
 > "the system-level comparison of the conversion rate (App. O) shows the exploitation router is comparable with the static baseline ( 19.1% vs. 19.6%). Interestingly, the exploration router yields a higher conversion rate 28.1%."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The p value for fewer turns in conversations of five or more turns is printed as 0.0073 in the text and 0.0057 in Appendix M.
 
 ## Related Claims
 - [Higher AI pedagogical scores are associated with exercise conversion in real student sessions](pedagogical-score-predicts-exercise-conversion.md) — related

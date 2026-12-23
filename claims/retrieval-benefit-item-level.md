@@ -43,7 +43,7 @@ Authors' interpretive argument in the General Discussion, supported by post hoc 
 > "If the latter was true, then any benefit of retrieval practice in the TTST condition should also occur for the items in the pure ST condition, given the general nature of the hypothesized retrieval practice. Therefore, the general retrieval practice notion predicts no difference between the two experimental conditions at final recall."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Experiment 3's sign test is printed as z = 1.83 for 32 against 13 subjects, but those counts give about 2.7; 1.83 is also Experiment 2's Day 2 value, so it looks like a misprint. The conclusion (reliable) is unchanged.
 
 ## Related Claims
 - [The TTST advantage persists when no further presentations follow the retrieval manipulation, ruling out encoding-effort strategies (Experiment 3)](ttst-advantage-not-encoding-strategy.md) — related

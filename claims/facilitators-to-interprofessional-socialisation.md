@@ -43,8 +43,6 @@ Interpretive description analysis of the same 17 interviews. Educators saw their
 
 ## Related Claims
 - [Barriers to interprofessional socialisation among healthcare educators include resource limitations, lack of awareness, institutional influences, professional tensions, COVID-19 burnout and limited exposure](barriers-to-interprofessional-socialisation.md) — related
-- Qualitative interviews revealed benefits gained through interprofessional socialisation among healthcare educators — related
-- Work environment contexts strongly influenced whether healthcare educators identified as interprofessional, uniprofessional or dual in their educator role — related
 - [Self-rated interprofessional socialisation survey scores changed significantly in eight out of 11 survey items from pre-test to post-test after SimSkills, in one uncontrolled pre-post study](eight-of-eleven-is-items-significant-after-simskills.md) — related
 - [Opportunities to strengthen interprofessional socialisation include enhanced institutional support, opportunities for socialisation and more collaboration](opportunities-to-strengthen-interprofessional-socialisation.md) — related
 - [Healthcare educators' attitudes toward interprofessional socialisation increased significantly after an interprofessional simulation facilitator training programme](simulation-facilitator-training-increases-attitudes-toward-interprofessional-socialisation.md) — related

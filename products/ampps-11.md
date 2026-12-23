@@ -24,7 +24,7 @@ AMPPS-1:1 is the one-on-one in-person version of the Accelerating Mathematics Pe
 
 ### Claims
 - [AMPPS-1:1 did not produce robust visual-analysis improvements in complex computation fluency for most of five students with math difficulties](../claims/ampps-11-computation-no-functional-relationship.md) [+M]
-- [AMPPS-1:1 improved word-problem-solving performance for four of five students, with a medium statistically significant collective NAP effect](../claims/ampps-11-word-problem-improvements.md) [+M]
+- [Four of five students improved in word-problem solving during AMPPS-1:1, with a medium, statistically significant pooled NAP effect but only one significant individual effect](../claims/ampps-11-word-problem-improvements.md) [+M]
 - [Exploratory pre–post analyses suggested all five AMPPS-1:1 participants exceeded national-norm math growth, and four exceeded school-based norms](../claims/ampps-11-prepost-norm-exceeded-growth.md) [~M]
 - [AMPPS-1:1 participants showed minimal change in math self-concept from pre-baseline to post-intervention](../claims/ampps-11-math-self-concept-unchanged.md) [-M]
 

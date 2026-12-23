@@ -47,7 +47,6 @@ Randomized experiment in which 68 third-year medical students were assigned to a
 ## Related Claims
 - [Negative effects of mistreatment on learning extend to novice students who only witness the mistreatment of a more senior colleague](mistreatment-effect-extends-to-novice-observers.md) — possibly the same claim (merge candidate)
 - [Novice medical students who watched mistreatment did not differ significantly from controls in study time or self-reported cognitive engagement](mistreatment-no-difference-engagement-study-time.md) — related
-- The mistreatment priming video successfully triggered more negative emotions without differing in realism — related
 - [Residents in the negative-emotion condition recall significantly fewer concepts from a scientific text than controls](negative-emotions-impair-resident-recall.md) — a broader claim this one bears on
 - [Residents primed with negative emotions spend significantly less time studying a scientific text than controls](negative-emotions-reduce-resident-study-time.md) — related
 - [Negative emotions did not reduce residents' self-reported cognitive engagement with the learning task](negative-emotions-no-engagement-difference.md) — related

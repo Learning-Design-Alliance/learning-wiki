@@ -45,5 +45,3 @@ Descriptive report of the student activity: starting from a list of 198 unidenti
 
 
 ## Related Claims
-- A mentoring-program knowledge-sharing session in the MDN led the LISA Consortium to pursue its own mentoring program — related
-- Students reported the PCTO research experience as formative and as shaping their interest in research careers — related

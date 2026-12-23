@@ -17,7 +17,7 @@ sources:
 # Sequence course quests and gamified GamiChallenges through the planning, composition, and revision phases of scientific writing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A course-embedded implementation strategy in which students complete quests progressing from reading a specialty thesis through adapting it into article format, searching databases, planning, writing, revising, and disseminating the article, with the gamified platform as primary support. Alongside the quests, "a series of gamified activities called 'GamiChallenges' were created, which were contained within the Call for Papers for Engineers platform", targeting abstract elements, keyword selection, APA7 and IEEE references, connectors, scientific phrases, and crossword games.
@@ -38,8 +38,6 @@ A course-embedded implementation strategy in which students complete quests prog
 
 ## Claims
 
-- [Experimental-group students expressed satisfaction with the gamified platform, with CSUQ item means ranging from 5.28 to 6.16 and similar factor means](../claims/csuq-satisfaction-gamified-writing-platform.md) [+M]
-- [Expert judges rated all 12 evaluation questions on the gamified platform at the High level, with content and instructional-quality items scoring highest](../claims/expert-judgment-high-validation-gamified-platform.md) [+M]
 - [Engineering students using the gamified platform Call for Papers for Engineers achieved higher scientific-writing knowledge post-test scores than control students, with a large effect size](../claims/gamified-platform-higher-scientific-writing-posttest.md) [+M]
 - [Post-test scientific-writing knowledge differences by gender and age were not statistically significant in the gamified platform study](../claims/no-gender-age-differences-writing-knowledge-gains.md) [~W]
 - [Students reported in open-ended responses that the platform helps improve their scientific writing through real-article examples and a structured approach](../claims/open-ended-perceived-writing-improvement-platform.md) [+W]

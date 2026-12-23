@@ -47,7 +47,6 @@ Descriptive survey of the 50 flipped classroom students using a validated 5-poin
 ## Related Claims
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [Saudi nursing students perceived pre-class assignments in flipped learning as deepening their understanding of course content](fl-preclass-assignments-deepened-understanding-nursing.md) — related
-- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [Most experimental students reported the design-thinking flipped classroom enhanced knowledge comprehension and comprehensive abilities without increasing learning burden](dt-flipped-perceived-gains-no-burden.md) — related
 - [Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming](fc-student-perception-interactive-time-consuming.md) — related
 - [After two flipped sessions, nearly 80% of students reported developing multiple abilities, with pre-existing learning pain points reportedly addressed](dt-flipped-students-report-multiple-ability-gains.md) — related
@@ -63,9 +62,7 @@ Descriptive survey of the 50 flipped classroom students using a validated 5-poin
 - [Students valued the flipped classroom positively (6.2) and the follow-up sessions (6.4) but preferred traditional teaching](student-satisfaction-flipped-physics.md) — reports the opposite
 - [Experimental-group students reported that the flipped classroom advanced self-efficacy and supported learner engagement](fc-students-report-engagement-self-efficacy.md) — related
 - [More students in the video-preparation group strongly agreed the pre-session material was easy to understand, and all of them reported reviewing the preparatory material in full](video-group-material-easier-and-fully-reviewed.md) — related
-- [Most flipped-classroom students perceived improved knowledge acquisition and learning abilities after the physiology course](fc-student-perceived-gains-physiology.md) — related
 - [Students reported positive perceptions of HistoRM across the learning content, game, and learning experience domains](historm-positive-student-perceptions.md) — related
 - [Most students agreed the strategy encouraged creative ideas and better lesson understanding, and 71.3% held a satisfactory attitude toward six hats](six-hats-student-opinions-satisfactory.md) — related
 - [Objective indicators corroborate student-reported engagement in flipped classrooms, including increased attendance and high video access rates](fc-objective-engagement-evidence.md) — related
 - [More flipped-classroom students agreed the course improved learning motivation, understanding of material, and examination preparation](flipped-classroom-motivation-understanding-exam-prep.md) — related
-- [Most inverted classroom students reported increased learning motivation, better content understanding, and improved self-learning and problem-solving abilities](inverted-classroom-improves-motivation-self-learning.md) — related

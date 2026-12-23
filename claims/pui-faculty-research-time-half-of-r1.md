@@ -46,7 +46,6 @@ In the section on teaching responsibilities, the whitepaper states R1 faculty ma
 
 
 ## Related Claims
-- A survey of non-PUI faculty suggests many groups are open to affiliating with PUI researchers but need guidance on setting up such affiliations — related
 - [PUI faculty are under-represented on Decadal Survey panels and committees (2 of 115 members in 2010)](pui-underrepresentation-decadal-panels.md) — related
 - [Nearly half of new Physics faculty hires in 2016 were at PUIs](half-2016-physics-hires-puis.md) — related
 - [Active QIS courses at US institutions are disproportionately concentrated at R1 private research universities, and most institutions offer none](qis-courses-concentrated-at-r1-private-institutions.md) — related

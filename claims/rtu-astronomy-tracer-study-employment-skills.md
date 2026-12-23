@@ -64,6 +64,5 @@ Employer-rated skill findings from the tracer study: "investigative research ski
 
 
 ## Related Claims
-- Enrollment in RTU's BS Astronomy program rose about 35% per year between 2011 and 2020, with projected limits from constrained resources — related
 - [Individuals involved in technology exposure and exploration programs are more likely to pursue or enroll in technology-related education and training](exposure-programs-increase-tech-pursuit.md) — related
 - [Survey respondents argue statistical training is important for employability outside academic astronomy](statistics-training-supports-hqp-employability.md) — related

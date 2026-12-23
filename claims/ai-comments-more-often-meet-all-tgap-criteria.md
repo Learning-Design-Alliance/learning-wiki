@@ -65,4 +65,4 @@ In the AI-assisted group, "125 peer evaluation comments (65%) scoring 2 or highe
 
 ## Related Claims
 - [Ai Assisted Peer Feedback Higher Tgap Medians](ai-assisted-peer-feedback-higher-tgap-medians.md)
-- [A significantly larger proportion of AI-assisted feedback provided specific comments on strengths, areas for improvement, and gaps than self-generated feedback](ai-feedback-larger-proportion-specific-comments.md) — related
+- [AI-assisted peer feedback more often gave specific comments on strengths and next steps, and more often mentioned a gap at all, than self-generated feedback](ai-feedback-larger-proportion-specific-comments.md) — related

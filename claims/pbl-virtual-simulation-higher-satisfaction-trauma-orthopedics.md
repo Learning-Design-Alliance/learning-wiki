@@ -64,7 +64,6 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [A significantly larger proportion of integrated-teaching trainees positively evaluate the teaching method (100% vs. 86.0%)](teaching-satisfaction-proportion-chi-square.md) — related
 - [PBL-trained kidney transplantation trainees perform better in multidisciplinary case discussions than traditionally trained trainees](pbl-better-multidisciplinary-discussion-performance.md) — related
 - [Live-video teaching significantly boosts students' self-evaluated learning outcomes across all five measured aspects](ltm-self-evaluated-learning-outcomes.md) — related
-- OSCEai received an overall learning-tool rating of 4.62 and a recommendation likelihood of 4.78 out of 5 — related
 - [Students taught with PBL combined with 3D-VRT rated teaching methods higher than students taught traditionally](pbl-3d-vrt-higher-student-teaching-evaluations.md) — related
 - [Intervention students report higher educational satisfaction than controls after structured reflective sessions](reflective-sessions-increase-satisfaction.md) — related
 - [Both groups report similarly high satisfaction with the simulation training, with session duration rated lowest](high-satisfaction-similar-groups-duration-lowest.md) — reports the opposite
@@ -86,13 +85,10 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [Debridement operation time was significantly shorter for students taught with the virtual simulation platform than with a MOOC](virtual-simulation-shorter-debridement-operation-time.md) — related
 - [A larger share of the combined-method group reported improved independent learning ability (88.46% vs 65.68%) and improved learning enthusiasm (89.42% vs 76.47%)](cbl-clinical-pathway-independent-learning-enthusiasm.md) — related
 - [Undergraduate medical students receiving integrated PBL combined with LBC scored significantly higher than LBC-only students in most clinical examinations (all P < .01)](integrated-pbl-lbc-higher-clinical-exam-scores.md) — related
-- Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful — related
 - [Students report high satisfaction with both interactive video and traditional demonstration approaches](high-satisfaction-both-video-and-demonstration.md) — related
 - [Domain-level satisfaction differs between PBL and LBL students, with the largest gaps in skill development and supervision and feedback](domain-level-satisfaction-pbl-lbl-gaps.md) — related
 - [Hands-on trainees reported significantly higher satisfaction with their training method than online trainees, despite equivalent performance](hands-on-higher-satisfaction-ocular-pocus.md) — related
 - [Resident satisfaction was significantly higher in the PBL+LBL group (96%) than in the LBL-only group (80%)](pbl-lbl-higher-resident-satisfaction-ultrasound.md) — related
-- Interns taught with an intelligent medical simulation system report significantly higher satisfaction with teaching than traditionally taught peers (94.0% vs 53.8%) — related
-- Training satisfaction was 96.30% in the simulated teaching group versus 58.49% in the traditional group — related
 - [Clinical virtual simulation raises nursing students' satisfaction with the learning experience compared with low-fidelity simulation](cvs-raises-learning-satisfaction.md) — related
 - [Students are more satisfied with PBL than traditional lectures and expect better future learning outcomes from it (both P<.001)](pbl-higher-satisfaction-future-outcome.md) — related
 - [Medical students reported positive satisfaction with the competitive learning experience and most would recommend it](positive-satisfaction-competitive-learning-medical-students.md) — related
@@ -102,22 +98,18 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [Fourth-year nursing students who received VR COVID-19 simulation education reported significantly higher learning satisfaction than lecture-educated controls](vr-covid19-simulation-higher-learning-satisfaction.md) — related
 - [Students taught with the virtual simulation platform reported significantly higher learning motivation than students taught by traditional teaching](virtual-simulation-platform-higher-learning-motivation.md) — related
 - [Students taught with BOPPPS plus virtual simulation reported higher learning-method and learning-emotion engagement than traditionally taught students](boppps-virtual-simulation-higher-ses-method-emotion.md) — related
-- [Student satisfaction with the metaverse virtual reality course reached 88.46%, with 100% approval of improved control over learning time and location and comfort lowest at 69.23%](metaverse-emergency-training-student-satisfaction-88.md) — related
-- [Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related
+- [Master's students who volunteered for online PBL tutoring with academic supervision reported higher vigor in their studies than students on standard online courses (M = 23.18 vs 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related
 - [The experimental group demonstrated superior laboratory skill performance, with pronounced advantages in aseptic technique and dilution accuracy](ai-virtual-lab-skill-development-advantage.md) — related
 - [Interns in the ChatGPT-supported arm reported higher self-reported mastery and teaching satisfaction than control-arm interns](chatgpt-arm-higher-mastery-and-satisfaction.md) — related
 - [Gamified mobile-based learning raises learning satisfaction among medical laboratory students compared with routine internship training](gamified-mobile-learning-higher-satisfaction-medical-laboratory-students.md) — related
 - [Intervention-group students reported greater learner satisfaction than control-group students, with a large standardized difference](illness-script-higher-learner-satisfaction.md) — related
 - [PBL combined with skeletal simulation training yields higher teaching evaluation (satisfaction) scores than conventional PBL among orthopedic interns](pbl-skeletal-simulation-higher-teaching-evaluation.md) — related
 - [Teaching satisfaction was much higher with AI-enabled supervised case-based teaching, but the authors treat this as descriptive and hypothesis-generating](teaching-satisfaction-higher-ai-case-teaching-descriptive.md) — related
-- CBL combined with scenario simulation showed favourable short-term acceptability among intervention-group interns — related
 - [PBL combined with skeletal simulation training yields higher comprehensive teaching assessment scores than conventional PBL among orthopedic interns](pbl-skeletal-simulation-higher-teaching-assessment.md) — related
-- [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related
-- [A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)](high-mcq-score-proportions-blended-arm.md) — related
-- [Course satisfaction was high in both groups with no significant between-group differences, and 71.67% of students said blended teaching most helped knowledge integration and clinical transformation](high-satisfaction-knowledge-integration.md) — reports the opposite
+- [Medical students scored higher on short assessments after preparing with AI tools than after preparing with traditional resources (68.70% vs 62.84%)](ai-based-learning-higher-scores-than-traditional-resources.md) — related
+- [A larger share of blended-arm than traditional-arm dental students scored 4 or higher out of 5 (88.7% vs. 61.9%), in an exploratory comparison of non-randomized groups that ignores subgroup allocation](high-mcq-score-proportions-blended-arm.md) — related
 - [Intervention-group students rated the blended model significantly higher than the traditional model on paired 10-point retrospective ratings (p < 0.001)](paired-ratings-blended-over-traditional.md) — related
-- [Post-simulation satisfaction and simulation design agreement ratings concentrated toward higher agreement categories](post-simulation-satisfaction-design-ratings-high-agreement.md) — related
-- [VR-based instruction produced significantly higher procedural skill scores than lecture-based instruction in powder bed fusion learning among undergraduates](vr-procedural-skills-pbf-quasi-experiment.md) — related
+- [Undergraduates taught powder bed fusion in VR scored higher on procedural skills than those taught by lecture, in groups that were not randomised and took different test formats](vr-procedural-skills-pbf-quasi-experiment.md) — related
 - [Blended laboratory instruction raises student-reported engagement, self-regulated learning, and satisfaction on 5-point Likert questionnaires](blended-lab-instruction-raises-engagement-srl-satisfaction.md) — related
 - [Among family medicine residents, a blended socioconstructivist course did not differ from a traditional face-to-face course on self-assessed knowledge and skills (Cohen d=0.21; P=.19)](blended-traditional-no-difference-self-assessed-knowledge-skills.md) — related
 - [Overall satisfaction and satisfaction with knowledge- and skill-oriented objectives did not differ between the blended and traditional courses](satisfaction-no-difference-blended-traditional.md) — related

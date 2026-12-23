@@ -50,7 +50,6 @@ Post-program interviews summarized from the authors' companion psychosocial stud
 - [Identity](../learner-variables/identity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Almost every remote REU mentee described achieving their goals and most intended to apply to graduate programs — related
 - [Outcomes of remote REU programs were reported as not far from the generally accepted benefits of in-person undergraduate research experiences](remote-reu-outcomes-comparable-to-in-person.md) — a broader claim this one bears on
 - [Remote REU mentees reported higher-level sense of belonging by the end of the program than at the beginning of the summer](remote-reu-mentees-belonging-growth.md) — a narrower finding that bears on this claim
 - [Mentees' physics and researcher identity shifted from low-level to higher-level over the remote REU program](remote-reu-identity-growth.md) — a narrower finding that bears on this claim

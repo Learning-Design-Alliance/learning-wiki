@@ -22,7 +22,7 @@ A guideline-based gerontological assessment learning-material package developed 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Video-selfie pedagogy arms significantly improved gerontological assessment skill levels over time while conventional didactic teaching showed no significant change](../claims/vsp-training-improved-gerontological-assessment-skills.md) [+M]
+- [Observer-rated gerontological assessment skills rose over time in nursing students taught with video-selfie pedagogy, while students taught conventionally showed no significant change](../claims/vsp-training-improved-gerontological-assessment-skills.md) [+M]
 
 ## Related Products and Programmes
 -

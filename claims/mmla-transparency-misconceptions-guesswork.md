@@ -65,7 +65,6 @@ Same transparency theme on motivation to learn: 13 of 14 students wanted more de
 
 
 ## Related Claims
-- K–8 MMLA studies rarely report data fusion techniques, ethics, and transparency despite collecting multimodal data — related
 - [Students raised four categories of concern about potential misuse of MMLA data: judgment, privacy, career impact, and academic integrity](mmla-data-misuse-concerns-four-themes.md) — related
 - [Students supported tiered data access: broad access for self-reflection, educator access for teaching, and restricted access to raw video and audio](mmla-tiered-data-access-preferences.md) — related
 - [In one MMLA nursing simulation study, 11 of 14 interviewed students preferred opt-out over opt-in consent, but most did not fully read the explanatory statement](opt-out-consent-preferred-mmla.md) — related

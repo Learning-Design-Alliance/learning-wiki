@@ -40,12 +40,11 @@ Descriptive result from Table 1 statistics of the pretest-posttest study of 341 
 > "Standard deviations decreased across all dimensions after the intervention, suggesting reduced score dispersion and more homogeneous performance among the children."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed SDs of the paired differences (e.g. 13.819 for the global score, against 10.263 and 9.251 at the two tests) are what two uncorrelated samples would give, so the same 341 children's pre and post scores appear unrelated; pre and post records may not have been matched. Table 5's percentages are also divided by 682, not 341.
 
 ## Related Claims
 - [Pragmatic skills showed the largest increase in the percentage of children at the high proficiency level (+10.6 points), while several other dimensions and the global score decreased at the high level](high-level-redistribution-pragmatic-skills.md) — related
-- Relative dispersion of scores fell sharply (coefficient of variation from 21.7% to 10.2%) and pre-post score correlation was practically null — related
 - [Standard clinical training reduced variability of competency scores more than traditional training, suggesting homogenization of new graduate nurses' competencies](standard-training-reduces-competency-score-variability.md) — related
-- [Provider care variation decreased across serial cases, with a 37.0% relative standard deviation reduction in the diabetes cases](qualityiq-reduces-care-variation-diabetes.md) — related
+- [Variation in physicians' simulated-case scores was significantly lower on the second diabetes case than the first (37.0% relative reduction), but not significantly for other case types or overall](qualityiq-reduces-care-variation-diabetes.md) — related
 - [Differentiated instruction reduced the experimental group's score standard deviation (6.30 to 4.73) while the control group's stayed nearly unchanged (6.44 to 6.47)](di-reduced-classroom-diversity-sd.md) — related
 - [Mark dispersion narrowed in the treated half alone, with the Part 2 standard deviation falling from 7.09 to 5.03 while Part 1's was unchanged](dispersion-narrowed-treated-half.md) — related

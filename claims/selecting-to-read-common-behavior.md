@@ -67,4 +67,3 @@ Post-test survey of the experiment's 51 participants confirmed the behavior: "Th
 
 ## Related Claims
 - [The iPad helped a student with ADHD focus attention and become more metacognitive about his reading](ipad-supported-attention-and-metacognition-adhd-reader.md) — related
-- An overwhelming majority (82 percent) of students who used iPads as e-readers would recommend them, citing e-reader features such as adjustable font, dictionary and pronunciation of unknown text — related

@@ -45,9 +45,8 @@ Subjective feedback from the single simulation event: audience comments included
 
 
 ## Related Claims
-- Limited camera views and poor sound quality are the two main weaknesses of live video observation — related
 - [Poor-quality video production increases learners' cognitive load and decreases learning gains](poor-video-quality-increases-cognitive-load.md) — a broader claim this one bears on
-- [Most simulation participants preferred high-tech video-assisted debriefing over lower-tech VAD and verbal debriefing, mainly for its better audio/video quality and focused review](participants-prefer-high-tech-vad-debriefing.md) — related
+- [The largest share of simulation participants (20 of 42) preferred high-tech video-assisted debriefing over lower-tech VAD and verbal debriefing, mainly for its better audio/video quality and focused review](participants-prefer-high-tech-vad-debriefing.md) — related
 - [Students rated video and audio transmission quality, connection stability, case comprehensibility and interaction options consistently good to very good](e-visite-technical-quality-ratings.md) — related
 - [Showing online video live in the lecture via a web interface enables in-class introduction and discussion but carries risks of technical failure, slow streaming, poor visibility, distraction and awkward seeking](web-interface-video-in-lecture-risks.md) — related
 - [Recorded video demonstrations offer classroom advantages over live demonstrations, including slow motion, annotations, visible detail and easier logistics](recorded-demonstration-advantages-over-live.md) — related

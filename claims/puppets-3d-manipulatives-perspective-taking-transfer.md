@@ -54,4 +54,3 @@ Epistemic network analysis of discourse data from microteaching performances and
 - [Tangible puppetry role-play shifted microteaching discourse from formal planned utterances toward informal student voices, and the shift persisted into a subsequent self-performed role-play](puppetry-shifts-role-play-toward-informal-student-voices.md) — related
 - [The student-centered shift in reflective discussion between Sessions #1 and #3 remained only in the experimental condition, with a medium effect size](student-centered-shift-persisted-only-experimental-group.md) — related
 - [Authors of a review argue that the physical objects of tangible user interfaces help learners move between physical and virtual representations](tui-manipulatives-physical-virtual-representation-passage.md) — related
-- Most iVR participants reported that manipulating 3D objects and changing their viewpoint enhanced their learning and interest in the material. — related

@@ -154,7 +154,7 @@ Participants studied words printed in different font sizes for a free-recall tes
 - [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — related
 - [Only a minority of self-reported CLT-familiar teachers could identify the three types of cognitive load](minority-identify-three-load-types.md) — a narrower finding that bears on this claim
-- [Perceived discrepancy between actual teaching performance and goals motivates teachers to change their teaching](performance-goal-discrepancy-motivates-teacher-change.md) — related
+- [A 1970 teacher self-analysis programme argues, without data, that seeing a gap between their teaching and their goals on videotape motivates teachers to change](performance-goal-discrepancy-motivates-teacher-change.md) — related
 - [Review reports students did not recognize the key points an exemplary lecturer presented in a proof](students-did-not-recognize-lecture-proof-key-points.md) — related
 - [Spaced practice improves retention](spaced-practice-improves-retention.md) — spacing produces durable learning that feels harder, illustrating the fluency mismatch
 - [Interleaving improves learning](interleaving-improves-inductive-learning.md) — interleaved practice is systematically underjudged relative to blocked practice
@@ -185,20 +185,17 @@ Participants studied words printed in different font sizes for a free-recall tes
 - [Strategies that reduce fluency and increase perceived difficulty (e.g., self-testing, spaced practice) often yield superior long-term learning, contrary to student beliefs](fluency-misleads-judgments-of-learning.md) — related
 - [GenAI fluency corrupts metacognitive monitoring by producing cognitive ease that is misread as comprehension, weakening the regulation needed to keep offloading beneficial](metacognitive-trap-genai-fluency.md) — a broader claim this one bears on
 - [Access to web-based information creates illusions of learning and reduces memorization](web-access-illusion-of-learning.md) — related
-- Recent AI-in-education studies often rely on subjective or performance-during-support measures and weak comparison designs, limiting claims about learning effects — a narrower finding that bears on this claim
 - [Lecturing persists for identifiable psychological and practical reasons: it is easy, exploits personal opinion, and satisfies pupils' craving for authority and ready-made knowledge](why-lecturing-persists.md) — related
 - [Anthropomorphic language about AIED tools misleads people into overestimating what the tools can do](anthropomorphic-language-misleads-about-aied.md) — related
 - [Overconfidence in self-assessment is especially concerning in online learning environments where limited external feedback widens gaps between perceived and actual performance](online-learning-exacerbates-calibration-discrepancy.md) — related
 - [Learners' self-efficacy judgments during problem-solving shift from being informed by accuracy to being increasingly informed by fluency over time](self-efficacy-shifts-accuracy-to-fluency.md) — related
 - [Students' perceptions of the tool's impact on learning were partly consistent with their self-reported metacognitive gains and logged tool use](perceived-impact-partly-corroborated-by-gains.md) — related
 - [Learners' judgments of learning track actual test performance in single-evaluation mode but not in joint-evaluation mode](jol-divergence-single-vs-joint-evaluation.md) — related
-- AI-generated teaching videos will likely proliferate given comparable learning outcomes and ease of creation — related
 - [Learning was more comprehensive in the classroom setting than from a recorded video, even with the same instructor](classroom-learning-more-comprehensive-than-recorded-video.md) — related
 - [The author proposes that students in flipped classes perceive less learning because they experience difficulty during class-time problem solving, whereas lecture students perceive understanding while following lectures](difficulty-in-class-lowers-perceived-learning.md) — related
 - [Control learners perceive higher CRM skill improvement than scripted learners, suggesting the script counteracts a fluency-based illusion of competency](script-adjusts-illusion-of-competency.md) — a narrower finding that bears on this claim
 - [Self-perceived competence is a limited proxy for actual competence because perceived competencies do not always match objectively measured competencies](self-perceived-competence-limited-proxy-objective-competence.md) — related
 - [Passive exposure such as rereading is ineffective for creating memories, while retrieval practice and deliberate practice of skills support learning; frequent active homework can increase biology performance](active-homework-retrieval-practice-effectiveness.md) — related
-- Measuring teaching outcomes cautiously is urged because measurements could create illusions about what students actually learn — a broader claim this one bears on
 - [Processing fluency directs student attention to the most accessible cues (initial velocity, mass), which combine with associative activation to produce wrong comparisons](processing-fluency-accessible-cues-projectile.md) — related
 - [LLM access increases perceived learning beyond what actual learning differences explain](llms-inflate-perceived-learning.md) — related
 - [Humans equate processing ease with validity, so visually fluent presentation biases judgments of content quality](fluency-bias-processing-ease-equated-with-validity.md) — related

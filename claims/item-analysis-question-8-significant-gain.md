@@ -47,4 +47,3 @@ Item analysis of individual test questions. The article reports both groups of S
 ## Related Claims
 - [The K-N-W-S graphic organizer intervention package did not produce statistically significant pretest-to-posttest gains in word problem solving for students with disabilities in the treatment group](knws-no-significant-gain-swd-treatment.md) — related
 - [No statistically significant difference was found between posttest scores of SWD in the treatment group and SWD in the control group](knws-no-significant-difference-treatment-vs-control-swd.md) — related
-- Both the control and treatment groups improved significantly in accuracy of multiplication fact answers from pretest to posttest — related

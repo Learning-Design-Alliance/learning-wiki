@@ -46,11 +46,10 @@ Randomized controlled trial of 81 emergency physicians across 324 shifts at two 
 
 ## Related Claims
 - [Post-intervention self-reported state anxiety (STAI) did not significantly differ between the simulation-intervention and control groups](stai-no-difference-post-simulation.md) — related
-- The CRI:SIS intervention was iteratively adapted 22 times over 12 months in response to evolving COVID-19 guidelines — related
 - [Nurses report higher perceived stress than physicians during critical bronchoscopy scenarios, and nurses' self-rated stress exceeds physicians' ratings of it](nurses-higher-perceived-stress-bronchoscopy-scenarios.md) — related
 - [Students' mean heart rates are significantly higher during VR simulation than during desktop simulation](vr-simulation-higher-mean-heart-rate-than-desktop.md) — related
 - [Capability and workload in theatre are degraded or raised by human-factors conditions magnified during COVID-19](human-factors-capability-workload-modifiers.md) — related
 - [The AI-personalized group was associated with larger HRV improvement than standardized and control groups (HRV d = 1.13)](ai-personalized-hrv-improvement.md) — related
-- [Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation](hrv-hr-no-difference-btsf-em-residents.md) — related
+- [No significant difference in EM residents' heart rate variability or heart rate during a simulated resuscitation after brief didactic BTSF mental skills training](hrv-hr-no-difference-btsf-em-residents.md) — related
 - [Heart rate variability showed greater descriptive variation across simulation phases in the experimental group, treated as exploratory](hrv-phase-variation-exploratory.md) — related
 - [Heart-rate variability (SDNN and RMSSD) was lower with an immersive headset than with a desktop display, which the authors read as higher physiological stress](hrv-immersivity-sdnn-rmssd.md) — related

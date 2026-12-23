@@ -51,4 +51,3 @@ Simple-slope probing of a significant cross-level interaction (interaction B = 0
 - [Child-level academic achievement mediates the association between household-level parental education and child-level academic self-concept](child-achievement-mediates-household-education-asc.md) — related
 - [Children of lower-educated parents report less positive academic self-concept than children of higher-educated parents, with differences stable from fourth to sixth grade](household-parental-education-lower-child-asc.md) — related
 - [School-level academic self-concept is lower in higher parental education schools than in lower parental education schools](school-asc-lower-in-higher-parental-education-schools.md) — related
-- Household- and school-level parental education are positively correlated, indicating tendency toward similar parental education attainment at both levels — related

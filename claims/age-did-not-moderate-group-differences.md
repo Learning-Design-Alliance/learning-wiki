@@ -43,7 +43,6 @@ Exploratory three-way interaction analysis in the Data Analysis section of the r
 
 
 ## Related Claims
-- [Changes in social–emotional learning scores were associated with participants' age (significant Time × Age interaction)](sel-change-associated-with-age.md) — related
 - [Too few studies exist to draw robust conclusions on moderating factors (age, gender, screen size, dosage, SAMR-based activities) or on whether benefits persist beyond the post-test](mobile-device-moderators-insufficient-evidence.md) — a broader claim this one bears on
 - [The differences in children's self-reported metacognitive awareness and social–emotional learning after chess training persisted after adjusting for baseline age differences](chess-effects-persist-age-adjusted.md) — related
-- [An 8-week chess training program significantly increased metacognitive awareness in children aged 9–12 relative to a passive control group](chess-training-increases-metacognitive-awareness.md) — related
+- [An 8-week chess training program increased self-reported metacognitive awareness in children aged 9–12 relative to a passive control group](chess-training-increases-metacognitive-awareness.md) — related

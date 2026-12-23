@@ -46,5 +46,5 @@ The review's qualitative (GRADE-rated) synthesis of neuroimaging studies of the 
 
 
 ## Related Claims
-- [The method of loci shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88)](mol-large-effect-immediate-serial-recall-adults.md) — related
+- [A meta-analysis found a large pooled effect of the method of loci on immediate serial recall compared with rehearsal in adults (d = 0.88), but with strong publication bias and small-study effects](mol-large-effect-immediate-serial-recall-adults.md) — related
 - [Superior memorizers use a spatial learning strategy that engages the hippocampus during memorization](superior-memorizers-spatial-learning-strategy-hippocampus.md) — related

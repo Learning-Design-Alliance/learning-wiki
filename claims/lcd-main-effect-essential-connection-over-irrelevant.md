@@ -45,8 +45,8 @@ Omnibus linear mixed model over LCD ratings in the 16-participant within-subject
 
 
 ## Related Claims
-- [D-Illustrate is rated best among the four design ideas for supporting multimedia learning cognitive demands](d-illustrate-best-lcd-ratings.md) — related
+- [Deaf and hard-of-hearing learners rated replacing irrelevant visuals with caption-matched ones (D-Illustrate) above slowed visuals for focusing on essentials and above decluttered text for connecting text and image](d-illustrate-best-lcd-ratings.md) — related
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — related
 - [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — related
 - [Motion-driven video revisions significantly reduce mental demand, physical demand, and temporal pressure and increase learning satisfaction for DHH learners](motion-driven-design-reduces-task-load-dhh.md) — related
-- [D-Illustrate shows the most consistent impact, significantly reducing multiple types of cognitive demand and enhancing satisfaction](d-illustrate-most-consistent-tlx-gains.md) — related
+- [Deaf and hard-of-hearing learners rated D-Illustrate clips as less demanding and more satisfying than the originals, the most consistent rating gains of four design ideas](d-illustrate-most-consistent-tlx-gains.md) — related

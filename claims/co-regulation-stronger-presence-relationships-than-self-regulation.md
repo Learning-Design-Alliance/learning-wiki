@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Co-regulation shows stronger relationships with the three CoI presences than self-regulation in an online case-based course
-description: Co-regulation shows stronger relationships with the three CoI presences than self-regulation in an online case-based course
+title: "Co-regulation correlated more strongly than self-regulation with social and cognitive presence in an online case-based course; neither correlated significantly with teaching presence"
+description: "Co-regulation correlated more strongly than self-regulation with social and cognitive presence in an online case-based course; neither correlated significantly with teaching presence"
 id: co-regulation-stronger-presence-relationships-than-self-regulation
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-04
 sources:
   - id: sadaf-2022
     resource: "https://doi.org/10.24059/olj.v26i4.3474"
@@ -21,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Co-regulation shows stronger relationships with the three CoI presences than self-regulation in an online case-based course
+# Co-regulation correlated more strongly than self-regulation with social and cognitive presence in an online case-based course; neither correlated significantly with teaching presence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Co-regulation correlated .653 with social presence while self-regulation correlated .397, and a similar but slightly weaker pattern held for cognitive and teaching presence. [→ Sadaf 2022](#sadaf-2022)
+`q2 i?` Co-regulation correlated .653 with social presence while self-regulation correlated .397, and a similar but weaker pattern held for cognitive presence (.514 vs .390); correlations with teaching presence were not significant (.228 and .096). [→ Sadaf 2022](#sadaf-2022)
 
 ## Evidence
 
@@ -43,7 +42,7 @@ Spearman correlation analysis under RQ2 in the survey of 47 graduate students in
 > "co-regulation had a statistically significant correlation value of .653 with social presence while self-regulation revealed a significant correlation value of .397"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 is headed Pearson with n = 17, while the text says Spearman with n = 47; the printed significance levels fit n = 47.
 
 ## Learner Variables
 - [Self-Regulation](../learner-variables/self-regulation.md) — predictor: learners who differ on it differ in outcomes
@@ -54,7 +53,6 @@ Spearman correlation analysis under RQ2 in the survey of 47 graduate students in
 - [CoI survey ratings reveal uneven presence profiles: course organization and exploration rated highest while most facilitation items and three cognitive-presence items (curiosity, reflection, testing and applying knowledge) rated below 4.0](coi-presence-uneven-profile-mba.md) — related
 - [Self-regulation and co-regulation are significantly and highly correlated in an online case-based course](self-co-regulation-highly-correlated-online-cbi.md) — related
 - [Interactivity, information sharing, and collaborative environment are each positively associated with perceived social presence in agentic AI-supported online learning](affordances-positive-social-presence-agentic-ai.md) — related
-- In an online course, student performance can be examined in relationship to measures of student interaction and sense of presence using multiple independent and dependent variables. — related
 - [Students in higher SRL profiles perceive significantly higher teaching, social, and cognitive presence than students in lower SRL profiles](higher-srl-profiles-higher-coi-perceptions.md) — related
 - [SRL sub-constructs correlate substantially with all three CoI presences, and a seven-factor OSLQ model fits better than the original six-factor model](srl-coi-correlations-seven-factor-oslq.md) — related
 - [Teaching, social, and cognitive presence each significantly positively predict learning performance in blended learning](three-presences-predict-performance-blended.md) — related

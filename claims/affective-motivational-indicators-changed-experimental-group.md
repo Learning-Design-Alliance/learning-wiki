@@ -42,11 +42,11 @@ Wilcoxon signed-rank pre-test–post-test comparisons within the experimental gr
 > "In the sub-dimension of frustration tolerance and resilience, statistically significant differences were observed in P49 (p = .008; rb = −.363; 95% CI [−.578, −.101]) and P50 (p < .001; rb = −.699; 95% CI [−.811, −.539]). For both indicators, there was an increase in scores between the pre-test and the post-test."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 1 and 2 print rank-biserial signs that contradict the means for some items (the article says negative means an increase, yet P43 falls from 3.73 to 3.48 with rb = -.271 and P42 rises from 3.82 to 3.91 with rb = .186), and the experimental group's overall metacognitive means (3.75, 3.91) are not the averages of its 12 items (about 3.59, 3.71).
 
 ## Related Claims
 - [Several indicator changes appeared in both the experimental and control groups, and no between-group comparison of change was performed, so the variations cannot be attributed to the mediation activity](shared-control-group-changes-prevent-attribution.md) — related
-- [Integrating situational frustration education into PE significantly improves overall psychological resilience of junior high school students (within-group effect)](sfe-improves-total-resilience.md) — related
+- [Self-reported psychological resilience rose from pre-test to post-test in a junior high school class whose PE integrated situational frustration education (within-group change)](sfe-improves-total-resilience.md) — related
 - [Overall scores for both the metacognitive and the affective-motivational dimensions showed no statistically significant pre-test–post-test change in either group](overall-dimension-scores-no-significant-change.md) — reports the opposite
-- [A significant Time × Group interaction shows the integrated situational frustration education group improved total psychological resilience more than the conventional PE control group](sfe-pe-greater-resilience-gain-than-conventional.md) — related
+- [A significant Time × Group interaction shows the integrated situational frustration education class improved self-reported total psychological resilience more than the conventional PE control class](sfe-pe-greater-resilience-gain-than-conventional.md) — related
 - [The three physical and emotional well-being indicators of the affective-motivational dimension showed no significant pre-test–post-test change in self-reported ratings in the experimental group](well-being-indicators-unchanged-experimental.md) — related

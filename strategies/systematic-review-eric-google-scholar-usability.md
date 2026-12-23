@@ -17,7 +17,7 @@ sources:
 # Conduct systematic reviews of e-learning usability research using ERIC and Google Scholar with explicit publication-selection criteria
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article demonstrates a review procedure for synthesising research on e-learning platform usability: databases (ERIC and Google Scholar) are searched and publications are screened against specific selection criteria before analysis. As the authors describe it, "Using the ERIC and Google scholar databases of journals, and specific criteria for selection of publications, 25 articles were examined in this study." The strategy is applicable to instructional designers or researchers wanting a structured snapshot of usability evidence, here applied to research over the last five years in higher education.
@@ -39,7 +39,6 @@ The article demonstrates a review procedure for synthesising research on e-learn
 
 ## Claims
 
-- [A systematic review of 25 articles from ERIC and Google Scholar identified common issues and successes in e-learning platform usability at tertiary institutions](../claims/systematic-review-25-usability-studies-tertiary.md) [+W]
 
 ## Related Strategies
 

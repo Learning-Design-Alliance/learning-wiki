@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Change-score analysis corroborates the board-game intervention effect on mathematical reasoning
-description: Change-score analysis corroborates the board-game intervention effect on mathematical reasoning
+title: "Preschool children in a classroom that played board games gained more in mathematical reasoning than children in a comparison classroom on change scores"
+description: "Preschool children in a classroom that played board games gained more in mathematical reasoning than children in a comparison classroom on change scores"
 id: board-game-change-score-analysis-corroborates-effect
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Change-score analysis corroborates the board-game intervention effect on mathematical reasoning
+# Preschool children in a classroom that played board games gained more in mathematical reasoning than children in a comparison classroom on change scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -49,7 +49,7 @@ Complementary change-score analysis (Δ = posttest − pretest) reported in Resu
 - [Statistical Reasoning](../learner-variables/statistical-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [A six-week structured board-game intervention raises preschool children's overall early mathematical reasoning posttest scores after controlling for pretest](board-game-intervention-improves-preschool-mathematical-reasoning.md) — related
-- [Board-game intervention effects are stronger for children with medium and high initial skill levels, becoming significant above a pretest score of about 73](board-game-effects-stronger-medium-high-initial-skill.md) — related
+- [Preschool children in a six-week structured board-game program had higher early mathematical reasoning posttest scores than a comparison classroom, after controlling for pretest](board-game-intervention-improves-preschool-mathematical-reasoning.md) — related
+- [The board-game classroom's advantage over the comparison classroom was larger for children with medium and high initial skill, becoming significant above a pretest score of about 73](board-game-effects-stronger-medium-high-initial-skill.md) — related
 - [Board-game intervention gains are larger in the data analysis-probability subdimension than in the measurement subdimension](board-games-gains-larger-data-analysis-probability-than-measurement.md) — related
 - [Number Board Games Improve Numerical Knowledge](number-board-games-improve-numerical-knowledge.md) — a broader claim this one bears on

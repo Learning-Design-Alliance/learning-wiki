@@ -47,5 +47,4 @@ Click ABR at 90 dB recorded in both ears of 40 ADHD patients and 20 controls; ri
 
 ## Related Claims
 - [Children with ADHD show significantly lower learning ability scores than control children](adhd-lower-learning-ability-scores-than-controls.md) — related
-- Learning disability scores correlate negatively with ABR wave III/IV/V latencies, I-III and I-V intervals, and epileptiform EEG activity — related
 - [The inattentive ADHD subtype shows the most delayed ABR latencies in waves III and V and intervals I-III and I-V](inattentive-adhd-most-delayed-abr.md) — related

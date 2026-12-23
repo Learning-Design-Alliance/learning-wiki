@@ -47,6 +47,5 @@ Comparison of children's meta-analytic maps with adult meta-analyses of number a
 
 ## Related Claims
 - [In children, calculation tasks elicit concordant activity in left superior/medial frontal regions, right insula, bilateral parietal areas (precuneus, left inferior parietal lobule), left claustrum and left precentral/inferior/middle frontal gyri](calculation-tasks-children-frontal-parietal-insula.md) — a narrower finding that bears on this claim
-- The cingulate gyrus and insula are the first and second largest clusters of activity for calculation tasks in children, suggesting intrinsic motivation and self-control are critical for difficult calculations but less so for number tasks — possibly the same claim (merge candidate)
 - [In children, number tasks (numerical processing without prescribed operations) show concordant fMRI activity in right inferior parietal lobule, right claustrum and right insula](number-tasks-children-right-ipl-insula-claustrum.md) — related
 - [Compared with number tasks, calculation tasks in children show greater concordance in cingulate, medial frontal, precuneus, insula and claustrum regions; number tasks show no suprathreshold clusters over calculation tasks](calculation-vs-number-task-contrast-children.md) — related

@@ -45,8 +45,7 @@ The review reports this university science-laboratory experiment second-hand fro
 > "With that experiment, higher presence (d = 1.30) correlated with lower learning (d = 0.80 in magnitude) and higher cognitive load. Thus, presence will not serve as a proxy for learning."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The abstract gives g = 0.461 for the university science-laboratory experiment, while the body and Table 1 give presence d = 1.30 and poorer learning d = 0.80 for it.
 
 ## Related Claims
 

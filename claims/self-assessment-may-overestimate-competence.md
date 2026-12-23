@@ -45,7 +45,6 @@ Authors' interpretation in the Discussion, citing Lunden et al. (2021) that near
 
 
 ## Related Claims
-- Health and social care managers rate their total self‐assessed competence in knowledge management as good — related
 - [No standardized method exists for assessing ultrasound knowledge or examination performance, and self-assessment reliance risks skill overestimation](no-standardized-ultrasound-assessment.md) — related
 - [Peer and report (staff) assessments rated managers significantly higher than managers rated themselves on all six competencies, while only knowledge differed significantly for supervisors](peer-report-ratings-higher-than-self-all-competencies.md) — reports the opposite
 - [Students tend to overestimate their clinical judgment ability relative to evaluator-assessed scores](students-overestimate-clinical-judgment.md) — related

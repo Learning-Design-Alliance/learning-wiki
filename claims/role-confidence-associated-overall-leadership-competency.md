@@ -48,4 +48,3 @@ Regression on overall leadership competency in the cross-sectional survey of Riy
 - [Years of experience as a nurse manager was significantly associated with overall leadership competency](managerial-experience-associated-overall-leadership-competency.md) — related
 - [Self-perceived readiness and confidence at first appointment is associated with managerial competence, with the largest effect for leadership confidence](readiness-confidence-associated-competence.md) — related
 - [Prior leadership and management training was associated with higher overall leadership competency and higher The Art dimension scores](prior-leadership-training-higher-competency.md) — related
-- Nurse managers employed in Hospital E reported significantly higher overall leadership competency than those working in Hospital A — related

@@ -47,9 +47,6 @@ Analysis of the linked statewide dataset in the Invisible Achievement Gap report
 
 ## Related Claims
 - [Statewide testing showed an achievement gap in mathematics and reading for Arizona students in foster care](foster-care-achievement-gap-aims.md) — related
-- Students in foster care had the lowest statewide testing participation, a dropout rate three times the statewide rate, and a 58 percent grade-12 graduation rate — related
 - [Students in foster care were consistently outperformed by low-SES students and scored at the two lowest performance levels at twice the statewide rate](foster-care-outperformed-by-low-ses.md) — related
-- Students in foster care in Arizona constituted an at-risk subgroup demographically distinct from low-SES students — related
-- Arizona students in foster care had the lowest statewide testing participation rate, declining sharply in later grades — related
 - [Arizona students in foster care changed schools during the school year at about four times the rate of other students](foster-care-high-school-mobility-arizona.md) — related
 - [ALL survivors' school-administered reading, math, and science scores are comparable to state norms across grades 3–11](all-survivors-school-achievement-comparable-state-norms.md) — related

@@ -47,5 +47,5 @@ Focus-group findings discussed under the model's contributions identify "reflect
 ## Related Claims
 - [Peer Feedback Professional Identity Nursing Students](peer-feedback-professional-identity-nursing-students.md)
 - [Teachers rated peer feedback's contribution to competence development highest for teamwork (M = 4.9), followed by critical reflective thinking and communication (M = 4.80)](peer-feedback-highest-agreement-teamwork-nursing-teachers.md) — related
-- [Peer feedback promoted critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners](peer-feedback-soft-evaluative-judgement-statistics.md) — related
+- [Doctoral students described peer feedback as prompting critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners](peer-feedback-soft-evaluative-judgement-statistics.md) — related
 - [Peer leaders attribute critical thinking change to interacting with others, utilizing different approaches to learning, and problem solving](peer-leaders-attributed-ct-factors-three-themes.md) — related

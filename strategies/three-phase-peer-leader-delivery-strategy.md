@@ -44,7 +44,7 @@ The L2L program's implementable delivery recipe has three phases. Phase 1: two S
 ## Claims
 
 - [Learning to Lead student Leaders spent significantly more time on-task in observed classroom lessons (d = 0.14)](../claims/l2l-leader-time-on-task-improved.md) [+W]
-- [Learning to Lead student Leaders' self-reported wellbeing improved significantly versus control (d = 0.07)](../claims/l2l-leader-wellbeing-improved.md) [+W]
+- [Learning to Lead student Leaders' self-reported wellbeing declined less than control Leaders' over the program (d = 0.07)](../claims/l2l-leader-wellbeing-improved.md) [+W]
 - [Learning to Lead produced no statistically significant effects on Leaders' self-reported leadership ability or leadership self-efficacy](../claims/l2l-no-effects-leader-self-evaluations.md) [~W]
 - [Learning to Lead produced no statistically significant effects on Peers' object control motor competence or muscular fitness](../claims/l2l-no-effects-peer-motor-and-muscular-fitness.md) [~W]
 - [Learning to Lead Peers' school-based MVPA and cardiorespiratory fitness improved significantly versus control (d = 0.10 and d = 0.14)](../claims/l2l-peer-mvpa-and-fitness-improved.md) [+W]

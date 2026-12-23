@@ -45,7 +45,6 @@ Post-event survey collected from 82 participants after the training events, show
 
 
 ## Related Claims
-- The Apptainer module reached 360 registered participants across training events between 2023 and 2025 — related
 - [Most training-event registrants had never heard of most Apptainer commands and concepts before training](pre-survey-no-apptainer-exposure.md) — related
 - [Self-reported preparedness and familiarity rose by an average of 75% from before to after peer-led SMA clinical outcome assessment workshops among 79 Canadian clinical evaluators, in an uncontrolled pre-post survey](sma-coa-workshops-75-percent-preparedness-increase.md) — related
 - [Participants reported increased familiarity with each Designing for Learning topic after attending the Edcamp sessions](edcamp-dfl-increased-topic-familiarity.md) — related

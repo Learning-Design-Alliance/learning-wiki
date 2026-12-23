@@ -9,7 +9,6 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-22
 sources:
   - id: enrique-abad-2015
     resource: "https://doi.org/10.48550/arXiv.1501.06439"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Enrique Abad 2019: no comparison group (read from the study by two models, 2026-11-17)
 
 ## Subclaims
@@ -48,7 +47,7 @@ Enrique Abad, Pilar Suárez, Julia Gil. (2015). A game-based educational method 
 
 `q2 · i?` · `causal · r1`
 
-Instructor assessment of suitability of MCQs uploaded by 10 participating students (25 questions each on chapters 1-6); questions were discarded for unsuitable difficulty, ill-posed or ambiguous wording, or poor language, and many were amended. Sixteen of twenty chapter-7 questions were later retained, giving 371 potential exam MCQs.
+Instructor assessment of suitability of MCQs uploaded by 10 participating students (55 questions each on chapters 1-6: 30 on chapters 1-3 and 25 on chapters 4-6); questions were discarded for unsuitable difficulty, ill-posed or ambiguous wording, or poor language, and many were amended. Sixteen of twenty chapter-7 questions were later retained, giving 371 potential exam MCQs.
 
 > "Out of the 550 questions prepared by the students, 195 were discarded, the ﬁnal size of the repository thus became equal to 355"
 

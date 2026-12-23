@@ -57,4 +57,3 @@ A one-way MANOVA on the categorical Pashler-style analysis (auditory n = 37, vis
 - [Aptitude-by-treatment interactions for instructional structure show mixed support: crossovers in some studies, nulls in others](ati-structure-ability-interactions-mixed.md) — related
 - [Abundant non-peer-reviewed literature appears to endorse the meshing hypothesis without testing it](eric-literature-appears-to-endorse-meshing.md) — related
 - [Matching instruction (audiobook vs. e-text) to learners' auditory or visual word style preference does not improve immediate comprehension](style-instruction-match-no-comprehension-benefit.md) — related
-- [The study's design cannot support the learning-styles meshing hypothesis: the higher gain of students choosing manipulative activities is interpreted as a dose-response effect](meshing-hypothesis-not-tested-dose-response-interpretation.md) — related

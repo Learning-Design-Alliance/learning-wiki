@@ -48,6 +48,5 @@ Raw-score linear regression in the same cross-sectional sample of 309 students. 
 - [Achievement motivation is positively associated with GPA and total aggression negatively in the adjusted model](achievement-motivation-positive-aggression-negative-gpa.md) — related
 - [Regulatory difficulty shows a modest incremental negative association with school-recorded GPA after covariates, aggression, and achievement motivation (β = −0.214)](regulatory-difficulty-incremental-negative-gpa.md) — related
 - [Frequency and intensity dimensions show no significant adjusted association with GPA, unlike regulatory difficulty](frequency-intensity-no-significant-gpa-association.md) — related
-- The GPA association persists after excluding academic-overlap items (β = −0.186) — related
 - [Affective reactivity can override adolescents' regulatory intentions for digital engagement](affective-reactivity-overrides-digital-regulation-intentions.md) — related
 - [Self-regulation in study behavior correlates positively with academic self-efficacy, satisfaction with studies, and intention to persist](self-regulation-correlations-efficacy-satisfaction-intention.md) — related

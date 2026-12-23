@@ -45,6 +45,5 @@ In two of the articles, the researchers raised the presence of champions, clinic
 
 
 ## Related Claims
-- The NAMI On Campus initiative in Stanislaus County grew from a couple of campuses to 20 high schools, 6 middle schools, and 1 university club with more than 500 mental health champions — related
 - [Included studies reported improved knowledge levels and reduced skin tear incidence or prevalence.](included-studies-report-improved-knowledge-and-reduced-skin-tear-incidence.md) — related
 - [Education programmes including perineal tear prevention training are associated with reduced severe perineal tear rates.](prevention-inclusive-training-reduces-tear-rates.md) — related

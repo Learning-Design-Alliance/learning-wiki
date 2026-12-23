@@ -43,11 +43,11 @@ Study 1a online experiment with 163 undergraduates reading biology texts. Draw j
 > "there was a significant difference in judgment magnitude for the draw judgments, with participants in the text-with-image condition giving higher judgments, t(161) = 2.02, p = 0.045, d = 0.32."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Study 1b prints X2(1) = 68.10, p = 0.004 for a comparison of 18 people; a chi-square with 1 df cannot exceed n, and p = 0.004 matches about 8.10, so it is probably a misprint.
 
 ## Related Claims
 - [Instructional visuals reduced draw relative metacomprehension accuracy compared to text-only condition](instructional-visuals-harm-draw-relative-metacomprehension-accuracy.md) — related
-- [Text-only students based draw judgments on internal mental images while image-condition students recalled external visuals](internal-vs-external-visual-cue-use-draw-judgments.md) — related
+- [Among students who reported using visual cues for draw judgments, text-only students cited internal mental images while image-condition students cited remembered external visuals](internal-vs-external-visual-cue-use-draw-judgments.md) — related
 - [In Studies 1a and 2, instructional visuals produced no significant difference in test performance or in test and explain relative metacomprehension accuracy](instructional-visuals-no-effect-test-performance-or-test-explain-accuracy.md) — related
 - [Students reported using visual cues for draw judgments but not for test or explain judgments](visual-cues-reported-only-for-draw-judgments.md) — related
 - [Students using representation-based cues showed higher draw relative accuracy than those using heuristic cues](representation-based-cues-support-draw-relative-accuracy.md) — related

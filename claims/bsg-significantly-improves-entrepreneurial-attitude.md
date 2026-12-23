@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Participating in a business simulation game significantly improves college students' entrepreneurial attitude, while attitude does not change significantly without the game"
-description: "Participating in a business simulation game significantly improves college students' entrepreneurial attitude, while attitude does not change significantly without the game"
+title: "Self-reported entrepreneurial attitude rose significantly among students who took a business simulation game course but not among a comparison group; the two changes were not tested against each other"
+description: "Self-reported entrepreneurial attitude rose significantly among students who took a business simulation game course but not among a comparison group; the two changes were not tested against each other"
 id: bsg-significantly-improves-entrepreneurial-attitude
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# Participating in a business simulation game significantly improves college students' entrepreneurial attitude, while attitude does not change significantly without the game
+# Self-reported entrepreneurial attitude rose significantly among students who took a business simulation game course but not among a comparison group; the two changes were not tested against each other
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Control-group students who did not take the BSG course showed no significant change in entrepreneurial attitude (mean increase 0.468, not significant). [→ Chen J 2022](#chen-j-2022)
+`q2 i?` Self-reported entrepreneurial attitude rose from before to after the course in the BSG group (mean increase 0.872, p < 0.01) and did not change significantly in the comparison group (mean increase 0.468). [→ Chen J 2022](#chen-j-2022)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ Chen J, Chen Y, Ou R, Wang J and Chen Q (2022) How to Use Artificial Intelligenc
 
 `q2 · i?` · `causal · r2`
 
-Paired-sample T-test on 83 control-group business students from the same school, college and grade who did not participate in the simulation training course. The article reports the difference "was not signiﬁcant from the results of the T-test."
+Separate paired-sample T-tests on 83 students in a compulsory simulation course and 83 business students from the same school, college and grade who did not take it; groups were not randomised and no test compared the two changes. For the comparison group, the article reports the difference "was not signiﬁcant from the results of the T-test."
 
 > "although the mean value of EA2 was 0.468 higher than that of EA1, the diﬀerence in the mean value was not signiﬁcant from the results of the T-test. It shows that for the control group, the entrepreneurial attitude of the pre-test and post-test did not change signiﬁcantly."
 

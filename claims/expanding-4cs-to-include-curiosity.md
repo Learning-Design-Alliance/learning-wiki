@@ -46,4 +46,4 @@ Authors' interpretive argument in the Discussion, not a tested result: the study
 
 ## Related Claims
 - [Educators prioritize a creative mindset including creative problem-solving, diversity of perspectives, and playful inquiry](makerspace-creative-mindset-competency.md) — related
-- [Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify](game-jams-develop-4c-skills.md) — related
+- [Adolescents in three game jams reported stronger critical thinking, creativity, communication and collaboration, though the gains are difficult to verify](game-jams-develop-4c-skills.md) — related

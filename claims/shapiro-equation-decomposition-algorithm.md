@@ -46,5 +46,4 @@ A mathematical algorithm developed by sabbatical visitor Joel Shapiro for the An
 
 
 ## Related Claims
-- Two types of equation in school mathematics are easily confused and the confusion can be avoided by suggested means — related
 - [The article constructs an educational benchmark of 108 instruction instances grouped into simple, composite, and complex difficulty levels](edusim-llm-three-level-instruction-difficulty-benchmark.md) — related

@@ -50,5 +50,4 @@ Paired-samples t-test on the TVI control group (n=19) in the same quasi-experime
 
 ## Related Claims
 - [Computer assisted vocabulary instruction produces a statistically significant vocabulary gain in preschool EFL children](cavi-significant-vocabulary-gain-preschool.md) — related
-- CAVI and TVI groups were equivalent in target vocabulary knowledge before the experiment — related
 - [No significant difference in preschool vocabulary gain between computer assisted and traditional vocabulary instruction](no-difference-cavi-tvi-preschool-vocabulary.md) — related

@@ -47,6 +47,5 @@ Quasi-experiment with 66 senior high school EFL learners in two intact classes, 
 - [Multimodal input showed no significant advantage over monomodal input on the one-week delayed vocabulary post-test](multimodal-no-advantage-delayed-vocabulary-posttest.md) — related
 - [Multimodal input showed no significant advantage over monomodal input on the immediate vocabulary meaning post-test](multimodal-no-advantage-immediate-vocabulary-posttest.md) — related
 - [Time (pretest to posttest) produced a large significant main effect on phrase test scores in both groups](significant-phrase-gains-over-time-both-groups.md) — related
-- EG learners held generally positive attitudes toward multimodal phrase-learning materials — related
 - [Group and time interacted significantly, with the multimodal group improving more across tests than the unimodal group](time-group-interaction-phrase-learning.md) — related
 - [Vocabulary meaning scores declined significantly from immediate to delayed post-test in both input groups](vocabulary-meaning-declines-week-both-input-modes.md) — related

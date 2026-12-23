@@ -42,7 +42,7 @@ Exploratory subgroup meta-analyses grouped by traditional teaching method used a
 > "Compared with books, the effect of VR was not significant (SMD = 0.63; 95% CI = -0.25–1.51; p = 0.16), with considerable heterogeneity (I² = 76%, p = 0.02). For lectures, VR had a small and significant effect (SMD = 0.48; 95% CI = 0.19–0.77; p = 0.001), with substantial heterogeneity (I² = 57%, p = 0.04)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The domain-difference test is printed as Q = 7.78, p = 0.005, but the two printed estimates (0.43, 95% CI 0.20 to 0.66; 0.90, 95% CI 0.43 to 1.37) give Q of about 3.1, p of about 0.08. Whether the procedural effect is significantly larger is therefore doubtful.
 
 ## Related Claims
 - [Virtual patients show larger advantages over passive traditional learning (lectures, reading) than over active learning](vp-passive-versus-active-comparison.md) — related

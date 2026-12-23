@@ -45,6 +45,4 @@ Growth model result (N = 155): time 2 facilitator characteristics estimate 0.064
 
 
 ## Related Claims
-- Higher facilitator content adherence at both observation time points was associated with greater weekly reduction in youth percent overweight — related
-- Facilitator characteristics at time 1, expert ratings at both time points, youth age, and initial percent overweight were not related to rate of change in percent overweight — related
 - [Most investigated counselor personality variables are not significantly related to effectiveness criteria, and variables significant in one study often show contrary results when re-investigated](counselor-traits-mostly-unrelated-to-effectiveness.md) — a broader claim this one bears on

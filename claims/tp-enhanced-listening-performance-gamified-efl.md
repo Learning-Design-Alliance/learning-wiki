@@ -64,7 +64,6 @@ Paired-samples t-test for the passive control group in the same quasi-experiment
 
 
 ## Related Claims
-- Experimental and control groups did not differ significantly on the listening pretest — related
 - [Students with teaching presence submitted assignments faster and slightly increased discussion forum participation while control participation declined](tp-sustained-assignment-speed-forum-participation.md) — related
 - [One-way ANOVA showed the motivation decrease differed significantly between the teaching-presence and control groups (F = 61.500, sig. .000)](omnibus-anova-tp-motivation-decrease-groups.md) — related
 - [Teaching presence minimized, but did not prevent, the decrease of all motivation subscales over one semester](tp-minimized-emusic-motivation-decrease.md) — related

@@ -61,7 +61,6 @@ Reliability/agreement analysis reported in the statistical analysis and Table II
 - [Implementation of the three levels of inquiry was rated very good with high inter-observer reliability](three-levels-inquiry-implementation-very-good-reliability.md) — related
 - [Inter-rater agreement on the criterion-referenced sociolinguistic competence test was moderate, with a Cohen Kappa coefficient of .721](sociolinguistic-test-cohen-kappa-moderate.md) — related
 - [Blinded dual assessment of shoulder examination performance showed strong inter-rater agreement (κ = .839)](strong-inter-rater-reliability-blinded-shoulder-assessment.md) — related
-- [Rater agreement on the performance test was moderate (ICC 0.69) and the two raters differed significantly on Reporter and Manager elements](rater-agreement-and-rater-differences-rime-elements.md) — related
 - [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related
 - [Blinded dual-rater scoring of assessments showed excellent inter-rater consistency (ICC = 0.938)](dual-rater-scoring-icc-0938.md) — related
 - [Inter-rater agreement across the four practical v-OSCE stations is good to excellent (ICC 0.83–0.93)](vosce-inter-rater-agreement-practical-stations.md) — related

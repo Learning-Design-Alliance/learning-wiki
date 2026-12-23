@@ -44,19 +44,14 @@ Quasi-experiment in community college technical mathematics: two teachers each t
 > "No significant differences were found between the test scores of the apprenticeship group and the control group on the post-treatment examinations (see Table 1). The lack of significant differences between the two groups on the mathematics and problem-solving exams was true even when prior ability, as determined by the MPE pretest, was used as a covariate."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 3 and the text do not agree with each other: t(45) = 2.27 would give p of about .03, but the text says p>.05 and the table .054; the printed means and SDs give t of about 1.7 (p about .09).
 
 ## Related Claims
 
 - [The review reports that cognitive apprenticeship instructional methods were significantly more effective than traditional methods for college-level writing skills](ca-methods-more-effective-than-traditional-writing-college.md) — the general claim this finding bears on, with the studies behind it
-- [Cognitive apprenticeship students became more anxious about mathematics but reported gains in self-confidence, rapport, and enjoyment](cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) — related
-- Teacher-by-method interaction was significant on the standardized MPE posttest, with control-group performance dependent on the teacher — related
-- Attrition did not differ significantly between cognitive apprenticeship and control sections, and withdrawing students did not cite the instructional method — related
-- Hourly-exam differences between groups occurred on trigonometry tests rather than algebra tests — related
+- [Cognitive apprenticeship students' mathematics anxiety rose slightly while controls' fell, a difference that was not significant; interviews and teacher logs suggested they enjoyed the approach and grew in confidence](cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) — related
 - [Algebra ability level differences appear on both criteria with no treatment-by-ability interaction](ability-level-differences-verbal-problem-solving.md) — related
-- Middle school students began the study with weak information problem-solving knowledge and especially weak application ability — related
 - [Objective learning gains did not differ significantly by condition in the primary ANCOVA, but KBD showed a significant positive effect on learning gains in exploratory regressions accounting for learner covariates](kbd-objective-learning-gains-ancova-null-exploratory-positive.md) — related
-- Random assignment produced treatment and control groups balanced in mathematical preparedness before the intervention — related
-- Using a WATS in community college elementary algebra corresponds to a statistically significant 2.59-point post-test gain (Hedges g = 0.32) controlling for pretest — related
 - [Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other](active-training-best-for-problem-solving.md) — related
 - [Traditional teacher-centered instruction and assessment produced no statistically significant change in prospective teachers' problem-solving self-perception](traditional-instruction-no-problem-solving-change.md) — related
 - [Post-survey problem-solving attitudes did not differ significantly between students who used 3D printing and those who used traditional prototyping methods](aaps-post-scores-no-significant-3dp-control-difference.md) — related

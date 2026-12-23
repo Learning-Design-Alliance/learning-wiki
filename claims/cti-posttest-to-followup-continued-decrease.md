@@ -46,10 +46,8 @@ Paired t-test within the experimental group from post-test to follow-up in the r
 
 ## Related Claims
 - [Within the experimental group, mean stress decreased significantly from pre-test to post-test and from pre-test to follow-up](cti-within-group-pre-post-stress-decrease.md) — related
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](ree-within-group-stress-change-sustained.md) — reports the opposite
 - [The CTI group's lower stress relative to controls persisted at follow-up three months after the intervention](cti-stress-reduction-persists-followup.md) — related
 - [Within the experimental group, stress-scale scores decreased significantly from pretest to posttest after the 8-week swimming training program](swimming-training-reduced-stress-experimental-group-11-13.md) — related
-- [The stress reduction achieved by the REE program was maintained at 3-month follow-up, with treatment-group scores remaining far below control-group scores](ree-stress-reduction-maintained-followup.md) — related
 - [At posttest, the swimming-training group scored significantly lower on stress than the control group](posttest-stress-lower-swimming-than-control.md) — related
 - [A critical thinking intervention reduces perceived stress more than a waitlist control at post-test among adult education and extramural studies undergraduates](cti-reduces-stress-posttest-adult-education-undergraduates.md) — related
 - [A stressful-constraints program reduced worry from preintervention to postintervention, with no significant further change at follow-up](stressful-constraints-reduce-worry.md) — related

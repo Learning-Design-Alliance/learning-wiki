@@ -50,6 +50,4 @@ Correlational analysis relating each child's behavioral ratio effect (accuracy o
 - [The numerical ratio effect in BOLD activity appears in superior parietal cortex in adults but in inferior frontal gyrus, precentral gyrus, and thalamus in children, with no group-level parietal ratio effect in children](ratio-effect-bold-regions-differ-developmentally.md) — related
 - [Children show greater inferior frontal gyrus activity than adults during numerical comparisons, while adults show greater left superior parietal activity than children](ifg-greater-in-children-parietal-greater-in-adults.md) — related
 - [Neural ratio sensitivity in parietal cortex, including bilateral IPS, increases with development from childhood into adulthood](parietal-nre-increases-with-development.md) — related
-- A reliable positive relationship between parietal NRE and math achievement appears only in children, not adolescents or adults — related
 - [Children and adults engage a common network of occipito-temporal, precentral, and superior parietal cortices during numerical judgments of both Arabic numerals and dot arrays](common-notation-independent-cortical-network-children-adults.md) — related
-- The degree of parietal brain activation during numerical magnitude processing relates to individual differences in children's mathematics achievement — related

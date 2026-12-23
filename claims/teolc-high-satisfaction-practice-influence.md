@@ -46,7 +46,6 @@ Postcourse quantitative items from the same evaluation: 217 participants (92%) w
 
 ## Related Claims
 - [Healthcare professionals' confidence, competence and knowledge scores rose across all 14 end-of-life care topics from pre-test to post-test after course participation, in one single-group pre-post study](teolc-course-improved-self-rated-eolc-confidence.md) — related
-- Students reported high satisfaction with SATMAS and would recommend it to peers — related
 - [Participants report high satisfaction with the e-learning program, with most willing to recommend it to colleagues](elearning-abuse-program-high-satisfaction.md) — related
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
 - [In a recent survey, 100 percent of polled Academy graduates said they would recommend participation to a colleague](academy-graduates-recommend-survey.md) — related
@@ -56,6 +55,4 @@ Postcourse quantitative items from the same evaluation: 217 participants (92%) w
 - [Participant feedback on ASP2022 was generally positive, with most participants satisfied and willing to recommend ASP to colleagues](asp2022-feedback-generally-positive.md) — related
 - [Overall feedback on the storytelling activity was very positive, with 86.8% of students willing to participate again](positive-overall-feedback-willingness-participate-again.md) — related
 - [Students reported high satisfaction with the practice tool (M = 4.1/5 ease of use), and 76.3% said they would use it again, validated by a 76% voluntary adoption rate](high-satisfaction-voluntary-adoption-practice-tool.md) — related
-- Most respondents intended to keep using P-A.I.R. and would recommend it to peers, and the two intentions were positively associated — related
-- BFP students reported high satisfaction and retention: 94% perceived learning useful skills, 98% would recommend the program, and 98% of 196 students completed both quarters — related
 - [Most simulator-access students reported the program improved their code management ability and said they would use it again](simulator-users-positive-subjective-satisfaction.md) — related

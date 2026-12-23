@@ -61,9 +61,9 @@ The article notes that in the conventional control class, "the planning aspect h
 > "Although it has increased, the planning aspect has a lower percentage increase than other elements and the experimental class."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 6 reports a significant monitoring difference (p = 0.049) on post-test means of 60.71 and 60.51 with 35 students per class, which cannot be right; class means also differ between Table 5 and the text (61.77 vs 62.07; 58.54 vs 56.97).
 
 ## Related Claims
-- [Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation](cirgi-mean-differences-all-metacognitive-indicators.md) — related
+- [CirGI students scored higher than conventionally taught students on planning and evaluation, while monitoring post-test means were almost the same (60.71 vs 60.51) despite a reported significant difference](cirgi-mean-differences-all-metacognitive-indicators.md) — related
 - [Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning](genai-cbl-reasoning-dimensions.md) — related
 - [The article attributes the recycle-materials advantage to problem-solving challenge, motivation, and creativity, and notes control-class students without worksheets scored lower](recycle-practicum-attributed-mechanisms.md) — related

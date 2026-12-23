@@ -53,6 +53,6 @@ Meta-regression across the included RCTs reported in the abstract and results; t
 - [Meta-regression finds discipline, country, year, and learner identity do not significantly explain heterogeneity in TBL-versus-PBL effects](meta-regression-covariates-not-significant-tbl-pbl.md)
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical skills assessment scores than LBL alone](pbl-lbl-hybrid-better-skills-scores.md)
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical theoretical knowledge assessment scores than LBL alone in Chinese medical students](pbl-lbl-hybrid-better-theory-scores-china.md)
-- [Randomization, education classification, and gender diversity partially explain the heterogeneity of TBL effects](heterogeneity-sources-tbl-meta-regression.md) — related
+- [In a meta-analysis of team-based learning in China, randomization and students' program level significantly explained part of the variation in effects, with smaller effects in randomized studies; gender was only a potential source](heterogeneity-sources-tbl-meta-regression.md) — related
 - [Hybrid PBL+LBL pedagogy yields significantly better medical record writing assessment scores than LBL alone](pbl-lbl-hybrid-better-record-writing-scores.md) — related
 - [Course type is the significant confounding factor causing heterogeneity in the examination-score meta-analysis](course-type-confounds-examination-score-heterogeneity.md) — related

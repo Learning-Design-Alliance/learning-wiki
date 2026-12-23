@@ -46,4 +46,4 @@ The authors developed guidelines showing how to systematize polytechnic material
 -
 
 ## Key Sources
-- Imashev, G., Abykanova, B. T., Rakhmetova, M. T., Tumysheva, A. A., Moldasheva, R. N., Ilyasova, S. S. & Shahimova, A. A. (2016). Development of Polytechnic Knowledge and Abilities in the Course of Studying Physics. International Journal of Environmental & Science Education, 11(10), 3595-3606. http://creativecommons.org/licenses/by/4.0/
+- Imashev, G., Abykanova, B. T., Rakhmetova, M. T., Tumysheva, A. A., Moldasheva, R. N., Ilyasova, S. S. & Shahimova, A. A. (2016). Development of Polytechnic Knowledge and Abilities in the Course of Studying Physics. International Journal of Environmental & Science Education, 11(10), 3595-3606. https://eric.ed.gov/?id=EJ1114736

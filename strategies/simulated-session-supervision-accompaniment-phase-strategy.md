@@ -17,7 +17,7 @@ sources:
 # Structure simulated clinical sessions with a dedicated post-session supervision and accompaniment phase
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's teaching innovation organized five simulated clinical sessions with a qualified actor playing the patient, each followed by structured supervision and accompaniment time. "These sessions were structured so that the first 30 min were dedicated to the clinical session, while the remaining time was allocated to supervision and accompaniment." The post-session phase analyzed the case's theoretical-practical aspects and explored students' emotional responses, with constructive feedback on strengths and areas for improvement. Faculty accompanied and supervised students during their classes and coordinated across courses.
@@ -39,7 +39,7 @@ The article's teaching innovation organized five simulated clinical sessions wit
 ## Claims
 
 - [The authors interpret expert supervision and accompaniment as key factors in the gains in self-reported competence they observed, which the uncontrolled design does not test](../claims/expert-supervision-interpreted-as-key-factor.md) [+W]
-- [Five competencies showed large effects and four medium effects by conventional benchmarks after the simulated-patient program](../claims/large-medium-effect-sizes-competencies.md) [+W]
+- [Self-rated gains after the simulated-patient program ranged from d = 0.32 to 0.78 across nine competencies, largest for evaluation and autonomous learning](../claims/large-medium-effect-sizes-competencies.md) [+W]
 - [Third-year psychology students' self-reports improved significantly on nine of ten competencies from before to after a supervised simulated-patient accompaniment program](../claims/supervised-simulated-patient-program-improved-nine-competencies.md) [+W]
 - [Teamwork showed no significant pre-post change in the supervised simulated-patient program, unlike the other nine competencies](../claims/teamwork-no-significant-change-simulated-program.md) [~W]
 

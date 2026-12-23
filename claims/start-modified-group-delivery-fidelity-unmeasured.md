@@ -64,5 +64,3 @@ Authors' Discussion statement: "We do not have data on the effectiveness of the 
 
 
 ## Related Claims
-- Implementation fidelity of Switch-on was compromised in some schools, with modifications to prescribed content, duration and format of sessions — related
-- Delivery of NELI deviated from the prescribed model in some schools, and teaching assistants reported difficulty devoting enough time to the programme — related

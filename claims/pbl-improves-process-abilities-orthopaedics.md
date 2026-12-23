@@ -141,9 +141,6 @@ Meta-analysis of 8 RCTs (n=592), low heterogeneity (I2 =21%). Pooled odds ratio 
 - [Questionnaire surveys in most included studies indicate positive PBL effects on learning interest, scope of knowledge, team spirit, and oral expression](pbl-questionnaire-positive-outcomes-radiology.md) — related
 - [Most CBL interventions report positive effects on knowledge, attitudes, and skills, but studies finding no positive effect were often randomized controlled trials](cbl-outcomes-mostly-positive-rcts-often-null.md) — related
 - [Questionnaire results show PBL superior to conventional teaching for learning interest, independent analysis skills, scope of knowledge, self-study, team spirit, and oral expression](pbl-questionnaire-superiority-six-outcomes.md) — related
-- Student responses to PBL statistics learning were positive, and more positive than responses to conventional learning — related
-- Students perceived PBL as providing significant benefits to presentation skills, teamwork, leadership and ability to use IT — related
-- [PBL participants completed problem-solving tasks cooperatively, with after-class discussion the most frequent task and up to 89% extending learning after class](pbl-task-self-reports-cooperative-problem-solving.md) — related
 - [Among newly recruited nurses, creativity scores rose from before to after a BOPPPS-PBL nursing innovation course in one uncontrolled pre-post study](boppps-pbl-course-creativity-increase.md) — a narrower finding that bears on this claim
 - [Both PBL formats improve knowledge versus conventional teaching](pbl-improves-knowledge-versus-conventional-teaching.md) — related
 - [Video-assisted PBL yields higher pediatric nursing knowledge than traditional PBL and conventional teaching](video-assisted-pbl-higher-pediatric-knowledge.md) — related
@@ -155,5 +152,4 @@ Meta-analysis of 8 RCTs (n=592), low heterogeneity (I2 =21%). Pooled odds ratio 
 - [Prevailing opinion among SCRUM pilot-group respondents was that communication skills (82%), teamwork skills (77%) and presentation skills (73%) improved after completing the course.](scrum-pilot-perceived-soft-skill-improvements.md) — related
 - [Across 82 studies and 201 outcomes, meta-analytic findings favor problem-based learning with a small pooled effect (d = 0.13)](pbl-meta-analysis-small-positive-effect-82-studies.md) — a broader claim this one bears on
 - [CBL improves medical students' clinical skills scores more than LBL (pooled SMD 1.24, 5 RCTs)](cbl-improves-clinical-skills-smd-1-24.md) — related
-- Residents report generally positive perceptions of improved PBL, especially theoretical understanding and clinical skills — related
 - [Students in CBL conditions report higher perceived improvement in clinical skills and knowledge acquisition than LBL students](cbl-self-evaluations-favor-cbl.md) — related

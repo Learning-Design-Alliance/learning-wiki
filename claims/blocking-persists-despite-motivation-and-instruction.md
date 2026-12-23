@@ -47,7 +47,7 @@ Framing of Experiment 2 reports the Experiment 1 outcome: "68% of their study se
 ## Related Claims
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — a broader claim this one bears on
-- [Learners overwhelmingly judge blocking more effective than interleaving even when their test performance favors interleaving](metacognitive-illusion-blocking-interleaving.md) — related
+- [About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance](metacognitive-illusion-blocking-interleaving.md) — related
 - [In Experiment 1, learners interleaved more only when high utility value of distinguishing was combined with instruction that differences matter, with the two factors interacting rather than showing main effects](interleaving-requires-utility-value-plus-differences-matter-instruction.md) — related
 - [In Experiment 1, the extent of informative interleaving did not correlate with category assignment performance, which the authors interpret as a utilization deficiency](spontaneous-interleaving-no-performance-correlation-exp1.md) — related
 - [Combining utility value of distinguishing with conditional knowledge fosters interleaving of confusable categories (Abel et al., 2024)](utility-value-conditional-knowledge-foster-interleaving.md) — related

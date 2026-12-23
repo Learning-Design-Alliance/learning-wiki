@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Short improv exposure (under 10 hours) produced gains consistent with meta-analytic findings that moderate drama instruction durations are most effective
-description: Short improv exposure (under 10 hours) produced gains consistent with meta-analytic findings that moderate drama instruction durations are most effective
+title: "Gains in writing length were seen with short improv exposure (under 10 hours), which the author finds consistent with meta-analytic findings on moderate drama instruction durations"
+description: "Gains in writing length were seen with short improv exposure (under 10 hours), which the author finds consistent with meta-analytic findings on moderate drama instruction durations"
 id: short-exposure-sufficient-gains
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Short improv exposure (under 10 hours) produced gains consistent with meta-analytic findings that moderate drama instruction durations are most effective
+# Gains in writing length were seen with short improv exposure (under 10 hours), which the author finds consistent with meta-analytic findings on moderate drama instruction durations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Both studies showed positive effects with relatively short improv exposure (570 minutes in Study 1, 180 minutes in Study 2), which the author notes is consistent with Podlozny's finding that drama instruction of moderate duration showed greater effects than longer exposure. [→ DeMichele 2015](#demichele-2015)
+`q2 i?` Both studies reported gains in writing length with relatively short improv exposure (570 minutes in Study 1, 180 minutes in Study 2), which the author notes is consistent with Podlozny's finding that drama instruction of moderate duration showed greater effects than longer exposure. [→ DeMichele 2015](#demichele-2015)
 
 ## Evidence
 
@@ -48,5 +48,4 @@ The author connects the dosage in both studies (570 and 180 minutes) to Podlozny
 - [Effect size of creative drama on skills varies significantly with duration of experimental application, with longer applications showing larger effects](creative-drama-duration-moderator.md) — reports the opposite
 - [Interventions lasting one to two months show the largest effect, and effects do not increase consistently with longer duration](ai-effect-duration-one-to-two-months-peak.md) — related
 - [Intervention dosage (duration, frequency, intensity) shows no consistent association with app effect sizes](app-dosage-no-consistent-association.md) — related
-- The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks — related
 - [Fluency and accuracy moved in opposite directions under drama-based instruction](fluency-accuracy-tradeoff-drama.md) — related

@@ -45,6 +45,4 @@ The article's opening characterization of CSCL, stated in the abstract as the pr
 
 
 ## Related Claims
-- CSCL relations matter in two ways: interventions informed by empirical studies can support collaboration, and CSCL environments can foster key competencies — related
-- The editors identify sequentiality of CSCL discourse — how one action takes up a previous action in online interaction — as a central, under-theorized problem — related
 - [Students enact new CSCL technologies according to communication genres of the past, producing informal rather than scholarly discourse](old-genres-shape-threaded-discussion-use.md) — related

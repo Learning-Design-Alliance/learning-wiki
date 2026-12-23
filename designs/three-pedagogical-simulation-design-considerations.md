@@ -17,7 +17,7 @@ sources:
 # Three pedagogical design considerations for physics simulations: consistent world view, multiple representations, and game for concept testing
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (2 design), `q1` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article enumerates three design insights that emerged as pushing the simulation's usefulness: (1) a simulation world view consistent with pen-and-paper representation, with velocity vectors pointing right even for negative values and clear color association for the carts; (2) a data table, scientific graphs and symbolic mathematical representations for ease of data collection and multiple representational visualizations, with symbolic hints showing "????" before collision to elicit predictive thinking; and (3) a game for simple concept testing with input fields and feedback text. The author states these insights "emerged as being able to push the effectiveness of the tool to be even more useful to students".
@@ -41,8 +41,7 @@ The article enumerates three design insights that emerged as pushing the simulat
 ### Claims
 
 - [After a guided-inquiry lesson with the collision-carts simulation, students' self-reported knowledge of the physics increased and most rated the lesson enjoyable and valuable](../claims/collision-carts-simulation-lesson-positive-student-feedback.md) [+M]
-- [Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome](../claims/students-criticize-inquiry-worksheets-low-thinking.md) [~W]
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
+- [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](../claims/students-criticize-inquiry-worksheets-low-thinking.md) [~W]
 
 ## Patterns Used
 - [Linked Multiple Representations](../patterns/linked-multiple-representations.md): the collision-carts simulation runs an animated world view of cart collisions alongside synchronized data tables, graphs, and symbolic equations, with '????' symbolic hints before each collision eliciting predictions so students translate across representations to interpret momentum and kinetic energy

@@ -17,7 +17,7 @@ sources:
 # Lumosity and Tetris game-based intervention program for preschool executive function and creativity
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The intervention used the computer games Lumosity and Tetris, implemented with the experimental group over a fixed dosage: "2 one-hour sessions per week, for approximately two months" in 16 sessions. Lumosity is described as a 'Brain Training' program measuring attention, speed, flexibility, memory and problem-solving, and Tetris as a puzzle game of arranging falling pieces. The article treats this combined game program as the experimental manipulation for improving executive functions and creativity in preschool children.
@@ -40,7 +40,6 @@ The intervention used the computer games Lumosity and Tetris, implemented with t
 - creativity (fluency, flexibility, originality)
 
 ### Claims
-- [Digital Games Improve Executive Functions Preschool](../claims/digital-games-improve-executive-functions-preschool.md) [+M]
 - [Digital Games Improve Preschool Creativity](../claims/digital-games-improve-preschool-creativity.md) [+M]
 
 ## Sequence

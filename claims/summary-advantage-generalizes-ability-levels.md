@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The summary advantage generalizes across students of varying abilities
-description: The summary advantage generalizes across students of varying abilities
+title: "The summary advantage appeared in both the higher-scoring and the lower-scoring half of students"
+description: "The summary advantage appeared in both the higher-scoring and the lower-scoring half of students"
 id: summary-advantage-generalizes-ability-levels
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The summary advantage generalizes across students of varying abilities
+# The summary advantage appeared in both the higher-scoring and the lower-scoring half of students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 1980 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The summary advantage holds for both good and poor readers; the pattern of summary versus text performance does not differ by ability level. [→ Reder 1980](#reder-1980)
+`q2 i?` The pattern of better scores after summaries than after text was the same in the higher-scoring and lower-scoring halves of the sample; reading ability was not measured separately. [→ Reder 1980](#reder-1980)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Reder, L. M., & Anderson, J. R. (1980). A comparison of texts and their summarie
 
 `q2 · i?` · `causal · r2`
 
-Subjects from Experiments 1 and 2 were split into highest- and lowest-accuracy groups and the data reanalyzed by study form; there was "no difference in pattern", and the findings "generalizes to students of varying abilities".
+Subjects from Experiments 1 and 2 were split in half on their accuracy on the same test (no separate ability measure and no test statistic is reported) and the data reanalyzed by study form; there was "no difference in pattern", and the findings "generalizes to students of varying abilities".
 
 > "We found no difference in pattern. So it seems that the findings of better performance when reading sum- maries generalizes to students of varying abilities."
 

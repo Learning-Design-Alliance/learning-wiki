@@ -45,11 +45,11 @@ Perception-of-other-groups theme from the focus groups, linked by the authors to
 
 
 ## Related Claims
-- [Perceived positive social interdependence improves significantly during team-based learning in both online and face-to-face environments, with no significant difference in overall gain between the two](ocl-non-inferior-social-interdependence-tbl.md) — related
+- [Perceived positive social interdependence rose from before to after team-based learning classes both online and face to face, with no significant difference in overall gain between the two](ocl-non-inferior-social-interdependence-tbl.md) — related
 - [Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — related
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
 - [Teachers controlled instructional content in large virtual classes by creating interactive environments through questioning, student presentations and out-of-class discussions, and by using learner-centred methods such as breakout rooms, flipped classroom and case study techniques](large-virtual-class-instructional-content-control.md) — related
 - [Students report mixed social perceptions of DPBL, with some feeling isolated and others valuing the focused learning environment](dpbl-mixed-social-perceptions-isolation-focus.md) — related
 - [Virtual-world-based teaching helped lecturers deliver courses more interactively than pure online video-based modes during the pandemic.](vw-more-interactive-than-video-only-mode.md) — related
-- [Outcome interdependence improved significantly only in the online group, while boundary and means interdependence improved significantly in both environments](outcome-interdependence-improved-only-online.md) — related
+- [Perceived outcome interdependence rose significantly within the online group but not the face-to-face group, though the gains did not differ significantly between the two](outcome-interdependence-improved-only-online.md) — related
 - [Desktop-based VR social platforms did not notably impact long-term knowledge retention in online synchronous learning](vr-social-platforms-no-longterm-retention-effect.md) — related

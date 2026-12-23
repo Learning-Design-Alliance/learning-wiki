@@ -66,6 +66,5 @@ Eleven Likert-scale usability/educational items rated 1 (extremely positive) to 
 ## Related Claims
 - [Students reported benefits across practical, cognitive, and psychological levels, with 37% citing all three](perceived-multilevel-benefits-erietta.md) — a narrower finding that bears on this claim
 - [Most residents believe additional simulated laparoscopic training would positively impact their operative autonomy, yet few practice regularly](residents-believe-simulation-improves-autonomy.md) — related
-- Nearly all surveyed students (97.5%) said they need interactive multimedia in the learning process — related
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
 - [A virtual-world pediatric dentistry simulation used as a supplement to lectures produced significantly higher knowledge scores than lectures alone](vp-simulation-knowledge-gain-pediatric-dentistry.md) — related

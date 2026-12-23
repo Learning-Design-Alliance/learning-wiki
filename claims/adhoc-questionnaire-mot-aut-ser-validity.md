@@ -46,10 +46,8 @@ The 16-item ad hoc questionnaire (5 MOT, 5 AUT, 6 SER items), validated by exper
 
 
 ## Related Claims
-- The self-assessment questionnaire measuring cognition, skill, and attitude showed good validity and reliability in this sample — related
 - [The post-study survey instrument showed high internal consistency (alpha = 0.90)](cyberagents-survey-alpha-090.md) — related
 - [The post-interaction reflection instrument showed satisfactory internal consistency (Cronbach's α = .863)](ai-reflection-instrument-alpha-863.md) — related
 - [The MAKQ dimensions show acceptable internal consistency across both studies (alphas 0.77-0.93)](makq-reliability-alphas.md) — related
 - [Flipped Classroom and badge-based gamification in a nutrition didactic unit were followed by higher post-test scores in motivation, autonomy and self-regulation among sixth-grade primary students](flipped-gamification-nutrition-unit-post-test-gains.md) — related
 - [The ad hoc pre/post questionnaire on biosphere reserves shows good internal consistency, with a Cronbach's alpha of 0.838](br-questionnaire-cronbach-alpha-0-838.md) — related
-- The Sustainability Achievement Test showed acceptable reliability and sampling adequacy (Cronbach's α = 0.866, KMO = 0.903) — related

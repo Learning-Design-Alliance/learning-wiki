@@ -47,4 +47,4 @@ The review reports a comparison of OMP writers and non-writers within the same c
 
 ## Related Claims
 - [Grading one-minute papers is associated with worse subsequent test performance, so non-grading is recommended](grading-omp-worsens-performance.md) — related
-- [One-minute paper completion increased multiple-choice test performance by a statistically significant 6.6 percent relative to the mean score](omp-increases-multiple-choice-performance.md) — related
+- [One-minute paper completion is associated with multiple-choice test scores 6.6 percent higher relative to the mean score](omp-increases-multiple-choice-performance.md) — related

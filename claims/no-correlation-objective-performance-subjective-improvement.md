@@ -45,5 +45,4 @@ Correlational analysis within the study group relating objective test performanc
 
 
 ## Related Claims
-- Most students who performed the VR cricothyrotomy subjectively reported improved speed, improved procedure, and transfer of theoretical knowledge — related
 - [Users' ratings of how effective a sign language system was for learning did not correlate significantly with their user experience ratings](no-significant-correlation-effectiveness-ux.md) — related

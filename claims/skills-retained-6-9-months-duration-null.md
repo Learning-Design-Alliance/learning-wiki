@@ -65,7 +65,7 @@ Secondary outcome (time to intubate, measured by stopwatch) in Table 2. Mean dur
 
 ## Related Claims
 - [No significant difference in acquired or retained intubation skills between residents trained on high- versus low-fidelity mannequins at any assessment point](no-fidelity-difference-intubation-skills.md) — related
-- [Overall intubation checklist scores rose significantly from baseline to post-training and 6–9-month follow-up within each training arm](overall-intubation-score-gains-within-arms.md) — related
+- [Overall ratings of intubation performance rose significantly from baseline to post-training and 6–9-month follow-up within each training arm](overall-intubation-score-gains-within-arms.md) — related
 - [In separate one-group pre-test-to-post-test comparisons, a greater number of junior pediatric residents achieved the required neonatal intubation skills immediately after simulation-based training than at baseline in both the high- and low-fidelity mannequin arms](simulation-training-improves-neonatal-intubation-skills-both-fidelities.md) — related
 - [Resuscitation skills were retained four months after training, with all residents passing the OSCE](osce-four-month-skill-retention.md) — related
 - [Simulation-trained residents scored significantly higher than conventionally trained residents at three months and one year](between-arm-competency-difference-three-months-one-year.md) — related

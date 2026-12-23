@@ -53,13 +53,13 @@ The evidence is one witness's written testimony reporting invitation counts for 
 
 ## Related Claims
 
-- [Culturally and linguistically diverse students are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — the general claim this finding bears on, with the studies behind it
+- [Culturally and linguistically diverse students, except Asian students, are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — the general claim this finding bears on, with the studies behind it
 
 - [An essay extending sociocultural theory to gifted education, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background](culturally-diverse-underrepresentation-biased-measures.md) — the general claim this finding bears on, with the studies behind it
 
 - [Traditional gifted identification tests cannot fully determine learning potential and omit classroom-learning components](traditional-identification-tests-fail-learning-potential.md) — the general claim this finding bears on, with the studies behind it
-- [Women admitted to MIT with lower SAT math scores perform as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) — related
+- [Testimony at a 1987 congressional hearing reported that women MIT admitted with lower SAT math scores did as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) — related
 - [PSAT-based National Merit scholarship selection distributes awards disproportionately to boys, with girls receiving 36 percent of scholarships](psat-national-merit-awards-skew-male.md) — related
-- [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — related
+- [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](sat-underpredicts-girls-performance.md) — related
 - [Testimony at a 1987 congressional hearing reported 1985 SAT averages in which Black women scored 43 points below Black men and 264 points below white men, which the witness called a double penalty for minority females](minority-females-doubly-penalized-on-tests.md) — related
 - [Participants are equally divided between boys and girls, but 65% of ASIMOV Prize winners are female](asimov-prize-female-winners-65-percent.md) — reports the opposite

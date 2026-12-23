@@ -41,16 +41,11 @@ Baseline comparison in the pilot quasi-experiment of 120 teachers: "no statistic
 > "Independent samples t-test results showed no statistically significant difference between the experimental group (N = 60, M = 52.9, SD = 12.39) and the control group (N = 60, M = 49.6, SD = 13.60) on pre-test scores, t(118) = 1.39, p > .008"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: the control pre-test mean is 49.6 in Table 2 but 52.9 (the experimental group's value) in the control comparison; t(118) = 2.98 is reported as p > .008 when it gives p of about .003; the post-test means give t of about 9.4, not 15.45; and the group and interaction sums of squares are about double what the cell means give (interaction F is 177.56 in the text, 117.56 in Table 3).
 
 ## Related Claims
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — related
-- [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
-- Before implementation, treatment students performed significantly below control students on the standardized reading test — reports the opposite
-- The intervention and control groups did not differ significantly in knowledge before the intervention — related
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
 - [High and low CT groups showed comparable prior coding knowledge before the AICA intervention](comparable-prior-knowledge-high-low-ct.md) — related
 - [The time × group interaction was statistically significant: knowledge gains over time were substantially greater for teachers in the DilDav experimental group than for control group teachers](dildav-pilot-time-group-interaction-knowledge-gain.md) — related
-- [Experimental and control groups were statistically equivalent on critical thinking skills at pretest](ctss-pretest-equivalence-groups.md) — related
-- [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related

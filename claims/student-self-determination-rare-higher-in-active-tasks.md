@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers gave students opportunities to determine aspects of their learning in 29 of 78 tasks, mostly minor practical choices (21 cases) rather than major learning-relevant choices. [→ Vosniadou 2024](#vosniadou-2024)
+`q2 i?` Teachers gave students opportunities to determine aspects of their learning in 29 of 107 tasks, mostly minor practical choices (21 cases) rather than major learning-relevant choices. [→ Vosniadou 2024](#vosniadou-2024)
 `q2 i?` Student self-determination was higher during Active, Constructive, and Interactive tasks compared to Passive tasks. [→ Vosniadou 2024 (2)](#vosniadou-2024-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Vosniadou, S., Bodner, E., Stephenson, H., Jeffries, D., Lawson, M. J., Darmawan
 
 `q2 · i?` · `associational · r1`
 
-Transcript analysis of student self-determination across the 78 coded tasks in 23 classrooms found opportunities in 29 tasks, with "only minor choices about their learning" in 21 cases and major learning-relevant choices in the remainder.
+Transcript analysis of student self-determination across the 107 coded tasks in 23 classrooms found opportunities in 29 tasks (the article's text says "out of the 78", but its Table 6 shows 78 tasks with no choice and 29 with some), with "only minor choices about their learning" in 21 cases and major learning-relevant choices in the remainder.
 
 > "The teachers gave the students some opportunities to determine aspects of their learning in 29 out of the 78 tasks (Table 6). In most of these cases (21) the students were allowed to make only minor choices about their learning (e.g., where to sit or with whom to work), compared to major choices that were relevant to learning (e.g., deciding the topic of their project)."
 
@@ -61,7 +61,7 @@ Cross-tabulating self-determination with teacher task engagement code (Table 6),
 > "Frequency of student self-determination was higher during Active, Constructive and Interactive tasks compared to Passive tasks."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two figures in the text contradict the tables: "29 out of the 78 tasks" should be 29 of 107 (Table 6: 78 tasks had no choice), and "85.5% of the total 38" explicit-strategy instances is 34 of 38, 89.5%, in Table 8. The quotations on the pages keep the article's wording.
 
 ## Related Claims
 - [In observed Australian secondary classrooms, only a minority of lesson tasks stimulated Constructive or Interactive engagement](paucity-constructive-interactive-lesson-tasks.md) — related

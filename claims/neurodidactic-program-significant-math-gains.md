@@ -45,7 +45,7 @@ One-group preexperimental pretest-posttest study of 128 students in four intact 
 
 
 ## Related Claims
-- [A 4C/ID-based online learning environment improves upper secondary students' research skills test scores from pretest to posttest](4cid-environment-improves-lrst-scores.md) — related
+- [Upper secondary students scored higher on a research skills test after working in a 4C/ID-based online learning environment than before it](4cid-environment-improves-lrst-scores.md) — related
 - [After the programme, the share of students at the Initial achievement level fell from 95.3% to 1.6% and 65.6% reached the Achieved level](achievement-level-shift-initial-to-achieved.md) — related
 - [Cluster-level sensitivity analyses support the programme effect, with the experimental classroom gaining more than its paired control classroom in all four schools](cluster-level-analysis-confirms-programme-effect.md) — related
 - [No significant difference was found between pretest and posttest knowledge-test scores over the 4-week period](no-significant-pretest-posttest-difference-clinical-reasoning.md) — related

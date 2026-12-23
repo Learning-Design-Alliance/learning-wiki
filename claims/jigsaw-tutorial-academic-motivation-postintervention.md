@@ -88,4 +88,3 @@ Baseline comparison before the intervention found "no significant statistical di
 - [The jigsaw group showed a statistically significant pre-to-post achievement gain, while the tutorial group's within-group gain was not statistically significant](jigsaw-within-group-achievement-gain-dental.md) — related
 - [In this study, male dental students scored slightly higher on the academic motivation scale than female students](male-higher-motivation-dental-jigsaw.md) — related
 - [Both jigsaw and traditionally taught groups showed statistically significant pre-test to post-test gains, with a larger gain in the jigsaw group](jigsaw-and-control-both-gain-significantly-pre-to-post.md) — related
-- [Students taught with jigsaw reported positive views, rating it highly effective, student-centered, and achievement-enhancing](jigsaw-opinions-erzurum-7th-grade.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Over-reliance on AI leading to superficial learning is the most frequently reported learning risk, documented in 65.52% of reviewed studies"
-description: "Over-reliance on AI leading to superficial learning is the most frequently reported learning risk, documented in 65.52% of reviewed studies"
+title: "Over-reliance on AI leading to superficial learning is the most frequently raised learning concern, in 65.52% of reviewed studies"
+description: "Over-reliance on AI leading to superficial learning is the most frequently raised learning concern, in 65.52% of reviewed studies"
 id: overreliance-superficial-learning-risk
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Over-reliance on AI leading to superficial learning is the most frequently reported learning risk, documented in 65.52% of reviewed studies
+# Over-reliance on AI leading to superficial learning is the most frequently raised learning concern, in 65.52% of reviewed studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`

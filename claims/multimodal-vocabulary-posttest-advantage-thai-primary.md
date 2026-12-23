@@ -83,7 +83,7 @@ Printed Table 3 row for the experimental group on the picture-based writing meas
 
 
 ## Related Claims
-- [Multimodal teaching produced a significant within-group receptive vocabulary gain for Thai primary EFL students (effect size 0.56) but no significant between-group advantage over regular teaching](multimodal-receptive-vocabulary-gains-thai-primary.md) — related
+- [Receptive vocabulary rose from pretest to posttest in a Thai grade 5 class taught multimodally (effect size 0.56), but the class did not score significantly higher than a regularly taught grade 6 class](multimodal-receptive-vocabulary-gains-thai-primary.md) — related
 - [Experimental-group learners' vocabulary knowledge rose significantly from pretest to posttest after storytelling instruction, measured within the experimental group](storytelling-experimental-group-prepost-vocabulary-gain.md) — a narrower finding that bears on this claim
 - [Control-group learners also improved significantly from pretest to posttest, but less than the storytelling group](control-group-significant-prepost-improvement-outperformed.md) — a narrower finding that bears on this claim
 - [A storytelling approach produced significantly higher vocabulary posttest scores than traditional instruction for young Iranian EFL learners](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — a narrower finding that bears on this claim

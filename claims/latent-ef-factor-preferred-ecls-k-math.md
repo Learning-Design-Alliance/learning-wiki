@@ -49,6 +49,4 @@ Secondary analysis of the ECLS-K: 2010, a nationally representative sample of 18
 - [Under the components model in ECLS-K, working memory is the most closely associated EF component with math, but only at time point 1 does it show a positive residual correlation beyond latent EF](working-memory-strongest-component-association-ecls-k.md) — related
 - [In a meta-analytic database of ten studies, the latent EF factor model was preferred in seven samples, with two favoring the components model and one equal](meta-analytic-replication-latent-ef-model.md) — a broader claim this one bears on
 - [Math achievement correlates more strongly with EF components than EF components correlate with each other in early childhood](math-correlates-more-with-ef-than-ef-internally.md) — related
-- Kindergarten EF is best described by a two-factor model separating inhibition from WM–flexibility — reports the opposite
-- A combined EF/ToM one-factor model fits the data poorly, supporting construct dissociation — related
 - [Inter-year stability of children's mathematics achievement increases with age in the ECLS-K, consistent with accumulating stable-factor effects](increasing-math-stability-with-age.md) — related

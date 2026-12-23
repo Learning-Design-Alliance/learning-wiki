@@ -50,4 +50,3 @@ Survey results section of the national program director survey (37 SBME programs
 - [Most neurocritical care fellowship programs create their own simulation cases and few collaborate across institutions, yet most want a shared case library](ncc-sbme-case-development-and-repository-interest.md) — related
 - [Neurocritical care simulation curricula concentrate on vascular neurology, serious illness communication, and team dynamics, with no reported simulations on healthcare disparities or implicit bias](ncc-sbme-topic-coverage-gaps.md) — related
 - [Faculty protected time, funding, and mentorship are the leading reported barriers to expanding simulation in neurocritical care fellowships](sbme-barriers-time-funding-mentorship.md) — related
-- A large majority of neurocritical care fellowship programs want to increase simulation training in their curricula — related

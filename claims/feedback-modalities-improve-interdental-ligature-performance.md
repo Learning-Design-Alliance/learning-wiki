@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All three feedback modalities (DEF, IVF, UVF) significantly improve interdental ligature performance from pre-test to post-test with no significant between-group differences at post-test
-description: All three feedback modalities (DEF, IVF, UVF) significantly improve interdental ligature performance from pre-test to post-test with no significant between-group differences at post-test
+title: "Interdental ligature performance rose significantly from pre-test to post-test in all three feedback groups (DEF, IVF, UVF), with no significant between-group differences at post-test"
+description: "Interdental ligature performance rose significantly from pre-test to post-test in all three feedback groups (DEF, IVF, UVF), with no significant between-group differences at post-test"
 id: feedback-modalities-improve-interdental-ligature-performance
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# All three feedback modalities (DEF, IVF, UVF) significantly improve interdental ligature performance from pre-test to post-test with no significant between-group differences at post-test
+# Interdental ligature performance rose significantly from pre-test to post-test in all three feedback groups (DEF, IVF, UVF), with no significant between-group differences at post-test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -47,7 +47,7 @@ Lukas B. Seifert, Carlos Herrera-Vizcaino, Philipp Herguth, Jasmina Sterz and Ro
 
 `q3 · i?` · `causal · r2`
 
-Randomized controlled study of 59 fourth-year dental students assigned to DEF, IVF or UVF. In the results, "all groups improved their performance signifi- cantly from T0 to T1 (p < 0.001)", with no significant between-group differences recorded at T1 (p = 0.84).
+Randomized controlled study of 59 fourth-year dental students assigned to DEF, IVF or UVF. In the results, "all groups improved their performance signifi- cantly from T0 to T1 (p < 0.001)", with no significant between-group differences recorded at T1 (p = 0.84). There was no group without feedback, and every group practised for another 30 minutes, so the authors note that repetition could explain the gains.
 
 > "During the study, all groups improved their performance signifi- cantly from T0 to T1 (p < 0.001). Additionally, no sig- nificant differences between groups were recorded at T1 (p = 0.84)."
 
@@ -62,9 +62,9 @@ In the same randomized study's ligature results, the "DEF group showed the bigge
 > "The DEF group showed the biggest effect size regarding the improvement from T0 to T1."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent for the venous catheter: the DEF group has the largest drop from post-test to OSCE (20.13 to 17.33, d = -1.55), yet only the smaller IVF and UVF drops are reported as significant; "no significant improvement between T1 and T2 in the UVF group (p > 0.9)" conflicts with the significant UVF deterioration T1-T2 (p = 0.042) and appears to mean T0-T2.
 
 ## Related Claims
-- [Unsupervised video feedback significantly improved execution time for the interdental ligature, with 81% of UVF students improving speed](uvf-strongest-time-improvement-interdental-ligature.md) — related
+- [Interdental ligature execution time fell significantly only in the unsupervised video feedback group, where 81% of students got faster, but the groups did not differ significantly at post-test](uvf-strongest-time-improvement-interdental-ligature.md) — related
 - [All groups showed good long-term retention of the interdental ligature, with no significant differences between post-test and six-week OSCE and significant pre-to-OSCE gains](long-term-retention-interdental-ligature-all-groups.md) — related
-- [All three feedback groups significantly improve venous catheter performance from pre-test to post-test, with DEF showing the largest effect size (dDEF = 2.75)](feedback-modalities-improve-venous-catheter-performance.md) — related
+- [Venous catheter performance rose significantly from pre-test to post-test in all three feedback groups, with the largest gain in the DEF group (dDEF = 2.75)](feedback-modalities-improve-venous-catheter-performance.md) — related

@@ -41,7 +41,7 @@ Chi-square homogeneity test comparing post-intervention low/average/high distrib
 > "after the intervention, a statistically significant difference was found between the experimental and control groups, x2(2, N ¼ 370) ¼ 6:88, p ¼:.032, Cramér’s V ¼:.14."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The experimental group's post-intervention high level is 35 (19.4%) in the text but 40 in Table 7 and in the chi-square calculation; only 40 adds up to the 185 students.
 
 ## Related Claims
 - [Geogebra-assisted instruction improves overall post-test scores on applications of derivative](geogebra-improves-overall-scores-applications-derivative.md) — related

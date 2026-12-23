@@ -57,7 +57,7 @@ Same CEQ36 comparison: the BL group indicated that "doing well on the course req
 > "Furthermore, the BL group indicated that doing well on the course required more than just a good memory (Q10, p = 0.007)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: On the Good Teaching scale the text says only Q33 survived Bonferroni correction, but Table 3 prints corrected p values of 0.004 for Q4 and 0.019 for Q20 as well as 0.033 for Q33.
 
 ## Related Claims
 - [Fourth-year ophthalmology students reported significantly greater satisfaction with Good Teaching items under blended learning than under a fully remote online flipped classroom, with the course trying to get the best out of its students remaining significant after Bonferroni correction](good-teaching-satisfaction-higher-blended-ophthalmology.md) — related

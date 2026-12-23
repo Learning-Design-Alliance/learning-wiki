@@ -42,7 +42,7 @@ Exploratory paired one-sided Wilcoxon signed-rank tests in the six-student cross
 > "Exploratory subgroup analyses across the four question categories showed nominally signiﬁcant improvements in all four domains (Figure3; allnominal p < 0.05,one-sidedWilcoxonsigned-ranktest)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 1 and 2 cannot both be right: accuracy on the two halves of the question set (DeepSeek-V3 94.2% and 88.5%; ChatGPT-4o 84.6% and 80.8%) averages well below the whole-set figures (96.2% and 92.6%).
 
 ## Related Claims
 - [DeepSeek-V3 assistance significantly improved undergraduates' art history question-answering accuracy in a randomized crossover pilot](llm-assistance-improves-art-history-accuracy-pilot.md) — related

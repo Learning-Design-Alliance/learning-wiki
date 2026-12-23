@@ -47,4 +47,3 @@ Problems in the article itself, found on checking this page against it: The abst
 ## Related Claims
 - [VR-EBTM produced greater BALPAI improvement than the comparator over four weeks in adolescent basketball players](vr-ebtm-improves-balpai-short-term.md) — related
 - [VR-EBTM produced greater improvement in composite shooting accuracy than the comparator over four weeks](vr-ebtm-improves-shooting-accuracy-short-term.md) — related
-- Adolescent athletes rated the VR-EBTM application usable, with SUS scores reported as (89.70 / 84.20) out of 100 — related

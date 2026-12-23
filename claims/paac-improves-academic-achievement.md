@@ -45,7 +45,6 @@ Sub-sample achievement testing with the WIAT-II, individually administered in 30
 
 
 ## Related Claims
-- [Baseline WIAT-III scores in math, reading, and spelling were significantly higher in A+PAAC schools than control schools](apaac-baseline-achievement-higher-intervention.md) — related
 - [A+PAAC physically active academic lessons produced no significant improvement in academic achievement over 3 years compared with control](apaac-no-academic-achievement-effect-3-year-trial.md) — related
 - [In the prior PAAC trial, a secondary analysis showed significant improvements in reading, math and spelling for students in physically active lessons but not control students](paac-secondary-analysis-academic-gains.md) — related
 - [The earlier PAAC trial observed significantly greater academic improvement in intervention students, motivating the powered A+PAAC trial](paac-prior-trial-positive-achievement-exploratory.md) — related

@@ -45,5 +45,4 @@ The brief concludes from its study that "incorporating academic learning into CT
 
 
 ## Related Claims
-- Integrating academic learning into CTE classes is challenging for educators and curriculum developers — possibly the same claim (merge candidate)
 - [Curriculum developers faced challenges infusing more math into CTE curricula](developers-challenges-infusing-math-into-cte.md) — a narrower finding that bears on this claim

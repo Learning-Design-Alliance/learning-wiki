@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2016
 sources:
   - id: lubin-2016
-    resource: "https://scholar.google.com/scholar?q=Mnemonic+Instruction+in+Science+and+Social+Studies+for+Students+with+Learning+Problems"
-    title: "Lubin, J., & Polloway, E. A. (2016). Mnemonic instruction in science and social studies for students with learning problems: A review. Learning Disabilities: A Contemporary Journal, 14(2), 207-224. https://scholar.google.com/scholar?q=Mnemonic+Instruction+in+Science+and+Social+Studies+for+Students+with+Learning+Problems"
+    resource: "https://eric.ed.gov/?id=EJ1118431"
+    title: "Lubin, J., & Polloway, E. A. (2016). Mnemonic instruction in science and social studies for students with learning problems: A review. Learning Disabilities: A Contemporary Journal, 14(2), 207-224. https://eric.ed.gov/?id=EJ1118431"
     author: "Lubin, J., & Polloway, E. A."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Lubin 2016
 
-Lubin, J., & Polloway, E. A. (2016). Mnemonic instruction in science and social studies for students with learning problems: A review. Learning Disabilities: A Contemporary Journal, 14(2), 207-224. https://scholar.google.com/scholar?q=Mnemonic+Instruction+in+Science+and+Social+Studies+for+Students+with+Learning+Problems
+Lubin, J., & Polloway, E. A. (2016). Mnemonic instruction in science and social studies for students with learning problems: A review. Learning Disabilities: A Contemporary Journal, 14(2), 207-224. https://eric.ed.gov/?id=EJ1118431
 
 `q2 · i?` · `review · r1`
 

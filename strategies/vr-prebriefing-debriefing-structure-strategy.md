@@ -17,7 +17,7 @@ sources:
 # Wrap the VR video observation in a structured 10-minute pre-briefing and 15-minute reflective debriefing following simulation standards
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The intervention positioned the 360-degree VR video as a cognitive priming and observational learning phase, bracketed by simulation-standard sessions: a 10-minute orientation to learning objectives and headset use before exposure, and a 15-minute structured debriefing afterwards using reflective questioning to connect virtual observations with clinical theory. The article states that "when VR is coupled with structured pre-briefing and debriefing sessions" it transforms from passive viewing into a rigorous pedagogical tool.
@@ -38,7 +38,6 @@ The intervention positioned the 360-degree VR video as a cognitive priming and o
 
 ## Claims
 
-- [Nursing students reported high satisfaction and acceptance of 360-degree VR, with 97.8% satisfied and 88.8% willing to repeat the experience](../claims/vr-high-satisfaction-acceptance-nursing-students.md) [+W]
 
 ## Related Strategies
 

@@ -45,7 +45,6 @@ Descriptive comparison of score ranges from the post-test frequency distribution
 
 
 ## Related Claims
-- The practical-work group's post-test scores were more homogeneous (SD 7.9) than the control group's (SD 9.5) — related
 - [The CTa module reduces the academic achievement gap between students compared with the commonly used module](cta-module-lower-achievement-gap.md) — related
 - [Providing lower-intermediate L2 learners with supplementary readings (short stories containing idioms) produces a statistically significant post-test advantage in conceptual fluency over idiom instruction alone](supplementary-readings-improve-conceptual-fluency.md) — a broader claim this one bears on
-- [The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — related
+- [Post-test scores were less spread out in an intact class taught with DCI than in a conventionally taught class, an untested difference the authors read as a narrower gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — related

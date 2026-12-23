@@ -45,4 +45,3 @@ A symposium communication by a clinical psychologist drawing on ten years of cli
 
 
 ## Related Claims
-- Mental tests are useful for appraising an individual only when the examiner can psychologize about the results and establish rapport with the subject — related

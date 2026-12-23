@@ -65,7 +65,6 @@ The same interview corpus showed that "themes concerning controlled motivation e
 
 
 ## Related Claims
-- Interviewed students reported heightened motivation, an active atmosphere, essential teacher guidance, and perceived reading and soft-skill gains, alongside competitive pressure — related
 - [Leaderboard gamification produced no significant improvement in autonomous motivation or self-efficacy](leaderboard-gamification-no-autonomous-motivation-self-efficacy-effect.md) — related
 - [Gamification shows a double-edged dynamic: controlling rewards can undermine intrinsic interest, and leaderboards cause anxiety more pronounced in undergraduates than graduate students](gamification-leaderboard-anxiety-intrinsic-motivation-tradeoff.md) — a broader claim this one bears on
 - [Internal medicine residents identified the leaderboard as the single most important motivator of participation in a gamified knowledge competition.](leaderboard-top-motivator-residents-kaizen-im.md) — related

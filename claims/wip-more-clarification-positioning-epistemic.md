@@ -43,7 +43,7 @@ Field study of 42 third-year university students randomly assigned to WIP or WOI
 > "There were significantly more occurrences of clarification statements, positioning statements and significantly fewer non-task talk in the WIP condition as compared to the WOIP condition."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics do not agree with the article's own figures: eta squared = 0.16 for types of cross-links does not follow from t(6) = 2.78 (which gives about 0.56), and the epistemic chi-square of 22.85 does not follow from the counts in Figure 1 (which give about 54.7, matching the printed Cramer's V of 0.14). Directions and significance are unaffected.
 
 ## Related Claims
 - [An individual preparation phase yields significantly more integration-oriented and conflict-oriented consensus building and less externalisation and non-task talk in the social dimension](wip-more-integration-conflict-consensus.md) — related

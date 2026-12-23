@@ -46,7 +46,7 @@ Structural path analysis of the same sample, comparing existing course sections;
 Problems in the article itself, found on checking this page against it: The motivation comparison's t and d do not fit its own means and SDs: 4.12 (0.46) against 3.58 (0.52) with 50 per group gives t of about 5.5 and d of about 1.10, not 5.01 and 1.00.
 
 ## Related Claims
-- [SEM paths: interaction positively predicts physical presence and agency, which drive intrinsic motivation and engagement, and engagement predicts learning outcomes](sem-paths-presence-motivation-engagement.md) — related
+- [In a path model of VR anatomy learning, rated interactivity predicts physical presence and agency, presence predicts intrinsic motivation and engagement, and engagement weakly predicts knowledge scores](sem-paths-presence-motivation-engagement.md) — related
 - [SEM shows perceived presence and realism are positively and significantly related to motivation (perceived value and enjoyment), supporting CAMIL](sem-presence-realism-motivation.md) — related
 - [Intrinsic value shows the most consistent associations with engagement, predicting behavioral, emotional, social, and agentic engagement but not cognitive engagement](intrinsic-value-predicts-four-engagement-dimensions.md) — related
 - [Dual Empowerment positively predicts affective, motivational, and cognitive mediating processes](dual-empowerment-predicts-psychological-mediators.md) — related

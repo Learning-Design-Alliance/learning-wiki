@@ -65,10 +65,9 @@ Meta-regression pooling all 75 effect sizes (best model F = 8.62, p = 0.000, 95%
 
 
 ## Related Claims
-- [Knowledge acquisition in RCR training benefits from individualized learning and application of ethical guidelines, and is hindered by mandatory status and purely theoretical emphasis](rcr-knowledge-moderators-individual-guidelines.md) — related
+- [Knowledge gains in RCR training were larger in courses with individual learning and applied ethical guidelines, and smaller in mandatory and purely theoretical courses](rcr-knowledge-moderators-individual-guidelines.md) — related
 - [High-school students and researchers tended to learn more from RCR training than higher-education students and non-research professionals](rcr-learner-group-differences-judgment.md) — related
 - [Not teaching ethical guidelines predicted better combined learning outcomes, while guideline coverage supported only knowledge](rcr-guideline-coverage-paradox.md) — related
 - [Repeated practice and blended learning showed no advantage in RCR course effectiveness, failing to replicate prior review findings](rcr-repetition-blended-null-results.md) — related
 - [RCR courses produce a pooled mean effect of g = 0.52, with knowledge (0.64) and behavior (0.69) outcomes showing larger average effects than judgment (0.41)](rcr-training-pooled-main-effects.md) — related
 - [Learning outcome focus significantly moderates effects: knowledge outcomes benefit more than skills, attitudes, or ethics](knowledge-outcomes-benefit-more-than-skills-ethics-attitudes.md) — related
-- A blend of learning activities works best: students find learning by doing essential but not exclusively experiential learning — related

@@ -45,10 +45,8 @@ Mixed-effects ordinal logistic regression across Tables 2–4: model 0 crude ana
 
 
 ## Related Claims
-- After adjustment for comorbid symptoms, more anxious/depressed and thought problems are associated with better, not worse, school grades — reports the opposite
 - [Aggression is not a unique predictor of preschool academic development once attention problems and social skills are controlled](aggression-not-unique-predictor-preschool-academics.md) — related
 - [Teacher-rated behavioral inattention was not uniquely predictive of any grade 1 math outcome despite significant zero-order correlations](behavioral-inattention-not-unique-predictor.md) — related
 - [Attention problems independently increase the risk of poor grades across all three academic subjects in school students aged 5–17](attention-problems-risk-school-underachievement.md) — related
-- Screen time, sleep duration, and ethnicity are not associated with grades once psychopathology and other confounders are jointly adjusted — related
 - [The negative association between childhood aggressive behavior and academic attainment attenuates to non-significance once comorbid attention problems are accounted for](aggressive-behavior-association-explained-by-attention-problems.md) — possibly the same claim (merge candidate)
 - [Attention problems from age 1½ to 10 years are negatively associated with academic attainment at the end of primary school, independent of comorbid emotional problems or aggressive behavior](attention-problems-negative-academic-attainment.md) — related

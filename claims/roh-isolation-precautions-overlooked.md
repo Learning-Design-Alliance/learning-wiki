@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Nearly all student groups failed to detect missing isolation precautions for a documented influenza infection, indicating limits of error detection in the format. [→ Hauff Vivian 2025](#hauff-vivian-2025)
+`q2 i?` Nearly all student groups failed to detect missing isolation precautions for a documented influenza infection. [→ Hauff Vivian 2025](#hauff-vivian-2025)
 
 ## Evidence
 

@@ -46,5 +46,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Students taught AI terminology with the CLIL-based chatbot system scored higher on the terminology posttest than students taught with traditional PPT materials.](chatbot-clil-higher-terminology-posttest.md) — possibly the same claim (merge candidate)
-- Non-computing students rated clarity of systematic terminology explanation and effectiveness of contextual assistance as the most important aspects of their chatbot learning experience. — related
 - [Nursing students who practiced with Termbot scored significantly higher on a medical terminology posttest than students using traditional learning methods](termbot-posttest-outperformed-traditional.md) — related

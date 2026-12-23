@@ -53,4 +53,3 @@ The one entry is Mayer's summary of five experiments, all with computer-based le
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](part-task-practice-reduces-load-for-novices.md) — related
 - [Pre-training before the animation outperformed identical training after it on pump transfer in Experiment 3](pretraining-order-effect-pump-transfer.md) — a narrower finding that bears on this claim
 - [Pre-training improved retention in Experiments 1 and 2 but not in Experiment 3](pretraining-retention-benefit-mixed-across-experiments.md) — related
-- The IVR lesson was deliberately stripped to a single medium characteristic — 3D portrayal of space — and designed to Mayer's multimedia principles to equate cognitive load with the PowerPoint condition — a narrower finding that bears on this claim

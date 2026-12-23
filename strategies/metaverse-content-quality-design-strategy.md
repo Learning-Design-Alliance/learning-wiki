@@ -45,7 +45,7 @@ The review's Content dimension synthesis concludes that 'high-quality simulation
 ## Claims
 
 - [XR-enriched simulations were the most prevalent technology in the reviewed studies (37%, n=65), with reported effectiveness in surgical, anatomical, and procedural skills development](../claims/xr-most-prevalent-technology-review.md) [+W]
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 - [Technology-enhanced simulation may result in superior retention of clinical knowledge and skills compared to traditional teaching methods alone, with durable retention for months to years](../claims/simulation-improves-knowledge-retention.md) [+W]
 - [Simulation-based training can significantly shorten learning curves for technical skills compared to traditional clinical training alone](../claims/simulation-shortens-learning-curves.md) [+W]
 - [Simulation Based Education Improves Outcomes](../claims/simulation-based-education-improves-outcomes.md) [+M]

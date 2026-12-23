@@ -15,7 +15,7 @@ sources:
     title: "Angxuan Chen, Yuang Wei, Huixiao Le, Yan Zhang. (2024). Learning-by-Teaching with ChatGPT: The Effect of Teachable ChatGPT Agent on Programming Education. arXiv. https://arxiv.org/abs/2412.15226 [doi:10.48550/arxiv.2412.15226](https://doi.org/10.48550/arxiv.2412.15226)"
     author: Angxuan Chen, Yuang Wei, Huixiao Le, Yan Zhang
     q: 2
-    i: 3
+    i: "?"
     kind: causal
     rigour: 1
   - id: angxuan-chen-2024-2
@@ -23,7 +23,7 @@ sources:
     title: "Angxuan Chen, Yuang Wei, Huixiao Le, Yan Zhang. (2024). Learning-by-Teaching with ChatGPT: The Effect of Teachable ChatGPT Agent on Programming Education. arXiv. https://arxiv.org/abs/2412.15226"
     author: Angxuan Chen, Yuang Wei, Huixiao Le, Yan Zhang
     q: 2
-    i: 3
+    i: "?"
     kind: causal
     rigour: 1
 ---
@@ -31,13 +31,13 @@ sources:
 # Teaching a ChatGPT agent yields significantly higher code clearness and readability scores than learning from online videos, but not higher code correctness
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Angxuan Chen 2024: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i3` The experimental group scored significantly higher than the control group on code clearness and readability in the pseudocode test (F = 7.39, η2 = 0.37). [→ Angxuan Chen 2024](#angxuan-chen-2024)
-`q2 i3` A second significant dimension contrast in Table 3 also favored the experimental group (F = 4.32, η2 = 0.26), though the table mislabels this row as Clearness. [→ Angxuan Chen 2024 (2)](#angxuan-chen-2024-2)
+`q2 i?` The experimental group scored significantly higher than the control group on code clearness and readability in the pseudocode test (F = 7.39, η2 = 0.37). [→ Angxuan Chen 2024](#angxuan-chen-2024)
+`q2 i?` A second significant dimension contrast in Table 3 also favored the experimental group (F = 4.32, η2 = 0.26), though the table mislabels this row as Clearness. [→ Angxuan Chen 2024 (2)](#angxuan-chen-2024-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Angxuan Chen, Yuang Wei, Huixiao Le, Yan Zhang. (2024). Learning-by-Teaching with ChatGPT: The Effect of Teachable ChatGPT Agent on Programming Education. arXiv. https://arxiv.org/abs/2412.15226 [doi:10.48550/arxiv.2412.15226](https://doi.org/10.48550/arxiv.2412.15226)
 
-`q2 · i3` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-ANCOVA on pseudocode-test scores assigned by two experienced scorers; the experimental group "scored significantly higher in code clearness and readability compared to the control group" (F = 7.39, p < 0.01, η2 = 0.37).
+ANCOVA on pseudocode-test scores assigned by two experienced scorers; the experimental group "scored significantly higher in code clearness and readability compared to the control group" (F = 7.39, p < 0.01, η2 = 0.37). The printed η2 does not follow from the printed F: with 41 students, F = 7.39 implies a partial η2 of about 0.16, so no impact is coded.
 
 > "The ANCOV A results (See Table 3) revealed that participants in the experimental group, who learned programming with the teachable agent, scored significantly higher in code clearness and readability compared to the control group, which learned through online videos (F = 7.39, p < 0.01, η2 = 0.37)."
 
@@ -55,17 +55,16 @@ ANCOVA on pseudocode-test scores assigned by two experienced scorers; the experi
 
 Angxuan Chen, Yuang Wei, Huixiao Le, Yan Zhang. (2024). Learning-by-Teaching with ChatGPT: The Effect of Teachable ChatGPT Agent on Programming Education. arXiv. https://arxiv.org/abs/2412.15226
 
-`q2 · i3` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Table 3's third scored dimension shows a significant group difference (F = 4.32, η2 = 0.26); the table labels this row Clearness, duplicating the first row's label, an apparent typo for the readability dimension described in the text.
+Table 3's third scored dimension shows a significant group difference (F = 4.32, η2 = 0.26); the table labels this row Clearness, duplicating the first row's label, an apparent typo for the readability dimension described in the text. The printed η2 does not follow from the printed F (4.32 implies about 0.10), and the unadjusted means are close (2.91 vs 2.81), so no impact is coded.
 
 > "Clearness EG 20 2.91 1.23 2.95 0.03 4.32** 0.26CG 21 2.81 0.58 2.83 0.02"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed eta squared values cannot be right: with 41 students in two groups, F = 35.54, 7.39, 4.32, 37.26 and 18.97 imply partial eta squared of about 0.48, 0.16, 0.10, 0.50 and 0.33, not the printed 0.74, 0.37, 0.26, 0.75 and 0.61.
 
 ## Related Claims
 - [Teaching a ChatGPT agent does not significantly improve code correctness compared with writing code independently from videos](chatgpt-teachable-agent-no-correctness-gain.md) — related
 - [Students who teach a ChatGPT teachable agent in natural language achieve greater knowledge gains than students who learn the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — related
 - [Teaching a ChatGPT agent does not significantly change students' test anxiety](chatgpt-teaching-test-anxiety-no-difference.md) — related
-- Learning-by-teaching with robots and teachable agents is theoretically grounded in cooperative learning mechanisms, but direct experimental evaluations in elementary STEM classrooms remain limited — related

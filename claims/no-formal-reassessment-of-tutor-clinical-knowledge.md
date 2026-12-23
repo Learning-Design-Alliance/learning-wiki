@@ -45,7 +45,6 @@ Structuring qualitative content analysis of free texts from the survey, double-c
 
 
 ## Related Claims
-- None of the participating nursing faculty received institutionally structured training in soft skills pedagogy, leaving teaching dependent on individual initiative — related
 - [Certified preceptors' open-ended feedback most frequently cited standardized teaching processes (49.0%), knowledge consolidation (46.2%), and professional recognition (37.2%), with 62.8% calling for stronger pre-assessment training](open-ended-feedback-standardization-and-training-needs.md) — related
 - [Free-text comments showed pre-programme lack of exposure to genital examinations (especially male) and post-programme positive experience, with comments about tutor quality and the experience](free-text-themes-exposure-and-tutor-quality.md) — related
 - [Most student ultrasound tutors report pre-teaching training that was provided predominantly by experienced student tutors](ultrasound-tutor-training-mainly-by-peers.md) — related

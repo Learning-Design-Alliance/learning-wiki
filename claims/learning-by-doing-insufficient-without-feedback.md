@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Short-term 'learning by doing' without timely feedback was insufficient to promote significant critical thinking development"
-description: "Short-term 'learning by doing' without timely feedback was insufficient to promote significant critical thinking development"
+title: "Design students in a short workshop without AI tools showed no significant gain in self-rated critical thinking dispositions, which the authors read as a need for timely feedback"
+description: "Design students in a short workshop without AI tools showed no significant gain in self-rated critical thinking dispositions, which the authors read as a need for timely feedback"
 id: learning-by-doing-insufficient-without-feedback
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Short-term 'learning by doing' without timely feedback was insufficient to promote significant critical thinking development
+# Design students in a short workshop without AI tools showed no significant gain in self-rated critical thinking dispositions, which the authors read as a need for timely feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The authors conclude that simply learning by doing in short-term workshops may not significantly develop critical thinking, and that a timely feedback mechanism is needed to move students from experiential activity to deep cognitive processing. [→ Jinhua Yang and Tianyue Niu 2026](#jinhua-yang-and-tianyue-niu-2026)
+`q1 i?` The control group's gain was not significant (0.81 points, p = 0.1039); the authors infer that simply learning by doing in short-term workshops may not significantly develop critical thinking, and that a timely feedback mechanism is needed to move students from experiential activity to deep cognitive processing. [→ Jinhua Yang and Tianyue Niu 2026](#jinhua-yang-and-tianyue-niu-2026)
 
 ## Evidence
 

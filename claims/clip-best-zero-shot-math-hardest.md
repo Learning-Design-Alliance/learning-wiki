@@ -49,4 +49,3 @@ Zero-shot evaluation of vision-language models on the STEM test sets (Table 2). 
 - [Zero-shot LLMs perform only marginally above random in five-class competency classification but exceed 70% accuracy on binary classification](zero-shot-llm-granularity-competency-classification.md) — related
 - [Curricular chain-of-thought prompting improves competency-classification accuracy over zero-shot, with gains concentrated in larger models, while definition-based prompting does not improve performance](curricular-cot-improves-accuracy-larger-models.md) — related
 - [Finetuning CLIP substantially boosts performance (+30 points on science and math) yet remains far below average elementary students](clip-finetuning-boost-still-below-students.md) — related
-- Zero-shot CLIP accuracy improves with model size but saturates, indicating scaling alone is insufficient — related

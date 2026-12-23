@@ -138,13 +138,11 @@ Two meta-analyses: the first (k=273 studies, N=365,915) examined the correlation
 - [GPA treatment effects among lower-achieving students were larger in schools whose peer norms supported challenge-seeking](peer-norms-sustain-mindset-gpa-effects.md) — a narrower finding that bears on this claim
 - [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](growth-mindset-achievement-correlation-weak.md) — related
 - [Mind-set interventions show weak overall effects on achievement, with some support that low-SES or academically at-risk students might benefit](mindset-intervention-effects-weak-subgroup-benefit.md) — related
-- Risk of bias was high or unclear in all included trials, but no criterion significantly moderated effects — related
 - [Growth math mindset positively predicts academic grit in primary students](growth-math-mindset-predicts-academic-grit.md) — related
 - [Math mindsets and academic grit correlate substantially with primary math achievement](mindset-grit-math-achievement-correlations.md) — related
 - [Brief online growth-mindset interventions produce modest academic gains concentrated among students at risk of underperformance](online-growth-mindset-intervention-modest-effects.md) — possibly the same claim (merge candidate)
 - [In the pilot A/B experiments, indirect framing outperformed direct framing, refuting the fixed mindset backfired for strong fixed-mindset holders, and celebrity endorsements increased adoption](ab-testing-mindset-content-findings.md) — related
 - [GMT as a standalone intervention shows small average effects that approach zero when publication bias is controlled, per the review's account of Macnamara and Burgoyne's meta-analysis](gmt-standalone-small-mixed-effects.md) — related
-- Authors with a financial interest in GMT were 2.5 times as likely to report significant effects, per the review's account of Macnamara and Burgoyne — related
 - [Fixed mindset correlates negatively with GPA among U.S. 9th-grade students (average r = −.22) in a nationally representative sample](fixed-mindset-gpa-correlation-national-sample.md) — related
 - [Effect sizes linking growth mind-set to achievement are highly heterogeneous and often nonsignificant](mindset-achievement-heterogeneity-high.md) — related
 - [The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools](growth-mindset-reduces-fixed-mindset-beliefs.md) — related
@@ -153,7 +151,6 @@ Two meta-analyses: the first (k=273 studies, N=365,915) examined the correlation
 - [Moderators of teachers' growth mindset effects include publication year, world region, publication status, dimensionality, referent, content, and study quality](teacher-growth-mindset-moderators.md) — related
 - [Teachers' growth mindset shows a small positive overall association with combined teacher, instructional, and student outcomes (r = .111)](teacher-growth-mindset-small-overall-association.md) — related
 - [Growth-mindset intervention gains varied by school context, being greatest where peer norms favored seeking challenge and in lower-achieving schools](mindset-gains-vary-school-context.md) — related
-- All included studies were rated as having some concerns regarding overall risk of bias, primarily due to absence of preregistered analysis plans — related
 - [Misalignment profiles predict growth-oriented disengagement: students can endorse self-change while withdrawing when routes are perceived as infeasible](misalignment-profiles-predict-growth-oriented-disengagement.md) — related
 - [When delivered by master's students, the intervention additionally improved growth mindsets and standardized math achievement](moma-masters-student-mindset-achievement-effects.md) — a narrower finding that bears on this claim
 - [The intervention's effect on math/science course interest and grades was tested as a main effect and as moderated by math/science identity](interest-intervention-effect-tested-main-effect-and-identity-moderation.md) — a narrower finding that bears on this claim
@@ -166,7 +163,6 @@ Two meta-analyses: the first (k=273 studies, N=365,915) examined the correlation
 - [The intervention improves focus-related mindsets, self-efficacy, and (in Study 1) emotion regulation](focus-coach-mindset-self-efficacy-emotion-regulation-gains.md) — related
 - [Prior academic achievement is the most important predictor of growth mindset intervention effectiveness on GPA.](prior-achievement-predicts-mindset-intervention-effectiveness.md) — related
 - [The growth mindset intervention had a small but statistically significant positive effect on GPA.](small-significant-gpa-effect-of-mindset-intervention.md) — a narrower finding that bears on this claim
-- Brief behavioral science interventions offer an opportunity to develop generalizable theories of treatment effect heterogeneity that whole-school reform does not — a broader claim this one bears on
 - [Changes in growth mindset predicted changes in math grades only within the intervention group (r = .171), providing indirect evidence for the mindset mechanism.](explore-your-brain-mindset-math-change-correlation.md) — related
 - [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
 - [Perseverance benefits of a mindset intervention were significant only early in a challenging task and largest for students with pre-existing fixed mindsets](intervention-perseverance-benefits-limited-to-early-questions.md) — related

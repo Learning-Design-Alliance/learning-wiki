@@ -42,9 +42,8 @@ Paired-samples t-test comparing pre-test and post-test L2-to-L1 Translation Test
 > "the two times (pre-test and post-test) of the reception tests of form-meaning link (L2TT) were significantly different, indicating a large effect size (t = 350.00, p < 0.001, d = 2.52)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Pre-post t values of 350.00 and 243.18 cannot be right for 51 students with d = 2.52 and 2.29, and Table 8 prints the receptive pre-test mean as 1.58 beside 38.64% of 30 items (11.6).
 
 ## Related Claims
-- [Audio-visual input significantly improved Thai EFL primary school students' production of form-meaning links](audio-visual-input-productive-form-meaning-gain.md) — related
+- [Thai EFL primary school students' production test scores for form-meaning links rose significantly from pre-test to post-test after audio-visual input, in one single-group pre-post study](audio-visual-input-productive-form-meaning-gain.md) — related
 - [Reception test scores of form-meaning links exceeded production test scores at both pre-test and post-test](reception-test-exceeds-production-test-form-meaning.md) — related
-- [Thai EFL primary school students reported a high overall level of agreement that audio-visual input helped them learn form-meaning links](high-overall-perception-audio-visual-input.md) — related

@@ -64,7 +64,5 @@ The same figure-based re-analysis, testing each metric separately. The comment n
 
 
 ## Related Claims
-- Kolmogorov-Smirnov tests on whole distributions of UGPA and GRE scores did not detect a change in the admitted applicant populations — reports the opposite
-- Applicants with a high physics GRE score and low GPA are admitted at nearly the same rate as applicants with a high GPA and low physics GRE score — reports the opposite
 - [The authors interpret their modeling results as evidence that rubric-based holistic review could make physics graduate admissions more equitable](rubric-holistic-review-could-increase-equity.md) — related
 - [For physics GRE scores of 900 and above, applicants from the largest or most selective universities are admitted at higher rates than applicants from smaller universities](top-scores-advantage-large-selective-applicants.md) — related

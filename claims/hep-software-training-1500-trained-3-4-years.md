@@ -71,5 +71,4 @@ The article's review of current HEP training programs (§5.1) reports this parti
 
 - [The HSF/IRIS-HEP program has trained over 1000 HEP participants with nearly 100 educators across about a dozen events](hep-training-reached-over-1000-participants.md) — related
 - [Rough estimates put the HEP community needing software training at about 10K people per year, and training is fully voluntary for mentors and participants](hep-training-scale-10k-annual-voluntary.md) — related
-- The Apptainer module reached 360 registered participants across training events between 2023 and 2025 — a narrower finding that bears on this claim
 - [Virtual training events reach more participants more equitably than in-person events, but attendance is typically only 50% of registrations](virtual-training-broader-reach-lower-attendance.md) — related

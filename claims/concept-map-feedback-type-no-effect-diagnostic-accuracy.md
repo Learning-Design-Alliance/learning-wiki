@@ -46,7 +46,5 @@ Quasi-experimental study of 130 junior and senior undergraduates randomized to f
 
 ## Related Claims
 - [Informing learners about the to-be-monitored cue before the problem-solving phase improves self-assessment accuracy compared with informing them only afterwards](inform-learners-before-problem-solving-improves-accuracy.md) — related
-- The three groups were equivalent on EPT pre-test scores before the intervention — related
-- Learners' metacognitive reading strategy type (global, problem-solving, or support) showed no statistically significant effect on reading test scores — related
 - [Informing learners about the to-be-monitored cue before problem-solving did not affect mental effort or problem-solving performance (Experiment 1)](cue-timing-no-effect-effort-performance.md) — related
 - [Second-submission accuracy on the electrical grid problem was significantly lower than first-submission accuracy, the reverse of expectations](grid-problem-second-submission-lower-accuracy.md) — related

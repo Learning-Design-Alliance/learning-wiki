@@ -49,7 +49,6 @@ Binomial GLMM pairwise comparison from a within-subject eye-tracking experiment 
 - [Reading time does not differ significantly between the Easy-to-Read format and the other text formats](e2r-reading-time-null.md) — related
 - [Easy-to-Read format produces shorter average fixation durations than both control and hard-to-read formats](e2r-shorter-fixation-durations.md) — related
 - [Hard-to-read format elevates fixation count relative to control, but E2R differences are not significant](hard-to-read-elevates-fixation-count-not-e2r.md) — related
-- [E2R effects reflect the combined format and cannot be attributed to any single visual or typographic adaptation](e2r-combined-format-attribution-limit.md) — a broader claim this one bears on
 - [Automatic word recognition frees resources for comprehension](automatic-word-recognition-frees-resources-for-comprehension.md) — a broader claim this one bears on
 - [Scaffolded Close Reading Improves Comprehension For Struggling Readers](scaffolded-close-reading-improves-comprehension-for-struggling-readers.md) — related
 - [Challenging feedback is easier to read than other tones for easy questions but converges with them at hard difficulty](challenging-tone-readability-interaction.md) — related

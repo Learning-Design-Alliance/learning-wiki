@@ -51,9 +51,7 @@ Qualitative content analysis (Table 5) of answers to why pre-service teachers ch
 - [Seniors outperformed juniors in determining taxonomy and method-technique, but not in self-efficacy or strategy determination](seniors-better-taxonomy-method-technique.md) — related
 - [Pre-service teachers struggle with instructional design and lesson planning despite existing standards and coursework](pre-service-teachers-struggle-lesson-design.md) — related
 - [Teacher efficacy underpins the ability to differentiate instruction effectively, with efficacy dependent on pedagogical content knowledge](teacher-efficacy-pck-underpin-differentiation.md) — related
-- A meta-analysis of literature and policy sources yields climate resilience education ideas groupable into content, methods, goals and actions aligned with learning objectives — related
 - [Teachers perceive WebQuests as supporting permanent learning, appeal, active participation, rehearsal, and daily-life association in mathematics](teacher-themes-webquest-benefits-math.md) — related
 - [Pre-service teachers' teaching-practice problems cluster into planning, student participation, teaching strategies, and classroom management themes](pst-practice-problems-four-themes.md) — related
 - [EIL students apply a wider range of bonding methods in practice than LBL students](eil-wider-range-bonding-methods.md) — related
-- Most surveyed pre-service teachers aim for teaching positions, especially in science or mathematics — related
 - [Most students preferred differentiated instruction in blind comparisons across understanding, participation, and connection with professional practice](students-prefer-di-blind-comparison.md) — related

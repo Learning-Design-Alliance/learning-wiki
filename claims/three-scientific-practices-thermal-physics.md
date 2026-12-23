@@ -49,4 +49,3 @@ Survey item frequencies from 59 respondents on NGSS-derived scientific practices
 - [97% of surveyed instructors teach thermal physics as a combined thermodynamics and statistical mechanics course, and most (79%) teach it in one semester](combined-one-semester-thermal-physics-norm.md) — related
 - [Most surveyed thermal physics instructors use Schroeder's An Introduction to Thermal Physics (72%), and most (74%) assume students have little to no prior exposure to thermal physics content](schroeder-text-dominance-no-prior-exposure.md) — related
 - [Upper-division thermal physics content coverage varies across institutions and, to a lesser extent, between instructors at the same institution](thermal-physics-content-variability.md) — related
-- Asking questions is a valued scientific practice: all 23 experts agreed it is a key aspect of scientific research — related

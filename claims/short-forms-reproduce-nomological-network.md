@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Short forms reproduce the nomological network of the long scales: no correlation with external student characteristics differs significantly"
-description: "Short forms reproduce the nomological network of the long scales: no correlation with external student characteristics differs significantly"
+title: "Three-item short forms closely reproduce the nomological network of the long scales: for academic anxiety no correlation with external student characteristics differs significantly, for self-concept the differences are small"
+description: "Three-item short forms closely reproduce the nomological network of the long scales: for academic anxiety no correlation with external student characteristics differs significantly, for self-concept the differences are small"
 id: short-forms-reproduce-nomological-network
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Short forms reproduce the nomological network of the long scales: no correlation with external student characteristics differs significantly
+# Three-item short forms closely reproduce the nomological network of the long scales: for academic anxiety no correlation with external student characteristics differs significantly, for self-concept the differences are small
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2017**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` For all academic anxiety domains, none of the short-form correlations with student characteristics differed significantly from the full-scale correlations (mean absolute difference .02). [→ Gogol 2014](#gogol-2014)
+`q3 i?` For all academic anxiety domains, none of the short-form correlations with student characteristics differed significantly from the full-scale correlations (mean absolute difference .02); for academic self-concept the mean absolute differences were .02 to .06, and several were significant. [→ Gogol 2014](#gogol-2014)
 
 ## Evidence
 

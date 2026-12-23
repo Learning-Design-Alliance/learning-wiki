@@ -38,7 +38,7 @@ A 35-item Likert self-report instrument developed by Loucks and colleagues withi
 ### Claims
 - [Individual teachers' concern profiles vary widely and can diverge from group trends during implementation](../claims/individual-concern-profiles-vary-widely.md) [+W]
 - [Anticipating a workshop versus having prior workshop experience differentiates teachers' concern profiles](../claims/prior-workshop-experience-differentiates-concerns.md) [+W]
-- [After a two-week SCIS workshop, participants' concerns had moved from lower-stage nonuser patterns toward higher-stage user patterns; no group went without a workshop](../claims/workshop-shifts-concerns-toward-user-profile.md) [+W]
+- [After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group](../claims/workshop-shifts-concerns-toward-user-profile.md) [+W]
 - [Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation](../claims/stages-of-concern-developmental-trend.md) [+W]
 
 ## Related Products and Programmes
@@ -84,7 +84,7 @@ The SoCQ is a Likert-type instrument developed to measure the seven hypothesized
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
 - [Individual teachers' concern profiles vary widely and can diverge from group trends during implementation](../claims/individual-concern-profiles-vary-widely.md) [+W]
 - [Anticipating a workshop versus having prior workshop experience differentiates teachers' concern profiles](../claims/prior-workshop-experience-differentiates-concerns.md) [+W]
-- [After a two-week SCIS workshop, participants' concerns had moved from lower-stage nonuser patterns toward higher-stage user patterns; no group went without a workshop](../claims/workshop-shifts-concerns-toward-user-profile.md) [+W]
+- [After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group](../claims/workshop-shifts-concerns-toward-user-profile.md) [+W]
 - [Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation](../claims/stages-of-concern-developmental-trend.md) [+W]
 
 ## Related Elements
@@ -173,7 +173,7 @@ The SoC Questionnaire is a 35-item self-report instrument for assessing individu
 ### Claims
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
 - [Individual teachers' concern profiles vary widely and can diverge from group trends during implementation](../claims/individual-concern-profiles-vary-widely.md) [+W]
-- [After a two-week SCIS workshop, participants' concerns had moved from lower-stage nonuser patterns toward higher-stage user patterns; no group went without a workshop](../claims/workshop-shifts-concerns-toward-user-profile.md) [+W]
+- [After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group](../claims/workshop-shifts-concerns-toward-user-profile.md) [+W]
 
 ## Related Elements
 

@@ -45,9 +45,6 @@ Authors' observation from the reanalysis of the Mathematica study data, where tr
 
 
 ## Related Claims
-- The zero effect of CTI programs cannot be attributed to lower participation rates, as treatment teachers participated at an equal or higher rate than control teachers — possibly the same claim (merge candidate)
-- Treatment teachers received significantly more mentors than control teachers in the CTI randomized trial — related
 - [Treatment teachers showed higher engagement in specific learning activities such as working with study groups and observing other teachers](cti-higher-engagement-learning-activities.md) — related
-- Treatment and control groups differed significantly in dosage of induction content, engagement in mentoring activities, and exposure to class observations and feedback — related
-- [Treatment teachers received more class observations and feedback from mentors than control teachers](cti-more-mentor-observations-feedback.md) — related
+- [Teachers in comprehensive induction reported more classroom observations by their mentor and more informal feedback on teaching than control teachers](cti-more-mentor-observations-feedback.md) — related
 - [Treatment teachers received significantly more intensive mentoring activities than control teachers](cti-treatment-more-intensive-mentoring.md) — related

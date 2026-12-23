@@ -47,5 +47,4 @@ Qualitative triangulation with instructor observation logs in the same N = 23 si
 ## Related Claims
 - [Classroom observations during the pilot showed students deliberately adjusting motion toward the target graph, spontaneous strategy discussions, and previously passive students becoming actively involved](missionmotion-observations-engagement.md) — related
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related
-- About 61% of observed in-class student behavior was actively seeking knowledge or asking questions — related
 - [Students in the ActivAI pilot reported high satisfaction with AI-driven personalization (M = 4.49), with lower dispersion in Civil Engineering than in Nutrition](activai-pilot-satisfaction-m449-disciplinary-variation.md) — related

@@ -45,8 +45,6 @@ Narrative review attribution: the authors cite prior work (their reference [9]) 
 
 
 ## Related Claims
-- Comic materials reduce abstraction and present text patterns sequentially through framed pictures — related
-- [In her first comic-strip narrative, a student mentioned no electricity ideas at all](no-electricity-ideas-in-first-narrative.md) — related
 - [Students express that opposite charges attract and like charges repel across multiple activity sections](opposite-attract-like-repel-student-idea.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [GAI-driven animation teaching produces a 25% increase in learning motivation](gai-animation-motivation-increase.md) — related

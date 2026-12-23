@@ -46,5 +46,5 @@ Longitudinal paired-samples results from the quasi-experimental study: methodolo
 
 ## Related Claims
 - [Sequential and concurrent approaches did not differ significantly on mathematical topic knowledge, methodological knowledge, or problem-solving skills](no-condition-differences-other-resources.md) — related
-- [Supporting resources concurrently yielded significantly higher learning gains in mathematical strategic knowledge than the sequential approach](msk-concurrent-advantage.md) — related
-- [Both approaches produced pronounced pre–post learning gains on most resources, but problem-solving skills showed small to no gains](resource-gains-pss-null.md) — related
+- [Students taught the resources concurrently had significantly higher posttest mathematical strategic knowledge, adjusted for pretest, than students in a self-chosen sequential group](msk-concurrent-advantage.md) — related
+- [Students in both the sequential and concurrent conditions scored higher at posttest than pretest on most proof-related resources, but problem-solving skills showed small to no gains](resource-gains-pss-null.md) — related

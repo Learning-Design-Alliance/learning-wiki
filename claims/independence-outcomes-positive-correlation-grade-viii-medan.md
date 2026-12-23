@@ -64,7 +64,7 @@ Pearson correlation in school B (N = 59) printed r = 0.717, "which is in the hig
 
 
 ## Related Claims
-- [Blended learning with an Edmodo-assisted scientific approach has a significant effect on grade VIII students' independence and science learning outcomes, better than conventional learning](bl-edmodo-scientific-approach-significant-effect-independence-outcomes.md) — related
+- [Grade VIII students taught with Edmodo-assisted blended learning and a scientific approach ended with higher self-rated independence and science test scores than conventionally taught classes](bl-edmodo-scientific-approach-significant-effect-independence-outcomes.md) — related
 - [Normalized gains in independence and learning outcomes are higher in the Edmodo blended-learning experiment class than the control class in both schools](edmodo-bl-n-gain-experiment-higher-than-control.md) — related
 - [High conscientiousness is associated with higher odds of a better National Residency Exam score among Romanian medical graduates](high-conscientiousness-associated-with-higher-residency-exam-odds.md) — related
 - [Mental Rotations Test scores positively correlated with post-intervention brainstem knowledge scores](mrt-correlates-post-intervention.md) — related

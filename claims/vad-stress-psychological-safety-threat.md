@@ -68,11 +68,11 @@ Participant quotation (FG 10, P 4) illustrating the emotional risk common to bot
 
 ## Related Claims
 - [All interviewed facilitators preferred video-assisted debriefing over verbal debriefing because video allowed precise, objective feedback that they felt participants accepted more readily across differences in hierarchy](facilitators-prefer-vad-objective-feedback.md) — related
-- [Most simulation participants preferred high-tech video-assisted debriefing over lower-tech VAD and verbal debriefing, mainly for its better audio/video quality and focused review](participants-prefer-high-tech-vad-debriefing.md) — related
-- [Implementing VAD raised facilitator cognitive demand, debriefing time, and attention competition with the video, with segment-search time greater in lower-tech VAD](vad-implementation-costs-facilitator-cognitive-load.md) — related
+- [The largest share of simulation participants (20 of 42) preferred high-tech video-assisted debriefing over lower-tech VAD and verbal debriefing, mainly for its better audio/video quality and focused review](participants-prefer-high-tech-vad-debriefing.md) — related
+- [Facilitators reported that video-assisted debriefing added cognitive demand and drew attention from their explanations, and participants noticed longer debriefings, especially while segments were located in lower-tech VAD](vad-implementation-costs-facilitator-cognitive-load.md) — related
 - [The outside perspective of video-assisted debriefing helped participants observe teammates and see how individual actions related to team performance, though most participants focused mainly on themselves](vad-outside-view-observational-learning.md) — related
 - [Students felt AI monitoring and judgement adds pressure, while teachers worried over-monitoring would change their own behavior and risk teacher-student trust](ai-monitoring-pressure-and-judgement-concerns.md) — related
-- [Video evidence in VAD increased participants' acceptance of feedback and its credibility, reducing disputes over whether critical observations were correct](video-evidence-increases-feedback-acceptance.md) — related
+- [Participants and facilitators felt that video evidence in VAD made feedback more credible and easier to accept, with fewer disputes over whether critical observations were correct](video-evidence-increases-feedback-acceptance.md) — related
 - [Humanlike AI co-writing (real-time suggestions and an agentic cursor) evoked feelings of surveillance, judgment and eeriness, and the moving cursor distracted writers](agentic-cursor-evokes-surveillance-and-eeriness.md) — related
 - [The authors conclude real-time AI feedback reduces extraneous cognitive load and mitigates fear of failure with expensive laboratory equipment](ai-feedback-reduces-cognitive-load-and-fear-of-failure.md) — related
 - [For some students, AI-generated feedback reduces the perceived personal risk of exposing weaknesses, functioning as a psychologically safe space for feedback seeking](ai-feedback-reduces-perceived-personal-risk.md) — related
@@ -84,7 +84,6 @@ Participant quotation (FG 10, P 4) illustrating the emotional risk common to bot
 - [Low facilitator-to-student ratios (roughly 1:6 to 1:16) are preferred in CBD- and simulation-based IPE and were associated with more interaction and feedback opportunities](low-facilitator-ratios-ipe.md) — related
 - [Residents report positive perceptions of being recorded and of video review, with discomfort typically fading](resident-perceptions-video-recording-positive.md) — related
 - [Prebrief disclosure that the manikin may die was not reported by participants as essential for psychological safety](prebrief-death-disclosure-not-essential.md) — related
-- Higher social presence tends to align with improved learning outcomes and team performance, but can distract or increase social pressure in large-scale multi-user settings — related
 - [Writing under time limitation and negative evaluation were the most salient sources of writing anxiety for control-group students](time-limit-evaluation-writing-anxiety-sources.md) — related
 - [Student teachers viewed delayed video-based feedback favorably, citing reduced anxiety and comfort, but noted technical and observational limitations](social-validity-delayed-video-feedback.md) — related
 - [Group risk-sharing removes personal humiliation and eases writing anxiety](group-credit-reduces-humiliation-anxiety.md) — related
@@ -109,14 +108,13 @@ Participant quotation (FG 10, P 4) illustrating the emotional risk common to bot
 - [Learner reactions to IVR technical aspects consume more debriefing time than in mannequin-based simulation; debriefers suggest allocating dedicated feedback channels](ivr-technical-discussions-consume-debriefing-time.md) — related
 - [Upholding professional credibility under peers' scrutiny is an enabler of agentic learning](professional-credibility-enables-agentic-learning.md) — related
 - [Uncertainty in simulation was seen to increase cognitive load but was not always viewed as aversive, offering an opportunity to learn](uncertainty-cognitive-load-and-learning-opportunity.md) — related
-- Students' lack of confidence in problem-solving skills reduces active participation in PBL — related
 - [Structured analytical (GAS) debriefing in MAES is perceived to support learning from errors without students feeling evaluated](structured-analytical-debriefing-learning-from-errors.md) — related
 - [Facilitators invest significant effort in creating a safe learning environment, viewing stress and tension as hindrances to learning](facilitators-create-safe-learning-space.md) — related
 - [Perceptions of the good-practice video were mixed, with no consensus on whether it should be shown before or after the simulation](good-practice-video-mixed-timing.md) — related
 - [Small groups of 5–6 students and the absence of grading supported communication and reduced pressure during the simulation](small-groups-no-grading-euthanasia-simulation.md) — related
 - [Students valued the uncomfortable, low-stakes bedside-assist simulation exercise as facilitating learning through stress in a realistic setting](uncomfortable-simulation-low-stakes-stress-facilitates-learning.md) — related
 - [Confidence items tied to performing in front of faculty and the possibility of making a mistake improved most between the first and second simulations](confidence-item-gains-front-of-faculty.md) — related
-- [Students experienced stress during simulation sessions from being observed and evaluated, and some expected stress to decline with repetition](sbe-observation-stress-dental-students.md) — related
+- [Dental students found being watched and evaluated during simulation stressful, and some thought the simulation could lower their stress in similar clinical situations later](sbe-observation-stress-dental-students.md) — related
 - [Residents reported discomfort being videotaped and watched in groups, and facilitators struggled to link video feedback with theoretical references](vf-real-consultations-challenges-discomfort-theory-linkage.md) — related
 - [Controlling instructional practices undermine students' motivation, whereas supportive practices are associated with better adjustment and engagement](controlling-practices-undermine-motivation.md) — a broader claim this one bears on
 - [Students experienced PAL as a comfortable, safe learning environment that lowered stress and made it easier to ask questions and make mistakes](pal-safe-comfortable-learning-environment.md) — related
@@ -129,4 +127,3 @@ Participant quotation (FG 10, P 4) illustrating the emotional risk common to bot
 - [Some students found the greater freedom and reduced teacher direction unhelpful, preferring structure, planning time or their own judgement](some-students-found-greater-writing-freedom-unhelpful.md) — related
 - [In limited-resource clinical settings, psychological safety in simulation functions as a necessary compensatory mechanism for hierarchies and risk that inhibit learner action](psychological-safety-compensatory-mechanism-simulation.md) — reports the opposite
 - [Students in the AI–VR+peer configuration more frequently described collaborative sense-making, normalization of uncertainty, and reduced emotional threat in qualitative reflections](peer-config-reflections-collaborative-sensemaking.md) — related
-- The SAM is perceived by students as contributing to a realistic environment with high satisfaction (pilot study) — related

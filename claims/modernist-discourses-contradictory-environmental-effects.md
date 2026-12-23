@@ -47,10 +47,5 @@ Theoretical argument in the 'Environmental education: the story so far' section 
 
 
 ## Related Claims
-- Deconstructing the modern metaphors of nature cultivated by modern science and industrialism is a first step toward reconstructing relationships with the earth — related
-- Premodern cultures' narratives assimilate language to the world rather than vice versa, offering environmental educators place-bound narrative strategies — related
-- The narratives of premodern mythologies and postmodern physics accept that the creation of meaning in the world is a human and communal responsibility, which modern science fails to do — related
 - [Narrative and storying genres in educational inquiry risk disempowering the very people they claim to empower](narrative-genres-may-disempower-while-claiming-empowerment.md) — related
-- Postmodern texts advance five characteristic theses against Enlightenment certainties — related
-- Language is the prime humanistic instrument, at once both the tool and the product of reason — related
 - [Exposure to the HP Learning Studio raised student awareness that spread peer-to-peer and broadened students' sense of future possibilities](learning-studio-exposure-builds-student-awareness.md) — related

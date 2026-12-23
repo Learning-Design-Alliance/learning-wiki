@@ -58,4 +58,4 @@ A semester-long (16 weeks) environmental education implementation in which pre-s
 -
 
 ## Key Sources
-- Aysegul Derman, Elvan Sahin, Esme Hacieminoglu. (2016). Does Outdoor Education Make any Difference in Environmental Literacy of Pre-service Classroom Teachers? INTERNATIONAL JOURNAL OF ENVIRONMENTAL & SCIENCE EDUCATION, 11(15), 8491-8506. http://creativecommons.org/licenses/by/4.0/
+- Aysegul Derman, Elvan Sahin, Esme Hacieminoglu. (2016). Does Outdoor Education Make any Difference in Environmental Literacy of Pre-service Classroom Teachers? INTERNATIONAL JOURNAL OF ENVIRONMENTAL & SCIENCE EDUCATION, 11(15), 8491-8506. https://eric.ed.gov/?id=EJ1118368

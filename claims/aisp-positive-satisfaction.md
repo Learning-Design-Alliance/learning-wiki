@@ -46,5 +46,3 @@ Questionnaire completed by all 14 intervention participants (100% response rate)
 
 
 ## Related Claims
-- Qualitative themes of performance, learning and interaction characterise student experience of AISP learning — related
-- GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive — related

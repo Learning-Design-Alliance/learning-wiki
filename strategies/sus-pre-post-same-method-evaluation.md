@@ -42,7 +42,7 @@ This strategy assesses whether a redesign improved usability by applying an iden
 
 - [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](../claims/ucd-redesign-significant-sus-improvement-ais.md) [+W]
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](../claims/redesign-sus-42-to-78.md) [+W]
-- [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](../claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) [+W]
+- [A User Centered Design redesign of the MTsN 33 Jakarta e-learning website averaged 82.00 on the SUS, against 48.71 for the old site](../claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) [+W]
 - [A redesign can score significantly higher on usability than the old version and still fall short of an acceptable score](../claims/marginal-sus-significant-difference-caveat.md) [~W]
 - [Redesigning Platform 1 based on established design principles produced statistically significant improvements in all measured usability areas](../claims/redesign-improves-platform-usability-significantly.md) [+W]
 

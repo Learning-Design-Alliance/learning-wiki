@@ -47,5 +47,5 @@ Cohort-based train-test split (trained on 2013–2016, tested on 2017) at BME. T
 
 ## Related Claims
 - [CatBoost achieved the best classification performance among tested algorithms for predicting course completion risk (F-measure .77, accuracy 78%, AUC .87)](catboost-best-performing-risk-classifier.md) — related
-- [Predictive models trained on one semester's offering of a course identified at-risk students in the subsequent semester with high prediction accuracy](cross-semester-at-risk-prediction-high-accuracy.md) — related
+- [At-risk prediction models trained on one semester of a course did significantly worse on the next semester (AUC 0.72 and 0.78) than models trained within it, and caught fewer than half of the students who failed](cross-semester-at-risk-prediction-high-accuracy.md) — related
 - [Machine learning methods outperformed logistic regression in classification accuracy across reviewed studies](ml-outperforms-logistic-regression-aied.md) — related

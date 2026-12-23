@@ -46,6 +46,7 @@ Most effects (68%) were measured within a day, usually immediately; the practice
 > "There were no overall differences relating to the effects less than a day (d = 0.58, SE = 0.025, N = 1,073), > 1 day and < 1 week (d = 0.59, SE = 0.057, N = 204), > 1 week and < 1 month (d = 0.56, SE = 0.058, N = 228), < 1 month and less than 6 months (d = 0.51, SE = 0.082, N = 64)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printing errors in the transfer result: the far-transfer standard error is printed as -0.002, which is impossible, and the counts (near N = 197, far N = 1,385) contradict the statement that there were few far-transfer effects, so they look swapped. The claims quote neither figure.
 
 The long-delay effects come mostly from the practice techniques, whose benefits are known to grow with delay, so this is not evidence that every technique holds up over months. Only 64 effects were measured beyond a month.
 

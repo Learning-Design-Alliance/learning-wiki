@@ -50,7 +50,5 @@ Experimental study in which eight groups of about 640 high school subjects viewe
 - [More intelligent learners benefited more than less intelligent learners from additional film examples, and supplementary instruction reduced common mistakes on difficult material](ability-moderates-example-benefits.md) — related
 - [About 80 percent of verbal test items were answered correctly by trainees who heard the best commentary without seeing the pictures](audio-only-commentary-80-percent-verbal-items.md) — related
 - [Knowledge of the correct response was the most important single factor in learning from audience-participation film segments](knowledge-of-correct-response-most-important.md) — related
-- Practice between or during film demonstrations did not aid perceptual-motor learning — related
 - [Supplementary examples in an instructional film significantly improve learning, with diminishing returns as example number increases](supplementary-examples-diminishing-returns.md) — related
-- Repeating an instructional film increases learning only up to a point — related
-- [The testing effect is driven by the covert act of retrieval rather than the outward production of a response](covert-retrieval-produces-testing-effect.md) — related
+- [Covert retrieval followed by feedback, with no overt response, is enough to produce a testing effect over restudy](covert-retrieval-produces-testing-effect.md) — related

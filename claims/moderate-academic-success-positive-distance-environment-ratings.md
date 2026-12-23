@@ -66,7 +66,5 @@ Descriptive statistics from the same survey using the 30-item DELES (range 0–1
 ## Related Claims
 - [Distance education learning environment is positively associated with academic success among medical sciences students (β = 0.233, P < 0.001; r = 0.306)](distance-learning-environment-positively-associated-academic-success.md) — related
 - [Field satisfaction is associated with higher academic success (β = 9.797, P = 0.001)](field-satisfaction-associated-academic-success.md) — related
-- Student perception, one DELES component, correlates negatively with academic success (r = -0.189), contrary to the other components — related
-- Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy — related
 - [Academic success differs by school, with medical students scoring lowest (P = 0.011)](school-differences-academic-success-medicine-lowest.md) — related
 - [Program directors' perceptions of e-learning effectiveness are moderately positive and lowest for teaching interpersonal skills](pd-perceptions-elearning-moderate-lowest-interpersonal-skills.md) — related

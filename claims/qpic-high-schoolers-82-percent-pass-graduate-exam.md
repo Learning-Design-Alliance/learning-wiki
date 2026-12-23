@@ -45,8 +45,6 @@ Pilot study results section reporting the end-of-course exam outcome for the 54-
 
 
 ## Related Claims
-- 82% of high-school participants passed the QPic end-of-training exam and 48% achieved a distinction, conditional on canary and sentinel questions — possibly the same claim (merge candidate)
 - [Quantum pictorialism instruction enabled UK high-school students to pass a graduate-level quantum computing exam](quantum-pictorialism-case-study-results.md) — possibly the same claim (merge candidate)
-- Mean post-training exam performance was above chance in the QPic cohort — a narrower finding that bears on this claim
 - [A rigorous quantum information formalism exists that requires only basic arithmetic, enabling math-light Quantum 101 courses without sacrificing rigor](arithmetic-only-qis-formalism.md) — a broader claim this one bears on
 - [Students with only high-school-level math can learn rigorous fundamentals of quantum information and computation through a pictorial formalism](high-school-math-sufficient-quantum-information-fundamentals.md) — related

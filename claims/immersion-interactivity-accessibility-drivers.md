@@ -42,7 +42,7 @@ Open-ended qualitative feedback analysis from the post-test survey. Participants
 > "Participants consistently cited three factors as most influential:"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract and the body disagree on the main results: interest 3.57 to 4.53 in the abstract against 3.08 to 4.04 in the results, and item naming 64% against 84%.
 
 ## Related Claims
 - [Open-ended reflections most often highlighted realism of the simulation (51.5%), the simulation patient's role (32.0%), and interprofessional collaboration (20.6%)](mcleims-open-ended-themes.md) — related

@@ -42,7 +42,7 @@ In the RCT, time was recorded “from picking up the first item until the studen
 > "There was a significant difference between the BPSL and the TRAD group performance time at t0, measured immediately after teaching, for both NGT (TRAD3M/6M 335±20 sec, BPSL3M/6M 294±16 sec, p<0.001) and IVC (TRAD3M/6M 657±52 sec, BPSL3M/6M 522±36 sec; p<0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says the d values 1.32/1.36 and 1.57/1.64 hold 'after 3 and 6 months', but Table 2 gives them for the assessment immediately after teaching; the follow-up values are 1.59/2.87 and 2.64/2.07.
 
 ## Related Claims
 - [Best-practice skills lab training produces significantly higher checklist performance than a “see one, do one” approach for both nasogastric tube insertion and i.v. cannulation, with large effect sizes at training and follow-up](bpsl-immediate-checklist-superiority.md) — related

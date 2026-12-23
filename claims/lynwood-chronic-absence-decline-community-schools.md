@@ -49,7 +49,6 @@ Descriptive district-level outcome reporting in a qualitative case study of one 
 - [LAUSD CCSPP community schools reduced chronic absence by approximately 9% more and improved math proficiency by approximately 10% more than comparable non-CCSPP high-need schools](ccspp-lausd-chronic-absence-math-gains.md) — related
 - [Chronic absence in West Kern Consortium schools dropped 9 percentage points from its 2021–22 peak, with large district-level reductions](west-kern-chronic-absence-reduction.md) — related
 - [After becoming community schools, 11 of 12 Lynwood elementary schools increased the percentage of students meeting or exceeding the ELA proficiency standard, and 10 did so in math.](lynwood-elementary-ela-math-proficiency-gains.md) — related
-- Chronic absence among students in foster care peaked after the pandemic, with nearly half chronically absent in 2021–22 — related
 - [More students were very chronically absent (missing 20% or more of days) and fewer students had strong attendance (under 5%) after the pandemic](very-chronic-absence-up-strong-attendance-down.md) — related
 - [CEP exposure improved daily attendance and graduation rates in new quasi-experimental studies, with effects strengthening over sustained implementation](cep-attendance-graduation-improvements.md) — related
 - [Removal of an attendance credit policy coincided with a statistically significant attendance decrease](attendance-credit-removal-decrease.md) — related

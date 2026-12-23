@@ -45,6 +45,5 @@ Qualitative thematic analysis of open-ended feedback (Table 3) from the same stu
 
 
 ## Related Claims
-- [Jigsaw learning produced significantly higher immediate total post-test scores than student-generated flip flashcard learning among Phase I MBBS students](jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) — related
-- [The jigsaw and flip flashcard groups were comparable in baseline academic performance before the intervention](comparable-baseline-formative-scores-groups.md) — related
+- [Phase I MBBS students taught by jigsaw scored significantly higher on an immediate post-test than students who made and used their own flip flashcards](jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) — related
 - [Students rated jigsaw learning more favourably than flip flashcard learning and preferred it for participation, peer teaching and conceptual understanding](jigsaw-preferred-perceptions-likert.md) — related

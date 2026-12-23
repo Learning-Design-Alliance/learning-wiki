@@ -50,7 +50,6 @@ Null correlational analysis of PSG sleep statistics against recall change rate a
 
 ## Related Claims
 - [Longer NREM periods in a short nap negatively correlate with subsequent encoding performance, possibly due to sleep inertia](nrem-percentage-negative-correlation-encoding.md) — reports the opposite
-- Percentage of stage 1 sleep positively correlates with encoding performance in an exploratory analysis — related
 - [A short pre-lesson nap improves immediate memory encoding of a biology lesson in high-school students](short-pre-lesson-nap-improves-encoding.md) — related
 - [Polysomnographic sleep parameters did not differ between afternoon- and evening-trained groups and did not correlate with memory consolidation measures](sleep-parameters-no-group-differences-no-correlations.md) — related
 - [Wake groups show greater recall-change differences between learning conditions than nap groups, driven by no-feedback items](wake-group-greater-recall-change-differences.md) — related

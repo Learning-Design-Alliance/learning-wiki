@@ -43,7 +43,7 @@ Randomized controlled study of 95 fourth-year medical students randomly allocate
 > "The post-test showed that students in the flipped classroom group had significantly higher scores in ocular trauma questions than those from the traditional lecture-based classroom (16.91 ± 1.67 vs. 14.92 ± 1.01, P = 0.01, Effect size = 1.44, Figure 2(e))."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Ocular trauma post-test statistics disagree with each other: means and SDs 16.91 ± 1.67 vs 14.92 ± 1.01 give t of about 6 and d = 1.44, but the printed t = 2.64 (df = 74), P = 0.01 implies d of about 0.6. The i3 code rests on the printed 1.44. The article also has a published erratum (Med Educ Online 2017, 22(1), 1406198).
 
 ## Related Claims
 - [Post-test scores on non-ocular trauma questions did not differ between flipped and lecture-based groups](flipped-classroom-non-ocular-trauma-scores-comparable.md) — related

@@ -63,18 +63,17 @@ writing, but now I am conﬁdent because I know I have data
 fromthecorpus."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The descriptive tables disagree: Table 3 gives the experimental group a post-test mean of 26.69 with subscores that fit 13 students, not 15, while Table 4 gives 26.80 for n = 15.
 
 ## Learner Variables
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [DCI shifted classroom engagement from passive reception to active, data-driven inquiry](dci-shifts-passive-to-active-inquiry.md) — related
+- [Observers recorded active, data-driven inquiry in a class taught with DCI, where the conventionally taught class mostly took notes and responded to the instructor](dci-shifts-passive-to-active-inquiry.md) — related
 - [DCI implementation faced technical friction from unstable connectivity and a steep corpus-literacy learning curve students experienced as increased workload](dci-implementation-barriers-friction.md) — related
-- [The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — related
+- [Post-test scores were less spread out in an intact class taught with DCI than in a conventionally taught class, an untested difference the authors read as a narrower gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — related
 - [Review-reported experiment found output performed noticing and hypothesis-testing functions but no apparent metalinguistic function in L2 writing](zhao-ping-output-functions-writing-experiment.md) — related
 - [Extensive reading reduced Japanese EFL learners' anxiety about foreign-language reading (r = .34)](er-reduced-anxiety-efl-reading-attitude.md) — related
-- WETA's motivational-affective benefits are implied but hypothesis-generating, without direct psychometric measurement — related
 - [Some students in a corpus-based (DCI) class said that having corpus data behind their word choices made them less afraid of errors and more confident](dci-corpus-data-reduces-anxiety-builds-agency.md) — possibly the same claim (merge candidate)
 - [DCI implementation faced barriers of unstable connectivity, device limitations, and an initial cognitive-load 'heaviness' requiring scaffolding](dci-implementation-barriers-friction-cognitive-load.md) — related
 - [Students in a corpus-based (DCI) class reported moving from direct translation to checking sentence patterns and collocations in the corpus](dci-lexical-sensitivity-pattern-noticing.md) — possibly the same claim (merge candidate)

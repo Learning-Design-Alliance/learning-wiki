@@ -48,6 +48,5 @@ Synthesis finding on language context and content factors. The article quotes a 
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 
 ## Related Claims
-- Observation of CLIL science lessons showed meaningful language use, teacher scaffolding, code-switching, and development of both social and academic language — related
 - [Reactive FOF is more time-consuming than proactive FOF, reducing opportunities to elaborate on preselected grammar points](reactive-fof-time-cost-fewer-opportunities.md) — related
 - [Monolingual English BERT shows only a slight advantage over multilingual BERT for English content scoring](monolingual-bert-slight-advantage-over-mbert.md) — related

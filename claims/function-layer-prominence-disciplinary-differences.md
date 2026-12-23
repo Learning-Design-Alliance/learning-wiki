@@ -48,6 +48,5 @@ Analysis of expert interview transcripts shows physicists and engineers computed
 ## Related Claims
 - [Physicists and engineers readily approximate partial derivatives numerically while mathematicians resist numerical approximation and seek symbolic functional forms](disciplinary-differences-partial-derivative-approximation.md) — possibly the same claim (merge candidate)
 - [Different disciplinary groups interpret the notation for partial derivatives differently, with physicists focusing on internal mechanics and mathematicians expecting subscript to indicate differentiation](disciplinary-notation-interpretation-differences.md) — related
-- All expert groups recognized the limit layer of Zandieh's framework by checking whether their measurement increments were sufficiently small — related
 - [Physicists and mathematicians tend to interpret the same mathematical expression differently, with physicists loading physical meaning onto symbols and mathematicians focusing on formal syntax](corinnes-shibboleth-physicist-mathematician-contrast.md) — a broader claim this one bears on
 - [Physicists load physical meaning onto symbols and interpret equations differently from mathematicians, in a context-dependent way](physicists-load-physical-meaning-onto-symbols.md) — related

@@ -53,7 +53,6 @@ Thematic analysis of student interviews on group-based learning; participants de
 - [Interpersonal skills, including communication, active listening, and gaining buy-in, are heavily emphasized by ID/ET professionals](interpersonal-skills-emphasized-by-id-et-professionals.md) — related
 - [Students enact agency toward groups by fostering relational awareness, building interpersonal relationships, holding dialogue, and seeing from other perspectives](agency-toward-groups-actions.md) — possibly the same claim (merge candidate)
 - [The authors argue academic grades are an unsuitable performance measure of EI in medical school because EI relates more to interpersonal and professional performance](grades-unsuitable-ei-measure-medical-school.md) — related
-- Students in intervention groups reported greater EI skill improvements than control students in interviews — related
 - [Simulation increases participants' empathy, communication and interpersonal skills and decreases anxiety](simulation-increases-empathy-communication-skills.md) — related
 - [Response competency is a multidimensional construct combining technical skills with psychological resilience, collaboration, leadership, communication, and professional identity](response-competency-multidimensional-construct.md) — related
 - [Panelists identified communication and relationship-building as a core collaboration domain spanning multi-modal communication, active listening, and relational trust](smh-collab-communication-relationship-domain.md) — related
@@ -61,7 +60,6 @@ Thematic analysis of student interviews on group-based learning; participants de
 - [Flexibility, openmindedness and cultural empathy show no relationship with effectiveness, stress or pro-active communication in the Barnga simulation](flexibility-openmindedness-empathy-null-barnga.md) — related
 - [Students reported gaining non-technical skills (active listening, communication, empathy, trust-building) from simulated GBV video consultations](gbv-simulation-non-technical-skills.md) — related
 - [Core concepts such as active listening and respect emerge after the lecture curriculum but decrease in prominence after the clinical skills curriculum](active-listening-respect-not-instilled.md) — related
-- The author argues empathy, in Rosenberg's sense, is a useful approach to the conflict at the heart of nuclear physics education — related
 - [Interpersonal empathy developed to a lesser extent than the other skills in the intervention](empathy-least-developed-sel-pe.md) — related
 - [Emotional literacy should be embedded across disciplines, ages, and assessments as the structural core of education, shifting from performance-based to resilience-based learning](emotional-literacy-as-structural-curriculum-core.md) — related
 - [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — related

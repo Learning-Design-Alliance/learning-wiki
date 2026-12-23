@@ -64,5 +64,4 @@ SALG survey ratings of the later modules in the same cohort: "The later Modules 
 
 
 ## Related Claims
-- In a voluntary group survey, all 12 module-activity items had a median of 4, with M5 implementation items rated highest — related
 - [Nursing students in a CoI-based blended learning group reported a higher overall student assessment of learning gains than a face-to-face control group in a sudden patient deterioration module](coi-blended-learning-higher-salg-total.md) — related

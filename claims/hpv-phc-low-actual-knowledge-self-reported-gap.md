@@ -47,5 +47,3 @@ Cross-sectional questionnaire study among public health nurses and GPs in Northe
 
 ## Related Claims
 - [PHNs and GPs used sharply different information sources on the HPV vaccine: PHNs predominantly used NIPH materials and pharmaceutical-industry information, while GPs relied on professional news journals](divergent-hpv-info-sources-phn-gp.md) — related
-- The article reports that GPs in Norway, Australia and Italy have in common weak knowledge of HPV infection and vaccination — a narrower finding that bears on this claim
-- Public health nurses knew more about HPV infection, cervical cancer and the HPV vaccine than GPs on both self-reported and actual knowledge measures — related

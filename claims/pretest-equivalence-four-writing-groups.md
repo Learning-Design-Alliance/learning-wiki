@@ -47,7 +47,4 @@ Pretest ANOVA on idea units for the argumentative paragraph prompt across the fo
 ## Related Claims
 - [Conventional and web-based delivery of prewriting strategy instruction do not differ significantly in their effect on EFL writing quantity](conventional-versus-web-based-prewriting-no-significant-difference.md) — related
 - [Hybrid delivery of prewriting strategy instruction outperforms both conventional and web-based delivery for EFL writing quantity](hybrid-prewriting-instruction-outperforms-conventional-and-web-based.md) — related
-- The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881) — related
-- The experimental and control groups were homogeneous in English proficiency before the intervention — related
 - [The four groups were equivalent in prior science knowledge before the intervention](gpa-study-pretest-equivalence.md) — related
-- The three groups were equivalent on EPT pre-test scores before the intervention — related

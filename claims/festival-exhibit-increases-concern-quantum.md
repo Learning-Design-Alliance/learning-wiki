@@ -47,5 +47,4 @@ Same pre/post festival survey (N = 812); paired t-tests on the concern composite
 ## Related Claims
 - [Visitors' subjective knowledge of quantum science and technologies rose significantly and substantially from pre-test to post-test after visiting a quantum pop-up exhibit at a music festival, in one uncontrolled pre-post study (d = 0.80).](festival-exhibit-increases-subjective-knowledge-quantum.md) — related
 - [Festival visitors' self-reported interest in quantum technologies decreased significantly from before to after visiting the exhibit in one uncontrolled pre-post study, with a medium effect size (d = 0.44).](festival-exhibit-decreases-interest-quantum.md) — related
-- Exploratory correlations show pre-visit interest strongly tracks pre-visit attitude (r = 0.52) and change in interest moderately tracks change in attitude (r = 0.37). — related
 - [Visitors' self-reported attitude towards quantum technologies rose by a significant but very small amount from pre-test to post-test in one uncontrolled pre-post study of the quantum exhibit (d = 0.08).](festival-exhibit-negligible-attitude-shift-quantum.md) — related

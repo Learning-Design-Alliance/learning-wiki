@@ -54,5 +54,5 @@ tSSNA analysis of TDC over time for three teams during 30-minute prototyping ses
 - [A temporal extraction rule classified the GENERAL INSTRUCTION -> PLANNER action pattern as Planning in the first 15 minutes but as Monitoring in the last 30 minutes](temporal-rule-planning-monitoring-distinction.md) — related
 - [Collaborative writing develops through distinct phases, is non-linear and non-cumulative, with sharing of opinions emerging in the last phase](collaborative-writing-phases-nonlinear-opinion-sharing-last.md)
 - [First-generation AR games produced strong collaboration within teams but limited or non-existent collaboration between teams](ar-gen1-strong-within-team-weak-between-team-collaboration.md) — related
-- [The prototyping exercise promoted exchange of ideas for HLC development and enhanced a shared image of the HLC among team members](prototyping-exercise-promotes-idea-exchange-shared-image.md) — related
+- [Design team members reported that a prototyping exercise promoted exchange of ideas for HLC development, and the workshop it was part of seemed to enhance a shared image of the HLC](prototyping-exercise-promotes-idea-exchange-shared-image.md) — related
 - [Requiring each discipline's contribution from the first assignment improved team cohesion and later collaboration](discipline-interaction-improved-team-cohesion.md) — related

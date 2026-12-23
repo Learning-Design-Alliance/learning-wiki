@@ -43,10 +43,10 @@ Univariate ANOVA within the MANCOVA of the quasi-experimental study: both condit
 > "Separate univariate ANOVAs on the outcome variables revealed no significant effect of the condition on the LRST posttest measure, F(1,194) = 2.45, p = 0.120."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives posttest amotivation as 2.38 in the need-supportive group and 2.18 in the baseline group, the reverse of Table 3 and of its own conclusion; the change scores the claim uses agree with Table 3.
 
 ## Related Claims
 - [Support conditions did not differ from control in learning scores within the environment](no-condition-differences-learning-scores-swlep.md) — related
-- [A 4C/ID-based online learning environment improves upper secondary students' research skills test scores from pretest to posttest](4cid-environment-improves-lrst-scores.md) — related
+- [Upper secondary students scored higher on a research skills test after working in a 4C/ID-based online learning environment than before it](4cid-environment-improves-lrst-scores.md) — related
 - [Autonomous motivation decreased and controlled motivation increased overall, with no differences between the need-supportive and baseline conditions](autonomous-controlled-motivation-unaffected.md) — related
 - [Emerging research suggests a need to integrate teachers' knowledge and skill development with instructional materials, but further evidence on the effectiveness of this approach is necessary](emerging-research-integrate-teacher-development-with-materials.md) — related

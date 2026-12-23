@@ -43,7 +43,7 @@ Posthoc moderator analysis comparing the 7 studies using the Classroom Organizat
 > "Based on the random effects analysis, differences between mean effect sizes were not statistically significant for either ICC=.05 (Qbetween = .38, df = 1, p = .54) or ICC=.10 (Qbetween = .07, df = 1, p = .54)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The conclusion that all 12 studies favoured treatment contradicts the printed effect-size range (-0.05 to 1.74). Qbetween = .07 (df 1) is printed with p = .54, the same p as for Q = .38; it would be about .79. In Table 2 the 'Other' SE (.29) does not match its z (6.36).
 
 ## Related Claims
 - [Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)](universal-classroom-management-reduces-problem-behavior.md) — a broader claim this one bears on

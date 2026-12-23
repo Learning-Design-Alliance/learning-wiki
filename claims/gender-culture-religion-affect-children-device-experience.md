@@ -46,7 +46,6 @@ Observation and focus groups with 53 third-graders (26 girls) using a tablet for
 
 
 ## Related Claims
-- Male participants were more familiar with mobile device use than female participants — related
 - [Cultural and religious traditions are the greatest reported barrier to examining patients of the opposite sex in this Jordanian cohort](cultural-religious-barrier-opposite-sex-examination.md) — related
 - [Student voices on GenAI and academic integrity are diverse, shaped by gender, academic level, discipline, psychological factors, and cultural context, though gender findings are inconsistent](diversity-student-voices-genai-integrity.md) — related
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](girls-confidence-interest-gap-self-concept-predicts-choices.md) — related

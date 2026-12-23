@@ -42,7 +42,7 @@ Domain-level OSCE analysis in the randomized trial (Table 2: device handling 0.7
 > "The only OSCE domain showing a significant between-group difference was device handling, which favored the conventional group (p = 0.04), see Table 2."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The knowledge comparison prints p = 0.35, but its means, SDs and group sizes give p of about 0.63 two-sided; the conclusion (no significant difference) is unchanged.
 
 ## Related Claims
 - [Blended teaching outperformed traditional offline teaching on every individual OSCE station, with the largest gaps in physical examination and disinfection & draping](blended-teaching-osce-item-differences.md) — reports the opposite

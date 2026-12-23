@@ -51,7 +51,6 @@ True experimental pretest-posttest control group design with 24 students (12 per
 - [The experimental group showed a statistically significant gain from pretest to post-test after personalized grammar instruction](experimental-group-pretest-posttest-gain.md) — possibly the same claim (merge candidate)
 - [The experimental and control groups did not differ significantly on the Turkish grammar pretest, establishing homogeneity before the intervention](pretest-homogeneity-personalized-turkish-groups.md) — a narrower finding that bears on this claim
 - [Grammar consciousness-raising activities produce significantly higher grammar posttest scores than deductive grammar teaching for young EFL learners](gcr-activities-significant-posttest-advantage-young-efl.md) — related
-- The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test — related
 - [Students taught with the developed exposition-text learning material scored higher on a Bahasa Indonesia achievement post-test than students taught with the ordinary book](exposition-material-higher-achievement-posttest.md) — related
 - [AI-generated corpus instruction improved EFL learners' grammatical knowledge more than traditional textbook instruction](aidc-improved-grammar-knowledge.md) — related
 - [Learning special relativity with a VR space-exploration system yields higher achievement than learning with physics textbooks](vr-spacecraft-relativity-higher-achievement-than-textbook.md) — a narrower finding that bears on this claim

@@ -45,7 +45,6 @@ Pre-post self-assessment on a 0–10 numerical rating scale (questions 1 and 28)
 
 
 ## Related Claims
-- Only 23.4% of internal medicine physicians report referring patients with suspected dental infections directly to a dentist without prescribing antibiotics or antiseptic mouthwash — related
 - [Knowledge gaps among internal medicine physicians are largest for pregnancy-related, smoking-related and radiographic periodontal knowledge](ims-largest-gaps-pregnancy-smoking-radiographic.md) — related
 - [Self-reported preparedness and familiarity rose by an average of 75% from before to after peer-led SMA clinical outcome assessment workshops among 79 Canadian clinical evaluators, in an uncontrolled pre-post survey](sma-coa-workshops-75-percent-preparedness-increase.md) — related
 - [The QPS module significantly improves interns' self-assessed knowledge efficacy, with the largest gain in hospital error reporting knowledge](qps-module-improves-knowledge-efficacy.md) — related

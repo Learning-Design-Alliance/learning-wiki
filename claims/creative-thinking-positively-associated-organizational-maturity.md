@@ -52,4 +52,3 @@ Pearson correlation analysis in the same cross-sectional study of 505 knowledge 
 - [Creative thinking is positively associated with experiential learning among knowledge management professionals](creative-thinking-positively-associated-experiential-learning.md) — related
 - [Experiential learning is strongly positively associated with organizational maturity](experiential-learning-strongly-associated-organizational-maturity.md) — related
 - [Experiential learning partially mediates the relationship between creative thinking and organizational maturity](experiential-learning-partially-mediates-creative-thinking-maturity.md) — related
-- Work experience, but not gender, education, or job category, significantly predicts organizational maturity — related

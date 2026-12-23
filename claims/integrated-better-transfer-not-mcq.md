@@ -48,7 +48,7 @@ Post-training written examination comparison between the two cohorts; equivalenc
 ## Related Claims
 - [Exam gains under the integrated model concentrated in essay, calculation, case-study, and innovative/creative questions, while multiple-choice and fill-in-the-blank performance was significantly inferior](wfc-boppps-exam-question-type-mixed-effects.md) — related
 - [A supplementary TBL class produced no significant difference in multiple-choice examination scores of factual and conceptual knowledge](supplementary-tbl-no-mcq-knowledge-difference.md) — related
-- [The transfer model's effect on problem solving was topic-specific: significant for level of sound intensity and Doppler effect but not for sound intensity](transfer-math-gains-topic-specific-sound-wave.md) — related
+- [Classes taught with the mathematics-transfer model solved problems better than conventionally taught classes on level of sound intensity and the Doppler effect, but not on sound intensity](transfer-math-gains-topic-specific-sound-wave.md) — related
 - [Worked examples were superior for near transfer, while both worked and completion training beat conventional training for far transfer in statistics](near-far-transfer-condition-effects-statistics.md) — related
 - [Jumping task based on CPS produces higher problem-solving ability than sharing task based on CPS, which in turn outperforms conventional instruction, in eighth-grade mathematics](jumping-task-cps-beats-sharing-task-cps-and-conventional.md) — related
 - [PF students outperformed direct-instruction students on conceptual understanding and transfer without compromising procedural fluency](pf-outperformed-di-variance-conceptual-transfer.md) — related

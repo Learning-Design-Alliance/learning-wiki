@@ -66,11 +66,5 @@ Fisher's LSD post hoc analysis of interaction effects in the same 2×2 ANOVA fou
 ## Related Claims
 - [Fifth-grade students taught mathematics with fine art integration achieved significantly higher scores on all four mathematics tests than students taught traditionally](fine-art-integration-improves-math-test-scores.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
-- Year 4 pupils taught two-dimensional shape properties with Logo outperformed a traditionally taught control group on the post-test — related
 - [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
-- Preschool pupils taught science and mathematics with ICT scored significantly higher than traditionally taught pupils at post-test — related
-- The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test — related
-- The achievement gain of the multimedia group was statistically significantly higher than the gain of the traditionally taught group — related
-- Pupils taught with the IWB and XERTE resource scored no better on post-tests than pupils taught traditionally — related
 - [Mathematical knowledge on the geometry ethnomathematical task did not increase significantly after the intervention](pbedm-geometry-task-no-significant-gain.md) — reports the opposite
-- [Within the control group, the change from pre-test to post-test knowledge scores was not statistically significant](dildav-pilot-control-group-no-significant-change.md) — related

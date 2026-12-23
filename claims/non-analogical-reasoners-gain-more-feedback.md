@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, especially with tutoring feedback
-description: Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, especially with tutoring feedback
+title: "Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, with a marginally larger difference under tutoring feedback"
+description: "Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, with a marginally larger difference under tutoring feedback"
 id: non-analogical-reasoners-gain-more-feedback
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, especially with tutoring feedback
+# Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, with a marginally larger difference under tutoring feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -46,6 +46,6 @@ Model M3 of the explanatory IRT analysis, comparing the two latent strategy grou
 
 ## Related Claims
 - [Latent class analysis of pretest strategy-use identifies two subgroups of children, analogical and non-analogical reasoners, of roughly equal size](lca-two-strategy-classes-analogical-reasoners.md) — related
-- [Working memory moderates feedback effects: higher working memory children gain more from tutoring feedback and no feedback, but gains in the multiple-try condition are unrelated to working memory](wm-moderates-feedback-effects-analogy.md) — related
+- [Working memory moderates feedback effects: children with higher working memory gain more with no feedback and, marginally, with tutoring feedback, but gains in the multiple-try condition are unrelated to working memory](wm-moderates-feedback-effects-analogy.md) — related
 - [Interactive tutoring feedback leads to greater progression in children's analogy solving than multiple-try feedback, which is more effective than no feedback](tutoring-feedback-greatest-analogy-gains-children.md) — related
 - [Feedback from the materials improved performance and gains persisted at posttests](tudge-study2-feedback-improves-retention.md) — related

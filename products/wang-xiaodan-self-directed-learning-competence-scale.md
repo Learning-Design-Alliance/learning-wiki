@@ -24,9 +24,9 @@ A 30-item, five-point self-report scale developed for assessing medical students
 
 ### Claims
 
-- [After one semester, blended teaching produced significant differences from traditional didactic teaching in all six SDL ability factors of medical students (p < 0.05)](../claims/blended-teaching-improves-all-six-sdl-factors.md) [+M]
+- [After one semester, medical students taught with blended teaching rated their self-directed learning ability higher than traditionally taught students on all six factors](../claims/blended-teaching-improves-all-six-sdl-factors.md) [+M]
 - [Students taught with integrated PBL and medical humanities reported significantly higher learning motivation, self-directed learning ability, and communication and expression skills than LBL students](../claims/integrated-pbl-humanities-higher-motivation-self-directed-communication.md) [+W]
-- [Interactive-type students in the blended-teaching group improved significantly in four SDL factors: setting learning goals and plans, self-monitoring and regulation, information processing, and communication and cooperation](../claims/interactive-type-eg-improved-four-sdl-factors.md) [+W]
+- [Interactive-type students in the blended-teaching group rated themselves significantly higher after the course on four self-directed learning factors: goals and plans, self-monitoring, information processing, and communication and cooperation](../claims/interactive-type-eg-improved-four-sdl-factors.md) [+W]
 
 ## Related Products and Programmes
 -

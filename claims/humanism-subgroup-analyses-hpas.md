@@ -65,6 +65,6 @@ Doctoral-degree subgroup (n = 2 control, n = 3 observation per Table 6) showed n
 
 
 ## Related Claims
-- [Emergency medicine trainees receiving a medical humanism–centered curriculum show higher posttraining humanistic competence than conventionally trained peers](humanism-centered-curriculum-higher-hpas-hsp-em-trainees.md) — a broader claim this one bears on
-- [The association between the humanism-centered approach and higher humanistic competence remains significant after adjustment for baseline characteristics](adjusted-regression-humanism-hpas-hsp.md) — a broader claim this one bears on
+- [Emergency medicine trainees who received a medical humanism–centered curriculum score higher on a humanistic-competence questionnaire after training than an earlier conventionally trained cohort](humanism-centered-curriculum-higher-hpas-hsp-em-trainees.md) — a broader claim this one bears on
+- [The association between the humanism-centered approach and higher questionnaire-rated humanistic competence remains significant after adjustment for baseline characteristics](adjusted-regression-humanism-hpas-hsp.md) — a broader claim this one bears on
 - [Humanism-centered training is associated with higher professionalism, physician–patient communication, and empathy scores than conventional training](humanism-curriculum-secondary-outcomes.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Iterative usability improvements between website versions v1.1 and v1.2 reduced task completion time and requests for help among older adult users
-description: Iterative usability improvements between website versions v1.1 and v1.2 reduced task completion time and requests for help among older adult users
+title: "Older adults testing a website version revised after usability testing completed tasks faster and asked for help less than a separate group testing the earlier version"
+description: "Older adults testing a website version revised after usability testing completed tasks faster and asked for help less than a separate group testing the earlier version"
 id: diapason-usability-iteration-reduced-time-and-help-requests
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-12-22
 sources:
   - id: cristancho-lacroix-v-2014
     resource: "https://doi.org/10.2196/resprot.3607"
@@ -21,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Iterative usability improvements between website versions v1.1 and v1.2 reduced task completion time and requests for help among older adult users
+# Older adults testing a website version revised after usability testing completed tasks faster and asked for help less than a separate group testing the earlier version
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After website improvements between the first and second usability iteration, mean task completion time fell from 1866.14 to 1042.40 seconds and group requests for help fell from 36 to 5, while total errors remained similar. [→ Cristancho-Lacroix V 2014](#cristancho-lacroix-v-2014)
+`q2 i?` The group testing the improved v1.2 had a mean task completion time of 1042.40 seconds and 5 requests for help, against 1866.14 seconds and 36 requests in the different group that tested v1.1, while total errors remained similar. [→ Cristancho-Lacroix V 2014](#cristancho-lacroix-v-2014)
 
 ## Evidence
 

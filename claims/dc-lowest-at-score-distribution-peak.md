@@ -51,7 +51,7 @@ Observed in the Sim 1 results (Figure 2 and Table 7), where the lowest DC estima
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Wolkowitz 2024 | q1 / q2 · design · r2 | i? | this claim; [Cohen's kappa exhibits a paradox in which high observed agreement yields low kappa, making](cohens-kappa-paradox-decision-consistency.md) (qualifies) |
+| Wolkowitz 2024 | q1 / q2 · design · r2 | i? | this claim; [Cohen's kappa can be low even when observed agreement is high, one reason it is not commonly used for pass/fail decision consistency](cohens-kappa-paradox-decision-consistency.md) (qualifies) |
 | Gentile 1971 | q1 · theoretical · r1 | i? | [Grade cutoffs are arbitrary because adjacent scores receiving different grades are not sig](grade-cutoffs-arbitrary-adjacent-scores.md) (supports) |
 | May 2009 | q2 · review · r2 | i? | [Reliability of state test scores is highest near cut-scores or the mean and much lower for](conditional-reliability-low-at-score-tails.md) (qualifies) |
 <!-- synthesis:end -->
@@ -61,10 +61,10 @@ Observed in the Sim 1 results (Figure 2 and Table 7), where the lowest DC estima
 ## Related Claims
 
 - [Criterion-referenced tests require empirically-based construct validation studies](criterion-referenced-tests-need-construct-validation.md) — the general claim this finding bears on, with the studies behind it
-- [The greatest differences among the three DC estimates occur when the cut score is set at the mode of a skewed score distribution](dc-estimate-differences-largest-at-mode.md) — a narrower finding that bears on this claim
+- [The greatest differences among the three DC estimates occur when the cut score is set at or near the mode of a skewed score distribution](dc-estimate-differences-largest-at-mode.md) — a narrower finding that bears on this claim
 - [For skewed datasets, W-DC and LL-DC produce similar and preferred estimates, while PS-DC diverges at high-frequency scores](dc-methods-skewed-data-w-dc-ll-dc-preferred.md) — related
 - [The LL-DC, PS-DC, and W-DC methods produce similar decision consistency estimates (within 0.044) for normally or close to normally distributed datasets](dc-methods-similar-normal-distributions.md) — related
-- [Cohen's kappa exhibits a paradox in which high observed agreement yields low kappa, making it unsuitable for pass/fail decision consistency](cohens-kappa-paradox-decision-consistency.md) — related
+- [Cohen's kappa can be low even when observed agreement is high, one reason it is not commonly used for pass/fail decision consistency](cohens-kappa-paradox-decision-consistency.md) — related
 - [Reliability of state test scores is highest near cut-scores or the mean and much lower for very high- or low-performing students](conditional-reliability-low-at-score-tails.md) — related
 - [Measurement precision is strongest for students in the middle of the Spanish score distribution, with CSEM near the 3.3 RIT target](spanish-csem-middle-deciles-most-precise.md) — related
 - [Grade cutoffs are arbitrary because adjacent scores receiving different grades are not significantly different, per the author's statistical argument](grade-cutoffs-arbitrary-adjacent-scores.md) — related

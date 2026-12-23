@@ -50,9 +50,8 @@ Qualitative synthesis of student self-reports across the included studies; the r
 ## Related Claims
 - [Qualitative interviews revealed enhanced critical appraisal skills, evidence synthesis capabilities, and professional confidence](qualitative-ebp-competency-gains.md) — related
 - [Review reports that unfolding nursing cases significantly enhanced nursing undergraduates' critical thinking compared with usual nursing cases, while meta-analytic certainty for CBL combined with other methods remains very low](cbl-unfolding-cases-critical-thinking-and-low-certainty.md) — related
-- [Thematic analysis of 14 studies of student views found creative drama produced influential outcomes across cognitive, creative/critical-thinking, learning-environment, and social-affective domains, along with negative aspects](creative-drama-thematic-outcomes-domains.md) — related
+- [In 14 studies of student views, students described benefits of creative drama for cognition, creative and critical thinking, the learning environment, and social-affective growth, along with drawbacks such as confusion and time cost](creative-drama-thematic-outcomes-domains.md) — related
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
-- Nursing students held positive attitudes toward mind mapping as a teaching method (average survey score 4.13 ± 0.73) — related
 - [Over-reliance on AI dialogue systems reduces students' critical and analytical thinking skills, especially when they become overly dependent on AI-generated content](overreliance-ai-dialogue-reduces-critical-analytical-thinking.md) — related
 - [Theory-based EBP teaching produced significant knowledge gains in two nursing studies and one medical-study summative assessment](theory-based-ebp-teaching-knowledge-gains.md) — related
 - [Simulated case studies of NMC2025 use report qualitative learning outcomes in domain content, process skills, and exposure to research knowledge](nmc2025-case-studies-qualitative-outcomes.md) — related

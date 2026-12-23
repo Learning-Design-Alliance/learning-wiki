@@ -42,8 +42,8 @@ Pretest–posttest questionnaire item I in the same quasi-experimental workshop 
 > "However, for question I, "Do you understand central venous catheterization theory?", the difference did not reach statistical significance (4.09 ± 0.46 vs. 4.18 ± 0.39, p = 0.083)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed percentage cannot be right: 3 of 33 is 9.09%, not the printed 4.52% (the claim quoting it is marked for removal).
 
 ## Related Claims
-- [A simulation workshop with a pork-based model improved anaesthesiology residents' self-perceived competency and confidence in ultrasound-guided central venous catheterization](ultrasound-cvc-workshop-confidence-competency-gains.md) — related
+- [After a simulation workshop with a pork-based model, anaesthesiology residents rated their competency and confidence in ultrasound-guided central venous catheterization higher than before](ultrasound-cvc-workshop-confidence-competency-gains.md) — related
 - [Objective scores on the core steps of ultrasound-guided CVC placement rose from 5.79 to 7.64 after the simulation workshop](ultrasound-cvc-objective-skill-score-gain.md) — related

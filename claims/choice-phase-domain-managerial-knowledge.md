@@ -47,4 +47,3 @@ Emergent thematic analysis of 15 life-grid interviews with students from upper-d
 ## Related Claims
 - [Knowledge types map onto project phases: managerial and domain knowledge during choice, domain and nature-of-science knowledge during execution, and new knowledge during deliverables](knowledge-types-map-to-project-phases.md) — a broader claim this one bears on
 - [During the project-choice phase, participants' ownership conceptions involved contributions to and emotional responses about the choice, but no instances of new understanding](choice-phase-contributions-emotional-not-understanding.md) — reports the opposite
-- [In interviews at five institutions, every interaction category and every project phase of the ownership model was identified in a majority of participant transcripts](ownership-model-maps-majority-transcripts.md) — a broader claim this one bears on

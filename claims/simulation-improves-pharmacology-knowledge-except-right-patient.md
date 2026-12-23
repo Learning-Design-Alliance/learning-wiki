@@ -42,8 +42,8 @@ Pre-post comparison using the 56-item MAP knowledge test (Cronbach's alpha = 0.8
 > "The improvement in scores was statistically significant (p < 0.001) with the exception of the “right patient” section (p = 0.972) after the training."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract and discussion give allergy verification as 44.3% to 91.8% and patient identification as 53.6% to 94.7%, but the results section gives 10.3% to 74.4% and 7.7% to 84.6% for what appear to be the same checks.
 
 ## Related Claims
-- [Hybrid simulation with role-playing improves patient identification accuracy and allergy verification among nursing students](hybrid-simulation-improves-patient-id-and-allergy-verification.md) — related
+- [Among nursing students, patient identification and allergy checks rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study](hybrid-simulation-improves-patient-id-and-allergy-verification.md) — related
 - [High-fidelity simulation improved pharmacology learning and retention compared to low-fidelity and sham groups](high-fidelity-simulation-improves-pharmacology-retention.md) — related

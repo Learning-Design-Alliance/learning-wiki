@@ -64,4 +64,3 @@ Flesch reading ease test adapted to each language, applied to sampled articles. 
 
 
 ## Related Claims
-- Among 25 medical wikis dedicated to clinical practice, 11 aimed at building an encyclopedia, five a textbook, three lessons, two oncology protocols, one a single article, and three at reporting clinical cases — related

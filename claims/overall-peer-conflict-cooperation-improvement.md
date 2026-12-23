@@ -74,10 +74,10 @@ Post-test group comparisons showed "the CG showed higher levels of comfort and m
 > "the CG showed higher levels of comfort and mutual affection at the post-test, when compared to the IG, t(204) = −1.98, p = 0.049 and t(199) = −2.07, p = 0.039, respectively."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed p values and F values do not agree: F(1,191) = 4.643 is given p = 0.003 (it is about 0.03), F(1,202) = 7.103 p = 0.0008 (about 0.008); cohesion for fourth graders is F = 4.286, η2 = 0.037 in the text and F = 6.039, η2 = 0.054 in Table 6; Table 5 shows a significant comfort effect for third graders that the text denies.
 
 ## Related Claims
-- [The Calmamente SEL program improved family-reported assertiveness in the overall elementary sample](calmamente-family-reported-assertiveness-gain.md) — related
-- [Fourth-grade program students improved in conflict, isolation, cooperation, and cohesion, while mutual affection favored the comparison group](fourth-grade-peer-relations-improvement.md) — related
+- [Family-reported assertiveness held steady in the Calmamente SEL program group while it fell in the comparison group, a small effect](calmamente-family-reported-assertiveness-gain.md) — related
+- [Fourth-grade program students' ratings of classroom conflict, isolation, cooperation and cohesion changed more favorably than the comparison group's, while mutual affection favored the comparison group](fourth-grade-peer-relations-improvement.md) — related
 - [Relationship conflict predicts lower achievement while task and process conflict predict higher achievement in team-based science courses](conflict-type-differential-achievement.md) — related
-- [Fourth-grade students gained in child-reported self-regulation and teacher-reported emotional control, but teacher-reported sociability favored the comparison group](fourth-grade-self-regulation-emotional-control-gains.md) — related
+- [Fourth-grade program students changed more favorably than the comparison group on child-reported self-regulation and teacher-reported emotional control, but teacher-reported sociability favored the comparison group](fourth-grade-self-regulation-emotional-control-gains.md) — related

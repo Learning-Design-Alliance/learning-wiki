@@ -64,10 +64,9 @@ Theoretical design conjecture PI2; the paper notes PER refers to coherence seeki
 
 
 ## Related Claims
-- [Tasks cuing students to engage with multiple representations facilitate generation and connection of ideas and establishing coherence between them](multiple-representations-facilitate-idea-generation-and-coherence.md) — related
+- [Tasks cuing students to engage with multiple representations are conjectured, on theoretical grounds, to help them generate and connect ideas and seek coherence between them](multiple-representations-facilitate-idea-generation-and-coherence.md) — related
 - [Tasks cuing students to generate mechanistic explanations invoke everyday and curricular knowledge and promote generation and connection of diverse ideas](mechanistic-explanation-cues-diverse-ideas.md) — related
-- [Tasks cuing the presence of a real-world context are more likely to invoke students' everyday and curricular knowledge and to generate and connect diverse ideas](real-world-context-cues-everyday-and-curricular-knowledge.md) — related
-- [Tasks that together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — a broader claim this one bears on
+- [Tasks cuing a real-world context are conjectured, on theoretical grounds, to be more likely to invoke students' everyday and curricular knowledge and to lead them to generate and connect diverse ideas](real-world-context-cues-everyday-and-curricular-knowledge.md) — related
+- [A theoretical argument holds that tasks which together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — a broader claim this one bears on
 - [Teachers' tendency to seek coherence between their intuitions and known correct answers was a key epistemological resource enabling their progress](coherence-seeking-epistemological-resource.md) — related
-- Michael's classroom talk shows a commitment to external coherence between intuitive physical explanation and mathematical/graphical representations — related
 - [Hybrid reasoning integrating formal and everyday/intuitive ideas appeared in 13 of 106 coded lines, mostly where connections were transparent or repeatedly stressed by the instructor](hybrid-reasoning-instructor-scaffolded.md) — related

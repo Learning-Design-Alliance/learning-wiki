@@ -40,7 +40,7 @@ The article recommends promoting students' preparation for, participation in and
 ## Claims
 
 - [Elaborated autograded quizzes with clinical contexts and constructive alignment (step II) increased medical students' pharmacotherapeutic knowledge](../claims/step-ii-quizzes-increase-pharmacotherapeutic-knowledge.md) [+W]
-- [Clinical placement experiences, including early placement and patient interactions, enhance SDL](../claims/clinical-placement-enhances-sdl.md) [+W]
+- [A scoping review links clinical placement, including early placement and contact with patients, to stronger self-directed learning](../claims/clinical-placement-enhances-sdl.md) [+W]
 - [A standardized training program significantly increases veterinary students' perceived knowledge and confidence in SBWGTT placement and POCUS pathology recognition](../claims/training-program-increases-student-knowledge-confidence-sbwgtt.md) [+W]
 
 ## Related Strategies

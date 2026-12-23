@@ -45,6 +45,6 @@ Paired-sample TOST in the 86-student repeated-measures experiment established eq
 
 
 ## Related Claims
-- [Virtual patient simulations produced educational improvements equivalent to live standardized patient simulations](virtual-patients-equivalent-to-standardized-patients.md) — related
+- [Replacing half of the live standardized patient cases with virtual patients gave improvements not significantly different from live cases alone, in a randomized trial of 55 health care providers](virtual-patients-equivalent-to-standardized-patients.md) — related
 - [Diagnostic accuracy is higher for standardized patients than for virtual patients, and the two methods were not equivalent in grading](diagnostic-accuracy-higher-sps-than-vps.md) — related
 - [Participants who experienced both modalities rated live standardized patients (3.55) and virtual patients (3.50) equally effective, with no significant difference between the two](vp-sp-equal-rated-effectiveness-cme.md) — related

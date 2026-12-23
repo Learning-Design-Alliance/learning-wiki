@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)
-description: AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)
+title: "Externalizing problems fell significantly in the preschool that used AC1 and not in the comparison preschool, but the difference between the groups was small (d = 0.24) and not significant in the pairwise contrast"
+description: "Externalizing problems fell significantly in the preschool that used AC1 and not in the comparison preschool, but the difference between the groups was small (d = 0.24) and not significant in the pairwise contrast"
 id: ac1-externalizing-problems-reduction
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)
+# Externalizing problems fell significantly in the preschool that used AC1 and not in the comparison preschool, but the difference between the groups was small (d = 0.24) and not significant in the pairwise contrast
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1` small
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Experimental-group participants obtained lower scores in the post-intervention on externalizing problems. [→ Justicia-Arráez 2021](#justicia-arraez-2021)
-`q3 i1` The between-group effect size for externalizing problems was low (d = 0.24). [→ Justicia-Arráez 2021 (2)](#justicia-arraez-2021-2)
+`q3 i1` The between-group effect size for externalizing problems was low (d = 0.24), and the pairwise contrast between groups was not significant. [→ Justicia-Arráez 2021 (2)](#justicia-arraez-2021-2)
 
 ## Evidence
 
@@ -69,5 +69,5 @@ Mann–Whitney-based between-group effect sizes showed "a low effect size for ex
 - [The intervention group showed significantly greater improvement than the control group on externalizing problems at posttest](play-program-greater-externalizing-improvement.md) — related
 - [EMT reduces parent-reported externalizing behaviors 12 months after intervention](emt-reduces-externalizing-behaviors-12-months.md) — related
 - [Group×time interactions were significant in emotion regulation, communication skills, sharing personal belongings, and solving problems, with emotion regulation and sharing personal belongings improving only in the experimental group](ac1-group-time-interaction-program-outcomes.md) — related
-- [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](ac1-trained-skills-improvement.md) — related
-- [AC1 transferred to untrained social skills, with a high effect on social interaction (d = 0.94) and medium effects on social cooperation (d = 0.68) and social independence (d = 0.73)](ac1-transfer-social-skills.md) — related
+- [Children in a preschool using AC1 scored higher than a comparison preschool on trained social-emotional skills, but had started higher, and gained significantly more only in communication and problem solving among these](ac1-trained-skills-improvement.md) — related
+- [After AC1, children in the program preschool showed more social interaction (d = 0.94) and social independence (d = 0.73) than a comparison preschool, while the group contrast for social cooperation was not significant](ac1-transfer-social-skills.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure
-description: A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure
+title: "Self-rated arousal changed over each VR exposure and was back at its earlier level after a five-minute nature video, with no comparison without the video"
+description: "Self-rated arousal changed over each VR exposure and was back at its earlier level after a five-minute nature video, with no comparison without the video"
 id: relaxation-video-restores-baseline-arousal
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Kleinbeck, C., Schieber, H., Kreimeier, J., Martin-Gomez, A., Unberath, M., and Roth, D. (2023). Injured Avatars: The Impact of Embodied Anatomies and Virtual Injuries on Well-being and Performance. IEEE Transactions on Visualization and Computer Graphics. https://doi.org/10.1109/TVCG.2023.3320224"
     author: Kleinbeck, C., Schieber, H., Kreimeier, J., Martin-Gomez, A., Unberath, M., and Roth, D.
     q: 3
-    i: 3
+    i: "?"
     kind: causal
     rigour: 2
 ---
 
-# A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure
+# Self-rated arousal changed over each VR exposure and was back at its earlier level after a five-minute nature video, with no comparison without the video
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` SAM arousal decreased significantly from before to after VR exposure, and the article attributes baseline restoration to the relaxation video. [→ Kleinbeck 2023](#kleinbeck-2023)
+`q3 i?` SAM arousal scores fell significantly from before to after VR exposure; the authors read the return to baseline before the next exposure as the effect of the relaxation video, which was not tested against a break without it. [→ Kleinbeck 2023](#kleinbeck-2023)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Kleinbeck, C., Schieber, H., Kreimeier, J., Martin-Gomez, A., Unberath, M., and Roth, D. (2023). Injured Avatars: The Impact of Embodied Anatomies and Virtual Injuries on Well-being and Performance. IEEE Transactions on Visualization and Computer Graphics. https://doi.org/10.1109/TVCG.2023.3320224
 
-`q3 · i3` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Three-way ANOVA comparing pre- and post-exposure SAM arousal across conditions in the VR study; arousal fell from M = 7.81 to M = 7.00, η2p = .469, with no main or interaction effects of Avatar Type or Injury.
+Three-way ANOVA comparing pre- and post-exposure SAM arousal across conditions in the VR study; arousal fell from M = 7.81 to M = 7.00, η2p = .469, with no main or interaction effects of Avatar Type or Injury. This effect size is for the VR exposure, not for the relaxation video, for which no test is printed.
 
 > "There was a significant main effect between measurements of Arousal before (M = 7.81, SE = .198) and after exposure (M = 7.00, SE = .223), F(1, 41) = 36.28, p =< .001, η2p = .469."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics do not agree with each other: the arousal and valence rows are swapped between Tables 1 and 2; F(1, 41) = .450 for body ownership is printed with p = .833 (it gives about .51); and F(1, 41) = 6.08 is printed with p < .001 (it gives about .02). None changes which results are significant.
 
 ## Related Claims
 - [During relaxation training, DeLight biofeedback lowered heart rate and skin conductance responses to baseline levels while graphic biofeedback did not](delight-lower-hr-and-arousal-than-graphic.md) — related

@@ -38,7 +38,7 @@ The article enumerates the prominent aspects participants agreed influenced thei
 
 ### Claims
 
-- [Multimedia treatment, prior science level, and unit pre-test level each independently influence electricity achievement, with no significant two-way or three-way interactions](../claims/treatment-science-pretest-independent-effects.md) [+W]
+- [Multimedia treatment, prior science level and unit pre-test level were each related to electricity achievement gains, with no significant two-way or three-way interactions](../claims/treatment-science-pretest-independent-effects.md) [+W]
 
 ## Related Designs
 

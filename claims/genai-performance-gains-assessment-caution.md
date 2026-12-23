@@ -46,5 +46,4 @@ Survey result on perceived academic performance (Figure 2b): "20.87% of responde
 
 ## Related Claims
 - [Male Chinese HSS students reported higher perceived GenAI gains in independent thinking, creativity and motivation, with minimal gender difference in performance](genai-gender-differences-perceived-gains.md) — related
-- Chinese HSS students report near-consensus perceived learning-efficiency gains from GenAI, largely independent of use duration and discipline — related
 - [Perceived effects of GenAI on independent thinking and creativity are polarized among Chinese HSS students, with substantial minorities reporting declines](genai-mixed-independent-thinking-creativity.md) — related

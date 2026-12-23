@@ -46,5 +46,4 @@ Descriptive results of a non-randomized pre-test/post-test quasi-experiment in w
 
 ## Related Claims
 - [Adding a competition element to LINE ChatBot conversation exercises did not significantly affect English speaking or listening performance](competition-no-effect-speaking-listening.md) — related
-- Both groups started with similar pre-test skill levels, with visibly low listening and speaking performance — related
 - [English students in one listening and speaking class rated their own critical thinking higher after voice-chatbot speaking tasks than before](vbc-significant-prepost-critical-thinking-gain.md) — related

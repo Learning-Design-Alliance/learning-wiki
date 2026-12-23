@@ -47,5 +47,3 @@ A generalization from the article's systematic survey of OPRA systems: "based on
 ## Related Claims
 - [A tradeoff exists between OPRA system flexibility and ease of use](opra-flexibility-ease-of-use-tradeoff.md) — related
 - [OPRA systems enable new forms of instructor leverage and distributed cognition beyond paper-and-pencil peer assessment](opra-new-capabilities-beyond-paper-peer-assessment.md) — related
-- No existing OPRA solution addresses all user needs — related
-- A broad spectrum of system maturity exists across OPRA systems — related

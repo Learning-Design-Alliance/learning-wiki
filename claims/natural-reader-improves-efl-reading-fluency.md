@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Natural Reader-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction"
-description: "Natural Reader-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction"
+title: "Thai EFL Grade 10 students taught with Natural Reader support scored higher on post-test English reading fluency than traditionally taught students, in a non-randomised comparison"
+description: "Thai EFL Grade 10 students taught with Natural Reader support scored higher on post-test English reading fluency than traditionally taught students, in a non-randomised comparison"
 id: natural-reader-improves-efl-reading-fluency
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Natural Reader-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction
+# Thai EFL Grade 10 students taught with Natural Reader support scored higher on post-test English reading fluency than traditionally taught students, in a non-randomised comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -45,9 +45,9 @@ One-way ANOVA comparing the Natural Reader group with the traditional control gr
 
 
 ## Related Claims
-- [Google Translate-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction](google-translate-improves-efl-reading-fluency.md) — related
+- [Thai EFL Grade 10 students taught with Google Translate support scored higher on post-test English reading fluency than traditionally taught students, in a non-randomised comparison](google-translate-improves-efl-reading-fluency.md) — related
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in reading comprehension](web-based-instruction-outperforms-traditional-reading.md) — related
 - [DR-TA through tales of virtue produced significantly higher English reading comprehension than a traditional approach in Thai seventh-grade students](dr-ta-higher-english-reading-comprehension-than-traditional.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — a broader claim this one bears on
-- [Both TTS tools outperform traditional instruction while Google Translate and Natural Reader do not differ significantly in reading fluency outcomes](tts-outperforms-traditional-but-tts-groups-equivalent.md) — related
+- [Groups taught with Google Translate or Natural Reader both scored higher in reading fluency than a traditionally taught group and did not differ significantly from each other, in a non-randomised comparison](tts-outperforms-traditional-but-tts-groups-equivalent.md) — related
 - [All three instructional groups showed significant pre-to-post reading fluency gains, largest under Natural Reader and smallest under traditional instruction](within-group-reading-fluency-gains-three-groups.md) — a broader claim this one bears on

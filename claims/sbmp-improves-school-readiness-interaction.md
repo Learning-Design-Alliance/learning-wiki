@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An eight-week school-based mindfulness program improves child-assessed school readiness in preschool children, with a significant Group × Time interaction (ηp2 = .342)
-description: An eight-week school-based mindfulness program improves child-assessed school readiness in preschool children, with a significant Group × Time interaction (ηp2 = .342)
+title: "Preschool classes given an eight-week school-based mindfulness program gained more in child-assessed school readiness than a comparison class (Group × Time ηp2 = .342)"
+description: "Preschool classes given an eight-week school-based mindfulness program gained more in child-assessed school readiness than a comparison class (Group × Time ηp2 = .342)"
 id: sbmp-improves-school-readiness-interaction
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# An eight-week school-based mindfulness program improves child-assessed school readiness in preschool children, with a significant Group × Time interaction (ηp2 = .342)
+# Preschool classes given an eight-week school-based mindfulness program gained more in child-assessed school readiness than a comparison class (Group × Time ηp2 = .342)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3` · `i3` large

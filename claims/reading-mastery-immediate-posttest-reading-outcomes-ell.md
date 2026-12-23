@@ -47,8 +47,6 @@ WWC calculations for the Gunn et al. (2000) randomized controlled trial ELL subs
 ## Related Claims
 - [One year after the intervention, Reading Mastery showed a statistically significant effect on word attack for English language learners, with positive but non-significant differences on other reading measures](reading-mastery-followup-word-attack-significant-ell.md) — related
 - [In the Vaughn, Cirino, et al. (2006) trial, no reading measure reached statistical significance, but five of seven effect sizes were substantively important](enhanced-proactive-reading-cirino-substantively-important-nonsignificant.md) — related
-- Students in the Readable English intervention group showed significant improvements in reading fluency and comprehension compared to the control group — related
-- TRI shows an average effect size of +0.51 on Woodcock reading outcomes across two studies — related
 - [Supplemental first-grade interventions for ELLs improved phonological and word-level skills but not comprehension, with comprehension gains emerging at one-year follow-up](ell-early-reading-intervention-word-level-gains.md) — related
 - [No statistically significant group differences on untimed word reading, word attack, or passage comprehension measures, though a small effect favored treatment on passage comprehension](no-significant-untimed-reading-measure-differences.md) — related
 - [A decade after remediation, differences on other reading and spelling measures did not reach statistical significance, with small to negligible effect sizes](nonsignificant-long-term-reading-spelling-measures.md) — related

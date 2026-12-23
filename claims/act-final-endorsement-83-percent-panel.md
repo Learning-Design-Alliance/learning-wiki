@@ -45,4 +45,3 @@ Consensus voting phase reported in Results: after the meeting, documents with up
 
 
 ## Related Claims
-- A Delphi expert panel finalized 72 clinical competencies for alcohol care teams, aligned to eight core service descriptors — related

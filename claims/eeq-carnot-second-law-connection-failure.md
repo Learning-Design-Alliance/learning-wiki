@@ -49,7 +49,6 @@ Aggregate written EEQ pretest data from five semesters at School 1 and one at Sc
 ## Related Claims
 - [On the finite-reservoirs homework question, only 12 of 25 students answered all parts correctly, and some students who identified the Carnot engine still failed to use ΔSuni = 0](frq-finite-reservoirs-carnot-disconnect.md) — related
 - [Some upper-division students struggle to apply the state function property of entropy to cyclic processes, requiring instructor intervention to conclude that entropy change over a cycle is zero](state-function-entropy-cycles-struggle.md) — related
-- EEQ response patterns are statistically similar between two institutions on three of four sub-questions, but differ significantly on the Carnot working-substance question — related
 - [Authors report that participants seem to have better understood the laws of thermodynamics after the game](participants-better-understand-thermodynamics.md) — related
 - [After traditional lecture-based instruction, only upper-level students reach 50% or more correct responses on cyclic-process heat and work questions, while most students answer internal energy questions correctly](cyclic-process-q-w-correct-rates-by-level.md) — related
 - [Upper-level students more often than introductory students expect entropy to increase in reversible cyclic processes, despite entropy being a state variable](entropy-increase-expectation-cyclic-processes.md) — related

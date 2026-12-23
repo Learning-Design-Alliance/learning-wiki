@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Structured trauma resuscitation team training augmented by simulation improved teamwork domain ratings and reduced time to CT scanner, intubation, and operating room
-description: Structured trauma resuscitation team training augmented by simulation improved teamwork domain ratings and reduced time to CT scanner, intubation, and operating room
+title: "After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before"
+description: "After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before"
 id: simulation-augmented-team-training-improves-trauma-care-efficiency
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Structured trauma resuscitation team training augmented by simulation improved teamwork domain ratings and reduced time to CT scanner, intubation, and operating room
+# After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
@@ -74,5 +74,5 @@ Uncontrolled before-and-after study of 114 trauma team members (28 surgery resid
 - [Higher TEAM global ratings are associated with shorter cumulative no-flow time during mechanical CPR deployment in real-world resuscitations](team-global-rating-shorter-mcpr-no-flow-time.md) — related
 - [Leadership is the only TEAM subdimension significantly associated with cumulative no-flow time during MCPR deployment](leadership-only-team-subdimension-associated-no-flow.md) — related
 - [Strong leadership and teamwork improve processes of care in trauma resuscitation, including completion of primary and secondary surveys](leadership-improves-trauma-resuscitation-processes.md) — related
-- [Subdimensions deep look, personal development and effective communication improve, but the teamwork subdimension shows no significant change](teamwork-subdimension-no-significant-change.md) — related
+- [After a year-long accompaniment course students rated their deep look, personal development and effective communication higher than before it, but their teamwork self-ratings did not change significantly](teamwork-subdimension-no-significant-change.md) — related
 - [All five self-rated T-TPQ domain scores rose from pre-test to post-test after the workshop in a single-group pre-post study, with the largest gains in mutual support, communication and situation monitoring and the smallest in team structure](t-tpq-domain-pattern-after-workshop.md) — related

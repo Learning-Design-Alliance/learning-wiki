@@ -72,12 +72,11 @@ Descriptive comparison of weighted bias indicators showed men's and women's bias
 - [Older age groups overestimate their mathematical and reading competence more than younger age groups, but this may reflect performance differences](age-increased-overestimation-competence-adults.md) — related
 - [Older age groups report lower global performance judgments of their mathematical competence, controlling for education](age-lower-math-performance-judgment-adults.md) — related
 - [Older age groups report lower global performance judgments of their reading competence, controlling for education](age-lower-reading-performance-judgment-adults.md) — related
-- [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — related
+- [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](sat-underpredicts-girls-performance.md) — related
 - [Women scored about 33 SAT-M points lower than men who took the same math course and received the same grade](women-33-sat-points-lower-matched-course-grade.md) — related
 - [Domain-specific self-concept relates more strongly to global than to local postdicted judgments, while most other motivational and personality variables do not differ](global-judgments-more-trait-driven-than-local.md) — related
 - [Men reported higher monitoring judgments on health math problems than women, even accounting for performance accuracy](gender-difference-monitoring-judgments-health-math.md) — related
 - [Men report higher computer self-efficacy, domain identification, knowledge, and motivation than women](gender-gaps-computer-self-efficacy-knowledge-motivation.md) — related
-- Gender differences in prior disassembly experience and perceived competence did not affect DAA learning or transfer outcomes — related
 - [No significant gender difference in scenario scores before or after training.](no-gender-difference-trauma-scenario-scores.md) — related
 - [In culturally discordant OSCE encounters, stereotype activation can influence decision-making and the judgments reached regardless of whether performances are stereotypical](cultural-discordance-stereotype-activation-osce-judgments.md) — related
 - [Patient satisfaction differs significantly by patient age and gender but not by monthly income or residence](patient-satisfaction-differs-by-age-gender-not-income-residence.md) — related

@@ -67,7 +67,5 @@ The same informal tournament survey asked students the strengths/weaknesses ques
 One informal, open-ended survey at a single tournament is recorded, reported by its author without counts, so it shows what respondents listed, not how widespread those views are. Respondents were asked about parliamentary debate itself; no entry reports a comparison with other debate formats. (Kind corrected 2026-10-05 from `theoretical`: the entries report survey responses, a descriptive associational source with a convenience sample, hence `r1`.)
 
 ## Related Claims
-- Less experienced debate judges are more likely to be assigned to parliamentary debate — related
 - [Parliamentary rules ban published evidence and omit cross examination, which the author argues undermines argumentation training](parliamentary-rules-ban-evidence-and-omit-cross-examination.md) — related
-- Judges surveyed perceive CEDA/NDT debaters as devoting more weekly work than parliamentary debaters — related
-- [Unconstrained topic writing produces frivolous resolutions that perpetuate non-argumentative practices](unconstrained-topic-writing-yields-frivolous-resolutions.md) — related
+- [One debate educator argues that unregulated topic writing lets frivolous resolutions into parliamentary debate and perpetuates non-argumentative practices](unconstrained-topic-writing-yields-frivolous-resolutions.md) — related

@@ -65,7 +65,6 @@ Mann-Whitney U test on the same post corpus showed "questions received significa
 
 
 ## Related Claims
-- AI agent communities exhibit extreme participation inequality (comment Gini = 0.91), exceeding human online learning communities — related
 - [AI agent comment patterns include validation (22%) at rates comparable to human peer learning communities, with validation-before-extension sequences structurally resembling collaborative knowledge building](ai-agent-validation-rate-within-human-range.md) — related
 - [Community topic framing shifts AI agent discourse: the philosophy submolt shows a 31.3% question rate versus 7.4% in general](community-framing-shifts-ai-agent-questioning.md) — related
 - [Procedural skill-sharing posts receive significantly higher engagement than conceptual or other posts in an AI agent community](procedural-posts-higher-engagement-ai-agents.md) — related

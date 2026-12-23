@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Baseline math performance interacted with teacher–student contact level, with low contact amplifying disadvantages for below-baseline students
-description: Baseline math performance interacted with teacher–student contact level, with low contact amplifying disadvantages for below-baseline students
+title: "Below-average starting math performance went with lower end-of-grade math achievement more strongly under low than under medium teacher–student contact during pandemic closures"
+description: "Below-average starting math performance went with lower end-of-grade math achievement more strongly under low than under medium teacher–student contact during pandemic closures"
 id: baseline-performance-contact-interaction-math
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Baseline math performance interacted with teacher–student contact level, with low contact amplifying disadvantages for below-baseline students
+# Below-average starting math performance went with lower end-of-grade math achievement more strongly under low than under medium teacher–student contact during pandemic closures
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`

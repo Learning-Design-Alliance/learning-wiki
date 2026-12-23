@@ -48,7 +48,7 @@ Predictive-value analysis in the neuroanatomy cohort comparing grade bands (pass
 ## Related Claims
 - [Kahoot! scores correlate positively with theory test, image exam and final grade in neuroanatomy](kahoot-score-positive-correlation-neuroanatomy-exam-components.md) — related
 - [The flipped classroom group obtained better qualitative exam grade distributions, with more merit and outstanding grades and fewer failures, than the lecture-based group](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
-- [Probability of notable grades is substantially higher under flipped classroom methodology](flipped-classroom-notable-grade-odds.md) — related
+- [Notable grades were far more common in the cohorts taught with the flipped classroom than in earlier cohorts taught traditionally (39% vs 6%)](flipped-classroom-notable-grade-odds.md) — related
 - [Probability of a passing grade (5–7) is higher under traditional methodology](traditional-methodology-higher-pass-band-probability.md) — related
 - [No significant difference in distinction grades by teaching methodology](no-methodology-difference-distinction-grades.md) — related
 - [Kahoot! grade explains a small percentage of variance in final exam and theory grades but not image exam grades](kahoot-regression-explained-variance-final-theory-not-image.md) — related

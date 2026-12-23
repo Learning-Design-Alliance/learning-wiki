@@ -67,4 +67,3 @@ Subgroup regressions found that "for white students, there were no signifi- cant
 - [Subgroup analyses by race/ethnicity showed some differences in the pattern of pre-K and Head Start associations, favoring students of color](tulsa-ece-subgroup-race-ethnicity-differences.md) — possibly the same claim (merge candidate)
 - [Pre-kindergarten attendance predicts college enrollment across racial and ethnic groups, most strongly four-year enrollment among Black and Hispanic students](prek-predicts-college-enrollment.md) — related
 - [Tulsa pre-K attendance was not associated with high school ACT/SAT scores, GPA, AP/IB course counts, or advanced math taking](tulsa-prek-no-high-school-achievement-association.md) — related
-- Senior-year advanced coursework is unevenly distributed by race/ethnicity among CPS graduates — reports the opposite

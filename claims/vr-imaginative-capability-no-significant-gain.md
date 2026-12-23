@@ -45,4 +45,4 @@ Paired-samples t-test in the N = 13 matched subset of the within-subjects pilot.
 ## Related Claims
 - [In a pilot with high school students, self-rated creative self-efficacy scores rose significantly from after a traditional lecture to after VR in a single-group pre-post study](vr-after-lecture-additional-gain-creative-self-efficacy.md) — related
 - [Career interest scores rose significantly from post-lecture to post-VR in the matched pilot subset in a single-group pre-post study](vr-after-lecture-additional-gain-career-interest.md) — related
-- [Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities](vr-lecture-declarative-no-difference.md) — related
+- [Declarative (conceptual) knowledge scores after instruction did not differ significantly between VR and lecture groups](vr-lecture-declarative-no-difference.md) — related

@@ -68,6 +68,4 @@ Supplementary models adding each two-way interaction term in isolation show the 
 
 ## Related Claims
 - [Additive main effects of the sociodemographic components explain almost all intersectional stratum variance in achievement (PCV approximately 97% at age 11 and 96% at age 16)](additive-main-effects-dominate-intersectional-variance.md) — related
-- Despite low overall interaction variance, many strata show significant interaction effects larger than 0.1 SD in the adjusted model — related
 - [Intersectional strata explain around 30% (age 11) and 25% (age 16) of the overall variance in London students' achievement](intersectional-strata-vpc-achievement-london.md) — related
-- Stratum relative standing shifts between the age 11 and age 16 cohorts: the largest negative shift (-0.48 SD) is for summer-born FSM-eligible boys of Unclassified ethnicity without SEN, and the largest positive shift (0.53 SD) for autumn-born Asian girls with SEN not eligible for FSM — related

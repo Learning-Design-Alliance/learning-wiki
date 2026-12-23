@@ -53,7 +53,6 @@ Same randomized two-group SafeCracker experiment with 72 students. "The worked e
 - [Worked Examples Improve Problem Solving Strategy Retention In A Puzzle Game](worked-examples-improve-problem-solving-strategy-retention-in-a-puzzle-game.md)
 - [Worked Examples With Practice Improve Transfer](worked-examples-with-practice-improve-transfer.md)
 - [Studying worked examples between two rounds of a computer puzzle game produced significantly greater knowledge map improvement than no worked examples for adult players](worked-examples-improve-knowledge-map-content-understanding-in-a-puzzle-game.md) — related
-- In a game-based problem-solving study, trait self-regulation scores related significantly only to knowledge map scores, with higher planning, self-monitoring, effort and self-efficacy going with better knowledge map performance — related
 - [Quality of self-generated examples correlated with knowledge transfer and perceived learning control but not with knowledge retention](example-quality-correlates-transfer-control.md) — related
 - [Worked-example gains in a puzzle game remained small relative to expert performance, with the worked example group learning only 2.7% of experts' knowledge-map knowledge](worked-example-gains-in-a-puzzle-game-remain-small-relative-to-expert-knowledge-maps.md) — related
 - [Switching from strategy building to puzzle solving overcame the implementation impasse](puzzle-solving-overcame-implementation-impasse.md) — related

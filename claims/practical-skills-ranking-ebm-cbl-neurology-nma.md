@@ -56,12 +56,12 @@ Li Xiangyu, Zhang Longsheng, Sun Wenjun, Lei Min, Li Ying, Zhang Jiacheng, Huang
 
 `q3 · i?` · `quant-synthesis · r2`
 
-SUCRA-based ranking from the Bayesian NMA of practical skill scores across 31 RCTs; Table 2 gives EBM a 55.4% probability of being the best method for practical skills versus CBL's 42.0%. The ranking is a printed ordering, not an effect size.
+SUCRA-based ranking from the Bayesian NMA of practical skill scores across 27 of the 31 RCTs; Table 2 gives EBM a 55.4% probability of being the best method for practical skills versus CBL's 42.0%. The ranking is a printed ordering, not an effect size.
 
 > "The ranking evaluation, detailed in Table 2; Fig. 4 (d), positions the teaching methods as follows: CBL > EBM > PBL > TBL > FCM > CP > LBL."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several contrasts are printed with P < 0.001 although their 95% intervals nearly touch zero (for example MD = 6.98, 0.24 to 13.60, and MD = 6.83, 0.36 to 13.35), so those P values cannot be right; the claims rest on the intervals and rankings, not on them.
 
 ## Related Claims
 - [CBL is the most effective method overall for both theoretical and practical neurology teaching outcomes, with no evidence of publication bias](cbl-optimal-strategy-neurology-nma.md) — reports the opposite

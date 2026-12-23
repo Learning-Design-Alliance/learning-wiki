@@ -57,7 +57,5 @@ This is an intensive microgenetic case study of three purposively-selected extre
 - [Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study](teacher-expectation-effects-on-achievement.md) — related
 - [Within sociocultural theory, teacher feedback and AI-assisted peer feedback function as heterogeneous scaffolds with distinct natures and complementary advantages](heterogeneous-scaffolds-sct-framework.md) — related
 - [Social contingency in parent–child interaction supports early language learning, and infants actively elicit higher-quality input through a social feedback loop](social-feedback-loop-contingency-language.md) — related
-- Role identity formation is a self-organizing process in which the system strives toward coherence, moving from repellor states toward attractor states — related
-- In the IC-JPA group, teacher-delivered redirections decreased while student-to-student redirections increased, indicating growing student self-autonomy — related
 - [Autonomy for exploration sustains teachers' motivation](autonomy-for-exploration-sustains-teacher-motivation.md) — related
 - [The study's results support natural pedagogy theory over simple social learning accounts of scaffolding](results-support-natural-pedagogy-over-social-learning.md) — related

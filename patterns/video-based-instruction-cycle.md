@@ -14,7 +14,7 @@ grain_size: lesson
 # Video-Based Instruction Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (17 for, 12 mixed, 2 against) · 31 studies (22 causal, 3 review, 2 associational, 2 qualitative, 2 design), `q1`–`q3` · 7 of 31 report an effect size · 30 claims rest on one study
+> **Evidence** · 30 claims (16 for, 12 mixed, 2 against) · 30 studies (21 causal, 3 review, 2 associational, 2 qualitative, 2 design), `q1`–`q3` · 7 of 30 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -63,8 +63,7 @@ A request to "use this video in the lesson" does not specify these inputs. Ask f
 
 **Pre-viewing preparation**
 
-- No claim in this wiki tests an advance organizer or question set placed before a video. [Authors' interpretation of video pre-reading](../claims/video-prereading-schema-activation-interpretation.md) [+W] is a presumption that videos in one format were a powerful tool for activating schema, offered with interview testimony from one participant. It concerns video as the pre-reading activity, not an organizer placed before a video, and was not tested separately.
-
+- No claim in this wiki tests an advance organizer or question set placed before a video.
 **Guided viewing**
 
 - [Guiding questions and learner control of the video](../claims/guiding-questions-and-video-control-improve-learning.md) [+M] is an essay citing two studies: students who answered guiding questions while watching scored higher on a later test, and students who controlled movement through a video showed better achievement and satisfaction. These are reported through a review essay, not read at source here.
@@ -121,10 +120,10 @@ This pattern is scoped to one shared video within a lesson. It does not cover ma
 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Vicarious learners hearing deep-level questions before every content sentence outperformed interactive AutoTutor learners and other vicarious conditions](../claims/full-questions-vicarious-outperforms-interactive-autotutor.md) [+S]
-- [The design of video modeling examples strongly affects training success: screen-recording examples were ineffective while writing-out examples were effective](../claims/modeling-example-design-affects-training-success.md) [~M]
+- [Screen-recording video modeling examples were ineffective for training self-regulated learning skills, and redesigning them so the model writes out each step made them more effective](../claims/modeling-example-design-affects-training-success.md) [~M]
 - [Video review produces more structured reflective behavior patterns, with modality-specific video interaction sequences](../claims/video-review-structured-reflective-behavior-patterns.md) [~M]
 - [Video review raises learning interest under virtual simulation but not under hands-on activity](../claims/video-review-raises-interest-only-in-virtual-simulation.md) [~M]
-- [Video instruction between simulations improved SPE-2 total performance, driven by the HPI subcategory, while the video-prior cohort showed no significant change](../claims/video-between-spe2-improvement-hpi.md) [~M]
+- [The cohort shown a video between simulations scored higher in SPE-2 than in SPE-1, mainly in HPI, while the video-prior cohort did not change significantly and the two cohorts did not differ significantly in SPE-2](../claims/video-between-spe2-improvement-hpi.md) [~M]
 - [Supervisors engage students more actively during video-based feedback sessions than during direct observation feedback sessions](../claims/video-based-feedback-greater-student-engagement.md) [+M]
 - [Teachers reported improved mathematical and graphical understanding of motion and judged video modeling suitable for active and deep learning](../claims/teachers-report-improved-understanding-video-modeling.md) [+M]
 - [In a Web-based teacher education course, screen-capture videos and Flash animations modeling the instructor's internal problem-solving processes were the elements students most strongly associated with cognitive apprenticeship modeling](../claims/oms-videos-animations-most-impactful-modeling.md) [+M]

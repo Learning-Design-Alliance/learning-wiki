@@ -49,4 +49,3 @@ Matched-group comparison reported in Table 6. Mean gains were 1.63 (lecture-disc
 - [Reflective learning produces significantly higher mean gains in mathematical communication skill than lecture-discussion](reflective-learning-higher-math-communication-gains.md) — related
 - [Reflective learning produces significantly higher mean gains in problem solving than lecture-discussion](reflective-learning-higher-problem-solving-gains.md) — related
 - [Both teaching approaches significantly improve all four mathematical skills within groups](both-approaches-improve-all-four-skills.md) — related
-- Groups were equivalent at pre-test but differed significantly at post-test — related

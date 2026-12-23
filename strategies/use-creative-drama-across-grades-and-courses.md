@@ -46,7 +46,7 @@ The authors recommend that educators apply creative drama — improvisational, p
 - [Creative drama's effect on achievement does not significantly differ by subject field (p > .05), though the English-lesson effect size (ES = 3.37) was descriptively highest](../claims/creative-drama-effect-no-subject-field-difference.md) [+W]
 - [Effect sizes of creative drama studies are heterogeneous (Q = 60.78, df = 39, p < .05), motivating moderator analyses](../claims/creative-drama-effect-sizes-heterogeneous.md) [+W]
 - [Creative drama has a large significant positive effect on academic achievement (overall weighted ES = 1.68 under a random effects model across 40 studies)](../claims/creative-drama-positive-effect-academic-achievement.md) [+M]
-- [Thematic analysis of 14 studies of student views found creative drama produced influential outcomes across cognitive, creative/critical-thinking, learning-environment, and social-affective domains, along with negative aspects](../claims/creative-drama-thematic-outcomes-domains.md) [+W]
+- [In 14 studies of student views, students described benefits of creative drama for cognition, creative and critical thinking, the learning environment, and social-affective growth, along with drawbacks such as confusion and time cost](../claims/creative-drama-thematic-outcomes-domains.md) [+W]
 - [The article identifies creative drama, cooperative learning, educational games, and animations as particularly beneficial vocabulary-teaching methods](../claims/innovative-methods-beneficial-vocabulary-acquisition.md) [+W]
 
 ## Related Strategies

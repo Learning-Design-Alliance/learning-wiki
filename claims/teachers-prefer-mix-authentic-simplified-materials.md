@@ -46,6 +46,5 @@ Table 2 reports teacher preferences for material type: 24 of 30 teachers (80%) c
 
 ## Related Claims
 - [Iranian EFL teachers hold positive attitudes toward using authentic listening materials and report enhanced listening comprehension relative to simplified materials](iranian-efl-teachers-positive-attitudes-authentic-listening.md) — related
-- Iranian EFL learners at pre-intermediate proficiency level hold positive attitudes toward authentic listening materials — related
 - [Teachers most prefer taped short stories and novels, cartoons, TV, and songs as authentic listening material types](preferred-authentic-listening-material-types.md) — related
 - [Teachers in the study favor exposing learners to authentic listening materials earlier than expert consensus recommends](teachers-favor-early-exposure-authentic-materials.md) — related

@@ -47,7 +47,6 @@ Quasi-experimental pre-test/post-test control group study with 30 second-year en
 ## Related Claims
 - [Mean gain scores favour VR-PC (3.4), then VR-MQ (2.8), then conventional instruction (1.5)](mean-gain-scores-vr-pc-highest.md) — a narrower finding that bears on this claim
 - [Sidak post hoc tests show VR-MQ (p = 0.0371) and VR-PC (p = 0.0015) each significantly outperformed conventional instruction, with VR-PC showing the larger mean difference](sidak-posthoc-vr-versus-ci.md) — a narrower finding that bears on this claim
-- [No statistically significant difference between the VR-Meta Quest and VR-PC groups, suggesting the learning gains derive from the immersive VR environment rather than the hardware platform](vr-mq-vs-vr-pc-no-significant-difference.md) — related
-- [Overall learning gains were observed across all three instructional groups, with mean post-test score of 6.37 (SD = 1.608) versus pre-test 3.8 (SD = 1.157)](all-groups-improved-pre-post.md) — related
+- [A virtual workshop used on a Meta Quest headset and on a PC gave post-test scores that did not differ significantly](vr-mq-vs-vr-pc-no-significant-difference.md) — related
 - [Learning in immersive VR produces higher self-reported presence, agency, location, body ownership, and embodied learning than learning via a PC screen](vr-higher-presence-agency-embodied-learning-than-pc.md) — related
 - [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on

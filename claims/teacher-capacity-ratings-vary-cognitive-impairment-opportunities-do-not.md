@@ -45,5 +45,3 @@ Structural equation modeling of baseline data from a multistate longitudinal pro
 
 ## Related Claims
 - [Capacity, opportunity, and transition empowerment predicted students' self-reported self-determination, but degree of inclusion in general education did not](capacity-opportunity-empowerment-predict-self-determination-not-inclusion.md) — related
-- The study targeted students with learning disabilities, mild and moderate mental retardation, and other health impairments — related
-- Baseline data from a multistate longitudinal self-determination intervention project were analyzed with structural equation modeling — a broader claim this one bears on

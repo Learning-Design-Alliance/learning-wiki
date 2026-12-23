@@ -37,7 +37,7 @@ grain_size: unit
 # 4C/ID (Four-Component Instructional Design)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (16 for, 13 mixed, 1 against) · 32 studies (13 causal, 6 theoretical, 5 review, 4 design, 2 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q4` · 4 of 32 report an effect size · 26 claims rest on one study
+> **Evidence** · 28 claims (15 for, 12 mixed, 1 against) · 31 studies (13 causal, 5 review, 5 theoretical, 4 design, 2 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q4` · 3 of 31 report an effect size · 24 claims rest on one study
 
 ## Description and scope
 
@@ -116,7 +116,6 @@ Every claim this page cited before the rewrite has been read against the model a
 - [Lecture-based and 4C/ID-based training produced comparable immediate post-test knowledge scores among emergency care professionals](../claims/no-knowledge-difference-lecture-vs-4cid-consent-training.md) [~W] — attached 2026-10-07 from Khan Abdus Salam et al. (2025), which proposed "Blend efficient lectures with structured 4C/ID-based workshops and role-play for consent-taking training".
 - [In one trial, task-centered Entrepreneur course students analyzed a new business as well as completed business majors](../claims/entrepreneur-course-trial-matches-business-majors.md) [+W]
 - [Learning varied tasks of the same type enables transfer to unencountered tasks of that type](../claims/task-variety-enables-transfer-same-task-type.md) [+W]
-- [Learning is effective when it builds on children's existing knowledge in real-world contexts, and early fraction foundations matter because many older children struggle with rational numbers](../claims/early-fraction-foundations-given-rational-number-difficulty.md) [+W]
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](../claims/worked-example-problem-sequences.md) [+M]
 - [Theory-based agents significantly outperform non-theory agents on Problem-centered design (d = 0.28) and Activation (d = 0.29), but non-theory agents score higher on Demonstration (d = -0.23)](../claims/theory-agents-problem-centered-activation-advantage.md) [~W]
 - [Four interrelated components are essential in blueprints for complex learning](../claims/four-components-essential-complex-learning-blueprints.md) [+W] — attached 2026-10-15 from van Merriënboer et al. (2002), which proposed "Training blueprint structure for complex learning with associated instructional methods".
@@ -138,7 +137,7 @@ This pattern is scoped to complex skills where whole-task transfer is the object
 
 ## Claims
 
-- [Scaffolded task progression shifts novice reasoning from local completion toward diagnosis and systematic debugging as task demands increase](../claims/scaffolded-task-progression-diagnostic-shift.md) [~W]
+- [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](../claims/scaffolded-task-progression-diagnostic-shift.md) [~W]
 - [Four reviewed CAs explicitly integrate pedagogical theories, including the Vygotskian perspective, the 4C/ID model, scaffolding, and gamification](../claims/four-cas-integrate-pedagogical-theories.md) [+W]
 - [Ramp task levels are ordered by difficulty: performance declines as the number of variables to set increases](../claims/cvs-level-difficulty-ordering.md) [+W]
 - [Students in simulator training encounter a progression from simplified low-fidelity tasks to more complex higher-fidelity tasks as a deliberate instructional logic.](../claims/simulator-task-progression-low-to-high-fidelity.md) [+W]
@@ -146,8 +145,7 @@ This pattern is scoped to complex skills where whole-task transfer is the object
 - [Drawing support increased rather than decreased perceived difficulty, which the authors read as a hint of cognitive overload](../claims/drawing-support-increased-perceived-difficulty.md) [~W]
 - [As material scaffolds faded, Mrs. Lewis's students' performance returned to initial levels between High and Low support, while Mr. Green's students declined significantly across the unit](../claims/within-teacher-performance-trajectories-as-scaffolds-faded.md) [~W]
 - [Delayed post-learning assessments of ICL, ECL, and GCL do not differ between increasing and decreasing complexity sequences](../claims/delayed-assessments-invariant-to-sequence.md) [~W]
-- [ICL ratings track the manipulated complexity sequence: increasing across units in the increasing condition and decreasing in the decreasing condition](../claims/icl-ratings-track-complexity-sequence.md) [~W]
-- [For rats, whole and part maze learning show no difference in trials, but the whole method saves time and errors](../claims/rats-whole-method-time-errors-advantage.md) [~W]
+- [For rats, whole and pure part maze learning show no difference in trials, but the whole method saves time and errors](../claims/rats-whole-method-time-errors-advantage.md) [~W]
 - [The motor habit for a maze section shows practically no disintegration over the intervals between part-learning trials](../claims/negligible-motor-disintegration-over-interval.md) [~W]
 - [Design guidelines from motivational and complex-skill theories (4C/ID, ARCS, CLT) contradict multimedia learning guidelines (CTML), producing seven specific design dilemmas](../claims/seven-design-dilemmas-multimedia-vs-complex-skill-guidelines.md) [~W]
 - [After the Alice/4C-ID treatment, logical reasoning (ECDL) improved significantly in the control group but not in the experimental group](../claims/ecdl-logical-reasoning-change-mixed-groups.md) [-W]
@@ -402,7 +400,6 @@ Its practical strength is that it balances authenticity with structured support.
 - Transfer-oriented design — integration improves the chances that learning will be used later.
 - [Problem-based Learning](../principles/problem-based-learning.md)
 - [Scaffolding](../principles/scaffolding.md)
-- [Learning is effective when it builds on children's existing knowledge in real-world contexts, and early fraction foundations matter because many older children struggle with rational numbers](../claims/early-fraction-foundations-given-rational-number-difficulty.md) [+W]
 
 #### Contradicting / Qualifying
 - Not every lesson needs all five principles equally, and designers still need to adapt to domain and learner expertise.

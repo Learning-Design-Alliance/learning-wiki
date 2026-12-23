@@ -42,7 +42,7 @@ Descriptive log data from the backend auto-judging platform: "the experimental g
 > "Data from the backend auto-judging platform also revealed that the experimental group (EG) had an average of 1.95 code submission attempts, whereas the CG had an average of 2.90 attempts, indicating that the experimental group passed the auto-judgement with fewer attempts."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed eta squared values cannot be right: with 41 students in two groups, F = 35.54, 7.39, 4.32, 37.26 and 18.97 imply partial eta squared of about 0.48, 0.16, 0.10, 0.50 and 0.33, not the printed 0.74, 0.37, 0.26, 0.75 and 0.61.
 
 ## Related Claims
 - [The experimental group answered achievement tests faster (6.18 minutes) than the control group (7.51 minutes)](cft-hypertext-design-faster-test-completion.md) — related

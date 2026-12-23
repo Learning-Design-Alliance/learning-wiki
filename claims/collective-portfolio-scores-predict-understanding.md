@@ -37,12 +37,12 @@ Eddy Y.C. Lee, Carol K.K. Chan, & Jan van Aalst. (2006). Students assessing thei
 
 `q3 · i?` · `causal · r1`
 
-Hierarchical multiple regression with essay scores as dependent variable (n = 52 at final step): academic achievement entered first (R² = .33), ATK inquiry second (nonsignificant change, R² = .34), explanation and inquiry scores third (additional 19%, R² = .53), portfolio scores last. The article concludes portfolio scores "predicted students' conceptual understanding" over and above the earlier steps; no standardized effect size is printed.
+Hierarchical multiple regression with essay scores as dependent variable (n = 58 students; error df = 52 at the final step): academic achievement entered first (R² = .33), ATK inquiry second (nonsignificant change, R² = .34), explanation and inquiry scores third (additional 19%, R² = .53), portfolio scores last. The article concludes portfolio scores "predicted students' conceptual understanding" over and above the earlier steps; no standardized effect size is printed.
 
 > "when the portfolio scores (collective inquiry) were entered an additional 4% of variance to conceptual understanding was explained, R2 = .57, F (5, 52) = 5.3, p < .05."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: sample sizes do not agree: 119 students in four classes are reported, but the three Knowledge Forum classes alone total 111 and the four-class essay ANCOVA prints F(3, 145), which needs about 150 students
 
 ## Related Claims
 - [Knowledge-building portfolio scores correlated with database participation, explanation quality, and conceptual understanding](portfolio-scores-correlate-participation-understanding.md) — related

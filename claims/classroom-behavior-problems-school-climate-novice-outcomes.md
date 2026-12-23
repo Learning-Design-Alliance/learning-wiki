@@ -55,5 +55,3 @@ Survey analysis of novice CPS teachers examining classroom and school factors. T
 - [Comprehensive induction supports keep new teachers in teaching at more than twice the rate of unsupported novices](comprehensive-induction-doubles-novice-retention.md) — related
 - [Strong relational trust and cooperative adult effort distinguish improving schools from schools with flat or declining test scores](relational-trust-linked-school-improvement.md) — related
 - [Mentoring strongly influences new teachers' decisions to stay in or leave teaching (review attribution)](mentoring-influences-new-teacher-retention.md) — related
-- Teacher background relates to early experience and retention: male gender, prior work experience, and CPS graduation associate with good elementary experiences, while a master's degree and CPS graduation associate with lower high school retention — related
-- Effectiveness of principal leadership behaviors has a significant positive influence on teacher performance in five Tenggarong senior high schools — related

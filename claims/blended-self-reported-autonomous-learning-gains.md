@@ -47,4 +47,3 @@ Self-report percentages from the same Wenjuanxing questionnaire survey of the ex
 ## Related Claims
 - [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
 - [Students taught with integrated PBL and medical humanities reported significantly higher learning motivation, self-directed learning ability, and communication and expression skills than LBL students](integrated-pbl-humanities-higher-motivation-self-directed-communication.md) — related
-- Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning — related

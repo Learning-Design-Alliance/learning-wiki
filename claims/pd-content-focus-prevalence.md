@@ -50,4 +50,4 @@ Coding result from the report's review of 35 methodologically rigorous studies m
 - [Collaboration appeared in 32 of 35 reviewed studies, and collaborative PD models showed student achievement gains](pd-collaboration-prevalence-and-gains.md) — related
 - [Micro-credentials incorporate prominent features of effective professional development: they are content-focused, job-embedded, and incorporate active learning](micro-credentials-features-of-effective-professional-development.md) — related
 - [Effective professional development is content focused, active, collaborative, modeled, coached, feedback-rich, and sustained over time](effective-pd-seven-features.md) — a broader claim this one bears on
-- [All 35 reviewed studies used models or modeling, and curriculum without PD support yielded worse outcomes than older curriculum with none](pd-models-and-curriculum-support.md) — related
+- [All 35 reviewed studies used models or modeling; in one quasi-experiment, students whose teachers used a new curriculum without PD scored below those on the older curriculum](pd-models-and-curriculum-support.md) — related

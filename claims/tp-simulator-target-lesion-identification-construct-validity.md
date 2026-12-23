@@ -48,5 +48,3 @@ In the same construct validity study, participants were asked to identify and sa
 ## Related Claims
 - [Content validity: expert consensus identified six essential TP biopsy skills, with zone identification rated most important by 100% of respondents](tp-biopsy-essential-skills-content-validity.md) — related
 - [The simulator shows construct validity: experts significantly more accurate than novices in 12-core systematic biopsy (p = 0.02)](tp-simulator-construct-validity-systematic-accuracy.md) — related
-- Participants rated the simulator highly for educational value: 4.86/5 for confidence improvement and 85.7% strongly agreed it improved their confidence — related
-- Time taken for systematic template biopsy did not differ significantly between experts and novices (p = 0.188) — related

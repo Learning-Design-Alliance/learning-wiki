@@ -61,7 +61,7 @@ Same exploratory SEM analysis: the article prints the fit statistics "CFI = 0.96
 > "The model demonstrated acceptable fit to the data: χ 2 (165) = 312.45, p < 0.001; χ 2 /df = 1.89; CFI = 0.966; TLI = 0.967; RMSEA = 0.038 (90% CI: 0.028–0.042); SRMR = 0.028."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree with one another: posttest means 8.13 (1.19) vs 6.47 (1.60) with n = 15 per group give t = 3.2, not the printed 4.56 (d = 1.18 is consistent with the means); 12/15 vs 9/15 gives chi-square 1.4, not 2.14; and an SEM with 165 df on N = 30 with chi-square/df = 1.89 implies RMSEA of about 0.17, not the printed 0.038, so the SEM claim's fit cannot be right.
 
 ## Related Claims
 - [Math anxiety partially mediates the relation between attention problems and both math outcomes](math-anxiety-partially-mediates-attention-relation.md) — related

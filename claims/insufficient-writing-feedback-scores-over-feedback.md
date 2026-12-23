@@ -48,7 +48,6 @@ Qualitative interview finding from the study. Student A reported that although f
 
 ## Related Claims
 - [Students report low motivation for English writing due to lack of real-life application and formulaic compositions](low-motivation-formulaic-writing.md) — related
-- English-major seniors report writing classes receive inadequate attention and are tied to test preparation — related
 - [Small school contexts may both enable and constrain professional communities: collegiality rises but heavy workloads make collective instructional focus difficult](small-school-contexts-enable-and-constrain-communities.md) — related
 - [First-year EAP students prefer a hybrid feedback model combining AI-generated comments with instructor feedback over either source alone](students-prefer-hybrid-ai-instructor-feedback.md) — related
 - [Students find computer-based simulation feedback insufficient because incorrect responses are marked without explanation](simucase-feedback-insufficient.md) — related

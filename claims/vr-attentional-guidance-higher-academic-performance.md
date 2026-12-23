@@ -15,7 +15,7 @@ sources:
     title: "Pingping Wen, Fei Lu, Ahmad Zamzuri Mohamad Ali. (2024). Using attentional guidance methods in virtual reality laboratories reduces students' cognitive load and improves their academic performance. Virtual Reality 28:110. https://doi.org/10.1007/s10055-024-01012-0"
     author: Pingping Wen, Fei Lu, Ahmad Zamzuri Mohamad Ali
     q: 2
-    i: 1
+    i: 2
     kind: causal
     rigour: 1
 ---
@@ -23,12 +23,12 @@ sources:
 # Students in a VR lab with an attentional guidance mechanism achieve higher academic performance than students in a VR lab without it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
+> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Pingping Wen 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
-`q2 i1` The attentional guidance group scored significantly higher on a lecturer-graded 100-point task (M = 81.03 vs M = 78.15), with a medium effect size. [→ Pingping Wen 2024](#pingping-wen-2024)
+`q2 i2` The attentional guidance group scored significantly higher on a lecturer-graded 100-point task (M = 81.03 vs M = 78.15), with a medium effect size. [→ Pingping Wen 2024](#pingping-wen-2024)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Pingping Wen, Fei Lu, Ahmad Zamzuri Mohamad Ali. (2024). Using attentional guidance methods in virtual reality laboratories reduces students' cognitive load and improves their academic performance. Virtual Reality 28:110. https://doi.org/10.1007/s10055-024-01012-0
 
-`q2 · i1` · `causal · r1`
+`q2 · i2` · `causal · r1`
 
 One-way ANOVA on lecturer-graded performance (ten items rated 0–10, total out of 100) for the same 80-student quasi-experiment. The experimental group "had higher mean academic performance (M = 81.03, SD = 4.35) than the control group (M = 78.15, SD = 5.13)".
 

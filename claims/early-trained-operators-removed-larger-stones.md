@@ -45,5 +45,4 @@ Results-section t-test comparison of mean sizes of successfully removed stones b
 
 
 ## Related Claims
-- Operator training group, stone position, and stone size are independent predictors of ureterorenoscopy success in multiple logistic regression — related
 - [Early-trained operators' success advantage over later-trained operators holds for distal and middle ureteral stones but not significantly for proximal stones](ureteroscopy-success-advantage-by-stone-location.md) — related

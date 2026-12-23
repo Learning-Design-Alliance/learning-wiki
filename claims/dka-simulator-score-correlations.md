@@ -64,5 +64,4 @@ Null correlational findings from the same Pearson correlation analyses in the va
 
 
 ## Related Claims
-- [Learners rated RCDP-based simulations highly acceptable and educationally valuable, with most reporting positive impact on task ability, rotation objectives, and comfort managing deteriorating patients](rcdp-high-acceptability-perceived-impact.md) — related
 - [Simulation-based learning at the start of a psychiatric rotation increases house officers' self-reported confidence in managing a medical emergency in a psychiatric hospital](simulation-training-increases-house-officer-confidence-psychiatric-emergencies.md) — related

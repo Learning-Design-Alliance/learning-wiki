@@ -47,7 +47,6 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [A ChatGPT-assisted class scored higher than a traditionally taught class on all four writing parameters, but it also scored higher at pre-test and the compared means match pre-test and post-test averaged together](experimental-group-outperformed-control-all-writing-parameters.md) — related
-- Gender and usage frequency affected vocabulary diversity only: male students and once-a-day-or-more users used more unique words, with no differences in the other parameters — related
 - [Grade 9 students' scores for grammatical accuracy and words per sentence in L2 writing rose over four weeks of ChatGPT-assisted learning, while a non-randomised comparison class's scores fell](chatgpt-four-weeks-improves-l2-grammatical-accuracy.md) — related
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
 - [Both groups declined in vocabulary scores on the delayed posttest, possibly because rare off-list words were encountered too few times](delayed-posttest-vocabulary-decline-off-list-words.md) — related

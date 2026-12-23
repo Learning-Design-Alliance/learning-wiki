@@ -63,6 +63,6 @@ Review limitation statement. The review reports nonoperative technical skills we
 
 
 ## Related Claims
-- [Simulation-based training on 3D congenital heart models is consistently associated with improved technical performance scores across the included studies](3d-cardiac-model-training-improves-technical-scores.md) — related
+- [Repeated practice on 3D congenital heart models is consistently associated with higher technical scores, shorter procedure times or both across the included studies](3d-cardiac-model-training-improves-technical-scores.md) — related
 - [Objective assessment tools in 3D cardiac simulation training are heterogeneous, and many lack evidence of reliability, discrimination, or construct validity](heterogeneous-objective-assessment-validity-gap.md) — related
 - [Evaluation of the auscultation lab is limited to Kirkpatrick level one perception data, with insufficient data on knowledge retention in clinical practice](auscultation-lab-evaluation-limited-to-level-one.md) — related

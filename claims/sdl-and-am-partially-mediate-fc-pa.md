@@ -56,4 +56,4 @@ Structural equation modeling with bias-corrected bootstrap (5,000 resamples) tes
 - [Support-seeking partially mediates the relationship between resilience resources and university adjustment](support-seeking-partially-mediates-adjustment.md) — related
 - [Condition had a significant direct effect on learning performance, with no significant indirect effect through autonomous motivation or self-efficacy](no-mediation-autonomous-motivation-self-efficacy-learning-gain.md) — related
 - [Teacher acceptance, role change from lecturer to coach, and teacher motivation mediate flipped classroom effectiveness](teacher-role-change-acceptance-mediate-effectiveness.md) — related
-- [Writing autonomy partially mediates the effect of flipped learning on expository essay writing ability](writing-autonomy-partially-mediates-flipped-learning-effect.md) — related
+- [Results were consistent with flipped learning working partly through self-rated writing autonomy to raise essay scores, though no indirect effect was reported](writing-autonomy-partially-mediates-flipped-learning-effect.md) — related

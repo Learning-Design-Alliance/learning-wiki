@@ -47,4 +47,3 @@ Systematic review of 38 studies synthesizing effect sizes for LAD impact on achi
 ## Related Claims
 - [LAD impact on motivation and attitudes is generally modest, with only a few exceptions demonstrating significant effects](lad-modest-motivation-attitude-impact.md) — related
 - [Medium and large achievement effects are confounded by combined interventions or non-controlled designs](lad-achievement-effects-confounded.md) — related
-- LAD evaluation methods are predominantly traditional, relying on surveys, quizzes and crude proxies prone to subjectivity bias — related

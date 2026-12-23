@@ -54,5 +54,5 @@ Univariate logistic regression on the same 8-item satisfaction questionnaire in 
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the health-records-management module](blended-beats-elearning-knowledge-records-module.md) — related
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the vaccination module](blended-beats-elearning-knowledge-vaccination-module.md) — related
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — reports the opposite
-- [Satisfaction and confidence in using PPE were significantly higher after blended learning](blended-higher-satisfaction-confidence-ppe.md) — reports the opposite
+- [Satisfaction and confidence in using PPE differed significantly between blended and e-learning-only groups, with more blended-learning students feeling "very confident"](blended-higher-satisfaction-confidence-ppe.md) — reports the opposite
 - [Self-reported confidence in using PPE did not change after the course in either group](ppe-confidence-unchanged-after-course.md) — related

@@ -51,5 +51,4 @@ Three-level multilevel random-effects meta-analysis of k = 16 direct genetic eff
 - [Adjusting for parental educational level or family SES attenuates genetic nurture effects to about a quarter of their unadjusted size](family-ses-attenuates-genetic-nurture.md) — related
 - [Maternal and paternal genetic nurture effects on educational outcomes are similar in magnitude](parental-origin-no-moderation-genetic-nurture.md) — related
 - [No robust evidence of genetic nurture: direct effects of parents' education polygenic scores on children's educational performance and language were not significant in trio models](no-genetic-nurture-parent-pgsedu-education.md) — reports the opposite
-- For childhood outcomes (academic achievement, ADHD symptoms), genetic-nurturing designs found only direct genetic effects and no genetic nurturing — related
 - [Multilevel path analysis shows SET affects final achievement at both student and section levels with similar magnitude](multilevel-set-effect-both-levels.md) — related

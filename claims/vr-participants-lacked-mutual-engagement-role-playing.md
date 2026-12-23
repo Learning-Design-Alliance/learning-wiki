@@ -45,12 +45,11 @@ The study's qualitative data revealed a limitation of the VR condition: "VR part
 
 
 ## Related Claims
-- [In one single-group pre-post study, dyads with high joint on-task engagement and high equality and mutuality of engagement included one student who showed substantial conceptual change and another who showed none](high-equality-mutuality-not-sufficient-conceptual-change.md) — related
+- [In one single-group pre-post study, two of the three dyads with high joint on-task engagement and high equality and mutuality of engagement had one student who showed substantial conceptual change and one who showed none](high-equality-mutuality-not-sufficient-conceptual-change.md) — related
 - [Role-playing in a ship simulator constitutes an activity context whose ephemeral resources can collapse](role-play-activity-context-simulator.md) — related
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
 - [VR simulation better promoted lab-teaching knowledge development than live classroom simulation, while live simulation better fostered class-teaching knowledge development among university teaching assistants](vr-vs-live-simulation-domain-specific-teaching-knowledge.md) — related
 - [The review reports that real-world experiential simulations offer affordances beyond virtual-only formats, including heightened presence through embodiment, place, and face-to-face social immersion](real-world-simulations-embodiment-affordances.md) — related
 - [Domain-specific challenges and authentic environmental prompting in the VR simulation fostered both experiential and vicarious learning of teaching](vr-authentic-prompting-fosters-experiential-vicarious-learning.md) — related
-- Integrating immersive VR simulations in science classrooms introduces new challenges and there is a lack of learning designs to inform practice — related
 - [The authors report that CBPS enhanced prospective teachers' collaboration and motivation](cbps-collaboration-motivation-observation.md) — reports the opposite
 - [Engineering students taught in VR rated their emotional and cognitive engagement slightly higher than classmates taught with PowerPoint, with no significance test reported](vr-environment-higher-engagement.md) — related

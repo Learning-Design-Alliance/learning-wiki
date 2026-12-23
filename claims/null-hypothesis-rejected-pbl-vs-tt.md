@@ -47,5 +47,4 @@ The review's overall conclusion from synthesizing 13 studies (8 RCTs, 5 nonrando
 ## Related Claims
 - [PBL methods produce significantly better radiographic interpretation skills than traditional teaching among dental students (pooled MD 0.54)](pbl-improves-radiographic-interpretation-skills.md) — a narrower finding that bears on this claim
 - [PBL methods produce significantly better knowledge scores than traditional teaching among dental students (pooled MD 4.15)](pbl-improves-knowledge-scores.md) — related
-- Scores rose from pre-test to post-test in one group with no comparison group — related
 - [Accessing the online caries diagnosis module did not significantly improve dental students' radiographic diagnostic accuracy](online-module-no-accuracy-gain-caries.md) — related

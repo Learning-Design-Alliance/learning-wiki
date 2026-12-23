@@ -47,10 +47,8 @@ Between-group comparison of overall CRM-score gains (Δ = post − pre) in the r
 ## Related Claims
 - [Female learners show a small but statistically significant advantage over males in L2 learning achievement (g = 0.17)](small-female-advantage-l2-achievement-meta-analysis.md) — a broader claim this one bears on
 - [Under cooperative learning instruction, there was no statistically significant gender difference in trigonometry achievement, though female students scored higher on average](cooperative-learning-no-gender-difference-trigonometry.md) — related
-- Simulations benefited students regardless of gender or ethnicity, though females were more satisfied and minorities more engaged — related
 - [Retrospective self-assessed CRM-related competencies improve significantly after in-situ ATLS®-based trauma team training, with a small mean gain relative to the scale range](in-situ-trauma-simulation-crm-self-assessed-gains.md) — related
 - [Performance improvements after simulation-based learning were statistically significant for both male and female students across all assessment domains](sbl-improvements-consistent-across-genders.md) — related
 - [Male students outperform female students across all four competence domains in self-rated emergency response competence](sex-difference-competence-males-higher.md) — reports the opposite
 - [Gender differences in skill scores were not statistically significant overall, though female participants in one group scored lower at retention](gender-score-differences-null-with-one-retention-exception.md) — related
-- A small but statistically significant gender difference in SBL satisfaction scores favored female students (p=0.001) — related
 - [The interim assessment benefit did not differ by gender or study discipline, though females and medical students scored higher overall](interim-assessment-effect-uniform-across-subgroups.md) — related

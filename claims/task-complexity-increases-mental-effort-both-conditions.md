@@ -49,4 +49,4 @@ Mixed ANOVA with task complexity within-subjects and condition between-subjects.
 - [Task complexity lowered problem-solving performance in both conditions](task-complexity-lowers-problem-solving-performance.md) — related
 - [Think-aloud self-monitoring did not interact with task complexity in its effect on problem-solving performance](no-interaction-self-monitoring-task-complexity-performance.md) — related
 - [The predictive value of cognitive load ratings for problem performance was mixed: mental effort predicted performance in Experiment 1, perceived difficulty in Experiment 2, but never both at once](mixed-performance-prediction-effort-versus-difficulty.md) — related
-- [Task complexity reduced self-assessment accuracy in the think-aloud condition only](task-complexity-reduces-self-assessment-accuracy.md) — related
+- [Think-aloud students judged their own performance less accurately on complex than on simple problems; accuracy was not measured in the control condition](task-complexity-reduces-self-assessment-accuracy.md) — related

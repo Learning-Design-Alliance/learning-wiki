@@ -46,6 +46,6 @@ Descriptive comparison of overall pre- and post-test scores across the three mea
 
 
 ## Related Claims
-- [Word part strategy instruction produced higher posttest L1 Translation Test scores than control instruction among Thai primary school learners](l1tt-posttest-word-part-instruction-effect.md) — related
-- [Word part strategy instruction produced higher posttest Test of Word Part use scores than control instruction among Thai primary school learners](twp-posttest-word-part-instruction-effect.md) — related
-- [Sixteen hours of word part strategy instruction produced higher posttest Word Segmentation Test scores than no word part instruction among Thai primary school learners](wst-posttest-word-part-instruction-effect.md) — related
+- [In a quasi-experiment with one class per condition, Thai sixth graders given word part strategy instruction scored higher on the L1 Translation Test posttest than a class at another school that was not](l1tt-posttest-word-part-instruction-effect.md) — related
+- [In a quasi-experiment with one class per condition, Thai sixth graders given word part strategy instruction scored higher on the Test of Word Part use posttest than a class at another school that was not](twp-posttest-word-part-instruction-effect.md) — related
+- [In a quasi-experiment with one class per condition, Thai sixth graders given 16 hours of word part strategy instruction scored higher on the Word Segmentation Test posttest than a class at another school that was not](wst-posttest-word-part-instruction-effect.md) — related

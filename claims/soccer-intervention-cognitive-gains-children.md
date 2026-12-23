@@ -89,5 +89,4 @@ The review describes a 40-minute soccer practice study using Go/No-Go and 2-back
 - [Sport-specific disciplines relate to distinct executive functions: tennis and football with inhibitory control and working memory, with a larger tennis association in males](sport-disciplines-executive-functions-tennis-football.md) — related
 - [Soccer training-related cognitive gains were accompanied by neural adaptations in P300 amplitude and white matter integrity](soccer-training-neural-adaptations-cognition.md) — related
 - [Acute complex coordinative exercise and team games improve children's attention and memory encoding beyond moderate-intensity exercise](acute-qualitative-exercise-attention-memory-benefits.md) — related
-- [The program group showed greater baseline-adjusted improvements than controls in response inhibition, reaction time, planning/problem-solving, and working-memory outcomes](11-for-health-executive-function-gains.md) — related
-- The individualised programme combined adaptive cognitive-motor tasks, aerobic exercise and mindfulness-based self-regulation in three supervised 60-minute sessions per week — related
+- [Children in the "11 for Health" class had better baseline-adjusted scores than a standard PE class on response inhibition, reaction time, working memory and most planning measures](11-for-health-executive-function-gains.md) — related

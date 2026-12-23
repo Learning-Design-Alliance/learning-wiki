@@ -46,6 +46,6 @@ OSCE pre-post comparison in the 45-student cohort, with examiners acting as simu
 
 ## Related Claims
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — a broader claim this one bears on
-- [VP simulation training reduces perceived insecurity across most subdomains](vp-simulation-reduces-perceived-insecurity.md) — related
+- [Perceived insecurity fell across most subdomains after VP simulation training, but no more than after video training](vp-simulation-reduces-perceived-insecurity.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
 - [Q-sorting ranked avoiding medical jargon, speaking slowly and clearly, and using analogies and examples as the most important health literacy practices](q-sort-top-practices-avoid-jargon-speak-slowly-analogies.md) — related

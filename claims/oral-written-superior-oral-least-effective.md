@@ -45,6 +45,6 @@ Descriptive retention percentages from the delayed post-tests of the three-group
 
 
 ## Related Claims
-- [Repetition strategy type significantly affects form recall (spelling), with the oral+written group showing less attrition than the written group](form-recall-spelling-strategy-differences.md) — related
-- [Repetition strategy type significantly affects meaning recall at one-week and six-week delays, with the oral group showing meaning attrition](meaning-recall-strategy-differences.md) — related
-- [Oral, written, and oral+written repetition strategies each produce significant vocabulary retention at one-week and six-week delayed post-tests](repetition-strategies-significant-delayed-retention.md) — related
+- [Form recall (spelling) differed significantly between oral, written and oral+written repetition groups, with the oral+written group showing less attrition than the written group](form-recall-spelling-strategy-differences.md) — related
+- [Meaning recall differed significantly between oral, written and oral+written repetition groups at one-week and six-week delays, with the oral group lowest](meaning-recall-strategy-differences.md) — related
+- [Vocabulary retention at one week and six weeks differed significantly between groups using oral, written and oral+written repetition](repetition-strategies-significant-delayed-retention.md) — related

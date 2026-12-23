@@ -50,4 +50,3 @@ Quasi-experimental study of 64 Chinese young adults (32 college athletes) with a
 - [The ALPHA intervention did not change doping likelihood in benefit or cost situations](alpha-no-effect-doping-likelihood.md) — related
 - [The ALPHA intervention did not significantly change implicit doping attitudes as measured by BIAT D-scores](alpha-no-effect-biat-d-scores.md) — related
 - [College athletes reported lower doping likelihood than non-athletes in benefit situations](athletes-lower-doping-likelihood-benefit-situations.md) — related
-- The BIAT experimental effect was induced: reaction times and error rates were higher in the doping-like (incongruent) block than the doping-dislike block — related

@@ -46,5 +46,4 @@ Summary analysis of a label-comprehension questionnaire administered after train
 
 ## Related Claims
 - [Weighting questionnaire errors by criticality changed pass rates only minimally, suggesting participant errors were distributed across critical and noncritical items](weighted-vs-unweighted-scoring-minor-differences.md) — related
-- Participants read and recorded simulated test results with few errors, but classifying intermediate and borderline results was error-prone and haemoglobin transcription was more problematic than G6PD transcription — related
 - [Operating temperature was the weakest point of user comprehension for the Standard G6PD Test, with only about half of participants identifying the correct operating temperature](operating-temperature-weakest-comprehension.md) — related

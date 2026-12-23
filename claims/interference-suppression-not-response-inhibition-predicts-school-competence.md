@@ -104,8 +104,6 @@ ERP interference suppression scores (incongruent minus congruent amplitude, 460�
 - [Early interference suppression, but not response inhibition, correlates with emergent literacy measures in both 4–5- and 5–6-year-old subsamples](fish-task-correlates-emergent-literacy-circle-does-not.md) — related
 - [Interference suppression assessed at 28–36 months is the only significant predictor of early orthographic knowledge at 4–6 years in the full regression model](interference-suppression-predicts-early-orthographic-knowledge.md) — related
 - [Interference inhibition correlates more strongly with mathematical ability than response inhibition](interference-inhibition-stronger-than-response-inhibition-math.md) — related
-- None of the five reviewed studies of executive function in adolescents with MDD reported quantitative educational achievement results — related
 - [The worst performance rule: slowest responses predict g-loaded measures better than fastest responses, but the effect is absent in a top-1% ability group](worst-performance-rule-reaction-time.md) — related
 - [The correlation between ANS-task performance and mathematical performance appears significant only when incongruent trials requiring inhibition are considered](ans-math-link-incongruent-trials-inhibition.md) — related
-- Only a few executive functions correlated with math school results, with design fluency the sole significant posttest correlate in the experimental condition — related
 - [Reaction time interference control changed significantly more in favor of control schools than intervention schools (5.0 ms, p = 0.03), a finding the authors consider possibly spurious](control-favoring-interference-reaction-time-change.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cultural familiarity of word problems predicts higher engagement, lower anxiety, and greater perceived relevance of tasks
-description: Cultural familiarity of word problems predicts higher engagement, lower anxiety, and greater perceived relevance of tasks
+title: "Culturally familiar word problems predict higher self-reported engagement, lower self-reported anxiety and greater perceived relevance"
+description: "Culturally familiar word problems predict higher self-reported engagement, lower self-reported anxiety and greater perceived relevance"
 id: cultural-familiarity-predicts-engagement-anxiety-relevance
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     title: "Simon Ntumi, Saba Nixon Adzifome, Theophilus Nyamekye & Foster Kwame Vedor (2026). Culturally responsive assessment in mathematical word problems and numerical cognition in multilingual education. Scientific Reports 16:5133. https://doi.org/10.1038/s41598-026-35864-0"
     author: "Simon Ntumi, Saba Nixon Adzifome, Theophilus Nyamekye & Foster Kwame Vedor"
     q: 3
-    i: 3
+    i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Cultural familiarity of word problems predicts higher engagement, lower anxiety, and greater perceived relevance of tasks
+# Culturally familiar word problems predict higher self-reported engagement, lower self-reported anxiety and greater perceived relevance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Cultural familiarity predicted higher engagement (β = 0.53, p < 0.001). [→ Simon Ntumi 2026](#simon-ntumi-2026)
-`q3 i3` Cultural familiarity predicted lower anxiety (β = − 0.41, p = 0.002). [→ Simon Ntumi 2026](#simon-ntumi-2026)
-`q3 i3` Cultural familiarity predicted increased perceived relevance of the tasks (β = 0.46, p < 0.001). [→ Simon Ntumi 2026](#simon-ntumi-2026)
+`q3 i?` Cultural familiarity predicted higher self-reported engagement (β = 0.53, p < 0.001). [→ Simon Ntumi 2026](#simon-ntumi-2026)
+`q3 i?` Cultural familiarity predicted lower self-reported anxiety (β = − 0.41, p = 0.002). [→ Simon Ntumi 2026](#simon-ntumi-2026)
+`q3 i?` Cultural familiarity predicted increased perceived relevance of the tasks (β = 0.46, p < 0.001). [→ Simon Ntumi 2026](#simon-ntumi-2026)
 
 ## Evidence
 
@@ -37,14 +37,14 @@ sources:
 
 Simon Ntumi, Saba Nixon Adzifome, Theophilus Nyamekye & Foster Kwame Vedor (2026). Culturally responsive assessment in mathematical word problems and numerical cognition in multilingual education. Scientific Reports 16:5133. https://doi.org/10.1038/s41598-026-35864-0
 
-`q3 · i3` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Multivariate regression in the same study: "cultural familiarity predicted higher engagement (β = 0.53, p < 0.001), lower anxiety (β = − 0.41, p = 0.002), and increased perceived relevance (β = 0.46, p < 0.001)".
+Multivariate regression on questionnaire ratings in the same study, given in the abstract but not in the results tables: "cultural familiarity predicted higher engagement (β = 0.53, p < 0.001), lower anxiety (β = − 0.41, p = 0.002), and increased perceived relevance (β = 0.46, p < 0.001)".
 
 > "Multivariate regression analysis confirmed that cultural familiarity predicted higher engagement (β = 0.53, p < 0.001), lower anxiety (β = − 0.41, p = 0.002), and increased perceived relevance (β = 0.46, p < 0.001) of the tasks."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Abstract and results contradict each other: performance M 7.21 vs 5.83, d=.89 (abstract) against 18.35 vs 14.70, d=.96 (Table 4); interaction F=4.31 favouring high-proficiency students (abstract) against F=8.31 favouring low-proficiency students (Table 5). Error df of 71 and 74 in the regression and MANOVA do not fit n=160.
 
 ## Related Claims
 - [Students in the culturally familiar context reported higher engagement, clarity and confidence and lower cognitive load than unfamiliar-context peers](familiar-contexts-lower-cognitive-load-higher-clarity.md) — related

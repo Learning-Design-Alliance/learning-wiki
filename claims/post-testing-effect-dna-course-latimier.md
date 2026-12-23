@@ -50,4 +50,4 @@ Preregistered online between-subjects experiment (285 adults, three conditions, 
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — a broader claim this one bears on
 - [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — a broader claim this one bears on
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related
-- [Post-testing yields significantly better retention than pre-testing when total retrieval-practice time is held comparable (position effect)](quiz-position-post-beats-pre-latimier.md) — related
+- [Post-testing yields significantly better retention than pre-testing with the same quiz questions, even though the pre-testing group spent longer in training (position effect)](quiz-position-post-beats-pre-latimier.md) — related

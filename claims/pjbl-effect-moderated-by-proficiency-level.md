@@ -46,7 +46,7 @@ Moderator analysis within the meta-analysis compared effect sizes across beginne
 
 ## Related Claims
 - [The effect of project-based learning on English proficiency is moderated by developmental stage](pjbl-effect-moderated-by-developmental-stage.md) — related
-- [The effect of project-based learning on English proficiency differs significantly by level of education](pjbl-effect-moderated-by-education-level.md) — related
+- [The effect of project-based learning on English proficiency was larger in secondary school studies (d = 1.29) than in college studies (d = 0.37)](pjbl-effect-moderated-by-education-level.md) — related
 - [The effect of project-based learning on English proficiency is moderated by geographic region](pjbl-effect-moderated-by-geographic-region.md) — related
 - [Proficiency level (intermediate vs advanced) did not significantly influence reading or strategy gains in either language](proficiency-level-did-not-moderate-strategy-instruction-gains.md) — reports the opposite
 - [Input-based FFI was more effective than output-based FFI at both beginner and intermediate proficiency levels, and both types showed larger effects for intermediate learners](input-ffi-effective-across-proficiency-levels.md) — related

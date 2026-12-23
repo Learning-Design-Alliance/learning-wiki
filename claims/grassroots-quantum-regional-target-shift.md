@@ -45,8 +45,5 @@ Interview-based regional comparison across grassroots organizations from Africa,
 
 
 ## Related Claims
-- Most grassroots quantum organizations were founded in and after 2019, with a peak in 2021 coinciding with quantum computing hype and the COVID-19 shift to online education — related
-- Quantum education and creating opportunities are the most frequently stated goals of grassroots quantum organizations — related
-- Grassroots quantum organizations are vulnerable due to volunteer dependence and little evidence of transition structures for members in key positions — related
 - [Grassroots quantum organizations employ a broad mix of teaching and learning methods including lectures, journal clubs, hackathons, games, and online and offline events](grassroots-quantum-teaching-methods-mix.md) — related
 - [Latin America faces structural barriers to quantum computing education: no significant regional QC investment and a shortage of trained faculty](latam-structural-barriers-qc-education.md) — related

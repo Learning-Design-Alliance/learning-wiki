@@ -55,7 +55,7 @@ Null direct association between global trait EI (TEIQue) and GPA in this sample,
 - [Emotion regulation variables predict academic outcomes (GPA and academic honors) beyond Big Five personality traits and gender in high school students](era-predicts-academic-outcomes-beyond-big-five.md) — related
 - [Trait self-control is significantly associated with major GPA beyond fluid reasoning and conscientiousness in vocational trainees](trait-self-control-incremental-mgpa-vocational-trainees.md) — related
 - [Previous academic performance is the strongest predictor of university GPA, and adding cognitive predictors raises explained variance to about 44–50%](previous-ap-strongest-predictor-gpa-up-to-50-percent.md) — related
-- [SKT-SRL scores did not correlate significantly with high school GPA in the pilot and validation studies](skt-srl-no-gpa-correlation.md) — related
+- [SKT-SRL scores did not correlate significantly with high school GPA in the pilot and first validation study, and correlated only weakly in the larger second one (r = -.19, higher scores with better grades)](skt-srl-no-gpa-correlation.md) — related
 - [Metacognitive and composite SRL strategy measures show the strongest relationships with learning performance in continuing education](srl-strategy-type-performance-differences.md) — related
 - [Motivational variables rarely explain more than 10% of the variance in behavior and outcomes](motivational-variables-rarely-exceed-10-percent-variance.md) — related
 - [Clinical instructors' ratings of students' emotional intelligence correlate with clinical performance while student self-ratings do not](ci-rated-emotional-intelligence-correlates-clinical-performance.md) — related

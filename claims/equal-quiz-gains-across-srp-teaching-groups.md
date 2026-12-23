@@ -46,10 +46,9 @@ Analysis of identical pre- and after-class quizzes for all 178 participants in a
 
 ## Related Claims
 - [Peer education and traditional teaching both improved attitudes toward physical education, with no significant difference between the two groups.](peer-education-no-group-difference-pe-attitudes.md) — related
-- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related
 - [Both periodontal endoscopy-assisted groups rated the teaching method significantly higher than the traditional group in stimulating interest and confidence in future learning and practice](endoscopy-assisted-teaching-raises-interest-confidence.md) — related
-- [Post-course knowledge quiz scores rose from pre-course to post-course in nuclear medicine residents after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study](flipped-classroom-cbl-improves-nuclear-medicine-resident-quiz-scores.md) — related
+- [Knowledge quiz scores rose from pre-course to post-course in residents rotating through a nuclear medicine department after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study](flipped-classroom-cbl-improves-nuclear-medicine-resident-quiz-scores.md) — related
 - [Experimental-group quiz scores rose significantly from before to after each PA-PBL session](pa-pbl-quiz-gains-pre-post.md) — related
 - [The periodontal endoscopy-assisted in-person group outperformed the other two groups on operative skill assessment, driven by calculus removal](pe-inperson-higher-skill-calculus-removal.md) — related
 - [IBVR and TBVR show no significant differences in quiz knowledge gain, cognitive load, or most HRV metrics](ibvr-tbvr-no-difference-knowledge-load-hrv.md) — related
@@ -62,7 +61,7 @@ Analysis of identical pre- and after-class quizzes for all 178 participants in a
 - [Within the e-learning group, quiz scores improved significantly from pre- to post-quiz in all four modules of the reproductive health e-course](e-learning-module-pre-post-quiz-gains.md) — related
 - [Personalized quiz generation produced significant pretest-to-posttest gains within the experimental group, while the two groups did not differ significantly on the posttest](personalized-quiz-pre-post-gains-not-posttest-group-difference.md) — related
 - [Pre-test sexual health knowledge scores did not differ significantly across the three teaching conditions](pretest-scores-similar-across-three-conditions.md) — related
-- [Within-group paired comparisons showed statistically significant knowledge and attitude gains in the online education group but no statistically significant improvement in the traditional learning group.](online-group-significant-gains-traditional-no-gains-standard-precautions.md) — reports the opposite
+- [Knowledge of standard precautions rose by the same 2.8 points in an online group and a traditional lecture group, and attitude scores rose in both, although the article reports only the online gains as significant](online-group-significant-gains-traditional-no-gains-standard-precautions.md) — reports the opposite
 - [Post-test and final scores showed no statistically significant difference between the design thinking and traditional learning groups](dt-tl-posttest-final-no-significant-difference.md) — related
 - [Analysis competence improved significantly from pretest to posttest across all three reflection formats](global-analysis-competence-gains-praxissemester.md) — related
 - [Scores rose significantly from pretest to immediate posttest after both the case-based panel sessions and the didactic lectures (p < 0.0001)](cbpd-cm-and-dl-pre-post-gains.md) — related

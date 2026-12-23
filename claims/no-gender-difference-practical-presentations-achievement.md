@@ -45,13 +45,9 @@ Independent-samples t-test comparing post-test means of male and female students
 
 
 ## Related Claims
-- No statistically significant gender difference in chemistry achievement among students taught through computer-based simulations — related
-- Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
-- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related
 - [No significant gender difference in Arabic oral skills gains when both groups are taught with VTM or traditional methods](vtm-arabic-oral-skills-no-gender-effect.md) — related
 - [Ninth graders taught pre-vocational education with practical presentations had higher raw post-test means than peers taught by lecturing, but the pre-test-adjusted difference was reported at p = 0.053](practical-presentations-higher-achievement-than-lecturing.md) — related
 - [No significant gender difference in performance among undergraduates taught with blended learning](no-gender-difference-blended-learning-performance.md) — related
-- No significant gender difference in performance among undergraduates exposed to e-learning — related
 - [Gender did not significantly influence achievement among students taught Geography with PowerPoint presentation](powerpoint-no-gender-difference-geography.md) — related
 - [No significant gender difference in achievement among students taught circle geometry with mastery learning](mastery-learning-no-gender-difference-circle-geometry.md) — related
 - [No statistically significant gender difference in achievement or anxiety among students taught electrochemistry with CTCA](ctca-no-gender-difference-achievement-anxiety.md) — related

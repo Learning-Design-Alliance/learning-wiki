@@ -46,6 +46,4 @@ Descriptive analysis of a 4-point Likert teacher social validity questionnaire c
 
 
 ## Related Claims
-- [Student social validity responses were generally favorable, with highest agreement for small-group or partner work and mixed responses on graphing](student-social-validity-favorable.md) — related
-- Teachers and parents rated PTR-YC as socially valid, finding it acceptable, effective, and unlikely to produce negative side effects — related
 - [Implementing collaborative argumentation is challenged by time constraints, curriculum fit, teacher training, and system-level support](argumentation-implementation-challenges.md) — related

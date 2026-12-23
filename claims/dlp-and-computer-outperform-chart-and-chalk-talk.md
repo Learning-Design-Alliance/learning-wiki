@@ -46,9 +46,3 @@ Quasi-experimental comparison of four treatment groups (25 pupils each) taught t
 
 ## Related Claims
 - [The study concludes that ICT tools/models help teachers teach effectively compared with traditional/conventional teaching methods](ict-tools-more-effective-than-conventional-methods.md) — a broader claim this one bears on
-- Form Six students taught graph functions with Geometer's Sketchpad scored significantly higher on the post-test achievement measure than students taught by chalk and talk — related
-- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
-- ICT-based instruction produces a significant main effect on the economics learning outcomes of students with hearing impairment — related
-- Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — related
-- Prospective teachers taught Mathematics with a multimedia package scored significantly higher on the post-test than peers taught with Active Learning Methodology — related
-- ICT-supported social studies teaching produced higher achievement post-test scores than traditional instruction in a quasi-experiment with 6th graders — related

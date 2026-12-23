@@ -50,5 +50,5 @@ Qualitative interview finding: lecturers noted the three typical unintentional i
 
 ## Related Claims
 - [Conventional measures — physical activity breaks and sit-stand desks — are hardly used in university teaching](conventional-measures-rarely-used-university-teaching.md) — related
-- [Classroom movement breaks increase physical activity and reduce sedentary behaviour during university classes](cmb-increases-class-physical-activity.md) — related
+- [University students walk or stand more in classes with movement breaks or sit-stand desks than in classes without them](cmb-increases-class-physical-activity.md) — related
 - [University lecturers are largely unfamiliar with and rarely use physically activating teaching methods and measures](lecturers-unfamiliar-with-physically-activating-strategies.md) — related

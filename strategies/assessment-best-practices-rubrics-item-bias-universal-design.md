@@ -55,4 +55,4 @@ The article recommends that individual instructors, though constrained by academ
 -
 
 ## Key Sources
-- Connor Gorman, David Webb, Kevin Gee. (2016). Hierarchical Linear Modeling Approach to Measuring the Effects of Class Size and Other Classroom Characteristics on Student Learning in an Active-Learning Based Introductory Physics Course. University of California, Davis. https://scholar.google.com/scholar?q=Hierarchical+Linear+Modeling+Approach+to+Measuring+the+Effects+of+Class+Size
+- Connor Gorman, David Webb, Kevin Gee. (2016). Hierarchical Linear Modeling Approach to Measuring the Effects of Class Size and Other Classroom Characteristics on Student Learning in an Active-Learning Based Introductory Physics Course. University of California, Davis. [doi:10.48550/arXiv.1809.00218](https://doi.org/10.48550/arXiv.1809.00218)

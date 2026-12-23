@@ -45,5 +45,3 @@ Conference report of an analytical observational study of oral reading: graphic 
 
 
 ## Related Claims
-- The reviewer concludes the advantage of a wide attention span should be made available to young readers through special training in the early grades — related
-- Good readers in the lower grades show the eye-habits of mature readers, per laboratory studies of reading — related

@@ -62,7 +62,7 @@ Eye-tracking looking-time analysis during encoding: "viewing time of the reveale
 > "during the encoding period (when memoranda appeared on the screen), viewing time of the revealed objects was greater in the fixed versus control condition [choice, 66.4 ± 3.3% (mean ± SEM); fixed, 78.6 ± 2.8%; difference, t(14) = 4.01, p = 0.001]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right: the laterality x condition interaction is given as F(1) = 33.74 with p = 0.04 (that F implies p < 0.001 with about 20 participants), and the eye-tracking study of 16 participants reports paired tests with 19 degrees of freedom, the same as the fMRI study.
 
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied

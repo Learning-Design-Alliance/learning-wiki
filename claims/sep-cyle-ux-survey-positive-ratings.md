@@ -67,4 +67,3 @@ Same UX survey: testing-tutorial usefulness questions (Q15-Q20) averaged 3.49 an
 - [Heuristic evaluation of SEP-CyLE was generally favorable (about 59% agree/strongly agree), with dissatisfaction concentrated on Q9, Q20 and Q21 (interface pleasantness, live support, email assistance)](heuristic-evaluation-favorable-with-help-gaps.md) — related
 - [In cognitive walkthroughs, most SEP-CyLE tasks were easy for students, but tasks 4, 8, 11 and 12 (counting content pages, tutorials, tutorial videos and external links) were relatively difficult](cognitive-walkthrough-task-difficulty-pattern.md) — related
 - [Students explicitly assigned software testing learning objects in SEP-CyLE showed a statistically significant pre-to-posttest gain in software testing knowledge](sep-cyle-treatment-prepost-significant-gain.md) — related
-- Design quality relates to user perception of products — related

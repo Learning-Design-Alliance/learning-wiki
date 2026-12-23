@@ -45,4 +45,3 @@ Review citing the authors' own recent work (Widagdo et al., referenced) on exper
 
 
 ## Related Claims
-- Non-coding RNAs participate in learning and memory: microRNAs in fear-related learning and memory, and long non-coding RNAs regulated by experience in behavioural adaptation, as the review reports — related

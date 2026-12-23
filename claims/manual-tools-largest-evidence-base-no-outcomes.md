@@ -67,10 +67,8 @@ In the manual-tools synthesis section, the review reports that relations-to-othe
 ## Related Claims
 - [Kinematic assessment systems for laparoscopic cholecystectomy are weakly validated, restricted to small datasets, and capture only a narrow component of operative competence](kinematic-lc-tools-limited-validation-narrow-construct.md) — related
 - [No objective assessment tool for laparoscopic cholecystectomy demonstrates comprehensive validity across all Messick domains, so no gold standard exists](no-gold-standard-lc-skill-assessment-tools.md) — a broader claim this one bears on
-- Methodological quality of LC assessment-tool studies is moderate (MERSQI median 12.5) and outcomes rarely extend beyond performance-level measures — a broader claim this one bears on
 - [AI-based assessment systems show strong internal performance and early real-time deployment for critical view of safety detection, but lack external validation and clinical impact evidence](ai-lc-assessment-strong-internal-weak-external.md) — related
 - [Most identified assessment tools demonstrate construct or concurrent validity, but predictive validity is absent across tool categories](construct-validity-common-predictive-absent.md) — related
 - [Reliability and validity evidence for patient safety assessment tools is modest: internal structure reported for 22 tools, content validity for 14, and correlations with other assessments for only eight](modest-validity-evidence-safety-tools.md) — related
-- Department chairs judge operating-room exposure sufficient but doubt independent readiness at certification and criticize the surgical catalog — related
 - [Logbooks alone do not deliver sufficient reliability or validity for accreditation purposes and do not correlate with educational outcomes](logbooks-alone-insufficient-for-accreditation.md) — related
 - [Validity evidence for patient-outcome measures is rarely reported](validity-evidence-rarely-reported-patient-outcomes.md) — related

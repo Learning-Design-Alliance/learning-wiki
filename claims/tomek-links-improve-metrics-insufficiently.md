@@ -67,4 +67,3 @@ Tomek Links applied to the post-rubric data sets; 15%-18% of cases dropped for 1
 ## Related Claims
 - [After rubric implementation, admissions decisions from application data could not be acceptably modeled, even with hyperparameter tuning](post-rubric-application-data-unmodelable.md) — related
 - [A conditional inference forest acceptably models pre-rubric physics graduate admissions decisions, with physics GRE score, quantitative GRE score, and undergraduate GPA the only meaningful features](pre-rubric-admissions-model-quantitative-metrics-meaningful.md) — related
-- Cross-dataset testing and the 5x2 cv combined F-test indicate the admissions process changed after rubric implementation — related

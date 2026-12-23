@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A sequence of collaborative improv games increased word and sentence usage in high school students' journal writing"
-description: "A sequence of collaborative improv games increased word and sentence usage in high school students' journal writing"
+title: "High school students' journal entries grew more in words and sentences during a sequence of collaborative improv games than in comparison writing classes or a prior baseline period"
+description: "High school students' journal entries grew more in words and sentences during a sequence of collaborative improv games than in comparison writing classes or a prior baseline period"
 id: improv-games-increase-writing-fluency
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-23
 sources:
   - id: demichele-2015
     resource: "https://doi.org/10.59236/ijea16n10"
@@ -29,11 +28,11 @@ sources:
     rigour: 1
 ---
 
-# A sequence of collaborative improv games increased word and sentence usage in high school students' journal writing
+# High school students' journal entries grew more in words and sentences during a sequence of collaborative improv games than in comparison writing classes or a prior baseline period
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a quasi-experimental comparison study, students who participated in a sequence of improv story-telling and story-writing games showed greater increases in word and sentence usage in journal writing than students in comparison writing classes. [→ DeMichele 2015](#demichele-2015)

@@ -47,5 +47,3 @@ Subpopulation analyses in Mplus using the Complex data command produced the comp
 ## Related Claims
 - [Higher school-level bushfire affectedness flattens the Year 3 to Year 5 developmental trajectory in reading and numeracy scores 2–4 years after the disaster](bushfire-affectedness-flattens-reading-numeracy-trajectories.md) — possibly the same claim (merge candidate)
 - [The authors hypothesize that the observed reading and numeracy deficits may be cognitively mediated, directly or through PTSD development](cognitively-mediated-academic-deficits-hypothesis.md) — related
-- No significant bushfire-affectedness effect on Year 3 to Year 5 score progression in writing, spelling, or grammar — related
-- NAPLAN domain scores rose significantly from Grade 3 to Grade 5 overall and within each affectedness region — related

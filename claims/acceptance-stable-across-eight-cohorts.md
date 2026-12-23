@@ -47,5 +47,4 @@ Temporal analysis across eight cohorts (2018–2026) using Kruskal–Wallis with
 ## Related Claims
 - [Over 90% of final-year medical students agree that the simulated patient may die if the clinical scenario evolves in that direction](final-year-students-accept-simulated-death.md) — related
 - [Acceptance of simulated patient death does not differ by sex or age among final-year medical students](no-sex-or-age-differences-in-acceptance.md) — related
-- The study's findings characterise attitudinal acceptance of the possibility of simulated death, not the lived reaction to an experienced death — related
 - [Prior experimental evidence on simulated death is divided and drawn almost exclusively from novice learners, pointing to developmental stage as the critical moderator](simulated-death-evidence-divided-novice-learners.md) — related

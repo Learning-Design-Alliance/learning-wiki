@@ -48,5 +48,3 @@ Comparison of school sectors within Houston table, 2018-19. Magnet vs. other dis
 ## Related Claims
 - [Black students in Houston charter and magnet schools outperformed Black students in Houston district schools in reading and math](houston-black-students-charter-magnet-beat-district.md) — a narrower finding that bears on this claim
 - [Houston charter school ELL students outperformed district-school ELL students in both subjects, while magnet ELL students trailed](houston-ell-charter-advantage-magnet-trails.md) — related
-- Houston charter school students outperformed Houston other district school students in both reading and math in 2018-19 — related
-- Houston students made significantly greater math growth than the state average in 2018-19, but reading growth was not significantly different — related

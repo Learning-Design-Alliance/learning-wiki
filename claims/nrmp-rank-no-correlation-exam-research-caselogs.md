@@ -47,4 +47,3 @@ Spearman's rho correlations in the same retrospective 18-resident cohort found "
 ## Related Claims
 - [Better NRMP rank correlates with higher milestone evaluations among otolaryngology residents at a single institution](nrmp-rank-milestone-evaluation-correlation.md) — related
 - [NRMP rank shows no significant association with chief resident selection, teaching awards, or post-residency position](nrmp-rank-no-association-categorical-outcomes.md) — related
-- Prior otolaryngology studies of NRMP rank and residency performance yielded mixed results, consistent with this study's null findings on traditional metrics — related

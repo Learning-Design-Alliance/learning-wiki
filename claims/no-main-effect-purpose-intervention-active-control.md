@@ -42,7 +42,7 @@ Main effect from the primary OLS model of the 2 × 2 field experiment: "no signi
 > "There were no significant main effects of either manipulation on student scores, student purpose intervention versus control, F(1, 287) = 0.259, p = .611, SMD = −0.050, 95% CI [−.171, 0.271]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The main effect of the purpose intervention is printed as SMD = −0.050 with 95% CI [−.171, 0.271], an interval centred on +0.050; the sign of the estimate is probably a misprint. The size (negligible) is unaffected.
 
 ## Related Claims
 - [A purpose lay theory intervention improved writing performance only when paired with a purpose-affording teacher note](purpose-intervention-note-interaction-writing-scores.md) — related

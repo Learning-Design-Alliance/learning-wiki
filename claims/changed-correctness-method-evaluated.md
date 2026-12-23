@@ -45,7 +45,4 @@ The abstract identifies "An important change from a previous approach" in the co
 
 
 ## Related Claims
-- The subsystem handles dimensional units of physical quantities throughout, described as a new feature — related
-- Equation-dependence determination lets the help module model which equations the student appears to know — related
-- The subsystem checks the validity of equations students enter and determines dependence on other equations — related
 - [Physics and mathematics communities hold different hidden epistemological assumptions about equations that can cause students difficulties](physics-math-hidden-epistemological-differences.md) — related

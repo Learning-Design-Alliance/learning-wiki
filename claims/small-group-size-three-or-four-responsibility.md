@@ -45,5 +45,5 @@ Focus group result: in seven of nine interviews students linked group size to re
 
 
 ## Related Claims
-- [Positive interdependence experienced as responsibility toward group members was present in all groups, and uneven contribution was not perceived as free riding](positive-interdependence-responsibility-no-free-riding.md) — related
+- [All nine groups experienced positive interdependence as needing one another, six discussed responsibility, and uneven contribution was not perceived as free riding](positive-interdependence-responsibility-no-free-riding.md) — related
 - [Optimal clustering of five-channel CPS sequences detected three types of collaborative patterns among graduate student groups](three-collaborative-pattern-types-cps.md) — related

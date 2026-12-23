@@ -39,7 +39,7 @@ The authors recommend: repeated studies with long-term assessment to determine s
 ## Claims
 
 - [RCDP ACLS simulation produces greater ACLS knowledge gains than traditional simulation, which showed no significant change](../claims/rcdp-acls-simulation-greater-knowledge-gains.md) [+W]
-- [RCDP ACLS simulation with standardized prebriefing and video-based formative feedback produces greater ACLS self-efficacy gains than traditional simulation in nursing students](../claims/rcdp-acls-simulation-greater-self-efficacy-gains.md) [+W]
+- [Nursing students given RCDP ACLS simulation with standardized prebriefing and video-based formative feedback reported larger ACLS self-efficacy gains than a non-randomised group given traditional simulation](../claims/rcdp-acls-simulation-greater-self-efficacy-gains.md) [+W]
 - [RCDP can impose high cognitive load and lower learning satisfaction compared to traditional training, per prior literature cited by the authors](../claims/rcdp-cognitive-load-and-satisfaction-concerns.md) [~W]
 - [Within the RCDP experimental group, ACLS performance skill and team communication rose significantly from the first to the second simulation](../claims/rcdp-second-simulation-performance-communication-gains.md) [+W]
 

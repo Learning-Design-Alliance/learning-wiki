@@ -65,11 +65,9 @@ Secondary Likert outcome on recommendation likelihood in the same trial. 23/35 e
 
 ## Related Claims
 - [Participants in the e-learning group were more likely to recommend the learning method to a colleague than video-group participants](elearning-higher-recommendation-likelihood.md) — possibly the same claim (merge candidate)
-- Both video and text/image groups reported satisfaction with the materials and activities in class — related
 - [Composite satisfaction scores were higher (less satisfied) in the in-person group, converging with item-level findings](composite-score-in-person-lower-satisfaction.md) — related
 - [Undergraduate course satisfaction dropped sharply after courses moved fully online during COVID-19, with very satisfied students falling from 51 percent to 19 percent](satisfaction-drop-sudden-online-covid.md) — related
 - [Senior medical students following a highly interactive e-learning module acquire more NIHSS knowledge asynchronously than students following the traditional didactic video](e-learning-module-outperforms-didactic-video-nihss-medical-students.md) — related
-- Respondents rated online class usefulness modestly: 31.5% very helpful, 44.9% somewhat helpful, 23.5% not helpful on a 1–10 Likert scale — related
 - [Paramedics who used the e-learning module were more likely to recommend the course to a colleague than those who used the video](elearning-higher-recommendation-nihss-paramedics.md) — related
 - [Intervention PCPs were more satisfied with the web curriculum and most preferred it over reading materials or CME classes](higher-satisfaction-web-curriculum.md) — related
 - [Participants rated the course with the e-learning module as 'very useful' significantly more often, while overall satisfaction was similar between groups](e-learning-higher-very-useful-rating-satisfaction-similar.md) — reports the opposite

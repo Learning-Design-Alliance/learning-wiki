@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL improves comprehensive question scores compared with LBL (pooled SMD 0.53)
-description: PBL improves comprehensive question scores compared with LBL (pooled SMD 0.53)
+title: "Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)"
+description: "Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)"
 id: pbl-comprehensive-question-scores-smd-053
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-05
 sources:
   - id: xu-wei-2021
     resource: "https://doi.org/10.1097/MD.0000000000027402"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# PBL improves comprehensive question scores compared with LBL (pooled SMD 0.53)
+# Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Across 3 studies reporting comprehensive question scores, PBL students scored higher than LBL students, pooled SMD 0.53 (95% CI 0.29, 0.78). [→ Xu Wei 2021](#xu-wei-2021)
@@ -43,7 +42,7 @@ Random-effects pooling of the 3 included studies that reported comprehensive que
 > "Three studies revealed the ability of student to solve comprehensive questions in PBL and LBL group. The pooled SMDs with 95% CIs of comprehensive question score were calculated to be 0.53 (0.29, 0.78) (Fig. 3). This finding proved that the ability of student from PBL curriculum to analyze and solve comprehensive questions was stronger than that from LBL curriculum."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 prints identical means and spreads for Li 2007 and Yu 2006 (78.24, 8.36 against 69.42, 7.95) and the same lecture-group values for Tang 2014 and Lan 2018 (80.32, 4.14), so the pooled SMDs may rest on duplicated or miscopied data; the column headed SEM also holds values the size of SDs.
 
 ## Related Claims
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
@@ -62,5 +61,5 @@ Random-effects pooling of the 3 included studies that reported comprehensive que
 - [Participation in the Pharmacotrophy tournament was associated with 20.1% higher pharmacology exam marks than non-participants, with comparable overall academic levels](pharmacotrophy-higher-pharmacology-marks.md) — a narrower finding that bears on this claim
 - [Fifth-year medical students who chose training with the Serious Game EMERGE scored significantly higher on a key feature examination than those who chose small-group PBL](emerge-higher-key-feature-exam-than-pbl.md) — related
 - [PBL effect sizes on examination scores increase with the methodological quality score of the included studies](pbl-effect-larger-higher-quality-studies.md) — related
-- [PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
+- [Students taught with PBL score higher on examinations than students taught by lecture in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
 - [CBL improves medical students' case analysis ability more than LBL (pooled SMD 1.29, 3 RCTs)](cbl-improves-case-analysis-smd-1-29.md) — related

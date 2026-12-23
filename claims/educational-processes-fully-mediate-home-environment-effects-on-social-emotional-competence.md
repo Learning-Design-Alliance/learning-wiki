@@ -50,7 +50,6 @@ Structural model in AMOS with educational processes as mediator, controlling age
 - [Neighborhood effects on graduation appear to operate in part through neighborhood effects on parents (time-varying family characteristics)](neighborhood-effects-mediated-through-parents.md) — related
 - [Gender moderates the link between educational processes and children's social–emotional competence, with stronger associations for girls than boys](gender-moderates-educational-processes-to-social-emotional-competence-link.md) — related
 - [Conditional indirect effects of the home learning environment through educational processes are larger for girls than for boys](conditional-indirect-effects-larger-for-girls-than-boys.md) — related
-- Family-side evidence on GenAI guidance is thin, largely descriptive, and centered on parental beliefs and mediation strategies — related
 - [Effects of family-centered practices on parent-child interactions and child development are mediated by parents' self-efficacy beliefs and well-being](family-centered-practices-mediated-by-parent-beliefs.md) — related
 - [Gaming the system fully mediated the relation between learning condition and learning outcomes](gaming-the-system-fully-mediates-condition-learning.md) — related
 - [Parent support was a statistically meaningful predictor of Emotional Wellbeing regardless of condition or time point](parent-support-predicts-emotional-wellbeing.md) — related

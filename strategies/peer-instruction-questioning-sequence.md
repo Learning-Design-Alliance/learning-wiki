@@ -61,4 +61,4 @@ Peer Instruction restructures lecture so short presentations on key points are e
 -
 
 ## Key Sources
-- Crouch, C. H., Watkins, J., Fagen, A. P., & Mazur, E. (2003). Peer Instruction: Engaging Students One-on-One, All At Once. Research-Based Reform of University Physics. https://scholar.google.com
+- Crouch, C. H., Watkins, J., Fagen, A. P., & Mazur, E. (2007). Peer Instruction: Engaging Students One-on-One, All At Once. *Reviews in Physics Education Research, 1*(1), 1-55. [doi:10.1119/revperv1.1.3](https://doi.org/10.1119/revperv1.1.3)

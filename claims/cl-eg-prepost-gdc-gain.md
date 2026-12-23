@@ -51,4 +51,3 @@ Paired t-test pre–post comparison of the integrated GDC index in the experimen
 - [A model-and-methodology intervention significantly improves pre-service primary teachers' skills in using conceptual tables and graphic organizers compared with traditional instruction](model-forms-organizer-skills-quasi-experiment.md) — related
 - [After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group](ict-pedagogy-posttest-higher-teaching-competence.md) — related
 - [The digital skills (ICT) competency dimension rose from pre-test to post-test after VR use in one group with no comparison group; the change was marginal and non-significant (p = 0.0885)](vr-ict-competency-marginal-non-significant.md) — related
-- Control-group changes in digital competence indicators over the same period are not statistically significant — a broader claim this one bears on

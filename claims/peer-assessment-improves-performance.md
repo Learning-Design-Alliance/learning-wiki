@@ -117,7 +117,7 @@ A meta-analysis of 54 control-group studies (141 effect sizes; the abstract's fi
 - [Self-assessment improves self-regulated learning](self-assessment-improves-self-regulated-learning.md) — judging quality criteria benefits the assessor's own regulation
 - [Active learning improves exam performance](active-learning-improves-exam-performance.md) — evaluating peers' work is an active engagement with quality criteria
 - [Participants reported significant improvement in their ability to deliver, receive, and implement feedback between the seminar and the time of survey](group-processing-improves-feedback-delivery-reception-implementation.md) — related
-- [Online peer assessment shifts instructional assessment from teacher-controlled to a combination of teacher assessment and student peer assessment](online-peer-assessment-shifts-assessment-control-to-students.md) — related
+- [A 2007 report on online peer assisted learning asserts, without data, that online instruction has been shifting from teacher-controlled assessment to a combination of teacher and peer assessment](online-peer-assessment-shifts-assessment-control-to-students.md) — related
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — related
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](peer-assessment-structured-criteria-improve-learning.md) — related
 - [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related
@@ -137,15 +137,13 @@ A meta-analysis of 54 control-group studies (141 effect sizes; the abstract's fi
 - [Formative feedback dominates authentic assessment designs while sustainable feedback is rare](aa-formative-feedback-dominates-sustainable-rare.md) — related
 - [Quality control in peer assessment can be exercised proactively or reactively on students and their assessments](peer-assessment-quality-control-proactive-reactive.md) — related
 - [Web-SPA peer review activities showed considerable consistency between instructor and peer marks and improved quality of work](web-spa-peer-review-consistency-and-improvement.md) — a narrower finding that bears on this claim
-- [Cognitive feedback benefits assessors rather than assessees, and weak students do not benefit from receiving more feedback](cognitive-feedback-benefits-assessors-not-assessees.md) — reports the opposite
+- [Giving cognitive feedback to peers was associated with assessors' own project scores, while receiving it was not associated with assessees' scores](cognitive-feedback-benefits-assessors-not-assessees.md) — reports the opposite
 - [Process-based and product-based feedback produce larger performance gains than no feedback, with rubric-based feedback only marginal](process-product-feedback-strongest-performance-gains.md) — a narrower finding that bears on this claim
 - [Holding participants accountable for critique quality (not evaluation accuracy) improves review outcomes](accountability-for-critique-quality-improves-reviews.md) — a narrower finding that bears on this claim
 - [Seventh graders could in principle give relevant peer feedback on ELOs, but their peer-assessment skills needed further development](seventh-graders-peer-feedback-skills.md) — a narrower finding that bears on this claim
 - [Instructor feedback using a structured HAPA form outperformed unstructured feedback on write-up scores](structured-hapa-feedback-form-outperforms-unstructured.md) — related
 - [Facebook-based peer comment activities significantly improve students' writing quality over a semester](facebook-peer-comments-improve-writing-quality.md) — a narrower finding that bears on this claim
 - [Paper-and-pen peer comment activities significantly improve students' writing quality over a semester](paper-pen-peer-comments-improve-writing-quality.md) — a narrower finding that bears on this claim
-- The literature review found strong meta-analytic support for three programme components (audience/purpose emphasis, formative assessment, shared writing) but no evidence for imitation of oral scripts, gestures or visual displays — related
-- Formative peer evaluation improves students' perceptions of the learning climate and competence, but not doubt, compared to summative-only peer evaluation. — related
 - [Collaborative writing and rubric-guided peer feedback were experienced as meaningful learning experiences supporting engagement with persuasive essay writing](collaborative-writing-peer-feedback-meaningful.md) — a narrower finding that bears on this claim
 - [The educational value of EPAAs depended primarily on the quality of the feedback discussion](epaa-educational-value-depends-on-feedback-quality.md) — related
 - [Formative assessment and continuous feedback are prioritized over traditional offline final examinations in the evaluation phase](formative-assessment-over-final-exams-bmooc.md) — related

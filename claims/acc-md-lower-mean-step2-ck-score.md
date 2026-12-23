@@ -46,7 +46,6 @@ The authors report, from the study-sample comparison of USMLE Step 2 CK scores, 
 
 ## Related Claims
 - [Higher USMLE Step 2 CK scores were independently associated with lower odds of not meeting program director overall performance expectations](higher-step2-ck-lower-odds-not-meeting-expectations.md) — related
-- Students matching into Dermatology had the highest mean USMLE scores and students matching into Family Medicine the lowest — related
 - [Medical students with disabilities score lower on USMLE Step 2 CK than matched nondisabled peers, even after adjustment for MCAT score](mswd-lower-step2-ck-scores.md) — related
 - [Private institutions scored higher than public institutions on USMLE Step 1 and Step 2 CK, with a 2.7-point MCAT advantage at matriculation](private-public-usmle-score-differences.md) — related
 - [Non-USIMGs had higher Step 2 CK scores and slightly higher patient volume than USIMGs](non-usimgs-higher-step2-scores.md) — related

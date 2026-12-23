@@ -45,6 +45,3 @@ Web-survey of 333 matched graduates; Pearson correlations of AA-GPA with first-c
 
 
 ## Related Claims
-- Gender shows no significant correlation with career and satisfaction factors among dental graduates — related
-- Graduating GPA correlates positively with employment status of recent dental graduates — related
-- Employment status and dentistry as first career choice differ significantly by GPA in Kruskal-Wallis tests — related

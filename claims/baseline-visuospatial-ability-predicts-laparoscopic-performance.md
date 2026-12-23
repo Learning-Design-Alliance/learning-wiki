@@ -70,7 +70,6 @@ Pearson correlations at baseline (T1) between the 3D visuospatial T-score and la
 ## Related Claims
 - [Baseline bimanual coordination on the 2HAND test correlated positively with hand–eye coordination performance](baseline-2hand-correlates-hand-eye-coordination.md) — related
 - [Spatial ability correlated positively with neuroanatomy performance across pretest and both quizzes in a crossover 3D-module study (Allen et al.)](allen-spatial-ability-correlates-neuroanatomy-performance.md) — a broader claim this one bears on
-- Spatial ability significantly predicts learning gains in XR anatomy training contexts, suggesting elementary XR designs need layered scaffolds for varying spatial reasoning — a broader claim this one bears on
 - [Learners with higher visuospatial ability outperform lower-visuospatial-ability learners on recognition and factual knowledge when learning fish movements in Desktop-VR](vsa-main-effect-learning-desktop-vr.md) — related
 - [Visual-spatial working memory predicts higher-order QNC (Level II/III) but not basic numerical skills, and is linked to Grade 3 math only indirectly](visuospatial-sketchpad-predicts-higher-qnc.md) — related
 - [tDCS showed no independent effect on camera navigation or hand–eye coordination outcomes in laparoscopic training](tdcs-no-effect-camera-navigation-hand-eye.md) — related
@@ -82,5 +81,4 @@ Pearson correlations at baseline (T1) between the 3D visuospatial T-score and la
 - [VSA predicts training progress in VR simulator tasks, particularly at the beginning of the learning phase](vsa-predicts-training-progress.md) — related
 - [On a novel, spatially complex laparoscopic task, visual-spatial ability and perceived task demands predict performance beyond viewing mode](visual-spatial-ability-predicts-novel-task.md) — related
 - [A one-hour simulation training session on needle visualization improved residents' clinical UGRA success rate compared to no simulation training](simulation-training-improves-ugra-clinical-success.md) — related
-- Simulation-group trainees scored significantly better on the Shape Memory visuo-spatial test at baseline than control trainees — related
 - [Visual objective markers significantly improved navigation of the virtual environment for students less familiar with virtual games](objective-markers-aid-novice-game-navigation.md) — related

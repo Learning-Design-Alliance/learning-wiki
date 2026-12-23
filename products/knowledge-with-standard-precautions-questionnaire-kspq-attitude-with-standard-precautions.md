@@ -24,7 +24,7 @@ A validated Chinese-context assessment battery developed or adapted for nursing 
 - **Standard precautions knowledge, attitude, and compliance assessment tool package**: A researcher-constructed tool package based on CDC guidelines and prior literature, measuring knowledge of standard precautions with 18 items, attitudes with 16 items, and compliance with a 50-item observational checklist scored 0–2 per item (completely done 2, partially done 1, not done 0). Psychometrics revealed "acceptable reliability and validity (Cronbach's alpha = 0.74)", with subscale consistency coefficients of 0.75, 0.73, and 0.68 for knowledge, attitude, and compliance. (AL-Mugheed K et al. (2022))
 
 ### Claims
-- [After the intervention, nursing students who received online instruction had higher mean scores on standard precautions knowledge and attitude domains than the traditional lecture group.](../claims/online-education-higher-posttest-knowledge-attitude-standard-precautions.md) [+M]
+- [Nursing students taught standard precautions online had higher post-test knowledge and attitude scores than a traditional lecture group, but they also started higher and gained no more](../claims/online-education-higher-posttest-knowledge-attitude-standard-precautions.md) [+M]
 - [After the intervention, the game-based virtual reality phone application group had higher mean compliance scores across all standard precautions domains than the traditional laboratory class group.](../claims/game-based-vr-app-higher-posttest-compliance-standard-precautions.md) [+M]
 
 ## Related Products and Programmes

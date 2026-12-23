@@ -44,7 +44,7 @@ Randomized controlled two-arm study of 40 medical students performing 10 ex vivo
 > "Training with the iSurgeon showed higher cumulative both global (25.3 ± 4.3 vs. 23.5 ± 4.0, p ≤ 0.001) and task-specific (50.8 ± 11.1 vs. 41.2 ± 9.4, p ≤ 0.001) OSATS scores."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Control-group complication mean is printed three ways (3.6 abstract, 3.8 text, 3.7 Table 2), and the first-session control SD for task-specific GOALS is printed as 23 (4.4 ± 23), a misprint.
 
 ## Related Claims
 - [AR telestration reduces total laparoscopic training time by about 30% compared with verbal guidance only in novices](ar-telestration-faster-laparoscopic-training.md) — related
@@ -52,9 +52,8 @@ Randomized controlled two-arm study of 40 medical students performing 10 ex vivo
 - [AR telestration does not improve operation time in porcine laparoscopic cholecystectomy](ar-telestration-lc-time-not-improved.md) — related
 - [AR telestration reduces error rates and raises scored points across laparoscopic training tasks compared with verbal guidance only](ar-telestration-reduces-training-errors.md) — related
 - [The performance advantage of AR telestration guidance is already visible after the first guided laparoscopic cholecystectomy](isurgeon-advantage-after-first-lc.md) — a narrower finding that bears on this claim
-- [Baseline laparoscopic performance is comparable between groups, but the iSurgeon group was faster only at baseline](isurgeon-baseline-comparable-faster-baseline-time.md) — related
 - [AR telestration guidance increases achievement of the critical view of safety and successful completion within the 90-minute limit despite more difficult livers](isurgeon-cvs-and-successful-completion.md) — related
 - [AR telestration guidance does not change total operating time in repeated novice laparoscopic cholecystectomies](isurgeon-no-operating-time-difference.md) — related
-- [AR telestration guidance reduces intraoperative complications in novice-performed laparoscopic cholecystectomies compared with verbal-only guidance](isurgeon-fewer-complications.md) — related
+- [AR telestration guidance reduces intraoperative complications when novices perform laparoscopic cholecystectomies on ex vivo porcine livers, compared with verbal-only guidance](isurgeon-fewer-complications.md) — related
 - [Structured feedback with video debriefing and CVS annotation yields higher global and task-specific OSATS and GOALS scores in ex-vivo laparoscopic cholecystectomy training](structured-feedback-video-debriefing-higher-osats-goals.md) — related
 - [AR training is consistently associated with reduced procedural errors across all studies measuring that outcome](ar-reduces-procedural-errors.md) — related

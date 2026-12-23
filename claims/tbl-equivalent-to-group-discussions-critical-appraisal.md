@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Team-based learning and group discussions produced equivalent Berlin Questionnaire scores for critical appraisal in preclinical medical students, with no significant difference between the two formats
-description: Team-based learning and group discussions produced equivalent Berlin Questionnaire scores for critical appraisal in preclinical medical students, with no significant difference between the two formats
+title: "Preclinical medical students randomised to team-based learning or group discussions for critical appraisal did not differ significantly on the Berlin Questionnaire (80.4 vs 80.1); equivalence was not tested"
+description: "Preclinical medical students randomised to team-based learning or group discussions for critical appraisal did not differ significantly on the Berlin Questionnaire (80.4 vs 80.1); equivalence was not tested"
 id: tbl-equivalent-to-group-discussions-critical-appraisal
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Team-based learning and group discussions produced equivalent Berlin Questionnaire scores for critical appraisal in preclinical medical students, with no significant difference between the two formats
+# Preclinical medical students randomised to team-based learning or group discussions for critical appraisal did not differ significantly on the Berlin Questionnaire (80.4 vs 80.1); equivalence was not tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -46,7 +46,7 @@ Daou D, Chakhtoura M, El-Yazbi A, Mukherji D, Sbaity E, Refaat MM, Nabulsi M. (2
 
 `q3 · i?` · `causal · r2`
 
-Randomized open-label parallel group trial at the American University of Beirut: 107 first-year medical students randomized 1:1 to TBL (n=52) or GD (n=55), compared with Student's independent t test. The article reports "TBL = 80.4 ± 11.6, GD = 80.1 ± 12.1; p = 0.92"; no effect size was printed.
+Randomized open-label parallel group trial at the American University of Beirut: 108 first-year medical students randomized 1:1 to TBL (n=52) or GD (n=56), 107 of them analysed (one GD student did not consent), compared with Student's independent t test. The article reports "TBL = 80.4 ± 11.6, GD = 80.1 ± 12.1; p = 0.92"; no effect size was printed.
 
 > "In bivariate analysis, no significant differences between GD and TBL groups were found in the baseline characteristics (Table 2), or in the mean scores on the Berlin Questionnaire (TBL = 80.4 ± 11.6, GD = 80.1 ± 12.1; p = 0.92)."
 
@@ -67,5 +67,5 @@ Stepwise multivariate linear regression (Table 3, N=107) with group allocation a
 - [Students' pooled grade average at the end of first year, not teaching method, was the sole significant predictor of critical appraisal performance](grade-average-sole-predictor-berlin-score.md) — related
 - [Blended learning is no more effective than didactic learning at increasing medical students' EBM competency as measured by the Berlin Questionnaire](bl-vs-dl-no-competency-difference-berlin.md) — related
 - [First-year medical students completing an 8-week critical appraisal worksheet intervention showed an average 4% improvement in Berlin questionnaire correct answers](caw-pbl-4-percent-berlin-improvement.md) — related
-- [A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
+- [Medical students' Berlin questionnaire and Fresno test scores rose significantly over two and three years of a longitudinal multifaceted EBM curriculum](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
 - [Both e-learning and lecture-based EBM courses improve basic EBM knowledge from pre- to post-course](both-formats-improve-ebm-knowledge-post-course.md) — related

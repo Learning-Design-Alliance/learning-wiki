@@ -53,7 +53,6 @@ The article states accumulated research has advanced "our understanding of its d
 - [E-M scoring leaves residual score distortion, suggesting some disengaged test responses are nonrapid rather than rapid guesses](nonrapid-disengaged-responses-residual-distortion.md) — related
 - [Standard effort-moderated scoring accounts for roughly one-third of score distortion due to differential disengagement on low-stakes achievement tests](standard-em-scoring-one-third-distortion.md) — related
 - [Responses used in effort-moderated scoring can sometimes reflect less-than-full, or partial, engagement, making E-M scores less trustworthy](em-scoring-responses-can-show-partial-engagement.md) — related
-- School officials regularly use school-aggregate test scores to monitor school performance and make policy decisions — related
 - [Twenty years of research on disengaged test taking in international assessment programs yields six insights with implications for assessment programs](six-insights-test-taking-disengagement-international-programs.md) — related
 - [Disengagement produced both positive and negative distortion of individual student scores, which tended to cancel out much of the net distortive effect on school means](positive-negative-distortion-cancellation.md) — a narrower finding that bears on this claim
 - [Very short response times (rapid guessing) indicate disengaged test taking in both high-stakes and low-stakes testing contexts](rapid-guessing-indicates-disengaged-test-taking.md) — related
@@ -63,6 +62,5 @@ The article states accumulated research has advanced "our understanding of its d
 - [Design effects from aggregation are tolerable with moderate numbers of groups and few covariates](aggregation-design-effects-tolerable-moderate-groups-few-covariates.md) — related
 - [Differential rapid guessing often resulted in test events with meaningfully distorted item content representation](differential-rapid-guessing-distorts-content-representation.md) — related
 - [Distortive effects of disengagement on school means were diluted by the high proportion of students exhibiting no non-effortful behavior](disengagement-diluted-by-engaged-majority.md) — a narrower finding that bears on this claim
-- Computer-based testing's routine capture of item-level response times has driven increased interest in applications of response time to measuring ability and achievement — related
 - [Rapid-guessing filtering with a response-time-effort cutoff of 0.8 removed 6.5% of sufficiently complete QCCS v2.2 responses](qccs-rapid-guessing-rte-filtering.md) — a narrower finding that bears on this claim
 - [Motivation filtering based on RTE scores raises test score means and convergent validity similarly to self-reported effort filtering](rte-motivation-filtering-improves-scores.md) — a narrower finding that bears on this claim

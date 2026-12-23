@@ -67,4 +67,3 @@ Main analysis of the same cohort used multiple logistic regression with standard
 - [No statistically significant difference in 6-year reoperation rate between PFA-trained and nontrained surgeons after confounder adjustment](pfa-training-reoperation-rate-no-significant-difference.md) — related
 - [Trial surgeons performed PFA far more often than nontrial surgeons, but adjusting for accumulated surgeon experience did not reveal a clear revision-rate pattern, suggesting an association with training](surgeon-pfa-experience-volume-did-not-explain-revision-difference.md) — related
 - [Surgeon experience in hip arthroscopy is associated with significantly shorter operative time in late versus early experience phases](hip-arthroscopy-experience-shorter-operative-time.md) — a broader claim this one bears on
-- Six-year mortality was comparable between PFA patients operated on by trial surgeons and nontrial surgeons — related

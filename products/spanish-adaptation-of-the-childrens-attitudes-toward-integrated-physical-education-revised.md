@@ -23,7 +23,7 @@ A Spanish-language questionnaire adapted and validated by Ocete et al. to measur
 - **CAIPE-R questionnaire (Spanish adaptation) measuring general and specific attitudes towards inclusion in PE**: The Children’s Attitudes Toward Integrated Physical Education-Revised Inventory, adapted and validated for the Spanish context by Ocete et al. (2017), measures attitudes towards the inclusion of students with disabilities in PE through a general subscale (items 1–6) and a specific subscale on rule modifications (items 7–10, item 7 removed in this study), answered on a four-point Likert scale (1 = NO to 4 = YES). It includes a scenario describing a hypothetical classmate with a physical disability, adapted here to a running activity. (Pablo Delgado-Sastre et al. (2026))
 
 ### Claims
-- [An inclusive Sports Day produced significant pre-to-post gains in both general and specific attitudes towards inclusion in PE](../claims/sports-day-improved-inclusive-attitudes-pre-post.md) [+M]
+- [Self-reported attitudes towards inclusion in PE rose from before to after a school Sports Day, across the intervention and control groups combined](../claims/sports-day-improved-inclusive-attitudes-pre-post.md) [+M]
 - [Girls held significantly more favourable general attitudes towards inclusion than boys at pre-test and post-test, but the specific-dimension gender difference was not significant](../claims/girls-more-favourable-general-inclusive-attitudes.md) [+M]
 
 ## Related Products and Programmes

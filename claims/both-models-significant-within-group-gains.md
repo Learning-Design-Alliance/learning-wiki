@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both instructional models produced statistically significant within-group score gains from pre-test to post-test
-description: Both instructional models produced statistically significant within-group score gains from pre-test to post-test
+title: "Medical students' clinical-vignette test scores rose significantly from pre-test to post-test under both the flipped classroom and the traditional lecture"
+description: "Medical students' clinical-vignette test scores rose significantly from pre-test to post-test under both the flipped classroom and the traditional lecture"
 id: both-models-significant-within-group-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Both instructional models produced statistically significant within-group score gains from pre-test to post-test
+# Medical students' clinical-vignette test scores rose significantly from pre-test to post-test under both the flipped classroom and the traditional lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

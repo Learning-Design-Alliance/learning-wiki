@@ -51,4 +51,4 @@ Within-group Wilcoxon signed-rank comparison in the 173-pupil intervention study
 - [Eduball Dose Response Creativity Frequency](../strategies/eduball-dose-response-creativity-frequency.md)
 - [Two weekly Eduball PE sessions produced larger motor imagination gains than one weekly session in 8- to 9-year-olds](eduball-pe-tcam-imagination-eg2-advantage.md) — related
 - [Motor fluency improved equally across Eduball and traditional PE groups over the eight-week period](tcam-motor-fluency-improves-all-groups-equally.md) — related
-- [Creative disposition does not significantly change over an 8-week STEAM-integrated PE intervention](steam-rb-creative-disposition-null.md) — related
+- [Self-rated creative disposition does not differ significantly between STEAM-integrated and traditional PE after 8 weeks](steam-rb-creative-disposition-null.md) — related

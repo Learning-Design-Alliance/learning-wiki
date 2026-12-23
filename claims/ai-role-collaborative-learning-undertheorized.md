@@ -52,8 +52,5 @@ Theoretical argument identifying the research gap the paper addresses. The autho
 - [Learner-side gains from curiosity modulation persist even when tutor-side instructional quality remains unchanged or degrades, suggesting curiosity operates as a partially independent interaction-level mechanism](learner-gains-persist-despite-tutor-quality-degradation.md) — related
 - [Existing AI literacy frameworks treat teacher agency narrowly as tool adoption, leaving human–AI co-agency undertheorized](agency-narrowed-to-tool-adoption.md) — related
 - [Distributed epistemic agency emerges as learners attribute authority to AI outputs and shift responsibility for knowledge validation, though some engage dialogically](distributed-epistemic-agency-machine-authority.md) — related
-- Hybrid work must be reconceptualised to include the human/AI duality alongside the presence/virtual continuum — related
-- Theories of school belonging situate causes at the individual level and neglect the structural and compositional features of schools, which remain under-theorized — related
 - [Human-GAI paradigms are enacted patterns of engagement rather than fixed individual traits](gai-paradigms-enacted-patterns-not-fixed-traits.md) — related
 - [Assessment design functions as a pedagogical condition shaping how students engage with GenAI during learning](assessment-design-shapes-genai-engagement.md) — a narrower finding that bears on this claim
-- Current educational paradigms based on physicalism and linearity cannot adequately understand educational reality — related

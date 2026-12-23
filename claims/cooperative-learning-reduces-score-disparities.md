@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Cooperative learning reduced disparities between students' critical thinking scores, with lower performers gaining most"
-description: "Cooperative learning reduced disparities between students' critical thinking scores, with lower performers gaining most"
+title: "Critical thinking scores became less spread out in a class taught with cooperative learning, where lower performers gained most, while the spread grew in a traditionally taught class"
+description: "Critical thinking scores became less spread out in a class taught with cooperative learning, where lower performers gained most, while the spread grew in a traditionally taught class"
 id: cooperative-learning-reduces-score-disparities
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-16
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-05
 sources:
   - id: silva-2022
     resource: "https://doi.org/10.26822/iejee.2022.274"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# Cooperative learning reduced disparities between students' critical thinking scores, with lower performers gaining most
+# Critical thinking scores became less spread out in a class taught with cooperative learning, where lower performers gained most, while the spread grew in a traditionally taught class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Silva 2022: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims

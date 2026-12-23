@@ -45,7 +45,7 @@ The study implemented and tested three classroom strategies drawn from the SARHM
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Implementation of co-regulation strategies was shaped by classroom context, facilitator experience and mindset, and varied in ease across strategies](../claims/co-regulation-implementation-factors-context-experience-strategy-ease.md) [~W]
 - [Co-regulation strategies were reported to create a safe, positive classroom climate and to help youth manage emotions](../claims/co-regulation-supports-climate-and-youth-emotion-regulation.md) [+W]
-- [Using co-regulation strategies helped facilitators and youth build warm, trusting relationships](../claims/co-regulation-builds-warm-trusting-relationships.md) [+W]
+- [Facilitators and youth reported that co-regulation strategies helped them build warm, trusting relationships](../claims/co-regulation-builds-warm-trusting-relationships.md) [+W]
 - [Facilitators reported that co-regulation strategies strengthened their facilitation and made their interactions with youth more intentional](../claims/co-regulation-strategies-strengthen-facilitation-intentionality.md) [+W]
 - [School-level constraints prevented two of nine sites from using the four-part written praise strategy](../claims/school-constraints-blocked-written-praise-two-sites.md) [-W]
 

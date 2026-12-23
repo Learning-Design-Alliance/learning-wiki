@@ -61,7 +61,7 @@ ANCOVA on copy-task handwriting fluency with the pretest score as covariate foun
 > "The ANCOVA revealed a main effect of pretest scores, F(1, 90) = 65.05, p < .001, η2 p = 0.42, but no condition effect, F(2, 90) = 1.19, p = .31, η2 p = 0.03."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The direction of the executive-function result needs a check: the example CHEXI items are worded as difficulties (5 = strongly agree), so a higher score would mean worse functioning unless reversed, yet the adjusted means are higher in both SRSD groups than in the wait list and the article reads them as better. It does not mention reverse scoring.
 
 ## Related Claims
 - [Neither SRSD intervention changed grade 3 students' attitudes towards writing relative to wait list at posttest](no-posttest-group-effect-writing-attitudes.md) — related

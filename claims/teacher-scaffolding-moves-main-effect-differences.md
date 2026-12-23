@@ -62,7 +62,7 @@ Factorial ANOVA on the static support code (F(1,46) = 4.58, p = .038): Mr. Green
 > "Mr. Green replicated the support in the students’ journal an average of 48.4% of the time, compared to 27.3% for Mrs. Lewis."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Minor print errors: F(1,46) = 7.24 is given as p < .001 (it is about .01), and the handover and static-support tests carry identical statistics (F(1,46) = 4.58, p = .038).
 
 ## Related Claims
 

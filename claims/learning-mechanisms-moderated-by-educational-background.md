@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learning mechanisms are triggered to a greater extent for non-STEM-background students in the narrative condition and for STEM-background students in the expository condition
-description: Learning mechanisms are triggered to a greater extent for non-STEM-background students in the narrative condition and for STEM-background students in the expository condition
+title: "Tentative, mostly non-significant evidence suggests narrative materials raise engagement-related and cognitive load ratings more for non-STEM-background students, and expository materials for STEM-background students"
+description: "Tentative, mostly non-significant evidence suggests narrative materials raise engagement-related and cognitive load ratings more for non-STEM-background students, and expository materials for STEM-background students"
 id: learning-mechanisms-moderated-by-educational-background
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Learning mechanisms are triggered to a greater extent for non-STEM-background students in the narrative condition and for STEM-background students in the expository condition
+# Tentative, mostly non-significant evidence suggests narrative materials raise engagement-related and cognitive load ratings more for non-STEM-background students, and expository materials for STEM-background students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` For non-STEM students, medium to large effects and strong Bayesian evidence favored narrative instruction for all learning mechanisms, though only germane cognitive load and self-efficacy reached statistical significance. [→ Samuel Tobler 2025](#samuel-tobler-2025)
-`q2 i?` STEM-background students in the expository condition showed higher cognitive engagement, germane cognitive load, situational interest, and self-efficacy than non-STEM students, with only self-efficacy reaching significance. [→ Samuel Tobler 2025 (2)](#samuel-tobler-2025-2)
+`q2 i?` STEM-background students in the expository condition tended to report higher cognitive engagement, germane cognitive load, situational interest, and self-efficacy than non-STEM students, with only self-efficacy reaching significance. [→ Samuel Tobler 2025 (2)](#samuel-tobler-2025-2)
 
 ## Evidence
 
@@ -68,7 +68,7 @@ Comparing STEM vs. non-STEM students within the expository condition, effect siz
 - [Narrative and expository instruction produce no significant differences in recall or understanding of biological concepts](narrative-expository-no-recall-understanding-difference.md)
 - [Narrative instruction produces higher transfer performance than expository instruction in undergraduate biology learning](narrative-instruction-higher-transfer-biology.md)
 - [Prior biology knowledge tentatively moderates material effectiveness: non-STEM students favor narratives, STEM students favor expository texts for recall and understanding](prior-knowledge-moderates-narrative-effectiveness.md) — possibly the same claim (merge candidate)
-- [Narrative instruction leads to higher germane cognitive load and self-efficacy, and lower extraneous cognitive load, than expository instruction](narrative-instruction-learning-mechanisms-cognitive-load-self-efficacy.md) — related
+- [Narrative instruction leads to higher self-rated germane cognitive load than expository instruction, with no significant difference in self-efficacy or extraneous load](narrative-instruction-learning-mechanisms-cognitive-load-self-efficacy.md) — related
 - [Background knowledge has a greater impact on comprehension of expository texts than narrative texts for primary children](knowledge-impact-greater-expository-narrative.md) — related
 - [Text cohesion interacts with background knowledge: low-knowledge readers benefit from high cohesion, high-knowledge readers from low cohesion (reverse cohesion effect)](reverse-cohesion-effect-background-knowledge.md) — related
 - [Disciplinary background moderates ChatGPT effects on engagement: non-STEM students were more engaged without ChatGPT, STEM students showed no difference](chatgpt-discipline-interaction-engagement.md) — related

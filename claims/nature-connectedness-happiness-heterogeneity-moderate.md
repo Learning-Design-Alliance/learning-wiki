@@ -45,7 +45,6 @@ Heterogeneity analysis of the 30-sample meta-analysis. The article reports a "mo
 
 
 ## Related Claims
-- The small nature connectedness–happiness effect is comparable in size to other established correlates of happiness — related
 - [Effect sizes linking self-handicapping to achievement are highly heterogeneous across studies](self-handicapping-effect-heterogeneity.md) — related
 - [Heterogeneity across studies in the EI-academic performance meta-analysis was significantly high](high-heterogeneity-ei-performance-meta-analysis.md) — related
 - [Effect sizes of technology-delivered literacy instruction are heterogeneous across studies (Q = 165.38, I2 = 68.56)](tech-literacy-effect-heterogeneity.md) — related

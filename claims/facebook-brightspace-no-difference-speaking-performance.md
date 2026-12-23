@@ -61,7 +61,7 @@ The article also states that 'students in both the Facebook (M = 7.33, SD = 1.26
 > "The data indicated that students in both the Facebook (M = 7.33, SD = 1.26) and Brightspace (M = 8.76, SD = 1.28) groups improved their English speaking performance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: the same means and SDs (7.75, 1.48; 7.63, 0.98) are printed for both self-efficacy scales, they exceed the 5-point maximum of the public speaking scale, and 75% of 15 students is not a whole number.
 
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied

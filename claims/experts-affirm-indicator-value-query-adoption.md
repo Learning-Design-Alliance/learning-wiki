@@ -46,4 +46,3 @@ Qualitative consultation in which 130 items were built into a website data colle
 
 
 ## Related Claims
-- The evidence base on AI in higher education shows geographical, publication, and time-horizon biases, with successful implementations overreported — related

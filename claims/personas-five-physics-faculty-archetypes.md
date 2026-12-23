@@ -48,7 +48,6 @@ Qualitative interview study: the team conducted online semi-structured interview
 - [Physics faculty perceive four families of needs around research-based assessments: practical needs, limited measure, want help, and broader context.](four-needs-families-research-based-assessment-physics.md) — related
 - [Different faculty personas need different levels and kinds of information about educational innovations](personas-differ-in-information-needs.md) — related
 - [Clinical faculty initially describe effective teaching in transmission terms but prefer apprenticeship and nurturing perspectives when introduced to them through vignettes](faculty-prefer-apprenticeship-nurturing-when-introduced.md) — related
-- Faculty role (department head versus faculty member) shapes assessment perceptions more than school size, with department heads dominating broader-context discussions. — related
 - [Four distinct GenAI chatbot adoption personas emerge: Cautious Achievers, Skeptical Utilitarians, Disengaged Doubters, and Engaged Enthusiasts](four-genai-adoption-personas.md) — related
 - [Faculty consensus produced four categories of learning goals for the advanced lab: modeling, design, communication, and technical lab skills](four-learning-goal-categories-modeling-design-communication-technical.md) — related
 - [An LLM (GPT3.5) analysis of 30 anonymized interview transcripts extracted ten typical job roles to refine the qualification profile categories](llm-gpt35-job-role-extraction-qt-interviews.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: D-Illustrate is rated best among the four design ideas for supporting multimedia learning cognitive demands
-description: D-Illustrate is rated best among the four design ideas for supporting multimedia learning cognitive demands
+title: "Deaf and hard-of-hearing learners rated replacing irrelevant visuals with caption-matched ones (D-Illustrate) above slowed visuals for focusing on essentials and above decluttered text for connecting text and image"
+description: "Deaf and hard-of-hearing learners rated replacing irrelevant visuals with caption-matched ones (D-Illustrate) above slowed visuals for focusing on essentials and above decluttered text for connecting text and image"
 id: d-illustrate-best-lcd-ratings
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# D-Illustrate is rated best among the four design ideas for supporting multimedia learning cognitive demands
+# Deaf and hard-of-hearing learners rated replacing irrelevant visuals with caption-matched ones (D-Illustrate) above slowed visuals for focusing on essentials and above decluttered text for connecting text and image
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -47,6 +47,6 @@ Post-hoc analysis of linear mixed models on LCD ratings in the 16-participant st
 ## Related Claims
 - [DHH learners perceive motion-driven designs as more helpful for focusing on essential information and fostering text-image connection than for reducing irrelevant information](lcd-main-effect-essential-connection-over-irrelevant.md) — related
 - [D-Align and D-Declutter improved learning satisfaction alone, with no significant effects on mental, physical, or temporal demands](d-align-d-declutter-satisfaction-only.md) — related
-- [D-Illustrate shows the most consistent impact, significantly reducing multiple types of cognitive demand and enhancing satisfaction](d-illustrate-most-consistent-tlx-gains.md) — related
+- [Deaf and hard-of-hearing learners rated D-Illustrate clips as less demanding and more satisfying than the originals, the most consistent rating gains of four design ideas](d-illustrate-most-consistent-tlx-gains.md) — related
 - [D-Slowdown produced no significant changes in any TLX dimension, despite participants elsewhere calling for slower visuals](d-slowdown-null-tlx-effect.md) — related
 - [Motion-driven video revisions significantly reduce mental demand, physical demand, and temporal pressure and increase learning satisfaction for DHH learners](motion-driven-design-reduces-task-load-dhh.md) — related

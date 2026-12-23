@@ -46,6 +46,6 @@ The author analyzed student reflections in several of his own physics courses us
 
 ## Related Claims
 - [Explicit week-2 scaffolding alone did not produce large behavioural change; the gains developed over repeated cycles across the course](support-alone-insufficient-behavioural-change.md) — related
-- [Comparison-cycle instruction raised the sophistication of students' written reasoning about data, with the group gap becoming most dramatic when the model was inadequate, though the sophomore-lab difference was not statistically significant](comparison-cycles-reflection-sophistication.md) — related
+- [Students taught with comparison cycles wrote more sophisticated reasoning about data than the previous year's cohort, with the gap most dramatic when the model was inadequate, though the sophomore-lab difference was not statistically significant](comparison-cycles-reflection-sophistication.md) — related
 - [For post-test reflection on mistakes, a meaningful reward with only minimal scaffolding worked best, while students given detailed solutions did less well](minimal-scaffolding-reward-reflection-best.md) — related
 - [AI scaffolding differs from human scaffolding in availability, feedback timing, and dynamic adjustment, making its developmental impact conditional](ai-scaffolding-developmental-impact-conditional.md) — a broader claim this one bears on

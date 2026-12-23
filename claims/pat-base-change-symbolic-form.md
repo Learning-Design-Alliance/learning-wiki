@@ -49,9 +49,7 @@ Phase 1b qualitative analysis of Pat's response to the explain-the-equation prom
 
 ## Related Claims
 - [Another student (Alex) used the velocity equation as a computational tool, calculating final velocities rather than integrating conceptual reasoning with the equation](alex-computational-tool-equation-use.md) — related
-- Michael's classroom talk shows a commitment to external coherence between intuitive physical explanation and mathematical/graphical representations — related
 - [Five of eleven other interviewed students showed evidence of either a symbolic forms-based explanation of the velocity equation or a blended-processing shortcut on the Two Balls Problem](five-of-eleven-students-blended-processing.md) — a broader claim this one bears on
-- Intuition functions as something distinct from formal reasoning but enabling it — related
 - [One student (Pat) solved the Two Balls Problem with a shortcut that blended symbolic equations with conceptual reasoning about physical processes, without calculating final velocities](pat-blended-shortcut-two-balls.md) — a broader claim this one bears on
 - [Two students who can both solve problems correctly may attach qualitatively different encyclopedic meaning to the same equation](pat-alex-encyclopedic-contrast.md) — related
 - [A student checked his algebraic results against physical expectations and explicitly connected coordinate system, equation, and physical situation.](student-checks-math-against-physical-intuition.md) — related

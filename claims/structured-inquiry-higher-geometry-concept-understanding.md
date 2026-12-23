@@ -49,8 +49,6 @@ Quasi-experimental posttest-only control study with 58 students (29 experimental
 - [Geometric Reasoning](../learner-variables/geometric-reasoning.md) — outcome: instruction changes it
 
 ## Related Claims
-- Learning model interacts with student attitudes and perceptions in affecting geometry concept understanding — related
-- High versus low student attitudes and perceptions show no significant difference in geometry concept understanding — related
 - [Students taught with structured inquiry report more favourable attitudes and perceptions than conventionally taught students](structured-inquiry-favourable-student-attitudes-perceptions.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Learning physics with the interactive Motion and Vector Analysis software produced higher conceptual understanding than traditional instruction in a quasi-experiment with XI-grade students](interactive-motion-vector-software-improves-conceptual-understanding.md) — related
@@ -62,8 +60,8 @@ Quasi-experimental posttest-only control study with 58 students (29 experimental
 - [Mastery learning approach significantly improves senior school students' achievement in circle geometry compared with conventional teaching](mastery-learning-improves-circle-geometry-achievement.md) — related
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related
-- [Guided inquiry outperforms conventional learning on interpreting, exemplifying, inferring, and explaining indicators of concept understanding, but not on comparing](guided-inquiry-concept-indicators-null-comparing.md) — related
-- [Guided inquiry learning produces a higher normalized gain in physics concept understanding than conventional learning among vocational high school students](guided-inquiry-higher-concept-understanding-gain-smk.md) — related
+- [A guided inquiry class scored higher than a conventional class on interpreting, exemplifying, inferring, and explaining physics concepts, but not significantly on comparing](guided-inquiry-concept-indicators-null-comparing.md) — related
+- [A vocational high school class taught by guided inquiry had a higher normalized gain in physics concept understanding than a conventionally taught class](guided-inquiry-higher-concept-understanding-gain-smk.md) — related
 - [Among Indonesian senior high school students learning Distance in Solids, the geometry learning strategy infusing metacognition into the van Hiele model (GLS-MvH) produced significantly higher final geometry thinking levels than the strategy based on van Hiele learning phases alone (GLS-vH).](gls-mvh-more-effective-than-gls-vh-geometry-thinking.md) — related
-- [Networked-based Inquiry produces significantly higher 21st-century skills than inquiry-based learning in senior high school physics](networked-based-inquiry-higher-21st-century-skills-than-inquiry.md) — related
-- [The INSPIRE learning model produced higher posttest problem-solving skills than discovery learning and guided inquiry among Grade 10 biology students (p < 0.05)](inspire-higher-problem-solving-posttest.md) — related
+- [Senior high school physics students taught with Networked-based Inquiry were rated higher on 21st-century skills than comparison classes taught with inquiry-based learning](networked-based-inquiry-higher-21st-century-skills-than-inquiry.md) — related
+- [Grade 10 biology students taught with the INSPIRE learning model had higher posttest problem-solving scores than students taught with discovery learning or guided inquiry (p < 0.05)](inspire-higher-problem-solving-posttest.md) — related

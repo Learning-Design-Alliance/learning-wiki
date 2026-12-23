@@ -35,7 +35,7 @@ An adaptation of Sandoval's conjecture mapping tool, created by Chang and Rosche
 - [First-time computer scientist users' contributions fit naturally into the adapted conjecture map format](../claims/conjecture-map-familiar-to-computer-scientists.md) [+W]
 - [Collaborative conjecture map construction surfaced a tension between nuanced learning theory and limited technical capability](../claims/conjecture-map-surfaces-theory-technical-tension.md) [+W]
 - [The adapted conjecture map's framing around unintended consequences proved generative for interdisciplinary discussion](../claims/unintended-consequences-framing-generative.md) [+W]
-- [Tasks that together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](../claims/task-features-increase-likelihood-sensemaking-physics.md) [+M]
+- [A theoretical argument holds that tasks which together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](../claims/task-features-increase-likelihood-sensemaking-physics.md) [+M]
 - [The article argues that QIS education needs design-based research, which promotes iterative design, theory building, and evidence-based refinement in authentic learning contexts, beyond simply evaluating whether learning happened.](../claims/dbr-needed-for-qis-education.md) [+W]
 - [A modified conjecture mapping method can distinguish an instructor's affective design intent from a student's affective impact in a computationally integrated physics course](../claims/conjecture-mapping-intent-impact-affect.md) [+M]
 

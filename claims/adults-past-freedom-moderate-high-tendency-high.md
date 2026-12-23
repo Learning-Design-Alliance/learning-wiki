@@ -46,7 +46,4 @@ Descriptive analysis of the two epistemic freedom dimensions of the scale with 1
 
 
 ## Related Claims
-- Adults' perpetration of education-related epistemic violence on their own or relatives' children is low — related
 - [Adults' resorting to epistemic violence correlates negatively with past enjoyment of and tendency toward education-related epistemic freedom](epistemic-violence-negatively-correlated-epistemic-freedom.md) — related
-- Adults' acceptance of education-related epistemic violence is moderate, with 48.1% at a moderate and 40.3% at a high level — related
-- The study's correlational, cross-sectional design limits internal validity and causal interpretation — related

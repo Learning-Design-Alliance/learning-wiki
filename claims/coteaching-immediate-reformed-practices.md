@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Co-teaching within a pre-structured reformed course led a new instructor to use research-based instructional practices immediately, with no implementation dip
-description: Co-teaching within a pre-structured reformed course led a new instructor to use research-based instructional practices immediately, with no implementation dip
+title: "In a case study of one new instructor, co-teaching within a pre-structured reformed course was accompanied by research-based instructional practices from the start, with no implementation dip"
+description: "In a case study of one new instructor, co-teaching within a pre-structured reformed course was accompanied by research-based instructional practices from the start, with no implementation dip"
 id: coteaching-immediate-reformed-practices
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2006
-source_checked: 2026-12-10
 sources:
   - id: charles-henderson-2006
     resource: "https://doi.org/10.48550/arXiv.physics/0608294"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Co-teaching within a pre-structured reformed course led a new instructor to use research-based instructional practices immediately, with no implementation dip
+# In a case study of one new instructor, co-teaching within a pre-structured reformed course was accompanied by research-based instructional practices from the start, with no implementation dip
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2006 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Observed teaching practices of the new instructor were immediately interactive and similar to the experienced co-instructor's, as measured by the RTOP instrument. [→ Charles Henderson 2006](#charles-henderson-2006)

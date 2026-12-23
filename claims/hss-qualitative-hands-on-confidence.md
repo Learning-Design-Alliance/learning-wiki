@@ -54,4 +54,4 @@ Thematic analysis of 4 free-response questions administered to the test group (n
 - [Across all three screening component groupings, the test group showed higher posttest mean scores and greater percentage change than the control group](hss-higher-posttest-means-all-components.md) — related
 - [Instructor assessment found similar screening technique across groups except that the test group more often provided instructions and screened according to protocol](hss-instructor-technique-assessment.md) — related
 - [Two further confidence items favored the simulator group only at the P<.10 level, while 19 survey questions showed no significant differences](hss-marginal-items-and-null-items.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related

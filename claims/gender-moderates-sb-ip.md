@@ -56,4 +56,3 @@ Subgroup probit regressions with gender coded binary (1 for women, 0 for men), r
 - [Students who remain in STEM majors report greater sense of belonging than leavers, and lack of science identity distinguishes leavers](belonging-associated-with-persistence-science-identity-differentiates-leavers.md) — related
 - [Little reliable moderation by learner characteristics, with one exploratory gender interaction favoring women and non-binary students under constructive instruction](moderation-gender-interaction-exploratory.md) — related
 - [Later sense of belonging predicted women's intent to pursue math beyond grades and SAT, while initial belonging predicted men's](belonging-timing-sex-differences-intent.md) — related
-- Baseline self-efficacy showed a descriptive pattern consistent with amplifying the belonging contrast, but did not establish effect modification — related

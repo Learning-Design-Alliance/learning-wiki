@@ -47,5 +47,4 @@ Problems in the article itself, found on checking this page against it: The repo
 
 ## Related Claims
 - [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
-- [Mixed-model ANOVA showed a significant main effect of Session on performance, no main effect of Format/Order, and no Session × Format/Order interaction](mixed-anova-session-main-effect.md) — related
 - [A significant time × group interaction on quantitative performance shows VR training's improvement exceeded the control group's](vr-table-tennis-time-group-interaction.md) — related

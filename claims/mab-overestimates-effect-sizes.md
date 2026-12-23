@@ -47,17 +47,9 @@ Simulation measurement of effect sizes from MAB-collected data for normally dist
 
 
 ## Related Claims
-- MAB assignment yields higher average rewards (student outcomes) than uniform random assignment during experiments — related
-- MAB (Thompson sampling) assignment reduces statistical power relative to uniform random assignment, requiring roughly doubled sample sizes — related
-- Over long horizons, MAB assignment places fewer total students in the less effective condition than a shorter uniform experiment followed by committing to one condition — related
-- An optimistic prior distribution partially mitigates MAB power loss without substantially reducing student benefits — related
-- MAB assignment increases the Type I (false positive) error rate above the nominal alpha level — related
-- Type S errors (significant findings in the wrong direction) are rare under both MAB and uniform assignment — related
-- Studies using a no-input control group yield significantly smaller effect sizes, protecting against overestimation — related
 - [In simulation, ignoring local dependence overestimates reliability, and the overestimation grows with the size of the testlet effect (17.0%-21.8% decrease under the larger testlet effect vs. 4.8%-7.4% under the small)](ignored-local-dependence-overestimates-reliability-simulation.md) — related
 - [A multi-armed bandit controller achieves scoring accuracy comparable to exhaustive grid search while reducing LLM calls by 78.4% and token consumption by 72.8%](mab-prompt-selection-reduces-aes-costs.md) — related
 - [Prognostic errors are direction-dependent: survival is overestimated for patients surviving under 9 months and underestimated for those surviving longer](overestimation-under-9-months-underestimation-beyond.md) — related
 - [An Algorithm-Induced Test controls FPR at 5% but greatly reduces Power to 17%](algorithm-induced-test-controls-fpr-reduces-power.md) — related
 - [In a randomized controlled trial, students assigned exercises by the LinUCB bandit model had substantially higher completion rates and lower skip rates than students under an adaptive heuristic policy in both free-user and customer cohorts](linucb-rct-higher-completion-lower-skip.md) — related
 - [Assistance actions exhibit heterogeneous treatment effects across students, but effect sizes are often too small for contextual bandit policies to significantly outperform well-optimized MAB policies](hte-exists-but-cb-gains-limited.md) — related
-- A Bayesian mixture model estimates a 67% true positive rate and a 71% relative effect size of true positives — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GBL intervention does not change professional attitudes toward the physiotherapy profession in either group
-description: GBL intervention does not change professional attitudes toward the physiotherapy profession in either group
+title: "Professional attitudes toward physiotherapy did not change significantly in either the game-based learning group or the control group"
+description: "Professional attitudes toward physiotherapy did not change significantly in either the game-based learning group or the control group"
 id: gbl-no-professional-attitude-change
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# GBL intervention does not change professional attitudes toward the physiotherapy profession in either group
+# Professional attitudes toward physiotherapy did not change significantly in either the game-based learning group or the control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -43,7 +43,7 @@ Within-group paired samples t-tests on the Attitude Scale towards the Physiother
 > "According to the analysis results, no statistically significant changes were observed over time in professional satisfaction, professional qualifications, general concerns about the profession, or total attitude scores in either group (all p > 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 cannot be right against Tables 2 and 3: auditory scores rose by about 0.06 in both groups and ended at 3.29 vs 3.28 (p = 1.000), yet the auditory interaction is F = 32.852, partial eta squared 0.230; kinesthetic scores rose 0.16 vs about 0.02, yet that interaction is F = 0.000. The partial eta squared values also imply about 110 error degrees of freedom, not the 92 that 94 students give.
 
 ## Related Claims
 - [Professional attitudes toward physiotherapy did not change under any instructional model](no-attitude-change-any-instructional-model.md) — a broader claim this one bears on

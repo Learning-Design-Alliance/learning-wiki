@@ -64,4 +64,3 @@ The same descriptive section reports that EG1 members "obtained better values in
 
 ## Related Claims
 - [Post-hoc mean-rank comparisons located the activation and absence-of-negative-effect differences between the control group and the two experimental groups](mann-whitney-posthoc-mean-ranks.md) — related
-- [Master's students taught with gamified educational escape rooms showed significant group differences in absence of negative effect compared with traditionally taught peers](escape-rooms-absence-negative-effect-differences.md) — a broader claim this one bears on

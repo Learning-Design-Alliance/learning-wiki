@@ -46,7 +46,6 @@ Comparison of rubric ratings by undergraduate institution selectivity, defined u
 
 ## Related Claims
 - [The authors interpret their modeling results as evidence that rubric-based holistic review could make physics graduate admissions more equitable](rubric-holistic-review-could-increase-equity.md) — related
-- The physics GRE score was the only rubric construct differing by undergraduate program size regardless of how larger programs were defined — related
 - [Applicants from the largest undergraduate programs and from selective institutions are admitted at higher overall rates than applicants from smaller or less selective institutions](large-selective-institutions-higher-admission-rates.md) — related
 - [The physics GRE score mediates the relationship between undergraduate institution size and admission fully, and between selectivity and admission partially, while GPA mediates neither](pgre-mediates-institution-admission-relationship.md) — related
 - [For physics GRE scores of 900 and above, applicants from the largest or most selective universities are admitted at higher rates than applicants from smaller universities](top-scores-advantage-large-selective-applicants.md) — related

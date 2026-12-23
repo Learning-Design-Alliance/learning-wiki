@@ -66,4 +66,4 @@ Comparison of post-intervention versus 3–5-month follow-up scores in the four 
 - [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
 - [Self-efficacy at the 8-week follow-up remained higher than pre-test but declined significantly from post-test](cop-ls-se-followup-sustained-decline.md) — related
-- [A single 2-hour MassCas tabletop session yields substantially higher MCI knowledge scores in undergraduate medical students at 6-month follow-up than baseline (d = 1.19)](masscas-tabletop-6month-knowledge-gain.md) — related
+- [Undergraduate medical students scored substantially higher on a mass casualty knowledge test six months after a two-hour MassCas tabletop session than before it (d = 1.19), with no comparison group](masscas-tabletop-6month-knowledge-gain.md) — related

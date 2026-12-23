@@ -48,4 +48,3 @@ Analytical proof (Proposition 1, Appendix C.1): a synchronized schedule gives bo
 - [Scaffold access improves sparse-reward learning across six navigation and manipulation settings, enabling success in three where unassisted target-start training fails within the budget](scaffold-access-improves-sparse-reward-learning.md) — related
 - [Pacing granularity must match heterogeneity: pooling contexts that learn at different rates under one label collapses the hard band, which per-context pacing handles](pacing-granularity-matches-heterogeneity.md) — related
 - [Timing of support poses the assistance dilemma, and no empirically validated principles yet exist for when and how much support to give collaborating students](assistance-dilemma-timing-no-validated-principles.md) — related
-- A broad spectrum of system maturity exists across OPRA systems — related

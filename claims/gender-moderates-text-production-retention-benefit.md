@@ -66,10 +66,9 @@ Two-way ANOVA on the male group (CG n = 11, EC n = 14) found no statistically si
 
 ## Related Claims
 - [Gender had no significant main or interaction effect on post-test scores](gender-no-effect-post-test.md) — related
-- Posttest scores differed significantly across the four gender-by-instruction subgroups in a one-way ANOVA — related
 - [Text production significantly improves retention at all four intervals for 30–40-year-old GFL learners](text-production-benefits-30-40-year-old-learners.md) — related
 - [Text production improves medium-term (24-hour) retention of new GFL vocabulary](text-production-improves-medium-term-vocabulary-retention.md) — related
 - [Text production in text-oriented vocabulary exercises improves short-term (30-minute) retention of new GFL vocabulary](text-production-improves-short-term-vocabulary-retention.md) — related
 - [No significant gender differences on any component of achievement or retention](no-gender-difference-components.md) — reports the opposite
 - [Only the gender × activity interaction is significant among the interaction effects on vocabulary achievement (F(3,168)=4.28, p=.006)](gender-activity-interaction-vocabulary-achievement.md) — related
-- [Gender moderated the effect of discussion group size on learning gain: the benefit of four-member groups appeared among female students only](gender-moderates-group-size-learning-gain.md) — related
+- [The larger learning gain in four-member discussion groups than in other group sizes appeared among female students only, in a comparison of four classes](gender-moderates-group-size-learning-gain.md) — related

@@ -85,8 +85,6 @@ The review reports this semi-randomized split study found age differed between g
 ## Related Claims
 - [Korean simulation-based IPE studies report high satisfaction but concentrate on Kirkpatrick levels 1 and 2, with no study measuring level 4 training efficacy](korean-sim-ipe-kirkpatrick-levels-1-2-only.md) — related
 - [Pharmacy students in one Korean simulation-based IPE study did not increase self-efficacy, attributed to scenarios limiting pharmacists' active problem-solving roles](pharmacy-students-self-efficacy-null-scenario-role-limits.md) — a narrower finding that bears on this claim
-- Simulation-based IPE research in South Korea consists of ten studies concentrated on undergraduate nursing and medical students, with interventions lasting 2 hours to 2 weeks — related
-- The Readiness for Interprofessional Learning Scale was the most commonly used outcome measure in Korean simulation-based IPE studies, with four of ten reporting significant pre-post score changes — related
 - [Knowledge test scores rose from pre-test median 6 to post-test median 8 after RCDP-within-TeamSTEPPS interprofessional simulation, in one uncontrolled pre-post study](ipstar-mcq-knowledge-gain.md) — related
 - [Team-based interprofessional simulation sessions were associated with 92% of respondents reporting increased interprofessional understanding and an average 18% rise in team performance scores](interprofessional-team-simulation-gains.md) — related
 - [Interprofessional simulation scenarios on infection control produced a significant post-intervention difference in KAP scores between health professional groups, with a small effect size](ipsshaic-post-intervention-kap-improvement.md) — related

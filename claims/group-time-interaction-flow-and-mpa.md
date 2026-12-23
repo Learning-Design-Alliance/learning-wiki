@@ -43,7 +43,6 @@ Mixed repeated-measures ANOVA (EG n = 28, CG n = 34) showed a significant FS gro
 
 
 ## Related Claims
-- Flow State correlates negatively with Musical Performance Anxiety (r = –0.40) and positively with Social Skills (r = 0.45) at pre-test — related
 - [The program improved the Flow dimensions of sense of control (d = 0.47) and loss of self-consciousness (d = 0.70) but not transformation of time or autotelic experience](hami-improved-control-and-self-consciousness-dimensions.md) — related
 - [The program significantly decreased Musical Performance Anxiety in performing musicians (d = 0.24)](hami-program-decreased-music-performance-anxiety.md) — related
 - [The EI intervention significantly improved EFL learners' perceived flow in online education relative to ordinary instruction](ei-intervention-improves-perceived-flow-online.md) — related

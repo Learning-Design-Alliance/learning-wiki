@@ -57,7 +57,6 @@ Questionnaire analysis of about 500 students attending the Pisa Masterclass from
 - [Female high school students experience much lower self-efficacy states in physics than male students, with a very large effect size of d = 0.88, and the difference does not occur in other school courses.](gender-gap-self-efficacy-states-high-school-physics.md) — related
 - [Among students wanting a scientific career, more male than female students think they have a talent for science (about 40% vs 20%)](masterclass-talent-self-perception-gender-gap.md) — related
 - [The Einstein-First programme improved students' interest in physics, with female students' interest rising from 50% to nearly match males' initial 80%](einstein-first-female-interest-increase.md) — related
-- Most surveyed students say they are interested in science although most do not intend to become a scientist — related
 - [The authors claim some students who attended the astrophysics Masterclass later enrolled in the Physics degree course, as an orientation effect](masterclass-orientation-to-physics-degree.md) — related
 - [Preliminary analysis indicates a gender gap on Q15, with male-declaring students achieving better results than female-declaring students, smaller for Q16](gender-gap-q15-preliminary.md) — related
 - [Extra-curricular particle physics activities increased general interest in physics among students aged 16-19 in the UK and Germany](particle-physics-outreach-increases-student-interest.md) — related

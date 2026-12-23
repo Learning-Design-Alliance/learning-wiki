@@ -67,4 +67,3 @@ Second extension analysis splitting reported disabilities into higher-incidence 
 ## Related Claims
 - [The effect of the offer of Head Start differs by the alternative child care type a child would otherwise receive](head-start-effect-varies-by-alternative-care-type.md) — related
 - [Head Start's vocabulary impacts are concentrated among children who would otherwise receive home-based care, with no average advantage over other center-based alternatives](counterfactual-care-type-moderates-head-start-impacts.md) — related
-- Post-capitation disability-rate declines were concentrated in subjectively diagnosed categories and occurred more quickly in less severe categories — related

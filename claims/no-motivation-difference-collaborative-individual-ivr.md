@@ -45,7 +45,7 @@ Mann–Whitney U comparison using the flow scale of the LMI performance motivati
 
 
 ## Related Claims
-- [Collaborative iVR learning produces significantly higher use of cognitive resources than individual iVR learning](collaborative-ivr-higher-use-of-cognitive-resources.md) — related
-- [Collaborative learning of geography in immersive virtual reality significantly increases test score but not solving speed](collaborative-ivr-learning-increases-score-not-speed.md) — related
+- [Students learning collaboratively in iVR reported higher use of cognitive resources than students learning individually in iVR](collaborative-ivr-higher-use-of-cognitive-resources.md) — related
+- [In students who learned geography collaboratively in immersive virtual reality, test scores rose from pre-test to post-test but solving speed did not change significantly](collaborative-ivr-learning-increases-score-not-speed.md) — related
 - [Collaborative and individual iVR learning show no statistically significant difference in learning gain or speed gain](no-significant-difference-collaborative-individual-ivr-gains.md) — related
 - [Most Flow State Scale measures showed no significant change between the two simulation courses: 29 of 36 items and 5 of 9 subscales did not differ significantly](most-fss-measures-unchanged.md) — related

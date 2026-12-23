@@ -62,7 +62,7 @@ These two intervention-specific items were completed only by the experimental gr
 > "85% (17/20) reported that DOPS feedback and radar charts helped them identify weaknesses and guide improvement, and 80% (16/20) mentioned increased motivation from seeing progress visualised on the radar chart."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The control group's competency attainment (14/20, 70%) cannot be right: it required DOPS >= 4.0, practical >= 88 and theory >= 85, yet the control means are 3.2 (SD 0.4), 84.1 (SD 3.3) and 82.3 (SD 3.8). The article also reports control-group baseline-to-end changes in practical and DOPS scores while stating that these "could not be calculated".
 
 ## Related Claims
 - [Radar charts after feedback helped novice nurses identify strengths, weaknesses and track progress across clinical domains](mini-cex-dops-radar-charts-progress-tracking.md) — related

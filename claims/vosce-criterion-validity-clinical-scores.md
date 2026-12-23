@@ -46,7 +46,6 @@ Cross-sectional pilot validation study of all 12 medical students in a one-month
 Problems in the article itself, found on checking this page against it: Printed p values do not fit the stated n of 12: r = .643 with P = .044 and r = .71 with P = .02 fit about 10 students; in Table 5, r = .96 with P = .010 and r = .92 with P = .030 fit neither (r = .92 at n = 12 gives p < .001). The abstract also prints r = .644 for the .643 in the results.
 
 ## Related Claims
-- Positive and significant correlations between individual station scores and total v-OSCE score were observed for all stations except the EKG station — related
 - [AI scores correlated significantly with Mini-CEX scores (r = 0.579, p < 0.001)](ai-scores-correlate-minicex-r-0579.md) — related
 - [OSCE validity correlations with other measures range from very weak to strong, suggesting OSCEs resemble narrow course examinations more than broad clinical practice](pt-osce-validity-correlations-mixed.md) — related
 - [End-of-rotation OSCE total score correlated moderately with FCB-CHOPS (r = 0.61) and mini-CEX (r = 0.48), indicating overlapping but non-identical constructs](osce-correlates-fcb-chops-mini-cex.md) — related

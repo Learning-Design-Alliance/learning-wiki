@@ -45,7 +45,6 @@ The editorial's opening account of pandemic schooling: "Educational results were
 
 
 ## Related Claims
-- Pandemic-era findings support the theory that COVID-19 left students behind academically across the board while worsening existing educational inequities — possibly the same claim (merge candidate)
 - [Achievement disparities by student race/ethnicity widened substantively during the pandemic](covid-race-ethnicity-disparities-widened.md) — a narrower finding that bears on this claim
 - [Socio-economic inequality in learning increased during the pandemic for most estimates, across subjects, grades and pandemic stages](covid-learning-inequality-increased-low-ses.md) — a narrower finding that bears on this claim
 - [Hispanic and low-income students reported more challenges and technology problems after the shift online than non-Hispanic White and higher-income peers; rural students did not differ](equity-gaps-online-transition-challenges.md) — a narrower finding that bears on this claim

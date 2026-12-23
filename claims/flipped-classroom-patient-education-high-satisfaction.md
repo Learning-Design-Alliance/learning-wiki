@@ -54,4 +54,3 @@ Survey of enrolled patients after program completion, reported in Results and pl
 - [Participants expressed overall positive perceptions of the PD, with all survey items except one rated above 4 on a five-point scale](cybersecurity-pd-positive-perceptions.md) — related
 - [Trainees reported high course satisfaction, with a total average score of 45.08 (SD ± 5.41) on a 10–50 scale](high-satisfaction-critical-care-course.md) — related
 - [Most trainees completing the e-module report high satisfaction and intend to alter their clinical practice](e-module-high-satisfaction-practice-intent.md) — related
-- Participants in Study 1 reported high satisfaction with the training and high intentions to apply the acquired knowledge in daily work. — related

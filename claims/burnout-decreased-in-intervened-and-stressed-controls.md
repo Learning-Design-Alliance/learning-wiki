@@ -64,7 +64,6 @@ Cynicism fell significantly in both the intervened and stressed groups; pooled e
 
 
 ## Related Claims
-- [At baseline the intervened and stressed control groups were comparable on all outcome variables, while the healthy control group scored more favorably](baseline-comparability-intervened-stressed-groups.md) — related
-- [The intervention significantly increased both engagement dimensions (vigor and dedication) only in the intervened group](cbt-intervention-increases-engagement-vigor-dedication.md) — related
+- [Self-reported engagement (vigor and dedication) rose only among students who chose a cognitive-behavioral pre-exam anxiety programme, not in two non-randomised comparison groups](cbt-intervention-increases-engagement-vigor-dedication.md) — related
 - [SBLE significantly reduces cynicism among nursing students](sble-reduces-cynicism-nursing-students.md) — related
 - [SBLE significantly reduces emotional exhaustion among nursing students compared with traditional instruction](sble-reduces-emotional-exhaustion-nursing-students.md) — related

@@ -60,4 +60,4 @@ Authors' theoretical interpretation, drawing on self-determination theory, of wh
 - [The review reports that constructivist approaches foster intrinsic motivation through autonomy over learning](constructivist-approaches-foster-intrinsic-motivation.md) — related
 - [Offering a reward for using self-evaluation tools on multiple days significantly increased continuous study behaviour](rewards-increase-continuous-study-behavior.md) — related
 - [AR applications enhanced EFL academic achievement and fostered intrinsic motivation driven by the activity rather than the tool](ar-enhances-efl-achievement-and-intrinsic-motivation.md) — related
-- [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](gen-ai-reading-sdt-needs-mechanisms.md) — related
+- [Students and their teacher described more interest, understanding, and personalized guidance in Gen-AI integrated reading, which the authors interpret as support for autonomy, competence, and relatedness](gen-ai-reading-sdt-needs-mechanisms.md) — related

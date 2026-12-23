@@ -45,6 +45,6 @@ IG2 student teachers submitted solutions to the faded double-content examples fr
 
 
 ## Related Claims
-- [Studying double-content examples before video-based analyses hindered student teachers' noticing and reasoning compared to studying without them](double-content-examples-hindered-noticing-reasoning.md) — related
+- [Student-teacher cohorts that studied double-content examples before video-based analyses gained less in noticing and reasoning than an earlier cohort that did not](double-content-examples-hindered-noticing-reasoning.md) — related
 - [Complete and faded double-content examples did not differentially affect student teachers' professional vision](fading-no-differential-effect-pvcm.md) — related
 - [Self-explanations from faded double-content examples did not predict change in professional vision, with two isolated exceptions](self-explanations-no-predictive-effect-pvcm.md) — related

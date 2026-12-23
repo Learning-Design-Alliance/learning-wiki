@@ -46,7 +46,4 @@ Review's categorisation of pastoral agents in the 92-study sample. The article s
 
 
 ## Related Claims
-- Surveyed conversational agents split roughly evenly between face-to-face and distance-education delivery — related
-- Assessment is among the least explored conversational agent intents in higher education — related
 - [Cognitive-purpose agents concentrate on simulate-and-experience intents and face-to-face delivery](cognitive-agents-simulate-experience-face-to-face.md) — related
-- Instructional is the most common pedagogical purpose of surveyed conversational agents, with pastoral close behind and cognitive smallest — a broader claim this one bears on

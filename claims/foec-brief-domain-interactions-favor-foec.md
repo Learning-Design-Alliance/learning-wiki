@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Significant interaction effects on the BRIEF were concentrated in the Inhibit, Shift, Initiate, Plan/Organize, and Metacognition Index domains, favoring the FOEC group
-description: Significant interaction effects on the BRIEF were concentrated in the Inhibit, Shift, Initiate, Plan/Organize, and Metacognition Index domains, favoring the FOEC group
+title: "On the parent-reported BRIEF, significant interaction effects were concentrated in the Inhibit, Shift, Initiate, Plan/Organize, and Metacognition Index domains, favoring the FOEC group"
+description: "On the parent-reported BRIEF, significant interaction effects were concentrated in the Inhibit, Shift, Initiate, Plan/Organize, and Metacognition Index domains, favoring the FOEC group"
 id: foec-brief-domain-interactions-favor-foec
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Significant interaction effects on the BRIEF were concentrated in the Inhibit, Shift, Initiate, Plan/Organize, and Metacognition Index domains, favoring the FOEC group
+# On the parent-reported BRIEF, significant interaction effects were concentrated in the Inhibit, Shift, Initiate, Plan/Organize, and Metacognition Index domains, favoring the FOEC group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -36,7 +36,7 @@ Zheng L, Ma T, Cao A and Si M (2026) A future-oriented executive control design 
 
 `q3 · i?` · `causal · r2`
 
-Domain-level mixed-design ANOVA follow-ups in the randomized trial of children with ADHD. The article reports significant BRIEF interactions for "Inhibit, Shift, Initiate, Plan/Organize, and the Metacognition Index", with larger improvements in the FOEC group; no per-domain effect sizes are printed.
+Domain-level mixed-design ANOVA follow-ups in the randomized trial of children with ADHD. The article reports significant BRIEF interactions for "Inhibit, Shift, Initiate, Plan/Organize, and the Metacognition Index", with larger improvements in the FOEC group; no per-domain effect sizes are printed. Outcomes were unblinded parent reports, and the FOEC group had about 20 extra minutes of training per session.
 
 > "For the BRIEF, significant interaction effects were observed for Inhibit, Shift, Initiate, Plan/Organize, and the Metacognition Index. These domains showed larger pre-to-post improvements in the FOEC group than in the EF-only group."
 
@@ -44,6 +44,6 @@ Domain-level mixed-design ANOVA follow-ups in the randomized trial of children w
 
 
 ## Related Claims
-- [Significant EFAS interaction effects for response inhibition, task initiation, sequential planning, and organization consistently favored the FOEC intervention](foec-efas-domain-interactions-favor-foec.md) — related
-- [In a randomized trial with 80 children with ADHD, FOEC-based immersive VR added to conventional EF training produced greater pre-to-post improvements than EF training alone on the BRIEF and EFAS](foec-vr-brief-efas-interaction-greater-than-ef-only.md) — a broader claim this one bears on
+- [Significant interaction effects on the parent-reported EFAS for response inhibition, task initiation, sequential planning, and organization consistently favored the FOEC intervention](foec-efas-domain-interactions-favor-foec.md) — related
+- [In a randomized trial with 80 children with ADHD, adding FOEC-based immersive VR to conventional EF training produced greater pre-to-post improvements in parent-reported executive function (BRIEF and EFAS) than EF training alone](foec-vr-brief-efas-interaction-greater-than-ef-only.md) — a broader claim this one bears on
 - [No significant between-group interaction was found on the CHEXI, with both groups showing similar pre-to-post improvements](foec-chexi-no-significant-interaction.md) — related

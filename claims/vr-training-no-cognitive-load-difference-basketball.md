@@ -46,5 +46,4 @@ Resultado nulo de la misma comparación de grupos (asignación no descrita en el
 
 ## Related Claims
 - [Los estudiantes de cultura física entrenados con VR inmersiva mostraron mejoras significativas en precisión de tiro y tiempos de reacción en una comparación con entrenamiento tradicional](vr-training-improves-shooting-accuracy-reaction-time-basketball.md) — related
-- [VR-based training produces better decision-making outcomes than traditional scenario training in high-stress occupations](vr-training-outperforms-scenario-training-decision-skills.md) — related
-- Los efectos cognitivos del entrenamiento en VR en el deporte han sido inconsistentes entre estudios, según las autoras — related
+- [Trainees for high-stress occupations who trained in VR were rated higher on decision-making in scenarios than those given traditional scenario training](vr-training-outperforms-scenario-training-decision-skills.md) — related

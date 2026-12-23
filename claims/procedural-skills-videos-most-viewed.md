@@ -64,6 +64,4 @@ Secondary descriptive analysis in the same Results section showing subject-level
 
 
 ## Related Claims
-- Annual website hits at the e-MedEdu medical e-learning portal rose consistently over the decade from 84,361 in 2009 to 508,857 in 2018 — related
-- e-MedEdu contents grew from 811 in 2009 to 1,636 in 2018 and faculty contributors grew from 80 to 220, with development fastest on videos and cases — related
 - [Online videos accounted for 90% of all website hits at e-MedEdu, followed by clinical cases at 5.8%, and 28% of video hits came from mobile devices](emedu-videos-dominate-hits-mobile-share.md) — related

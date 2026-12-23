@@ -45,7 +45,6 @@ Retrospective narrative and autoethnographic analysis by the two authors, who co
 
 
 ## Related Claims
-- A good economic situation can lead to insufficient use of resources, while declining funding can force focus on core aspects — related
 - [Voluntary external supervisors were critical to sustaining the program, requiring ethical and career incentives when economic resources are scarce](voluntary-supervisor-incentives-scarce-resources.md) — a narrower finding that bears on this claim
 - [RAIL-Ed's integrative commitment holds that the absence of any pillar produces a characteristic pedagogical failure](rail-ed-integrative-failure-modes.md) — reports the opposite
 - [Departure of a key person together with the end of external funding posed a genuine threat to the continuation of the online doctoral program](key-person-departure-funding-end-threat.md) — related

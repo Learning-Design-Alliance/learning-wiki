@@ -47,4 +47,3 @@ This is the author's stated conclusion from the mass-testing results, offered as
 
 ## Related Claims
 - [The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments](binet-simon-grades-individual-differences.md) — related
-- The study's conclusions rest on only sixty-five individually tested unretarded cases, limiting generalization — related

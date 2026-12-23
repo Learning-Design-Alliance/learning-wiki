@@ -47,4 +47,3 @@ Bonferroni-adjusted pairwise comparisons from the ANCOVA model. "The adjusted me
 ## Related Claims
 - [The AI–VR+peer and AI–VR intervention configurations did not differ significantly on adjusted post-test supervisor-rated feedback-literacy scores](ai-vr-configurations-not-different-socfl.md) — related
 - [Post-test supervisor-rated feedback-literacy scores differ significantly by study group after adjustment for baseline scores in a randomized trial of fourth-year medical students](ai-vr-feedback-literacy-ancova-group-effect.md) — a broader claim this one bears on
-- [The control group showed a modest but statistically significant pre-to-post increase in supervisor-rated feedback-literacy scores](control-group-modest-socfl-increase.md) — related

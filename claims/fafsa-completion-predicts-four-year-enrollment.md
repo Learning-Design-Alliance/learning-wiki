@@ -74,9 +74,5 @@ Part of the CCSR analysis of the path Chicago graduates took toward four-year en
 - [Find the Fit did not affect the share of students completing the FAFSA early](find-the-fit-no-effect-early-fafsa-completion.md) — related
 - [One-on-one adult support at school, such as a coach or counselor, helped students prioritize and complete college applications](one-on-one-adult-support-college-applications.md) — related
 - [Teacher assessment of college-going climate is positively associated with students taking each step toward four-year college enrollment](teacher-college-climate-associated-with-enrollment-steps.md) — related
-- FAFSA completion is associated with higher college enrollment, with the strongest association for students in the lowest socioeconomic quintile — related
-- Michigan's average student-to-counselor ratio was 565:1 in 2024-25, far above the recommended 250:1, and FAFSA completion is linked to higher immediate college enrollment — related
 - [Approximately 10 percent of CPS graduates accepted into a four-year college do not enroll the following fall](accepted-but-not-enrolled-summer-melt-cps.md) — related
 - [State accountability systems that rank schools on FAFSA completion are perceived to penalize schools whose students pursue non-college pathways](fafsa-ranking-penalizes-noncollege-pathways.md) — related
-- The summer between high school graduation and college start is a vulnerable period in which students intending to enroll fail to matriculate (summer melt) — related
-- Financial and informational barriers dominate students' summers and can force them to reopen college decisions — related

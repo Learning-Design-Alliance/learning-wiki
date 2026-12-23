@@ -43,7 +43,7 @@ The article recommends virtual human simulation as a means of providing "a safe 
 - [MPathic-VR training produces a significant advantage on the OSCE nonverbal communication scale, suggesting particular value for acquiring nonverbal skills](../claims/mpathic-vr-nonverbal-osce-advantage.md) [+W]
 - [MPathic-VR-trained students achieve significantly higher composite scores than computer-based learning students on a subsequent advanced communication OSCE, several days later](../claims/mpathic-vr-osce-composite-transfer.md) [+W]
 - [Qualitative reflections indicate MPathic-VR students valued immediate feedback, nonverbal skill teaching, and preparation for emotion-charged encounters, while CBL students reported lack of interactivity and information overload](../claims/mpathic-vr-qualitative-experience-themes.md) [+W]
-- [Second-year medical students improve their intercultural and interprofessional communication performance between first and second run-throughs of MPathic-VR scenarios](../claims/mpathic-vr-repeat-runthrough-improvement.md) [+W]
+- [Second-year medical students scored better on their second run-through of each MPathic-VR communication scenario than on their first, after personalised feedback, with no comparison group repeating the scenarios](../claims/mpathic-vr-repeat-runthrough-improvement.md) [+W]
 
 ## Related Strategies
 

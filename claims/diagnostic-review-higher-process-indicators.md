@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Diagnostic Review class scored higher on diagnostic accuracy, actionability, comprehension, revision quality, and self-assessment accuracy across all three cycles
-description: The Diagnostic Review class scored higher on diagnostic accuracy, actionability, comprehension, revision quality, and self-assessment accuracy across all three cycles
+title: "The Diagnostic Review class had higher AI-teacher diagnostic agreement, feedback actionability, feedback comprehension and revision quality than the Control class in all three cycles, and higher self-assessment accuracy in cycles 2 and 3 only"
+description: "The Diagnostic Review class had higher AI-teacher diagnostic agreement, feedback actionability, feedback comprehension and revision quality than the Control class in all three cycles, and higher self-assessment accuracy in cycles 2 and 3 only"
 id: diagnostic-review-higher-process-indicators
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# The Diagnostic Review class scored higher on diagnostic accuracy, actionability, comprehension, revision quality, and self-assessment accuracy across all three cycles
+# The Diagnostic Review class had higher AI-teacher diagnostic agreement, feedback actionability, feedback comprehension and revision quality than the Control class in all three cycles, and higher self-assessment accuracy in cycles 2 and 3 only
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Diagnostic accuracy means were 0.696, 0.721, and 0.775 in Diagnostic Review versus 0.590, 0.619, and 0.619 in Control, with Hedges' g of 1.35, 1.17, and 1.71 (all p < 0.001). [→ Yao X-C and Fan L 2026](#yao-x-c-and-fan-l-2026)
+`q2 i3` Diagnostic accuracy (agreement of the AI's diagnoses with the teacher's) means were 0.696, 0.721, and 0.775 in Diagnostic Review versus 0.590, 0.619, and 0.619 in Control, with Hedges' g of 1.35, 1.17, and 1.71 (all p < 0.001). [→ Yao X-C and Fan L 2026](#yao-x-c-and-fan-l-2026)
 `q2 i3` Actionability and comprehension also favored Diagnostic Review in every cycle, with Hedges' g from 1.04 to 1.74, all p < 0.001. [→ Yao X-C and Fan L 2026](#yao-x-c-and-fan-l-2026)
 
 ## Evidence

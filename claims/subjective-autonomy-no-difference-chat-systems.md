@@ -46,7 +46,6 @@ Questionnaire data from N = 81 students (41 DIVINA, 35 EMERGE analyzable dataset
 
 
 ## Related Claims
-- Autonomy-scale scores show no significant correlation with self-efficacy across or within the two serious games — related
 - [Achieved history scores do not differ significantly between the open chatbot and the constrained chat system](history-scores-no-significant-difference.md) — related
 - [Students correctly diagnose significantly more patient cases in the open-chatbot serious game than in the constrained-chat serious game](open-chatbot-more-correct-diagnoses.md) — related
 - [Webinar participants perceive greater freedom of choice than learning-platform participants](webinar-greater-perceived-choice.md) — related

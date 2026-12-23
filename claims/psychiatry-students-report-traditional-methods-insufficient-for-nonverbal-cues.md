@@ -51,4 +51,3 @@ Cross-sectional needs assessment survey of 68 undergraduate psychiatry students 
 
 ## Related Claims
 - [Recognizable non-verbal communication patterns in online medical lectures were linked to positive shifts in student receptivity and motivation](nvc-patterns-online-lecture-receptivity.md) — related
-- [In an initial feedback survey, students strongly agreed the embodied activities were memorable, helped learning beyond lecture alone, and were recommendable to future groups](initial-student-feedback-memorability-and-recommendation.md) — related

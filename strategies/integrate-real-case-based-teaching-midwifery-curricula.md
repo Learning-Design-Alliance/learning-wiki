@@ -39,7 +39,7 @@ The authors' implementation recommendation drawn from their findings: "These fin
 
 ## Claims
 
-- [The CBL advantage in midwifery students' benign breast disease knowledge is concentrated in medium and hard questions requiring application and clinical reasoning, with no significant difference on easy recall questions](../claims/cbl-advantage-higher-order-bloom-questions-midwifery.md) [+W]
+- [Midwifery students taught benign breast disease through real cases scored higher than a lecture-taught class section on medium and hard questions after baseline adjustment, while the result for easy recall questions is reported inconsistently](../claims/cbl-advantage-higher-order-bloom-questions-midwifery.md) [+W]
 - [Student satisfaction with real case-based learning does not differ significantly from satisfaction with lecture-based teaching, with both groups reporting high levels](../claims/cbl-satisfaction-not-different-lbl-midwifery.md) [~W]
 
 ## Related Strategies

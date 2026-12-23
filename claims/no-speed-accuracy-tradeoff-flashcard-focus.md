@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2011
 sources:
-  - id: improving-word-reading-speed-individual-differences-interact-with-a-training-focus-on-successes-or-failures-2011
-    resource: "https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures"
-    title: "Improving word reading speed: individual differences interact with a training focus on successes or failures. (2011). https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures"
-    author: "Improving word reading speed: individual differences interact with a training focus on successes or failures"
+  - id: steenbeek-planting-et-al-2011
+    resource: "https://doi.org/10.1007/s11145-011-9342-7"
+    title: "Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R. (2011). Improving word reading speed: individual differences interact with a training focus on successes or failures. *Reading and Writing, 25*(9), 2061-2089. [doi:10.1007/s11145-011-9342-7](https://doi.org/10.1007/s11145-011-9342-7)"
+    author: "Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R."
     q: 3
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Training condition (successes vs. failures, informed vs. non-informed) produced no differential improvement in reading accuracy, and gains in speed did not cost accuracy. [→ Improving word reading speed: individual differences interact with a training focus on successes or failures 2011](#improving-word-reading-speed-individual-differences-interact-with-a-training-focus-on-successes-or-failures-2011)
+`q3 i?` Training condition (successes vs. failures, informed vs. non-informed) produced no differential improvement in reading accuracy, and gains in speed did not cost accuracy. [→ Steenbeek-Planting et al. 2011](#steenbeek-planting-et-al-2011)
 
 ## Evidence
 
-### Improving word reading speed: individual differences interact with a training focus on successes or failures 2011
+### Steenbeek-Planting et al. 2011
 
-Improving word reading speed: individual differences interact with a training focus on successes or failures. (2011). https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures
+Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R. (2011). Improving word reading speed: individual differences interact with a training focus on successes or failures. *Reading and Writing, 25*(9), 2061-2089. [doi:10.1007/s11145-011-9342-7](https://doi.org/10.1007/s11145-011-9342-7)
 
 `q3 · i?` · `causal · r2`
 

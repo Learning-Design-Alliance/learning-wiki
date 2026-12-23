@@ -46,6 +46,3 @@ Cross-sectional survey of 1,099 medical students; Table 3 shows lower mean score
 
 ## Related Claims
 - [24.1% of surveyed Saudi medical students have low self-esteem, 67.2% normal, and 8.7% high](quarter-saudi-medical-students-low-self-esteem.md) — related
-- Gains were largest on self-esteem, internal locus of control, sense of humor and stress coping skills, and lowest on creativity — related
-- In the experimental group the share of teachers with adequate self-esteem rose to 58% and low self-esteem fell to 13% during the training program, while the control group stayed the same — related
-- The intervention produced significant gains on each of the ten targeted protective factors of resilience — related

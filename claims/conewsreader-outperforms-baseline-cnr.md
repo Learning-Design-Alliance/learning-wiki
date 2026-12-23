@@ -37,7 +37,7 @@ Kangyu Yuan, Guanzheng Chen, Sizhe Liang, Hehai Lin, Qingyu Guo, Dingdong Liu, X
 
 `q2 · i?` · `causal · r2`
 
-Within-subjects study with 24 students (Latin square, four articles, two tools) comparing CoNewsReader against a baseline simulating the traditional Twitter reading experience. The article reports the comparative finding as printed above; detailed statistics for this summary comparison are not in the supplied text portion.
+Within-subjects study with 24 students (Latin square, four articles, two tools) comparing CoNewsReader against a baseline simulating the traditional Twitter reading experience. Two researchers scored participants' writing blind on five-point scales: understanding 3.44 against 2.81 and consistency 3.70 against 2.97 (both p < .001), focus 3.46 against 2.97, diversity 3.48 against 2.94, solidity 3.28 against 2.90 (all p < .01) and logic 3.58 against 2.98 (p < .001), by Wilcoxon signed-rank tests. No effect size is printed.
 
 > "Results demonstrate that participants using CoNewsReader develop a more comprehensive
 understanding of news content and generate more focused, diverse, logical, and solid critical reflections compared
@@ -47,7 +47,6 @@ to a baseline Twitter-like interface."
 
 
 ## Related Claims
-- [CoNewsReader increases comment exploration interest among students who typically do not read comments](conewsreader-noncomment-readers-engagement.md) — related
+- [Students who rarely read news comments said CoNewsReader could increase their interest in exploring them](conewsreader-noncomment-readers-engagement.md) — related
 - [University students face three challenges in critical news reading: capturing event-related information, accessing meaningful comments, and raising critical thoughts](formative-study-cnr-challenges-n12.md) — related
-- [Two external raters rated LLM-generated news main points around 3.5-3.8 of 5 on readability, completeness, relevance, precision, and trustworthiness](conewsreader-summarizer-usability-ratings.md) — related
-- [Mistral-7B binary comment classifiers reach at least 0.75 accuracy and 0.71 F1-score per category](conewsreader-binary-classifier-accuracy-f1.md) — related
+- [Mistral-7B classifiers of news-comment types reached at least 0.75 accuracy and 0.71 F1-score per category on the examples used to tune their prompts](conewsreader-binary-classifier-accuracy-f1.md) — related

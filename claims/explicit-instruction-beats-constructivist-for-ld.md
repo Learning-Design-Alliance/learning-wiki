@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Explicit multiplication instruction outperformed constructivist and control instruction for students with LD
-description: Explicit multiplication instruction outperformed constructivist and control instruction for students with LD
+title: "Explicit multiplication instruction outperformed constructivist and control instruction for students with LD or behavior disorders"
+description: "Explicit multiplication instruction outperformed constructivist and control instruction for students with LD or behavior disorders"
 id: explicit-instruction-beats-constructivist-for-ld
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Explicit multiplication instruction outperformed constructivist and control instruction for students with LD
+# Explicit multiplication instruction outperformed constructivist and control instruction for students with LD or behavior disorders
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`

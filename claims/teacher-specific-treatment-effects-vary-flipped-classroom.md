@@ -83,6 +83,6 @@ Same interaction model, exam grade outcome: 'only Teacher 1 had a significant an
 
 
 ## Related Claims
-- [Controlling for student attendance, flipped classroom had a significant positive direct effect on achievement (0.163 SDs, p = 0.023), while the indirect effect through attendance was negative](fc-attendance-mediation-direct-effect-0-163-sd.md) — related
+- [With attendance held constant, flipped classroom was associated with higher exam scores (0.163 SDs, p = 0.023), and the path through attendance was negative](fc-attendance-mediation-direct-effect-0-163-sd.md) — related
 - [In a randomized controlled trial, flipped-classroom students scored 0.102 SDs higher on the final exam than control students, an effect that does not differ significantly from zero](fc-rct-null-achievement-effect-macroeconomics.md) — related
 - [Flipped classroom tutorials produced a positive but statistically insignificant average effect on both pass rate and final exam grades in undergraduate macroeconomics](flipped-classroom-null-average-effect-macroeconomics.md) — related

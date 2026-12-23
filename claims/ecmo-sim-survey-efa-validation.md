@@ -69,7 +69,6 @@ Postsurvey factor analysis from the same study, using 26 records and yielding 3 
 - [The survey instrument's nine constructs show convergent and discriminant validity in this sample](genai-motivation-survey-measurement-validity.md) — related
 - [Exploratory factor analysis supports the unidimensionality of the simulation-based assessment rubric, with all 14 items loading 0.60–0.81 on a single procedural competence factor](efa-unidimensional-simulation-rubric-procedural-competence.md) — related
 - [Descriptive pre/post survey results show trainees shifted toward agreement on ECMO knowledge and role items after team-based simulation training](ecmo-sim-descriptive-prepost-survey-shift.md) — related
-- The app embeds a 14-item pre/post assessment questionnaire with 5-level responses, 9 items shared across both surveys — related
 - [Mayo High Performance Teamwork Scale responses shifted from a 71% presurvey average to a 95% postsurvey average of consistent teamwork behavior](mayo-teamwork-scale-71-to-95-shift.md) — related
 - [Simulation-based training improved ECMO emergency team performance, including shorter oxygenator change and deployment times, though studies were small](ecmo-simulation-team-performance-times.md) — related
 - [Items written to measure participation in science practices did not form a single unidimensional scale and were removed from the LCAS](science-practices-not-unidimensional-lcas.md) — related

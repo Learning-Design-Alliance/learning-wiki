@@ -46,4 +46,3 @@ Theoretical argument (section 2.2) analyzing the scope of the unfair-advantage a
 
 ## Related Claims
 - [The claim that cheating undermines feedback depends on teachers actually using graded assignments for feedback](feedback-argument-depends-on-teacher-practice.md) — related
-- Unfair advantages arise without cheating, weakening the unfair-advantage argument against cheaters specifically — related

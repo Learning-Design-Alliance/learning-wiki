@@ -43,6 +43,7 @@ Two-way ANOVA on self-efficacy (PTFC n=36, CFC n=34): prior achievement level "w
 > "Whereas the data show that the mean of prior achievement level was no significant difference with F(2,64) =1.59, p=.213>.05, partial η2=.047."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 14 prints F(1,64)=11518.96 with p=.018 and partial eta squared .074 for the method effect on self-efficacy; these cannot all be right (.074 implies F of about 5.1). No claim quotes that F.
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
@@ -50,14 +51,14 @@ Two-way ANOVA on self-efficacy (PTFC n=36, CFC n=34): prior achievement level "w
 ## Related Claims
 
 - [Proximal goals and ability attributional feedback for early learning raise self-efficacy more than distant goals and effort feedback, by a review's report of earlier studies](proximal-goals-feedback-peer-models-build-learning-efficacy.md) — the general claim this finding bears on, with the studies behind it
-- [Senior high school majors' background affects calculus conceptual understanding and self-efficacy, with no method-by-major interaction](majors-background-affects-outcomes.md) — related
+- [Natural science graduates scored higher than other senior high school majors on calculus conceptual understanding and self-efficacy, whichever flipped method they were taught with](majors-background-affects-outcomes.md) — related
 - [In one flipped calculus study, teaching method (peer-teaching versus conventional flipped classroom) and prior achievement level interact on self-efficacy](method-achievement-interaction-self-efficacy.md) — related
 - [Peer-teaching flipped classroom students show higher calculus self-efficacy than conventional flipped classroom students after controlling for pretest](ptfc-beats-cfc-self-efficacy.md) — related
 - [PTFC and CFC differ on general and future self-efficacy dimensions but not on grade-anxiety, in-class, or assignment dimensions](self-efficacy-dimension-differences-ptfc-cfc.md) — related
 - [Peer-teaching flipped classroom students show higher calculus conceptual understanding than conventional flipped classroom students after controlling for pretest](ptfc-beats-cfc-conceptual-understanding.md) — related
 - [Self-efficacy correlates positively with conceptual understanding in both flipped classroom methods](self-efficacy-correlates-conceptual-understanding.md) — related
 - [Student attributes showed no main effects on outcomes except interest in science in graphing, and did not interact with sequence](attributes-no-interaction-with-sequence.md) — related
-- [Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC across achievement levels, with no interaction](prior-achievement-affects-conceptual-understanding.md) — related
+- [Calculus conceptual understanding differed by prior achievement level, and the peer-teaching flipped class scored higher than the conventional flipped class with no interaction](prior-achievement-affects-conceptual-understanding.md) — related
 - [Radical changes from the flipped model, new software, and a research-and-production lesson sequence constitute a major challenge for students accustomed to traditional methods](flipped-radical-change-challenges-traditional-learners.md) — related
 - [Effect sizes for the flipped classroom are higher in humanities studies than in STEM, but the difference should not be given too much weight](discipline-moderates-flipped-classroom-effect.md) — related
-- [No significant Method × Sequence interaction or main effects in a 2×2 mixed ANOVA of TMJ teaching evaluation scores](mixed-anova-method-sequence-interaction-null-tmj.md) — related
+- [Teaching TMJ topics theory-first or practice-first made no significant difference to dental students' ratings of the two teaching methods](mixed-anova-method-sequence-interaction-null-tmj.md) — related

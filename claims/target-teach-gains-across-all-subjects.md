@@ -47,4 +47,3 @@ Comparison of 34 Target Teach schools' ratings on six state tests between 1996-9
 
 ## Related Claims
 - [Project-based learning improves achievement](project-based-learning-improves-achievement.md) — related
-- IE participation correlated with improved Mathematics Computation NCE scores but lower Reading and Mathematics Concepts NCE scores on city-wide tests — related

@@ -47,6 +47,6 @@ McNemar's tests on the pre/post questionnaire showed the personal and environmen
 
 ## Related Claims
 - [Student-teachers scored higher on a physical literacy quiz after using the ePhyLi e-book, platform and app than before, though only the group taught with them in weekly lectures gained significantly](ephyli-tools-improve-pl-knowledge.md) — a broader claim this one bears on
-- [The largest 6-month knowledge gains occurred in the items hardest at baseline, all rehearsed during the simulation, while one inverse item declined](hardest-items-largest-gains-rehearsed-domains.md) — related
+- [Six months after a MassCas session, students' correct answers had risen on nearly every rehearsed topic, including the two hardest at baseline, but fell on one confusingly worded item](hardest-items-largest-gains-rehearsed-domains.md) — related
 - [Knowledge gains were largest in domains with low baseline knowledge: humidifier change frequency, suction systems, patient positioning and subglottic secretion drainage](item-level-vap-knowledge-gains-largest-low-baseline-domains.md) — related
 - [Item-level percentage-correct scores rose significantly from pre-test to post-test for eight test items but did not change significantly for seven others, in one group with no comparison group; most of the latter were already answered correctly at pretest](elearning-abuse-item-level-gains-mixed.md) — a broader claim this one bears on

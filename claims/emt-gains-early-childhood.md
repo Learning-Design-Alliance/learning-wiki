@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In Early Childhood Education, the intervention produced moderate-to-large gains in emotion matching and labeling, with large effects for School B in emotional-situation knowledge
-description: In Early Childhood Education, the intervention produced moderate-to-large gains in emotion matching and labeling, with large effects for School B in emotional-situation knowledge
+title: "In Early Childhood classrooms, emotion matching and labeling scores rose over a seven-month SEL intervention, by small-to-moderate amounts in one school and mostly moderate-to-large amounts in the other, with no control group"
+description: "In Early Childhood classrooms, emotion matching and labeling scores rose over a seven-month SEL intervention, by small-to-moderate amounts in one school and mostly moderate-to-large amounts in the other, with no control group"
 id: emt-gains-early-childhood
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# In Early Childhood Education, the intervention produced moderate-to-large gains in emotion matching and labeling, with large effects for School B in emotional-situation knowledge
+# In Early Childhood classrooms, emotion matching and labeling scores rose over a seven-month SEL intervention, by small-to-moderate amounts in one school and mostly moderate-to-large amounts in the other, with no control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
@@ -64,6 +64,5 @@ Effect-size analysis for School B (Venezuela) 5-year-old classroom in the same q
 
 
 ## Related Claims
-- Pretest differences between the two schools favored the Venezuelan school, limiting direct cross-context comparison — related
 - [A structured picture-book intervention produced significantly greater gains in emotion-regulation ability than passive exposure in 4–5-year-old preschoolers](picture-book-intervention-ability-gain-advantage.md) — related
 - [A seven-month school-based SEL intervention was associated with pre-post improvements in children's emotion understanding in both a Spanish and a Venezuelan school](sel-intervention-associated-emotion-understanding-gains.md) — possibly the same claim (merge candidate)

@@ -14,7 +14,7 @@ grain_size: course
 # Service-Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (23 for, 8 mixed, 2 against) · 24 studies (16 causal, 3 design, 2 review, 2 qualitative, 1 associational), `q1`–`q3` · 3 of 24 report an effect size · 29 claims rest on one study
+> **Evidence** · 30 claims (22 for, 6 mixed, 2 against) · 22 studies (15 causal, 2 review, 2 qualitative, 2 design, 1 associational), `q1`–`q3` · 3 of 22 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -113,15 +113,12 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Most secondary-school participants valued the service-learning collaboration positively: 60% liked collaborating with university students, 65% liked the activities, and 72% considered they had learned interesting things](../claims/secondary-students-positive-evaluation-abase-de-pros.md) [+M]
 - [Service-Learning in higher education is reported to foster pro-social attitudes, civic engagement, well-being, and competences beyond mastery of a body of knowledge](../claims/sl-pathways-attitudes-competences-wellbeing.md) [+M]
 - [Service-Learning programs described in the reviewed literature align with most UNESCO ESD priority action areas and key notions, except Advancing Policy and The Technological future](../claims/sl-literature-addresses-most-esd-paas-kns.md) [~M]
-- [Service-learning significantly improved the SECS features ability to take risks and ability to learn and evolve](../claims/sl-improves-risk-taking-learn-evolve-features.md) [+M]
-- [Category-level pre-test to post-test SEC gains were significant only in EGI, which also recorded superior post-test results in all three categories and 16 of 17 features](../claims/sl-sec-category-gains-significant-only-egi.md) [+M]
+- [After a service-learning programme with no control group, pre-service teachers rated their ability to take risks and ability to learn and evolve higher than before](../claims/sl-improves-risk-taking-learn-evolve-features.md) [+M]
+- [Self-rated SEC category scores rose significantly from pre-test to post-test only in the longer service-learning group (EGI), whose higher post-test scores did not differ significantly from EGII's](../claims/sl-sec-category-gains-significant-only-egi.md) [+M]
 - [In one uncontrolled one-group pre-test/post-test study, pre-service teachers' self-reported social entrepreneurship competence, overall and in all three feature categories, was significantly higher after a physical education service-learning programme](../claims/sl-programme-improves-sec-pst.md) [+M]
-- [External expert rubric assessment rated the service-learning project favorably, with all items scoring 3 or 4 and six items at the maximum](../claims/sl-project-rubric-favorable-all-items.md) [+M]
 - [Dental students' self-reported norms regarding community service rose slightly from pre-test to post-test after service-learning participation, in one single-group pre-post study](../claims/service-learning-norms-increase-small-effect.md) [+M]
 - [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](../claims/sl-improves-professional-learning-pete.md) [+M]
-- [The impact of service-learning on civic competencies differs across institutional contexts: significant institution × group interactions](../claims/sl-effects-context-dependent-institution-interaction.md) [~M] — attached 2026-12-23 from Díaz K et al. (2026), which proposed "Service-learning should be designed with high-quality reflection and curriculum integration rather than relying on service intensity alone".
-- [Descriptive outcomes of service-learning diverge by country: Chilean experimental group higher than controls on all six dimensions, Ecuadorian results mixed](../claims/sl-descriptive-outcomes-diverge-by-country.md) [~W] — attached 2026-12-23 from Díaz K et al. (2026), which proposed "Service-learning should be designed with high-quality reflection and curriculum integration rather than relying on service intensity alone".
-- [Service-Learning significantly increases intrinsic motivation toward Physical Education but only in the intention-to-treat analysis](../claims/service-learning-increases-intrinsic-motivation-pe.md) [+W] — attached 2026-12-23 from Sánchez-Polán et al. (2027), which proposed "Service-Learning design must attend to discipline-specific integration so that each subject domain yields motivational and attitudinal gains".
+- [Student teachers’ self-reported intrinsic motivation toward Physical Education was higher after a Service-Learning project than before it in the intention-to-treat analysis but not the per-protocol analysis, in one group with no comparison group](../claims/service-learning-increases-intrinsic-motivation-pe.md) [+W] — attached 2026-12-23 from Sánchez-Polán et al. (2027), which proposed "Service-Learning design must attend to discipline-specific integration so that each subject domain yields motivational and attitudinal gains".
 
 ## Related Patterns
 - [Learning by Producing](../patterns/learning-by-producing-pattern.md): the learner makes an artefact as the route to learning, but it need not answer a community partner's need or involve diagnosis, partner planning and reflection on civic values.

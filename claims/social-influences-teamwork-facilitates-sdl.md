@@ -11,10 +11,10 @@ evidence_strength: moderate
 newest_evidence: 2018
 recheck_by: 2023
 sources:
-  - id: dahn-j-2018
+  - id: jeong-d-2018
     resource: "https://doi.org/10.1097/ACM.0000000000002237"
-    title: "Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237"
-    author: Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S.
+    title: "Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237"
+    author: Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S.
     q: 3
     i: "?"
     kind: review
@@ -28,13 +28,13 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
 
 ## Subclaims
-`q3 i?` In the social influences domain, collaborative work and networking facilitated physician SDL engagement, whereas medicine's on-the-job learning culture was the most cited barrier, reported in feedback studies. [→ Dahn J 2018](#dahn-j-2018)
+`q3 i?` In the social influences domain, collaborative work and networking facilitated physician SDL engagement, whereas medicine's on-the-job learning culture was the most cited barrier, reported in feedback studies. [→ Jeong D 2018](#jeong-d-2018)
 
 ## Evidence
 
-### Dahn J 2018
+### Jeong D 2018
 
-Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237
+Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237
 
 `q3 · i?` · `review · r2`
 

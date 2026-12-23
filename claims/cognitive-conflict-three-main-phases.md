@@ -65,7 +65,7 @@ Coding of the 13 articles that list stages shows five articles adopt the Lee et 
 
 ## Related Claims
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — a broader claim this one bears on
-- [Real-time correspondence between Modellus animations and model mathematics helped students resolve cognitive conflicts and difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — related
+- [Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — related
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — a broader claim this one bears on
 - [Poor conceptual understanding and misconceptions are the leading cause (52%) of cognitive conflict learning being applied in physics education](misconceptions-leading-cause-cognitive-conflict-application.md) — related
 - [Dental educators with formal education training said it helped them recognize conflicts between new information and their existing assessment beliefs](pedagogy-training-supports-conceptual-readiness.md) — related

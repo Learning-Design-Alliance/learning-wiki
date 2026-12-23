@@ -68,7 +68,6 @@ Pearson r correlation in the second treatment group found "Interestingly, modera
 - [Operations and Place Value](../learner-variables/operations-and-place-value.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Both treatment groups held favorable attitudes toward graphic organizers after the intervention — related
 - [The two active-learning environments differed on two of seven CLASS-Bio attitude scales, with graphic-organizer/worksheet students showing more expert-like Enjoyment and Real-World Connections shifts](attitude-shifts-differ-two-class-bio-scales.md) — related
 - [Groups taught with graphic organizers scored significantly higher on fraction-operations posttests than groups taught the traditional way](go-groups-outperform-traditional-fraction-posttest.md) — related
 - [The graphic-organizer treatment group improved significantly from pretest to posttest while the traditional-method control group did not](go-treatment-significant-prepost-gain-fractions.md) — related

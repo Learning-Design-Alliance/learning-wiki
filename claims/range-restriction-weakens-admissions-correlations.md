@@ -46,7 +46,6 @@ Computer simulation of admissions using an accurate performance model (Equation 
 
 ## Related Claims
 - [The product of two admissions variables (GRE score times research experience) correlates more strongly with performance than either variable alone in the simulations](product-of-variables-strongest-correlation.md) — related
-- Admissions selection induces a spurious negative correlation between admissions variables (GRE score and research experience) among admitted students — related
 - [Selection on the dependent variable (identifying top performers after admission) also suppresses correlations between admissions-time characteristics and performance](selection-on-dependent-variable-suppresses-correlations.md) — related
 - [Compensatory selection eliminates or tempers the positive correlation between valid standardized test scores and degree completion among accepted students](compensatory-selection-eliminates-valid-test-correlation.md) — related
 - [Overweighting one admissions variable (GRE given twice the weight) produces near-zero or negative observed correlations between that variable and performance](overweighting-gre-eliminates-observed-correlation.md) — related

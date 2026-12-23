@@ -49,7 +49,6 @@ Qualitative synthesis of the review's 35 academic achievement studies, reported 
 - [Screen time of two or more hours per weekday is independently associated with low academic performance](screen-time-two-hours-associated-low-academic-performance.md) — related
 - [Children who watched more than two hours of television per day at grade 3 had a lower NAPLAN reading score at grade 5 than those watching one hour or less](tv-over-two-hours-grade3-lower-grade5-reading.md) — related
 - [Screen time and television viewing are associated with poorer cognition and academic achievement in children, whereas sedentary behaviors such as reading and drawing may improve them](screen-time-versus-reading-sedentary-cognition.md) — related
-- Spending more than 2 hours per day on screen media was significantly associated with poor academic performance among Hargeisa adolescents — related
 - [TV viewing and internet use are each negatively associated with GCSE points, while homework and reading are each positively associated](individual-screen-behaviours-gcse-associations.md) — related
 - [Concurrent heavy television and computer use at grade 5 were associated with lower numeracy scores at grade 5](concurrent-tv-computer-grade5-lower-numeracy.md) — related
 - [Screen viewing time, particularly television viewing, is negatively associated with academic achievement but not with executive function](screen-viewing-tv-negative-academic-achievement.md) — related

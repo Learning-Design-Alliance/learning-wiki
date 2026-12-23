@@ -46,6 +46,6 @@ The authors' comparative interpretation across subgroup analyses. All 17 courses
 
 
 ## Related Claims
-- [PBL vs LBL alone produces higher excellence rates than PBL+LBL vs LBL in Chinese medical courses](pbl-alone-higher-excellence-than-pbl-lbl-combination.md) — related
+- [Excellence rates exceeded lecture-based learning by more with PBL alone (RR = 2.02) than with PBL+LBL (RR = 1.57) in Chinese medical courses, but the difference was not significant](pbl-alone-higher-excellence-than-pbl-lbl-combination.md) — related
 - [PBL yields higher course examination excellence rates than LBL in introductory Chinese undergraduate medical courses](pbl-higher-excellence-rates-chinese-medical-courses.md) — related
 - [PBL+LBL combination does not produce a significantly higher pass rate than LBL alone](pbl-lbl-combination-no-significant-pass-rate-gain.md) — related

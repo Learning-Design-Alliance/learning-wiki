@@ -46,7 +46,6 @@ Independent-samples t-test comparing post-test scores of the DA experimental gro
 
 ## Related Claims
 - [The dynamic assessment group showed a statistically significant pretest-to-posttest gain in reading comprehension with a large effect size](da-group-significant-pretest-posttest-gain-reading.md) — related
-- Emotionalized dynamic assessment produces higher posttest trait emotional intelligence scores than pure dynamic assessment and normal instruction in intermediate EFL learners — related
 - [Reciprocal teaching improves reading comprehension of intermediate Iranian EFL learners more than conventional reading instruction](rtp-improves-reading-comprehension-iranian-efl.md) — related
 - [Iranian undergraduate EFL students who performed sight translation exercises during reading instruction scored significantly differently on a TOLIMO reading posttest than control students, which the author interprets as the experimental group outperforming the control group](sight-translation-exercises-improve-reading-comprehension-iranian-efl.md) — related
 - [NLP instruction significantly improves ESP reading comprehension of Iranian undergraduate EFL learners](nlp-instruction-improves-esp-reading-comprehension.md) — related
@@ -56,4 +55,4 @@ Independent-samples t-test comparing post-test scores of the DA experimental gro
 - [Contemplative teaching with transformative instruction significantly improved EFL reading comprehension compared with a conventional reading program](contemplative-teaching-improves-reading-comprehension.md) — related
 - [Dynamic assessment significantly improves ESP learners' incidental vocabulary learning.](da-improves-esp-incidental-vocabulary.md) — related
 - [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — possibly the same claim (merge candidate)
-- [Learning-oriented assessment significantly improves Iranian EFL learners' reading comprehension compared with traditional assessment (d = 1.26)](loa-improves-efl-reading-comprehension-iran.md) — related
+- [An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on reading comprehension than a class given traditional assessment (d = 1.26)](loa-improves-efl-reading-comprehension-iran.md) — related

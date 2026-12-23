@@ -40,7 +40,7 @@ CEQ36 Emphasis on Independence scale comparison of the two cohorts. The BL group
 > "Specifically, students in the BL group felt they had greater levels of choice regarding how they would learn (Q16, p = 0.005), the work they had to do (Q21, p = 0.031) and the ways in which they were assessed (Q34, p = 0.004)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: On the Good Teaching scale the text says only Q33 survived Bonferroni correction, but Table 3 prints corrected p values of 0.004 for Q4 and 0.019 for Q20 as well as 0.033 for Q33.
 
 ## Related Claims
 - [No evidence of a difference between blended learning and online flipped classroom students on the Clear Goals and Standards scale after Bonferroni adjustment, though two items favoured blended learning before correction](clear-goals-standards-no-difference-after-bonferroni.md) — related

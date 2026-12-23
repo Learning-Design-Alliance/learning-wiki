@@ -45,9 +45,7 @@ Same eye-tracking experiment. The article reports "F(4,116) = 25.626" for the sa
 
 
 ## Related Claims
-- Mean gaze duration shows no significant difference across interface interest areas — related
 - [Mean pupil diameter differs significantly across interest areas, with title and layout areas larger than the font area](aoi-pupil-diameter-differences.md) — related
 - [Total number of gazes differs significantly across interface interest areas, with the font size area drawing more gazes than the link area](aoi-total-gazes-font-size-link-difference.md) — related
 - [Descriptive eye-movement results point to Times New Roman fonts, blue font colour, large titles, Banner layout and underline-free links as the most attention-attracting samples](descriptive-element-attention-winners.md) — related
 - [No statistically significant differences in mean fixation duration across areas of interest, despite large differences in total fixation duration](no-mean-fixation-duration-differences-aois.md) — related
-- Eye-tracking usability evaluation measured fixation count, fixation length and saccade length per website — related

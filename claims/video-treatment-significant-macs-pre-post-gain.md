@@ -67,8 +67,7 @@ Paired t-tests on RC MACS pre- and post-scores for each group. "the VNT group ac
 ## Related Claims
 - [Video with concurrent narration and on-screen text yields higher immediate macrostructure comprehension than text alone or narration with text](video-narration-text-improves-immediate-macs-comprehension.md) — related
 - [Presentation condition does not differentially affect microstructure comprehension over five weeks, though VNT and NT groups improved while the text-only group did not](mics-pre-post-no-group-differential-effect.md) — related
-- [All ten multimedia treatment conditions produced significant pre-to-post achievement gains with medium or high effect sizes](all-treatments-produced-significant-gains.md) — related
+- [In all ten multimedia conditions, post-test electricity scores were higher than pre-test scores (d = .34 to .86); no untaught comparison group was included](all-treatments-produced-significant-gains.md) — related
 - [Across all three experiments jointly, the interaction between treatment (contrasts versus control) and measurement occasion was significant, with a reliable quadratic trend](treatment-occasion-interaction-significant.md) — related
 - [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
 - [A significant occasion-by-group interaction in SOLO scores indicates groups behaved differently between pre- and post-test](occasion-by-group-interaction-solo.md) — related
-- ECHOS teachers significantly improved their PreSCOT scores in predicting, investigating, and evaluating across the year while control teachers did not — related

@@ -48,4 +48,4 @@ Pre/post algebra scores in the 42-student classroom experiment: Cognitive rose f
 
 ## Related Claims
 - [The mindfulness interventions did not significantly change anticipatory or executive state-MA relative to cognitive support alone](no-condition-difference-state-ma.md) — related
-- [Using the ITS reduced executive state-math anxiety and improved algebra learning across conditions](its-reduces-executive-state-ma-improves-algebra.md) — related
+- [Executive state-math anxiety fell and algebra scores rose from before to after using an algebra tutoring system, in both versions and with no untreated comparison group](its-reduces-executive-state-ma-improves-algebra.md) — related

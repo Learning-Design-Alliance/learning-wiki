@@ -71,11 +71,10 @@ Same quasi-experiment, non-significant follow-up ANOVAs on gain scores for intri
 
 ## Related Claims
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
-- Students' extrinsic goal orientation, task value, control of learning beliefs, and self-efficacy decreased after traditional instruction for the gas unit — related
 - [Case-based instruction significantly improves 10th-grade students' perceived motivation toward chemistry compared with traditional instruction (overall multivariate effect)](cbl-improves-chemistry-motivation-manova.md) — a broader claim this one bears on
 - [After the Student Success Course, test anxiety significantly decreased while intrinsic goal orientation and self-efficacy significantly increased, but task value and control beliefs did not improve](ssc-motivation-changes-test-anxiety-self-efficacy.md) — related
 - [Self-directed learning subscale scores—self-monitoring, motivation, self-control, and self-confidence—rose significantly from pre-test to post-test in one group with no comparison group after collaborative learning, with all pre-post effect sizes classified as large](collaborative-learning-raises-all-four-sdl-subscales.md) — related
 - [Dashboard use raises self-efficacy and cognitive strategy use but not intrinsic motivation](srl-lad-raises-self-efficacy-strategies.md) — related
-- [Both feedback types increased self-efficacy, test anxiety and cognitive/metacognitive strategy scores; extrinsic motivation rose only in the VDO-feedback group](feedback-improves-motivation-and-learning-strategies.md) — related
-- [Lecture-based instruction significantly decreased medical students' subjective task values on every subscale](lecture-decreased-subjective-task-values.md) — related
+- [Self-efficacy, test anxiety and cognitive/metacognitive strategy ratings rose in both feedback groups from before the course to after the OSCE; extrinsic motivation rose only with video feedback](feedback-improves-motivation-and-learning-strategies.md) — related
+- [Medical students' self-reported subjective task values fell significantly on every subscale after an online lecture, within the lecture group of a quasi-experiment](lecture-decreased-subjective-task-values.md) — related
 - [Training in Wolters' motivational regulation strategies modestly raises control of learning beliefs, with borderline support due to low subscale reliability and weak robustness checks](motivational-regulation-training-raises-control-learning-beliefs.md) — related

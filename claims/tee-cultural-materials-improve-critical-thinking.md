@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ critical thinking skills compared with conventional materials
-description: Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ critical thinking skills compared with conventional materials
+title: "Junior secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials scored higher on critical thinking than students taught with conventional materials"
+description: "Junior secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials scored higher on critical thinking than students taught with conventional materials"
 id: tee-cultural-materials-improve-critical-thinking
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: sumardi-l-2026
     title: Sumardi L 2026
@@ -19,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ critical thinking skills compared with conventional materials
+# Junior secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials scored higher on critical thinking than students taught with conventional materials
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The culturally integrated TEE model teaching materials had a statistically significant effect on students’ critical thinking skills (p = 0.000). [→ Sumardi L 2026](#sumardi-l-2026)
+`q3 i?` Students taught with the culturally integrated TEE model materials differed significantly from the control class on the critical thinking test (p = 0.000). [→ Sumardi L 2026](#sumardi-l-2026)
 
 ## Evidence
 
@@ -48,4 +47,4 @@ Quasi-experimental pretest–posttest control group study of 64 junior secondary
 
 ## Related Claims
 - [Secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials reported higher cultural literacy than students taught with conventional materials](tee-cultural-materials-improve-cultural-literacy.md) — related
-- [The culturally integrated TEE-model teaching materials had a statistically significant simultaneous (multivariate) effect on critical thinking and cultural literacy](tee-materials-simultaneous-manova-effect.md) — a broader claim this one bears on
+- [Students taught with culturally integrated TEE-model materials and students taught with conventional materials differed significantly on tested critical thinking and self-reported cultural literacy taken together](tee-materials-simultaneous-manova-effect.md) — a broader claim this one bears on

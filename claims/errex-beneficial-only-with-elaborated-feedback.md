@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Erroneous examples were beneficial only in combination with elaborated feedback, not with corrective feedback alone
-description: Erroneous examples were beneficial only in combination with elaborated feedback, not with corrective feedback alone
+title: "In clinical-scenario studies by one research group, erroneous examples were beneficial only in combination with elaborated feedback, not with corrective feedback alone"
+description: "In clinical-scenario studies by one research group, erroneous examples were beneficial only in combination with elaborated feedback, not with corrective feedback alone"
 id: errex-beneficial-only-with-elaborated-feedback
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Erroneous examples were beneficial only in combination with elaborated feedback, not with corrective feedback alone
+# In clinical-scenario studies by one research group, erroneous examples were beneficial only in combination with elaborated feedback, not with corrective feedback alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
@@ -45,5 +45,5 @@ Table 1 entries for Kopp et al. (2008) and Kopp et al. (2009a, b), ErrEx vs Corr
 
 
 ## Related Claims
-- [Erroneous examples show no general learning benefit over correct examples in most comparisons, but outperform them for negative knowledge in some studies](errexs-vs-correx-mixed-benefit.md) — related
-- [Learning with erroneous examples often imposed higher cognitive load than correct examples or problem-solving](errex-higher-cognitive-load.md) — related
+- [Erroneous examples outperformed correct examples in 9 of 21 comparisons and did not differ in 11, with advantages for outcomes such as negative knowledge](errexs-vs-correx-mixed-benefit.md) — related
+- [Erroneous examples generally imposed higher cognitive load than correct examples, while comparisons with problem-solving were contradictory](errex-higher-cognitive-load.md) — related

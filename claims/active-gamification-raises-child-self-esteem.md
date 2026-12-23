@@ -42,7 +42,7 @@ Post-intervention between-group comparison in the randomized controlled trial (e
 > "Additionally, there were significant differences between both groups at the post-intervention measurement (t(118) = −8.593, p = 0.000, Cohen's d = 1.57)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t values for the social-skills scales have inconsistent signs (impulsiveness runs opposite to overconfidence and inappropriate assertiveness, and appropriate social skills has the same sign as those problem scales), and the means are not in the text, so the direction of these changes rests on the author's word that they are improvements.
 
 ## Related Claims
 - [Gamified physical activity improved self-concept across physical, social, family, intellectual, personal, and sense-of-control dimensions in primary students](gamification-improves-self-concept-dimensions.md) — related

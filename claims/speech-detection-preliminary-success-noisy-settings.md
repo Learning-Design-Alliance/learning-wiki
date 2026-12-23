@@ -49,15 +49,13 @@ Cohort technical findings on speech detection, reported in Table 5. Projects suc
 - [Educators report ASR features can be inaccurate for learners' diverse accents, dialects, and speech patterns](asr-inaccuracy-diverse-accents.md) — related
 - [Four themes of difficulty in textbook listening activities emerge for both groups: speech rate, speaker's accent, word meaning, and time pressure](four-difficulty-themes-textbook-listening.md) — related
 - [Educators identify real-time translation, dialect handling, and speech recognition as potentially transformative for multilingual learners and students with disabilities, but current speech tools fail on accents and dialects](ai-multilingual-disability-speech-tool-gaps.md) — related
-- Language models exhibit dialect prejudice against speakers of African American English — related
 - [Pre-deep-learning speech recognition was markedly less accurate on non-native speech, undermining automated oral feedback for learners, as the article reports citing prior studies](asr-accuracy-drop-non-native-learner-speech.md) — related
 - [CoBi's speech-based pipeline is technically feasible in noisy middle school classrooms, with visualizations updating in 10-second intervals](cobi-technical-feasibility-classrooms.md) — related
 - [In offline validation, the HMM timing model detected children's attention moments more accurately than fixed-interval and dwell-time triggers](hmm-timing-outperforms-fixed-and-dwell-triggers.md)
-- Students recommended ChatGPT to peers and suggested improvements to accent recognition, visual aids, and response time — related
 - [Across 28 K-12 AI pilot projects, AI demonstrated success at categorizing and coding datasets, translating language, and triangulating qualitative findings with quantitative data](ai-success-coding-datasets-translation-triangulation.md) — related
 - [Automated speech recognition tutoring supports early reading in three areas: word identification, attention to meaning, and motivation](asr-tutoring-supports-word-identification-attention-motivation.md) — reports the opposite
 - [Crowdsourced videos exhibit significant diversity in presentation format, language style, and pedagogical approach](crowdsourced-video-multidimensional-diversity.md) — related
 - [The voice recognition system in the VR module was highly accurate, with incorrect NLP interpretations affecting under 2% of scoring modifications](vr-voice-recognition-high-accuracy.md) — related
 - [AI-based speech recognition correction of oral tests is feasible, showing a small score gap versus teacher grading](ai-sr-oral-correction-feasible.md) — related
 - [ASR recognition accuracy is degraded by testing environment and network conditions, per learner reports](asr-recognition-environment-network-limits.md) — related
-- [Interaction relying only on children's speech remains out of reach for current speech recognition engines under realistic interaction conditions](child-speech-recognition-out-of-reach.md) — a narrower finding that bears on this claim
+- [A 2017 evaluation concluded that interaction relying only on children's speech was out of reach for speech recognition engines under realistic interaction conditions](child-speech-recognition-out-of-reach.md) — a narrower finding that bears on this claim

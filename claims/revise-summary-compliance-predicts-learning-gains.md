@@ -44,6 +44,7 @@ Multiple linear regression on data from a user study with 28 college students le
 > "Revise summary (F1,20 = 6.17, p=.02, ηp2 =.15), shown Fig. 2a."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The printed partial eta squared values do not fit their F values and df: F(1,20)=11.4 gives .36 (printed .27), F(1,20)=7.43 gives .27 (printed .16), F(1,20)=6.17 gives .24 (printed .15), F(1,3)=13 gives .81 (printed .29); they may be plain eta squared, so the effect-size codes resting on them are uncertain.
 
 ## Related Claims
 
@@ -58,6 +59,6 @@ Multiple linear regression on data from a user study with 28 college students le
 - [Compliance with MetaTutor's summarize, stay-on-subgoal, move-to-next-subgoal, and open-diagram prompts shows no significant effect on learning gains](no-learning-effect-for-four-explicit-srl-prompts.md) — related
 - [More fixations on the learning content after an add-subgoal prompt are associated with higher learning gains, suggesting complying with that prompt may not be effective](add-subgoal-prompt-compliance-may-not-help-learning.md) — related
 - [Personalized SRL scaffolds showed higher compliance than no and non-personalized scaffolds, linked to better essay scores](personalized-scaffolds-compliance-essay-scores.md) — related
-- [In the generalized condition, compliance with several suggested actions was associated with higher essay scores, with one exception: note-taking after the last scaffold was associated with lower essay scores.](compliance-suggested-actions-essay-scores-mixed.md) — related
+- [In the generalized condition, executing several suggested actions tended to go with higher essay scores in exploratory tests, with one exception: note-taking after the last scaffold was associated with lower essay scores](compliance-suggested-actions-essay-scores-mixed.md) — related
 - [Prompt compliance varied widely across the four metacognitive prompts, with interactive prompts responded to more appropriately](prompt-compliance-varies-interactivity.md) — related
 - [Understanding-focused prompts predict higher learning gains, and clarity amplifies the benefits of development and understanding prompts](understanding-clarity-prompts-predict-learning-gains.md) — related

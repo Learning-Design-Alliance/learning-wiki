@@ -65,7 +65,6 @@ Null comparison for four hard questions with randomized options; the authors sug
 
 
 ## Related Claims
-- BEMA mean scores at TAMU were 27% at pre-instruction and 42% at post-instruction on WebAssign — related
 - [The Easy Questions Test identifies 3%–4.6% of real test takers as non-serious versus 41%–51% of simulated random guessers](eqt-flags-3-to-4-6-percent-nonserious.md) — related
 - [Low-scoring quick responders apply answering patterns rather than picking answers at random](answering-patterns-not-random-guessing.md) — related
 - [The Uncommon Answers Test identifies slightly more than 2% of real test takers as non-serious versus large fractions of simulated random guessers](uat-flags-slightly-over-2-percent-nonserious.md) — related

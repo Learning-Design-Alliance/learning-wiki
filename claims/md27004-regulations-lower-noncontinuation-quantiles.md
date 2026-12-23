@@ -64,7 +64,6 @@ Comparison of the Bayesian logistic regression with the same regressors against 
 
 
 ## Related Claims
-- The Bachelor-Master drop-out rate at the School of Economics grew by 10 percentage points between the 2009-2010 and 2012-2013 cohorts — related
 - [Bachelor graduates in Economics show higher non-continuation after the first cycle than graduates in Business Management](economics-graduates-higher-dropout-than-business-management.md) — related
 - [Bachelor graduates who complete their first cycle later than the legal duration (out-of-course) have a higher probability of not continuing to a Master programme at the same institution](out-of-course-higher-bachelor-master-dropout.md) — related
 - [The weighted average mark of passed exams predicts Bachelor-Master drop-out positively for regular students but not for out-of-course students](wam-effect-regular-vs-out-of-course-students.md) — related

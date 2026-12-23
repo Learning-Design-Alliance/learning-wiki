@@ -40,7 +40,7 @@ Because evidence-based practice had the lowest PSC dimension score and nurses ma
 
 - [Participation in patient safety training is associated with higher self-reported patient safety competency](../claims/safety-training-higher-psc.md) [+W]
 - [Higher safety attitudes are the most consistent psychosocial correlate of patient safety competency](../claims/safety-attitudes-psc-association.md) [+W]
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 
 ## Related Strategies
 - 

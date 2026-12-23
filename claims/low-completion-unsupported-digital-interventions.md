@@ -45,6 +45,4 @@ Stated in the article's summary of research on digital treatment (Section 5) as 
 
 
 ## Related Claims
-- Digital technology addresses global dissemination barriers: treatment gaps exceed 90% in India and China, and 38 identified innovations use digital technology to disseminate psychological treatments — related
-- When accompanied by support, digital interventions are as effective as face-to-face treatments, per several systematic reviews and meta-analyses — related
 - [Supported digital interventions are more effective than unsupported ones, though the difference is not necessarily great](supported-digital-interventions-more-effective-than-unsupported.md) — a broader claim this one bears on

@@ -47,5 +47,4 @@ Randomised pilot study of 20 third-year medical students in a peer-led mock OSCE
 ## Related Claims
 - [Students receiving individual feedback in a peer-led mock OSCE rated feedback quality more favourably than the group feedback arm across most domains](individual-feedback-rated-higher-quality-than-group.md) — related
 - [Within a peer-led mock OSCE, median anxiety decreased significantly in both the individual and group feedback arms from pre-OSCE to post-feedback](mock-osce-feedback-both-arms-anxiety-decrease.md) — related
-- [Students in both feedback arms evaluated the peer-led mock OSCE setup positively](positive-osce-setup-evaluation-both-arms.md) — related
 - [Post-feedback confidence and anxiety did not differ significantly between the individual and group feedback arms](post-feedback-no-between-arm-differences.md) — related

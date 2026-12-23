@@ -47,4 +47,3 @@ Problems in the article itself, found on checking this page against it: The t va
 ## Related Claims
 - [Kindergarten children taught with interactive story techniques scored higher than a group without that instruction on post-tests of listening, writing, speaking and reading in Arabic](interactive-story-subskill-posttest-gains.md) — a narrower finding that bears on this claim
 - [Technology-enhanced stories (any digital addition, not multimedia alone) significantly improve expressive vocabulary for children disadvantaged by environmental factors such as low parental education](multimedia-expressive-vocabulary-environmentally-disadvantaged.md) — related
-- The evidence for interactive story techniques is limited to one small quasi-experiment in a single geographical area — related

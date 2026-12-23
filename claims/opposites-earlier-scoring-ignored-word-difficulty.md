@@ -47,4 +47,3 @@ The author's interpretive critique of prior scoring practices, arguing that "the
 
 ## Related Claims
 - [Percentile-based and percentage-of-failure evaluations of stimulus-word difficulty agree almost perfectly (rank r = .996)](opposites-word-difficulty-methods-rank-r-996.md) — related
-- A graded hard-opposites list of twenty-five words was selected where accuracy of response was below 69% — related

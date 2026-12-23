@@ -50,7 +50,7 @@ Between-group Mann-Whitney U analysis of IPPI technical components (preparation,
 
 ## Related Claims
 - [Students learning venipuncture with a segmented-interactive video scored significantly higher on the communication component than students using a continuous video](segmented-interactive-video-communication-component-significant.md) — related
-- [More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% in the continuous-video control group)](segmented-interactive-video-competence-level-descriptive-advantage.md) — related
+- [More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% with a continuous video), but the group difference in competency was not statistically significant](segmented-interactive-video-competence-level-descriptive-advantage.md) — related
 - [Simulation-based teaching reduces the time required to complete venipuncture and arterial blood gas sampling compared with traditional teaching](simulation-reduces-procedure-completion-time.md) — related
 - [Video-based learning shows a weak but statistically significant positive correlation with technical skill performance (r = 0.223, p = 0.012)](weak-significant-correlation-video-technical-skills.md) — related
 - [Higher-performing suturing groups differ mainly in suturing time, accurate needle passages, and unnecessary piercing points, not other components](suture-components-group-discrimination.md) — related

@@ -44,7 +44,7 @@ Exploratory ANCOVA in the same two-class quasi-experiment using the pre-course e
 
 
 ## Related Claims
-- [CDIO-guided progressive case-based gamified teaching is associated with a large baseline-adjusted difference in critical-thinking scores, which the authors interpret with caution](cdio-gamified-higher-critical-thinking-nursing.md) — related
+- [CDIO-guided progressive case-based gamified teaching is associated with a large baseline-adjusted difference in self-reported critical thinking, which the authors interpret with caution](cdio-gamified-higher-critical-thinking-nursing.md) — related
 - [CDIO-guided progressive case-based gamified teaching is associated with higher self-reported self-directed learning after the course than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related
 - [The intervention class rated teaching more favorably than the control class, with seven of ten individual items significant after adjustment](cdio-gamified-higher-teaching-evaluation.md) — related
 - [The intervention class achieved higher theoretical examination and overall course scores than the control class](cdio-gamified-higher-theoretical-and-course-scores.md) — related

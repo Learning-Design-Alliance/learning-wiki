@@ -81,7 +81,7 @@ Post-test between-group comparison in the quasi-experimental study (Table 3): de
 > "Post 58.8(9.37) 34.75(14.5) -24.11(2.81) 0.7 -8.55 0.001 -29.72, -18.49"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's effect sizes (0.4 to 0.7) carry no metric; the printed means, SDs and t values give d of about 0.9 to 2.0, so they look like correlations (r), and the i2 codes read as d may be too low.
 
 ## Related Claims
 - [After baseline adjustment, ANCOVA shows FCBS advantage in defibrillator knowledge, total BLS/ALS knowledge and most subscales, but not in airway management and artificial ventilation](fcbs-vs-sbe-ancova-knowledge-advantage.md) — related

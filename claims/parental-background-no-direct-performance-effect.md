@@ -68,14 +68,12 @@ Same SEM, Table 2: mother German coefficient -0.276 (SE 0.089, p = 0.002) on M1 
 
 ## Related Claims
 - [Bivariately, poorer M1 grades correlate moderately with lower school performance and higher age at enrolment, and M1 performance differs across admission quotas](bivariate-m1-correlates-and-route-differences.md) — related
-- Parental education, school type, and school grades shape the educational pathway: vocational training, age at enrolment, and study financing — related
 - [Admission routes weighting non-cognitive criteria are independently associated with lower M1 performance relative to the grade-based quota](non-cognitive-admission-route-lower-m1.md) — related
 - [Household and community factors—parenting knowledge, stress, depression, and resource scarcity—may mediate or constrain SES-related differences in input and learning](household-community-factors-constrain-input.md) — related
 - [Within-family Mendelian randomization finds little evidence that mothers' or fathers' educational attainment causally affects children's depressive, anxiety, or ADHD traits at age 8](within-family-mr-little-evidence-parental-education-child-mental-health.md) — related
 - [Secondary school achievement directly predicts early medical school exam performance among admitted students](secondary-school-achievement-predicts-m1-performance.md) — related
 - [Father-headed households showed significantly higher odds of good academic performance compared with mother-headed households](father-head-household-academic-performance-ethiopia.md) — related
 - [Foster care alumni students more often carry informal care responsibilities and have parents with lower educational attainment than their peers](foster-alumni-care-responsibilities-parental-education.md) — related
-- Parental SES components differentially relate to parent-supported art participation and academic performance — related
 - [Parents' socio-educational level predicts adolescent achievement, with maternal education a direct predictor and paternal education indirect](parental-education-predicts-adolescent-achievement.md) — related
 - [Non-repeat rates were higher among students with educated parents, enjoyment of medicine, and good family support](non-repeat-rate-sociodemographic-associations.md) — reports the opposite
 - [After full adjustment, type of secondary education remained tied to performance on the mandatory admission tests, while maternal education and body weight were no longer significant](school-type-tied-to-test-performance-after-adjustment.md) — related

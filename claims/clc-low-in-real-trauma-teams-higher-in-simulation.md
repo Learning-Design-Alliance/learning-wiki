@@ -48,7 +48,6 @@ Chi-square comparison of closed-loop communication proportions across the four r
 
 ## Related Claims
 - [The simulation-versus-real closed-loop communication gap suggests a Hawthorne effect, and real-life CLC may differ from textbook CLC](hawthorne-effect-clc-simulation-gap.md) — related
-- Talking-to-the-room accounts for 17% of real-life and 20% of simulated utterances, with PIWR dominating information-related TTR and task distribution dominating task-related TTR — related
 - [In simulation training, information management also dominates, at 68% of utterances, with no domain difference in the information/task proportions](simulation-information-management-dominance.md) — related
 - [Give-information-after-request is significantly more prevalent in simulated than real trauma teamwork (p ≤ 0.001)](giar-more-prevalent-in-simulation.md) — related
 - [NTS training improves observable team behavioural performance in EDs, including more frequent closed-loop communication, clearer role allocation and prioritisation, improved situational awareness, and higher teamwork ratings (moderate certainty).](nts-training-improves-ed-team-behaviours.md) — related

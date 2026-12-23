@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SL placement duration and mentor preparation moderate the effectiveness of SL experiences
-description: SL placement duration and mentor preparation moderate the effectiveness of SL experiences
+title: "A meta-synthesis names short placements and mentors unprepared for linguistically relevant teaching as limits on service-learning with ELLs"
+description: "A meta-synthesis names short placements and mentors unprepared for linguistically relevant teaching as limits on service-learning with ELLs"
 id: sl-duration-and-mentor-moderators
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# SL placement duration and mentor preparation moderate the effectiveness of SL experiences
+# A meta-synthesis names short placements and mentors unprepared for linguistically relevant teaching as limits on service-learning with ELLs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
@@ -65,8 +65,7 @@ Refutational case within the synthesis; even so, ELLs aided PSTs' skill acquisit
 
 
 ## Related Claims
-- Authentic real-life SL placements build PSTs' pedagogical methods, relationship-building skills, and confidence with ELLs — related
 - [Reciprocity in SL requires meaningful relationships and hearing the voices of those served](sl-reciprocity-voices-of-served.md) — related
-- [SL placements shift PSTs away from deficit-model thinking about ELLs](sl-shifts-psts-away-from-deficit-thinking.md) — related
+- [In several qualitative studies, many preservice teachers moved away from deficit thinking about ELLs during service-learning placements, though one study found it reinforced](sl-shifts-psts-away-from-deficit-thinking.md) — related
 - [Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs](rtap-mentorship-value-and-variability.md) — related
 - [Perceived costs of mentorship exceeding benefits may reduce the available mentor pool and mentorship quality](mentorship-cost-benefit-affects-mentor-pool.md) — related

@@ -67,7 +67,4 @@ Paired samples t-test within the experimental group (N = 58), which received fou
 - [Situated learning instruction did not produce a statistically significant post-test achievement advantage over traditional instruction in vocational English vocabulary](situated-learning-no-significant-posttest-advantage-vocational-english.md) — related
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
-- The control group receiving traditional word-list instruction showed no sufficiently significant progress in productive vocabulary size — reports the opposite
 - [Students showed significant improvement in vocabulary recognition and understanding from pre-test to post-test over the seven-week module](vks-pre-post-significant-improvement.md) — related
-- Both the experimental and the control group improved significantly from pre-test to post-test — related
-- [Overall learning gains were observed across all three instructional groups, with mean post-test score of 6.37 (SD = 1.608) versus pre-test 3.8 (SD = 1.157)](all-groups-improved-pre-post.md) — related

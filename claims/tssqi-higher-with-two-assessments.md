@@ -45,6 +45,5 @@ Wilcoxon rank sum test with continuity correction comparing TSS/QI between the s
 
 
 ## Related Claims
-- The TSS/QI ratio during the surgical and internal medicine semesters stays mainly below 1.0 and exceeds 1.0 only prior to exams — related
 - [Increases in TSS/QI result mainly from increased self-study time rather than decreased instruction time](tssqi-raises-driven-by-tss.md) — related
 - [TSS/QI and quantity of instruction appear inversely related, with TSS/QI tending to be higher at two assessments given the same QI](tssqi-inversely-related-to-qi.md) — a broader claim this one bears on

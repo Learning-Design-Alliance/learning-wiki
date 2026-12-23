@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Metacognition in simulation-based education enhances clinical reasoning and decision-making and reduces cognitive biases among health profession learners
-description: Metacognition in simulation-based education enhances clinical reasoning and decision-making and reduces cognitive biases among health profession learners
+title: "Across 31 studies, metacognition in simulation-based education is associated with better clinical reasoning and decision-making among health professions learners, and the review concludes that it reduces cognitive biases"
+description: "Across 31 studies, metacognition in simulation-based education is associated with better clinical reasoning and decision-making among health professions learners, and the review concludes that it reduces cognitive biases"
 id: metacognition-simulation-enhances-clinical-reasoning
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Metacognition in simulation-based education enhances clinical reasoning and decision-making and reduces cognitive biases among health profession learners
+# Across 31 studies, metacognition in simulation-based education is associated with better clinical reasoning and decision-making among health professions learners, and the review concludes that it reduces cognitive biases
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Metacognition integrated into simulation-based education enhances clinical reasoning and decision-making, promotes more accurate and efficient diagnoses, and reduces cognitive biases. [→ Silva FO 2026](#silva-fo-2026)
+`q3 i?` The included studies reported positive implications for clinical reasoning associated with metacognition in simulation-based education; the review concludes that it supports more accurate and efficient diagnoses and reduces cognitive biases. [→ Silva FO 2026](#silva-fo-2026)
 
 ## Evidence
 

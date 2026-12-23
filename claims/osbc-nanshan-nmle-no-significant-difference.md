@@ -45,4 +45,3 @@ Problems in the article itself, found on checking this page against it: In the g
 
 ## Related Claims
 - [Nanshan (organ system-based curriculum) students scored significantly higher than traditional clinical medicine students on the OSCE Medical History Collection and Physical Examination modules](osbc-nanshan-higher-osce-history-physical-exam.md) — related
-- Grade cohort differences: grade 2015 students scored higher on OSCE modules while grade 2016 students scored higher on several NMLE modules — related

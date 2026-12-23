@@ -42,7 +42,7 @@ Moderation analysis using multiple regression models with interaction terms on t
 > "The interaction between type of training and gender was statistically significant (β = − 0.234, p < 0.05) with respect to changes in CRT — that is, females in the experimental group exhibited a greater improvement in choice reaction time compared to males."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on the statistics these claims rest on: Decision Latency Time × Group is F = 8.89, η² = 0.10 in the results but F = 6.73, η² = 0.08 in the conclusions; the same F values carry df (2,156) in the text and (2,340) in Table 3; the age moderation is β = −0.278 in Table 4 and −0.21 in the conclusions; 184 less 7 withdrawals is given as 171; ages are 18–25 but 18% of the sample is listed as 26–29.
 
 ## Related Claims
 - [Female students in the flipped group showed a significantly greater self-efficacy increase than female students in the control group, while the female-versus-male interaction was not significant](female-flipped-group-self-efficacy-gain-gender-interaction.md) — related

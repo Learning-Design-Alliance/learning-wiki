@@ -52,7 +52,7 @@ Generalized linear mixed model (binomial, logit link) of correct answers with to
 - [Lecture group showed larger IRAT-to-TRAT score gains (98% vs 65%) while the total TRAT difference between formats was not statistically significant](trat-gains-lecture-group-98-percent.md) — related
 - [Team readiness assurance test scores significantly exceed individual readiness assurance test scores within TBL sessions](trat-significantly-higher-than-irat.md) — related
 - [Students' IRAT scores were consistently poorer than their TRAT scores, suggesting team collaboration benefits team test performance](trat-scores-exceed-irat-scores.md) — related
-- [TBL improves team readiness assurance test scores compared to individual tests](tbl-grat-outperforms-irat.md) — a broader claim this one bears on
+- [In TBL ethics courses, teams scored higher on group readiness assurance tests than individuals did on individual readiness assurance tests](tbl-grat-outperforms-irat.md) — a broader claim this one bears on
 - [In online TBL, temporary teams submit discordant tRAT votes more frequently than permanent teams](temporary-teams-more-discordant-trat-votes.md) — related
 - [Discordant tRAT votes are more frequent for incorrect than for correct majority decisions](discordant-votes-more-frequent-incorrect-majority.md) — related
 - [Temporary teams report a poorer learning climate than permanent teams, with intrinsic motivation similar between team types](temporary-teams-poorer-learning-climate-similar-motivation.md) — related

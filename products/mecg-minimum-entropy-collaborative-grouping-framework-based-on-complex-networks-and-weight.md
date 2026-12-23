@@ -13,7 +13,7 @@ generated:
 # MECG: minimum-entropy collaborative grouping framework based on complex networks and weighted stochastic block models
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A framework proposed by Vallès-Català for automatically forming heterogeneous student groups from questionnaire attributes using weighted network modeling, minimum-entropy partitioning, and simulated annealing.
@@ -23,8 +23,7 @@ A framework proposed by Vallès-Català for automatically forming heterogeneous 
 - **MECG: minimum-entropy collaborative grouping framework based on complex networks and weighted stochastic block models**: MECG is a complex-network framework for automatic heterogeneous group formation. Students' questionnaire answers become attribute vectors whose pairwise dissimilarities weight the edges of a network; weighted Stochastic Block Models are fit and the minimum-entropy partition is selected, so that "we obtain collaborative groups by minimizing the entropy of the network system", grouping dissimilar students together. The optimal partition is found with simulated annealing. (Vallès-Català T (2023))
 
 ### Claims
-- [In synthetic classrooms, MECG partitions achieve lower entropy than random grouping and a genetic algorithm across all tested configurations](../claims/mecg-lower-entropy-than-random-genetic.md) [+W]
-- [On the fitness measure, genetic algorithms provide more inter-homogeneous groups while MECG provides more intra-heterogeneous groups](../claims/mecg-intra-heterogeneous-ga-inter-homogeneous.md) [+W]
+- [In synthetic classrooms, a genetic algorithm formed groups more alike to one another, while the authors suggest their entropy-based method (MECG) formed groups more mixed within](../claims/mecg-intra-heterogeneous-ga-inter-homogeneous.md) [+W]
 
 ## Related Products and Programmes
 -

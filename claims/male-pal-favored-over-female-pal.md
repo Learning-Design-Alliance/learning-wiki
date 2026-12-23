@@ -42,7 +42,7 @@ The review reports, citing Kim and Baylor (2005a, 2005b) and Baylor and Kim (200
 > "Both male and female college students perceived the persona of a male PAL more positively than that of a female PAL (Kim & Baylor, 2005a); recalled more after they worked with a male PAL than with a female PAL (Kim & Baylor, 2005b);"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 
@@ -56,4 +56,4 @@ The review reports, citing Kim and Baylor (2005a, 2005b) and Baylor and Kim (200
 - [Students across all genders perceive scientific citizenship positively](scientific-citizenship-positive-across-genders.md) — related
 - [Female students showed greater improvement than male students across all categories in both studies](gender-gap-writing-fluency-gains.md) — related
 - [Quizzical participation showed no gender difference even though males outperformed females on course exams in both cohorts](no-gender-difference-quizzical-participation.md) — related
-- [Gender had no effect on recalling cultural content, while post-test understanding favored female students](gender-favoring-females-understanding-metaverse.md) — related
+- [Male and female students did not differ significantly in recalling cultural content after a metaverse experience, while female students scored higher on understanding](gender-favoring-females-understanding-metaverse.md) — related

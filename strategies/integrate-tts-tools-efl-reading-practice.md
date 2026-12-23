@@ -38,9 +38,9 @@ The authors recommend that EFL educators and curriculum designers incorporate ap
 
 ## Claims
 
-- [Google Translate-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction](../claims/google-translate-improves-efl-reading-fluency.md) [+W]
-- [Natural Reader-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction](../claims/natural-reader-improves-efl-reading-fluency.md) [+W]
-- [Both TTS tools outperform traditional instruction while Google Translate and Natural Reader do not differ significantly in reading fluency outcomes](../claims/tts-outperforms-traditional-but-tts-groups-equivalent.md) [+W]
+- [Thai EFL Grade 10 students taught with Google Translate support scored higher on post-test English reading fluency than traditionally taught students, in a non-randomised comparison](../claims/google-translate-improves-efl-reading-fluency.md) [+W]
+- [Thai EFL Grade 10 students taught with Natural Reader support scored higher on post-test English reading fluency than traditionally taught students, in a non-randomised comparison](../claims/natural-reader-improves-efl-reading-fluency.md) [+W]
+- [Groups taught with Google Translate or Natural Reader both scored higher in reading fluency than a traditionally taught group and did not differ significantly from each other, in a non-randomised comparison](../claims/tts-outperforms-traditional-but-tts-groups-equivalent.md) [+W]
 - [All three instructional groups showed significant pre-to-post reading fluency gains, largest under Natural Reader and smallest under traditional instruction](../claims/within-group-reading-fluency-gains-three-groups.md) [+W]
 - [EFL teacher trainees' oral achievement scores in fluency, pronunciation and total grades rose after self-study with text-to-speech websites, in one uncontrolled pre-post study](../claims/tts-self-study-improved-pronunciation-scores.md) [+W]
 

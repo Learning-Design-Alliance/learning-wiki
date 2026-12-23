@@ -44,7 +44,7 @@ An implementable procedure for combining AI and teacher feedback on writing. Stu
 ## Claims
 
 - [Experimental-group pre-service teachers mostly valued the combination of AI and teacher feedback as serving different roles, though a minority preferred teacher feedback](../claims/eg-valued-complementary-ai-teacher-feedback-roles.md) [+W]
-- [Pre-service teachers who received hybrid AI and teacher feedback rated the feedback as more useful than those who received teacher feedback only](../claims/hybrid-feedback-higher-perceived-usefulness.md) [+W]
+- [Nearly all pre-service teachers found the feedback on their writing useful, whether from the teacher only (36 of 41) or from AI plus the teacher (46 of 48)](../claims/hybrid-feedback-higher-perceived-usefulness.md) [+W]
 - [A larger share of the hybrid-feedback group would adopt the study's writing methodology, including AI tools, in their future teaching](../claims/hybrid-group-more-willing-adopt-writing-methodology.md) [+W]
 - [Pre-service teachers valued AI-generated feedback for immediacy and improvement suggestions but reported lack of precision and technical issues as drawbacks](../claims/ai-feedback-immediacy-advantage-precision-limitation.md) [~W]
 

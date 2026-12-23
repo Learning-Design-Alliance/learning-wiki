@@ -48,4 +48,3 @@ Same EEG analysis of 24 students examining relative theta power (4–7 Hz) acros
 ## Related Claims
 - [Posterior alpha power is higher during idle and off-task states than during on-task states in cooperative learning](alpha-higher-idle-offtask-than-ontask.md) — related
 - [During cooperative learning, high-school students alternate between on-task, off-task, and idle states every 10–30 seconds on average](engagement-state-fluctuations-every-10-30s.md) — related
-- [High-school students in cooperative learning appear on-task about 60% of the time, off-task 11%, and idle 13%](on-task-60-percent-cooperative-learning.md) — related

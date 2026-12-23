@@ -67,7 +67,6 @@ Interview finding: all interviewed teachers emphasised faculty development neces
 - [Academics reported a lack of integration and collaboration among dental specialties in DMT education](dmt-lack-integration-among-specialties.md) — possibly the same claim (merge candidate)
 - [Interviewed academics unanimously reported that DMT training is mostly theoretical, with insufficient hands-on practice limiting students' clinical preparedness](dmt-training-insufficient-hands-on-practice-barrier.md) — related
 - [A shortage of trauma patients in dental school clinics restricts students' opportunities for real-life DMT management](dmt-patient-shortage-clinic-barrier.md) — related
-- Factors identified for poor rheumatology exposure include lack of full-time rheumatologists, absent local specialty training, and emphasis on acute specialties — related
 - [Organizational issues, limited simulation capacity, and restricted access are major barriers to simulation-based learning reported by Rwandan medical students](organizational-capacity-access-barriers-simulation.md) — related
 - [Participating teachers report applying new particle physics content knowledge and trying new teaching practices in their classrooms](teacher-reported-classroom-application-of-pd-content.md) — related
 - [Physics teaching is described as stuck in outdated pre-20th-century content, and barriers to including Modern and Contemporary Physics are multiple and interacting](mcp-teaching-outdated-content-barriers.md) — related

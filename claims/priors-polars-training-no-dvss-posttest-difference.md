@@ -46,7 +46,7 @@ In this randomized controlled trial, the control group (n = 20) viewed an instru
 
 ## Related Claims
 - [Both experimental and control medical students significantly improved within-group on Sea Spikes 1 and Big Dipper Needle Driving measures between the two dVSS sessions](within-group-simnow-improvement-both-groups.md) — possibly the same claim (merge candidate)
-- [Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance](rcts-no-significant-difference-vr-trained-versus-controls.md) — a broader claim this one bears on
+- [Two randomized trials found no significant difference in operative performance between surgeons or students trained on a robotic VR simulator and controls, who had no further training in one trial and trained on the real robot in the other](rcts-no-significant-difference-vr-trained-versus-controls.md) — a broader claim this one bears on
 - [Control group participants were significantly quicker than the test group on the second trial of the Pick and Place dVSS task](control-quicker-second-trial-pick-and-place.md) — reports the opposite
 - [VR-training group outperforms controls on dVSS simulator objective scores for most tasks](dvss-objective-scores-training-group-outperforms.md) — reports the opposite
 - [On the Sea Spikes 1 dVSS task, only the test group showed a significant reduction in instrument collisions across trials](sea-spikes-collision-reduction-test-group-only.md) — related

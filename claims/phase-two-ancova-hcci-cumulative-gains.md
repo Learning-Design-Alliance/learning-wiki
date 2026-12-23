@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i3` Repeated-measures ANOVA showed significant improvement in holistic care competence across the three time points in the simulation phase (η2p = 0.310) (self-reported). [→ Liao F 2026](#liao-f-2026)
-`q2 i3` T1-to-T3 effect sizes ranged from medium to large across holistic care dimensions, largest for physical care (d = 1.07) and smallest for spiritual support (d = 0.82) (self-reported). [→ Liao F 2026 (2)](#liao-f-2026-2)
+`q2 i3` T1-to-T3 effect sizes ranged from medium to large across holistic care dimensions, largest for physical care (d = 1.07) and smallest for emotional support (d = 0.81) (self-reported). [→ Liao F 2026 (2)](#liao-f-2026-2)
 
 ## Evidence
 
@@ -57,7 +57,7 @@ Liao F, Li HY, Kuo PL, Fang HF, Chiou JF, Chang CC, Chou KR, Chen SR. (2026). Tr
 
 `q2 · i3` · `causal · r1`
 
-Effect-size analysis of the Phase Two subsample using Cohen's d with pooled SD, reported in Table 6 and Fig. 3. "the largest effect observed for physical care (d = 1.07, 95% CI [0.65, 1.49]) and the smallest for spiritual support (d = 0.82, 95% CI [0.43, 1.20])"; all effects were positive.
+Effect-size analysis of the Phase Two subsample using Cohen's d with pooled SD, reported in Table 6 and Fig. 3. "the largest effect observed for physical care (d = 1.07, 95% CI [0.65, 1.49]) and the smallest for spiritual support (d = 0.82, 95% CI [0.43, 1.20])", although Table 6 gives a marginally smaller effect for emotional support (d = 0.81); all effects were positive.
 
 > "Effect sizes (Table 6; Fig. 3) indicated medium to large improvements from T1 to T3 across all holistic care dimensions, with the largest effect observed for physical care (d = 1.07, 95% CI [0.65, 1.49]) and the smallest for spiritual support (d = 0.82, 95% CI [0.43, 1.20])."
 

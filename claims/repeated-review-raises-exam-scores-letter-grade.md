@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repeated review raised exam scores by about a letter grade, with an exception on the first exam
-description: Repeated review raised exam scores by about a letter grade, with an exception on the first exam
+title: "Students scored about a letter grade higher on exam questions linked to review or quiz questions than on unreviewed questions, except on the first exam"
+description: "Students scored about a letter grade higher on exam questions linked to review or quiz questions than on unreviewed questions, except on the first exam"
 id: repeated-review-raises-exam-scores-letter-grade
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Repeated review raised exam scores by about a letter grade, with an exception on the first exam
+# Students scored about a letter grade higher on exam questions linked to review or quiz questions than on unreviewed questions, except on the first exam
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
@@ -44,7 +44,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Exam questions based on review or quiz questions were answered substantially better than unreviewed questions in the randomized trial. [→ Pitt J 2022](#pitt-j-2022)
-`q3 i?` After regression adjustment for age, sex, GPAs and pre-test scores, repeated review improved exam scores by 10.8 percentage points. [→ Pitt J 2022 (2)](#pitt-j-2022-2)
+`q3 i?` After regression adjustment for age, sex, GPAs and pre-test scores, scores on reviewed exam questions were 10.8 percentage points higher than on unreviewed ones. [→ Pitt J 2022 (2)](#pitt-j-2022-2)
 `q3 i?` On exam 1 only, repeated review did not significantly improve scores while the flipped section outscored the lecture section. [→ Pitt J 2022 (3)](#pitt-j-2022-3)
 
 ## Evidence
@@ -55,7 +55,7 @@ Pitt J, Huebner B. (2022). Dependence of learning outcomes in flipped and lectur
 
 `q3 · i?` · `causal · r2`
 
-Within the randomized trial, exams mixed questions based on review or quiz questions with unreviewed questions on the same lecture material. Students scored "about a letter grade higher on reviewed questions (reviewed = 81.1 ± 13%, unreviewed = 69.7 ± 13%, p < 0.0001)".
+Within the randomized trial, exams mixed questions based on review or quiz questions with unreviewed questions on the same lecture material; every student answered both kinds, and the article does not say that content was assigned to review at random. Students scored "about a letter grade higher on reviewed questions (reviewed = 81.1 ± 13%, unreviewed = 69.7 ± 13%, p < 0.0001)".
 
 > "On average, students scored about a letter grade higher on reviewed questions (reviewed = 81.1 ± 13%, unreviewed = 69.7 ± 13%, p < 0.0001)."
 
@@ -83,7 +83,7 @@ Per-exam analysis in the randomized trial shows the review effect was not unifor
 
 
 ## Related Claims
-- [Additional review questions raised exam scores within the same class format](additional-review-questions-raise-scores-within-format.md) — a narrower finding that bears on this claim
+- [Cohorts given more review questions scored higher on exams than earlier cohorts taught in the same class format](additional-review-questions-raise-scores-within-format.md) — a narrower finding that bears on this claim
 - [No significant interaction between class format and repeated review on exam scores](no-format-review-interaction-exam-scores.md) — related
 - [Flipped and lecture sections with equivalent review questions had similar exam averages in a randomized trial](rct-equivalent-review-flipped-lecture-similar-exam-averages.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — a broader claim this one bears on

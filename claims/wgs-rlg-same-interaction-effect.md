@@ -49,4 +49,3 @@ Two-way ANOVA on the empirical dataset (n=135 after exclusions) examining intera
 - [Lower µ-values in the Weighted Gain Score produce larger learning gain estimates, while higher µ-values produce smaller estimates](wgs-mu-parameter-rescales-learning-gain.md) — related
 - [WGS and RLG correlate strongly in both empirical (r=0.93) and simulated (r=0.92) datasets, with correlations identical across µ-values](wgs-rlg-strong-correlation.md) — related
 - [The WGS yields interpretable results with very small sample sizes where Rasch-based approaches are not applicable](wgs-small-sample-advantage.md) — related
-- WGS demonstrates stable inferential behavior despite deviations from normality in both datasets — related

@@ -45,8 +45,6 @@ School main effect from the same two-way ANOVA of 21st-century skills (120 stude
 
 
 ## Related Claims
-- [Networked-based Inquiry produces significantly higher 21st-century skills than inquiry-based learning in senior high school physics](networked-based-inquiry-higher-21st-century-skills-than-inquiry.md) — a broader claim this one bears on
-- [Experimental groups reached an average 21st-century skills level of 85 (high category) with a moderate N-Gain of 0.64](networked-inquiry-85-average-ngain-064.md) — related
+- [Senior high school physics students taught with Networked-based Inquiry were rated higher on 21st-century skills than comparison classes taught with inquiry-based learning](networked-based-inquiry-higher-21st-century-skills-than-inquiry.md) — a broader claim this one bears on
 - [No interaction between learning model and school category in determining 21st-century skills](no-model-school-interaction-21st-century-skills.md) — related
-- Perceived income and academic year showed selective, small associations with 21st-century skill sub-dimensions but not with total skill scores — related
-- [The NBI model produced a statistically significant multivariate effect on poetry writing quality and 21st-century skills compared with conventional inquiry-based instruction](nbi-significant-multivariate-effect-poetry-4c.md) — related
+- [Poetry writing scores and self-rated 21st-century skills, taken together, differed significantly between students taught with Networked-Based Inquiry and students taught with conventional inquiry-based instruction](nbi-significant-multivariate-effect-poetry-4c.md) — related

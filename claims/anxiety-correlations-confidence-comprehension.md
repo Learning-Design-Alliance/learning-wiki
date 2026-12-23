@@ -66,4 +66,3 @@ Spearman rank correlation analysis of maxillary procedure measures (n = 93). Anx
 ## Related Claims
 - [High-anxiety students report greater perceived obturation difficulty and lower comprehension during maxillary root canal procedures](high-anxiety-subjective-maxillary-obturation-comprehension.md) — related
 - [High-anxiety students report lower self-confidence during mandibular root canal procedures despite identical median ratings](high-anxiety-lower-confidence-mandibular.md) — related
-- Female students are overrepresented in the high-anxiety group for mandibular procedures, but gender is not associated with performance differences — related

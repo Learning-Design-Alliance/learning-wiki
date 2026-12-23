@@ -57,11 +57,9 @@ Content analysis of open-ended questionnaire responses from the experimental gro
 - [Remote flipped classrooms give pharmacy students time flexibility to engage with recorded lectures and revisit content at their convenience](remote-flipped-flexibility-recorded-lectures.md) — related
 - [Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming](fc-student-perception-interactive-time-consuming.md) — related
 - [Students' perceived advantages of TBL for learning clinical reasoning span all six levels of Fink's taxonomy, with discussion from diverse perspectives most frequent](tbl-advantages-fink-taxonomy-content-analysis.md) — related
-- Students perceived advantages of e-learning for quality of educational life, including flexibility, economic savings, time savings and improved didactic continuity through recorded content — related
 - [Students most valued interaction with peers and educators and flexibility of digital resources, while long seminars and preparation load were the most common complaints](flipped-classroom-positive-negative-factors-physiotherapy.md) — related
 - [A 2012 video-based flipped classroom in which students watched recorded lectures left students feeling unsupported and produced lower satisfaction despite better marks than 2010](video-flipped-classroom-unsupported-students.md) — related
 - [Using videos for home viewing frees curriculum time so teachers can give immediate assistance and richer in-class discussion](video-home-viewing-frees-class-time.md) — related
-- Students perceived peer instruction and group discussion as motivating and helpful in the flipped statistics class — related
 - [Students most valued in-class group discussion and at-home video watching as elements improving their learning in the flipped classroom](in-class-discussion-and-videos-most-valued-flipped-elements.md) — related
 - [Students valued the teacher's lecture on key points and question-and-answer sessions above peer discussion in the flipped classroom](teacher-lecture-qa-rated-above-peer-discussion.md) — related
 - [In secondary education, flipped learning significantly improves use of session time and interaction with didactic content, but with little association](flipped-pe-secondary-class-time-content-small.md) — related
@@ -69,6 +67,5 @@ Content analysis of open-ended questionnaire responses from the experimental gro
 - [The authors attribute the CBL advantage partly to repetition, feedback, and higher student motivation](cbl-advantage-attributed-to-repetition-feedback-motivation.md) — related
 - [Most flipped-classroom electronics students reported positive views, and peer discussion helped both lower-graded and higher-graded students](flipped-electronics-student-perceptions.md) — related
 - [Active learning is reported to increase students' self-efficacy (review-attributed)](active-learning-increases-math-self-efficacy-indonesia.md) — related
-- [Students identified group collaborative learning as the dominant contributor to flipped classroom's effect on learning effectiveness](fc-perceived-contributors-collaborative-learning.md) — related
 - [Flipped classroom designs in OT education yielded equal learning outcomes and professional reasoning skills, with positive peer interaction](flipped-classroom-ot-equal-outcomes-peer-interaction.md) — related
 - [Teachers perceive conventional PBL as insufficiently responsive to heterogeneous inclusive classrooms, with fast learners frequently dominating collaborative group activities](conventional-pbl-insufficient-inclusive-classrooms.md) — related

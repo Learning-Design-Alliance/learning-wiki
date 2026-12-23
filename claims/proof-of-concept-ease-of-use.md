@@ -47,7 +47,6 @@ Results of the acceptability questionnaire (perceived ease of use items, rated o
 
 ## Related Claims
 - [Both end-user groups were positive about the proof-of-concept, with clinical specialists seeing more advantages of personalization than patient representatives](acceptability-clinicians-more-positive.md) — related
-- [Participants rated SOPHIE 2.0 as engaging, easy to use, and clinically relevant in a self-service format](sophie2-high-perceived-usability-and-value.md) — related
 - [PHelpS proved easy to use and mostly recommended good peer helpers in a proof-of-concept test with real CSC workers](phelps-proof-of-concept-peer-help.md) — related
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](chatbot-ux-clear-relevant-popup-annoyance.md) — related
 - [Clinicians and patients interpreted personalization differently: homogenous sub-cohort versus individual patient](personalization-interpretation-divergence.md) — related

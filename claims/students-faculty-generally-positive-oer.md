@@ -45,7 +45,6 @@ The review's synthesis of nine perception studies, reporting that "In no instanc
 
 
 ## Related Claims
-- The majority of faculty and students who have used OER had a positive experience and would do so again. — possibly the same claim (merge candidate)
 - [In direct comparisons of OER and commercial textbooks, a strong majority of participants report OER are as good or better.](oer-direct-comparison-strong-majority-as-good-or-better.md) — a narrower finding that bears on this claim
 - [Synthesized studies of OER in college courses found academic outcomes comparable to traditional textbooks and positive perceptions among students and instructors](oer-outcomes-comparable-perceptions-positive.md) — possibly the same claim (merge candidate)
 - [Across 2002-2018, OER efficacy research consistently shows that OER does not harm student learning, with a small positive impact.](oer-does-not-harm-learning-aggregate.md) — related

@@ -46,7 +46,5 @@ Descriptive statistics from PN-specific Likert-scale opinion items (Table 3); th
 
 
 ## Related Claims
-- Fewer than a third of Australian practice nurses and GPs correctly identify the age groups with highest chlamydia infection rates, with no significant difference between professions — related
 - [Nearly all PNs and GPs correctly identify that testing is warranted for symptomatic or risk-indicating presentations](high-accuracy-symptomatic-testing-scenarios.md) — related
-- Practice nurses identify patients' lack of chlamydia knowledge and consultation time constraints as the main barriers to increasing testing — related
 - [Practice nurses know chlamydia retesting recommendations better than GPs, but both professions show gaps](pns-better-retesting-knowledge-than-gps.md) — related

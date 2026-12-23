@@ -59,4 +59,3 @@ Exit questionnaires with 15 closed questions on cognitive and affective states (
 - [Expectations of the vast majority of workshop participants were met to a large extent or completely](quantum-workshop-expectations-met.md) — related
 - [Video-based interventions outperformed conventional teaching methods in 7 of 9 comparison studies](video-beats-conventional-surgical-teaching.md) — related
 - [A large majority of participants report higher engagement in VR training than in traditional training methods](vr-training-higher-engagement-reports.md) — related
-- Students reported that the game stimulated and maintained learning motivation, extending to a reflective learning orientation about their own limitations — related

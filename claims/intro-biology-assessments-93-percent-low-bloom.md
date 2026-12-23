@@ -48,9 +48,8 @@ Analysis of high-stakes assessments (exams and quizzes worth 60–80% of course 
 ## Related Claims
 - [Institution type shows a statistical effect on assessment Bloom level, but even the highest group (Baccalaureate, 1.95 ± 0.10) remains at low cognitive levels](institution-type-effect-baccalaureate-higher.md) — related
 - [The cognitive level of articulated course goals is not predictive of the cognitive level of assessment items, indicating no goals–assessment alignment](no-alignment-goals-assessments-biology.md) — related
-- The weighted mean Bloom level of assessments in this national sample (1.45 ± 0.02) is lower than Zheng et al.'s (2.43 ± 0.14), a difference the authors attribute to sampling — related
 - [Including goals on a syllabus is associated with a statistically significant but educationally meaningless difference in assessment Bloom level (1.40 vs 1.43)](syllabus-goals-significant-but-meaningless-difference.md) — related
 - [Bloom's taxonomy cognitive level of multiple-choice items shows no significant relationship to actual item difficulty or item discrimination](cognitive-level-no-relation-difficulty.md) — related
-- [Class size does not affect the cognitive level of introductory biology assessments (r = −0.097, p = 0.47)](class-size-unrelated-bloom-level.md) — related
+- [Class size was not correlated with the cognitive level of introductory biology assessments (r = −0.097, p = 0.47)](class-size-unrelated-bloom-level.md) — related
 - [As the Bloom's level of introductory biology exams increases, low-SES students' performance declines more rapidly than middle/high-SES students' of equal prior academic ability, creating an SES-based achievement gap](higher-blooms-exams-widen-ses-gap-intro-biology.md) — related
 - [Examination questions at one Pakistani agricultural university concentrated at the lower cognitive levels of Bloom's Taxonomy, dominated by comprehension and knowledge](exam-questions-concentrate-lower-bloom-levels.md) — related

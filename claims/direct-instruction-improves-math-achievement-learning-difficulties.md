@@ -42,13 +42,11 @@ Randomized experimental study: 60 students with mathematics learning difficultie
 > "Table 2 indicate statistically significant differences (F=120.51, α<0.05) among achievements of the experimental and control subjects on mathematics post-test. In addition, as shown in the table, experimental subjects scored higher (M=36.33) than the control subjects (M=18.30)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Post-test means disagree: Table 1 prints 40.73 and 22.70 for achievement but the ANCOVA text gives 36.33 and 18.30; Table 3 prints 34.47 and 22.77 for attitudes but the text gives 31.07 and 18.37. Both groups' means fall together, which covariate adjustment cannot do with near-equal pre-tests.
 
 ## Related Claims
 - [Direct instruction strategy improves attitudes toward mathematics among students with learning difficulties](direct-instruction-improves-math-attitudes.md) — related
 - [Within-group pre-to-post gains were much larger for the direct instruction group than for the traditionally taught control group](direct-instruction-larger-pre-post-gains.md) — related
-- The control group showed no significant pre-test to post-test difference under conventional teaching — related
-- Activity-based teaching produced significantly higher post-test achievement than traditional lecture instruction in a higher-secondary education course — related
 - [Multiple-intelligences-based science instruction produced significantly higher post-test achievement than traditional instruction in a quasi-experiment with fifth graders](mi-instruction-higher-science-achievement-quasi-experiment.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related

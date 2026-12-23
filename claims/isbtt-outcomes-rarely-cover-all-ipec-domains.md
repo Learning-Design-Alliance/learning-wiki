@@ -65,9 +65,8 @@ The review reports that teamwork and communication dominated assessment, consist
 
 ## Related Claims
 
-- Only a small minority of ISBTT studies used the IPEC competencies to design programs or assess participants — related
 - [Most ISBTT programs are one-time events involving two or three professions, with debriefing nearly universal and psychological safety rarely addressed](isbtt-design-features-one-time-two-professions.md) — related
 - [Most published ISBTT programs are grounded in crisis resource management and related frameworks rather than interprofessional education frameworks](isbtt-programs-grounded-in-crm-not-ipe.md) — related
 - [Teams and teamwork is the most frequently developed IPEC core competency in interprofessional education, identified in 65 instances across 62 studies](ipe-teams-teamwork-most-frequent-competency.md) — related
 - [Only a minority of palliative/EOL communication SBLEs included other interprofessional team members, and half of those involved only actors in those roles](limited-interprofessional-participation-sble.md)
-- [Educational programs incorporating realistic simulations, virtual technologies, and interprofessional exercises are most effective in improving technical skills, confidence, and crisis management](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — related
+- [A rapid review of 36 disaster-education studies judges programs combining realistic simulation, virtual technologies and interprofessional exercises most effective for technical skills, confidence and crisis management, while finding no single strategy universally superior](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — related

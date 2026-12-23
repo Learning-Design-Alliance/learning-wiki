@@ -59,4 +59,3 @@ Self-report survey on a 5-point Likert scale administered via WeChat to the 86 e
 - [Video-based interventions improved trainee satisfaction, with 3 of 22 studies scoring LOE 1 and 6 of 7 survey studies favourable](video-surgical-education-trainee-satisfaction.md) — related
 - [Experiments and questionnaires were the dominant evaluation methods for ILEs, with evaluations showing improved performance and engagement but usability issues](ile-review-evaluation-methods-outcomes.md) — a broader claim this one bears on
 - [Blended laboratory instruction raises student-reported engagement, self-regulated learning, and satisfaction on 5-point Likert questionnaires](blended-lab-instruction-raises-engagement-srl-satisfaction.md) — related
-- Nanshan class students reported consistently high satisfaction with the curriculum, with the lowest average score reaching 4.24 on a 0-5 scale — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Contrary to expectation, the worked-example group applied suboptimal criteria more often, and fewer suboptimal applications mediated inventing's transfer"
-description: "Contrary to expectation, the worked-example group applied suboptimal criteria more often, and fewer suboptimal applications mediated inventing's transfer"
+title: "Contrary to expectation, the worked-example group applied suboptimal criteria more often, which offset part of its transfer advantage over inventing"
+description: "Contrary to expectation, the worked-example group applied suboptimal criteria more often, which offset part of its transfer advantage over inventing"
 id: suboptimal-criteria-application-worked-example-contrary-hypothesis
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Contrary to expectation, the worked-example group applied suboptimal criteria more often, and fewer suboptimal applications mediated inventing's transfer
+# Contrary to expectation, the worked-example group applied suboptimal criteria more often, which offset part of its transfer advantage over inventing
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`–`q3` · `i2` medium
@@ -68,5 +68,5 @@ Exploratory PROCESS mediation (5000 bootstrap samples): the inventing condition 
 - [Inventing-phase failure was unproductive: invented solutions did not correlate with transfer, but suboptimal inventions related to lower interest and learning time](inventing-failure-unproductive-no-transfer-correlation.md) — related
 - [The inventing group showed more metacognitive regulation during future learning, contrary to hypothesis, without benefiting transfer](inventing-group-more-metacognitive-regulation.md) — related
 - [Pre-service teachers preparing with a worked example outperform inventing peers on transfer of learning-strategy assessment skills](worked-example-preparation-higher-transfer-than-inventing.md) — related
-- [Worked-example preparation deepens subsequent learning via more elaboration during the future-learning phase](worked-example-preparation-more-elaboration-future-learning.md) — related
+- [Preparing with a worked example led to more elaboration during the following learning phase than inventing did](worked-example-preparation-more-elaboration-future-learning.md) — related
 - [Exploratory learning is expected to raise metacognitive activity, which in turn increases strategic knowledge and adaptive transfer](exploratory-learning-metacognition-adaptive-transfer-pathway.md) — related

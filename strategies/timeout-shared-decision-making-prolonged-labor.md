@@ -17,7 +17,7 @@ sources:
 # Use the Timeout structured shared decision-making routine during prolonged labor before deciding on operative delivery
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Timeout is a structured way of making shared decisions implemented in this training: when labor becomes prolonged, the attending midwife initiates a joint review with the duty doctor of findings documented in the partograph, reaches a common understanding, and shares this "with the laboring woman while elaborating her preferences and capacity to give more time before deciding for vaginal birth if possible, or operative delivery". The team then develops and follows a common plan supporting the woman and guiding decision-making until birth. Post-intervention, teams allowed more time after the action line was crossed while providing close follow-up.
@@ -41,7 +41,6 @@ Timeout is a structured way of making shared decisions implemented in this train
 ## Claims
 
 - [After the training, the estimated median duration of active labor until vaginal delivery was longer (330 to 435 minutes)](../claims/longer-active-labor-duration-post-training.md) [~W]
-- [Three maternal deaths occurred in the post-intervention period and none preintervention](../claims/maternal-deaths-post-intervention-judged-unrelated.md) [~W]
 - [Multi-professional simulation training on prolonged labor was followed by a significantly lower cesarean section rate during the active labor phase (7.4% to 2.7%)](../claims/simulation-training-reduced-active-labor-cs-rate.md) [+W]
 
 ## Related Strategies

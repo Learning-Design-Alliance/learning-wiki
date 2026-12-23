@@ -46,8 +46,6 @@ Multiple linear regression from the cross-sectional survey; the abstract reports
 
 
 ## Related Claims
-- Female dentists show higher MID skills and attitudes scores than male dentists — related
 - [Formal MID training is associated with higher knowledge, skills and attitudes and fewer perceived barriers](mid-training-higher-competency-fewer-barriers.md) — related
 - [Younger dentists report fewer barriers to practicing MID](younger-dentists-fewer-mid-practice-barriers.md) — related
 - [Dentists involved in teaching or research report significantly fewer barriers to MID adoption](teaching-research-fewer-mid-barriers.md) — related
-- Adequate remuneration is the only barrier item dentists most commonly identified as an obstacle to practicing MID — related

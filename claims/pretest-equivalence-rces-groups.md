@@ -47,7 +47,3 @@ Independent samples t-tests on pre-test RCES scores of 26 experiment and 28 cont
 ## Related Claims
 - [Regular curriculum instruction improved intratextual and nontextual comprehension but not intertextual comprehension in control students](curriculum-instruction-no-intertextual-gain.md) — related
 - [Reciprocal teaching produced significantly greater expository text comprehension gains than regular curriculum instruction in fourth graders over 11 weeks](reciprocal-teaching-expository-comprehension-gains.md) — related
-- Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention — related
-- Intertextual reading advantages on Originality of Ideas and Vocabulary Richness appear at each midtest during the intervention — related
-- [No statistically significant baseline differences were detected between groups on psychological inertia or academic boredom, which does not establish equivalence](no-baseline-differences-inertia-boredom.md) — related
-- Experimental and control groups were statistically equivalent on the deep understanding pretest before the intervention — related

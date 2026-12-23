@@ -73,4 +73,3 @@ Gini (impurity) importance was computed in the Random Forest model to rank predi
 - [Decision trees achieve accuracy competitive with LR, RF and SVM, which scored slightly higher in three of four courses but are less interpretable (RF and SVM black-box, LR partially explainable)](dt-competitive-with-black-box-classifiers.md) — a broader claim this one bears on
 - [Eye-tracking and mental workload metrics differentiate novice proficiency groups and distinguish them from expert performance in laparoscopic peg transfer training](eye-tracking-metrics-differentiate-laparoscopic-proficiency-groups.md) — related
 - [Novice and proficient suturing skill classes are easier for models and raters to classify than the intermediate class](intermediate-skill-class-hardest-to-classify.md) — related
-- Exploratory analyses controlling for school type, subject, and AOI type yield no significant predictors of professional vision measures — related

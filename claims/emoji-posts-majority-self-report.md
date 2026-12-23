@@ -47,4 +47,3 @@ Post-level frequency analysis of 83,380 unique student posts collected from two 
 ## Related Claims
 - [Emoji use aligns with the cognitive engagement category of the posts carrying them](emoji-align-cognitive-engagement.md) — related
 - [BERT-FYBIO, which uses post text plus annotated reading context, significantly outperforms a Bi-LSTM baseline for emoji prediction](bert-fybio-outperforms-bilstm.md) — related
-- Specific emoji pairs frequently co-occur within paragraphs, e.g. #question with #just-curious (correlation 0.91) and #interesting-topic with #real-world-application (correlation 0.79) — related

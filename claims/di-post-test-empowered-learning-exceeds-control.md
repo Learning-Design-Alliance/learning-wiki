@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Post-test empowered learning scores were significantly higher in the differentiated instruction group than in the control group
-description: Post-test empowered learning scores were significantly higher in the differentiated instruction group than in the control group
+title: "Post-test self-reported empowered learning scores were significantly higher in the differentiated instruction group than in the control group, which had also scored lower at pre-test"
+description: "Post-test self-reported empowered learning scores were significantly higher in the differentiated instruction group than in the control group, which had also scored lower at pre-test"
 id: di-post-test-empowered-learning-exceeds-control
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-12
 sources:
   - id: titus-2025
     resource: "https://doi.org/10.29333/iji.2025.1832a"
@@ -29,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Post-test empowered learning scores were significantly higher in the differentiated instruction group than in the control group
+# Post-test self-reported empowered learning scores were significantly higher in the differentiated instruction group than in the control group, which had also scored lower at pre-test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` At post-test, the experimental group's mean empowered learning score significantly exceeded the control group's. [→ Titus 2025](#titus-2025)
+`q3 i?` At post-test, the experimental group's mean self-reported empowered learning score significantly exceeded the control group's (84.00 vs 65.28); it was already higher at pre-test (73.62 vs 66.50), and the comparison was not adjusted for this. [→ Titus 2025](#titus-2025)
 `q3 i?` The two randomised groups were statistically equivalent on first-term academic test scores before the intervention began. [→ Titus 2025 (2)](#titus-2025-2)
 
 ## Evidence

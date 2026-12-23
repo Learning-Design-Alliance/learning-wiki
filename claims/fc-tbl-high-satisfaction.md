@@ -45,5 +45,3 @@ Descriptive satisfaction survey of the 55 FC-TBL students (100% response rate, C
 
 
 ## Related Claims
-- [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
-- Most students agreed TBL enhanced critical thinking, engagement, accountability, and conceptual understanding, but only about half wanted TBL extended to other modules. — related

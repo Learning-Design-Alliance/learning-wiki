@@ -17,7 +17,7 @@ sources:
 # Vary and add game elements over time to diminish the novelty effect and maintain student interest
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The review's forward-looking design recommendation: because motivation declines after long exposure when novelty wears off, designers should draw on the wide variety of available game elements and characteristics. The review states these resources "can help designers to effectively change and add game elements to their gamified techniques, in order to diminish the novelty effect and maintain students' interest and achievement". It also recommends social-oriented rather than purely competition-oriented strategies, given competition's negative motivational impacts for some students.
@@ -43,7 +43,6 @@ The review's forward-looking design recommendation: because motivation declines 
 - [The novelty effect produces short-term motivational gains from gamification that decline with further exposure](../claims/gamification-novelty-effect-short-term-gains.md) [+W]
 - [Gamification strategies generally show a positive influence on students' motivation, but motivation can decline with long-term exposure](../claims/gamification-positive-motivation-declines-long-term.md) [+W]
 - [Complex gamified designs can reduce the novelty effect, sustaining motivation even with longer exposure](../claims/complex-gamified-designs-reduce-novelty-effect.md) [+W]
-- [Points, competition, leaderboards/rankings and badges are the most commonly used game elements in educational gamified learning strategies](../claims/gamification-most-used-elements-points-competition-leaderboards-badges.md) [+W]
 
 ## Related Strategies
 

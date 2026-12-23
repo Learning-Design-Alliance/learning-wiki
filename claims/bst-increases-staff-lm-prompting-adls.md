@@ -47,5 +47,4 @@ Randomised multiple-baseline design (n = 3) analysed with the ExPRT randomisatio
 ## Related Claims
 - [BST-trained staff maintained correct L-M prompting at two-week follow-up, with correct responses ranging from 70% to 100% (mean = 93.11%)](bst-prompting-maintained-two-weeks.md) — related
 - [After BST on three care tasks, staff prompted correctly on 70% to 100% of steps in two untrained tasks (eating and putting on a jumper), with no pre-training measure of those tasks](bst-skills-generalise-untrained-adls.md) — related
-- Staff rated BST as socially valuable, reporting increased awareness of how to promote independence and willingness to recommend it, but mixed interest in future training and concern that time was an issue — related
 - [Visual analysis showed improvement in the intervention phase relative to baseline for all three participants across the ADLs, with no overlapping data (PND = 100%) for ADL1 and ADL3](visual-analysis-pnd-bst-adls.md) — related

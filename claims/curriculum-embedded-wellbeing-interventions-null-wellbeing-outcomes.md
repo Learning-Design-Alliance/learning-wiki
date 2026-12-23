@@ -56,5 +56,5 @@ Random effects meta-analysis pooling four non-randomised intervention–control 
 - [Non-significant changes in deep and surface learning approaches for intervention versus control groups](curriculum-embedded-interventions-null-learning-approach.md) — related
 - [No significant differences were found in the jealousy/loneliness subdomain after the gamification program](gamification-no-effect-jealousy-loneliness.md) — related
 - [MBPs improve anxiety, affectivity, engagement, burnout, emotion regulation, mindfulness and self-compassion versus relaxation, mostly at follow-up](mbp-secondary-outcomes-versus-relaxation.md) — related
-- [Learning to Lead student Leaders' self-reported wellbeing improved significantly versus control (d = 0.07)](l2l-leader-wellbeing-improved.md) — a narrower finding that bears on this claim
+- [Learning to Lead student Leaders' self-reported wellbeing declined less than control Leaders' over the program (d = 0.07)](l2l-leader-wellbeing-improved.md) — a narrower finding that bears on this claim
 - [Passport showed no statistically significant effect on emotion regulation, well-being, loneliness, bullying, or peer support in exploratory secondary analyses](passport-no-effect-secondary-outcomes.md) — related

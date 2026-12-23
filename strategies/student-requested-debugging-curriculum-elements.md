@@ -43,7 +43,7 @@ Open-ended feedback on the exam yielded three requested curriculum elements. Fir
 - [Experimental-group students achieved a higher composite debugging success rate (67% vs 60%) and faster average success time (17:31 vs 19:14) after the mini lecture and cheat sheet intervention, though not statistically significant](../claims/debugging-intervention-higher-success-rate-pilot.md) [~W]
 - [Experimental-group students showed an emerging trend toward scrutinizing untested components, associating positive emotions with debugging, and valuing debugging more than controls](../claims/debugging-mindset-trend-experimental.md) [~W]
 - [Student perceptions of the debugging cheat sheet were mixed, with only four of twenty respondents finding the reminders helpful and most not having or using the sheet](../claims/mixed-student-perceptions-cheat-sheet.md) [~W]
-- [Scaffolded task progression shifts novice reasoning from local completion toward diagnosis and systematic debugging as task demands increase](../claims/scaffolded-task-progression-diagnostic-shift.md) [+W]
+- [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](../claims/scaffolded-task-progression-diagnostic-shift.md) [+W]
 
 ## Related Strategies
 

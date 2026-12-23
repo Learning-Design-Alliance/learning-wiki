@@ -50,9 +50,7 @@ Multivariable logistic regression in the cross-sectional study (n = 630) found a
 ## Related Claims
 - [Adolescents from food-insecure households in Hargeisa had significantly higher rates of poor academic performance than adolescents from food-secure households](food-insecurity-associated-poor-academic-performance-hargeisa.md) — related
 - [Frequent habitual breakfast consumption was significantly associated with good academic performance among Hargeisa adolescents](habitual-breakfast-associated-academic-performance.md) — related
-- Spending more than 2 hours per day on screen media was significantly associated with poor academic performance among Hargeisa adolescents — related
 - [Multivictimization is associated with higher school absenteeism among maltreated primary-school children](multivictimization-school-absenteeism.md) — related
 - [Foster care entry at any point before age 5 is associated with lower odds of grade 3 chronic absenteeism](foster-care-entry-lower-chronic-absenteeism.md) — related
 - [Breakfast skipping is associated with higher odds of poor Mathematics performance](breakfast-skipping-poor-mathematics-performance.md) — related
 - [Multivictimization is associated with over threefold increased odds of very poor school performance in maltreated primary-school children](multivictimization-poor-school-performance.md) — related
-- Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students — related

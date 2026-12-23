@@ -65,7 +65,6 @@ Same regression models for internship components report adjusted RRs: practical 
 
 ## Related Claims
 - [95.7% of Danish medical interns received formal ultrasound education during medical school, with extent and type varying significantly across universities](danish-interns-medical-school-ultrasound-training-95-7-percent.md) — related
-- Most interns desired more ultrasound training (93.8% in medical school), expected to use ultrasound in future work (71.0%) and considered it a core intern competence (73.0%) — related
 - [Formal ultrasound training is less integrated during internship: 44.2% received formal training while 68.5% had to pursue it independently](internship-ultrasound-training-less-integrated-44-2-percent.md) — related
 - [No significant association between perceived competence and number of internship educational components, nor with several individual components such as e-learning or phantom training](no-association-competence-number-of-ultrasound-educational-components.md) — related
 - [The handheld-practice advantage on eFAST outcomes persists after adjustment for age, semester, prior experience, prior training and tutor](adjusted-regression-confirms-handheld-practice-effect.md) — related

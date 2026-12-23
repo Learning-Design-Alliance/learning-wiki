@@ -45,5 +45,5 @@ True experiment with pretest posttest control group design; 36 ninth-grade stude
 
 
 ## Related Claims
-- [Jigsaw cooperative learning produced higher achievement than traditional teaching in the 7th-grade unit \"Science within Time\"](jigsaw-higher-achievement-science-within-time.md) — related
+- [Seventh graders taught the unit "Science within Time" with jigsaw scored higher on achievement tests than traditionally taught students](jigsaw-higher-achievement-science-within-time.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related

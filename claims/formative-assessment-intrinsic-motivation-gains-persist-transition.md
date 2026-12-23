@@ -57,7 +57,7 @@ Follow-up multilevel analysis after the transition to secondary education (580 s
 > "The interaction between the self-assessment condition and Time 3, as well as the interaction between the peer-assessment condition and Time 3 (Table 7)revealednosigniﬁcant effects; there was no decrease in intrinsic motivation from Time 2 to Time 3."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 6 marks F = 0.65 (time, self-regulation) as p < 0.05, which is impossible, and the text contradicts the table on time effects for external regulation and extrinsic motivation. The condition and condition × time results the claims rest on are consistent.
 
 ## Related Claims
 - [Extrinsic motivation increased at the entrance of secondary education among all students, unaffected by the formative assessment intervention](extrinsic-motivation-increase-after-secondary-transition.md) — related

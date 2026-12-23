@@ -63,7 +63,6 @@ Narrative review attributing these findings to Guo, Kim, and Rubin (2014), descr
 
 - [Segmenting video into short pieces or click-forward pauses supports student engagement and learning from video](segmenting-supports-video-engagement-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
-- Previous instructional-video research lacks a consistent taxonomy, hindering comparison and meta-analysis — related
 - [MOOC video styles cluster by discipline: humanities/arts favor speaker-centric, science/engineering favor board-centric](mooc-video-styles-discipline-clusters.md) — related
 - [Most remote courses used both synchronous and asynchronous delivery mechanisms](remote-courses-mixed-synchronous-asynchronous-delivery.md) — related
 - [MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes](mooc-engagement-declines-with-video-length.md) — related
@@ -74,7 +73,6 @@ Narrative review attributing these findings to Guo, Kim, and Rubin (2014), descr
 - [Lack of instructor embodiment in tutorials may limit effectiveness for DHH students](dhh-embodiment-limits-effectiveness.md) — related
 - [In one included study, students' perception scores were better for the direct classroom course than the online sessions](classroom-perceptions-beat-online-sessions-one-study.md) — related
 - [Learning was more comprehensive in the classroom setting than from a recorded video, even with the same instructor](classroom-learning-more-comprehensive-than-recorded-video.md) — related
-- 75% of recent studies report a direct relation between Open Teaching and MOOC, dependent on MOOC design — related
 - [Students preferred flexible recorded online sessions over face-to-face teaching after completing SATMAS](satmas-online-preference.md) — related
 - [Students preferentially accessed lecture slides and practical videos over other repository resource types, with video uptake rising and slide uptake falling between 2009 and 2010](lecture-slides-videos-most-accessed.md) — related
 - [Guo et al. identified six basic video production styles and found engagement differences among them (as reported by the review)](guo-six-video-styles-engagement-findings.md) — possibly the same claim (merge candidate)

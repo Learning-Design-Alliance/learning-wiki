@@ -46,4 +46,3 @@ Thematic analysis (Braun and Clarke) of open-ended responses from BOPPPS-CBL stu
 
 ## Related Claims
 - [BOPPPS-CBL students reported significantly higher scores on all seven positive perception dimensions after Bonferroni correction](boppps-cbl-higher-positive-perceptions.md) — related
-- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related

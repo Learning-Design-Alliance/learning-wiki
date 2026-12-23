@@ -45,7 +45,6 @@ In the Results and Discussion section the authors describe, citing their 2021 Am
 
 
 ## Related Claims
-- The article argues smartphone sensors are an accessible innovation but open questions remain about future learning gains — a broader claim this one bears on
 - [Accelerometer fluctuations of a mobile device laid on a table or hand-held follow a normal distribution](sensor-fluctuations-normal-distribution-table-handheld.md) — a narrower finding that bears on this claim
 - [Smartphone sensor fluctuations, rather than mean values alone, can be used to teach fundamental error-analysis concepts](smartphone-sensor-fluctuations-error-analysis.md) — possibly the same claim (merge candidate)
 - [Some advanced students conflate reduction of standard error with reduction of standard deviation, expecting more data to narrow the histogram's spread](standard-error-standard-deviation-conflation.md) — related

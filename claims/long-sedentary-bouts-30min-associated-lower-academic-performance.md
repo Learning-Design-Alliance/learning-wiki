@@ -51,5 +51,4 @@ In the same adjusted multiple linear regression analysis of the cross-sectional 
 - [Sex moderated the associations between specific sedentary behavior types and mathematics ability, prompting sex-stratified analyses](sex-by-sedentary-behavior-interaction-math.md) — related
 - [Anxiety-free self-concept mediated the association of short sedentary bouts and breaks with academic performance in girls](anxiety-free-self-concept-mediation-girls.md) — related
 - [In boys, total and intellectual self-concept mediated only the association between 5–14 minute sedentary bouts and academic performance](self-concept-mediation-boys-only-5-14-min-bouts.md) — related
-- Total sedentary time was not associated with academic performance, unlike sedentary time patterns — related
 - [Weekend screen-based sedentary behavior is negatively associated with academic performance in both girls and boys aged 8–19](weekend-screen-sb-negative-academic-performance-chinese-students.md) — related

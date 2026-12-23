@@ -45,7 +45,6 @@ The article reports, citing Page (2007), that "progress is optimal when a super-
 
 
 ## Related Claims
-- A collaborative action research project investigated how primary school teachers can use students' FoK/I in superdiverse classrooms — related
 - [Sociocultural classroom diversity can produce inequality when school-home discontinuities make children perform below their abilities](school-home-discontinuities-inequality-superdiverse-classrooms.md) — related
 - [The analyses yielded a framework for finding students' FoK and for categorising FoK/I-related teaching practices along two dimensions](fok-teaching-practices-framework-two-dimensions.md) — related
 - [Lack of diversity in computing stems from social and structural barriers, not ability or interest](structural-barriers-not-ability-limit-computing-diversity.md) — related

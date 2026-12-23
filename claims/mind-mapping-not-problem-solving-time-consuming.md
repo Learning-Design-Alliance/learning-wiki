@@ -48,5 +48,4 @@ Survey item 6 ("Improves problem solving skills", 3.92 ± 0.74) scored below the
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Nursing students held positive attitudes toward mind mapping as a teaching method (average survey score 4.13 ± 0.73) — reports the opposite
 - [Descriptive habit-strength ratings rank highlighting highest, followed by rereading, self-testing, and concept mapping](habit-strength-descriptives-four-strategies.md) — related

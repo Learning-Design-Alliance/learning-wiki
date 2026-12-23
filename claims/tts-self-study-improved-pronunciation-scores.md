@@ -46,7 +46,6 @@ Quasi-experimental pre- and post-test study with 43 junior-year teacher trainees
 
 
 ## Related Claims
-- EFL teacher trainees perceived a native-like accent as a measure of being a good language teacher — related
 - [Trainees found text-to-speech websites user-friendly and useful and expressed intent to use them again](tts-reflections-user-friendly-useful.md) — related
 - [Trainee interviews indicated the phonics-oriented training improved EFL teachers' pronunciation, vocabulary and attitudes toward learning](phonics-training-improved-teacher-pronunciation-vocabulary.md) — related
 - [Cooperative Learning activities improve EFL university students' oral fluency of speaking compared with conventional instruction](cooperative-learning-activities-improve-efl-oral-fluency.md) — related

@@ -45,7 +45,7 @@ Usability testing of release 1 and release 2 with five faculty members and five 
 
 
 ## Related Claims
-- [Iterative usability improvements between website versions v1.1 and v1.2 reduced task completion time and requests for help among older adult users](diapason-usability-iteration-reduced-time-and-help-requests.md) — related
+- [Older adults testing a website version revised after usability testing completed tasks faster and asked for help less than a separate group testing the earlier version](diapason-usability-iteration-reduced-time-and-help-requests.md) — related
 - [Release 1 usability testing identified lack of clarity of the edit button as the cause of task failures and unacceptable completion times](shake-hand-release1-edit-button-problem.md) — related
 - [By release 3, unacceptable task results dropped to zero (100% decrease from release 2) and 73% of participants rated Shake Hand as very easy](shake-hand-release3-usability-outcomes.md) — related
 - [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — a broader claim this one bears on

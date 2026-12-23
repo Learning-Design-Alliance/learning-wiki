@@ -65,5 +65,4 @@ Component-wise Mann-Whitney comparisons in Results (Table 5), with effect sizes 
 
 
 ## Related Claims
-- Attention is the most frequently assessed learning construct in IVR eye-tracking research, while motivation, self-regulation, and immersion are unexamined — related
 - [Overall validity of eye-tracking measures of learning in IVR is limited, averaging 1.93 of 4, with data quality the weakest component](ivr-eye-tracking-overall-validity-limited.md) — related

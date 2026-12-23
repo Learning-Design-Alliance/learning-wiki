@@ -49,5 +49,4 @@ Exploratory correlational analysis within the same eighteen-student descriptive 
 - [Higher perceived usability of immersive VR is associated with better technical skill performance (OSATS-SUS r = 0.51)](usability-correlates-technical-skill-osats-sus.md) — reports the opposite
 - [Extraneous cognitive load does not correlate significantly with usability, and germane load does not correlate significantly with post-training knowledge](cognitive-load-usability-null-correlations.md) — related
 - [Ratings of user-friendliness, input identification, and interaction correlate strongly and positively with overall learning efficacy and experience ratings](usability-aspects-correlate-with-efficacy-experience.md) — reports the opposite
-- The authors argue usability is rarely treated as a precondition for instructional value in Indonesian IPAS research on circulatory-system media — related
 - [Self-reported perceived quality is largely decoupled from quiz performance in AI-generated educational interactive fiction](if-quality-ratings-decoupled-from-quiz-performance.md) — related

@@ -64,6 +64,6 @@ In the transfer design, studying the first half as prose gave "no advantage for 
 
 
 ## Related Claims
-- [Delay does not favor text over summaries; some summary advantage persists even at delays up to 1 year](no-text-retention-advantage-over-summaries.md) — related
+- [Full text shows no retention advantage over summaries, and by 6 to 12 months the summary advantage is no longer significant](no-text-retention-advantage-over-summaries.md) — related
 - [The expertise reversal effect: a significant knowledge-by-instructional-format disordinal interaction detected using the rapid test](expertise-reversal-interaction-rapid-test.md) — related
 - [Retrieval Practice Improves Transfer](retrieval-practice-improves-transfer.md) — related

@@ -43,7 +43,7 @@ A secondary log analysis of student requests in the responsive condition of the 
 > "we examined the data from student interaction logs that recorded the number of student requests for information in the responsive PAL condition. The data showed that the number of their requests was less than half the total number of ideas that the responsive PAL was designed to deliver."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [A responsive PAL does not improve learner attitudes toward the agent, and competency and interaction type show no significant interaction](responsive-pal-no-attitude-benefit-no-interaction.md) — related

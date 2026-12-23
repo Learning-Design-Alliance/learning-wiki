@@ -65,4 +65,3 @@ Authors' interpretation combining the Public Outreach Database statistics and pr
 
 ## Related Claims
 - [Science Gateway welcomed 400,838 visitors in June 2024–May 2025, mostly family/individual visits (80%) and organised group visits (19%)](science-gateway-visitor-cohort-composition.md) — related
-- Over 80% of surveyed visitors rate the Science Gateway exhibition content as very well or well adapted — related

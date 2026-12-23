@@ -45,6 +45,3 @@ Comparison of participating San Antonio teachers' school district demographics (
 
 
 ## Related Claims
-- The online SATTAA iteration served schools with higher minority and economic-need demographics than city-wide, and the trend strengthened in the online year — possibly the same claim (merge candidate)
-- Projected five-year K-12 impact of SATTAA reaches roughly 40,000 San Antonio-area students plus 6,875 elsewhere in Texas, with an estimated 60,000 more by 2026 — related
-- The remote study recruited a lower frequency of white participants than in-lab comparison studies, another online study, and the 2020 US Census — related

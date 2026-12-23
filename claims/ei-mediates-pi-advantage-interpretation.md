@@ -46,10 +46,9 @@ Authors' interpretation in the Discussion of the interpretation-task results fro
 
 ## Related Claims
 - [PI+EI outperformed PBI+EI on the aural interpretation task at the immediate posttest, but the advantage did not persist at the delayed posttest](pi-ei-beats-pbi-ei-interpretation-immediate-only.md) — related
-- [Explicit information showed no within-instruction effect: PI+EI equalled PI-EI and PBI+EI equalled PBI-EI on both tasks over time](ei-no-within-instruction-effect.md) — reports the opposite
+- [Adding explicit information did not help either processing or production-based instruction, and the production-based group given it scored lower on immediate interpretation](ei-no-within-instruction-effect.md) — reports the opposite
 - [All four instructional groups (PI and PBI, with and without EI) outperformed the control group on the aural interpretation task at immediate and delayed posttests](pi-pbi-interpretation-outperform-control.md) — related
 - [Prior studies reviewed in this article report PI superior to mechanical output practice for acquisition, especially on interpretation tasks](review-pi-superior-to-output-practice-interpretation.md) — related
 - [The authors interpret their results as showing that explicit metapragmatic instruction provides input enhancement that facilitates interlanguage pragmatic development](input-enhancement-facilitates-pragmatic-development.md) — related
 - [The authors attribute the v.2 improvement to the two instructional changes made — greater student activity and task specificity via rubrics — since all else remained equal](student-activity-and-rubric-specificity-drive-improvement.md) — related
-- Replication studies attribute PI's effects mainly to structured input activities rather than to explicit information or explicit feedback — reports the opposite
-- [All four programs improved argumentative synthesis integration equally over time, but the DD + EI program reached a higher final integration level than the other conditions](integration-learning-gains-dd-ei-highest.md) — related
+- [Students in all four programs wrote more integrated argumentative syntheses after than before, with no difference in improvement, though the DD + EI group ended at a higher integration level than the others](integration-learning-gains-dd-ei-highest.md) — related

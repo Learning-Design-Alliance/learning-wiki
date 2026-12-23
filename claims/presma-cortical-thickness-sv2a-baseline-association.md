@@ -45,6 +45,5 @@ Multiple linear regression per VOI in the 22-participant pilot. No association w
 
 
 ## Related Claims
-- Exploratory whole-brain voxel-wise analysis reveals a decrease in SV2A tracer binding in the left temporal pole from PRE to POST, to be interpreted with caution — related
 - [No significant longitudinal changes in gray matter volume or cortical thickness in the visuomotor VOIs, and no associations between GM metrics and learning progress](no-gmv-act-changes-motor-learning.md) — related
 - [No significant longitudinal changes in SV2A tracer binding in six visuomotor VOIs after four weeks of motor learning, and no associations between SV2A binding and learning progress](no-sv2a-binding-changes-motor-learning.md) — related

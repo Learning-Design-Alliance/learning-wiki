@@ -41,8 +41,8 @@ The article argues that infection control and response education for quarantine 
 
 ## Claims
 
-- [Standardized-patient simulation education produces greater increases in self-reported basic epidemiological investigation clinical performance ability than table-top case analysis among aircraft quarantine officials](../claims/sp-simulation-greater-bei-clinical-performance-gains.md) [+W]
-- [Standardized-patient simulation education produces greater increases in basic epidemiological investigation self-efficacy than table-top case analysis among aircraft quarantine officials](../claims/sp-simulation-greater-bei-self-efficacy-gains.md) [+W]
+- [Aircraft quarantine officials given standardized-patient simulation education reported greater gains in basic epidemiological investigation clinical performance ability than those given table-top case analysis](../claims/sp-simulation-greater-bei-clinical-performance-gains.md) [+W]
+- [Aircraft quarantine officials given standardized-patient simulation education reported greater gains in basic epidemiological investigation self-efficacy than those given table-top case analysis](../claims/sp-simulation-greater-bei-self-efficacy-gains.md) [+W]
 - [Aircraft quarantine officials receiving standardized-patient simulation education report higher educational satisfaction than those receiving table-top case analysis](../claims/sp-simulation-higher-educational-satisfaction.md) [+W]
 
 ## Related Strategies

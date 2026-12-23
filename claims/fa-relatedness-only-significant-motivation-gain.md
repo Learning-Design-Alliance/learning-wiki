@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Formative assessment significantly raised relatedness at Time 3, the only motivation domain with a significant group difference
-description: Formative assessment significantly raised relatedness at Time 3, the only motivation domain with a significant group difference
+title: "At Time 3, students in the formative-assessment class reported higher relatedness than the conventional class, the only motivation domain with a significant group difference"
+description: "At Time 3, students in the formative-assessment class reported higher relatedness than the conventional class, the only motivation domain with a significant group difference"
 id: fa-relatedness-only-significant-motivation-gain
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Formative assessment significantly raised relatedness at Time 3, the only motivation domain with a significant group difference
+# At Time 3, students in the formative-assessment class reported higher relatedness than the conventional class, the only motivation domain with a significant group difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -50,4 +50,4 @@ Follow-up univariate ANCOVAs in the same quasi-experiment (45 control, 44 experi
 ## Related Claims
 - [Under formative assessment, autonomy was the strongest motivational predictor of EFL achievement (β = 0.19)](autonomy-strongest-achievement-predictor-under-fa.md) — related
 - [Autonomy and competence gains under formative assessment were modest and non-significant at Time 3](fa-autonomy-competence-gains-non-significant.md) — related
-- [Formative assessment produced a significant multivariate effect on EFL students' motivation at Time 3 but not at Time 2](fa-motivation-multivariate-effect-time3-not-time2.md) — a broader claim this one bears on
+- [EFL students' self-reported motivation differed significantly between formative-assessment and conventional classes at Time 3 but not at Time 2](fa-motivation-multivariate-effect-time3-not-time2.md) — a broader claim this one bears on

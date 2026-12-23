@@ -46,20 +46,14 @@ This is a theoretical argument in a position paper, not an empirical test. The a
 
 ## Related Claims
 - [Agentic AI invalidates the three assumptions (evaluation, reversibility, control) on which existing AI literacy frameworks rest](agentic-ai-invalidates-three-ai-literacy-assumptions.md) — related
-- The debt is incurred by deploying organizations but paid by users, patients, and citizens, making it an AI ethics problem — related
 - [GenAI/LLM language ability, democratization potential, and semantic-sensor functions can serve the emancipatory vision without ever-increasing model complexity](genai-properties-serve-flourishing-vision.md) — related
 - [The deployment-literacy gap is structural: curriculum timelines of five to seven years cannot match agentic AI product cycles of months](structural-mismatch-curriculum-pace-vs-agent-product-cycles.md) — related
-- Agency develops only within an intensely communal (attachment) relationship — related
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — related
 - [Agency metaphors expressed fear that GenAI steals human agency and threatens jobs, reflecting a binary human-versus-machine model](agency-metaphors-genai-fear-of-agency-loss.md) — related
 - [GenAI communication benefits depend on integration: embedded agents enhance communication more than external tools, but efficiency can reduce the need for human communication](genai-communication-benefits-depend-on-integration.md) — related
-- Responsible AI use and student agency are mutually reinforcing capacities — related
 - [No validated individual-level instrument in the focal corpus tests the full combination of agent-control behaviors for tool-using AI agents](agent-operational-competence-measurement-gap.md) — related
 - [How students and teachers want to interact with classroom AI largely depends on the teacher-student relationships that exist outside of AI use](teacher-student-relationships-shape-ai-views.md) — related
 - [The article argues current AI tools focus on the products of learning rather than the human process of learning](ai-focus-products-not-processes.md) — related
-- Technology's role in education is dual: it can facilitate human flourishing when designed and implemented with attention to context, but can impede learning outcomes and produce harms when implemented without caution — related
 - [Education focused on economic growth has produced upward trends in literacy and credentials alongside downward trends in agency, humanistic values, relationships, and civic engagement, motivating a shift toward human flourishing](education-economic-growth-versus-flourishing-trends.md) — related
-- The authors argue pre-GenAI acceptance frameworks such as TAM cannot account for student agency complexities with GenAI — related
-- AIED's Open Learner Models tradition has, since the early 1990s, developed and evaluated designs giving users agency and control over system data, pre-figuring Russell's human-centred AI proposals. — related
 - [AI integration amplifies the positive effects of flourishing and engagement on English learning motivation](ai-integration-moderates-motivation-pathways.md) — related
 - [Behavioural architecture risks a Solaria effect: improving individual outcomes while dismantling collective learning capacity that current metrics cannot detect](solaria-risk-collective-capacity-loss.md) — related

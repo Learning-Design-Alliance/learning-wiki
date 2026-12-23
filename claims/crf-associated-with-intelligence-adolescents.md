@@ -45,7 +45,6 @@ Cross-sectional linear regression analysis in a convenience sample of 403 Spanis
 
 
 ## Related Claims
-- Muscular strength, flexibility and overall fitness show no significant association with general intelligence in adolescents — related
 - [Cardiorespiratory fitness, flexibility and overall fitness are positively associated with academic achievement in all subjects, but muscular strength is not associated with Spanish language or mathematics](fitness-components-associated-with-academic-achievement.md) — related
 - [Field-based cardiorespiratory fitness is positively associated with writing and written expression skills in children with overweight/obesity](crf-associated-writing-skills-overweight-obese-children.md) — related
 - [Adolescents in the fit group for cardiorespiratory fitness show higher general intelligence than the unfit group, with no fit-group difference for strength, flexibility or overall fitness](fit-vs-unfit-groups-general-intelligence.md) — possibly the same claim (merge candidate)

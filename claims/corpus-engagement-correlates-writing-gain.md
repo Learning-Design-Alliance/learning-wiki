@@ -44,5 +44,5 @@ Correlational and regression analysis of 2024 corpus interaction logs and writin
 
 
 ## Related Claims
-- [Corpus engagement behaviors—self-correction frequency, complex query ratio, and independent usage—correlated with specific writing subskill gains](engagement-behaviors-subskill-gain-correlations.md) — related
+- [Corpus engagement behaviors (self-correction frequency, complex query ratio, and independent usage) correlated positively with writing improvement in one group of 47 learners](engagement-behaviors-subskill-gain-correlations.md) — related
 - [Post-intervention motivation increased from 2.83 to 4.12 and correlated with writing improvement (r = 0.49)](corpus-instruction-motivation-gain.md) — related

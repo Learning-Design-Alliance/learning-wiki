@@ -45,6 +45,5 @@ Theoretical argument in the article's abstract and introduction, offered with no
 
 
 ## Related Claims
-- Echoes of historical barriers persist today, including housework and parenting burdens reported by women physicists and lingering doubts about women's achievements — related
 - [A woman physics major described a female faculty mentor and a female TA as sources of support, and said a friend as lab partner would have kept her in a lab course she dropped](female-mentorship-supports-persistence-women-physics.md) — related
 - [In one woman's interview account, recognition from a peer teaching assistant and from the students she later taught as a peer teacher improved her sense of belonging and self-efficacy in physics-adjacent courses](recognition-boosts-belonging-self-efficacy-women-physics.md) — related

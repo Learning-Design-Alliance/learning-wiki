@@ -42,13 +42,12 @@ Self-report questionnaire completed by the same participants at the immediate po
 > "The mean self-reported self-directed learning ability score was 286.37 ± 4.90 in the experimental group and 194.50 ± 34.65 in the control group, corresponding to an unadjusted mean difference of 91.87 points (95% CI, 78.82–104.91; P < .001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed baseline tests do not follow from the printed means and SDs (prior performance 82.5 ± 3.2 vs 81.9 ± 3.5, n = 30 each, gives t of about 0.69, not 0.325; digital literacy gives about 0.66, not 0.512); the outcome statistics are internally consistent.
 
 ## Related Claims
 - [Medical imaging interns receiving the SPOC-based blended package achieve higher department-specific end-of-rotation examination scores than controls, with a more modest absolute difference](spoc-blended-package-higher-end-of-rotation-exam.md) — related
 - [Medical imaging interns receiving an integrated SPOC-based blended teaching package report higher perceived job competency than interns receiving conventional teaching at immediate post-intervention](spoc-blended-package-higher-perceived-job-competency.md) — related
 - [Medical imaging interns receiving the SPOC-based blended package report higher teaching satisfaction than controls, with a marked ceiling pattern in the experimental group](spoc-blended-package-higher-teaching-satisfaction.md) — related
-- [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
 - [All 4 principal between-group comparisons remain statistically significant after exploratory Holm correction, and bootstrap confidence intervals are consistent with conventional estimates](spoc-blended-package-sensitivity-analyses-robust.md) — related
 - [Students taught with integrated PBL and medical humanities reported significantly higher learning motivation, self-directed learning ability, and communication and expression skills than LBL students](integrated-pbl-humanities-higher-motivation-self-directed-communication.md) — related
 - [First-year medical students who completed an integrated blended-learning course scored higher on a video-based shoulder examination than students in a lecture-and-self-study control group](integrated-blended-learning-improves-shoulder-exam-performance.md) — related

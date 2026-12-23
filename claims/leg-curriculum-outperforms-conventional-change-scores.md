@@ -49,10 +49,9 @@ Problems in the article itself, found on checking this page against it: Table 7'
 - [Children aged 3–6 in conventional semi-structured and unstructured activities also scored better on most fitness tests after 12 weeks](conventional-curriculum-also-improves-fitness.md) — related
 - [Boys' and girls' 12-week fitness gains differed on one test under the LEG curriculum and on three under conventional activities](leg-curriculum-no-new-gender-differences.md) — related
 - [IFT outperformed conventional PE on all six individual health-related fitness indicators after adjustment for baseline](ift-superior-all-six-indicators.md) — related
-- [Conventional PE produced significant improvement in only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
+- [Preschoolers in conventional PE improved from before to after 14 weeks on only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
 - [Children aged 3–6 in the LEG structured curriculum had better scores on six fitness tests after 12 weeks, except balance beam at ages 5–6](leg-curriculum-pre-post-fitness-gains.md) — related
 - [A nine-month structured multisport program produced significant group-by-time interaction effects for the 4 × 10 m shuttle run, standing long jump, sit-ups, bent-arm hang, grip strength, and sit and reach tests in preschool children](multisport-program-fitness-interaction-effects-preschool.md) — related
 - [Percentage improvements across all six components were consistently greater in the IFT group than in the control group](ift-percent-gains-versus-control.md) — related
 - [A 14-week IFT program produced significantly greater improvement in the NPFS composite health-related fitness score than conventional PE in preschoolers](ift-npfs-composite-score-superior.md) — related
 - [The innovative course produced significantly larger motor skill gains than traditional teaching on balance beam, 10-m turnback run, and standing long jump](cl-innovative-course-superior-motor-change.md) — related
-- Physical fitness levels trend upward with age in children aged 3–6 under both curricula — related

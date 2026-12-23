@@ -44,5 +44,5 @@ Pilot RCT ANCOVA on the TGMD-3 Ball Skills subtest with pre-test covariate; homo
 
 
 ## Related Claims
-- [The intervention improved locomotor skills with a large effect, supported across ANCOVA, change-score t-test, and Mann–Whitney analyses despite a slope-homogeneity violation](motion-recognition-intervention-locomotor-effect.md) — related
+- [A motion recognition-based exercise intervention improved locomotor skills in children with intellectual disability (d = 0.78), supported across ANCOVA, change-score t-test and Mann–Whitney analyses despite a slope-homogeneity violation](motion-recognition-intervention-locomotor-effect.md) — related
 - [A 10-week motion recognition-based exercise intervention improved overall fundamental motor skills (TGMD-3 Total) in children with intellectual disability with a large effect](motion-recognition-intervention-tgmd3-total-large-effect.md) — a broader claim this one bears on

@@ -47,4 +47,4 @@ Between-group comparisons of training characteristics from Table 1 (independent 
 ## Related Claims
 - [The experimental group spent significantly more time per problem and completed significantly fewer problems than the control group](se-prompts-increase-time-per-problem.md) — related
 - [Time spent using the app versus course notes did not differ significantly between groups](app-versus-notes-usage-time-null.md) — related
-- [App-based gamified training increased medical students' pneumothorax detection accuracy and sensitivity from pre- to post-test](lulurad-app-improves-accuracy-sensitivity-within-group.md) — related
+- [Medical students' pneumothorax detection accuracy and sensitivity were higher after brief training with a gamified app than before it](lulurad-app-improves-accuracy-sensitivity-within-group.md) — related

@@ -38,8 +38,8 @@ The article recommends that PBL "should be appropriately applied according to th
 
 ## Claims
 
-- [PBL improves radiology skill (film reading) scores more strongly than theoretical scores (pooled SMD = 2.10)](../claims/pbl-higher-skill-scores-chinese-radiology.md) [+W]
-- [PBL improves theoretical knowledge scores in Chinese radiology education compared with traditional teaching (pooled SMD = 1.20)](../claims/pbl-higher-theoretical-scores-chinese-radiology.md) [+W]
+- [Chinese radiology students taught with PBL score higher on film-reading skill tests than traditionally taught students (pooled SMD = 2.10, non-randomised studies)](../claims/pbl-higher-skill-scores-chinese-radiology.md) [+W]
+- [Chinese radiology students taught with PBL score higher on theoretical knowledge tests than traditionally taught students (pooled SMD = 1.20, non-randomised studies)](../claims/pbl-higher-theoretical-scores-chinese-radiology.md) [+W]
 - [Questionnaire surveys in most included studies indicate positive PBL effects on learning interest, scope of knowledge, team spirit, and oral expression](../claims/pbl-questionnaire-positive-outcomes-radiology.md) [+W]
 - [PBL score advantages hold in both probationer and intern subgroups, with larger effects among probationers](../claims/pbl-subgroup-probationer-intern-radiology.md) [+W]
 - [Applying PBL widely in Chinese pediatric medical education is constrained by time demands, student knowledge-structure difficulties, and faculty and financial resources](../claims/pbl-adoption-barriers-chinese-pediatric-education.md) [+W]

@@ -47,5 +47,4 @@ Groupwise comparison using ANOVA with Bonferroni correction in the 60-participan
 
 ## Related Claims
 - [Performance scores increased significantly with surgical experience, demonstrating strong construct validity](construct-validity-performance-scores-experience.md) — possibly the same claim (merge candidate)
-- No significant differences in rating-scale or TABLT task-performance scores were observed among the five STALS batches — related
 - [MCQ scores discriminate between experience levels, with experienced clinicians scoring significantly higher than both course participants and novices](hnus-biopsy-mcq-known-groups-discrimination.md) — related

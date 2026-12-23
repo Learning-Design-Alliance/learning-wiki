@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Perceived insecurity varies across patient cases in VP training, with the suicidal-tendencies case eliciting the highest insecurity
-description: Perceived insecurity varies across patient cases in VP training, with the suicidal-tendencies case eliciting the highest insecurity
+title: "Perceived insecurity varied by patient case overall in VP training, but no two cases differed significantly"
+description: "Perceived insecurity varied by patient case overall in VP training, but no two cases differed significantly"
 id: insecurity-varies-by-patient-case-vp
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Perceived insecurity varies across patient cases in VP training, with the suicidal-tendencies case eliciting the highest insecurity
+# Perceived insecurity varied by patient case overall in VP training, but no two cases differed significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -42,9 +42,9 @@ Exploratory ANOVA comparing LMMs with and without patient case as fixed effect i
 > "Model comparisons with the null model indicated that including patient case as a fixed factor significantly improved model fit for the VP training group (𝜒2 (3) = 7.90, p = .048), but not for the video training group (𝜒2 (3) = 1.56, p = .667)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed p values do not fit their t values (for example Table 6, Time: t = 2.68 with p = 1; Table 7, Building relationship, Time: t = -2.87 with p = 1; Table 2, Counseling process, Time: t = 1.82 with p = .016), so the adjusted main effects of time are unreliable.
 
 ## Related Claims
 - [Insecurity decreases earlier with video training than with VP training](insecurity-decreases-earlier-with-video-than-vp.md) — related
-- [VP simulation training reduces perceived insecurity across most subdomains](vp-simulation-reduces-perceived-insecurity.md) — related
-- [AI-enabled virtual patient simulation training improves perceived psychotherapeutic competence over four sessions](vp-simulation-improves-perceived-psychotherapeutic-competence.md) — related
+- [Perceived insecurity fell across most subdomains after VP simulation training, but no more than after video training](vp-simulation-reduces-perceived-insecurity.md) — related
+- [Perceived psychotherapeutic competence rose over four AI-enabled virtual patient sessions, but no more than after video training](vp-simulation-improves-perceived-psychotherapeutic-competence.md) — related

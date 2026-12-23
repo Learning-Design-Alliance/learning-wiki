@@ -46,4 +46,3 @@ Learning-analytics correlation among the 51 completers in the Results section, r
 
 ## Related Claims
 - [Belief in combining learning modalities shows a weak positive correlation with exam scores](multimodal-belief-weak-positive-exam-correlation.md) — related
-- Confidence and total score were significantly positively correlated only for Group A at immediate posttest — related

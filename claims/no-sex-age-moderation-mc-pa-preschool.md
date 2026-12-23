@@ -50,7 +50,6 @@ Robustness analyses of the SPLASHY panel model (550 children): "nei ther age gro
 - [Motor competence shows a significant but weak cross-sectional correlation with total physical activity (r = 0.24) and moderate-to-vigorous physical activity (r = 0.23) in preschool children](mc-pa-weak-cross-sectional-correlation-preschoolers.md) — related
 - [Sex does not moderate the baseline BMI × BMI-change effect on academic performance](sex-does-not-moderate-bmi-change-effect.md) — related
 - [Included studies did not provide evidence for a consistent moderating role of age and sex in the motor competence–cognitive/social-emotional relationship](age-sex-moderation-not-consistent.md) — related
-- Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample — related
 - [Physical activity is not a longitudinal determinant of motor competence in preschoolers, nor motor competence of physical activity (negligible cross-lagged effects)](null-cross-lagged-mc-pa-preschoolers.md) — related
 - [Preschoolers receiving the All 4 Kids© intervention improved more in the 12-skill composite than children receiving usual physical activity programming](all4kids-12skills-intervention-beats-comparison.md) — related
 - [Motor competence shows an inverse association with weight status, emerging at preschool age, with MC both precursor and consequence of weight status](mc-inverse-association-weight-status.md) — related

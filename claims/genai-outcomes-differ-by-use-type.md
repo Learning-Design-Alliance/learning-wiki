@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Learning outcomes differ by how students use AI: augmentation and mixed users show gains in both sessions, while automation users' Session One essay advantage is absent from their unaided essays"
-description: "Learning outcomes differ by how students use AI: augmentation and mixed users show gains in both sessions, while automation users' Session One essay advantage is absent from their unaided essays"
+title: "Outcomes differed by how students chose to use AI: augmentation and mixed users scored above controls right after learning, while automation users' essay advantage was absent from their unaided essays a week later"
+description: "Outcomes differed by how students chose to use AI: augmentation and mixed users scored above controls right after learning, while automation users' essay advantage was absent from their unaided essays a week later"
 id: genai-outcomes-differ-by-use-type
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Learning outcomes differ by how students use AI: augmentation and mixed users show gains in both sessions, while automation users' Session One essay advantage is absent from their unaided essays
+# Outcomes differed by how students chose to use AI: augmentation and mixed users scored above controls right after learning, while automation users' essay advantage was absent from their unaided essays a week later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Of treated AI users, 61 percent are classified as augmentation users, 9 percent as automation users, and 27 percent as mixed users; augmentation and mixed users show positive test-score differences relative to control in both sessions, and automation users' higher-rated Session One essays do not carry over to their unaided Session Two essays. [→ Zara Contractor and Germán Reyes 2026](#zara-contractor-and-german-reyes-2026)
+`q3 i?` Of treated AI users, 61 percent are classified as augmentation users, 9 percent as automation users, and 27 percent as mixed users; augmentation and mixed users show positive test-score differences relative to control in both sessions, though not significant at 5% in Session Two (p = 0.095 and p = 0.220), and automation users' higher-rated Session One essays do not carry over to their unaided Session Two essays. [→ Zara Contractor and Germán Reyes 2026](#zara-contractor-and-german-reyes-2026)
 
 ## Evidence
 

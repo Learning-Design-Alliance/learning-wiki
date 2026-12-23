@@ -38,7 +38,7 @@ Romain Puech, Dewang Kumar Agarwal, Antonio Santamaría Escobar, Dimitris Bertsi
 
 `q2 · i?` · `design · r2`
 
-Expert rating study of the Bespoke corpus: 25 domain-matched reviewers each scored one 92-video sample on a five-point rubric whose midpoint anchor is a standard MOOC lecture. The article reports "87% of videos at or above" the midpoint, mean G = 3.42 (SD = 0.85), and 48% at G ≥ 4.
+Expert rating study of the Bespoke corpus: 25 domain-matched reviewers scored a 92-video sample, one reviewer per video, on a five-point rubric whose midpoint anchor is a standard MOOC lecture. The article reports "87% of videos at or above" the midpoint, mean G = 3.42 (SD = 0.85), and 48% at G ≥ 4.
 
 > "Reviewers judged 87% of videos at or above “comparable to a standard MOOC lecture” ( 𝐺≥ 3; reviewer-clustered bootstrap 95% CI[76%, 96%]). Mean global quality is 𝐺= 3.42out of5(SD = 0.85); 48% scored𝐺≥ 4"
 

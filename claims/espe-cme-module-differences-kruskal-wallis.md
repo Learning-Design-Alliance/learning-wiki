@@ -46,7 +46,6 @@ Comparative analysis across the three module categories (PE n=283, RLS n=56, PD 
 
 ## Related Claims
 - [Learners completing the ESPE CME e-learning modules came from all inhabited continents, with most practicing in Europe (59%) and 12% in resource-limited countries](espe-cme-global-participation-distribution.md) — related
-- Users rated the pediatric endocrinology e-learning tool positively across all six UEQ categories, with attractiveness and stimulation highest and dependability lowest — related
 - [Residents self-report high knowledge acquisition from online pediatric endocrinology CBL modules](online-cbl-self-reported-knowledge-gain-endocrinology.md) — related
 - [Residents perceive online CBL modules will improve their effectiveness as pediatricians](online-cbl-perceived-impact-pediatric-effectiveness.md) — related
 - [Residents on a pediatric endocrinology elective report high satisfaction with self-directed online CBL modules](online-cbl-high-resident-satisfaction-pediatric-endocrinology.md) — related

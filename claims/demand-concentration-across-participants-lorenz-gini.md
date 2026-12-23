@@ -46,5 +46,4 @@ Descriptive concentration analysis of query volume across participants in the ni
 
 
 ## Related Claims
-- Corpus reuse in the deployed support system is concentrated on a single process step: three certificate/offer-letter entries account for 56.8% of 871 resolutions, with a Gini of 0.586 across entries — related
 - [At least 20.4% of queries in an online internship programme are status enquiries about pending submissions, which a corpus-grounded AI assistant served only 1.3% of the time](status-enquiries-pending-submissions-assistant-1-3-percent.md) — related

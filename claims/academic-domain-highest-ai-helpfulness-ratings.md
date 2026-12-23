@@ -65,10 +65,8 @@ Summary of the survey's three global helpfulness questions (Table 2: dealing wit
 
 ## Related Claims
 - [Perceived usefulness of AI and intent to continue using it differ significantly across challenge domains, with academic tasks rated most useful](ai-usefulness-differs-across-challenge-domains.md) — possibly the same claim (merge candidate)
-- Across all four challenge domains, students' intent to continue using AI significantly exceeds their current satisfaction with it — related
 - [Interviews confirm students use AI across all four challenge domains throughout the migration timeline, including for academic communication support](interviews-confirm-cross-domain-ai-usage.md) — related
 - [International students use conversational AI predominantly for task-oriented academic and logistical support rather than for psychological or chronic emotional challenges](ai-task-oriented-over-emotional-support-international-students.md) — related
-- Over three-quarters of international medical students used AI tools at least weekly and reported strong intentions to continue, valuing teacher-AI collaboration — related
 - [Students perceive human graders as more accurate and helpful than the AI autograder](students-trust-humans-more-than-autograder.md) — related
 - [Field-tested IDSA prototype received moderate usability ratings: usage enjoyment highest, design and realization lowest](idsa-usability-ratings-enjoyment-high-design-low.md) — related
 - [The inCarne VR prototype received descriptively positive user experience ratings across all AttrakDiff dimensions, with attractivity scoring highest (M = 1.71, SD = 0.59)](incarne-vr-positive-user-experience-attractivity-highest.md) — related

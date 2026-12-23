@@ -47,8 +47,7 @@ Quasi-experimental two-group classroom study of 30 beginner female EFL learners 
 
 ## Related Claims
 - [Explicit correction was more effective than implicit or-choice feedback for beginner Iranian EFL learners' production of English tense markers](explicit-correction-outperforms-or-choice-tense-markers.md) — related
-- The explicit correction and or-choice groups were statistically equivalent on the tense-marker pretest before instruction — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [Planned focus on form via corrective feedback on simple past tense errors improves Iranian EFL learners' oral accuracy by the final treatment session](planned-focus-on-form-improves-oral-accuracy-session-six.md) — related
 - [Incidental focus on form improves accuracy of pronouns and tenses](incidental-fof-improves-pronoun-tense-accuracy.md) — related
-- [Chatbot practice improved correctness mainly in comma, colon and period usage, with binomial effect sizes from d = 0.80 to d = 1.40](chatbot-gains-comma-colon-period-effect-sizes.md) — related
+- [After practice, the chatbot group used commas, colons and periods correctly more often than the paper-exercise group](chatbot-gains-comma-colon-period-effect-sizes.md) — related

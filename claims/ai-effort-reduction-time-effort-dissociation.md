@@ -74,7 +74,7 @@ Completion-sample participants answered the 5-question NASA-TLX after each task.
 - [No differences were found on mental effort during instruction or on transfer across illusion-of-control and instruction-method conditions](no-mental-effort-differences.md) — related
 - [Proactive feedback produces significant post-intervention increases in Joint Mental Effort of dyads](propact-feedback-increases-jme-post-intervention.md) — related
 - [AI chatbot access lowers teachers' perceived cognitive effort during learning design](ai-access-lowers-cognitive-effort-learning-design.md) — a narrower finding that bears on this claim
-- [Mental effort and study time increase with a topic's element interactivity level, making them indicators of element interactivity](mental-effort-study-time-indicate-element-interactivity.md) — related
+- [In the software group of one thermodynamics study, mental effort and study time per screen were higher for sessions experts rated higher in element interactivity](mental-effort-study-time-indicate-element-interactivity.md) — related
 - [Learners reported higher perceived learning and satisfaction and lower mental effort with the instructor video, despite no performance gains — a perception-performance gap](instructor-presence-perception-performance-gap.md) — a narrower finding that bears on this claim
 - [Self-reported mental effort increased less across tasks in the ChatGPT condition while perceived difficulty rose equally in both groups](chatgpt-flatter-mental-effort-trajectory.md) — related
 - [Proactive multimodal feedback significantly reduces debugging time on task compared to control](propact-feedback-reduces-debugging-time.md) — related
@@ -85,7 +85,6 @@ Completion-sample participants answered the 5-question NASA-TLX after each task.
 - [No single control-timing paradigm dominates across subjective measures: eight of ten questionnaire items show no significant differences between paradigms](no-single-paradigm-dominates-subjective-ratings.md) — related
 - [Motivational interventions can lower perceived cognitive load and improve retention and transfer, indicating load perception is partly independent of task difficulty](motivation-intervention-lowers-perceived-load.md) — related
 - [Studies collecting both subjective and objective effort measures reveal dissociations between the two types of measures](dissociations-between-subjective-and-objective-effort-measures.md) — related
-- Recent AI-in-education studies often rely on subjective or performance-during-support measures and weak comparison designs, limiting claims about learning effects — related
 - [The overcoming-barriers intervention does not reduce perceived time-and-effort cost of retrieval practice at either time point](overcoming-barriers-intervention-no-perceived-cost-reduction.md) — related
 - [No significant correlation between simulator performance and self-reported mental workload (SURG-TLX)](no-correlation-performance-mental-workload-surg-tlx.md) — related
 - [Speechreading training does not significantly improve subjectively perceived everyday listening effort or hearing abilities](speechreading-training-no-subjective-hearing-gain.md) — related
@@ -106,17 +105,15 @@ Completion-sample participants answered the 5-question NASA-TLX after each task.
 - [NASA-TLX workload was moderately correlated with total time spent on robotic tasks](nasa-tlx-workload-correlates-task-time.md) — related
 - [Explanations raise perceived cognitive workload only for annotators with AI experience](xal-workload-higher-for-ai-experienced-annotators.md) — related
 - [VR-trained students reported mixed workload profiles: less temporal demand but more mental demand, physical demand, and effort than controls, none statistically significant](vr-mixed-nasa-tlx-workload-profile.md) — related
-- [D-Illustrate shows the most consistent impact, significantly reducing multiple types of cognitive demand and enhancing satisfaction](d-illustrate-most-consistent-tlx-gains.md) — related
+- [Deaf and hard-of-hearing learners rated D-Illustrate clips as less demanding and more satisfying than the originals, the most consistent rating gains of four design ideas](d-illustrate-most-consistent-tlx-gains.md) — related
 - [Subject matter experts rated PromptHive as highly usable (SUS 89/100) with a large reduction in perceived cognitive workload versus manual authoring](prompthive-high-usability-reduced-cognitive-load.md) — a narrower finding that bears on this claim
 - [Teams that learn better use AR less as the activity progresses, while robot usage does not significantly affect learning gain](less-ar-use-signals-abstraction-learning.md) — related
 - [Switching from long-form videos to LLM-generated reels did not increase cognitive load](reelsed-no-cognitive-load-increase.md) — related
 - [The problem-solving task acted as a stress test that amplified differences between conditions, with much higher workload than the concept-explanation task](task2-stress-test-workload.md) — related
-- LLM support increases pupil size variability, and this effect is attenuated for experts, suggesting reduced expert sensitivity to the added cognitive demands of guidance integration — related
 - [Self-reported time to complete modules and perceived mental effort are similar between the standard and enhanced formats](time-and-mental-effort-similar.md) — related
 - [AI-based individualized learning systems are reported to reduce time to subject fluency by up to 50%](reported-ai-learning-cuts-fluency-time-up-to-50-percent.md) — related
 - [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — related
 - [Real-time feedback increased subjective workload in both resuscitation tasks](subjective-workload-increased-with-feedback.md) — related
-- [Task completion clicks were close to the criterion group while completion times were longer, supporting efficiency](efficiency-clicks-close-duration-longer.md) — related
 - [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related
 - [Higher NASA-TLX mental load is associated with longer completion times and more collisions in VR](mental-load-predicts-time-and-collisions-vr.md) — related
 - [Interactive support features reduce perceived cognitive load, with the full-feature interface lowest and the control highest on NASA-TLX](interface-features-reduce-cognitive-load-nasatlx.md) — a narrower finding that bears on this claim

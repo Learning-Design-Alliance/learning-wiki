@@ -66,7 +66,7 @@ Pairwise comparison of the pre-training and post-training groups in Experiment 3
 
 ## Related Claims
 - [Pretraining Retention Benefit Mixed Across Experiments](pretraining-retention-benefit-mixed-across-experiments.md)
-- [All narration or animation treatments produced equivalent retention that exceeded a no-instruction control in the pump lesson](mayer-anderson-1992-retention-pumps.md) — related
+- [All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments](mayer-anderson-1992-retention-pumps.md) — related
 - [Pretraining principle: pre-lessons on names, locations, and characteristics of key components improve transfer](pretraining-principle-mayer-2008.md) — a broader claim this one bears on
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related
 - [Concurrent animation with narration improved problem-solving transfer over all other presentation formats in the pump lesson](mayer-anderson-1992-concurrent-problem-solving-pumps.md) — related

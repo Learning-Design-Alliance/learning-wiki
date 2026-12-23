@@ -47,7 +47,6 @@ Correlational analysis within the 89-student experiment; the abstract states tha
 
 ## Related Claims
 - [Students' self-reported perception of peer assessment's benefit is virtually uncorrelated with their actual measured benefit](perception-of-peer-assessment-benefit-uncorrelated-with-actual-benefit.md) — possibly the same claim (merge candidate)
-- The impact of different peer feedback contents on feedback perceptions and revision efficiency is hardly studied despite feedback content being a core component of peer assessment — related
 - [Elaborated specific peer feedback from a high-competent peer is perceived as more adequate but elicits more negative affect than other feedback conditions in academic writing revision tasks](esf-high-competent-peer-more-adequate-more-negative-affect.md) — related
 - [Students receiving concise general peer feedback outperformed students receiving elaborated specific feedback during the treatment phase of writing revision tasks](cgf-outperformed-esf-during-treatment.md) — related
 - [Groups receiving feedback attributed to a low-competent peer outperformed groups receiving feedback attributed to a high-competent peer at posttest](low-competent-sender-outperformed-high-at-posttest.md) — related

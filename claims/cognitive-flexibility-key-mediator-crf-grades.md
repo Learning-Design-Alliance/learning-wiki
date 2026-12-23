@@ -50,4 +50,3 @@ Multiple mediation SEM results for mathematics. The article reports the specific
 ## Related Claims
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and grammar, spelling, and vocabulary grades](ef-mediate-crf-gsv-grades.md) — a broader claim this one bears on
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and mathematics grades](ef-mediate-crf-math-grades.md) — a broader claim this one bears on
-- No relationship between cardiorespiratory fitness and text comprehension and expression grades was observed — related

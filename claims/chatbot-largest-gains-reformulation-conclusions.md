@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The largest gains from chatbot practice appeared in reformulation and drawing conclusions, skills rarely trained in traditional classrooms
-description: The largest gains from chatbot practice appeared in reformulation and drawing conclusions, skills rarely trained in traditional classrooms
+title: "The largest differences between a class with added chatbot practice and a regular class were in reformulating ideas and drawing conclusions"
+description: "The largest differences between a class with added chatbot practice and a regular class were in reformulating ideas and drawing conclusions"
 id: chatbot-largest-gains-reformulation-conclusions
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The largest gains from chatbot practice appeared in reformulation and drawing conclusions, skills rarely trained in traditional classrooms
+# The largest differences between a class with added chatbot practice and a regular class were in reformulating ideas and drawing conclusions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -43,8 +43,8 @@ Discussion of the experimental cut-off medians in Table 4. The authors explain t
 > "Значительные различия в данных медианы между КГ и ЭГ наблюдаются в развитии умений делать выводы и заключения (КГ – М=3,84, ЭГ – М=4,24) и переспрашивать, уточнять, переформулировать, выражать мысль другими языковыми средствами (КГ – М=4,08, ЭГ – М=4,76)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 marks giving arguments as p ≤ 0.05 at t = 1.41 with 25 students per group; that t gives p of about .08 one-tailed and .16 two-tailed, so six of the ten skills, not seven, are significant even one-tailed. The columns called medians hold values such as 4.76 that look like means.
 
 ## Related Claims
-- [A step-by-step chatbot-practice method outperformed traditional instruction on seven of ten foreign language speech skills](chatbot-practice-improves-seven-speech-skills.md) — a broader claim this one bears on
+- [Students given weekly chatbot practice on top of regular classes scored higher than students in regular classes only on seven of ten foreign language speech skills](chatbot-practice-improves-seven-speech-skills.md) — a broader claim this one bears on
 - [Oral sentence generation training leads to significant gains in written sentence generation, sentence reformulation, and text macrostructural quality](oral-sentence-generation-training-improves-writing.md) — related

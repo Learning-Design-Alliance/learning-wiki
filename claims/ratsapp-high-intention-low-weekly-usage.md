@@ -64,5 +64,3 @@ Descriptive frequency-of-use results from the usability survey, shown in Fig. 3.
 
 
 ## Related Claims
-- Among RATsApp users, intention to use shows a significant linear relation with frequency of use (0.42, p = 0.0014) — related
-- RATsApp users rate the quality of expert-generated feedback highly, with nearly 70% rating it as high — related

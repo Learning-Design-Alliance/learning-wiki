@@ -84,5 +84,4 @@ The review reports, citing Walsh et al., that consensus weighting let a system "
 
 
 ## Related Claims
-- Probabilistic peer grading models that estimate grader bias and reliability reduce RMSE against ground-truth grades by 33% and 31% on two HCI course offerings — related
 - [Calibration-based weighting improves peer–instructor grade agreement and mitigates collusion and inflation](calibration-weighting-improves-peer-grade-agreement.md) — related

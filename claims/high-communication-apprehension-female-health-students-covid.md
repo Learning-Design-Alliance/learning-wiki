@@ -67,7 +67,5 @@ Descriptive analysis of PRCA-24 subscales in the same survey; subscale means wer
 ## Related Claims
 - [Communication apprehension differed by academic department, with health communication sciences students higher than radiological sciences students](ca-differences-academic-departments-health-college.md) — related
 - [Married female students reported significantly higher communication apprehension than single students](married-students-higher-communication-apprehension.md) — related
-- Self-esteem did not significantly moderate the relationship between communication apprehension and GPA among female health college students — related
 - [Self-esteem was significantly negatively correlated with overall communication apprehension (r = −0.195, p = 0.001)](self-esteem-negative-correlation-communication-apprehension.md) — related
 - [Focus group participants reported post-pandemic communication difficulties and psychological impacts, though two reported improved communication](focus-group-post-pandemic-communication-difficulties.md) — related
-- GPA was significantly positively correlated with self-esteem among female health college students (r = 0.065, p = 0.02) — related

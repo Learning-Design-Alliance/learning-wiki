@@ -38,7 +38,7 @@ Because only a small portion of AAFS successfully acquire and use Aspirational a
 
 ## Claims
 
-- [Aspirational and Navigational Capital serve as protective factors helping AAFS maintain the dual role of parent and student and prevent program incompletion](../claims/capital-protective-factors-dual-role-completion.md) [+W]
+- [A review infers, largely from research on African American male students, that aspirational and navigational capital help African American student fathers sustain both roles and complete postsecondary programs](../claims/capital-protective-factors-dual-role-completion.md) [+W]
 - [Family, community, and faculty are the major support systems providing Aspirational and Navigational Capital to AAFS](../claims/kinship-faculty-support-systems-provide-capital.md) [+W]
 - [Navigational Capital provided to African American male students appears insufficient for AAFS, who face exclusive dual-role complexities](../claims/navigational-capital-insufficient-for-father-students.md) [+W]
 

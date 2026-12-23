@@ -45,6 +45,3 @@ Descriptive legislative summary for California; if AB 101 passes, the report sta
 
 
 ## Related Claims
-- More than a dozen states have introduced legislation supporting ethnic studies or similar inclusive coursework in K-12 education — related
-- States interpret ethnic studies in both broad and narrow terms, ranging from single-group history mandates to intersectional diversity coursework — related
-- Between February 2019 and January 2021, legislative initiatives requiring ethnic studies in K-12 standards or curricula were identified in 19 states and the District of Columbia — related

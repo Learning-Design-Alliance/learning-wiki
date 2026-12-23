@@ -16,7 +16,7 @@ sources:
 # Four-category interface design rationale: selecting a movie, browsing within-movie, playing, and social interactions
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article organizes its interface design rationale into four categories: selecting a movie (film-poster metaphor with genre/director filtering), browsing within-movie (color-coded timeline and keyframe views), playing a movie (static playback area to reduce eye movement), and social interactions (shareable scene notes). Browsing follows Shneiderman's mantra: "Overview first, zoom and filter, details-on-demand."
@@ -37,7 +37,6 @@ The article organizes its interface design rationale into four categories: selec
 
 ### Claims
 
-- [User Study Informed Moviebrowser2 Design](../claims/user-study-informed-moviebrowser2-design.md) [+M]
 - [In a focus experiment, MOVIEBROWSER2 yielded higher satisfaction and slightly better essay outcomes than a standard player, but longer task completion times](../claims/focus-experiment-satisfaction-essay-time.md) [+W]
 
 ## Patterns Used

@@ -46,7 +46,6 @@ Author's commentary reporting his own reanalysis of response-time data. He state
 
 
 ## Related Claims
-- The increased efficiency effect confounds attempts to exploit the speed-ability trade-off central to many response-time models — related
 - [How commonly the increased efficiency effect is present in test data is unclear](increased-efficiency-prevalence-unclear.md) — related
 - [The increased efficiency effect threatens the validity of response-time models that presume item response time is influenced only by item time intensity, ability, and working speed](increased-efficiency-threatens-response-time-model-validity.md) — related
 - [Students who rapid-guess less on a MAP Growth retest tend to see score gains, while those who rapid-guess more tend to see declines](retest-engagement-gains-map-growth.md) — related

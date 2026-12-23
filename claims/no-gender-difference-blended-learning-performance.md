@@ -43,28 +43,15 @@ ANCOVA on the blended learning group (n = 30 per Table 2) with pretest as covari
 > "Table 6 revealed no significant main effect of learning strategy on male and female undergraduates’ performance, F (1, 27) = 1.889, p  > 0.05."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article is inconsistent: the text gives the main effect as F(1, 81) = 10.641 while Table 3 prints F = 8.508 with 2 df, and the abstract says 30 students and a Scheffe test where the study reports 85 students and a Sidak test.
 
 ## Learner Variables
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
 - [Undergraduates taught with blended learning significantly outperformed those taught with traditional teaching in an educational technology course](blended-learning-outperformed-traditional-teaching-nigerian-undergraduates.md) — related
-- No significant gender difference in performance among undergraduates exposed to e-learning — related
-- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — a broader claim this one bears on
-- Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
-- Among students taught Basic Technology via field trip, male and female post-test performance did not differ in the authors' conclusion, though the article also reports a significant difference — related
-- Male students taught algebraic expressions with games achieved significantly higher adjusted scores than female students — reports the opposite
 - [Male and female experimental groups did not differ significantly in reading comprehension at post-test after Telegram instruction](no-gender-difference-telegram-reading-posttest.md) — related
-- No statistically significant gender difference in chemistry achievement among students taught through computer-based simulations — related
 - [No statistically significant gender difference in achievement among ninth graders taught with practical presentations](no-gender-difference-practical-presentations-achievement.md) — related
-- Post-test achievement did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found — related
-- Male students taught with the Target-Task Model significantly outperformed female students on the PTCE — reports the opposite
-- Motivation did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found for motivation — related
-- No significant difference in listening performance between male and female students taught with suggestopedia — related
-- No significant achievement difference between male and female students taught physics with computer-assisted Learning Together — a narrower finding that bears on this claim
-- No significant achievement difference between male and female students taught physics with computer-assisted STAD — related
-- Gender showed no significant difference in retention among students taught physics with computer-assisted STAD — related
 - [No significant gender differences in overall chemistry achievement or retention](no-gender-difference-achievement-retention.md) — related
 - [The authors argue blended learning could be used to close the gender gap in algebra achievement because male and female students achieved comparably under BL](bl-closes-gender-gap-algebra.md) — possibly the same claim (merge candidate)
 - [In this cohort, females scored significantly higher in Chinese, English, and Politics, whereas males outperformed females in Mathematics, Physics, Chemistry, Geography, and overall achievement](gender-gap-subject-grades-chinese-cohort.md) — reports the opposite

@@ -23,7 +23,7 @@ sources:
     title: "Naseer, F.; Khan, M. N.; Addas, A.; Awais, Q.; Ayub, N. (2025). Game Mechanics and Artificial Intelligence Personalization: A Framework for Adaptive Learning Systems. Educ. Sci. 15(3), 301. https://doi.org/10.3390/educsci15030301"
     author: Naseer, F.; Khan, M. N.; Addas, A.; Awais, Q.; Ayub, N.
     q: 3
-    i: 3
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -31,12 +31,12 @@ sources:
 # In an eight-week PSAU pilot, the adaptive gamified group outperformed the control group on post-test scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The experimental (adaptive + gamified) group's pre-to-post improvement significantly exceeded the control group's, per a significant time × group interaction. [→ Naseer 2025](#naseer-2025)
-`q3 i3` Pre-to-post knowledge gains showed a large effect in the experimental group (d ≈ 1.23) versus a noticeably smaller gain in the control group (d ≈ 0.81). [→ Naseer 2025 (2)](#naseer-2025-2)
+`q3 i?` Mean scores rose from 62.3% to 84.5% in the experimental group and from 61.9% to 78.8% in the control group; the printed d values (1.23 and 0.81) are within-group changes, and no between-group effect size is given. [→ Naseer 2025 (2)](#naseer-2025-2)
 
 ## Evidence
 
@@ -54,14 +54,14 @@ Repeated-measures ANOVA on pre/post-test scores from the eight-week two-group pi
 
 Naseer, F.; Khan, M. N.; Addas, A.; Awais, Q.; Ayub, N. (2025). Game Mechanics and Artificial Intelligence Personalization: A Framework for Adaptive Learning Systems. Educ. Sci. 15(3), 301. https://doi.org/10.3390/educsci15030301
 
-`q3 · i3` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 Cohen's d for the pre-to-post change in each group of the same pilot. The experimental group's d ≈ 1.23 is described as "a large effect for knowledge gains", while the control group's d ≈ 0.81 was "noticeably smaller than in the experimental condition".
 
 > "Experimental Group: d ≈ 1.23, reflecting a large effect for knowledge gains; Control Group: d ≈ 0.81, which was still a substantial gain, yet noticeably smaller than in the experimental condition."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: 185 ± 40 vs. 145 ± 30 minutes with 125 per group gives t of about 8.9, not 6.02; a rise from 62.3 (SD 7.1) to 84.5 (SD 6.5) is about three SDs, not d = 1.23; post-test means are given as 84.5/78.8 and later as 85.2/78.5.
 
 ## Related Claims
 - [The adaptive gamified group spent more time on task and completed more modules than the control group](adaptive-gamified-engagement-metrics-higher.md) — related

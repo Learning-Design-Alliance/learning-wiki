@@ -45,7 +45,7 @@ The review reports Jitendra and Hoff (1996) worked with three students with LD a
 
 
 ## Related Claims
-- [Explicit multiplication instruction outperformed constructivist and control instruction for students with LD](explicit-instruction-beats-constructivist-for-ld.md) — related
+- [Explicit multiplication instruction outperformed constructivist and control instruction for students with LD or behavior disorders](explicit-instruction-beats-constructivist-for-ld.md) — related
 - [Schema-broadening tutoring with mathematical equations improves word-problem outcomes for students at-risk for or with LD](schema-broadening-equations-tutoring.md) — related
 - [Schema-based instruction outperformed general-strategy instruction on word-problem measures](schema-based-instruction-outperforms-general-strategy.md) — related
 - [Students at-risk for or with LD perform significantly worse on word problems than peers without LD](ld-word-problem-difficulty.md) — related

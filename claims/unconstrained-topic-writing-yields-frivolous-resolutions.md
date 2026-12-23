@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Unconstrained topic writing produces frivolous resolutions that perpetuate non-argumentative practices
-description: Unconstrained topic writing produces frivolous resolutions that perpetuate non-argumentative practices
+title: "One debate educator argues that unregulated topic writing lets frivolous resolutions into parliamentary debate and perpetuates non-argumentative practices"
+description: "One debate educator argues that unregulated topic writing lets frivolous resolutions into parliamentary debate and perpetuates non-argumentative practices"
 id: unconstrained-topic-writing-yields-frivolous-resolutions
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Unconstrained topic writing produces frivolous resolutions that perpetuate non-argumentative practices
+# One debate educator argues that unregulated topic writing lets frivolous resolutions into parliamentary debate and perpetuates non-argumentative practices
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2` · `q1`
@@ -68,7 +68,6 @@ The author recounts a final round at a recent tournament where the resolution ab
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- Less experienced debate judges are more likely to be assigned to parliamentary debate — related
 - [In one informal tournament survey, coaches and students listed partly different strengths and weaknesses of parliamentary debate](survey-identifies-perceived-strengths-weaknesses-of-parliamentary-debate.md) — related
 - [CoI survey ratings reveal uneven presence profiles: course organization and exploration rated highest while most facilitation items and three cognitive-presence items (curiosity, reflection, testing and applying knowledge) rated below 4.0](coi-presence-uneven-profile-mba.md) — related
 - [Task topic (science vs debate) showed no statistically significant effect on conversation informativeness](task-topic-no-effect-informativeness.md) — related

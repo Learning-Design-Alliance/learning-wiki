@@ -47,5 +47,3 @@ Survey knowledge section: 11 true/false statements on ANZCOR CPR protocols. The 
 
 ## Related Claims
 - [Podiatrists with less than 10 years of clinical experience answered more CPR knowledge questions correctly than more experienced podiatrists](less-experienced-podiatrists-greater-cpr-knowledge.md) — related
-- 16% of surveyed podiatrists had performed CPR in an emergency, with half of those attempts successful — related
-- Nearly all surveyed New Zealand podiatrists (98%) self-estimate their CPR ability as effective or better — related

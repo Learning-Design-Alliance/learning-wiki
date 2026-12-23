@@ -17,7 +17,7 @@ sources:
 # Trainee-recommended enhancements to the blended BOPPPS–SPOC course
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Post-course open-ended feedback from the blended group yielded concrete design recommendations: 'These recommendations included augmenting interaction time during classes, extending the duration allocated for case analyses, incorporating unsuccessful case studies along with comprehensive analyses, and introducing additional simulated models to facilitate students’ practical application.' The recommendations target the online and offline phases of the BOPPPS–SPOC blended model and were offered by trainees who had completed the full course.
@@ -39,7 +39,6 @@ Post-course open-ended feedback from the blended group yielded concrete design r
 
 ## Claims
 
-- [Trainees in the blended BOPPPS–SPOC group reported high contentment with the teaching strategy](../claims/high-satisfaction-blended-boppps-spoc-training.md) [+W]
 - [Blended BOPPPS–SPOC training yielded higher post-training theoretical scores than traditional teaching for attending anesthesiologists](../claims/blended-boppps-spoc-higher-theoretical-scores.md) [+W]
 
 ## Related Patterns

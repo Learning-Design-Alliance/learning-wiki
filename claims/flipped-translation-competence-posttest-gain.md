@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A project-based flipped learning model raised translation competence test scores in a Business English Translation course over one 16-week semester
-description: A project-based flipped learning model raised translation competence test scores in a Business English Translation course over one 16-week semester
+title: "A class taught with a project-based flipped model averaged higher on a Business English translation test than a traditionally taught class after one 16-week semester (84.4 vs 79.8)"
+description: "A class taught with a project-based flipped model averaged higher on a Business English translation test than a traditionally taught class after one 16-week semester (84.4 vs 79.8)"
 id: flipped-translation-competence-posttest-gain
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# A project-based flipped learning model raised translation competence test scores in a Business English Translation course over one 16-week semester
+# A class taught with a project-based flipped model averaged higher on a Business English translation test than a traditionally taught class after one 16-week semester (84.4 vs 79.8)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After 16 weeks, the experimental class scored significantly higher than the control class on a Business English translation competence test (84.4 vs 79.8). [→ Deng 2018](#deng-2018)
+`q2 i?` After 16 weeks, the experimental class averaged higher than the control class on a Business English translation competence test (84.4 vs 79.8). The article calls the difference significant, but its printed means and SDs give t of about 1.7, not 3.456. [→ Deng 2018](#deng-2018)
 
 ## Evidence
 
@@ -37,16 +37,16 @@ Lijun Deng. (2018). The Project-Based Flipped Learning Model in Business English
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental post-test comparing two parallel classes (experimental n=32, control n=33) after a 16-week semester; the experimental class mean was 84.4 versus 79.8, and the article reports "The T value of -3.456 and the P value (.011<.05)". No effect size is printed.
+Quasi-experimental post-test comparing two parallel classes (experimental n=32, control n=33) after a 16-week semester; the experimental class mean was 84.4 versus 79.8, and the article reports "The T value of -3.456 and the P value (.011<.05)". That t cannot be reproduced from the printed SDs (8.716 and 12.364), which give about 1.7, so significance is uncertain. No effect size is printed.
 
 > "The T value of -3.456 and the P value (.011<.05) collaborately indicate that the difference in translation competence between the experimental class and control class is significantly greater after the implementation of the flipped learning model."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints t = -3.456 with p = .011 for 84.4 (SD 8.716, n = 32) against 79.8 (SD 12.364, n = 33); those figures give t of about 1.7 (p about .09), and a t of 3.456 would give p of about .001.
 
 ## Related Claims
 - [Students in the flipped project-based class rated their translation competence self-evaluation higher than control-class students](flipped-translation-self-evaluation-higher.md) — related
-- [Classroom participation was rated significantly higher in the flipped project-based class than in the control class](flipped-translation-classroom-participation-higher.md) — related
+- [Students in the flipped project-based class rated their classroom participation higher than students in the control class did](flipped-translation-classroom-participation-higher.md) — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Out-of-class motivation showed a smaller group difference but greater within-class spread in the flipped class, attributed to client versus translator roles](flipped-translation-out-of-class-motivation-mixed.md) — related
 - [Interviewed students in the flipped class reported strong interest and greater initiative, crediting checklists, role division and translation logs](flipped-translation-interview-engagement.md) — related

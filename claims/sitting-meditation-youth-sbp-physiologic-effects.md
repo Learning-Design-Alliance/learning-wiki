@@ -47,4 +47,3 @@ Systematic review of 5 physiologic-outcome studies (31% of the 16 reviewed), all
 
 ## Related Claims
 - [Sitting meditation significantly reduced anxiety in 5 of 7 reviewed youth studies, with median psychosocial/behavioral effect sizes of 0.27 to 0.70](sitting-meditation-youth-anxiety-psychosocial-effects.md) — related
-- Youth meditation effect sizes are slightly smaller than those reported in adult samples, with both typically yielding small-to-medium effects — related

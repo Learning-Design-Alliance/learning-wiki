@@ -46,4 +46,4 @@ The review reports, citing Shibley and Zimmaro (2002), a study in which students
 
 ## Related Claims
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — related
-- [Affective outcomes of virtual-laboratory modalities are divided and interact with learners' initial attitude profiles](affective-outcomes-divided-moderated-by-attitudes.md) — related
+- [Affective results for virtual-laboratory modalities are divided, and learners' initial attitude profiles interact with their conceptual gains from immersive VR](affective-outcomes-divided-moderated-by-attitudes.md) — related

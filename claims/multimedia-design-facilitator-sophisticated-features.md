@@ -65,13 +65,11 @@ The review reports, citing one included study, that "e-modules with more sophist
 
 
 ## Related Claims
-- A scoping review identified 48 studies of technology-based teaching for health students' stroke clinical skills, most published recently and of lower methodological quality — a broader claim this one bears on
 - [Content analysis identified four facilitatory features of technology-based teaching: delivery mode, multimedia design, clinical skill practice, and interaction or feedback](four-facilitatory-features-tech-stroke-teaching.md) — a broader claim this one bears on
 - [Emotional design features are implemented inconsistently within and between studies, especially in visual sophistication and anthropomorphic elements](emotional-design-implementation-heterogeneity.md) — related
 - [Visual sophistication of emotional design materials varies substantially and may act as a boundary condition for emotional design effects](design-sophistication-boundary-condition.md) — related
 - [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](voice-media-outperform-picture-text-overall.md) — related
 - [Interactive online modules and videos are the most commonly used enabling technologies in asynchronous e-learning for clinical nurses](interactive-modules-videos-most-common-enabling-technologies-nurses.md) — related
-- CD-group learners perceived the interactive multimedia CD module as a whole as more effective than face-to-face teaching, print, and online learning — related
 - [Multimedia materials alone are insufficient: attitude changes required interactivity and hands-on use](interactivity-hands-on-required-attitude-change.md) — related
 - [Text story modules were rated the most helpful content type in WeChat literature articles, ahead of pictures and audio-video](wechat-text-story-most-helpful-module.md) — related
 - [Nurse Mentor Supervisors found the Super Divya animated video module entertaining, innovative, and relatable, with a storyline that maintained interest](nms-found-super-divya-entertaining-relatable.md) — related

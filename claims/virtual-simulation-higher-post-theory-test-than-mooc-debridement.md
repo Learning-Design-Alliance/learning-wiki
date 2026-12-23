@@ -45,7 +45,6 @@ Quasi-experimental comparison of 135 third-year clinical medicine students taugh
 
 
 ## Related Claims
-- No statistically significant difference in pre-course theoretical test scores between the virtual simulation and MOOC groups — related
 - [Teacher-rated debridement animal experiment reports scored higher for the virtual simulation group than the MOOC group](virtual-simulation-higher-lab-report-ratings.md) — related
 - [Students taught with the virtual simulation platform reported higher satisfaction with learning outcomes across all surveyed items than MOOC students](virtual-simulation-higher-satisfaction-than-mooc.md) — related
 - [Debridement operation time was significantly shorter for students taught with the virtual simulation platform than with a MOOC](virtual-simulation-shorter-debridement-operation-time.md) — related

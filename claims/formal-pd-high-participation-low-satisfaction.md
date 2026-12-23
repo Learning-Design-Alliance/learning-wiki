@@ -48,14 +48,6 @@ Nationally representative online survey of 856 U.S. K-12 teachers asked about pa
 
 ## Related Claims
 - [Most teachers participate in informal professional development activities, which generate more satisfaction than formal in-service days](informal-pd-more-satisfying-than-in-service.md) — a narrower finding that bears on this claim
-- American public education spends $18 billion annually on professional development, yet only 29 percent of teachers are highly satisfied with formal learning opportunities — a narrower finding that bears on this claim
-- Schools provided staff minimal formal SDM training: only 54.6% of staff participated, 58.8% of classroom teachers were non-participants, and most trainees received 8 hours or less — related
-- In a National Staff Development Council survey, over 90 percent of teachers reported recent PD but only 59 percent found content-related PD useful — related
-- Substantial professional development (an average of 49 hours) is associated with a boost to student achievement of about 21 percentile points, per a report the paper cites — related
-- Only 36 percent of students had teachers reporting at least 8 hours of behavior-management professional development over three years, versus 81 percent for reading and language arts — related
 - [Program dosage was low for many participants: nearly half of Talent Search participants received 10 or fewer hours of services a year](talent-search-low-dosage-half-participants.md) — related
-- Most parents of first and second graders report general satisfaction with their school's family engagement, but teachers want more time and professional development — related
-- Teacher satisfaction is influenced more by school culture than by student demographics — related
 - [Teachers comply well with MBSR training and report high satisfaction, though they view it as unsuitable as a universal requirement](mbsr-teacher-compliance-satisfaction.md) — related
-- Treatment teachers received substantially more literacy-focused professional development than control teachers (total PD difference 61.39 hours, ES = 0.77) — related
 - [Practitioners already undertake substantial CPC hours and consider 21–40 hours per annum adequate](cpc-hours-completed-and-preferred.md) — related

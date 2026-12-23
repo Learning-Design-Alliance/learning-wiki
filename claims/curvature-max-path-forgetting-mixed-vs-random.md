@@ -45,5 +45,3 @@ Numerical experiments summarized in Table 1: mean max-minus-min forgetting chang
 
 
 ## Related Claims
-- With true task distances, the maximum-sum path through task space reduces forgetting relative to the minimum-sum path, though neither differs significantly from a random path — related
-- The effect of task ordering on forgetting decreases as the number of tasks in the sequence grows — related

@@ -48,4 +48,3 @@ Leave-one-block-out cross-validated model comparison (elpd via the loo package) 
 ## Related Claims
 - [Simulated data show a double dissociation: early-trial reveal effects arise only from non-informed advice-taking, while outcome-dependent coherence repetition arises only from informed advice-taking](double-dissociation-advice-signatures.md) — related
 - [Estimated parameters indicate simultaneous reliance on individual learning (ω ≈ 0.70) and a fixed non-informed bias to follow advice (φ ≈ 0.2)](parameters-individual-and-advice-bias.md) — related
-- Mentalizing-network regions (TPJ, STS, dmPFC, MTG) signal social prediction errors beyond ToM tasks — related

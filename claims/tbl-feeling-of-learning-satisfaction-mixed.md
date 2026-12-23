@@ -67,14 +67,12 @@ Umbrella review synthesis: three reviews (13%) reported on student preferences f
 
 - [Most studies report positive student satisfaction with TBL in clinical disciplines, but firm conclusions are limited by uncontrolled designs](tbl-clinical-student-satisfaction-positive-limited-comparators.md) — related
 - [Faculty experience an initial workload increase with TBL but generally hold positive attitudes, while faculty development is limited](tbl-faculty-workload-development-limited.md) — related
-- [PBL is associated with improved trainee satisfaction in PGME (8 of 12 reaction studies reported high satisfaction)](pbl-improves-resident-satisfaction.md) — related
 - [Two controlled studies found significantly higher examination scores and satisfaction in TBL groups compared with traditional lecture-based instruction](tbl-exam-scores-higher-than-lecture-two-studies.md) — a narrower finding that bears on this claim
 - [Students in TBL groups report higher satisfaction than students in LBL groups](tbl-higher-student-satisfaction-neurology.md) — possibly the same claim (merge candidate)
 - [Most reviewed studies found active learning improved satisfaction and knowledge acquisition and was superior to traditional lectures](active-learning-superior-lectures-dental-classroom.md) — related
 - [Students' self-rated attitudes toward team-based learning rose significantly from pre-test to post-test after a TBL course, except satisfaction with group member evaluation, in one uncontrolled pre-post study](tbl-improves-teamwork-attitudes-except-peer-assessment.md) — related
 - [Students report positive accountability, preference for TBL over lectures, and satisfaction on the TBL-SAI after the course](tbl-sai-positive-student-assessment.md) — possibly the same claim (merge candidate)
 - [Student preference for TBL over traditional lectures improved significantly after the intervention but remained one of the lowest-rated survey items](tbl-preference-improved-but-still-low.md) — related
-- Most Extensive-section students report positive attitudes toward the active-learning pedagogies and judge the preparation workload worthwhile — related
 - [Teachers reported a higher class-preparation workload under TBL but a more active classroom atmosphere and positive attitudes toward TBL](tbl-teacher-workload-and-attitudes.md) — a narrower finding that bears on this claim
 - [TBL is associated with higher student satisfaction among Iranian medical sciences students, and attitudes toward TBL correlate with teamwork and academic performance](tbl-iran-higher-student-satisfaction.md) — a narrower finding that bears on this claim
 - [TBL's effect on student motivation is context-dependent: high motivation in one study, no significant change in motivation toward science learning in another](tbl-iran-motivation-effects-context-dependent.md) — related

@@ -43,7 +43,7 @@ Meta-analysis of 8 studies involving 1137 students reporting satisfaction with i
 > "Compared with LBL, a higher proportion of participants felt that the PBL method had a greater influence on improving their thinking ability (74.0% in the PBL group vs 56.9% in the LBL group, RR = 1.42, 95% CI [1.19, 1.69], P < .0001, I2 = 83%)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The subgroup effects printed for examination scores (SMD = 15.91 for nursing students, 8.10 for studies over 200 students) are not credible as standardized mean differences and suggest standard errors were entered as standard deviations; this undermines the pooled examination SMD of 2.03, which neither claim here uses.
 
 ## Related Claims
 - [Students report higher satisfaction with PBL-CBL teaching than with LBL in orthopedic education](pbl-cbl-higher-teaching-satisfaction.md) — related
@@ -55,7 +55,7 @@ Meta-analysis of 8 studies involving 1137 students reporting satisfaction with i
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related
 - [Student satisfaction does not differ between PBL and LBL (pooled RR 1.18, CI crossing 1)](pbl-lbl-satisfaction-no-difference.md) — related
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — a broader claim this one bears on
-- [TBL develops more students' learning enthusiasm than LBL according to student questionnaires](tbl-increases-learning-enthusiasm-questionnaires.md) — related
+- [More TBL than LBL students report that their pedagogy greatly developed their learning enthusiasm](tbl-increases-learning-enthusiasm-questionnaires.md) — related
 - [AI-assisted peer teaching increases student engagement and satisfaction](ai-assisted-peer-teaching-engagement-satisfaction.md) — related
 - [Sim + LBL students reported greater satisfaction, perceived learning outcomes, and core-competency gains than LBL students](sim-lbl-greater-satisfaction-engagement-competency.md) — related
 - [Fifth-year hospital pharmacy students reported higher critical thinking and presentation skill gains than 3rd-year cardiovascular pharmacology students](journal-club-gains-vary-by-academic-year.md) — related

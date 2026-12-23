@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The intervention showed no effects on measures assessing epistemic beliefs and a number of motivational outcomes
-description: The intervention showed no effects on measures assessing epistemic beliefs and a number of motivational outcomes
+title: "A citizen science soil course had no significant effect on elementary students' beliefs about the source of scientific knowledge or on any of nine motivation measures"
+description: "A citizen science soil course had no significant effect on elementary students' beliefs about the source of scientific knowledge or on any of nine motivation measures"
 id: cs-intervention-no-motivational-effects
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# The intervention showed no effects on measures assessing epistemic beliefs and a number of motivational outcomes
+# A citizen science soil course had no significant effect on elementary students' beliefs about the source of scientific knowledge or on any of nine motivation measures
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i?` No effects were found on a number of motivational outcomes, consistent with the authors' note that high initial interest may produce ceiling effects. [→ Lange 2026](#lange-2026)
+`q4 i?` No significant effects were found on nine motivational outcomes (B from −0.53 to 0.25, adjusted p ≥ .079); the authors note that high baseline scores may have produced ceiling effects. [→ Lange 2026](#lange-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Lange, J. M., Schiefer, J., Garrecht, C., Kleinhansl, M., Seitz, S., Scholten, T
 
 `q4 · i?` · `causal · r3`
 
-The article reports that in the N = 98 multisite RCT, "No effects were found for a measure assessing epistemic beliefs as well as a number of motivational outcomes"; the detailed per-scale motivation regression results appear in Table 4, which lies beyond the text supplied here, so no per-scale statistics are reported.
+The article reports that in the N = 98 multisite RCT, "No effects were found for a measure assessing epistemic beliefs as well as a number of motivational outcomes"; none of the nine self-report motivation scales in Tables 4 and 5 differed significantly after adjustment (for example interest in science B = −0.19, p = .201; science identity B = 0.25, p = .079).
 
 > "No effects were found for a measure assessing epistemic beliefs as well as a number of motivational outcomes."
 

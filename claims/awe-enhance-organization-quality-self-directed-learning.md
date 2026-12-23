@@ -44,7 +44,7 @@ Thematic synthesis within the same systematic review of 50 empirical studies (20
 > "Additionally, the review examines that AWE tools can enhance the organization of writing, overall writing quality, while also encouraging self-directed learning."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review gives its sample as 50 studies (abstract, methods) and 60 studies (findings), and says effect sizes were computed but prints none.
 
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it

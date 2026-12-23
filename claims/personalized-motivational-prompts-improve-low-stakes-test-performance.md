@@ -46,6 +46,3 @@ Quasi-experimental study assigning four intact 100-level general education cours
 
 
 ## Related Claims
-- Motivational prompts did not significantly affect critical thinking subscores on the low-stakes test — related
-- Motivational prompts did not significantly affect self-reported effort or importance on the Student Opinion Scale — related
-- Assessment does not have to be high-stakes to motivate students to perform — a broader claim this one bears on

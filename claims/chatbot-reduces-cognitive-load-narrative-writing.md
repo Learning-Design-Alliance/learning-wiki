@@ -49,4 +49,3 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Fourth-graders taught narrative writing with a deep learning-based chatbot scored higher on narrative writing literacy than peers taught conventionally](chatbot-improves-narrative-writing-literacy-elementary.md) — related
 - [Chatbot-assisted groups showed larger descriptive score gains and more consistent posttest performance than conventional-instruction groups](chatbot-group-descriptive-gains-consistency.md) — related
 - [ADA use shows a modest non-significant tendency toward increased intrinsic and extrinsic cognitive load, contrary to prior chatbot research](ada-cognitive-load-slightly-increased-non-significant.md) — reports the opposite
-- Chatbot-assisted narrative writing increased student motivation and engagement and reduced affective barriers — related

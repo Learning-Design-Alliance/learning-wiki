@@ -45,7 +45,6 @@ Controlled experiment with 70 first-year master's students (35 experimental, 35 
 
 
 ## Related Claims
-- Experimental and control groups were statistically equal in communicative tolerance before the intervention (χ2 = 0.136 < 5.991) — related
 - [In conversation with their instructor, future teachers who built didactic chatbots said the chatbots can change communication speed, argument emotionality and feedback intensity](chatbots-change-communication-style-features.md) — related
 - [The share of future teachers self-rated at the high communicative-tolerance level rose from 11% to 43% in a chatbot-design group and stayed at 14% in the control group](high-tolerance-level-gain-experimental-group.md) — a narrower finding that bears on this claim
 - [Trainee teachers of gifted children who designed didactic chatbots rated their emotional intelligence higher afterwards than a comparison group doing other digital activities](chatbot-designing-raises-teacher-emotional-intelligence.md) — related

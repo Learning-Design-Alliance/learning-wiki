@@ -72,4 +72,3 @@ SUS item-level results from the post-intervention questionnaire in the same feas
 - [Students rated the automated testing station very positively, with mean scores of 5.3/6 for instructional organisation and 5.0/6 for usability](students-rate-automated-bls-testing-positively.md) — related
 - [First-year medical students rated the VR BLS module highly usable, with 96% wanting to use it more frequently](vr-bls-high-system-usability.md) — related
 - [Feasibility of MDSL drew relatively passive or mixed student responses, with a third agreeing preparation was laborious](mdsl-feasibility-perceptions-mixed.md) — related
-- Graduate students reported positive user experience and usability of VR for OSH learning, with most adapting quickly — a narrower finding that bears on this claim

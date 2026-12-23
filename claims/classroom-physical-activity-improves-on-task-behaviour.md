@@ -43,7 +43,7 @@ Random-effects meta-analysis in Review Manager of 4 studies with separate compar
 > "Results from the 4 included studies show classroom-based physical activity had a positive effect on improving on-task behaviour and reducing off-task behaviour (standardised mean difference = 0.60 (95% CI: 0.20,1.00))"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed intervals cannot be right: SMD = -1.13 (95% CI -0.72 to 0.46) for national standardised tests lies outside its own interval; the lower limit for progress monitoring tools is 0.22 in the abstract and -0.22 in the results; the lower limit for physical activity is -1.15 in the abstract and -0.15 in the results; and the passive-break coefficient B = 0.27 is printed with an interval of -0.35 to -0.18. The claims use the results-section values.
 
 ## Related Claims
 - [Physically active classrooms produce a small improvement in academic performance compared with traditional sedentary classrooms](active-classrooms-small-academic-gain.md) — related

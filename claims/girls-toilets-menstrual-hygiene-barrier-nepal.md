@@ -53,4 +53,3 @@ Narrative review citing CERID (2012) on water, sanitation and hygiene in Nepales
 - [Perceived pain relief is associated with less menstruation-related school absence, while use of effective pain management strategies shows no evidence of association with absenteeism.](pain-relief-associated-less-menstruation-absence.md) — related
 - [Qualitative interviews suggest menstrual pain hinders school engagement, leading to reduced class attendance and participation, and that education sessions dispel misconceptions and increase confidence.](qualitative-pain-hinders-engagement-misconceptions.md) — related
 - [Severe menstrual pain in adolescence is associated with more school absence, including persistent absence](menstrual-pain-school-absence-alspac.md) — related
-- The association between menstrual pain and school absence differed by oral contraceptive use, though without statistical evidence of interaction — related

@@ -41,7 +41,7 @@ The article reports that "the greatest improvements were observed in students' a
 > "The greatest improvements were observed in students' ability to formulate mathematical problems and engage in mathematical reasoning."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: the abstract gives p < 0.001 for the main posttest contrast but the Results give t(41) = 2.70, p = 0.010; r = 0.73 with n = 60 cannot have p = 0.003; and the four equally weighted posttest process scores average 87.4% and 73.2%, not the reported totals of 82.0% and 70.0%.
 
 ## Related Claims
 - [Students' formulating difficulties concentrate in transforming real-life situations into mathematical structures, identifying relationships and variables, and constructing representations](formulating-is-hardest-literacy-process.md) — related

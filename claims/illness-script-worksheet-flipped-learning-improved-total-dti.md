@@ -46,7 +46,6 @@ Dependent t-tests on 36 second-year medical students' pre- and post-DTI scores i
 
 ## Related Claims
 - [Flexibility in thinking scores rose significantly from pre-test to post-test, while structure in memory subscale scores did not change significantly, in one group with no comparison group](ft-improved-sm-did-not-illness-script-flipped.md) — related
-- Students rated the flipped illness script worksheet course positively overall (3.11 of 4), valuing peer learning and reasoning gains but citing time constraints — related
 - [Both high and low baseline-ability groups improved significantly, with larger raw gains in the low group but no statistically significant between-group difference](low-group-gained-more-than-high-group-dti.md) — a narrower finding that bears on this claim
 - [Preclinical medical students responded positively to case-based flipped learning with illness script worksheets, rating it effective for clinical reasoning development](preclinical-students-positive-response-flipped-clinical-reasoning.md) — related
 - [Embedding illness script worksheets and collaborative learning in flipped learning allowed one facilitator to oversee multiple student groups efficiently](flipped-format-enables-one-facilitator-multiple-groups.md) — related

@@ -49,8 +49,6 @@ Entry 390 summarizes Terman, Lyman, Ordahl, Galbreath and Talbert's 1916 Journal
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- The reviewer judges Goddard's book an optimistic, clear popular account that exaggerates intelligence's influence and omits technical questions such as IQ validity — related
-- The reviewed intelligence-testing book omits technical questions such as the validity of the Intelligence Quotient and presents testing results optimistically — related
 - [Terman and Knollin indicate the Stanford revision is more accurate than the Vineland revision in estimating dullness, borderlinity and feeble-mindedness.](stanford-revision-more-accurate-than-vineland-for-borderlinity.md) — related
 - [Applying the Stanford revision to selected children in four California cities, Williams classified 32% feeble-minded, 20% borderline, 22% dull normal, and 26% normal or superior.](williams-stanford-revision-four-california-cities-classification.md) — related
 - [In Goddard's Vineland examination of 1547 pupils, only about half of mentally over-age and under-age pupils show corresponding advancement or retardation in school grading](goddard-binet-mental-age-vs-pedagogical-age.md) — related

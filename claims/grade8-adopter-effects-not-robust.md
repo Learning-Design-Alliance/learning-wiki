@@ -46,4 +46,3 @@ Sensitivity analysis based on the Rambachan and Roth robust inference framework 
 
 ## Related Claims
 - [The share of students earning at least an A rises in more susceptible courses after ChatGPT under the preferred bound, but the shift fails parallel trends and is read as descriptive, not causal](at-least-a-share-increase-unstable-genai.md) — related
-- Placebo tests and specification checks support the mathematics finding: only the 2022 departure from trend is substantial, and results are robust to controls, quadratic trends, and weighting — related

@@ -34,4 +34,4 @@ A researcher-developed set of survey-derived indices created by Gordon P. Ramsey
 
 ## Key Sources
 - Gordon P. Ramsey, Melissa M. Nemeth and David Haberkorn. (2013). Physics Pedagogy and Assessment in Secondary Schools in the U.S. arXiv preprint. https://arxiv.org/abs/1305.4576
-- Cardoso, George C. (2016). Método para medição de uniformidade de engajamento de alunos: medindo antes e depois da introdução de exercícios com planilhas gráficas. Universidade de São Paulo/FFCLRP/Departamento de Física. https://scholar.google.com/scholar?q=Cardoso+M%C3%A9todo+para+medi%C3%A7%C3%A3o+de+uniformidade+de+engajamento+de+alunos
+- Cardoso, G. C. (2016). Method to study student engagement uniformity in a classroom. arXiv. [doi:10.48550/arXiv.1611.03448](https://doi.org/10.48550/arXiv.1611.03448)

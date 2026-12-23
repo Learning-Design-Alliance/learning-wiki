@@ -46,4 +46,3 @@ Build-cost accounting for the 2017 Merrimack College Mobile Lightboard, reported
 
 ## Related Claims
 - [Scaling the Duke lightboard design down from a 6-foot to a 5-foot pane made the board easier for one person to move and maneuver in small office spaces](scaled-down-pane-office-mobility.md) — a narrower finding that bears on this claim
-- Replacing PWM dimmers with DC buck converters eliminates video banding and enables fine, repeatable illumination control on a lightboard — related

@@ -46,7 +46,7 @@ Meta-analysis pooling experimental studies of PjBL effects on English language p
 
 ## Related Claims
 - [The effect of project-based learning on English proficiency is moderated by developmental stage](pjbl-effect-moderated-by-developmental-stage.md) — a narrower finding that bears on this claim
-- [The effect of project-based learning on English proficiency differs significantly by level of education](pjbl-effect-moderated-by-education-level.md) — related
+- [The effect of project-based learning on English proficiency was larger in secondary school studies (d = 1.29) than in college studies (d = 0.37)](pjbl-effect-moderated-by-education-level.md) — related
 - [The effect of project-based learning on English proficiency is moderated by geographic region](pjbl-effect-moderated-by-geographic-region.md) — related
 - [The effect of project-based learning on English proficiency differs by type of language proficiency (reading, speaking, writing)](pjbl-effect-moderated-by-language-skill-type.md) — a narrower finding that bears on this claim
 - [The effect of project-based learning on English proficiency differs by learners' level of proficiency](pjbl-effect-moderated-by-proficiency-level.md) — a narrower finding that bears on this claim

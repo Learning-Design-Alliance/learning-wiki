@@ -84,7 +84,4 @@ Table 2 row for proximal ureteral stones: 23 (50) first-group vs 5 (33) second-g
 
 ## Related Claims
 - [Urologists trained systematically in endoscopy from the start of specialization achieve significantly higher ureterorenoscopy success rates than operators who learned endoscopy later in their careers](early-endoscopy-training-higher-ureterorenoscopy-success.md) — a broader claim this one bears on
-- Stone position is strongly associated with ureterorenoscopy success, with complete removal rates declining from distal to proximal ureter — related
-- Success rates improved over the study years for later-trained operators only for middle ureteral stones, while early-trained operators did not significantly improve — related
 - [Early-trained operators successfully removed significantly larger ureteral stones than later-trained operators](early-trained-operators-removed-larger-stones.md) — related
-- Operator training group, stone position, and stone size are independent predictors of ureterorenoscopy success in multiple logistic regression — related

@@ -46,8 +46,6 @@ This is the authors' interpretation of student responses during the first CDIO-I
 
 
 ## Related Claims
-- [Sheridan implemented a first-year CDIO-ILB integrating a design course with programming and physics courses, run as twelve three-student design teams choosing among three projects](first-year-cdio-ilb-twelve-teams-three-projects.md) — related
 - [Most students report that the MDT-CDIO model enhances interdisciplinary collaboration and clinical reasoning skills](mdt-cdio-students-report-enhanced-collaboration-reasoning.md) — related
-- [Weekly faculty meetings throughout fall 2019 were used to prepare the first CDIO-ILB, refining curriculum mapping, evaluation plans, rubrics, group-size schemes, and project scope](weekly-faculty-meetings-ilb-preparation.md) — related
 - [Teaching programs such as hands-on creation, experimental verification, and process participation are exceptionally effective at enhancing student innovation ability](robotics-teaching-programs-innovation-effect.md) — a broader claim this one bears on
 - [The CDIO approach is complementary to and extends PBL implementation in engineering programs](cdio-complementary-extends-pbl-implementation.md) — related

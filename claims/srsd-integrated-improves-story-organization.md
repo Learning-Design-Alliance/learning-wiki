@@ -49,6 +49,6 @@ Organization contrasts in the multilevel analysis; posttest and maintenance cont
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Both SRSD conditions improved written expression over the control group, but the integrated program did not significantly exceed the writing-only comparison program](srsd-improves-written-expression-vs-control-not-comparison.md) — related
+- [Both SRSD conditions improved written expression over the control group, and the integrated program's gains exceeded the writing-only program's at posttest and maintenance but not at midpoint](srsd-improves-written-expression-vs-control-not-comparison.md) — related
 - [Integrated-program gains in story structure and writing-strategy knowledge held over the control group throughout but were matched or surpassed by the writing-only comparison group at posttest and maintenance](structure-writing-strategy-knowledge-crossover.md) — related
 - [Content, story length, and theme were the writing measures least responsive to the integrated program relative to the active comparison condition](content-length-theme-least-responsive.md) — related

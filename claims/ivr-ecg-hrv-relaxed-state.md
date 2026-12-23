@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Heart rate rises significantly under mental low demand; the mental high effect fails Bonferroni correction, possibly masked by reduced physical activity](heart-rate-mental-demand-ivr-partially-masked.md) — related
-- [A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure](relaxation-video-restores-baseline-arousal.md) — related
+- [Self-rated arousal changed over each VR exposure and was back at its earlier level after a five-minute nature video, with no comparison without the video](relaxation-video-restores-baseline-arousal.md) — related
 - [Heart rate decreased across the 20-minute VR learning session while blood pressure remained stable, indicating the session was well tolerated](hr-decreased-stable-bp-vr-session.md) — related
 - [During relaxation training, DeLight biofeedback lowered heart rate and skin conductance responses to baseline levels while graphic biofeedback did not](delight-lower-hr-and-arousal-than-graphic.md) — related
 - [Heart rate did not differ between VR and 2D video groups, but skin conductance responses were significantly more frequent in the 2D video group](scr-higher-in-2d-video-group-hr-no-difference.md) — related

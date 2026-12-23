@@ -40,7 +40,7 @@ ANCOVA of AGQ posttest social reinforcement goals with pretest as covariate (Tab
 > "F2 F2. Social reinforcement goals 1506.631 1 1506.631 143.065 <0.001 0.245 Intervention groups 38.557 1 38.557 3.661 0.056 0.008 Error 4633.671 440 10.531"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints the same t (7.558) for the learning-goals change in both groups, though the mean changes (+1.51 and −1.12), group sizes and effect sizes (0.32 and 0.22) differ, so one is probably a copying error. Table 2 also has 121 control students against 187 enrolled, with no explanation.
 
 ## Related Claims
 - [The SEM-based intervention produced no significant improvements over direct instruction in cognitive reappraisal or normative adjustment](sem-no-gains-cognitive-reappraisal-normative-adjustment.md) — related

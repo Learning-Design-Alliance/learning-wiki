@@ -62,6 +62,7 @@ The authors coded each outcome for depth (surface, content-specific, against dee
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printing errors in the transfer result: the far-transfer standard error is printed as -0.002, which is impossible, and the counts (near N = 197, far N = 1,385) contradict the statement that there were few far-transfer effects, so they look swapped. The claims quote neither figure.
 
 A course aiming at understanding or transfer cannot take the headline effects of these techniques at face value. Only 109 of 1,619 effects measured deep outcomes, so the evidence for deep learning is thin rather than negative.
 

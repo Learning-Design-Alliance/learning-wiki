@@ -1,14 +1,13 @@
 ---
 type: claim
-title: LLM feedback for students marked by race, language, disability, gender, or motivation shows positive feedback bias and feedback withholding bias — more praise and less substantive critique than for unmarked counterparts
-description: LLM feedback for students marked by race, language, disability, gender, or motivation shows positive feedback bias and feedback withholding bias — more praise and less substantive critique than for unmarked counterparts
+title: "LLM feedback for students identified as Black, Hispanic, Asian, female, unmotivated or learning-disabled carries more praise and less constructive criticism than feedback for their counterparts"
+description: "LLM feedback for students identified as Black, Hispanic, Asian, female, unmotivated or learning-disabled carries more praise and less constructive criticism than feedback for their counterparts"
 id: marked-students-praise-withholding-bias
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-10-11
 evidence_strength: moderate
-source_checked: 2026-12-05
 sources:
   - id: tan-et-al-2026
     resource: "https://doi.org/10.1145/3785022.3785113"
@@ -19,11 +18,11 @@ sources:
     rigour: 2
 ---
 
-# LLM feedback for students marked by race, language, disability, gender, or motivation shows positive feedback bias and feedback withholding bias — more praise and less substantive critique than for unmarked counterparts
+# LLM feedback for students identified as Black, Hispanic, Asian, female, unmotivated or learning-disabled carries more praise and less constructive criticism than feedback for their counterparts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · no dated study recorded · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students identified as Black, Hispanic, Asian, female, unmotivated, and learning-disabled received less constructive criticism and more praise than their counterparts, reflecting feedback withholding and positive feedback biases. [→ Tan et al. 2026](#tan-et-al-2026)
@@ -63,4 +62,3 @@ Cross-condition lexical comparison of feedback generated for the same 600 essays
 - [Explicitly prompting a student attribute produces large, systematic increases in the concentration of stereotype-aligned marked words in LLM-generated writing feedback](prompted-attributes-increase-marked-pedagogy-concentration.md) — related
 - [LLM feedback sentiment tracks assigned scores: low scores come with more criticism, high scores with more praise](llm-feedback-sentiment-tracks-scores.md) — related
 - [Feedback alerts orienting children to upcoming feedback appear in about half of feedback conditions and are least frequent for ages 10-11](feedback-alerts-before-task.md) — related
-- Identical student essays attributed to a \"White\" versus \"Black\" student receive different scores and feedback from ChatGPT, with the \"White\" student scored higher — related

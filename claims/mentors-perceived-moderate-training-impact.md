@@ -61,5 +61,4 @@ Same post-test perceived-impact questionnaire, overall-program score. The articl
 
 ## Related Claims
 - [Teachers and schools are positively affected by PRiSE participation across eight areas, including knowledge, confidence, pedagogy, and university relationships](prise-teacher-school-impacts.md) — related
-- [Attendees rate the streamlined train-the-trainer workshop highly satisfactory](ft-workshop-satisfaction-ratings.md) — related
 - [Students perceived the mentoring program as strongly impacting their integral formation, most often naming self-awareness, self-acceptance and search for meaning in life as most developed](ufv-mentoring-student-perceived-impact-interviews.md) — related

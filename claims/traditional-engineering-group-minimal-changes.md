@@ -45,5 +45,4 @@ Qualitative pre/post drawing comparison for eight consenting students in the Tra
 
 
 ## Related Claims
-- Non-Engineering control group showed only minor drawing changes, with two students changing their engineer depiction and three indicating HSS connections — related
 - [First-year students in the integrative 'Water Module' course showed changes in all four Draw-an-Engineer-Test themes, unlike both control groups](water-module-changes-all-four-daet-themes.md) — related

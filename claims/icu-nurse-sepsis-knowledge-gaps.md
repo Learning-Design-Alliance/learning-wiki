@@ -53,5 +53,4 @@ Descriptive analysis of the survey's Sepsis Knowledge Assessment Tool (single/mu
 - [Ward type did not differentiate general knowledge (p=0.993), but medical-ward nurses scored higher on basic concepts (p=0.031)](ward-type-null-general-knowledge-medical-ward-area-advantage.md) — related
 - [Acute-care nurses (ED/UCC, ICU/HDU) demonstrate significantly higher sepsis knowledge than general ward nurses](acute-care-nurses-higher-sepsis-knowledge.md) — related
 - [Presence of a sepsis screening tool showed no significant association with nurses' knowledge or confidence](screening-tool-no-knowledge-confidence-link.md) — related
-- Most ICU nurses believe early sepsis detection saves lives and that their care can improve sepsis outcomes — related
 - [Perceived barriers and facilitators differ between sepsis recognition and sepsis management](recognition-vs-management-barriers.md) — related

@@ -49,4 +49,3 @@ Participants' impressions of tissue similarity and educational merit were collec
 - [Most participants rated the porcine stomach model as having higher tissue and physiologic fidelity than the towel uterus model](porcine-stomach-fidelity-beats-towel-uterus.md) — related
 - [Trainees rated fresh-frozen body donors significantly superior to live porcine models for port placement and anatomy realism, while rating the porcine model better on tissue quality, air leak and odour](ffbd-vs-porcine-mixed-preferences.md) — related
 - [Compared with a biological tissue model, the 3D-printed model showed less dissection sensitivity but higher anatomical representation and easier reuse](hernia-model-vs-biological-model-tradeoff.md) — related
-- The TuThor porcine heart-lung trainer box was rated suitable and realistic by most participants at hands-on courses — related

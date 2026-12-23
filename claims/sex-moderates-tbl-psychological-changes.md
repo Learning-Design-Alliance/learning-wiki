@@ -65,7 +65,7 @@ ANCOVA covariate analysis: project mark (p = 0.392–0.922) and the three transv
 Problems in the article itself, found on checking this page against it: The effect sizes printed for the self-rated competences cannot be right as Cohen's d: d = 0.81 for scientific search is printed with t = -1.96, p = 0.049, and d = 0.59 for audiovisual material with t = -1.79, p = 0.083, where 68 paired observations give about 0.24 and 0.22. The printed figures look like standard deviations of the difference.
 
 ## Related Claims
-- [Only previous transversal competences influenced pre-to-post changes, favoring students with greater awareness of digitally supported tools and bibliographic searches](transversal-competences-covariate-favors-gains.md) — reports the opposite
+- [Only self-rated previous transversal competences were related to the pre-to-post changes, in favor of students reporting greater awareness of digitally supported tools and bibliographic searches](transversal-competences-covariate-favors-gains.md) — reports the opposite
 - [The program improved autonomy, relatedness and the psychological mediators index, but not competence](active-values-improved-bpn-except-competence.md) — related
 - [Self-determination theory needs of competence, relatedness, and autonomy drive participants' motivation to engage in DBER](sdt-needs-drive-dber-motivation.md) — related
 - [Satisfaction of basic psychological needs is positively associated with autonomous motivation, with competence the strongest predictor](basic-needs-satisfaction-autonomous-motivation.md) — related

@@ -45,7 +45,6 @@ In the 3 (prime) × 2 (ToM: undeveloped n = 145, well-developed n = 94) ANCOVA w
 
 
 ## Related Claims
-- Material entitlement correlates positively with Theory of Mind in preschoolers — related
 - [Self-esteem enhancement does not reduce preschoolers' material entitlement](self-esteem-prime-no-effect-material-entitlement.md) — related
 - [Inducing high state self-esteem reduces materialism in preschoolers relative to a control condition](state-self-esteem-prime-reduces-preschool-materialism.md) — related
 - [Story-based priming raises preschoolers' state self-esteem in targeted domains without changing mood](story-prime-raises-state-self-esteem-pilot.md) — related

@@ -51,7 +51,6 @@ Baseline screening of the representative cohort of 404 students at one UAE unive
 - [Baseline depressive symptoms, but not anxiety symptoms, predict lower GPA at six-month follow-up, though not after controlling for baseline GPA](depression-not-anxiety-predicts-followup-gpa.md) — related
 - [The PC-PTSD-5 screen showed low reliability in this sample while GAD-7, PHQ-9 and ISI showed high reliability](pcptsd5-low-reliability-wartime-sample.md) — related
 - [Higher depression and anxiety symptoms are associated with lower family affluence and less maternal education](symptoms-associated-with-lower-socioeconomic-status.md) — related
-- 72% of surveyed Chinese college students reported a certain level of general anxiety during first-wave COVID-19 e-learning — related
 - [During the COVID-19 pandemic, most surveyed Chinese medical postgraduates had no or mild anxiety or depression symptoms and none had severe depression](covid19-medical-postgraduates-mild-mental-health-symptoms.md) — related
 - [Physical activity, anxiety, and depression scores are not independent predictors of GPA category after demographic adjustment](pars3-gad7-phq9-not-independent-gpa-predictors.md) — related
 - [Depressive symptoms are highly prevalent (50.7% clinically significant) among Saudi university students but do not independently predict GPA](depression-prevalent-not-gpa-predictor.md) — related

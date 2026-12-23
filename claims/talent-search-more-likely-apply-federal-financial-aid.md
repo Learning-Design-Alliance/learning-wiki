@@ -45,7 +45,6 @@ Quasi-experimental study using administrative data with matched comparison group
 
 
 ## Related Claims
-- Practical college-access information may have been a key service Talent Search delivered — a broader claim this one bears on
 - [Talent Search participants were more likely than comparison students to enroll in public postsecondary institutions](talent-search-more-likely-enroll-public-postsecondary.md) — related
 - [Talent Search participants in Florida completed high school or GED at a significantly higher rate than matched comparison students (84% vs. 70%)](talent-search-florida-higher-completion-rate.md) — related
 - [Talent Search participants in Texas completed high school or GED at a significantly higher rate than matched comparison students (86% vs. 77%)](talent-search-texas-higher-completion-rate.md) — related

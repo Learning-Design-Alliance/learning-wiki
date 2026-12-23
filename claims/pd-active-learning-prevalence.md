@@ -49,4 +49,4 @@ Coding result across the report's 35 reviewed studies. Active learning is descri
 - [Micro-credentials incorporate prominent features of effective professional development: they are content-focused, job-embedded, and incorporate active learning](micro-credentials-features-of-effective-professional-development.md) — related
 - [Content-focused, job-embedded PD linked to student gains: 31 of 35 reviewed studies featured a specific content focus](pd-content-focus-prevalence.md) — related
 - [Collaboration appeared in 32 of 35 reviewed studies, and collaborative PD models showed student achievement gains](pd-collaboration-prevalence-and-gains.md) — related
-- [All 35 reviewed studies used models or modeling, and curriculum without PD support yielded worse outcomes than older curriculum with none](pd-models-and-curriculum-support.md) — related
+- [All 35 reviewed studies used models or modeling; in one quasi-experiment, students whose teachers used a new curriculum without PD scored below those on the older curriculum](pd-models-and-curriculum-support.md) — related

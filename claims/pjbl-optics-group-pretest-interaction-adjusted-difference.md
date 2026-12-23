@@ -49,4 +49,3 @@ Exploratory OLS regression of post-test score on group, centred pre-test score, 
 ## Related Claims
 - [The personalized-learning class scored significantly higher on the post-test mathematics achievement test than the control class (d = 0.76)](posttest-advantage-conflict-personalized.md) — reports the opposite
 - [All 16 students in the STEM PjBL group improved from pre-test to post-test (median gain 27 points), whereas in the control group 14 of 16 improved (median gain 4.5 points)](pjbl-optics-individual-gain-distribution.md) — related
-- [No statistically significant between-group difference in pre-test optics scores was detected between the STEM PjBL and control classes](pjbl-optics-no-pretest-group-difference.md) — related

@@ -66,8 +66,8 @@ Postassessment means for total subjects in Table 2: theoretical knowledge "84.45
 ## Related Claims
 - [93.4% of hybrid BOPPPS trainees reported improved case analysis ability versus 79.8% under traditional teaching](boppps-gyn-case-analysis-satisfaction.md) — related
 - [Theoretical knowledge scores rose significantly after the hybrid BOPPPS internship, and the pre-internship gender difference was no longer present afterwards](boppps-gyn-prepost-gain-gender-gap-closed.md) — related
-- [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](boppps-higher-overall-course-scores.md) — related
+- [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](boppps-higher-overall-course-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
 - [BOPPPS-based workshop training yielded higher written-exam total scores than traditional lecture-based training for community pharmacists](boppps-workshop-higher-written-exam-scores.md) — a narrower finding that bears on this claim
-- [Hybrid teaching produced significantly higher subjective-question scores, which the authors interpret as evidence of gains in knowledge application and comprehensive analytical skills](subjective-scores-higher-hybrid.md) — related
+- [Cohorts taught with OBE-based hybrid teaching scored higher on subjective exam questions than an earlier traditionally taught cohort, which the authors read as better knowledge application](subjective-scores-higher-hybrid.md) — related

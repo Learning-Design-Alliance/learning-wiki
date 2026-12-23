@@ -69,7 +69,6 @@ Narrative mapping across included studies, notably the Wilkinson et al. systemat
 - [Reported barriers to simulation-based education implementation are lack of time, lack of teacher training, and cost of equipment and/or space](sbe-implementation-barriers-time-training-cost.md) — related
 - [Scaling robotic training to all medical students faces cost and access barriers, favoring targeted bootcamps](robotic-training-scalability-cost-barriers.md) — a narrower finding that bears on this claim
 - [Barriers to simulation uptake include belief in the apprenticeship model, low fidelity, cost, access and logistics](barriers-simulation-uptake-apprenticeship-cost-access.md) — related
-- Equipment design, availability, and maintenance threats are common in operating theaters, reported in 58% of reports and 86% of sites — related
 - [Pre-recording lectures added little production time once equipment was set up, but moving problem sets online increased grading workload](production-time-and-grading-workload-remote.md) — related
 - [A low-fidelity emergency medicine simulation curriculum using only locally available equipment was successfully implemented in a resource-limited Nepali teaching hospital](low-resource-em-simulation-curriculum-nepal.md) — related
 - [Laparoscopic training facilities were available to only 55% of US residency programs in 2006 and 73% of North American programs in 2014](laparoscopic-training-facilities-access-gap.md) — related
@@ -77,9 +76,7 @@ Narrative mapping across included studies, notably the Wilkinson et al. systemat
 - [Barriers to improving CAM knowledge were financial cost, time constraints, scarce credible psychology-aware educators, and limited institutional support](cam-education-barriers-cost-time-credibility.md) — related
 - [The authors argue low-fidelity equipment with high environmental and psychological fidelity can impact clinical outcomes, making in situ simulation feasible for resource-limited institutions](low-fidelity-iss-high-psychological-fidelity.md) — related
 - [Idle simulation equipment is common and is associated with lower faculty training and personnel resources](idle-simulation-equipment-linked-training-personnel.md) — related
-- Informatization of higher education institution management faces high costs, missing specialists, and missing links between facilities — related
 - [Free or low-cost robotic telescope access equalises instrumentation access across socioeconomic and physical barriers](robotic-telescope-equity-access.md) — related
-- Physics capacity development in Africa is constrained by lack of research facilities, low doctoral enrolment and graduates, low publication output, and few research institutes and industry opportunities. — related
 - [The authors assert that VR laboratory simulation democratizes learning opportunities at a fraction of the cost](vr-labs-democratize-access-assertion.md) — reports the opposite
 - [Infrastructure, educator, socioeconomic, and gender barriers severely constrain STEM education in underdeveloped regions](stem-infrastructure-barriers-underdeveloped-regions.md) — a narrower finding that bears on this claim
 - [Implementing ECD faces four stated challenges: upfront resource investment, dependence on proper infrastructure, barrier-forming terminology and jargon, and the need for a fresh perspective on evidence](ecd-implementation-challenges-four-barriers.md) — related

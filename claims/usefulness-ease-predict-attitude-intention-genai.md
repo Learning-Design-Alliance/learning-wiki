@@ -46,14 +46,10 @@ PLS-SEM analysis in the 434-teacher sample testing H1–H4. PU→AOU (β = 0.178
 
 ## Related Claims
 - [Teachers' attitudes toward GenAI tools significantly predict their behavioural intention to integrate them](attitude-predicts-intention-genai.md) — related
-- Behavioural intention to use GenAI tools significantly predicts in-service teachers' self-reported pedagogical digital competence for curriculum planning — related
 - [Importance-performance mapping identifies behavioural intention as the strategic priority for raising teachers' GenAI digital competence](ipma-bi-strategic-priority-genai-competence.md) — related
 - [Teacher self-efficacy significantly predicts perceived usefulness and perceived ease of use of GenAI tools](self-efficacy-predicts-usefulness-ease-genai.md) — related
 - [Perceived enjoyment of GenAI tools is positively associated with in-service teachers' attitudes, perceived ease of use and behavioural intention in a Dominican Republic survey](enjoyment-predicts-attitude-ease-intention-genai.md) — related
-- Perceived ease of use does not significantly predict intention to use the contextual mobile language learning app — related
 - [Attitude, facilitating conditions, and social influence correlate most strongly with behavioral intention, while perceived ease of use correlates weakest](at-fc-si-strongest-bi-correlates-peou-weakest.md) — related
-- Perceived contextual value is the primary driver of perceived usefulness of the contextual app — related
-- Perceived usefulness is the strongest predictor of intention to use the contextual language learning app — related
 - [Behavioural intention to use AI-based technologies does not change significantly following the INSIGHT training, despite increases in perceived usefulness and ease of use](insight-training-no-change-behavioural-intention.md) — related
 - [Performance expectancy, social influence, novelty value, and creative competence positively predict art and design students' behavioral intention to use T2I GenAI tools](pe-si-nv-cc-positive-predict-bi-t2i.md) — related
 - [Perceived ease of use positively influenced attitudes toward using the AVDS tool](peou-positive-impact-attitude-avds.md) — a narrower finding that bears on this claim
@@ -74,4 +70,3 @@ PLS-SEM analysis in the 434-teacher sample testing H1–H4. PU→AOU (β = 0.178
 - [Perceived usefulness fully mediated the ease-of-use–attitude relationship, with no direct ease-of-use effect on attitudes](pu-fully-mediates-peou-attitude-ai-feedback.md) — related
 - [Attitude and subjective norm, but not self-efficacy or TPACK, significantly predicted pre-service teachers' behavioral intention to use digital incremental scaffolds](attitude-and-subjective-norm-predict-scaffold-intention.md) — related
 - [Interest/Enjoyment correlates strongly with Perceived Usefulness and Behavioral Intention in the 2D video groups](enjoyment-correlates-pu-bi.md) — related
-- [TAM motivation was positive for usefulness and concentration but behavioral intention for long-term use was only moderate](tam-motivation-moderate-behavioral-intention.md) — related

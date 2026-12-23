@@ -42,7 +42,7 @@ Randomized controlled trial of 112 residents (FC n = 56, TC n = 56) after 4 week
 > "However, the FC cohort exhibited superior performance in case-based analytical questions (Mean = 33.61, SD = 2.61) compared to the TC cohort (Mean = 31.43, SD = 3.17, p = 0.010)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 does not add up: the multiple-choice and case means sum to 85.90 (FC) and 83.32 (TC) but the printed totals are 90.98 and 89.16, and the printed p values do not follow from the means and SDs (case analysis p = 0.010 should be below .001).
 
 ## Related Claims
 - [Flipped classroom residents score higher on clinical skills assessment than traditional classroom residents (89.23 ± 2.71 vs. 86.11 ± 3.59, p = 0.001)](fc-higher-clinical-skills-scores-gastroenterology.md) — related

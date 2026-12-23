@@ -45,5 +45,4 @@ Result of the reported quasi-experiment (N = 294; Experimental Group = Control G
 
 
 ## Related Claims
-- A quasi-experimental study of a diversified educational-methodological complex with navigation cadets (N = 294; Experimental Group = Control Group = 147) was conducted across the 2023/24-2025/26 academic years. — related
 - [Cadets rated contextualized PBL slightly above conventional learning for understanding, motivation, self-direction and collaboration, but slightly below it for problem-solving (descriptive, untested)](pbl-perception-four-positive-one-decline.md) — related

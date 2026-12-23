@@ -45,7 +45,7 @@ Review-level synthesis of scoring outcomes across included studies. The review r
 
 
 ## Related Claims
-- [Simulation-based training on 3D congenital heart models is consistently associated with improved technical performance scores across the included studies](3d-cardiac-model-training-improves-technical-scores.md) — a broader claim this one bears on
+- [Repeated practice on 3D congenital heart models is consistently associated with higher technical scores, shorter procedure times or both across the included studies](3d-cardiac-model-training-improves-technical-scores.md) — a broader claim this one bears on
 - [Procedural checklist scores improve over the sessions with similar plateauing, and all steps except the timed basket catch are accomplished](checklist-scores-improve-plateau-steps-mastered.md) — a narrower finding that bears on this claim
 - [OSATS-assessed technical skill improves over six repeated high-fidelity ureterorenoscopy simulation sessions with evidence of plateauing in both tasks](osats-improves-plateau-six-sessions-ureterorenoscopy.md) — a narrower finding that bears on this claim
 - [Learning curves showed proficiency gains with inflection points at session 6 (juniors) and session 4 (intermediates)](learning-curve-cusum-inflection-points.md) — related

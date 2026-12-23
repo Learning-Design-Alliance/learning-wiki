@@ -47,4 +47,4 @@ Synthesis finding on teacher characteristics from the review of studies relating
 ## Related Claims
 - [Autonomy-supportive teaching contrasts with controlling teaching, and controlled students do poorly compared to autonomous students](autonomy-support-versus-controlling-teaching.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on
-- [Both autonomy support and structure elevate students' motivation, engagement, and need satisfaction with moderate to large effect sizes](autonomy-structure-student-outcomes.md) — related
+- [Teacher autonomy support and structure are each positively correlated with students' motivation, engagement, and need satisfaction, with moderate to large correlations](autonomy-structure-student-outcomes.md) — related

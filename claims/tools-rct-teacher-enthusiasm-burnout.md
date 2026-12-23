@@ -46,4 +46,3 @@ Cluster-randomized trial, May teacher ratings of current feelings about teaching
 - [Educator involvement in choosing a pilot tool is associated with higher engagement and implementation fidelity, while lack of autonomy contributed to low usage and negative feelings](educator-buy-in-engagement-fidelity-edtech-pilots.md) — related
 - [Over a quarter of Hail University medical students report high overall burnout, with high emotional exhaustion in 79.4%, high cynicism in 61.0%, and low professional efficacy in 37.6%](hail-medical-students-burnout-prevalence.md) — related
 - [Fifty-seven percent of principals were highly enthusiastic about the Framework-based evaluation process while 43 percent held mixed to negative attitudes](principal-attitudes-toward-framework-evaluation.md) — related
-- Teacher burnout is associated with roughly two-to-three times greater risk of voice disorders — related

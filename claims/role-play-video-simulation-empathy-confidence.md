@@ -66,7 +66,7 @@ Theme 3, sub-theme 1 finding from the same qualitative interview dataset; the ar
 ## Related Claims
 - [Students recommend integrating OSVE and role-play, reporting that the combination enhanced their preparedness for real-world psychiatric nursing situations](integrating-osve-role-play-preparedness.md) — related
 - [Nursing students report that OSVE's structured video scenarios sharpen observational skills and support analysis of psychiatric presentations in a controlled environment](osve-structured-video-scenarios-sharpen-observation.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — a broader claim this one bears on
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — a broader claim this one bears on
 - [Small-group, communication-focused SP simulations increase pre-licensure nursing students' comfort and confidence in therapeutic communication](sp-simulation-increases-therapeutic-communication-comfort.md) — related
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — possibly the same claim (merge candidate)
 - [Students value role-play for interpersonal engagement and virtual patients for reducing stress and supporting reflective learning](qualitative-mechanisms-roleplay-vs-virtual-patients.md) — related

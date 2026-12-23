@@ -42,7 +42,7 @@ Subgroup result from the same randomised study comparing 3D animations plus vide
 > "Women in the 3D group gained most by 19% over the control group (p<0.0001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Medical students taught with 3D animations plus surgical videos outperformed video-only peers in topographical understanding by 16% (p<0.0001).](3d-animation-topographical-understanding-gain.md) — related

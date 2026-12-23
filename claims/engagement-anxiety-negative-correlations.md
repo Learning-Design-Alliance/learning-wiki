@@ -52,7 +52,6 @@ Correlation analysis of the 936-sample survey (Table 1): dedication correlated r
 - [Low- and high-proficiency EFL learners differ significantly in self-efficacy, intrinsic goal orientation, and test anxiety](proficiency-groups-differ-motivational-factors.md) — related
 - [Learning engagement among high school students can be classified into four latent profiles based on vigor, dedication, and absorption](four-latent-profiles-learning-engagement.md) — a narrower finding that bears on this claim
 - [Students in the 'High Vigor-High Dedication-High Absorption' engagement profile exhibit the highest levels of learning anxiety](highest-engagement-profile-highest-anxiety.md) — reports the opposite
-- For two engagement profiles the relationship with academic self-efficacy is nonlinear and significant — related
 - [Academic self-efficacy significantly mediates the relationship between engagement profiles and learning anxiety](self-efficacy-mediation-profiles-anxiety.md) — related
 - [Cognitive-behavioral engagement mediates the negative association between each math anxiety dimension and math achievement](cognitive-behavioral-engagement-mediates-ma-achievement-link.md) — related
 - [Math self-efficacy positively predicted behavioral, cognitive, emotional, and social engagement in math](math-self-efficacy-predicts-all-engagement-dimensions.md) — related

@@ -68,5 +68,5 @@ Follow-up multilevel SEM of the same trial, covering the whole training includin
 - [Treatment integrity effects were limited to post-test SRL: none at follow-up and none for reading comprehension](treatment-integrity-effects-limited-to-posttest-srl.md) — related
 - [Teacher-perceived student motivation (child responsiveness) significantly predicted post-test reported SRL activities](teacher-perceived-student-motivation-predicts-posttest-srl.md) — related
 - [Weekly cooperative learning sessions about strategy use (adherence) significantly predicted post-test reported SRL activities](cooperative-strategy-discussion-sessions-predict-posttest-srl.md) — related
-- [Self-regulation based reading education significantly increases 5th graders' use of reading strategies relative to the current program](srl-reading-education-improves-reading-strategies.md) — related
+- [Self-regulation based reading education significantly increases 5th graders' self-reported awareness and use of reading strategies relative to the current program](srl-reading-education-improves-reading-strategies.md) — related
 - [Self-regulation based reading education significantly raises 5th graders' reading motivation relative to the current program](srl-reading-education-improves-reading-motivation.md) — related

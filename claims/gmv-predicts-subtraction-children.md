@@ -46,6 +46,5 @@ Cross-sectional predictive-modeling analysis of structural MRI and CMAT behavior
 
 ## Related Claims
 - [Gray matter volume significantly predicts children's multiplication skill in a cross-validated model](gmv-predicts-multiplication-children.md) — related
-- A GMV-based model significantly predicts visuospatial working memory, with brain-region overlap with the arithmetic models — related
 - [The relation between arithmetic skill and gray matter volume in the left IFG and left MTG remains significant after controlling for reading, vocabulary, verbal and non-verbal IQ](arithmetic-gmv-relation-unique-over-language-iq.md) — related
 - [Bayesian analyses provide evidence that arithmetic skill does not relate to gray matter volume in the left angular gyrus, intraparietal sulcus, or hippocampus](no-gmv-arithmetic-relation-parietal-hippocampus.md) — related

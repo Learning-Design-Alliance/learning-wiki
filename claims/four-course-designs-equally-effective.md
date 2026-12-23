@@ -84,9 +84,9 @@ Spring 2005 high-risk students (predicted grade <2.5): a weak, non-significant t
 
 
 ## Related Claims
-- [Graded clicker questions raised attendance relative to ungraded cards, and attendance significantly predicted final course grade](graded-clickers-attendance-predicts-grade.md) — related
+- [Attendance was higher in a section with graded clicker questions than in one with ungraded cards, and attendance predicted final course grade](graded-clickers-attendance-predicts-grade.md) — related
 - [Descriptive patterns trend toward the Clicker Group, with higher score variability suggesting clickers may benefit some learners more than others](clicker-group-descriptive-trend-individual-differences.md) — related
-- [Grading clicker questions for right/wrong answers improved performance on the clicker questions themselves but did not carry over to written exam performance](right-wrong-grading-clicker-questions-no-exam-carryover.md) — related
-- [Prescribed active-learning course designs significantly lowered the failure rate in introductory biology compared with a modified Socratic version of the same course](prescribed-active-learning-lower-failure-rate-biology.md) — related
+- [Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams](right-wrong-grading-clicker-questions-no-exam-carryover.md) — related
+- [The failure rate in introductory biology was lower in the first term of prescribed active learning than in an earlier version of the course (10.9% vs. 15.6%), but the difference was not significant in the repeat term](prescribed-active-learning-lower-failure-rate-biology.md) — related
 - [Students who scored below average on the ICT showed greater increases in performance from ICT to GCT after peer interaction, though some students' performance did not increase, in one uncontrolled pre-post study](qm-clicker-low-ict-students-benefited-most.md) — related
 - [Students in prescribed active-learning designs earned significantly more exam points and scored higher on an identical midterm than students in the prior course version](prescribed-active-learning-higher-exam-scores.md) — related

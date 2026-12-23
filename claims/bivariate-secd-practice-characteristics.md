@@ -53,4 +53,3 @@ Bivariate χ² and trend χ² tests in the 251-teacher survey (Table 3) identifi
 - [Older and female teachers report better sex education practice than younger and male teachers](older-female-teachers-better-secd-practice.md) — related
 - [Pre-service sex education training is independently associated with good sex education practice among special education teachers (OR = 3.27)](pre-service-sex-education-training-associated-good-secd-practice.md) — related
 - [Higher SECD knowledge predicts good practice while attitudes do not retain significance in the multivariate model](secd-knowledge-predicts-practice-attitudes-nonsignificant.md) — related
-- Pre-intervention knowledge was not associated with diving experience, license timing, or annual diving days (null associations) — related

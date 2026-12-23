@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Worked-example preparation deepens subsequent learning via more elaboration during the future-learning phase
-description: Worked-example preparation deepens subsequent learning via more elaboration during the future-learning phase
+title: "Preparing with a worked example led to more elaboration during the following learning phase than inventing did"
+description: "Preparing with a worked example led to more elaboration during the following learning phase than inventing did"
 id: worked-example-preparation-more-elaboration-future-learning
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Worked-example preparation deepens subsequent learning via more elaboration during the future-learning phase
+# Preparing with a worked example led to more elaboration during the following learning phase than inventing did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` During future learning, the worked example group showed more elaboration processes than the inventing group (BF+0 = 3.608, d = .68). [→ Inga Glogger-Frey 2022](#inga-glogger-frey-2022)
+`q3 i2` During future learning, the worked example group showed more elaboration processes than the inventing group (BF+0 = 3.608, d = .68), though elaboration did not significantly mediate the effect on transfer (95% CI [-0.435, 0.024]). [→ Inga Glogger-Frey 2022](#inga-glogger-frey-2022)
 
 ## Evidence
 
@@ -47,5 +47,5 @@ Think-aloud protocols coded by two independent raters (κ = 0.89) during learnin
 ## Related Claims
 - [Worked-example preparation leads to more application of canonical criteria during future learning, which mediates higher transfer](canonical-criteria-application-mediates-transfer-advantage.md) — related
 - [The inventing group showed more metacognitive regulation during future learning, contrary to hypothesis, without benefiting transfer](inventing-group-more-metacognitive-regulation.md) — related
-- [Contrary to expectation, the worked-example group applied suboptimal criteria more often, and fewer suboptimal applications mediated inventing's transfer](suboptimal-criteria-application-worked-example-contrary-hypothesis.md) — related
+- [Contrary to expectation, the worked-example group applied suboptimal criteria more often, which offset part of its transfer advantage over inventing](suboptimal-criteria-application-worked-example-contrary-hypothesis.md) — related
 - [Teaching between study phases contributes to comprehension more than teaching after the study phase](teaching-timing-between-study-phases.md) — related

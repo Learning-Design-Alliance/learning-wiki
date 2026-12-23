@@ -42,11 +42,8 @@ The review's synthesis of 25 studies on e-learning platform usability at tertiar
 > "Findings indicate that focused attention on interface design and user experience of eLearning systems for effective learning is crucial."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
-- [A systematic review of 25 articles from ERIC and Google Scholar identified common issues and successes in e-learning platform usability at tertiary institutions](systematic-review-25-usability-studies-tertiary.md) — related
 - [Evaluators rated a Nigerian university's Moodle-based e-learning system lowest on interactive learning, assessment and feedback, and flexibility of use](nigerian-elearning-weaknesses-interactive-assessment-feedback.md) — a narrower finding that bears on this claim
-- The authors conclude that a usability test using the Nielsen's Attributes of Usability model can be applied to find the quality level of a website — related
-- Design approaches must adapt to the diverse needs of users and systems — related
 - [A review of 30 publications recommends simple navigation, basic gestures, clear feedback and familiar visual metaphors in creative digital interfaces for children aged 7 to 11](systematic-review-children-interface-design-guidelines-creative-contexts.md) — related

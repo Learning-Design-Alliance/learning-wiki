@@ -72,4 +72,3 @@ Authors' caution, drawing on cited gamification literature rather than this stud
 - [Personalized gamification can enhance student cognition in programming courses by improving motivation, engagement, and learning outcomes](personalized-gamification-enhances-cognition-programming-courses.md) — related
 - [Gamification may backfire when competition or rewards shift attention and motivation away from the learning task](gamification-attention-shift-overjustification-caution.md) — related
 - [The novelty effect produces short-term motivational gains from gamification that decline with further exposure](gamification-novelty-effect-short-term-gains.md) — related
-- Students reported that the game stimulated and maintained learning motivation, extending to a reflective learning orientation about their own limitations — related

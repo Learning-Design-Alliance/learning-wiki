@@ -47,6 +47,6 @@ Hospital-internal survey administered after each of 26 educational videos betwee
 
 ## Related Claims
 - [Residents who prepared and gave supervised video lectures all reported learning a lot from it, and most advisors valued teaching a colleague](resident-presentation-preparation-benefits.md) — related
-- [Students perceive lecturer-generated summaries in video lectures as helpful for review, note-taking, and maintaining attention](student-perceptions-of-video-summaries-positive.md) — related
+- [Some students found summaries in video lectures helpful for review, note-taking and attention, while others found them redundant in short or simple videos, or distracting](student-perceptions-of-video-summaries-positive.md) — related
 - [Domain-matched experts judged 87% of Bespoke-generated lecture videos at or above the rubric midpoint corresponding to a standard MOOC lecture's quality (mean G = 3.42 of 5)](bespoke-87-percent-mooc-comparable-quality.md) — related
 - [Most learners reported the session improved their confidence in caring for post-ROSC patients, communication, and leadership skills](learners-reported-session-improved-skills.md) — related

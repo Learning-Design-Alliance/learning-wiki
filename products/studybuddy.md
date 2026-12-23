@@ -31,4 +31,4 @@ studybuddy is a web- and app-based adaptive learning platform developed by Mathi
 
 ## Key Sources
 - Mathias Mejeh, Martin Rehm. (2024). Taking adaptive learning in educational settings to the next level: leveraging natural language processing for improved personalization. Education Tech Research Dev. https://doi.org/10.1007/s11423-024-10345-1
-- Amir Yunus, Gay Peng Rend, Lee Oon Teng (2025). From Co-Design to Metacognitive Laziness: Evaluating Generative AI in Vocational Education. https://scholar.google.com/scholar?q=From+Co-Design+to+Metacognitive+Laziness+Evaluating+Generative+AI+in+Vocational+Education
+- Amir Yunus, Gay Peng Rend, Lee Oon Teng (2025). From Co-Design to Metacognitive Laziness: Evaluating Generative AI in Vocational Education. [doi:10.48550/arXiv.2512.12306](https://doi.org/10.48550/arXiv.2512.12306)

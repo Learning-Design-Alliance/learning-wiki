@@ -43,7 +43,7 @@ Editorial recommendation grounded in the sample-dependence of alpha. The article
 > "It is also important to note that alpha is a property of the scores on a test from a specific sample of testees. Therefore investigators should not rely on published alpha estimates and should measure alpha each time the test is administered."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's worked example (reliability 0.80 squared, giving 0.36 error variance) cannot be right: a reliability coefficient is not squared, so error variance is 0.20. The claim resting on it is marked remove although it quotes the article correctly.
 
 ## Related Claims
 - [Alpha values are properties of a particular administration to a particular sample, not fixed features of an instrument, and can shift substantially between administrations](alpha-sample-and-administration-specific.md) — a narrower finding that bears on this claim

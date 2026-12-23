@@ -45,6 +45,4 @@ Rotation-design experiment with 422 fifth-grade pupils in nine Rochester element
 
 
 ## Related Claims
-- Pupils of all intelligence levels learned from filmstrips and sound motion pictures, with higher-intelligence pupils achieving correspondingly higher scores. — related
 - [Silent filmstrips produced significantly higher mean gains than sound motion pictures, so sound and motion were not essential for maximum learning.](filmstrips-significantly-higher-gains-than-sound-motion-pictures.md) — related
-- Pupil preference for sound motion pictures (only 24 pupils preferred silent filmstrips) is not, per the recorded results, justification for their use. — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving
-description: The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving
+title: "Children in a preschool using AC1 scored higher than a comparison preschool on trained social-emotional skills, but had started higher, and gained significantly more only in communication and problem solving among these"
+description: "Children in a preschool using AC1 scored higher than a comparison preschool on trained social-emotional skills, but had started higher, and gained significantly more only in communication and problem solving among these"
 id: ac1-trained-skills-improvement
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-10
 sources:
   - id: justicia-arráez-2021
     resource: "https://doi.org/10.3390/ijerph18168447"
@@ -29,16 +28,16 @@ sources:
     rigour: 2
 ---
 
-# The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving
+# Children in a preschool using AC1 scored higher than a comparison preschool on trained social-emotional skills, but had started higher, and gained significantly more only in communication and problem solving among these
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Justicia-Arráez 2021: groups were assigned but students were analysed as independent · Justicia-Arráez 2021 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` In pairwise contrasts, the experimental group obtained a higher score than the control group in rules, emotion IE, communication skills, sharing and helping, and solving problems. [→ Justicia-Arráez 2021](#justicia-arraez-2021)
-`q3 i3` Between-group effect sizes were high for emotion IE (d = 1.36), communication skills (d = 0.83), sharing and helping (d = 0.82), and solving problems (d = 1.42), and low for rules (d = 0.37). [→ Justicia-Arráez 2021 (2)](#justicia-arraez-2021-2)
+`q3 i3` Between-group effect sizes were high for emotion IE (d = 1.36), communication skills (d = 0.83), sharing and helping (d = 0.82), and solving problems (d = 1.42), and low for rules (d = 0.37), but the experimental group had started higher on these skills, and the group*time interaction was significant only for communication skills and solving problems among them. [→ Justicia-Arráez 2021 (2)](#justicia-arraez-2021-2)
 
 ## Evidence
 
@@ -70,9 +69,9 @@ Between-group effect sizes obtained via Mann–Whitney U converted to Cohen's d:
 
 ## Related Claims
 - [Group×time interactions were significant in emotion regulation, communication skills, sharing personal belongings, and solving problems, with emotion regulation and sharing personal belongings improving only in the experimental group](ac1-group-time-interaction-program-outcomes.md) — possibly the same claim (merge candidate)
-- [The control group scored higher than the experimental group in sharing personal belongings, with a medium between-group effect size (d = 0.59) favoring the control group](ac1-sharing-personal-belongings-control-advantage.md) — reports the opposite
-- [AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)](ac1-externalizing-problems-reduction.md) — related
-- [AC1 transferred to untrained social skills, with a high effect on social interaction (d = 0.94) and medium effects on social cooperation (d = 0.68) and social independence (d = 0.73)](ac1-transfer-social-skills.md) — related
+- [Across both time points the control group scored higher than the AC1 group on sharing personal belongings, although only the AC1 group improved significantly on it](ac1-sharing-personal-belongings-control-advantage.md) — reports the opposite
+- [Externalizing problems fell significantly in the preschool that used AC1 and not in the comparison preschool, but the difference between the groups was small (d = 0.24) and not significant in the pairwise contrast](ac1-externalizing-problems-reduction.md) — related
+- [After AC1, children in the program preschool showed more social interaction (d = 0.94) and social independence (d = 0.73) than a comparison preschool, while the group contrast for social cooperation was not significant](ac1-transfer-social-skills.md) — related
 - [Understanding (problem-oriented) teaching outperformed traditional teaching on problem solving and emotional expression](understanding-teaching-problem-solving-emotional-expression.md) — related
 - [Head Start shows no discernible effects on social-emotional development for 3- and 4-year-old children](head-start-no-discernible-social-emotional-effects.md) — related
 - [The TMPT Program improves 5-6-year-old children's social problem-solving skills relative to a control group](tmpt-program-improves-preschool-social-problem-solving.md) — related

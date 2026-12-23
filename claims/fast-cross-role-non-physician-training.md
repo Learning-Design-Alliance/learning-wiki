@@ -46,4 +46,4 @@ Authors' interpretation in the Discussion of the pilot trial, in which nurses, p
 
 ## Related Claims
 - [Portable US simulator training produced no statistically significant difference in FAST image acquisition or interpretation skills scores compared to traditional training in a pilot randomized trial of 36 disaster response team members](us-simulator-fast-skills-equivalent-traditional-pilot.md) — related
-- [Educational programs incorporating realistic simulations, virtual technologies, and interprofessional exercises are most effective in improving technical skills, confidence, and crisis management](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — a broader claim this one bears on
+- [A rapid review of 36 disaster-education studies judges programs combining realistic simulation, virtual technologies and interprofessional exercises most effective for technical skills, confidence and crisis management, while finding no single strategy universally superior](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — a broader claim this one bears on

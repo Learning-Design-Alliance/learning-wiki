@@ -46,5 +46,4 @@ Comparison of the five structural equation models fitted to the 457-student samp
 
 
 ## Related Claims
-- School satisfaction predicts academic grades most strongly through geography and history, with all subjects showing similar predictive values — related
 - [Satisfaction with Spanish, mathematics, and English are the strongest predictors of school satisfaction in Mexican high school students](subject-satisfaction-predicts-school-satisfaction-mexican.md) — related

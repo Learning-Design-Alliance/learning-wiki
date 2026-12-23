@@ -42,10 +42,10 @@ Post-internship comparison in the same RCT, with the practical component examini
 > "The results showed significant improvements in the theoretical knowledge scores (from 65.55 ± 2.80 to 85.73 ± 1.31, P < 0.001) and practical assessment scores (from 63.27 ± 1.53 to 85.57 ± 1.69, P < 0.001) in the observation group after the intervention."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints a lower post-internship literature-reading score for the PBL-CBL-RISE group than for controls (72.75 against 78.93, P < 0.001); the article never mentions it and concludes the model was better throughout.
 
 ## Related Claims
-- [PBL-CBL-RISE interns outperformed controls across all five comprehensive competency dimensions, with teamwork improvement the most modest](pbl-cbl-rise-five-competency-dimensions.md) — related
+- [Instructors and peers rated PBL-CBL-RISE interns higher than controls on all five competency dimensions, with the smallest gap in teamwork](pbl-cbl-rise-five-competency-dimensions.md) — related
 - [PBL-CBL-RISE integrated teaching raised post-internship theoretical knowledge scores significantly higher than traditional instruction in pharmacy interns](pbl-cbl-rise-higher-theoretical-scores-pharmacy-interns.md) — related
 - [PBL combined with CBL yielded higher ICD encoding examination scores than traditional lecture-based teaching](pbl-cbl-higher-icd-encoding-exam-scores.md) — related
 - [Integrated model raises satisfaction, clinical thinking, practical skill self-ratings and engagement, with no difference in resource utilization](microskills-cptm-questionnaire-engagement.md) — related

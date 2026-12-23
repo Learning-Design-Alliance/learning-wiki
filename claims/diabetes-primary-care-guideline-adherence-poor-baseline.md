@@ -47,4 +47,3 @@ Descriptive analysis of the participating physicians' billing data before the co
 ## Related Claims
 - [Referral of patients with diabetes to a diabetes specialist increased significantly in the intervention group while it decreased in the matched control group](diabetes-specialist-referral-increase-30-percent.md) — related
 - [Referral of patients to an ophthalmologist for fundoscopy increased by 8.5% in the intervention group without statistical significance, while control-group referrals decreased](fundoscopy-referral-increase-8-5-percent-nonsignificant.md) — related
-- Baseline use of the NHMRC foot risk guidelines was low and assessment resources were scarce in rural and remote health services — related

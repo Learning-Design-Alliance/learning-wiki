@@ -64,4 +64,3 @@ Qualitative analysis of texts students wrote after the rocket-launch Gif on the 
 
 
 ## Related Claims
-- Prior-knowledge and final questionnaires bracket the sequence, with student responses documented per student and per group — related

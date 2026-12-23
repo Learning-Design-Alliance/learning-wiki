@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Executive function gains from the intervention were partially retained one month later despite significant reduction
-description: Executive function gains from the intervention were partially retained one month later despite significant reduction
+title: "One month after the game sessions, children's executive function scores had fallen from post-test but stayed above pre-test"
+description: "One month after the game sessions, children's executive function scores had fallen from post-test but stayed above pre-test"
 id: ef-gains-partially-retained-one-month
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     title: "Kolovelonis, A., Pesce, C., & Goudas, M. (2022). The Effects of a Cognitively Challenging Physical Activity Intervention on School Children’s Executive Functions and Motivational Regulations. Int. J. Environ. Res. Public Health, 19(19), 12742. https://doi.org/10.3390/ijerph191912742"
     author: "Kolovelonis, A., Pesce, C., & Goudas, M."
     q: 3
-    i: 3
+    i: 2
     kind: causal
     rigour: 1
   - id: kolovelonis-2022-2
@@ -23,20 +23,20 @@ sources:
     title: "Kolovelonis, A., Pesce, C., & Goudas, M. (2022). The Effects of a Cognitively Challenging Physical Activity Intervention on School Children’s Executive Functions and Motivational Regulations. Int. J. Environ. Res. Public Health, 19(19), 12742. https://doi.org/10.3390/ijerph191912742"
     author: "Kolovelonis, A., Pesce, C., & Goudas, M."
     q: 3
-    i: 3
+    i: 2
     kind: causal
     rigour: 1
 ---
 
-# Executive function gains from the intervention were partially retained one month later despite significant reduction
+# One month after the game sessions, children's executive function scores had fallen from post-test but stayed above pre-test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Design fluency improvements remained significant from pre-test to retention despite significant post-test-to-retention reduction. [→ Kolovelonis 2022](#kolovelonis-2022)
-`q3 i3` Stroop accuracy improvement remained significant at retention, and reaction time further improved from post-test to retention. [→ Kolovelonis 2022 (2)](#kolovelonis-2022-2)
+`q3 i2` Design fluency improvements remained significant from pre-test to retention despite significant post-test-to-retention reduction. [→ Kolovelonis 2022](#kolovelonis-2022)
+`q3 i2` Stroop accuracy improvement remained significant at retention, and reaction time further improved from post-test to retention. [→ Kolovelonis 2022 (2)](#kolovelonis-2022-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Kolovelonis, A., Pesce, C., & Goudas, M. (2022). The Effects of a Cognitively Challenging Physical Activity Intervention on School Children’s Executive Functions and Motivational Regulations. Int. J. Environ. Res. Public Health, 19(19), 12742. https://doi.org/10.3390/ijerph191912742
 
-`q3 · i3` · `causal · r1`
+`q3 · i2` · `causal · r1`
 
 Compound-effects repeated measures ANOVA on the total design fluency score across both groups showed pre-to-post improvement (d = 1.24), significant post-to-retention reduction (d = 0.62), and a remaining significant pre-to-retention gain ("p = 0.026, d = 0.57").
 
@@ -54,7 +54,7 @@ Compound-effects repeated measures ANOVA on the total design fluency score acros
 
 Kolovelonis, A., Pesce, C., & Goudas, M. (2022). The Effects of a Cognitively Challenging Physical Activity Intervention on School Children’s Executive Functions and Motivational Regulations. Int. J. Environ. Res. Public Health, 19(19), 12742. https://doi.org/10.3390/ijerph191912742
 
-`q3 · i3` · `causal · r1`
+`q3 · i2` · `causal · r1`
 
 Compound-effects analysis of Stroop accuracy across both groups showed pre-to-post gain (d = 0.85), significant reduction to retention (d = 0.35), and a remaining significant pre-to-retention improvement ("p < 0.001, d = 0.48").
 

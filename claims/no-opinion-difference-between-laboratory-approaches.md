@@ -42,12 +42,8 @@ Post-test only comparison on the 16-item Student Opinion Scale (reliability 0,94
 > "independent samples t-test, which was done to see whe ther there was a statistically significant difference be tween the average SOS scores of the groups, showed that no statistically significant difference existed betw een the average SOS scores of the control and experim ental groups  (t=1,276; p=0,208)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA in Table 2 gives the group effect 2 degrees of freedom for two groups, yet the text reports F(1,45) = 62.947. That F does not test the difference between the two adjusted means; the printed means and error term suggest a much smaller, still significant, F of about 20.
 
 ## Related Claims
-- Control group students valued laboratory group work but also reported boredom with the number and simplicity of experiments — related
 - [Jigsaw group students reported mostly positive opinions, most commonly easier experiments, exchange of ideas, and shorter experiment duration](jigsaw-positive-student-opinions.md) — related
-- The Jigsaw and control groups differed significantly in scientific process skills before treatment — related
-- [Students taught with jigsaw reported positive views, rating it highly effective, student-centered, and achievement-enhancing](jigsaw-opinions-erzurum-7th-grade.md) — related
 - [Teaching physics in a science teaching laboratory practice course via the Jigsaw method based on cooperative learning yields higher achievement than the confirmatory laboratory method](jigsaw-lab-higher-physics-achievement-than-confirmatory.md) — related
-- No statistically significant difference in GPA between the Jigsaw and control groups before treatment — related

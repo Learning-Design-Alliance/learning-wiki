@@ -47,5 +47,4 @@ Analysis of the failing group's simplified Markov chain (Fig. 4); the article al
 ## Related Claims
 - [A large share of passing students fail the Physics I. exam, which students treat as the hardest, usually leaving a week gap before attempting it](physics-exam-hardest-week-gap.md) — related
 - [Under the new thresholds, two-thirds of GED takers and more than half of HiSET and TASC takers passed on the first attempt, and three-quarters of all takers ever passed each exam](nj-new-threshold-passing-rates.md) — related
-- Most Chicago freshmen fail at least one course, miss substantial school, or earn below a C average in their first year — related
 - [Successful students' exam-period Markov chains show the lowest graph complexity, with failing students' chains the highest](successful-students-lowest-markov-complexity.md) — related

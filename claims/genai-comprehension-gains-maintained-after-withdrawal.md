@@ -42,7 +42,7 @@ Maintenance phase of the single-case study: probes without instruction at schedu
 > "Maintenance probes were conducted several weeks following the conclusion of the intervention phase, during which all three students showed sustained performance at or above mastery."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed scores cannot come from the stated measure: five questions scored 0 or 1 can only give multiples of 20%, but the article reports 10%, 30%, 50% and 90% for single sessions.
 
 ## Related Claims
 - [Ahmed showed an immediate level change from a 0% baseline to an intervention-phase mean of 67.5% and maintained 90% on maintenance probes](ahmed-immediate-level-change-genai-instruction.md) — related

@@ -52,4 +52,4 @@ The article closes with a summary of the teacher's specific functions in economi
 -
 
 ## Key Sources
-- Book, William Frederick. (1908). The Role of the Teacher in the Most Expeditious and Economic Learning. The Journal of Educational Psychology. https://scholar.google.com/scholar?q=The+Role+of+the+Teacher+in+the+Most+Expeditious+and+Economic+Learning
+- Book, W. F. (1910). The Rôle of the Teacher in the Most Expeditious and Economic Learning. *Journal of Educational Psychology, 1*(4), 183-199. [doi:10.1037/h0066326](https://doi.org/10.1037/h0066326)

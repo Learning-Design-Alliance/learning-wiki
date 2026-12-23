@@ -65,6 +65,6 @@ Wilcoxon signed-rank test on the paired pre-/post-test scores of the same 279 st
 
 
 ## Related Claims
-- [Playing Blue Yeti significantly improved immediate improper-integral test scores among first-year computer science students, with Cohen’s d = 0.78](blue-yeti-short-term-effectiveness-improper-integrals.md) — related
+- [First-year computing students scored higher on an improper-integral test right after playing Blue Yeti than right before, with no comparison group (Cohen's d = 0.78)](blue-yeti-short-term-effectiveness-improper-integrals.md) — related
 - [Learning scores rose strongly from pretest to first posttest but did not change further from first to second posttest after the game, in one uncontrolled pre-post study](learning-gain-poster-game-phases.md) — related
 - [Anesthesiology residents' anesthetic-drug knowledge scores rose significantly from pretest to posttest around a card-game session, in a single-group study with no control group](card-game-improves-anesthesiology-resident-pharmacology-knowledge.md) — related

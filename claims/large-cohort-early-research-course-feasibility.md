@@ -47,6 +47,5 @@ Authors' implementation report of a course given five subsequent years to a tota
 
 ## Related Claims
 - [Working with statistically messy authentic data in citizen science gave middle school students a window into scientists' world and intense experience with scientific reasoning](messy-radon-data-window-into-scientists-world.md) — related
-- The USPAS serves 300 to 350 students per year with 20 to 26 specialized graduate-level courses delivered in two intensive two-week in-person sessions annually — related
 - [Simulator-based TEE training is feasible for larger cohorts of early medical students](tee-simulator-training-feasible-large-cohorts.md) — related
 - [A three-hour standardised patient scenario workshop is feasible to deliver to a full second-year physiotherapy cohort, with high recruitment, retention and survey response rates](sp-workshop-feasible-recruitment-retention.md) — related

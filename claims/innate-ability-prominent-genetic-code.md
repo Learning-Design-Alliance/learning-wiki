@@ -46,6 +46,4 @@ Code-frequency analysis of the AME-G theme across the four teacher groups (Table
 
 
 ## Related Claims
-- Teachers' attributions for students' mathematics success and struggle fall into four categories, with personal attributions most frequently cited and educational attributions least — related
 - [In-service elementary teachers emphasized genetic attributions, in-service mathematics teachers emphasized personal attributions, and pre-service teachers expressed a broader range including educational attributions](experience-shapes-attribution-emphasis-ame.md) — a broader claim this one bears on
-- Interest was the most frequently mentioned personal attribution for students' mathematics success and struggle — related

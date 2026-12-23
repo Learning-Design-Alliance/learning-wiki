@@ -37,7 +37,7 @@ A commercially published astronomy workbook by Prather and colleagues that provi
 
 ## Key Sources
 - Rudolph, A. L. (2011). Do You Always Need a Textbook to Teach Astro 101?. Astronomy Education Review. https://aas.org
-- An Investigation into the Correlations between Students’ Written Responses to Lecture-Tutorial Questions and their Understandings of Key Astrophysics Concepts. (2014). No venue or author line printed in supplied text. https://scholar.google.com/scholar?q=An+Investigation+into+the+Correlations+between+Students+Written+Responses+to+Lecture-Tutorial+Questions+and+their+Understandings+of+Key+Astrophysics+Concepts
+- Eckenrode, J. W., Prather, E. E., & Wallace, C. S. (2016). Correlations Between Students' Written Responses to Lecture-Tutorial Questions and Their Understandings of Key Astrophysics Concepts. *Journal of College Science Teaching, 45*(3), 65-73. [doi:10.2505/4/jcst16_045_03_65](https://doi.org/10.2505/4/jcst16_045_03_65)
 - Wallace, C. S., Prather, E. E., Hornstein, S. D., Schlingman, W. M., Chambers, T. G., & Burns, J. O. (2015). A New Lecture-Tutorial for Teaching about Molecular Excitations and Synchrotron Radiation. https://eric.ed.gov/?id=ED555678. [doi:10.1119/1.4937972](https://doi.org/10.1119/1.4937972)
 - Colin S. Wallace, Timothy Chambers, Edward E. Prather, and Gina Brissenden. (2018). Using graphical and pictorial representations to teach introductory astronomy students about the detection of extrasolar planets via gravitational microlensing. https://arxiv.org/abs/1603.06866
 - Colin S. Wallace and Edward E. Prather. (2012). Lecture-Tutorials in Introductory Astronomy. https://astronomy101.jpl.nasa.gov/materials/

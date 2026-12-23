@@ -47,4 +47,4 @@ Comparison of subjective grade self-ratings against actual grades in the 45-stud
 ## Related Claims
 - [Primary students' monitoring accuracy on math problem-solving tasks rose from pre-test to post-test after self-scoring and was near accurate in one single-group pre-post study](self-scoring-improves-monitoring-accuracy-math.md) — related
 - [Participants rated the opioid RoH highly (9.2/10) and 73% reported a self-assessed knowledge gain, with high self-rated knowledge rising from 22% to 79%](opioid-roh-satisfaction-knowledge-gain.md) — related
-- [Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment](escape-room-knowledge-gain-medical.md) — related
+- [Undergraduate medical students scored higher on a knowledge test after an interdisciplinary escape room than before it (Cohen's d = 1.29, one group, no comparison group)](escape-room-knowledge-gain-medical.md) — related

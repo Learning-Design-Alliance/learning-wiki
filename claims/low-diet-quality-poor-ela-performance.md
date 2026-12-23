@@ -47,5 +47,4 @@ Multilevel logistic regression (school as random effect) of Table 2, ELA outcome
 ## Related Claims
 - [Low Youth Healthy Eating Index score is associated with higher odds of poor ELA performance](low-yhei-poor-ela-performance.md) — related
 - [Consuming one or more sugar-sweetened beverages per day is associated with higher odds of poor ELA performance](sugar-sweetened-beverage-poor-ela-performance.md) — related
-- Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors — related
 - [Diet quality and physical activity effects on academic performance are independent, with no additive interaction](no-additive-interaction-diet-pa-academic.md) — related

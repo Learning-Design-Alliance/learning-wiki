@@ -45,7 +45,7 @@ Authors' interpretation in the discussion of the quasi-experimental EF results, 
 
 
 ## Related Claims
-- [The program group showed greater baseline-adjusted improvements than controls in response inhibition, reaction time, planning/problem-solving, and working-memory outcomes](11-for-health-executive-function-gains.md) — possibly the same claim (merge candidate)
+- [Children in the "11 for Health" class had better baseline-adjusted scores than a standard PE class on response inhibition, reaction time, working memory and most planning measures](11-for-health-executive-function-gains.md) — possibly the same claim (merge candidate)
 - [Reported benefits of physical activity programs on executive functions depend on program duration and the executive domain analyzed](pa-program-duration-dependent-ef-benefits.md) — related
 - [Sport-specific disciplines relate to distinct executive functions: tennis and football with inhibitory control and working memory, with a larger tennis association in males](sport-disciplines-executive-functions-tennis-football.md) — related
 - [Physical activities combining exercise with character development or mindfulness improved children's EFs more than exercise alone: tae kwon do outperformed standard PE, and a yoga pilot improved planning](exercise-plus-character-or-mindfulness-improves-efs.md) — related

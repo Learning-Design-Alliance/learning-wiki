@@ -48,6 +48,5 @@ Multiple regression mediation analyses on the 27-dyad longitudinal sample, model
 - [Children of mothers who produced more word tokens at 18 months were faster to recognize familiar words at 24 months](maternal-input-predicts-faster-word-recognition.md) — related
 - [Maternal talk quantity at 18 months predicts Spanish-learning children's vocabulary size and vocabulary gains at 24 months, controlling for earlier vocabulary](maternal-input-quantity-predicts-vocabulary-gains-spanish-learners.md) — related
 - [Substantial variability in maternal talk existed within this primarily low-SES sample, and maternal talk was uncorrelated with SES](maternal-talk-variability-within-low-ses-sample.md) — related
-- Children's vocabulary and reaction time improved significantly from 18 to 24 months, and maternal talk measures were highly intercorrelated — related
 - [Faster word recognition at 24 months is associated with larger vocabularies and greater vocabulary gains in Spanish-learning children](faster-word-recognition-linked-larger-vocabulary.md) — a narrower finding that bears on this claim
 - [Processing efficiency at 19 months mediates the relation between child-directed speech and 24-month vocabulary](processing-efficiency-mediates-cds-vocabulary.md) — related

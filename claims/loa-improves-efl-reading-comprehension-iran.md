@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Learning-oriented assessment significantly improves Iranian EFL learners' reading comprehension compared with traditional assessment (d = 1.26)"
-description: "Learning-oriented assessment significantly improves Iranian EFL learners' reading comprehension compared with traditional assessment (d = 1.26)"
+title: "An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on reading comprehension than a class given traditional assessment (d = 1.26)"
+description: "An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on reading comprehension than a class given traditional assessment (d = 1.26)"
 id: loa-improves-efl-reading-comprehension-iran
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Learning-oriented assessment significantly improves Iranian EFL learners' reading comprehension compared with traditional assessment (d = 1.26)
+# An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on reading comprehension than a class given traditional assessment (d = 1.26)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -46,7 +46,7 @@ Quasi-experimental pre-test post-test control group study: an independent-sample
 
 
 ## Related Claims
-- [Learning-oriented assessment significantly improves Iranian EFL learners' speaking performance compared with traditional assessment (d = 1.49)](loa-improves-efl-speaking-performance-iran.md) — related
+- [An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on a speaking test than a class given traditional assessment (d = 1.49)](loa-improves-efl-speaking-performance-iran.md) — related
 - [Iranian intermediate EFL learners taught through dynamic assessment outperformed a non-dynamically taught control group on a reading comprehension post-test](da-outperformed-nda-reading-comprehension-posttest.md) — related
 - [Presentation strategy instruction produces significantly higher reading comprehension post-test scores than ordinary strategy-based instruction for Iranian intermediate EFL learners](presentation-strategy-improves-efl-reading-comprehension.md) — related
 - [EFL learners taught reading comprehension with animation films outperformed traditionally taught controls on a posttest](animation-films-improve-efl-reading-comprehension-posttest.md) — related

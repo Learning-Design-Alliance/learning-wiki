@@ -38,7 +38,7 @@ For pedagogical practice, the article proposes that instructors "use gamiﬁcati
 
 ## Claims
 
-- [Using Quizizz in the translation classroom significantly improves EFL learners' translation proficiency compared with traditional non-gamified instruction](../claims/quizizz-improves-translation-proficiency.md) [+M]
+- [EFL learners in a translation class that used Quizizz scored significantly higher on a translation posttest than a class given the same items without gamification, after adjusting for pretest scores](../claims/quizizz-improves-translation-proficiency.md) [+M]
 - [Using Quizizz did not significantly improve engagement in the translation classroom relative to traditional instruction between groups](../claims/quizizz-no-between-group-engagement-effect.md) [~M]
 
 ## Related Strategies

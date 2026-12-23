@@ -47,5 +47,4 @@ Problems in the article itself, found on checking this page against it: The cita
 ## Related Claims
 - [Cause involvement positively moderates the relationship between empathy and intention to help](cause-involvement-moderates-empathy-helping.md) — related
 - [Immersive VR produces a significantly stronger long-term effect on empathy than non-immersive VR](immersive-vr-stronger-long-term-empathy-effect.md) — related
-- Empathy is identified as a mediating factor strengthening the connection between immersion and knowledge retention — related
 - [No significant difference in intention to help between immersive and non-immersive VR conditions](no-intention-to-help-difference-immersive-non-immersive-vr.md) — reports the opposite

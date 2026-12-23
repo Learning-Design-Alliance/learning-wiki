@@ -48,5 +48,4 @@ Independent-samples t-test comparing posttest means of teacher-directed (n = 31)
 - [Interviewed learners valued a dictionary app's native pronunciation models and self-recording, and a teacher's encouragement and feedback](laad-usefulness-and-teacher-impact-themes.md) — related
 - [EFL learners' listening scores rose after ten sessions of teacher-directed pronunciation instruction on Google Meet](teacher-directed-pronunciation-cmc-listening-improvement.md) — related
 - [EFL learners' listening scores rose after ten sessions of pronunciation practice with the LAAD dictionary app on Google Meet](technology-assisted-pronunciation-cmc-listening-improvement.md) — related
-- Participants perceived the Google Meet CMC platform as effective for pronunciation learning, citing face-to-face interaction and user-friendliness — related
 - [Guided ASR practice improves overall pronunciation accuracy of Korean EFL learners more than ordinary classroom pronunciation practice alone](asr-guided-practice-improves-overall-pronunciation-accuracy.md) — related

@@ -46,6 +46,5 @@ Multivariate logistic regression from the same 299-physician survey, adjusted fo
 
 ## Related Claims
 - [Only 29% of physicians who correctly diagnosed anaphylaxis selected intramuscular adrenalin as first-line treatment, and only 15% of all respondents did so](adrenalin-first-line-selected-by-minority.md) — a narrower finding that bears on this claim
-- Physicians in secondary/tertiary care diagnosed anaphylaxis significantly more often than primary care/private practice physicians — related
 - [Providers diagnose severe pre-eclampsia well (91.4%) but far fewer would administer magnesium sulfate (43.9%), revealing a diagnosis–management knowledge gap](diagnosis-management-gap-severe-pre-eclampsia.md) — related
 - [Only 33% of surveyed Russian physicians diagnosed anaphylaxis in a clearly presented paediatric clinical scenario](russian-physicians-33-percent-diagnose-anaphylaxis.md) — related

@@ -42,9 +42,8 @@ Systematic review of literature on digital transformation in education and chatb
 > "Results indicate that educational chatbots serve as valuable tools in STEM learning by providing targeted, immediate assistance and consistent access to online content at any time."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [GenAI can help students overcome contextual constraints when eliciting feedback](genai-overcomes-eliciting-constraints.md) — related
 - [AI chatbots enable flexible personalized learning by adapting teaching strategies to individual student needs](chatbot-flexible-personalized-learning.md) — related
-- Experimental-group students reported immediate answers to questions posted on the WeChat platform and found the tool portable and instantly accessible — related

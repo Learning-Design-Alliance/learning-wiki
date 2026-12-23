@@ -40,7 +40,7 @@ Author a case representing a situated context for a target competence, such as c
 
 - [Retrieved narrative cases enable Drama Manager narrative control when the emerging fabula matches case contexts](../claims/cases-enable-drama-manager-intervention.md) [+W]
 - [LLMs help bridge the gap between theoretical curricula and real-world skills by creating simulated scenarios, cases and problem contexts that are hard to reproduce in traditional classrooms](../claims/llm-simulations-bridge-theory-practice-gap.md) [+W]
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 
 ## Related Strategies
 - 
@@ -49,4 +49,4 @@ Author a case representing a situated context for a target competence, such as c
 -
 
 ## Key Sources
-- Edgar Santos, Claudia Ribeiro, Manuel Fradinho, João Pereira. (2010). Digital Storytelling for Competence Development in Games. https://scholar.google.com/scholar?q=Digital+Storytelling+for+Competence+Development+in+Games
+- Edgar Santos, Claudia Ribeiro, Manuel Fradinho, João Pereira. (2010). Digital Storytelling for Competence Development in Games. [doi:10.1007/978-3-642-20539-2_5](https://doi.org/10.1007/978-3-642-20539-2_5)

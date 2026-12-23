@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Service-learning placements with ELLs heighten preservice teachers' awareness of diverse learners"
-description: "Service-learning placements with ELLs heighten preservice teachers' awareness of diverse learners"
+title: "In 11 of 12 studies synthesised, preservice teachers showed greater awareness of diverse learners after service-learning placements with ELLs"
+description: "In 11 of 12 studies synthesised, preservice teachers showed greater awareness of diverse learners after service-learning placements with ELLs"
 id: sl-with-ells-heightens-pst-awareness
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Service-learning placements with ELLs heighten preservice teachers' awareness of diverse learners
+# In 11 of 12 studies synthesised, preservice teachers showed greater awareness of diverse learners after service-learning placements with ELLs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -46,8 +46,7 @@ Meta-synthesis of 12 studies; the author reports that in all but one study, PSTs
 
 
 ## Related Claims
-- Authentic real-life SL placements build PSTs' pedagogical methods, relationship-building skills, and confidence with ELLs — possibly the same claim (merge candidate)
 - [SL experiences enable PSTs to recognize ELLs' cultural capital as an educational resource](sl-recognition-of-cultural-capital.md) — related
-- [SL placements shift PSTs away from deficit-model thinking about ELLs](sl-shifts-psts-away-from-deficit-thinking.md) — related
+- [In several qualitative studies, many preservice teachers moved away from deficit thinking about ELLs during service-learning placements, though one study found it reinforced](sl-shifts-psts-away-from-deficit-thinking.md) — related
 - [Reciprocity in SL requires meaningful relationships and hearing the voices of those served](sl-reciprocity-voices-of-served.md) — a broader claim this one bears on
 - [Half of the preservice teachers reported that service learning changed their perceptions of stereotypes and personal values](sl-changed-stereotype-perceptions-half.md) — related

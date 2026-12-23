@@ -68,9 +68,7 @@ The review reports Leonidis et al.'s (2012) claim that the SESIL ambient-intelli
 - [GPS-supported mobile language learning outside the classroom lets students integrate classroom knowledge with authentic daily-life needs](gps-mobile-learning-integrates-classroom-and-daily-life.md) — related
 - [Microblogging and mobile blogging promote target-language interaction, cultural understanding, and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — related
 - [Learners showed positive attitudes toward receiving SMS vocabulary messages, and instant messaging raised intercultural awareness](sms-positive-attitudes-intercultural-awareness.md) — related
-- Small-screen design recommendations were explicated through an inquiry in which teachers and students interacted with learning objects on handheld devices — related
 - [Pico-projector interaction with maps improves task completion time, errors and satisfaction over smart phone screens](pico-projector-interaction-advantages-over-smartphone-screens.md) — related
-- A river-study conceptual model on handhelds supported observation, analysis, experimentation, and report writing for 72 secondary students in fieldwork — related
 - [Game structures, role playing, and the physical environment are identified as factors shaping students' thinking in AR game play](ar-game-structure-role-environment-shape-thinking.md) — related
 - [The authors of three case studies (roughly 28 students) argue that a place-based augmented reality game, Mad City Mystery, holds potential for engaging students in scientific argumentation](mad-city-mystery-ar-argumentation-cases.md) — related
 - [The effect of mobile game-based learning on learners' engagement and achievement is still to be documented in research](mgb-engagement-achievement-undocumented.md) — related
@@ -81,4 +79,3 @@ The review reports Leonidis et al.'s (2012) claim that the SESIL ambient-intelli
 - [The article discusses advantages and disadvantages of using QR codes and their application in the learning process, based on summarizing existing research](qr-code-advantages-disadvantages-table.md) — related
 - [The authors conclude that mobile learning is accessible to pupils and students and that QR-code technologies have sufficient potential in physics teaching](qr-codes-sufficient-potential-physics-learning.md) — related
 - [The article argues that a mobile information and educational environment of a HEI yields institutional advantages and gives every student free, time- and place-independent access to discipline materials](mobile-ios-advantages.md) — related
-- IoT applications in teaching include smart posters, smart boards, interactive learning materials, mobile sensors and classroom environment sensors — related

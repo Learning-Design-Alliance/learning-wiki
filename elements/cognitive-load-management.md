@@ -13,7 +13,7 @@ generated:
 # Cognitive Load Management
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (10 for, 1 mixed, 1 against) · 17 studies (5 causal, 5 quant-synthesis, 3 review, 1 associational, 1 qualitative, 1 design, 1 theoretical), `q2`–`q4` · 6 of 17 report an effect size · 7 claims rest on one study
+> **Evidence** · 12 claims (10 for, 1 mixed, 1 against) · 17 studies (5 causal, 5 quant-synthesis, 3 review, 1 associational, 1 qualitative, 1 design, 1 theoretical), `q2`–`q4` · 5 of 17 report an effect size · 7 claims rest on one study
 
 ## Description
 Cognitive load management is the element in which instruction is designed to reduce unnecessary processing and preserve effort for learning-relevant work.
@@ -30,7 +30,7 @@ Cognitive load management is the element in which instruction is designed to red
 - [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M]
 - [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [+M]
 - [Segmentation Benefits Shrink With Expertise](../claims/segmentation-benefits-shrink-with-expertise.md) [+M]
-- [Implementing VAD raised facilitator cognitive demand, debriefing time, and attention competition with the video, with segment-search time greater in lower-tech VAD](../claims/vad-implementation-costs-facilitator-cognitive-load.md) [-W]
+- [Facilitators reported that video-assisted debriefing added cognitive demand and drew attention from their explanations, and participants noticed longer debriefings, especially while segments were located in lower-tech VAD](../claims/vad-implementation-costs-facilitator-cognitive-load.md) [-W]
 - [Teachers' load-reducing instructional strategies predict lower extraneous and intrinsic cognitive load and have direct positive associations with motivation and engagement](../claims/load-reduction-instruction-predicts-lower-load-and-motivation.md) [+W] — attached 2026-10-22 from Evans et al. (2024), which proposed "Load Reduction Instruction (LRI) framework of five instructional principles"; tests this page's relationship.
 - [16.08% of student programs contained unnecessary statements](../claims/php-its-unnecessary-statements-prevalence.md) [+W]
 - [Immersive VR imposes slightly higher global cognitive load than desktop VR, though both remain low-to-moderate](../claims/immersive-vr-higher-cognitive-load-than-desktop.md) [~M] — attached 2026-12-23 from Cabero-Almenara et al. (2026), which proposed "VR learning object on Future Classrooms with load-managing design features".

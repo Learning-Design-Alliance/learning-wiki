@@ -53,4 +53,3 @@ Randomized controlled trial of 42 medical students randomized 1:1 (39 analyzed a
 - [Spaced VR simulator training yields better performance and faster skill acquisition than massed training for surgical psychomotor skills](spaced-vr-training-superior-to-massed-surgical-psychomotor.md) — a broader claim this one bears on
 - [Spaced E-learning produced higher BLS knowledge scores than massed E-learning at immediate, two-week and one-month post-tests in nursing students](spaced-elearning-higher-bls-knowledge-than-massed.md) — related
 - [No difference in bronchoscopy skill test scores between one-day spaced and weekly distributed training in Bjerrum et al.](bjerrum-no-difference-one-day-vs-weekly-spaced-bronoscopy.md) — related
-- Metaverse-enhanced learning produced 19.5% higher knowledge retention one month after course completion — related

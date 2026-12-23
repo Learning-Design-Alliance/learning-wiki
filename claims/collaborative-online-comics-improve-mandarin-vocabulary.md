@@ -69,6 +69,5 @@ Comic creations were scored by two teachers using a writing rubric (Jacobs et al
 - [Students in the collaborative online comic group spent more time on learning-related behaviors and less time on learning-unrelated behaviors than students in the other two groups](collaborative-group-more-on-task-behavior.md) — related
 - [Students had no significant improvement in Mandarin vocabulary performance in the control group or the individual comics group](no-significant-improvement-control-and-individual-groups.md) — related
 - [Students reported that internet connection instability and limited time were barriers to creating online comics](internet-and-time-barriers-online-comics.md) — related
-- EFL students taught grammar and vocabulary with Pixton comic strips scored significantly higher on a post-test than control students taught without Pixton — related
-- [Situational comic play creation improved elementary students' English performance and expressed learning autonomy](comic-drama-creation-improved-english-autonomy.md) — related
-- [A mobile multimedia learning system improved EFL students' posttest performance, and cooperative tasks outperformed individual tasks](mmls-outperformed-conventional-efl.md) — related
+- [Fifth graders in classes that created situational comic plays outperformed a conventionally taught class in English and reported greater learning autonomy](comic-drama-creation-improved-english-autonomy.md) — related
+- [EFL students using a mobile multimedia learning system outperformed conventionally taught students at posttest, and students did better on cooperative than on individual tasks](mmls-outperformed-conventional-efl.md) — related

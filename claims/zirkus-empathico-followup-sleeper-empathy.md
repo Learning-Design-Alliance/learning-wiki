@@ -57,6 +57,5 @@ Exploratory complete-case follow-up ANCOVA including families completing T1, T2 
 - [Retention improves math self-efficacy and reduces math anxiety in the first year, with effects maintained (anxiety showing a positive sleeper effect at Lag 4)](retention-self-efficacy-anxiety-effects.md) — related
 - [Zirkus Empathico increased parent-rated prosocial behavior but not child-assessed prosocial behavior](zirkus-empathico-prosocial-behavior-parent-rated.md) — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
-- Longitudinal program evaluation strategies were described in only three studies — related
 - [Only parent-rated empathy showed a significant between-group improvement after OUT to IN, with a small effect size](out-to-in-parent-rated-empathy-small-effect.md) — related
 - [Socially engaged imitation gains generalized to unfamiliar contexts and were maintained through the six-month follow-up, with no significant skill loss in the IS group](sei-gains-maintained-follow-up.md) — related

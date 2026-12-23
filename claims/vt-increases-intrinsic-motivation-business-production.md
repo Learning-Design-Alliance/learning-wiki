@@ -54,4 +54,3 @@ Quasi-experiment with pre- and post-tests in the course Business Production (N =
 - [Self-rated intrinsic motivation scores rose from pretest to posttest after VR training in one uncontrolled pre-post study (d=0.61), and presence correlated strongly with posttraining intrinsic motivation (r=.62)](vr-training-increased-intrinsic-motivation.md) — related
 - [VR-based learning significantly raises intrinsic motivation of librarian students on all three IMI subscales compared to text-based learning](vr-raises-intrinsic-motivation-librarian-students.md) — related
 - [VR group reported higher intrinsic motivation than the lecture group](vr-higher-intrinsic-motivation.md) — related
-- VR-enhanced instruction significantly increased students' intrinsic motivation measured with the Intrinsic Motivation Inventory — related

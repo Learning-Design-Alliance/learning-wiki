@@ -47,6 +47,5 @@ Authors' interpretation in the discussion of the interview data: because urban a
 
 ## Related Claims
 - [The study newly clarified the abilities to integrate divided care and to coordinate and collaborate with various medical care and welfare professionals as urban general practitioner competencies](new-urban-competencies-integration-coordination.md) — related
-- Non-urban general practitioners are characterized by providing a broad scope of care and effective utilization of limited medical resources, in contrast to urban practitioners — related
 - [Ten themes of competencies characteristic of urban general practitioners were extracted from interviews with 10 Japanese general practitioners](ten-urban-gp-competency-themes.md) — related
 - [The review reports that a Japanese interview study of 10 physicians underscored the family physician's role in coordinating multidisciplinary teams, transforming fragmented care into more integrated models](family-physician-team-coordination-japan-interviews.md) — related

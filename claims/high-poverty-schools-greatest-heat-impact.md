@@ -45,7 +45,6 @@ Observational analysis of roughly three million MAP Growth test events linked to
 
 
 ## Related Claims
-- The heat-achievement analysis links daily temperature data to MAP Growth scores for grades 3–8 in six states — related
 - [Heat effects on student performance may be more extreme for students in high-poverty schools where cooling conditions may be less reliable](heat-effects-more-extreme-high-poverty-schools-cooling.md) — possibly the same claim (merge candidate)
 - [Environmental temperatures on test days are associated with student math and reading performance, per the report this appendix documents](hot-test-days-lower-math-reading-performance.md) — a broader claim this one bears on
 - [Higher temperatures most strongly affect math scores on test days](heat-most-strongly-affects-math-scores.md) — related

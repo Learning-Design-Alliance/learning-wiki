@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Only 11.9% of the 59 studies had exactly one feature differing between compared conditions, so 79.7% of studies included comparison groups differing on more than one of the 14 course features. [→ Martella 2021](#martella-2021)
+`q2 i?` Only 11.9% of the 59 studies had exactly one feature differing between compared conditions and another 8.5% had only one difference between two of their three conditions; the other 79.7% included comparison groups differing on more than one of the 14 course features. [→ Martella 2021](#martella-2021)
 
 ## Evidence
 
@@ -56,8 +56,6 @@ Feature-difference analysis across the 59 studies, examining the 14 course featu
 
 
 ## Related Claims
-- Only a minority of active learning comparison studies include treatment fidelity checks — related
 - [Game-based learning improved pharmacy students' literature searching course scores in one reported study](game-based-learning-improves-literature-searching-scores-pharmacy.md) — related
 - [Active learning conditions more often include quizzes, homework, and learning/exam preparation than lecture conditions](active-learning-conditions-more-other-pedagogical-features.md) — a narrower finding that bears on this claim
 - [Time-on-task is frequently unequal across compared conditions, with active learning conditions typically requiring more home time](time-on-task-unequal-in-active-learning-comparisons.md) — a narrower finding that bears on this claim
-- Post-2014 comparison studies still most commonly contrast one active learning condition with one lecture condition — related

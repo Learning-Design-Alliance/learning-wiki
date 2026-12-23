@@ -9,12 +9,11 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-05
 sources:
-  - id: dahn-j-2018
+  - id: jeong-d-2018
     resource: "https://doi.org/10.1097/ACM.0000000000002237"
-    title: "Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237"
-    author: Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S.
+    title: "Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237"
+    author: Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S.
     q: 3
     i: "?"
     kind: review
@@ -25,16 +24,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Of 318 coded barriers and facilitators, 65.7% were coded in four key TDF domains, led by environmental context and resources (86 times, 27.0%) and social influences (73 times, 23.0%). [→ Dahn J 2018](#dahn-j-2018)
+`q3 i?` Of 318 coded barriers and facilitators, 65.7% were coded in four key TDF domains, led by environmental context and resources (86 times, 27.0%) and social influences (73 times, 23.0%). [→ Jeong D 2018](#jeong-d-2018)
 
 ## Evidence
 
-### Dahn J 2018
+### Jeong D 2018
 
-Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237
+Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237
 
 `q3 · i?` · `review · r2`
 
@@ -61,7 +60,6 @@ TDF-guided directed coding across the 17 included articles coded barriers and fa
 - [Practitioner-driven CPD is effective within supportive organizations, facilitated workplace learning, and effective workplace cultures.](practitioner-driven-cpd-supportive-contexts.md) — related
 - [Addressing organizational factors is at least equally important as individual-level interventions for sustaining humanistic practice and countering physician burnout.](organizational-change-as-important-as-individual-humanism-interventions.md) — related
 - [Physicians most frequently identified health education as the element they want to start or increase in their practice](physicians-want-increased-health-education.md) — related
-- Clinician barriers to insomnia recognition in family practice fall mainly on the Knowledge, Skills, and Environmental Context and Resources domains — related
 - [Teacher role in team collaboration is the highest-impact factor for social skill development through IBL (88% relevance), with teacher preparedness and limited technology access as barriers](teacher-role-team-collaboration-highest-relevance.md) — related
 - [Time constraints are among the most frequently cited barriers to CPD implementation](cpd-time-constraints-barrier.md) — related
 - [Students most often cited teamwork and motivation as facilitators of the model-making task, while coordination, resources, and knowledge gaps were the leading challenges](cpssm-teamwork-dominant-facilitator.md) — related

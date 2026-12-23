@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Both teaching self-efficacy and student-focused orientation increased over the course, but the curriculum's contribution could not be isolated"
-description: "Both teaching self-efficacy and student-focused orientation increased over the course, but the curriculum's contribution could not be isolated"
+title: "Both self-reported teaching self-efficacy and student-focused orientation were higher after the course than before, but the curriculum's contribution could not be isolated"
+description: "Both self-reported teaching self-efficacy and student-focused orientation were higher after the course than before, but the curriculum's contribution could not be isolated"
 id: pre-post-gains-without-between-arm-isolation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Both teaching self-efficacy and student-focused orientation increased over the course, but the curriculum's contribution could not be isolated
+# Both self-reported teaching self-efficacy and student-focused orientation were higher after the course than before, but the curriculum's contribution could not be isolated
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Pooled paired analyses showed pre-post gains in PTSQ overall score (0.19, p < 0.001), ATI-CCSF (0.25, p < 0.001), and the orientation index (0.26, p < 0.01), not attributable to gamification. [→ András Komócsi 2026](#andras-komocsi-2026)
+`q3 i?` Pooled paired analyses showed pre-post gains in PTSQ overall score (0.19, p < 0.001), ATI-CCSF (0.25, p < 0.001), and the orientation index (0.26, p < 0.01), but both arms took the same core curriculum, so its contribution could not be determined. [→ András Komócsi 2026](#andras-komocsi-2026)
 
 ## Evidence
 

@@ -45,11 +45,7 @@ Comparison of current estimated investments in six case study school districts a
 
 
 ## Related Claims
-- Estimated economic costs for English Learner program personnel range from $1,670 to $5,000 per English Learner student annually across interviewed LEAs — related
-- Most participating LEAs employ instructional coaches and program coordinators positioned to influence English Learner program design, but these roles are vulnerable to funding cuts — related
 - [BCLAD-authorized educators are in low supply in California and their assignments are often misaligned with bilingual program demand](bclad-supply-low-and-misaligned-with-demand.md) — related
 - [Strict class size caps raise per-student staffing costs as enrollment shrinks—a worked example shows a 44 percent cost increase when 1st grade enrollment falls from 75 to 52 students](class-size-caps-raise-costs-enrollment-decline.md) — related
 - [More than half of surveyed LEAs employ dedicated family liaisons who bridge schools and multilingual families](sv-leas-family-liaisons-bridge-multilingual-families.md) — related
-- Surveyed LEAs commonly lack key bilingual infrastructure, including materials in languages other than English and bilingual teaching supports — related
 - [Case study districts show potential underinvestment in family support and engagement, with most reporting no English Learner family/community liaisons](underinvestment-in-el-family-engagement-liaisons.md) — related
-- California underinvests in K–12 education, ranking 39th in cost-of-living-adjusted education spending and in the bottom 20 percent in fourth- and eighth-grade reading and math performance — related

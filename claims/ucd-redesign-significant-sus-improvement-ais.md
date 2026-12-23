@@ -50,8 +50,5 @@ Problems in the article itself, found on checking this page against it: The sign
 - [A redesign can score significantly higher on usability than the old version and still fall short of an acceptable score](marginal-sus-significant-difference-caveat.md) — related
 - [Redesign improvements in SUS scores and learning outcomes did not differ significantly across student, educator, and professional groups](redesign-gains-equal-across-groups-null.md) — related
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related
-- [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](ucd-redesign-sus-improvement-mtsn33-elearning.md) — a narrower finding that bears on this claim
-- Questionnaire evidence from prior research established that the AIS display needed development before the redesign began — related
+- [A User Centered Design redesign of the MTsN 33 Jakarta e-learning website averaged 82.00 on the SUS, against 48.71 for the old site](ucd-redesign-sus-improvement-mtsn33-elearning.md) — a narrower finding that bears on this claim
 - [Redesigning Platform 1 based on established design principles produced statistically significant improvements in all measured usability areas](redesign-improves-platform-usability-significantly.md) — a narrower finding that bears on this claim
-- Design approaches must adapt to the diverse needs of users and systems — a broader claim this one bears on
-- Design quality relates to user perception of products — related

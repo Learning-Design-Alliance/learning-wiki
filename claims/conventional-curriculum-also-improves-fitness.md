@@ -47,6 +47,5 @@ Problems in the article itself, found on checking this page against it: Table 7'
 ## Related Claims
 - [The experimental curriculum yielded superior fitness change scores to the conventional curriculum in most test-by-age comparisons over 12 weeks](leg-curriculum-outperforms-conventional-change-scores.md) — related
 - [Each structured 16-week exercise program produced significant pre-to-post improvements on multiple physical fitness tests in preschool children](structured-exercise-programs-prepost-fitness-improvements.md) — related
-- [Conventional PE produced significant improvement in only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
+- [Preschoolers in conventional PE improved from before to after 14 weeks on only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
 - [Children aged 3–6 in the LEG structured curriculum had better scores on six fitness tests after 12 weeks, except balance beam at ages 5–6](leg-curriculum-pre-post-fitness-gains.md) — related
-- Physical fitness levels trend upward with age in children aged 3–6 under both curricula — related

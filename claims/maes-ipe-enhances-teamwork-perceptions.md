@@ -59,4 +59,4 @@ Qualitative thematic analysis of focus groups and structured debriefings with 23
 - [Participants believe leadership training for trauma resuscitation should be multidisciplinary and interprofessional, involving emergency physicians, trauma surgeons, and nurses](interprofessional-trauma-leadership-training.md) — related
 - [Expert clinicians evaluate the VR interprofessional team training prototype as feasible and useful for medical training](expert-endorsement-vr-interprofessional-training-feasible.md) — related
 - [Real multidisciplinary teams support motivation and preparedness for learning better than improvised teams in simulated training](real-teams-support-self-efficacy-sim-training.md) — related
-- [Collaborative interprofessional team training improved critical actions in an ICU resuscitation scenario compared to individual professional training](collaborative-team-training-critical-actions-icu.md) — related
+- [Medicine and nursing students working as a team completed more critical actions in an ICU resuscitation scenario than students of either profession alone](collaborative-team-training-critical-actions-icu.md) — related

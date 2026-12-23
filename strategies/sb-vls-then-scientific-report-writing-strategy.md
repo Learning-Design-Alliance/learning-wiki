@@ -17,7 +17,7 @@ sources:
 # Integrate scenario-based virtual laboratory simulation followed by authentic scientific report writing into molecular biology courses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (2 design, 1 causal), `q1`–`q2` · 1 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 design), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that students in medical laboratory technology programs conduct a scenario-based virtual simulation on a research question, then write a scientific lab report amalgamating their virtual experimental findings with relevant scientific literature. The authors state that as part of training programs, students "could be expected to be able to apply SB-VLS customized to their curriculum to develop their scientific report writing skills". The strategy pairs an interactive research scenario with individual data analysis and report writing.
@@ -48,7 +48,6 @@ The article recommends that students in medical laboratory technology programs c
 - [Between-group effect sizes favoring SB-VLS over traditional lecture plus video lab demonstration were large for motivation, self-efficacy, and knowledge](../claims/sb-vls-between-group-large-effects-vs-vld.md) [+W]
 - [Intrinsic motivation, self-efficacy, and knowledge showed large pre-to-post increases in the SB-VLS group during a molecular cloning unit](../claims/sb-vls-large-within-group-gains-motivation-efficacy-knowledge.md) [+W]
 - [80% of students presented their scientific reports in an appropriate written style, judged on technical and scientific communication](../claims/eighty-percent-appropriate-scientific-writing-style.md) [+W]
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
 
 ## Related Patterns
 - [Simulate-Then-Authenticate](../patterns/simulate-then-authenticate.md): carries out Simulate

@@ -42,7 +42,7 @@ Subgroup analysis of theoretical test scores by curriculum type (experiments-ori
 > "TBL pedagogy also applied well in experiments-oriented courses (SMD = 2.14, 95% CI [0.86, 3.43], p < 0.00001) and theory-oriented courses (SMD = 2.77, 95% CI [1.41, 4.14], p < 0.00001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed p values do not fit their confidence intervals (e.g. SMD = 4.37, 95% CI [1.33, 7.40] is given p < 0.00001 but implies about .005; RR = 1.45 [1.04, 2.02] is given p < 0.0001 but implies about .03); the results stay significant.
 
 ## Related Claims
 - [Exploratory subgroup analysis suggests larger effects in practice courses than theory courses, driven by only 2 practice-oriented studies](llm-teaching-practice-course-subgroup-signal.md) — related

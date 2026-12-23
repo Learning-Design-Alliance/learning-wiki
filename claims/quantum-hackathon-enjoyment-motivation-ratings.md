@@ -65,8 +65,7 @@ Feedback collected from all 5 students who attended the second-day competition. 
 
 ## Related Claims
 - [Only half of the ten first-day attendees participated in the second-day competition, and completed objectives varied greatly from 2 to 10 across teams](quantum-hackathon-competition-participation-performance.md) — related
-- [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](peer-competition-focus-top-engagement-aspects.md) — related
-- [First-year medical students largely perceived gamified TurningPoint ARS games as engaging and as an effective learning tool in medical microbiology lectures.](gamified-ars-games-engaging-learning-medical-students.md) — related
+- [Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest](peer-competition-focus-top-engagement-aspects.md) — related
 - [Students rate ARS use in lectures as motivating and report more active participation](ars-motivation-active-participation-ratings.md) — related
 - [A large majority of students perceived the gamified review activities as useful, motivating, and enjoyable](students-perceive-gamification-useful-motivating-enjoyable.md) — related
 - [The hackathon shifted several students away from neutral on interest in working with quantum computers and STEM fields, though not all shifts were positive](quantum-hackathon-opinion-shifts.md) — related

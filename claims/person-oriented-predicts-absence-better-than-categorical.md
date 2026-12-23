@@ -43,10 +43,10 @@ Regression comparison for attendance outcomes in the 558-child sample. Predicted
 > "the person-oriented method predicted the number of days absent significantly better than the categorical method. However, no other significant differences were noted for days absent."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The person-oriented reading correlation in Table 3 (.232) does not match its R squared in Table 1 (.110, which implies about .33), while the other two methods match; .232 is probably a misprint for .332, so the reading claim's quoted .232 against .217 understates the difference the article tested.
 
 ## Related Claims
-- [Dimensional classification was superior for predicting Opportunity Room visits and suspensions](dimensional-method-superior-behavioral-outcomes.md) — related
+- [Dimensional classification predicted Opportunity Room visits better than both other methods, and suspensions better than the person-oriented method only](dimensional-method-superior-behavioral-outcomes.md) — related
 - [Person-oriented and dimensional methods each predicted reading achievement significantly better than the categorical method](dimensional-person-oriented-beat-categorical-reading-prediction.md) — related
 - [No classification method was significantly superior for predicting mathematics achievement](no-method-superior-predicting-math-achievement.md) — related
 - [Person-oriented classification predicts later GPA significantly better than dimensional or categorical methods](person-oriented-classification-best-predicts-gpa.md) — related

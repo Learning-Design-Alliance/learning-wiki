@@ -49,6 +49,6 @@ Raw-cohort before-and-after comparison of times from ER arrival to tests, using 
 - [Simulation-trained trauma teams obtain blood routine reports and other blood tests faster than traditional practice](simulation-team-training-faster-blood-tests.md) — related
 - [Simulation-trained ED trauma teams achieve faster initiation of hemostasis than traditional practice in grade I trauma patients](simulation-team-training-faster-hemostasis-trauma.md) — related
 - [Simulation-trained trauma teams administer tranexamic acid sooner than traditional practice in grade I trauma patients](simulation-team-training-faster-txa.md) — related
-- [Structured trauma resuscitation team training augmented by simulation improved teamwork domain ratings and reduced time to CT scanner, intubation, and operating room](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
+- [After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
 - [In one included study, simulation-based team training in a trauma bay was followed by a 16 percent reduction in total resuscitation time and faster completion of primary surveys.](steinemann-resuscitation-time-reduction.md) — related
 - [Trauma team training consistently shows no statistically significant improvement in patient mortality](ttt-no-patient-mortality-improvement.md) — related

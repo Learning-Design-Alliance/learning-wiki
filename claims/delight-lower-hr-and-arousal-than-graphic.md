@@ -51,6 +51,6 @@ Repeated measures ANOVA in the twenty-participant study showed HR differed betwe
 - [During a stressful arithmetic task, heart rate increased significantly less under both warm-toned and cool-toned lighting biofeedback than under a no-biofeedback control condition](delight-lighting-biofeedback-lowers-hr-response.md) — related
 - [Warm-toned light was more strongly associated with stress while cool-toned light felt more relaxing, per post-task ratings](warm-cool-color-perception-stress-relaxation.md) — related
 - [Heart rate did not differ between VR and 2D video groups, but skin conductance responses were significantly more frequent in the 2D video group](scr-higher-in-2d-video-group-hr-no-difference.md) — related
-- [A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure](relaxation-video-restores-baseline-arousal.md) — related
+- [Self-rated arousal changed over each VR exposure and was back at its earlier level after a five-minute nature video, with no comparison without the video](relaxation-video-restores-baseline-arousal.md) — related
 - [During the personalized-learning phase, skin conductance response frequency was significantly higher in the experimental class than the control class (d = 2.76)](scrf-higher-personalized-phase.md) — related
 - [Nursing students' mean heart rate fell and several heart rate variability measures changed during a short VR game or relaxation session, with no comparison group](ivr-ecg-hrv-relaxed-state.md) — related

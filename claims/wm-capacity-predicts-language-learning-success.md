@@ -52,6 +52,5 @@ The article's narrative review asserts, citing a large body of prior research (e
 - [Working-memory capacity correlates positively with accuracy on all four sentence-production conditions](wm-positively-correlated-all-production-conditions.md) — related
 - [After controlling for age, WM correlates significantly only with the most demanding condition (priming task, noncanonical word order)](wm-partial-correlation-only-priming-noncanonical.md) — related
 - [Evidence on working memory capacity as a moderator of the interleaving effect is mixed, but WM does not appear to be a major barrier to classroom use](working-memory-mixed-moderator-interleaving.md) — related
-- Cascade models in which IQ mediates the WM-to-achievement path fit comparably to, but not significantly better than, the original correlated models — related
 - [Two distinct implicit cognitive processes show different predictive links: implicit learning predicts skill learning, associative memory activation predicts language task success](implicit-processes-differential-predictive-links.md) — related
 - [Inter-individual differences, in particular initial WM capacity, influence successful application of the WM training intervention](initial-wm-capacity-mediates-training-response.md) — related

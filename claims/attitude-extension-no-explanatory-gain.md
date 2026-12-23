@@ -47,5 +47,4 @@ Comparison of variance explained (Table 3, 5, 7, 8) between the original UTAUT m
 ## Related Claims
 - [When attitude is included as a construct, facilitating conditions is the strongest predictor of use behavior across all three extended UTAUT models](fc-strongest-predictor-ub-with-attitude.md) — related
 - [In extended UTAUT models, attitude is a significant positive predictor of both behavioral intention and use behavior](attitude-significant-predictor-bi-ub-utaut.md) — related
-- Performance expectancy remains the best predictor of behavioral intention in the attitude-extended UTAUT model when attitude predicts use behavior — related
 - [The modified UTAUT model accounts for 62% of variance in behavioral intention and 19% of variance in use behavior.](modified-utaut-variance-explained-mall.md) — related

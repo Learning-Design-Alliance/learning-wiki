@@ -45,13 +45,8 @@ The brief argues that lockdown procedures and survival trainings such as "Run, H
 
 
 ## Related Claims
-- 95 percent of U.S. schools conduct lockdown drills annually as part of emergency response plans — related
 - [Behavioral skills training produced near-complete skill mastery of lockdown steps among young students, per studies the brief summarizes](behavioral-skills-training-mastery-lockdown-steps.md) — related
 - [Lockdown training and drill participation improved students' knowledge and perceptions of preparedness without increasing anxiety, per the studies the brief reviews](lockdown-training-improves-preparedness-without-trauma.md) — related
-- Research on SRO effectiveness does not address whether their presence deters mass shootings, though schools with police are more likely to have emergency plans and regular safety checks — related
 - [Two mass shootings exemplify how metal detectors can be insufficient at stopping such attacks](metal-detectors-insufficient-mass-shooting-cases.md) — related
 - [School shooters are rarely the bullied loners of popular stereotype, and bullying prevention alone will not eliminate shootings](shooters-not-bullied-loners.md) — related
-- State school safety legislation most commonly addresses emergency management, followed by the existence and structure of SSSCs and threat assessment — related
-- Hardening strategies such as police in schools and metal detectors intervene too late in the pathway to violence to prevent attacks — related
 - [Metal detector effectiveness depends heavily on the human element: training, correct operation and functioning equipment](metal-detector-effectiveness-human-element.md) — related
-- School shooters do not fit a single consistent profile; perpetrators, motivations, and attacks vary widely — related

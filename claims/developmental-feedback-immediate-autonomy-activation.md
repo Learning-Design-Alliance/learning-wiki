@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Developmental feedback activates autonomy need satisfaction immediately and sustains it over 16 weeks
-description: Developmental feedback activates autonomy need satisfaction immediately and sustains it over 16 weeks
+title: "Students in a class given developmental feedback reported higher autonomy need satisfaction than an evaluative-feedback class from Week 4 through Week 16, in a non-randomised comparison"
+description: "Students in a class given developmental feedback reported higher autonomy need satisfaction than an evaluative-feedback class from Week 4 through Week 16, in a non-randomised comparison"
 id: developmental-feedback-immediate-autonomy-activation
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# Developmental feedback activates autonomy need satisfaction immediately and sustains it over 16 weeks
+# Students in a class given developmental feedback reported higher autonomy need satisfaction than an evaluative-feedback class from Week 4 through Week 16, in a non-randomised comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -45,5 +45,5 @@ Longitudinal 2 × 5 mixed repeated-measures ANOVA (Greenhouse–Geisser correcte
 ## Related Claims
 - [Competence need satisfaction first dips under developmental feedback, then breaks through from Week 8](developmental-feedback-competence-initial-dip-late-leap.md) — related
 - [Relatedness need satisfaction shows a four-week latency and late-stage eruption under developmental feedback](developmental-feedback-relatedness-latency-late-eruption.md) — related
-- [Developmental feedback substantially enhances international students' overall learning engagement compared with traditional evaluative feedback](developmental-feedback-enhances-learning-engagement-international-students.md) — related
-- [Repeated-measures analysis yielded p < 0.001 group differences in autonomy, PMI, teacher and school climate, prosocial behaviours, and general climate, with eta-squared effects up to 0.073](tpsr-between-group-prepost-differences.md) — related
+- [International students in a class given developmental feedback reported higher learning engagement than those in a class given traditional evaluative feedback, in a non-randomised comparison of two intact classes](developmental-feedback-enhances-learning-engagement-international-students.md) — related
+- [Student-reported autonomy, need satisfaction, climate and prosocial behaviour changed differently across non-randomised TPSR and control groups, with eta-squared up to 0.073](tpsr-between-group-prepost-differences.md) — related

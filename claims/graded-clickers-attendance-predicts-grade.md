@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Graded clicker questions raised attendance relative to ungraded cards, and attendance significantly predicted final course grade
-description: Graded clicker questions raised attendance relative to ungraded cards, and attendance significantly predicted final course grade
+title: "Attendance was higher in a section with graded clicker questions than in one with ungraded cards, and attendance predicted final course grade"
+description: "Attendance was higher in a section with graded clicker questions than in one with ungraded cards, and attendance predicted final course grade"
 id: graded-clickers-attendance-predicts-grade
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Graded clicker questions raised attendance relative to ungraded cards, and attendance significantly predicted final course grade
+# Attendance was higher in a section with graded clicker questions than in one with ungraded cards, and attendance predicted final course grade
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
@@ -56,7 +56,7 @@ Freeman S., O'Connor E., Parks J. W., Cunningham M., Hurley D., Haak D., Dirks C
 
 `q3 · i?` · `causal · r2`
 
-Spring 2005 attendance measured automatically from clicker responses and by counting students present in the cards section; graded clickers produced much higher average daily attendance (paired t test, n = 34, p < 0.0001).
+Spring 2005 attendance measured automatically from clicker responses and by counting students present in the cards section; average daily attendance was much higher in the graded clickers section (paired t test, n = 34, p < 0.0001).
 
 > "Average attendance was much higher in the clickers section than the cards section (Figure 3A; paired t test, n = 34, p < 0.0001)."
 
@@ -87,4 +87,4 @@ Fall 2005 comparison of right/wrong versus participation grading: both approache
 - [The four spring 2005 course designs (clickers/cards × online/study-group practice) worked equally well overall, with a low-risk advantage for cards and a non-significant high-risk trend favoring clickers](four-course-designs-equally-effective.md) — related
 - [Introducing clickers raised attendance from 40% to 85% and evaluations by 30% but produced no significant difference in exam and quiz scores](clickers-raise-attendance-not-scores-astronomy.md) — related
 - [Clicker participation correlates positively with final course grade, with A students participating at about twice the rate of D/F students](clicker-participation-correlates-with-grade.md) — related
-- [Grading clicker questions for right/wrong answers improved performance on the clicker questions themselves but did not carry over to written exam performance](right-wrong-grading-clicker-questions-no-exam-carryover.md) — related
+- [Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams](right-wrong-grading-clicker-questions-no-exam-carryover.md) — related

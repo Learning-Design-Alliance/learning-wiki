@@ -15,7 +15,7 @@ sources:
     title: "Hao Yu, Weiwen Zhang, Jian Shi, Pengcheng Deng, Zeqiang Tao, Jun Ding, Shengbang Zhang, Yongming Zhang. (2026). Effect of mixed reality glasses combined with mannequin training on lumbar puncture simulated performance in medical interns: a pilot randomized controlled trial. BMC Medical Education. https://doi.org/10.1186/s12909-026-10540-z"
     author: Hao Yu, Weiwen Zhang, Jian Shi, Pengcheng Deng, Zeqiang Tao, Jun Ding, Shengbang Zhang, Yongming Zhang
     q: 3
-    i: "?"
+    i: 3
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # In a pilot RCT of medical interns, MR-glass-assisted mannequin training produced a higher baseline-adjusted total lumbar puncture skill score than mannequin-only training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After ANCOVA adjustment for a significantly higher baseline in the SM group, the MR group's post-intervention total score exceeded the SM group's (adjusted difference 17.29 points; partial η²=0.88). [→ Hao Yu 2026](#hao-yu-2026)
+`q3 i3` After ANCOVA adjustment for a significantly higher baseline in the SM group, the MR group's post-intervention total score exceeded the SM group's (adjusted difference 17.29 points; partial η²=0.88). [→ Hao Yu 2026](#hao-yu-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Hao Yu, Weiwen Zhang, Jian Shi, Pengcheng Deng, Zeqiang Tao, Jun Ding, Shengbang Zhang, Yongming Zhang. (2026). Effect of mixed reality glasses combined with mannequin training on lumbar puncture simulated performance in medical interns: a pilot randomized controlled trial. BMC Medical Education. https://doi.org/10.1186/s12909-026-10540-z
 
-`q3 · i?` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
 Principal ANCOVA of the pilot RCT (30 interns, 15 per group), with post-intervention total score as outcome and baseline as covariate. The article reports "a common adjusted between-group difference of 17.29 points (95% CI 14.74–19.85)" with parallel slopes confirmed.
 
@@ -45,7 +45,6 @@ Principal ANCOVA of the pilot RCT (30 interns, 15 per group), with post-interven
 
 
 ## Related Claims
-- Most MR-group interns rated the MR glasses positively for confidence, accuracy and spatial understanding, reported only as acceptability — related
 - [The MR group's advantage on the core puncture procedure dimension was reported as a simple effect of 5.79 points because the parallel-slopes assumption was violated](mr-core-puncture-simple-effect.md) — a narrower finding that bears on this claim
 - [No between-group difference was observed on preoperative preparation and assessment, the only dimension where MR showed no advantage](no-mr-advantage-preoperative-preparation.md) — related
 - [After MR simulator training, correct angle and direction of the puncture needle improved from 22/40 to 35/40 (p = 0.0001).](mr-training-improved-needle-angle-direction.md) — related

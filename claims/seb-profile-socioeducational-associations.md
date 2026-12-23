@@ -54,4 +54,3 @@ Study 1 examined whether profile membership in the 2012 NSW kindergarten populat
 - [PA and RAN deficit profiles are over-represented in low-SES schools, while the double-deficit profile distribution is proportional to school SES group size](pa-ran-deficits-overrepresented-low-ses.md) — related
 - [Low-performing handwriting students tend to attend schools with lower socioeconomic index](low-performers-lower-ses-schools.md) — related
 - [Only-child status, living situation and work experience were associated with caring perception profile membership](only-child-living-situation-work-experience-associated-with-caring-profile-membership.md)
-- VR effects on motivational profiles were moderated by socioeconomic status and disability status, while prior VR experience showed no significant effect — related

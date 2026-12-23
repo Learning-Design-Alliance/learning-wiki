@@ -65,7 +65,7 @@ Null results for the multiplication/division (Ma1) and proportionality (Ma3) sub
 
 
 ## Related Claims
-- [Cooperative learning improved sixth graders' decision-making skill more than traditional teaching in a Jordanian geometry unit](cooperative-learning-improves-decision-making-skill.md) — related
+- [Sixth graders taught geometry through cooperative learning scored higher than traditionally taught students on a self-report decision-making scale in a Jordanian UNRWA school](cooperative-learning-improves-decision-making-skill.md) — related
 - [A 10-week structured intervention including cooperative learning produced no statistically significant main effects on non-counting computation competence of grade-2 persistent counters relative to a control group at posttest](structured-cooperative-intervention-no-main-effect-posttest.md) — related
 - [Cooperative learning improved sixth graders' academic achievement in mathematics more than traditional teaching](cooperative-learning-improves-math-achievement.md) — related
 - [The cooperative learning intervention did not have a significant effect on problem-solving for subgroups above or below the pre-test median](cl-no-significant-effect-pretest-median-subgroups.md) — related

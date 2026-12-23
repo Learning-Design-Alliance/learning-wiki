@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The flipped classroom approach significantly enhanced senior high school students' learning achievement in textile weaving compared with traditional teacher-centred teaching"
-description: "The flipped classroom approach significantly enhanced senior high school students' learning achievement in textile weaving compared with traditional teacher-centred teaching"
+title: "First-year senior high school students in a flipped-classroom weaving class scored higher on the textile weaving post-test than a class taught in the traditional teacher-centred way"
+description: "First-year senior high school students in a flipped-classroom weaving class scored higher on the textile weaving post-test than a class taught in the traditional teacher-centred way"
 id: fc-enhances-weaving-achievement-shs
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-10
 sources:
   - id: annette-akuamoah-boateng-2022
     resource: "https://doi.org/10.3390/educsci12020131"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# The flipped classroom approach significantly enhanced senior high school students' learning achievement in textile weaving compared with traditional teacher-centred teaching
+# First-year senior high school students in a flipped-classroom weaving class scored higher on the textile weaving post-test than a class taught in the traditional teacher-centred way
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Annette Akuamoah Boateng 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
@@ -44,16 +43,16 @@ Quasi-experimental pre-test/post-test study of 44 first-year Visual Art students
 > "The ANCOVA test results [F(1, 33) = 182.80, p < 0.001] demonstrated (See Table 5) that the FC approach (Mean = 81.23; SD = 3.26) yielded more significant results than the orthodox didactic teaching approach (Mean = 65.08; SD = 4.20)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Self-efficacy post-test means of 32.70 (SD 3.87) and 17.10 (SD 3.72) imply a gap of about four SDs, which does not fit F(1, 41) = 9.85 and partial eta squared 0.194; the achievement F prints 33 error df where 44 students and one covariate give 41.
 
 ## Related Claims
 - [Control-group students reported that limited instructional hours and lack of reference resources hindered their learning of textile weaving](control-students-report-limited-hours-resources.md) — related
-- [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-self-efficacy.md) — related
+- [Students in a flipped-classroom weaving class rated their self-efficacy higher after the course than a class taught in the traditional teacher-centred way](fc-enhances-weaving-self-efficacy.md) — related
 - [Experimental-group students reported that the flipped classroom advanced self-efficacy and supported learner engagement](fc-students-report-engagement-self-efficacy.md) — related
 - [Second-year nursing students taught with blended learning combined with a flipped classroom design achieved significantly higher course grades than students taught by traditional teacher-centred learning](blended-flipped-learning-higher-nursing-course-grades.md) — a broader claim this one bears on
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — reports the opposite
 - [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — a broader claim this one bears on
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — a broader claim this one bears on
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — a broader claim this one bears on
-- [Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance](dst-flipped-classroom-improved-physics-achievement.md) — related
-- [The flipped classroom strategy significantly increased motivation to learn mathematics among 9th-grade female students compared with traditional instruction](fcs-motivation-9th-grade-female-amman.md) — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — a broader claim this one bears on
+- [Physics scores rose significantly from pre-test to post-test in a class taught with flipped digital storytelling lectures, and also in the conventionally taught comparison class](dst-flipped-classroom-improved-physics-achievement.md) — related
+- [9th-grade female students in a flipped mathematics class reported higher motivation to learn mathematics than a class taught traditionally](fcs-motivation-9th-grade-female-amman.md) — related

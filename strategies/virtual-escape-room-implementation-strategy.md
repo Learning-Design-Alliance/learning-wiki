@@ -17,7 +17,7 @@ sources:
 # Use virtual escape rooms as a low-cost synchronous alternative or complement to didactic lectures
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors conclude that delivering a virtual escape room "may be a feasible way" to adapt to virtual settings, offering knowledge delivery comparable to lecture "while creating a fun, motivating, and interactive environment for learning with minimal to no cost". Implementation follows their recipe: faculty-developed objectives guided by a practice model, multimedia-designed lecture slides per Mayer's principles, team-based online puzzles with hints and a time limit, and a closing debrief.
@@ -44,8 +44,7 @@ The authors conclude that delivering a virtual escape room "may be a feasible wa
 ## Claims
 
 - [Prisma residents rated the escape room as significantly more attention-holding than the lecture, while UCI ratings did not differ](../claims/escape-room-attention-holding-prisma-only.md) [+M]
-- [Residents at Prisma reported higher motivation for the escape room than the lecture, while UCI residents rated the formats equivalently](../claims/escape-room-motivation-program-difference.md) [+M]
-- [Knowledge retention from escape rooms versus lectures remains untested, and the study's design carries stated limitations](../claims/escape-room-retention-untested-limitations.md) [~W]
+- [Residents at Prisma reported higher enjoyment of the escape room than the lecture, while UCI residents' enjoyment ratings did not differ significantly](../claims/escape-room-motivation-program-difference.md) [+M]
 - [Emergency medicine residents showed significant pre-to-post quiz gains on escape-room content but not on lecture content at both programs](../claims/virtual-escape-room-knowledge-gains-over-lecture.md) [+M]
 
 ## Related Patterns

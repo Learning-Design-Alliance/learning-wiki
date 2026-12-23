@@ -42,19 +42,18 @@ In the same randomized controlled trial, anxiety and depression scores decreased
 > "While both groups exhibited decreases in anxiety and depression levels, these changes were not statistically significant (p > 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text reports standardized Betas (-0.520, 0.220, 0.212) as unstandardized B values; Table 4 gives B = -5.47, 1.90 and 12.11. "Academic progress" was measured with a self-report motivation questionnaire.
 
 ## Learner Variables
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Operating room students entered internship with high stress, anxiety and depression and low self-confidence](or-students-high-stress-low-confidence-at-internship-start.md) — related
 - [GAD-7 and PSS declined significantly over time in both groups, but treatment-by-time interactions were not significant](gad7-pss-time-decline-no-group-interaction.md) — related
 - [Peer mentoring reduced stress levels of operating room students compared with traditional clinical training](peer-mentoring-reduces-stress-or-students.md) — related
-- [Peer mentoring improved academic progress of operating room students compared with traditional clinical training](peer-mentoring-improves-academic-progress-or-students.md) — related
+- [Operating room students trained with peer mentoring reported greater academic progress on a motivation questionnaire than students given traditional clinical training](peer-mentoring-improves-academic-progress-or-students.md) — related
 - [Cognitive-only coaching increased deep and achieving learning approaches, academic self-concept, and reduced test anxiety and anxiety/depression, but academic performance declined relative to control; behavioural-only coaching decreased test anxiety and increased academic performance with no other effects.](cognitive-versus-behavioural-coaching-differential-effects.md) — related
 - [Over an 8-week pilot, students using the agent showed statistically significant pre-post reductions in stress and anxiety and gains in motivation with large effect sizes (Cohen's d 0.87–1.20)](pilot-psychometric-gains-stress-anxiety-motivation.md) — related
 - [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](peer-mentoring-raises-self-confidence-or-students.md) — related
 - [Depression scores increased significantly in the control group while remaining stable in the mentoring group over the semester](mentoring-protective-against-depression-worsening.md) — related
 - [Mentoring participation showed no significant group main effect on depression scores](no-group-main-effect-depression-mentoring.md) — related
-- [Mentorship reduced clinical stress in two included studies versus traditional faculty-led methods](mentorship-reduced-clinical-stress.md) — related
+- [Two included studies, one of them non-randomised, reported lower self-rated clinical stress with mentorship than with traditional faculty-led methods](mentorship-reduced-clinical-stress.md) — related

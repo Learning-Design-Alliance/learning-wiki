@@ -47,5 +47,4 @@ Review of longitudinal assessments and retrospective evidence on expert developm
 
 
 ## Related Claims
-- [Heritability of everyday abilities cannot be extrapolated to expert performance; twins almost never reach elite levels](no-heritability-extrapolation-to-expert-performance.md) — related
-- Expert chess discovery is explained by powerful selective heuristics rather than faster thinking or better memory — related
+- [The expert-performance perspective argues that heritability of everyday abilities cannot be extrapolated to expert performance, noting that twins almost never reach elite levels](no-heritability-extrapolation-to-expert-performance.md) — related

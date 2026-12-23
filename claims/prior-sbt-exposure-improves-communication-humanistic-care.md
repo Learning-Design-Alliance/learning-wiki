@@ -65,6 +65,4 @@ Same GRS assessment; the humanistic care contrast between the two named groups i
 
 ## Related Claims
 - [Prior exposure to simulation training improves checklist completion in a subsequent asthma exacerbation simulation for novice medical students](prior-sbt-exposure-improves-checklist-completion.md) — related
-- Performance competencies show positive intercorrelations during asthma simulation, with patterns differing between groups — related
 - [Knowledge of asthma diagnosis and treatment improves after simulation training in both groups, with no between-group difference](knowledge-improves-after-asthma-simulation.md) — related
-- Most students rate asthma exacerbation simulation-based training as necessary and valuable — related

@@ -47,4 +47,4 @@ Question-level pretest-posttest results (Figure 6) for the two-treatment study. 
 
 
 ## Related Claims
-- [A school learning module and a school-plus-planetarium sequence produce similarly limited overall learning gains on the AMoSS test](taste-similar-limited-learning-gains-both-treatments.md) — possibly the same claim (merge candidate)
+- [Students taught with a school module and students taught with a school-plus-planetarium sequence showed similarly limited overall gains on the AMoSS test](taste-similar-limited-learning-gains-both-treatments.md) — possibly the same claim (merge candidate)

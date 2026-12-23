@@ -42,7 +42,7 @@ Based on the finding that students revise more actively with AI-attributed feedb
 
 ## Claims
 
-- [The AI-label group made significantly more textual revisions, particularly replacements, than the teacher-label group despite rating the identical feedback less favorably](../claims/ai-label-more-revisions-dissociation.md) [+M]
+- [Learners told that feedback came from AI made significantly more replacements when revising than learners told the same feedback came from a teacher, though their ratings of the feedback did not differ significantly](../claims/ai-label-more-revisions-dissociation.md) [+M]
 
 ## Related Strategies
 

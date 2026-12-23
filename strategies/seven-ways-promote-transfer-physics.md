@@ -39,11 +39,11 @@ A set of seven practices the author elaborated "to promote transfer of learning 
 
 ## Claims
 
-- [The metacognitive strategy-transfer of learning model's effectiveness was in the high category for mathematics knowledge understanding (ES= 0.86) and physics problem-solving competency (ES= 0.83)](../claims/high-effect-sizes-transfer-math-model.md) [+W]
+- [Classes taught with a metacognitive transfer-of-mathematics model scored higher than conventionally taught classes by effect sizes the author puts in the high category, in mathematics knowledge (ES = 0.86) and physics problem solving (ES = 0.83)](../claims/high-effect-sizes-transfer-math-model.md) [+W]
 - [Mathematics prior knowledge significantly predicted students' physics problem-solving competency](../claims/math-prior-knowledge-predicts-physics-problem-solving.md) [+W]
-- [The transfer model's effect on problem solving was topic-specific: significant for level of sound intensity and Doppler effect but not for sound intensity](../claims/transfer-math-gains-topic-specific-sound-wave.md) [~W]
-- [Transfer of mathematics knowledge-model instruction improved eleventh-grade students' physics problem-solving competency compared with conventional instruction](../claims/transfer-math-model-improves-physics-problem-solving.md) [+W]
-- [Transfer of mathematics knowledge-model instruction increased students' mathematics prior-knowledge transfer on the MPT post-test](../claims/transfer-model-improves-math-prior-knowledge-transfer.md) [+W]
+- [Classes taught with the mathematics-transfer model solved problems better than conventionally taught classes on level of sound intensity and the Doppler effect, but not on sound intensity](../claims/transfer-math-gains-topic-specific-sound-wave.md) [~W]
+- [Eleventh-grade classes taught with the mathematics-transfer model scored higher on a physics problem-solving post-test than conventionally taught classes](../claims/transfer-math-model-improves-physics-problem-solving.md) [+W]
+- [Eleventh-grade classes taught with the mathematics-transfer model scored higher on the Mathematics Prior Knowledge Test post-test than conventionally taught classes](../claims/transfer-model-improves-math-prior-knowledge-transfer.md) [+W]
 
 ## Related Strategies
 - 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "AI support did not significantly change accuracy, precision, recall, or Cohen's Kappa of individual assessments, indicating quality was maintained under higher workload"
-description: "AI support did not significantly change accuracy, precision, recall, or Cohen's Kappa of individual assessments, indicating quality was maintained under higher workload"
+title: "Analysts with AI support did not differ significantly from controls in accuracy, precision, recall or Cohen's Kappa while assessing many more images; equivalence was not tested"
+description: "Analysts with AI support did not differ significantly from controls in accuracy, precision, recall or Cohen's Kappa while assessing many more images; equivalence was not tested"
 id: ai-support-no-significant-quality-metric-change
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# AI support did not significantly change accuracy, precision, recall, or Cohen's Kappa of individual assessments, indicating quality was maintained under higher workload
+# Analysts with AI support did not differ significantly from controls in accuracy, precision, recall or Cohen's Kappa while assessing many more images; equivalence was not tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q4`

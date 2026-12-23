@@ -48,7 +48,7 @@ The review's synthesis of empirical SP studies across settings (anaesthesia, obs
 ## Related Claims
 - [CST interventions underpinned by conversation analysis show improved interactional outcomes in neurology, psychiatry and aphasia settings](ca-informed-cst-interventions-improve-interaction.md) — a narrower finding that bears on this claim
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — related
-- [Direct comparisons find simulated patients as effective as real patients for CST outcomes](sp-equivalent-to-real-patients-cst.md) — related
+- [Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes](sp-equivalent-to-real-patients-cst.md) — related
 - [Evidence on simulated patients versus peer role play is mixed: equal competence in one randomised trial, higher skills and satisfaction for SPs in others](sp-versus-peer-role-play-mixed.md) — related
 - [Conversation analytic comparisons show role-played and simulated interactions differ systematically from real interactions](ca-shows-simulation-inauthenticity.md) — related
 - [SP+CBL pedagogy significantly improves teaching satisfaction compared with LBL in Chinese clinical education.](sp-cbl-improves-teaching-satisfaction.md) — related
@@ -61,7 +61,7 @@ The review's synthesis of empirical SP studies across settings (anaesthesia, obs
 - [AI-SP training was associated with higher simulated clinical interview scores in information collection, communication, and diagnostic reasoning, but not empathy](ai-sp-interview-performance-empathy-null.md) — a narrower finding that bears on this claim
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) — related
 - [CHW trainees value structured preparation, pre-briefing, and immediate SP feedback in simulation-based MI training](chws-value-structure-preparation-and-feedback-in-mi-simulation-training.md) — a narrower finding that bears on this claim
-- [Simulation-based MI training significantly improves CHW trainees' confidence in engaging in conversations with individuals holding differing opinions](simulation-mi-training-increases-chw-confidence-engaging-differing-opinions.md) — a narrower finding that bears on this claim
+- [CHW trainees rated their confidence in talking with people who hold differing opinions higher after a one-day MI lecture and simulation training than before it (single group, no comparison)](simulation-mi-training-increases-chw-confidence-engaging-differing-opinions.md) — a narrower finding that bears on this claim
 - [Authentic cases incorporating patient encounters, role-plays or multimedia motivate preclinical students' engagement and support knowledge gains](cbl-authentic-cases-motivate-engagement-knowledge.md) — related
 - [Feedback facilitators such as faculty coaches can increase trainee receptivity to patient feedback](feedback-facilitators-increase-receptivity.md) — related
 - [Simulated participants judged prepared students as performing better in simulations](sp-reflections-prepared-students-perform-better.md) — a narrower finding that bears on this claim
@@ -86,7 +86,7 @@ The review's synthesis of empirical SP studies across settings (anaesthesia, obs
 - [Trainee self-assessment scores are significantly lower than patient scores across all competencies](claim-self-scores-significantly-lower-than-patient-scores.md) — related
 - [Multi-modal training combining role-plays with immediate feedback, field practice and participatory teaching contributed to early competence development](multimodal-training-role-plays-feedback-field-practice.md) — related
 - [Standardised patients rate the counselling of role-playing seminar students significantly better than that of online-course students](sp-rating-seminar-advantage.md) — a narrower finding that bears on this claim
-- [Student self-confidence is higher after the SP module than after the peer role-play module (d = 0.37)](sp-module-higher-self-confidence-than-role-play.md) — related
+- [Students' self-rated counseling confidence was higher in the SP group than in the peer role-play group after the modules (d = 0.37), but it had also been higher before them](sp-module-higher-self-confidence-than-role-play.md) — related
 - [Optional video feedback added no apparent benefit to satisfaction, confidence, preparedness or OSCE scores, with the video-feedback group achieving the lowest OSCE scores](optional-video-feedback-no-added-benefit.md) — related
 - [Interventions explicitly targeting self-efficacy through confidence-building strategies were effective with both future and practising healthcare professionals](self-efficacy-nutrition-care-interventions.md) — a narrower finding that bears on this claim
 - [A single 30-minute conversational placement raises speech pathology students' self-reported communication skill, knowledge and confidence regardless of whether the partner is a real patient, standardised patient or virtual patient](single-conversational-placement-raises-communication-self-efficacy.md) — a narrower finding that bears on this claim

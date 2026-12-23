@@ -47,4 +47,3 @@ In the quasi-experimental study, "the improvement in backward walking was not si
 ## Related Claims
 - [Rope-skipping improved the hopping for height, jumping sideways, and moving sideways KTK sub-items relative to control](rope-skipping-improves-ktk-subitems.md) — related
 - [A 10-week fancy rope-skipping intervention improved total KTK motor coordination in children aged 7–9 years compared with a control group](rope-skipping-improves-ktk-total-coordination.md) — related
-- BMI is strongly positively correlated with one-minute rope skipping and 20 m backward run performance in obese children — related

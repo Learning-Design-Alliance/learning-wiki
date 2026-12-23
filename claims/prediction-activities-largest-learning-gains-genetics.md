@@ -89,6 +89,6 @@ Same ANOVA's activity-type main effect (partial η² = 0.059). "students scored 
 - [Students rate faded worked examples as more helpful than prediction and tell-then-practice activities for exam performance](worked-examples-rated-most-helpful-performance-genetics.md) — related
 - [Students rate prediction and tell-then-practice activities as more helpful for mastery than for exam performance, while worked examples are rated similarly for both](prediction-tell-then-practice-rated-more-mastery-than-performance.md) — related
 - [Students perceive no difference in effort among prediction, worked example, and tell-then-practice activities](equal-perceived-effort-across-problem-solving-pedagogies.md) — related
-- [The Genetics Tutor produced average pretest-to-posttest learning gains of about 18 percentage points across 45 single-unit evaluations.](genetics-tutor-18-percentage-point-gains.md) — related
+- [Students using the Genetics Tutor gained about 18 percentage points on average from pretest to posttest across 45 single-unit evaluations](genetics-tutor-18-percentage-point-gains.md) — related
 - [In the larger Experiment 2, worked-example assignments showed no significant main effect on algebra posttest scores overall](exp2-no-main-effect-of-condition.md) — related
 - [Time (pretest to posttest) produced a large significant main effect on phrase test scores in both groups](significant-phrase-gains-over-time-both-groups.md) — related

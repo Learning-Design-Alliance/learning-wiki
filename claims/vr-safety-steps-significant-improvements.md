@@ -42,13 +42,12 @@ Item-level results of the single-group pretest–posttest study (Table 2), compa
 > "Performance scores indicated statistically significant increases in key procedural steps such as hand hygiene, verifying patient identity, assessing conditions that may affect the injection (e.g., allergies), identifying the deltoid muscle site, disinfecting the injection site with antiseptic, stretching the skin, and proper syringe handling techniques (p < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 item 8 cannot be right: 0.40 ± .30 to 0.48 ± .85 is printed with Z = -4.379, P < 0.001. Satisfaction is also given as both 84.3% and 97.8%.
 
 ## Related Claims
-- Subgroup analyses by examination site and procedural step showed no statistically significant between-group differences in OSCE improvement, with small and unsystematic effects — reports the opposite
-- [Hybrid simulation with role-playing improves patient identification accuracy and allergy verification among nursing students](hybrid-simulation-improves-patient-id-and-allergy-verification.md) — related
-- [Hybrid simulation with role-playing improves hand hygiene compliance and PPE use in medication administration among nursing students](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related
-- [Role-playing simulation with SBAR-based observation improves nurse-patient communication behaviors among nursing students](role-play-sbar-improves-nurse-patient-communication.md) — related
+- [Among nursing students, patient identification and allergy checks rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study](hybrid-simulation-improves-patient-id-and-allergy-verification.md) — related
+- [Among nursing students, hand hygiene compliance and PPE use in medication administration rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related
+- [Among nursing students, observed nurse-patient communication behaviors improved between the first and second role-playing simulations, in one uncontrolled pre-post study](role-play-sbar-improves-nurse-patient-communication.md) — related
 - [Nursing students' hand hygiene before patient care in surgical wound scenarios rose from pre-test to post-test after clinical simulation, in a single-group pre-post study](simulation-improves-hand-hygiene-before-wound-care.md) — related
 - [Some VAP prevention skills did not show statistically significant changes from pre-test to post-test after simulation, in one group with no comparison group, including head-of-bed elevation, hand hygiene and cuff pressure measurement](non-significant-vap-skills-after-simulation.md) — related
 - [Wound and periwound skin care skills, including aseptic dressing technique and hand hygiene before dressing, rose from pre-test to post-test after clinical simulation in one group with no comparison group](simulation-improves-dressing-technique-skills.md) — related

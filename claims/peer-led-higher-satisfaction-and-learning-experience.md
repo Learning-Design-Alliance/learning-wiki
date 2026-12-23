@@ -42,7 +42,7 @@ Independent-samples t-tests on a self-developed questionnaire (Cronbach's α = 0
 > "Satisfaction scores were higher in the peer-led group than in the traditional group (4.5 vs 3.8, p < 0.01). Learning initiative scores showed a similar pattern (4.4 vs 3.6, p < 0.01)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed kick times are inconsistent: the overall baseline means are 42.3 s and 41.9 s, but the men and women who make up each group average 34.5 s and 36.0 s, so one set must be wrong. The kept effect-size claim rests on the overall figures.
 
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied

@@ -47,5 +47,5 @@ Pre-post comparison across the whole randomized cohort in the same RCT: the arti
 ## Related Claims
 - [Pediatric faculty members' knowledge of clinical supervision rose significantly from before to after a blended faculty development program in a single-group pre-post study (Cohen's d = 1.046)](faculty-development-increased-supervision-knowledge.md) — related
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
-- [Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
 - [Repeated testing added to a blended learning course significantly improves risk estimation and communication achievement in medical students (d = .94)](repeated-testing-improves-re-c-achievement-blended.md) — related

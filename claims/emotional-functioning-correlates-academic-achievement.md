@@ -45,8 +45,6 @@ Cross-sectional questionnaire study of 275 undergraduate medical and nursing stu
 
 
 ## Related Claims
-- Higher loneliness scores are associated with higher depression scores and lower social satisfaction among university students — related
-- No significant gender differences in depression, loneliness, social satisfaction, or academic achievement scores among university students — related
 - [Depressive symptoms are negatively related to GPA among college students](depressive-symptoms-negatively-related-to-gpa.md) — a narrower finding that bears on this claim
 - [Academic achievement correlated inversely with depression, anxiety, stress, and hyperarousal, most strongly with stress (r = −0.632)](inverse-correlation-mental-health-gpa-wartime-students.md) — a narrower finding that bears on this claim
 - [Depressive symptomatology is significantly inversely correlated with students' overall evaluation of the distance education experience](depression-negatively-correlated-de-evaluation.md) — related

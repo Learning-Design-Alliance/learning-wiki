@@ -86,4 +86,3 @@ Wilcoxon signed-rank test on the experimental group's richness parameter (cross-
 - [Control-group students' cognitive structures grew in size, richness and integratedness over 8 weeks, but misconceptions did not change significantly](control-group-flowmap-gains-but-misconceptions-unchanged.md) — related
 - [Seventh-grade students taught the particulate nature of matter unit with concept cartoons achieved significantly higher post-test scores than control students taught with the current program](concept-cartoons-raise-grade7-achievement-posttest.md) — related
 - [Misconceptions about atoms, compounds and mixtures detected at pre-test persisted or re-emerged at post-test in both experimental and control groups](misconceptions-persist-posttest-both-groups.md) — reports the opposite
-- Experimental and control 7th-grade students did not differ significantly on achievement pre-test scores before the particulate nature of matter unit — related

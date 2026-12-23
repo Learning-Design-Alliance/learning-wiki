@@ -46,7 +46,5 @@ A 2020 survey of 1023 chemistry, math and physics faculty in the US (Dancy, 2022
 
 
 ## Related Claims
-- White male physicists attribute causes of inequity to grand societal structures such as the K12 system and socioeconomic factors, absolving themselves of local responsibility. — reports the opposite
 - [Well-intentioned white male physicists justify inaction through discourses that position them as powerless despite holding disproportionate power in physics.](justifying-inaction-privileged-white-men.md) — reports the opposite
 - [Progressive white male physicists commonly locate inequity at physical distance from themselves, denying it occurs in their own classrooms, departments, institutions and field.](physical-distancing-inequity-white-male-physicists.md) — reports the opposite
-- The Brazilian physics community is poorly diverse, being predominantly male, white, heterosexual and southeastern — related

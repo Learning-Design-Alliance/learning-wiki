@@ -58,7 +58,7 @@ Direct instruction reduces unguided search during initial learning, which is whe
 - [Explicit spelling instruction improves spelling skills more than incidental instruction (Hedges' g = 0.43) and more than no instruction (g = 0.54)](../claims/explicit-spelling-instruction-beats-incidental.md) [+W]
 - [Teacher-led learning events are associated with more positive post-event emotional valence than individual events, particularly in the lecture-based implementation](../claims/teacher-led-events-more-positive-valence-than-individual.md) [~W]
 - [Students liked the demonstration method because of end-of-lesson tasks and teacher evaluation at each step](../claims/students-like-demonstration-method-tasks-and-step-evaluation.md) [~W]
-- [Explicit information showed no within-instruction effect: PI+EI equalled PI-EI and PBI+EI equalled PBI-EI on both tasks over time](../claims/ei-no-within-instruction-effect.md) [~W]
+- [Adding explicit information did not help either processing or production-based instruction, and the production-based group given it scored lower on immediate interpretation](../claims/ei-no-within-instruction-effect.md) [~W]
 
 ## The evidence by question
 - *Does explaining and modelling a new method beat leaving learners to discover it with little support?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+S]

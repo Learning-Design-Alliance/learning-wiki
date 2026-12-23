@@ -53,7 +53,7 @@ This is the report's own summary assertion, supported by its description of scor
 | Jenna Howard Terrell 2023 | q2 · qualitative · r2 | i? | [State interviewees raised three equity concerns about performance-based assessments: perce](equity-concerns-performance-based-assessments.md) (qualifies) |
 | [Kyle Dunbar 2025](https://doi.org/10.51388/20.500.12265/266) | q2 · qualitative · r? | i? | [Districts face validity, reliability, comparability, and accountability-tension challenges](pog-assessment-validity-reliability-challenges.md) (qualifies) |
 | [Ilhan 2018](https://doi.org/10.14689/ejer.2018.75.6) | q3 · associational · r2 | i? | [Raters differed significantly in severity/leniency in the MFRM analysis](raters-differed-severity-mfrm.md) (qualifies) |
-| [Morzinski 2010](https://doi.org/10.48550/arxiv.1009.3296) | q2 · design · r2 | i? | [In one community-college lab class, six scorers rating six teams with an engineering rubri](engineering-rubric-low-scoring-reliability.md) (qualifies) |
+| [Morzinski 2010](https://doi.org/10.48550/arxiv.1009.3296) | q2 · design · r2 | i? | In one community-college lab class, six scorers rating six teams with an engineering rubri (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -63,8 +63,6 @@ This is the report's own summary assertion, supported by its description of scor
 - [Districts face validity, reliability, comparability, and accountability-tension challenges in assessing future-ready skills](pog-assessment-validity-reliability-challenges.md) — related
 - [Test-taking engagement plays an essential role in the pursuit of valid scores](test-taking-engagement-essential-for-valid-scores.md) — related
 - [The authors assert that innovative assessment measures capture POG competencies more fully than traditional standardized tests](innovative-assessments-capture-pog-competencies.md) — related
-- Reporting of reliability and validity evidence for quantitative motivation measures was incomplete in K‑5 writing‑motivation studies — related
-- [In one community-college lab class, six scorers rating six teams with an engineering rubric differed by a mean of 1.2 of 9 points, which the authors read as a sign the rubric may not be reliable](engineering-rubric-low-scoring-reliability.md) — related
 - [Making trustworthiness metrics and visualizations explicit increased inter-rater reliability among learning engineers evaluating LLM responses](trustworthiness-metrics-visualizations-increase-expert-agreement.md) — related
 - [Performance-based assessments score low on generalizability, reliability, and standardization, with rater effects influencing scores](pba-psychometric-weaknesses.md) — reports the opposite
 - [Z-number representation captures both evaluation content and evaluator reliability in peer assessment](z-number-captures-reliability-peer-evaluations.md) — a narrower finding that bears on this claim

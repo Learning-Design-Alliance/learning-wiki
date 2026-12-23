@@ -40,7 +40,7 @@ The author's forward-looking recommendations: "It is recommended to examine the 
 ## Claims
 
 - [Under a flipped learning strategy, university students with internal locus of control achieved significantly higher learning retention than students with external locus of control](../claims/flipped-retention-internal-outperforms-external.md) [+W]
-- [Under a flipped learning strategy, university students with internal locus of control scored significantly higher on self-regulated learning skills than students with external locus of control](../claims/flipped-srl-internal-outperforms-external.md) [+W]
+- [Under a flipped learning strategy, university students with internal locus of control reported significantly higher self-regulated learning than students with external locus of control](../claims/flipped-srl-internal-outperforms-external.md) [+W]
 
 ## Related Strategies
 

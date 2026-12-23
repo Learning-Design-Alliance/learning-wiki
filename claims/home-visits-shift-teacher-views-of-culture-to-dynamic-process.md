@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Home visits in funds of knowledge research led teachers to see culture as a dynamic process rather than only dances, food and folklore.
-description: Home visits in funds of knowledge research led teachers to see culture as a dynamic process rather than only dances, food and folklore.
+title: "Teachers who made home visits in funds of knowledge research are reported to have begun to see culture as a dynamic process rather than only dances, food and folklore."
+description: "Teachers who made home visits in funds of knowledge research are reported to have begun to see culture as a dynamic process rather than only dances, food and folklore."
 id: home-visits-shift-teacher-views-of-culture-to-dynamic-process
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Home visits in funds of knowledge research led teachers to see culture as a dynamic process rather than only dances, food and folklore.
+# Teachers who made home visits in funds of knowledge research are reported to have begun to see culture as a dynamic process rather than only dances, food and folklore.
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r1` · `q1`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q1 i?` Teachers voiced that viewing households as repositories of funds of knowledge challenges notions of culture as only represented through dances, food, folklore, and the like. [→ Funds of Knowledge: Learning from Language Minority Households. ERIC Digest 1994](#funds-of-knowledge-learning-from-language-minority-households-eric-digest-1994)
-`q1 i?` As a result of the home visits, teachers began to view culture as a dynamic process. [→ Funds of Knowledge: Learning from Language Minority Households. ERIC Digest 1994 (2)](#funds-of-knowledge-learning-from-language-minority-households-eric-digest-1994-2)
+`q1 i?` The digest reports that, following the home visits, teachers began to view culture as a dynamic process. [→ Funds of Knowledge: Learning from Language Minority Households. ERIC Digest 1994 (2)](#funds-of-knowledge-learning-from-language-minority-households-eric-digest-1994-2)
 
 ## Evidence
 
@@ -65,5 +65,5 @@ The digest reports that "teachers begin to view culture as a dynamic process" as
 
 
 ## Related Claims
-- [Teachers who took part in funds of knowledge household research came to view their minority students as competent and raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — related
+- [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — related
 - [In the Tucson funds of knowledge project, teachers visiting language minority households found funds of knowledge to be abundant and diverse.](home-visits-reveal-abundant-diverse-household-funds-of-knowledge.md) — related

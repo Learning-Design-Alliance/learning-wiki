@@ -45,5 +45,5 @@ Univariate Spearman correlation analysis in a cross-sectional survey of 471 Ital
 
 
 ## Related Claims
-- [Co-regulation shows stronger relationships with the three CoI presences than self-regulation in an online case-based course](co-regulation-stronger-presence-relationships-than-self-regulation.md) — related
+- [Co-regulation correlated more strongly than self-regulation with social and cognitive presence in an online case-based course; neither correlated significantly with teaching presence](co-regulation-stronger-presence-relationships-than-self-regulation.md) — related
 - [Cognitive presence (r = .586) and teaching presence (r = .510) correlate strongly with satisfaction, and social presence moderately (r = .447), with no significant differences among the three](presences-correlations-satisfaction.md) — related

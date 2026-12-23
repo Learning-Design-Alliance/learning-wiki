@@ -26,7 +26,7 @@ sources:
 > **Design limits** · Chen X 2026: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Within the 112 AI-exposed students, open collaboration produced higher offloading scores than bounded support at the surface, structural, idea, and reasoning layers, with the largest differences at the deeper layers. [→ Chen X 2026](#chen-x-2026)
+`q2 i?` Within the 112 AI-exposed students, open collaboration classes had higher offloading scores than bounded support classes at the surface, structural, idea, and reasoning layers, with the largest differences at the deeper layers. [→ Chen X 2026](#chen-x-2026)
 
 ## Evidence
 
@@ -46,5 +46,5 @@ Layer-specific coded offloading comparison within the AI-exposed subsample (n = 
 ## Related Claims
 - [Open collaboration involved more prompts, greater text incorporation, less self-generated text, and deeper idea and reasoning offloading than bounded support](open-collaboration-process-intensity-profile.md) — possibly the same claim (merge candidate)
 - [Among AI-exposed students, open collaboration predicted higher aggregate offloading, which was associated with lower Week 8 higher-order thinking (indirect estimate −0.34)](offloading-mediation-lower-independent-hot.md) — related
-- [Open AI collaboration yielded the highest supported writing quality, while bounded AI support yielded the highest independent no-AI Week 8 performance](genai-supported-performance-independent-divergence.md) — related
+- [Classes using open AI collaboration had the highest supported writing quality, while classes using bounded AI support had the highest independent no-AI Week 8 performance](genai-supported-performance-independent-divergence.md) — related
 - [Bounded AI support outperformed open collaboration on all four Week 8 independent no-AI outcomes, though exact wild-cluster p values sat at the 0.050–0.063 boundary](bounded-beats-open-week8-independent-outcomes.md) — related

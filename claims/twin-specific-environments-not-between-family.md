@@ -46,25 +46,18 @@ NTFD decomposition of the shared environment in the TwinLife sample, contrasting
 
 
 ## Related Claims
-- Adjusting published twin-study ACE estimates for assortative mating raises mean heritability by about 17 points and lowers shared environmental estimates by about 16 points — related
 - [A Classical Twin Design model of educational attainment in the TwinLife sample estimates shared environmental influence at 43% and additive genetic influence at 34%](ctd-ea-ace-twinlife-43-c.md) — related
 - [Dizygotic twin correlations for educational attainment are consistently higher than non-twin sibling correlations across countries, suggesting twin-specific shared environments are a general phenomenon](dz-twin-correlations-exceed-sibling-correlations.md) — related
 - [The best-fitting NTFD model estimates heritability of educational attainment at 51% and total shared environmental influence at 26%, disaggregated into twin-specific (16%) and sibling-shared (10%) components](ntfd-best-fit-aste-51-26.md) — related
 - [Under phenotypic assortment NTFD models, parental education shows no environmental effect on offspring educational attainment once genetic influences are accounted for](parental-education-no-environmental-effect-pa-models.md) — related
-- Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects — related
-- Genetic and environmental variance components of educational achievement decrease with increasing parental SES — related
-- Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability — related
-- Within twin pairs, education–methylation associations persist but are attenuated, implicating shared environmental or genetic factors — related
 - [GPAΔ is strikingly highly heritable (85%), exceeding the heritability of achievement itself (67%)](gpad-heritability-85-percent-exceeds-achievement.md) — related
 - [Educational achievement is highly heritable across school years and subjects, with twin heritability around 60% and SNP heritability around 30%](educational-achievement-heritability-60-percent-twin-30-snp.md) — related
 - [Genetic factors account for a substantial share of variation in educational outcomes and related behavioral traits](genetic-factors-substantial-share-educational-outcome-variation.md) — related
 - [Age-to-age change in achievement is largely explained by non-shared environmental factors, while genetic and shared environmental influences are stable](genetic-stability-environmental-change-achievement.md) — related
 - [Heritability estimates are population-specific parameters, and the heritability of cognitive skills rises gradually through childhood and adolescence](heritability-population-specific-rises-through-childhood.md) — related
-- High heritability does not imply that environmental interventions to modify a trait are doomed to failure — related
 - [Associations between the rearing environment and children's outcomes can be partly or fully due to genetic confounding rather than causal environmental transmission](genetic-confounding-rearing-environment-causal-claims.md) — related
 - [A Fisherian model including relatives-in-law fits Norwegian national-test correlations with R² = 0.873, estimating heritability of 0.503 and genotypic partner correlation of 0.430, but underestimates monozygotic twins](fisherian-model-with-in-laws-underestimates-mz-twins-school-performance.md) — related
 - [Additive genetic effects explain a substantial share of variance in school grades in mathematics, German, and GPA in both 11- and 17-year-old cohorts](genetic-effects-school-grades-twinlife.md) — related
 - [Twin-shared environmental effects, not sibling-shared (family-wide) effects, explain part of grade variance, consistent with grades reflecting individual achievement](twin-shared-not-sibling-shared-environment-grades.md) — related
 - [A-level achievement at age 18 is highly heritable (59% overall; 65% STEM, 49% humanities) with small shared-environment influence](a-level-achievement-highly-heritable.md) — related
-- For women in the middle HES stratum, the shared family environment made an outsized contribution to variability in educational attainment — related
 - [A large proportion of GCSE variance is not accounted for by g, so non-g factors have a substantial impact on educational attainment](non-g-factors-substantial-impact-attainment.md) — related

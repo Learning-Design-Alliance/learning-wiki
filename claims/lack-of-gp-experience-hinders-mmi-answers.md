@@ -46,6 +46,5 @@ Thematic result from the post-NAC survey: 83/886 (9%) noted difficulty answering
 
 ## Related Claims
 - [Candidates reported difficulty completing the SJT within time limits and interpreting ambiguous questions, particularly when English was not their first language](sjt-time-and-ambiguity-difficulties.md) — related
-- Candidates valued the MMI's face-to-face opportunity to demonstrate skills, with 43% citing the ability to explain and discuss answers — related
 - [Candidates perceived the National Assessment Centre selection process as fair and informative, but wanted more preparation information](nac-candidates-fair-but-want-more-prep-info.md) — related
 - [Participating in the NAC selection process itself gave candidates insight into general practice requirements, functioning as situated learning](nac-participation-as-situated-learning.md) — related

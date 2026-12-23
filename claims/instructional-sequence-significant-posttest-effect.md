@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instructional sequence led to statistically significant posttest differences at the .01 level, accounting for an estimated .39 of posttest variance
-description: Instructional sequence led to statistically significant posttest differences at the .01 level, accounting for an estimated .39 of posttest variance
+title: "Posttest scores differed significantly (.01 level) across six instructional-sequence groups and two uninstructed control groups, but post hoc tests separated only the EGL group from the controls, not one sequence from another"
+description: "Posttest scores differed significantly (.01 level) across six instructional-sequence groups and two uninstructed control groups, but post hoc tests separated only the EGL group from the controls, not one sequence from another"
 id: instructional-sequence-significant-posttest-effect
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Instructional sequence led to statistically significant posttest differences at the .01 level, accounting for an estimated .39 of posttest variance
+# Posttest scores differed significantly (.01 level) across six instructional-sequence groups and two uninstructed control groups, but post hoc tests separated only the EGL group from the controls, not one sequence from another
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q3 i?` The one-way analysis of variance on posttest scores led to rejection of hypothesis 1 (no differences between experimental and control posttest means) at the .01 level of significance. [→ Edward Uprichard 1970](#edward-uprichard-1970)
-`q3 i?` The estimated variance-accounted-for index computed from the posttest data was .39, the proportion of posttest variance accounted for by instructional sequence. [→ Edward Uprichard 1970 (2)](#edward-uprichard-1970-2)
+`q3 i?` The estimated variance-accounted-for index computed from the posttest data was .39, the proportion of posttest variance accounted for by treatment group, counting the two control groups. [→ Edward Uprichard 1970 (2)](#edward-uprichard-1970-2)
 
 ## Evidence
 
@@ -57,7 +57,7 @@ A. EDWARD UPRICHARD. (1970). The effect of sequence in the acquisition of three 
 
 `q3 · i?` · `causal · r2`
 
-Same posttest analysis; the article reports the estimated variance-accounted-for index "computed from the posttest data was .39 (Hays, 1966)", the proportion of posttest variance accounted for by the independent variable, instructional sequence.
+Same posttest analysis; the article reports the estimated variance-accounted-for index "computed from the posttest data was .39 (Hays, 1966)", which the author describes as the proportion of variance accounted for by instructional sequence, although the groups compared include two uninstructed controls.
 
 > "The estimated oř index computed from the posttest data was .39 (Hays, 1966)."
 

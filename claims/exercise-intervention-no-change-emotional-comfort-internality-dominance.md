@@ -65,8 +65,6 @@ Same quasi-experiment, dominance subscale: "there was no significant difference"
 
 ## Related Claims
 - [A 7-month exercise intervention programme significantly increased adolescent psychosocial adjustment scores from pre-test to post-test in the experimental group](7-month-exercise-intervention-increased-psychosocial-adjustment.md) — related
-- The 7-month exercise intervention significantly increased adolescent evaluation-by-others scores from pre-test to post-test — related
 - [The 7-month exercise intervention significantly increased adolescent self-esteem scores from pre-test to post-test](exercise-intervention-increased-adolescent-self-esteem.md) — related
-- The 7-month exercise intervention significantly decreased somatic, personality and social anxiety among experimental-group adolescents — related
 - [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related
 - [A 4Rs-based reflection exercise did not detectably change dental students' self-rated awareness of uncertainty or comfort with it](reflection-exercise-no-effect-uncertainty-awareness.md) — related

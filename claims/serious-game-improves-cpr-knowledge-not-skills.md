@@ -42,7 +42,7 @@ Review's summary of the serious-game trial (LISSA-2 groups vs control groups, nu
 > "Improved knowledge among those belonging to LISSA groups. In terms of skills, there were no differences between the groups. They conclude that this is a good method to support theory but that it does not improve skills."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review contradicts itself on Roppolo et al. [9]: the results text says voice advisory manikin groups had significantly better skills, Table 3 says the only significant skill difference favoured the traditional group.
 
 ## Related Claims
 - [The review reports that simulation games support near transfer of knowledge but evidence for long-term or far transfer is less robust](simulation-near-transfer-robust-far-transfer-weak.md) — a broader claim this one bears on

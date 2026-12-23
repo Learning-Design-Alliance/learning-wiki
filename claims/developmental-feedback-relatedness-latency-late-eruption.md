@@ -47,5 +47,5 @@ Longitudinal mixed repeated-measures ANOVA of relatedness; the interaction effec
 
 ## Related Claims
 - [Competence need satisfaction first dips under developmental feedback, then breaks through from Week 8](developmental-feedback-competence-initial-dip-late-leap.md) — related
-- [Developmental feedback activates autonomy need satisfaction immediately and sustains it over 16 weeks](developmental-feedback-immediate-autonomy-activation.md) — related
-- [Developmental feedback substantially enhances international students' overall learning engagement compared with traditional evaluative feedback](developmental-feedback-enhances-learning-engagement-international-students.md) — related
+- [Students in a class given developmental feedback reported higher autonomy need satisfaction than an evaluative-feedback class from Week 4 through Week 16, in a non-randomised comparison](developmental-feedback-immediate-autonomy-activation.md) — related
+- [International students in a class given developmental feedback reported higher learning engagement than those in a class given traditional evaluative feedback, in a non-randomised comparison of two intact classes](developmental-feedback-enhances-learning-engagement-international-students.md) — related

@@ -46,7 +46,5 @@ Qualitative interview evidence from experiment-group students reported in the di
 
 
 ## Related Claims
-- Online learning with caricature animations produced significantly higher Human and Environment success scores than online learning without caricature animations — related
-- Online learning with caricature animations produced significantly higher Sun and Space success scores than online learning without caricature animations — related
-- [Embodied Nerf-gun activities increased students' self-reported understanding of, and ability to explain, key neural communication concepts in a pre-post seminar design](embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) — related
+- [Students rated their understanding of, and ability to explain, key neural communication concepts higher after a seminar of embodied Nerf-gun activities than before it (one group, no comparison)](embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) — related
 - [Most students rated RLO media components such as animations as helping them understand concepts including Forest plots](rlo-animations-helped-most-students-understand-concepts.md) — related

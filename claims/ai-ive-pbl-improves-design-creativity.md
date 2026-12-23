@@ -64,4 +64,3 @@ Two-group quasi-experiment in a Public Space Interior Design course at a vocatio
 - [The review reports that project-based learning participation was associated with higher motivation and academic achievement than traditional instruction](pbl-higher-motivation-achievement-review.md) — related
 - [The digital game-based AI chatbot fostered problem-solving tendency and computational thinking more than the traditional chatbot, but not creativity tendency](game-based-ai-chatbot-higher-order-thinking.md) — related
 - [Vocational students whose humanities course added an AI chatbot scored higher on critical thinking, communication expression and autonomous learning ability than a traditionally taught group in a quasi-experiment](chatbot-improves-professional-core-competencies.md) — related
-- Critical thinking and problem-solving skills in DKV videography still need further improvement in practice — related

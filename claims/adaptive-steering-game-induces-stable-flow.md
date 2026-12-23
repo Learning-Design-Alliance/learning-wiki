@@ -46,4 +46,4 @@ Descriptive result from the longitudinal experiment (N = 9, 40 trials): "mean Fl
 
 ## Related Claims
 - [The game sessions showed high attendance, engagement, and enjoyment, with no differences among conditions](board-game-high-engagement-enjoyment-attendance.md) — related
-- [Difficulty adaptation significantly reduced the variance of task correctness and perceived difficulty across learners](adaptation-balances-outcome-variance-across-learners.md) — related
+- [Task correctness and perceived difficulty varied less across learners in difficulty-adapted game levels than in the basic levels before them](adaptation-balances-outcome-variance-across-learners.md) — related

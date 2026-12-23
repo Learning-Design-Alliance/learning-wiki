@@ -65,6 +65,6 @@ Specification of system errors into four types in the log analysis; other causes
 
 
 ## Related Claims
-- [POED diagnostic feedback led students to read supplementary materials after incorrect answers and then answer correctly, while POEE students repeated errors](poed-diagnostic-feedback-drives-supplementary-material-use.md) — related
+- [Students given POED two-tier diagnostic feedback read supplementary materials after incorrect answers and then answered correctly, while POEE students tended to retry and repeat errors](poed-diagnostic-feedback-drives-supplementary-material-use.md) — related
 - [The voice recognition system in the VR module was highly accurate, with incorrect NLP interpretations affecting under 2% of scoring modifications](vr-voice-recognition-high-accuracy.md) — related
-- [Occupational therapy students taught with an AR-based virtual patient app were nearly four times more likely to answer diagnostic questions correctly than students receiving traditional lecture instruction](vpar-intervention-beats-lecture-nerve-diagnosis.md) — related
+- [Occupational therapy students taught with an AR-based virtual patient app had higher odds of answering diagnostic questions correctly than lecture-taught students at another university (OR 3.75)](vpar-intervention-beats-lecture-nerve-diagnosis.md) — related

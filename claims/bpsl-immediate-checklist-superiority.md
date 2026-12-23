@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` BPSL students scored significantly higher than TRAD students on binary checklists for both NGT and IVC, with Cohen’s d of 1.32/1.36 (NGT/IVC) after 3 months and 1.57/1.64 (NGT/IVC) after 6 months compared to TRAD. [→ Herrmann-Werner A 2013](#herrmann-werner-a-2013)
+`q3 i3` BPSL students scored significantly higher than TRAD students on binary checklists for both NGT and IVC, with Cohen’s d immediately after training of 1.32/1.36 (NGT/IVC) in the arms later followed up at 3 months and 1.57/1.64 (NGT/IVC) in the arms followed up at 6 months; d was 1.59/2.87 at the 3-month and 2.64/2.07 at the 6-month follow-up. [→ Herrmann-Werner A 2013](#herrmann-werner-a-2013)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Herrmann-Werner A, Nikendei C, Keifenheim K, Bosse HM, Lund F, Wagner R, Celebi 
 
 `q3 · i3` · `causal · r2`
 
-Randomised controlled trial of 91 first-year medical students in four arms (BPSL or TRAD, follow-up at 3 or 6 months); two blinded video assessors scored manikin performance on binary checklists. The article reports BPSL “resulted in an effect size (Cohen’s D) of 1.32/1.36 (NGT/IVC) and 1.57/1.64 (NGT/IVC)” versus TRAD, with immediate checklist scores significantly higher for BPSL.
+Randomised controlled trial of 91 first-year medical students in four arms (BPSL or TRAD, follow-up at 3 or 6 months); two blinded video assessors scored manikin performance on binary checklists. The article reports BPSL “resulted in an effect size (Cohen’s D) of 1.32/1.36 (NGT/IVC) and 1.57/1.64 (NGT/IVC)” versus TRAD; Table 2 shows these are the differences immediately after teaching in the 3-month and 6-month arms, although the article's sentence says “after 3 and 6 months”.
 
 > "According to these ratings, BPSL resulted in an effect size (Cohen’s D) of 1.32/1.36 (NGT/IVC) and 1.57/1.64 (NGT/IVC) after 3 and 6 months, respectively, compared to TRAD."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says the d values 1.32/1.36 and 1.57/1.64 hold 'after 3 and 6 months', but Table 2 gives them for the assessment immediately after teaching; the follow-up values are 1.59/2.87 and 2.64/2.07.
 
 ## Related Claims
 - [BPSL-trained students show significantly better skill retention than TRAD students at 3-month follow-up](bpsl-better-retention-3-months.md) — related

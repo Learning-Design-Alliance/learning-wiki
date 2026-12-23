@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Constructive alignment significantly improved students' academic performance in the MIS course"
-description: "Constructive alignment significantly improved students' academic performance in the MIS course"
+title: "A management information systems cohort taught with constructive alignment earned higher final grades than the previous, traditionally taught cohort"
+description: "A management information systems cohort taught with constructive alignment earned higher final grades than the previous, traditionally taught cohort"
 id: constructive-alignment-improves-academic-performance-mis
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Constructive alignment significantly improved students' academic performance in the MIS course
+# A management information systems cohort taught with constructive alignment earned higher final grades than the previous, traditionally taught cohort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,7 +38,7 @@ Hongfeng Zhang, Shaodan Su, Yumeng Zeng and Johnny F. I. Lam. (2022). An Experim
 
 `q2 · i?` · `causal · r1`
 
-Nonparametric Sum of Ranks (Mann–Whitney) test on final grades converted to five ordinal levels (failed to excellent) for the control (104 students) and experimental (55 students) groups. The article reports ASM Sig. (two-tailed) = 0.010; no effect size is printed, so no magnitude is claimed.
+Nonparametric Sum of Ranks (Mann–Whitney) test on final grades converted to five ordinal levels (failed to excellent) for the control cohort (class of 2019, 108 enrolled) and the experimental cohort (class of 2020, 62 enrolled). The article reports ASM Sig. (two-tailed) = 0.010; no effect size is printed, so no magnitude is claimed.
 
 > "The statistical results in Table 4 show the value of ASM. Sig. (two-tailed) was 0.010, less than 0.05, proving that the academic performance of the experimental group had a statistically significant improvement compared to that of the control group."
 
@@ -50,4 +50,4 @@ Nonparametric Sum of Ranks (Mann–Whitney) test on final grades converted to fi
 - [The CORE learning model improves students' mathematical communication skills more than expository learning in grade X trigonometry](core-model-improves-mathematical-communication.md) — related
 - [Students taught Elementary Algebra with e-books showed significantly higher mathematical critical thinking gains than students taught with conventional textbooks](ebooks-higher-critical-thinking-gain-than-textbooks.md) — related
 - [Computational concepts (sequences, loops, conditionals, parallel execution, events, robot programming) improved significantly versus control](mbot-computational-concepts-improve.md) — related
-- [Implementing constructive alignment in a scientific MIS course significantly improved students' course experience scores across most questionnaire items](constructive-alignment-improves-course-experience-mis.md) — related
+- [Students in a constructively aligned management information systems course rated their course experience higher than the previous, traditionally taught cohort on 14 of 16 questionnaire items](constructive-alignment-improves-course-experience-mis.md) — related

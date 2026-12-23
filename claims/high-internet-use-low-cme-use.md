@@ -48,4 +48,3 @@ Survey results on internet access and utilization: 4.4% had no internet access a
 - [GPs rate relevance to daily practice, reliability and conciseness as the most important requirements for educational media, while interactivity and graphical material are least valued](cme-media-requirements-relevance-reliability-conciseness.md) — related
 - [German GPs most frequently use quality circles, journals and colleagues for their learning activities, and value them as efficacious](gps-most-frequently-use-quality-circles-journals-colleagues.md) — related
 - [GPs who rarely use the internet rate didactic quality of media higher, while frequent internet users place higher demands on efficacy](internet-use-frequency-didactic-quality-efficacy-demands.md) — related
-- The internet's usefulness for professional life varied by age and specialty among Norwegian doctors in 2004, with younger doctors more positive and GPs least positive — related

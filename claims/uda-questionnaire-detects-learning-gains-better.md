@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The UDA-adapted questionnaire detected learning gains in epistemic beliefs that the original questionnaire did not show
-description: The UDA-adapted questionnaire detected learning gains in epistemic beliefs that the original questionnaire did not show
+title: "The UDA-adapted questionnaire showed larger learning gains in epistemic beliefs than the original questionnaire"
+description: "The UDA-adapted questionnaire showed larger learning gains in epistemic beliefs than the original questionnaire"
 id: uda-questionnaire-detects-learning-gains-better
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# The UDA-adapted questionnaire detected learning gains in epistemic beliefs that the original questionnaire did not show
+# The UDA-adapted questionnaire showed larger learning gains in epistemic beliefs than the original questionnaire
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

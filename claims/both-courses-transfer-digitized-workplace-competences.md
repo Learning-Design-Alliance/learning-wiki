@@ -47,5 +47,4 @@ Authors' interpretation in the discussion of the pilot field study with two coho
 ## Related Claims
 - [Meta competences partly substituted for missing domain competences in the BIM practice task](meta-competences-partly-substitute-domain-competences.md) — a narrower finding that bears on this claim
 - [VirtuIng cohort scored higher on communication, collaboration, and self-efficacy items](virtuing-cohort-higher-meta-competence-scores.md) — a narrower finding that bears on this claim
-- Students emphasized the enormous importance of digital-tool competences for the practice task — a narrower finding that bears on this claim
 - [BIM cohort scored higher on self-organization in learning and task satisfaction](bim-cohort-higher-self-organization-scores.md) — a narrower finding that bears on this claim

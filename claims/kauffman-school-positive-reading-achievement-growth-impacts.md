@@ -46,9 +46,7 @@ The report's key findings state positive, statistically significant, educational
 
 
 ## Related Claims
-- The Kauffman School evaluation examined attendance and discipline outcomes in addition to achievement during the school's first two years — related
 - [The Kauffman School had positive, statistically significant, educationally meaningful impacts on student achievement growth in math during its first two years](kauffman-school-positive-math-achievement-growth-impacts.md) — related
-- The Kauffman School had positive, statistically significant, educationally meaningful impacts on student achievement growth in science during its first two years — related
 - [The Kauffman School had substantial positive, statistically significant impacts on student achievement in mathematics, reading, and science during its first three years of operation](kauffman-school-positive-achievement-impacts-three-subjects.md) — a broader claim this one bears on
 - [The Kauffman School had positive, statistically significant, and educationally meaningful impacts on student achievement growth in mathematics, reading, and science during its first four years](kauffman-school-positive-significant-achievement-growth-impacts.md) — a broader claim this one bears on
 - [The Kauffman School produced positive, statistically significant, and educationally meaningful impacts on student achievement growth in mathematics, English language arts, and science in each of its first five years, beyond the growth of students in other Kansas City public schools](kauffman-school-positive-achievement-growth-impacts-five-years.md) — a broader claim this one bears on

@@ -51,5 +51,5 @@ Meta-analysis of 23 studies reporting examination scores, using a random effects
 - [PBL improves total cell biology examination scores compared with LBL in Chinese medical education (pooled SMD 0.89)](pbl-beats-lbl-total-exam-scores-cell-biology.md) — a narrower finding that bears on this claim
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [PBL is more effective for laboratory courses than for theory courses in Chinese undergraduate medical education](pbl-more-effective-laboratory-than-theory-courses.md) — related
-- [PBL is associated with higher overall DREEM medical educational environment scores than LBL in randomized trials](pbl-higher-dreem-than-lbl.md) — related
-- [TBL significantly increases medical students' theoretical examination scores compared with LBL in Chinese medical education (pooled SMD = 2.46)](tbl-increases-theoretical-examination-scores-china.md) — related
+- [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](pbl-higher-dreem-than-lbl.md) — related
+- [Medical students taught with TBL scored higher on theoretical examinations than those taught with lectures across 13 Chinese studies, 11 of them nonrandomized (pooled SMD = 2.46)](tbl-increases-theoretical-examination-scores-china.md) — related

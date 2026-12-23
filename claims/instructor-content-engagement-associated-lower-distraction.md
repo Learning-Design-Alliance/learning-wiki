@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learner-instructor and learner-content engagement strategies are negatively associated with digital distraction in online courses
-description: Learner-instructor and learner-content engagement strategies are negatively associated with digital distraction in online courses
+title: "In rule mining of an online-course survey, learner-content engagement strategies were weakly associated with lower digital distraction; the learner-instructor associations did not reach p < .05"
+description: "In rule mining of an online-course survey, learner-content engagement strategies were weakly associated with lower digital distraction; the learner-instructor associations did not reach p < .05"
 id: instructor-content-engagement-associated-lower-distraction
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: shi-2025
     resource: "https://doi.org/10.17605/OSF.IO/P85S3"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Learner-instructor and learner-content engagement strategies are negatively associated with digital distraction in online courses
+# In rule mining of an online-course survey, learner-content engagement strategies were weakly associated with lower digital distraction; the learner-instructor associations did not reach p < .05
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Engagement strategies with instructors and learning content emerged as negatively associated with digital distractions, including instructor-driven reflective opportunities, interactive synchronous sessions, and use of optional online resources to explore topics in greater depth. [→ Shi 2025](#shi-2025)
+`q2 i?` Engagement strategies with instructors and learning content co-occurred weakly with lower digital distraction (phi −0.055 to −0.113; the learner-content items reached p < .05, the learner-instructor items did not, p = .071 to .201), including instructor-driven reflective opportunities, interactive synchronous sessions, and use of optional online resources to explore topics in greater depth. [→ Shi 2025](#shi-2025)
 
 ## Evidence
 
@@ -51,7 +50,7 @@ ARM single-antecedent rules in the 530-student survey. Table 2 shows LI rules (e
 - [In association-rule mining of survey data from 530 college students in online courses, goal setting, environment structuring and time management were the strategies most often associated with lower digital distraction](srl-strategies-associated-lower-digital-distraction.md) — related
 - [Peer-related help-seeking and learner-learner engagement strategies appear less often in profiles of students with lower digital distraction](peer-help-seeking-inversely-associated-lower-distraction.md) — related
 - [Personal instructor messages and reflective assignments showed the largest individual associations with online course satisfaction, and personal messages with fewer motivation problems](personal-messages-largest-satisfaction-effect.md) — related
-- [Technical confidence using digital learning tools is positively associated with lower distraction levels among online learners](technical-competency-associated-lower-distraction.md) — related
+- [Technical confidence using digital learning tools co-occurred with lower distraction among online learners, but the association was very weak and not significant (phi = −0.072, p = .098)](technical-competency-associated-lower-distraction.md) — related
 - [Online students value learner-to-instructor engagement strategies most among the three interaction categories](learner-to-instructor-strategies-most-valued-online.md) — related
 - [Instructors who visibly promoted iHelp and the peer help model seemed to engender greater student engagement](ihelp-instructor-promotion-engagement.md) — related
 - [Attending to students' experiences and three interaction types is proposed as a route to more equitable online courses](equitable-online-courses-through-interaction-design.md) — related

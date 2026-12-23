@@ -48,5 +48,4 @@ Randomized controlled trial in which 43 children aged 7-9 were assigned to an af
 - [The physical activity intervention improves overall Sternberg task response accuracy in preadolescent children, with no such change in the waitlist group](pa-intervention-improves-sternberg-accuracy.md) — related
 - [A 9-month afterschool physical activity program improved cardiorespiratory fitness and the cognitive control of working memory, with ERP evidence of more effective cognitive control](kamijo-afterschool-fitness-working-memory.md) — related
 - [Nine months of after-school aerobic exercise increased VO2max percentile in preadolescent children relative to wait-list controls](cl-vo2max-group-time-interaction-fitkids.md) — possibly the same claim (merge candidate)
-- Cardiorespiratory fitness is associated with working memory and cognitive flexibility but not inhibition in children — related
 - [The physical activity group showed additional within-group gains in VO2 max beyond age-related increases, with no group × time interaction](vo2max-gains-pa-group-marginal.md) — reports the opposite

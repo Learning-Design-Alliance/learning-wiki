@@ -46,4 +46,4 @@ The article develops a pedagogical model of competitive activity in Russian lapt
 -
 
 ## Key Sources
-- Rashida G. Gabdrakhmanova and Aleksandr Y. Kostarev. (2016). Pedagogical Modeling of the Competitive Activity of Athletes in Russian Lapta. International Journal of Environmental & Science Education, 11(13), 6090-6101. https://creativecommons.org/licenses/by/4.0/
+- Rashida G. Gabdrakhmanova and Aleksandr Y. Kostarev. (2016). Pedagogical Modeling of the Competitive Activity of Athletes in Russian Lapta. International Journal of Environmental & Science Education, 11(13), 6090-6101. https://eric.ed.gov/?id=EJ1115544

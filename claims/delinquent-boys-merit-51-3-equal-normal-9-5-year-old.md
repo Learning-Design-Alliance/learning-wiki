@@ -12,8 +12,8 @@ newest_evidence: 1916
 recheck_by: 1921
 sources:
   - id: kelley-1916
-    resource: "https://www.google.com/search?q=Kelley+1916+A+Constructive+Ability+Test+Journal+of+Educational+Psychology"
-    title: "Kelley, Truman Lee. (1916). A constructive ability test. The Journal of Educational Psychology, Vol. VII, No. 1. https://www.google.com/search?q=Kelley+1916+A+Constructive+Ability+Test+Journal+of+Educational+Psychology"
+    resource: "https://doi.org/10.1037/h0070426"
+    title: "Kelley, Truman Lee. (1916). A constructive ability test. The Journal of Educational Psychology, Vol. VII, No. 1. [doi:10.1037/h0070426](https://doi.org/10.1037/h0070426)"
     author: Kelley, Truman Lee
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Kelley 1916
 
-Kelley, Truman Lee. (1916). A constructive ability test. The Journal of Educational Psychology, Vol. VII, No. 1. https://www.google.com/search?q=Kelley+1916+A+Constructive+Ability+Test+Journal+of+Educational+Psychology
+Kelley, Truman Lee. (1916). A constructive ability test. The Journal of Educational Psychology, Vol. VII, No. 1. [doi:10.1037/h0070426](https://doi.org/10.1037/h0070426)
 
 `q2 · i?` · `associational · r1`
 
@@ -48,4 +48,3 @@ Applied examination of 250 delinquent boys using the test and grading scale. The
 ## Related Claims
 - [Applying the Stanford revision to selected children in four California cities, Williams classified 32% feeble-minded, 20% borderline, 22% dull normal, and 26% normal or superior.](williams-stanford-revision-four-california-cities-classification.md) — related
 - [Scattering on the Binet scales does not support the claim that unequal development is the specific characteristic of the feeble-minded; normal pupils scatter most and imbeciles least](scattering-not-pathognomonic-of-feeble-mindedness.md) — related
-- Manual-training experience is associated with roughly two scale units higher constructive ability test scores among high-school boys of the same age, but the author attributes this to selection rather than transfer — related

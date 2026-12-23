@@ -46,4 +46,3 @@ PSLP tracking data on task completion times (Table 2). The article reports the q
 
 ## Related Claims
 - [Student teams' clustered resource-access patterns decrease across a semester of multifaceted context-rich problems](clustered-resource-access-decreases-across-multifaceted-problems.md) — related
-- [Task completion times averaged 33.3 minutes for academics across 20 tasks and 26.6 minutes for students across 19 tasks.](task-completion-times-both-groups.md) — related

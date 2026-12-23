@@ -61,7 +61,7 @@ Significance test of the treatment × academic self-concept interaction on post-
 > "Table 7 shows that the influence of academic self-concept when students were taught distillation using cultural practices resources and conventional methods on chemistry students' academic performance was = F(1,87) = 4.805, p = < 0.05."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: a ten-question test has group means of 13.71 and 10.81; in Table 7 the F values for self-concept (23.072) and the interaction (4.805) do not follow from their mean squares and the error mean square (118.865/6.443 = 18.4; 24.390/6.443 = 3.8), and model plus error sums of squares exceed the corrected total; self-concept rises from 23.37 to 66.37 on a 20-80 scale with n = 43 in a group of 42.
 
 ## Learner Variables
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — moderator: an instructional effect differs with it

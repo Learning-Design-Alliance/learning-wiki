@@ -65,5 +65,3 @@ Between-group comparison of post-test scores in the same knowledge-test analysis
 
 ## Related Claims
 - [A lecture-based class using HoloBoard produced significantly higher student engagement across behavioral, emotional, and cognitive dimensions than a normal interactive-whiteboard class with the same teaching script](holoboard-class-higher-multidimensional-engagement.md) — related
-- Both ABSL and traditionally taught groups showed statistically significant pre-test to post-test achievement gains in probability — related
-- Both control and experimental sixth-grade groups made statistically significant overall gains on the Lunar Phases Concept Inventory from pre to post — related

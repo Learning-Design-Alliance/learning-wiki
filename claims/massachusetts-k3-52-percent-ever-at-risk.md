@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Across beginning, middle, and end of year time periods, 52 percent of Massachusetts K–3 grantees' students were ever classified as at any level of reading risk, about 27 percent at the highest risk levels, and 12 to 18 percent as potentially at risk of dyslexia"
-description: "Across beginning, middle, and end of year time periods, 52 percent of Massachusetts K–3 grantees' students were ever classified as at any level of reading risk, about 27 percent at the highest risk levels, and 12 to 1..."
+title: "In 2020/21 and 2021/22, 52 percent of Massachusetts K–3 grantees' literacy screening scores were below benchmark, and 64 percent of students were below benchmark at least once in a school year"
+description: "In 2020/21 and 2021/22, 52 percent of Massachusetts K–3 grantees' literacy screening scores were below benchmark, and 64 percent of students were below benchmark at least once in a school year"
 id: massachusetts-k3-52-percent-ever-at-risk
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-23
 recheck_by: 2028
 sources:
   - id: mariann-lemke-2023
@@ -22,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Across beginning, middle, and end of year time periods, 52 percent of Massachusetts K–3 grantees' students were ever classified as at any level of reading risk, about 27 percent at the highest risk levels, and 12 to 18 percent as potentially at risk of dyslexia
+# In 2020/21 and 2021/22, 52 percent of Massachusetts K–3 grantees' literacy screening scores were below benchmark, and 64 percent of students were below benchmark at least once in a school year
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Across all time periods combined, 52 percent of students were ever classified as below benchmark or at any level of risk, 27 percent at the highest risk levels, and 12–18 percent as potentially at risk of dyslexia on assessments providing such measures. [→ Mariann Lemke 2023](#mariann-lemke-2023)
+`q2 i?` Across all time periods combined, 52 percent of screening scores fell below benchmark, 64 percent of students were below benchmark at least once in a school year and 39 percent were at significant risk at least once; 12–18 percent were classified as potentially at risk of dyslexia on assessments providing such measures. [→ Mariann Lemke 2023](#mariann-lemke-2023)
 
 ## Evidence
 
@@ -39,12 +38,12 @@ Mariann Lemke, Dan Murphy, Aaron Soo Ping Chow, Hayley Spencer, and Angela Zhang
 
 `q2 · i?` · `associational · r2`
 
-Descriptive analysis of literacy screening benchmark scores from state grantees for 2020/21 and 2021/22, representing about 10 percent of the state's K–3 population; the report states "52 percent of students were ever classified as below benchmark or showing any level of risk of reading difficulty."
+Descriptive analysis of literacy screening benchmark scores from state grantees for 2020/21 and 2021/22, representing about 10 percent of the state's K–3 population; the summary states "52 percent of students were ever classified as below benchmark or showing any level of risk of reading difficulty," but the results section gives 52 percent as the share of scores below benchmark and 64 percent as the share of students ever below benchmark.
 
 > "Across all time periods combined (beginning, middle, and end of year), 52 percent of students were ever classified as below benchmark or showing any level of risk of reading difficulty. About 27 percent of students were at the highest levels of risk as defined by each assessment."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The report contradicts itself: its key findings say 52 percent of students were ever at any risk and about 27 percent at the highest risk, while its results say 52 percent of scores were below benchmark, 64 percent of students were ever at risk, 30 percent of scores were in the highest risk category and 39 percent of students were ever at significant risk.
 
 ## Related Claims
 - [The percentage of Massachusetts K–3 students identified as significantly below benchmark decreased from 36 percent at BOY to 29 percent at EOY in 2022/23](ma-literacy-risk-declines-boy-to-eoy.md) — related

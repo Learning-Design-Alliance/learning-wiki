@@ -45,5 +45,4 @@ Survey items on sanctions for CPC non-compliance. The article notes this support
 
 
 ## Related Claims
-- 78% of surveyed EMTs believe EMTs who do not maintain CPC should not be allowed to re-register — related
 - [Substantial minorities to majorities support sanctions: 78% of EMTs and 39% of Paramedics/APs believe persistent failure to meet CPC should mandate denial of registration](cpc-sanctions-support-varies-by-level.md) — related

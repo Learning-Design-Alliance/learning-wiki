@@ -48,4 +48,3 @@ Scoping review synthesis of studies on time demands. The review reports both stu
 ## Related Claims
 - [Students experience challenges across all four aspects of transdisciplinary learning for sustainability, including unsettling reflection on sustainability issues, tensions with non-academic partners, disciplinary communication difficulties, and struggles with multiple perspectives](td-learning-four-aspect-challenges.md) — related
 - [Uncertainty is a central feature of challenges in transdisciplinary learning for sustainability, encompassing both emotional and cognitive dimensions](uncertainty-central-td-challenges.md) — related
-- Research on transdisciplinary sustainability learning disproportionately examines students, with educational staff and societal partners underrepresented — related

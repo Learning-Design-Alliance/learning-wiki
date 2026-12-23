@@ -48,5 +48,4 @@ Exploratory pilot study, baseline cohort (n = 14), resting HRV measured several 
 - [In the pre-task cohort, lower HRV recorded immediately before airway simulation is associated with higher supervisor-rated performance](pre-task-hrv-negative-performance-association.md) — reports the opposite
 - [HRV–performance association direction differs between cohorts measured pre-task versus at resting baseline, but this is hypothesis-generating only](hrv-performance-direction-differs-by-measurement-context.md) — related
 - [Self-reported stress shows no association with either HRV or simulation performance in either cohort](no-stress-association-hrv-or-performance.md) — related
-- The two cohorts differed significantly in age, years in practice, and performance scores, but not in HRV or self-reported stress — related
 - [Candidates with higher pre-training resting HRV (RMSSD) pass a three-year military pilot course at a higher rate than those with lower HRV](higher-pretraining-hrv-predicts-pilot-course-completion.md) — related

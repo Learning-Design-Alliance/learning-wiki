@@ -50,6 +50,5 @@ PLS-SEM bootstrapping (5,000 resamples) on survey data from 175 students at a to
 ## Related Claims
 - [Entrepreneurial intention has no significant direct effect on student academic performance](ei-no-direct-effect-academic-performance.md) — related
 - [Entrepreneurial intention significantly predicts personality traits, and personality traits significantly predict student academic performance](ei-predicts-traits-traits-predict-performance.md) — related
-- The PLS-SEM model shows predictive relevance for personality traits and student academic performance, but not for entrepreneurial intention — related
 - [Self-efficacy, motivation, and resilience each mediate the relationship between emotional intelligence and academic achievement](ei-achievement-mediation-three-traits.md) — related
 - [Self-efficacy, motivation, and resilience each mediate the relationship between emotional intelligence and psychological well-being](ei-wellbeing-mediation-three-traits.md) — related

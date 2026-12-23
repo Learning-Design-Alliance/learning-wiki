@@ -14,7 +14,7 @@ grain_size: lesson
 # 5E Instructional Model
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (14 for, 11 mixed, 2 against) · 17 studies (9 causal, 2 quant-synthesis, 2 review, 2 qualitative, 1 associational, 1 design), `q2`–`q3` · 3 of 17 report an effect size · 26 claims rest on one study
+> **Evidence** · 27 claims (14 for, 11 mixed, 2 against) · 17 studies (9 causal, 2 quant-synthesis, 2 review, 2 qualitative, 1 associational, 1 design), `q2`–`q3` · 4 of 17 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 

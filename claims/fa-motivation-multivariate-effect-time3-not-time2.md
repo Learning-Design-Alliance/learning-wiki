@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Formative assessment produced a significant multivariate effect on EFL students' motivation at Time 3 but not at Time 2"
-description: "Formative assessment produced a significant multivariate effect on EFL students' motivation at Time 3 but not at Time 2"
+title: "EFL students' self-reported motivation differed significantly between formative-assessment and conventional classes at Time 3 but not at Time 2"
+description: "EFL students' self-reported motivation differed significantly between formative-assessment and conventional classes at Time 3 but not at Time 2"
 id: fa-motivation-multivariate-effect-time3-not-time2
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Formative assessment produced a significant multivariate effect on EFL students' motivation at Time 3 but not at Time 2
+# EFL students' self-reported motivation differed significantly between formative-assessment and conventional classes at Time 3 but not at Time 2
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` After controlling for Time 2 motivation, formative assessment produced a significant multivariate effect on Time 3 motivation (Pillai's Trace = 0.313, partial η2 = 0.313). [→ Zhang H 2025](#zhang-h-2025)
-`q2 i?` After controlling for Time 1 motivation, formative assessment did not produce a significant multivariate effect on Time 2 motivation (Pillai's Trace = 0.093, p > 0.05). [→ Zhang H 2025 (2)](#zhang-h-2025-2)
+`q2 i3` After controlling for Time 2 motivation, the formative-assessment and conventional classes differed significantly on combined Time 3 motivation (Pillai's Trace = 0.313, partial η2 = 0.313). [→ Zhang H 2025](#zhang-h-2025)
+`q2 i?` After controlling for Time 1 motivation, the two classes did not differ significantly on combined Time 2 motivation (Pillai's Trace = 0.075, p = 0.093). [→ Zhang H 2025 (2)](#zhang-h-2025-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Zhang H, Quan J, Zhang N and Zhang L (2025). Investigating the effects of format
 
 `q2 · i?` · `causal · r2`
 
-The same MANCOVA sample controlling for Time 1 motivation: the group effect on Time 2 needs "did not reach statistical significance, Pillai's Trace is 0.093 (>0.05), partial η2 = 0.075", so the earlier effect was null.
+The same MANCOVA sample controlling for Time 1 motivation: the group effect on Time 2 needs "did not reach statistical significance" (Table 6: Pillai's Trace = 0.075, p = 0.093, partial η2 = 0.075; the running text prints the p value as the trace).
 
 > "When the first motivation domain (Autonomy 1, Relatedness 1, and Competence 1) was entered as covariates, the multivariate effect of group did not reach statistical significance, Pillai's Trace is 0.093 (>0.05), partial η2 = 0.075 (see Table 6)."
 
@@ -68,4 +68,4 @@ The same MANCOVA sample controlling for Time 1 motivation: the group effect on T
 - [Autonomy and competence gains under formative assessment were modest and non-significant at Time 3](fa-autonomy-competence-gains-non-significant.md) — related
 - [Self-assessment has a significant simultaneous effect on students' independence and writing competence together](self-assessment-simultaneous-effect-manova.md) — related
 - [The CEA learning model has a significant simultaneous effect on EFL students' speaking performance and feedback literacy](cea-simultaneous-effect-speaking-feedback-literacy.md) — related
-- [Formative assessment significantly raised relatedness at Time 3, the only motivation domain with a significant group difference](fa-relatedness-only-significant-motivation-gain.md) — a narrower finding that bears on this claim
+- [At Time 3, students in the formative-assessment class reported higher relatedness than the conventional class, the only motivation domain with a significant group difference](fa-relatedness-only-significant-motivation-gain.md) — a narrower finding that bears on this claim

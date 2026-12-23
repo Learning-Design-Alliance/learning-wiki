@@ -45,6 +45,5 @@ Interaction term (Learning Model * School) from the two-way ANOVA in Table 5; th
 
 
 ## Related Claims
-- [Networked-based Inquiry produces significantly higher 21st-century skills than inquiry-based learning in senior high school physics](networked-based-inquiry-higher-21st-century-skills-than-inquiry.md) — related
-- [Experimental groups reached an average 21st-century skills level of 85 (high category) with a moderate N-Gain of 0.64](networked-inquiry-85-average-ngain-064.md) — related
+- [Senior high school physics students taught with Networked-based Inquiry were rated higher on 21st-century skills than comparison classes taught with inquiry-based learning](networked-based-inquiry-higher-21st-century-skills-than-inquiry.md) — related
 - [21st-century skills under Networked-based Inquiry do not differ significantly across high, moderate, and low school categories](networked-inquiry-no-school-category-difference.md) — related

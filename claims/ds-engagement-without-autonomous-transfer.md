@@ -45,7 +45,7 @@ Changing-criterion single-case (ABC) design with three early-years pupils taught
 
 
 ## Related Claims
-- [AI-based educational interventions for students with Down syndrome show a large pooled effect on learning measures (g = 2.00), but the estimate is imprecise and exploratory](ai-ds-interventions-pooled-g-2-imprecise.md) — related
+- [The pooled estimate for AI-based educational interventions on learning in students with Down syndrome is large (g = 2.00) but not statistically significant (95% CI −0.89 to 4.90), so no effect is established](ai-ds-interventions-pooled-g-2-imprecise.md) — related
 - [There are more AI tools for Down syndrome than evidence of their effectiveness: several adaptive platforms stop at usability without measuring learning](tools-outweigh-effectiveness-evidence.md) — a broader claim this one bears on
 - [Certainty of the evidence on AI-based interventions for students with Down syndrome is very low due to serious risk of bias and imprecision](ai-ds-certainty-very-low-grade.md) — a broader claim this one bears on
 - [All groups, including individuals with Down, Fragile X, and Williams syndromes, adapted their choices based on deterministic feedback, staying with rewarded options and switching after losses](feedback-learning-intact-genetic-id-groups.md) — related

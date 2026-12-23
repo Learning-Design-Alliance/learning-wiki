@@ -46,4 +46,3 @@ Secondary evaluation comparing teacher and model actions for states the student 
 
 ## Related Claims
 - [SUA-AIR does not statistically outperform the AIR baseline; adding dual uncertainties is inconclusive as an improvement](sua-air-not-significantly-better-than-air.md) — related
-- Advice reuse (SUA-AIR and AIR) yields a statistically significant performance boost over non-reuse advising agents in Freeway and Pong, and late-training gains in Q*bert — related

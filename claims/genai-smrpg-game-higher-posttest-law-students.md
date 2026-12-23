@@ -64,11 +64,8 @@ Same randomized controlled experiment; estimated marginal means from the ANCOVA 
 
 
 ## Related Claims
-- [The experimental group started with a lower pre-test mean but achieved a higher post-test mean than the control group](smrpg-pre-post-descriptives-law-groups.md) — related
-- [The between-group post-test difference remained significant in Quade’s nonparametric ANCOVA and in a linear mixed-effects model accounting for game-group clustering](smrpg-effect-robust-sensitivity-analyses.md) — related
 - [Students described an immersive learning environment in the GenAI-assisted SMRPG in which they shifted from passive recipients to active participants](smrpg-immersive-learning-environment-theme.md) — related
 - [Students reported that the game enabled contextualized activation and integrated application of disciplinary knowledge, including cross-disciplinary connections](smrpg-contextualized-knowledge-activation-theme.md) — related
-- Students reported that the game stimulated and maintained learning motivation, extending to a reflective learning orientation about their own limitations — related
 - [Pre-service teachers who learned ICT spreadsheets via a Semantic Web based learning environment achieved significantly higher post-test scores than those receiving traditional teaching](swbl-higher-ict-achievement-than-traditional-teaching.md) — a broader claim this one bears on
 - [TIBLEP students achieved significantly higher adjusted post-test achievement than traditionally taught students, F(1, 180) = 133.83, p < .001, partial η2 = .426](tiblep-higher-achievement-ancova.md) — related
 - [Undergraduate sports-science students receiving VR-supported sports training achieved significantly higher post-test learning outcomes than control students receiving traditional instruction (d = 1.28).](vr-sports-training-higher-learning-outcomes.md) — related

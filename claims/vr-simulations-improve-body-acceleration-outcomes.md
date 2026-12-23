@@ -46,7 +46,6 @@ Study with 222 physics students at two universities in Kazakhstan, which the aut
 
 
 ## Related Claims
-- VR-enhanced physics instruction increased student engagement and conceptual understanding of body acceleration — possibly the same claim (merge candidate)
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — a broader claim this one bears on
 - [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — a broader claim this one bears on

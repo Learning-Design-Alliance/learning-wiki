@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The prototyping exercise promoted exchange of ideas for HLC development and enhanced a shared image of the HLC among team members
-description: The prototyping exercise promoted exchange of ideas for HLC development and enhanced a shared image of the HLC among team members
+title: "Design team members reported that a prototyping exercise promoted exchange of ideas for HLC development, and the workshop it was part of seemed to enhance a shared image of the HLC"
+description: "Design team members reported that a prototyping exercise promoted exchange of ideas for HLC development, and the workshop it was part of seemed to enhance a shared image of the HLC"
 id: prototyping-exercise-promotes-idea-exchange-shared-image
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-22
 sources:
   - id: cremers-2016
     resource: "https://doi.org/10.1007/s11251-016-9398-5"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The prototyping exercise promoted exchange of ideas for HLC development and enhanced a shared image of the HLC among team members
+# Design team members reported that a prototyping exercise promoted exchange of ideas for HLC development, and the workshop it was part of seemed to enhance a shared image of the HLC
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Participants reported that the prototyping exercise promoted exchange of ideas about further HLC development, and the workshop enhanced a shared image of the HLC. [→ Cremers 2016](#cremers-2016)
+`q2 i?` Participants reported that the prototyping exercise promoted exchange of ideas about further HLC development, and the workshop as a whole seemed to enhance a shared image of the HLC. [→ Cremers 2016](#cremers-2016)
 
 ## Evidence
 
@@ -48,7 +47,7 @@ Evaluation of the workshop form across all four cases. Building physical prototy
 ## Related Claims
 
 - [Examples of features from the original research context in the guidebook helped participants understand the design principles and relate them to their own HLC](context-examples-enhance-understanding-design-principles.md)
-- [A boundary crossing intervention led most interprofessional design team members to perceive a set of HLC design principles as useful for structuring knowledge and gaining an overview of HLC design](boundary-crossing-intervention-enhances-perceived-usefulness-design-principles.md) — related
+- [After a boundary crossing intervention, most interprofessional design team members reported that a set of HLC design principles helped them structure their knowledge and get an overview of HLC design](boundary-crossing-intervention-enhances-perceived-usefulness-design-principles.md) — related
 - [Collaborative technologies support learning by enabling learners to share and exchange both ideas and their own digital products](collaborative-technologies-enable-sharing-ideas-and-digital-products.md) — related
 - [Engineering, product design, and service design teams differ significantly in shared epistemic agency during collaborative prototyping](design-disciplines-differ-shared-epistemic-agency-prototyping.md) — related
 - [All teams showed divergent-then-convergent idea improvement patterns across prototyping sessions](divergent-convergent-idea-improvement-prototyping.md) — related

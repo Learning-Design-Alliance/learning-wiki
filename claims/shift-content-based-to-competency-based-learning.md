@@ -50,4 +50,3 @@ The review's own descriptive observation over studies published 1999–2024, not
 - [OSCE use in orthodontic education improves diagnostic accuracy, procedural proficiency, and communication skills through simulated patient interactions](osce-improves-orthodontic-clinical-competence.md) — related
 - [The technical approach has remained dominant in school swimming over the last two decades, with no temporal trend toward educational approaches](no-temporal-shift-school-swimming-approach.md) — related
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related
-- CA prototype technologies shifted from rule-based and deterministic systems toward open-source tools, pre-trained LLMs, and retrieval-augmented generation pipelines — related

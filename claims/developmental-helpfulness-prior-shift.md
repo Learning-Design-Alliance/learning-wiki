@@ -8,29 +8,29 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-10
 evidence_strength: weak
-newest_evidence: 2010
-recheck_by: 2015
+newest_evidence: 2012
+recheck_by: 2017
 sources:
-  - id: shafto-et-al-2010
-    resource: "https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent"
-    title: "Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors. (2010). Epistemic trust: Modeling children's reasoning about others' knowledge and intent. https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent"
-    author: "Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors"
+  - id: shafto-et-al-2012
+    resource: "https://doi.org/10.1111/j.1467-7687.2012.01135.x"
+    title: "Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A. (2012). Epistemic trust: modeling children’s reasoning about others’ knowledge and intent. *Developmental Science, 15*(3), 436-447. [doi:10.1111/j.1467-7687.2012.01135.x](https://doi.org/10.1111/j.1467-7687.2012.01135.x)"
+    author: "Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A."
     q: 1
     i: "?"
     kind: theoretical
     rigour: 3
-  - id: shafto-et-al-2010-2
-    resource: "https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent"
-    title: "Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors. (2010). Epistemic trust: Modeling children's reasoning about others' knowledge and intent. https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent"
-    author: "Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors"
+  - id: shafto-et-al-2012-2
+    resource: "https://doi.org/10.1111/j.1467-7687.2012.01135.x"
+    title: "Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A. (2012). Epistemic trust: modeling children’s reasoning about others’ knowledge and intent. *Developmental Science, 15*(3), 436-447. [doi:10.1111/j.1467-7687.2012.01135.x](https://doi.org/10.1111/j.1467-7687.2012.01135.x)"
+    author: "Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A."
     q: 1
     i: "?"
     kind: theoretical
     rigour: 3
-  - id: shafto-et-al-2010-3
-    resource: "https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent"
-    title: "Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors. (2010). Epistemic trust: Modeling children's reasoning about others' knowledge and intent. https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent"
-    author: "Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors"
+  - id: shafto-et-al-2012-3
+    resource: "https://doi.org/10.1111/j.1467-7687.2012.01135.x"
+    title: "Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A. (2012). Epistemic trust: modeling children’s reasoning about others’ knowledge and intent. *Developmental Science, 15*(3), 436-447. [doi:10.1111/j.1467-7687.2012.01135.x](https://doi.org/10.1111/j.1467-7687.2012.01135.x)"
+    author: "Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A."
     q: 2
     i: "?"
     kind: theoretical
@@ -41,18 +41,18 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · theoretical `r3` · `q1`–`q2`
-> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2015**: baselines and conditions change
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2017**: baselines and conditions change
 
 ## Subclaims
-`q1 i?` The best-fitting helpfulness prior for three-year-olds was 0.9 with strength 3, versus 0.6 and 1 for four-year-olds. [→ Shafto et al. 2010](#shafto-et-al-2010)
-`q1 i?` With this stronger prior, the model predicts three-year-olds should not behave differently whether told the informant is a liar or not. [→ Shafto et al. 2010 (2)](#shafto-et-al-2010-2)
-`q2 i?` Convergent evidence cited from Corriveau, Meints, & Harris (2009): three-year-olds did not distinguish accurate from neutral informants, unlike four-year-olds. [→ Shafto et al. 2010 (3)](#shafto-et-al-2010-3)
+`q1 i?` The best-fitting helpfulness prior for three-year-olds was 0.9 with strength 3, versus 0.6 and 1 for four-year-olds. [→ Shafto et al. 2012](#shafto-et-al-2012)
+`q1 i?` With this stronger prior, the model predicts three-year-olds should not behave differently whether told the informant is a liar or not. [→ Shafto et al. 2012 (2)](#shafto-et-al-2012-2)
+`q2 i?` Convergent evidence cited from Corriveau, Meints, & Harris (2009): three-year-olds did not distinguish accurate from neutral informants, unlike four-year-olds. [→ Shafto et al. 2012 (3)](#shafto-et-al-2012-3)
 
 ## Evidence
 
-### Shafto et al. 2010
+### Shafto et al. 2012
 
-Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors. (2010). Epistemic trust: Modeling children's reasoning about others' knowledge and intent. https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent
+Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A. (2012). Epistemic trust: modeling children’s reasoning about others’ knowledge and intent. *Developmental Science, 15*(3), 436-447. [doi:10.1111/j.1467-7687.2012.01135.x](https://doi.org/10.1111/j.1467-7687.2012.01135.x)
 
 `q1 · i?` · `theoretical · r3`
 
@@ -60,9 +60,9 @@ Modeling of the three-year-olds' data: fitting the intent parameter by grid sear
 
 > "Consistent with this prediction, the best ﬁtting prior over helpfulness was 0.9 rather than 0.6, and the strength of this bias was 3 rather than 1; this corresponds to a strong bias to believe that the informant will be helpful."
 
-### Shafto et al. 2010 (2)
+### Shafto et al. 2012 (2)
 
-Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors. (2010). Epistemic trust: Modeling children's reasoning about others' knowledge and intent. https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent
+Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A. (2012). Epistemic trust: modeling children’s reasoning about others’ knowledge and intent. *Developmental Science, 15*(3), 436-447. [doi:10.1111/j.1467-7687.2012.01135.x](https://doi.org/10.1111/j.1467-7687.2012.01135.x)
 
 `q1 · i?` · `theoretical · r3`
 
@@ -70,9 +70,9 @@ For the Mascaro & Sperber deception task specifically, "the model makes distinct
 
 > "The model makes distinctly diﬀerent predictions for the three-year-olds than it did for the four-year-olds, suggesting (correctly) that three-year-olds should not behave diﬀerently whether told that the informant is a liar or not."
 
-### Shafto et al. 2010 (3)
+### Shafto et al. 2012 (3)
 
-Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors. (2010). Epistemic trust: Modeling children's reasoning about others' knowledge and intent. https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent
+Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A. (2012). Epistemic trust: modeling children’s reasoning about others’ knowledge and intent. *Developmental Science, 15*(3), 436-447. [doi:10.1111/j.1467-7687.2012.01135.x](https://doi.org/10.1111/j.1467-7687.2012.01135.x)
 
 `q2 · i?` · `theoretical · r3`
 

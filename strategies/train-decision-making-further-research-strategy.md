@@ -38,7 +38,7 @@ The article calls for training students on acquiring decision-making skill due t
 
 ## Claims
 
-- [Cooperative learning improved sixth graders' decision-making skill more than traditional teaching in a Jordanian geometry unit](../claims/cooperative-learning-improves-decision-making-skill.md) [+W]
+- [Sixth graders taught geometry through cooperative learning scored higher than traditionally taught students on a self-report decision-making scale in a Jordanian UNRWA school](../claims/cooperative-learning-improves-decision-making-skill.md) [+W]
 
 ## Related Strategies
 

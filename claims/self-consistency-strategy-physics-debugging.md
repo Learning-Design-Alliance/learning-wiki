@@ -64,7 +64,6 @@ Video analysis of the group's gestures during the debugging phase, showing confi
 
 
 ## Related Claims
-- Physics debugging in P3 is bounded by two phases, bug recognition and bug resolution, identified around (60 ± 5) minutes into the group's problem — related
 - [Physics-debugging groups in P3 exhibit a unique group interaction afforded by the practices specific to computational physics, namely problem debugging](physics-debugging-unique-group-interaction-p3.md) — a broader claim this one bears on
 - [The P3 group's less strategic strategy, play, involved haphazard changes to the initial momentum that eventually resolved the bug](play-strategy-haphazard-code-changes.md) — reports the opposite
 - [During bug recognition, the P3 group attributed unexpected simulation output to their understanding of Python rather than to their understanding of physics](bug-recognition-blame-python-not-physics.md) — related

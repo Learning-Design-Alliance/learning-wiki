@@ -46,8 +46,7 @@ A follow-up achievement test applied two weeks after the eight-week flipped trea
 
 
 ## Related Claims
-- [Under a flipped learning strategy, university students with internal locus of control scored significantly higher on self-regulated learning skills than students with external locus of control](flipped-srl-internal-outperforms-external.md) — related
-- [Internal and external locus of control groups were statistically equivalent on the achievement pretest before the flipped learning treatment](flipped-pretest-homogeneity-internal-external.md) — related
+- [Under a flipped learning strategy, university students with internal locus of control reported significantly higher self-regulated learning than students with external locus of control](flipped-srl-internal-outperforms-external.md) — related
 - [Learning cycle approach-based teaching produced higher retention test scores eight months after implementation](learning-cycle-higher-retention-8-months.md) — related
 - [The programme was reportedly more effective for students with an internal locus of control than an external locus of control](internal-locus-of-control-benefits-from-multicultural-programme.md) — related
 - [Students with internal LOC show higher GPA and SOC than students with external LOC](internal-loc-higher-gpa-soc.md) — related

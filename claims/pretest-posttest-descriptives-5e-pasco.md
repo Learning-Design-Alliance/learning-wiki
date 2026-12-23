@@ -45,7 +45,7 @@ Descriptive statistics for the 22 students' instrument scores at the two measure
 ## Related Claims
 - [Scientific approach-based learning is followed by higher problem-solving scores in children aged 5-6 (one-group pretest-posttest)](scientific-approach-increases-problem-solving-early-childhood.md) — related
 - [Middle school students' CLCI total scores increase significantly from pretest to posttest after lessons on converging lenses](clci-pre-post-score-increase.md) — related
-- [Achievement on every 5E phase rose from pretest to posttest in the Pasco study, for example explore from 23% to 73% and explain from 41% to 77%](5e-phase-achievement-pretest-posttest-pasco.md) — related
+- [Achievement on every 5E phase rose from pretest to posttest in the Pasco study, for example explore from 36% to 73% and explain from 41% to 77%](5e-phase-achievement-pretest-posttest-pasco.md) — related
 - [Post-test critical-thinking means differed (82.61 vs 74.66) after near-identical pretest means (50.18 vs 49.57)](stim-hots-posttest-means-8261-vs-7466.md) — related
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
 - [In the voluntary follow-up, within-session gains were positive across all 5 attempts, with CR and aggregate formative scores rising from attempt 1 to 2 but statistically uncertain later trajectories](maple-cr-followup-repeated-use-patterns.md) — related

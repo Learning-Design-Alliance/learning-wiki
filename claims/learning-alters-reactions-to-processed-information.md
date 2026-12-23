@@ -46,4 +46,3 @@ Theoretical argument completing the definition's output component. The authors r
 
 
 ## Related Claims
-- The article argues learning should be restricted to processing of information from a system's environment — related

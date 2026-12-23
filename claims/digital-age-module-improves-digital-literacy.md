@@ -26,7 +26,7 @@ sources:
 > **Design limits** · Shogbesan YO 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i3` Pre-service teachers exposed to the digital-age teaching module demonstrated significantly greater digital literacy than the control group, with a group effect of partial eta squared 0.353. [→ Shogbesan YO 2026](#shogbesan-yo-2026)
+`q3 i3` Pre-service teachers exposed to the digital-age teaching module rated their digital literacy significantly higher than the control group did, with a group effect of partial eta squared 0.353. [→ Shogbesan YO 2026](#shogbesan-yo-2026)
 
 ## Evidence
 
@@ -42,6 +42,8 @@ ANCOVA on post-test digital literacy scores of first-year pre-service teachers (
 (1,395) = 215.806, p < 0.05, with a partial eta squared of 0.353, indicating a strong effect of the digital-age teaching module on improving pre-service teachers' digital literacy."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 3 prints identical pre-test and post-test means and SDs for the control group in all four domains (for example 16.32 ± 6.48 both times), which cannot be right for 139 people measured twice eight weeks apart.
+
 The article prints the same control-group mean and standard deviation before and after the course in Table 3, so the control comparison is doubtful.
 
 

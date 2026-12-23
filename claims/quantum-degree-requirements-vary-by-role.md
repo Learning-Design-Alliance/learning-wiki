@@ -64,12 +64,9 @@ The authors interpret from Table I that a degree may or may not provide skills, 
 
 
 ## Related Claims
-- Over 750 commercial quantum job vacancies were analyzed, of which 62 percent require a PhD degree — related
 - [Many quantum-industry jobs require no important quantum skills, and non-quantum skills remain important for all jobs](many-quantum-jobs-need-no-quantum-skills.md) — a broader claim this one bears on
-- Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles — related
 - [The article argues that undergraduate quantum engineering programs achieve professional formation in half the time compared to a Bachelor of Engineering combined with a PhD, easing quantum companies' difficulty filling entry-level positions.](undergraduate-quantum-engineering-halves-formation-time.md) — related
 - [The article argues a master's-level industry-focused quantum curriculum is more economical than hiring PhDs to resolve the quantum talent shortage](masters-level-quantum-curriculum-addresses-talent-shortage.md) — related
 - [Students doubted they could get a quantum-industry job with a bachelor's degree because they perceived advanced degrees as required](bachelors-degree-confidence-quantum-jobs.md) — related
 - [Quantum companies are shifting from requiring PhD-level expertise toward hiring masters-level and engineering staff with QT awareness](qt-phd-to-masters-shift.md) — related
 - [The review reports that academic degrees alone cannot provide the job-ready skills the quantum industry desires, and that industry experience and up-skilling should be utilized.](degrees-insufficient-quantum-job-ready-skills.md) — related
-- Industry surveys find quantum job roles span PhD-level technical work and substantial numbers of bachelor- and master-level positions — related

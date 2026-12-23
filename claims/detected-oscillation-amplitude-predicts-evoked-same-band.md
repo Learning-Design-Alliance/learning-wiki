@@ -48,4 +48,3 @@ Correlational analysis of stimulation effectiveness in the nap study found "a si
 ## Related Claims
 - [Closed-loop auditory stimulation of slow oscillations and spindles evokes significant neurophysiological responses compared to sham in healthy young adults.](clas-evokes-significant-neurophysiological-responses.md) — related
 - [Immediate spindle stimulation truncates the stimulated spindle, while delayed stimulation enhances spindle activity without interruption.](spindle-stimulation-timing-truncates-or-enhances-spindles.md) — related
-- Evoked spindle activity showed modest negative correlations with piano task performance changes, while evoked SO strength showed no clear relationship with performance change. — related

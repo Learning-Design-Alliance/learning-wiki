@@ -48,7 +48,5 @@ Anonymous 10-item post-workshop self-assessment by the 23 workshop participants 
 - [Participants whose goals matched EBM content rated course relevance higher (80% vs 65%), and relevance was only weakly correlated with teaching-quality ratings](course-relevance-learning-goal-match.md) — related
 - [Residents' EBM knowledge and skills test scores increased significantly over the course of residency regardless of workshop participation](ebm-scores-increase-over-residency.md) — related
 - [A 4-hour interactive EBM workshop did not significantly improve internal medicine residents' EBM knowledge and skills test scores compared with control at 6 or 18 months](ebm-workshop-no-test-score-effect.md) — related
-- Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale — related
 - [Perceived knowledge and skills in student assessment topics increase significantly immediately after the faculty development workshops](fd-workshops-significant-perceived-knowledge-gains.md) — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
-- Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale — related

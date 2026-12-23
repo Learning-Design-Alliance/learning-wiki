@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gender moderates the effects of an inquiry-based final project, with significant gains for girls in problem-solving self-efficacy and no significant change for boys
-description: Gender moderates the effects of an inquiry-based final project, with significant gains for girls in problem-solving self-efficacy and no significant change for boys
+title: "Girls in classes with an inquiry-based final robotics project reported higher problem-solving self-efficacy than control-class girls, while boys showed no significant difference"
+description: "Girls in classes with an inquiry-based final robotics project reported higher problem-solving self-efficacy than control-class girls, while boys showed no significant difference"
 id: gender-moderation-inquiry-robotics-gains
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Gender moderates the effects of an inquiry-based final project, with significant gains for girls in problem-solving self-efficacy and no significant change for boys
+# Girls in classes with an inquiry-based final robotics project reported higher problem-solving self-efficacy than control-class girls, while boys showed no significant difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Participation in the inquiry-based final project significantly enhanced girls' problem-solving self-efficacy and self-efficacy in inquiry-based problem-solving. [→ Rina Zviel-Girshin and Nathan Rosenberg 2025](#rina-zviel-girshin-and-nathan-rosenberg-2025)
-`q3 i?` Boys showed no significant change across any of the five measured outcome domains. [→ Rina Zviel-Girshin and Nathan Rosenberg 2025 (2)](#rina-zviel-girshin-and-nathan-rosenberg-2025-2)
+`q3 i?` Girls in the inquiry-based final project classes were significantly more likely than control-class girls to report problem-solving self-efficacy and self-efficacy in inquiry-based problem-solving. [→ Rina Zviel-Girshin and Nathan Rosenberg 2025](#rina-zviel-girshin-and-nathan-rosenberg-2025)
+`q3 i?` Boys in the project and control classes did not differ significantly on any of the five problem-solving and inquiry self-efficacy items. [→ Rina Zviel-Girshin and Nathan Rosenberg 2025 (2)](#rina-zviel-girshin-and-nathan-rosenberg-2025-2)
 
 ## Evidence
 
@@ -70,4 +70,4 @@ Same gender-split chi-square analyses in the 176-child sample reporting that 'bo
 - [Gender differences in response to improvement-based relative performance feedback: girls show stronger motivation and math gains, boys report higher self-efficacy and liking of competition](rpf-gender-differences-low-achievers.md) — related
 - [An inquiry-based final project does not produce a statistically reliable increase in first graders' future interest in robotics or STEM](inquiry-final-project-future-stem-interest-null.md) — related
 - [Participation in an inquiry-based final robotics project is associated with more positive attitudes toward peer collaboration among first graders](inquiry-final-project-peer-collaboration-attitudes.md) — related
-- [An inquiry-based final project strengthens first graders' self-efficacy for real-world problem solving and their inquiry-oriented learning mindset](inquiry-final-project-real-world-inquiry-mindset.md) — related
+- [First graders in classes with an inquiry-based final project reported higher self-efficacy for real-world problem solving and a more inquiry-oriented view of learning than control classes](inquiry-final-project-real-world-inquiry-mindset.md) — related

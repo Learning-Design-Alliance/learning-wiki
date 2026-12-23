@@ -44,6 +44,6 @@ DID analysis of scenario-based judgment-task scores administered at the start an
 
 
 ## Related Claims
-- [In a matched quasi-experiment, all twelve DID interaction coefficients for problem-solving, ethics literacy, and learner agency were positive, with problem-solving rising monotonically across four courses](did-positive-interaction-coefficients-four-course-chain.md) — related
+- [Urban planning students using boundary-managed generative AI showed larger pre-post gains than controls in problem-solving, AI ethics literacy and learner agency across four courses, with six of twelve estimates significant after correction](did-positive-interaction-coefficients-four-course-chain.md) — related
 - [Restricted-zone value-judgment tasks showed a 31.4% GenAI output error rate versus 7.2% for similar cautious-zone tasks, consistent with but not proving the need for boundary setting](reverse-boundary-check-error-rate-contrast.md) — related
 - [Strict AI prohibitions can intensify students' moral conflict without preventing AI use](strict-ai-prohibition-intensifies-moral-conflict.md) — related

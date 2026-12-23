@@ -47,4 +47,3 @@ Following a recommendation from Imperial College, the developers recruited "a pa
 ## Related Claims
 - [In the first run of the transformed inquiry lab, students engaged with the work and identified known experimental nuances during initial data collection](inquiry-lab-first-run-students-found-nuances.md) — related
 - [Learning gains from the transformed course persisted when taught four years later by a different instructor using the same materials](deliberate-practice-gains-sustain-second-instructor.md) — related
-- Student evaluation of the transformed lab was positive on the freedom of the second session but split on the logbook (20 of 50 surveyed) — related

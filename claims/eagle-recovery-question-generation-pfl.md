@@ -46,7 +46,7 @@ Bransford, J. D., & Schwartz, D. L. (2001). Rethinking transfer: A simple propos
 
 `q2 · i?` · `associational · r1`
 
-Small-n exploratory study by the authors and colleagues: fifth graders and college students with no prior study of eagles wrote statewide Bald Eagle recovery plans. The chapter reports that "none of the students--college or fifth graders-- generated a recovery plan that was even close to being adequate," though college students' writing and spelling were better.
+Study by the authors and colleagues: fifth graders and college students with no prior study of eagles wrote statewide Bald Eagle recovery plans. The chapter reports that "none of the students--college or fifth graders-- generated a recovery plan that was even close to being adequate," though college students' writing and spelling were better.
 
 > "In short, none of the students--college or fifth graders-- generated a recovery plan that was even close to being adequate."
 

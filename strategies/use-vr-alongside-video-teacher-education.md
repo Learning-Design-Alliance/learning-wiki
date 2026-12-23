@@ -42,7 +42,7 @@ The article's closing recommendation for practice is to combine media rather tha
 - [VR simulation produces larger increments in self-efficacy in classroom management than a video viewing task](../claims/vr-higher-self-efficacy-than-video-classroom-management.md) [+W]
 - [VR simulation produces larger increments in triggered interest in classroom management than a video viewing task among student teachers](../claims/vr-higher-triggered-interest-than-video-classroom-management.md) [+W]
 - [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](../claims/vr-higher-extraneous-cognitive-load-than-video.md) [-W]
-- [Video viewing tasks also improve student teachers' triggered interest and self-efficacy in classroom management, though less than VR](../claims/video-also-improves-interest-and-self-efficacy.md) [+W]
+- [Student teachers' triggered interest and self-efficacy in classroom management also rose from pretest to posttest with a video task, by less than with VR](../claims/video-also-improves-interest-and-self-efficacy.md) [+W]
 
 ## Related Strategies
 

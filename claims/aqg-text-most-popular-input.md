@@ -45,5 +45,4 @@ Input analysis across included studies found text used by 42 studies, mostly for
 
 
 ## Related Claims
-- Semantic-level understanding dominates post-2014 AQG methods, with 60 of 70 classified papers relying on semantic information — related
 - [Existing AQG approaches concentrate on non-technical domains, and technical-domain Wh-type generation has been limited to Bloom's cognitive Level I](existing-aqg-technical-domain-limited-non-technical.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Patients of intensively trained physicians adopted healthier lifestyle behaviors, including reduced drinking, higher fruit and vegetable intake, and better sleep duration
-description: Patients of intensively trained physicians adopted healthier lifestyle behaviors, including reduced drinking, higher fruit and vegetable intake, and better sleep duration
+title: "At 12 months, patients of intensively trained physicians reported some healthier lifestyle behaviors than patients of regularly trained physicians (fewer current drinkers, higher fruit and vegetable intake), but exercise adherence did not improve significantly"
+description: "At 12 months, patients of intensively trained physicians reported some healthier lifestyle behaviors than patients of regularly trained physicians (fewer current drinkers, higher fruit and vegetable intake), but exercise adherence did not improve significantly"
 id: roleplay-training-patient-lifestyle-behaviors
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 3
 ---
 
-# Patients of intensively trained physicians adopted healthier lifestyle behaviors, including reduced drinking, higher fruit and vegetable intake, and better sleep duration
+# At 12 months, patients of intensively trained physicians reported some healthier lifestyle behaviors than patients of regularly trained physicians (fewer current drinkers, higher fruit and vegetable intake), but exercise adherence did not improve significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2`–`r3` · `q4`

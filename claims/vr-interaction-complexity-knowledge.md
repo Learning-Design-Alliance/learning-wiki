@@ -1,7 +1,7 @@
 ---
 type: claim
-title: More complex VR interaction modalities yield higher anatomy knowledge scores, but differences among the interaction groups themselves are not significant
-description: More complex VR interaction modalities yield higher anatomy knowledge scores, but differences among the interaction groups themselves are not significant
+title: "Interacting with VR bone models in any way gave higher anatomy knowledge scores than passive viewing, with only minor differences among the interaction types"
+description: "Interacting with VR bone models in any way gave higher anatomy knowledge scores than passive viewing, with only minor differences among the interaction types"
 id: vr-interaction-complexity-knowledge
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# More complex VR interaction modalities yield higher anatomy knowledge scores, but differences among the interaction groups themselves are not significant
+# Interacting with VR bone models in any way gave higher anatomy knowledge scores than passive viewing, with only minor differences among the interaction types
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -61,11 +61,10 @@ Bonferroni post hoc tests in the same five-group experiment showed "the non-inte
 > "The findings indicated that the non-interaction group differed significantly from all other groups, whereas the differences among the interaction groups were relatively minor."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics that cannot be right: embodied learning F(4, 168) = 4.978 is reported with p = 0.448 (that F gives p below 0.001), and β = 0.090 with p = 0.003 is called not significant. The claim resting on them is marked for removal.
 
 ## Related Claims
-- [Interaction modality significantly affects agency, with the assembly group highest among complex interaction conditions](vr-interaction-agency-anova.md) — related
+- [Students rated their sense of agency higher in every interactive VR condition than with no interaction, with no significant difference among rotating, dragging and assembling](vr-interaction-agency-anova.md) — related
 - [Interaction modality significantly affects physical presence, with complex interaction groups scoring higher than simple ones](vr-interaction-physical-presence-anova.md) — related
 - [Interaction modality significantly affects intrinsic motivation, with scores increasing with interaction complexity](vr-interaction-intrinsic-motivation-anova.md) — related
 - [Interaction modality significantly affects learning engagement, with all interaction groups exceeding no interaction](vr-interaction-learning-engagement-anova.md) — related
-- [Embodied learning does not significantly differ by interaction modality, and its paths in the SEM were not supported](embodied-learning-null-vr-medical-theory.md) — related

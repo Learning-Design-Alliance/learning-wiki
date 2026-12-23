@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Real-time correspondence between Modellus animations and model mathematics helped students resolve cognitive conflicts and difficulties in key concepts
-description: Real-time correspondence between Modellus animations and model mathematics helped students resolve cognitive conflicts and difficulties in key concepts
+title: "Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts"
+description: "Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts"
 id: modellus-real-time-correspondence-resolved-difficulties
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-16
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-12-22
 sources:
   - id: rui-gomes-neves-2010
     resource: "https://doi.org/10.48550/arXiv.1006.4662"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Real-time correspondence between Modellus animations and model mathematics helped students resolve cognitive conflicts and difficulties in key concepts
+# Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` During class the computational modelling activities with Modellus were successful in identifying and resolving several student difficulties in key physical and mathematical concepts of the course. [→ Rui Gomes Neves 2010](#rui-gomes-neves-2010)
+`q1 i?` The authors concluded that during class the computational modelling activities with Modellus were successful in identifying and resolving several student difficulties in key physical and mathematical concepts of the course. [→ Rui Gomes Neves 2010](#rui-gomes-neves-2010)
 
 ## Evidence
 
@@ -48,7 +47,7 @@ The authors' qualitative evaluation of the course component, reported in the con
 ## Related Claims
 - [Computational modelling activities with Modellus identified and resolved student difficulties with key physical and mathematical concepts during class](modellus-activities-identify-resolve-student-difficulties.md) — possibly the same claim (merge candidate)
 - [Modellus activities surfaced specific student difficulties, such as defining direction angles in the navigation convention and choosing appropriate time steps](modellus-activity-identified-student-difficulties.md) — possibly the same claim (merge candidate)
-- [Modelling with Modellus helped students distinguish and correctly interpret multiple representations such as trajectories versus coordinate graphs](modellus-multiple-representations-interpretation.md) — a narrower finding that bears on this claim
+- [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](modellus-multiple-representations-interpretation.md) — a narrower finding that bears on this claim
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — a broader claim this one bears on
 - [Peer discussion leading to individual resolving of an incorrect solution was interpreted as cognitive engagement favouring learning, co-occurring with peaking situational stress](peer-discussion-individual-resolution-engagement.md) — related
 - [Distinct situational stress changes co-occurred with conflict situations while presenting and communicating mathematical problems](stress-peaks-cooccur-conflict-presenting.md) — related

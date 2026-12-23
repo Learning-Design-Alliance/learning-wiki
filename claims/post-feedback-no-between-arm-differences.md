@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Adnan Yaqub 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i?` Post-feedback confidence was similar between arms (U = 53, p = 0.800), and post-feedback anxiety was also similar (U = 46, p = 0.817), though median anxiety was numerically lower in the individual arm (3 vs. 5). [→ Adnan Yaqub 2026](#adnan-yaqub-2026)
+`q3 i?` Post-feedback confidence was similar between arms (U = 53, p = 0.800), and post-feedback anxiety was also similar (U = 46, p = 0.817), though median anxiety was numerically lower in the individual arm (4 vs. 5 in Table 2; one sentence of the text gives 3 vs. 5). [→ Adnan Yaqub 2026](#adnan-yaqub-2026)
 
 ## Evidence
 
@@ -49,4 +49,3 @@ Mann–Whitney U comparisons in the randomised pilot found no statistically sign
 - [Students receiving individual feedback in a peer-led mock OSCE rated feedback quality more favourably than the group feedback arm across most domains](individual-feedback-rated-higher-quality-than-group.md) — related
 - [Within a peer-led mock OSCE, median anxiety decreased significantly in both the individual and group feedback arms from pre-OSCE to post-feedback](mock-osce-feedback-both-arms-anxiety-decrease.md) — related
 - [Within a peer-led mock OSCE, median confidence increased significantly in both the individual and group feedback arms from pre-OSCE to post-feedback](mock-osce-feedback-both-arms-confidence-increase.md) — related
-- [Students in both feedback arms evaluated the peer-led mock OSCE setup positively](positive-osce-setup-evaluation-both-arms.md) — related

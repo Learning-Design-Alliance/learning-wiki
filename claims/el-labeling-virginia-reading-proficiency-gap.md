@@ -55,4 +55,3 @@ The brief reports, citing Herring et al. (2022), Virginia evidence that EL-label
 - [GPAs were very similar for students who did and did not enter CPS as ELs, with a reading-grade gap that closed by seventh grade and similar Freshman OnTrack rates](el-gpas-reading-grades-ontrack-similar.md) — related
 - [Publicly reported statistics based only on active ELs give a biased picture of EL performance because proficient students exit the subgroup](active-el-reporting-bias.md) — related
 - [Low income, English learner, special education, Black, and Hispanic students were more likely to be classified significantly below benchmark at each time period and more than once](student-group-risk-disparities.md) — related
-- As of 2024, only 10 U.S. states explicitly include Spanish–English bilinguals in their kindergarten entry assessments, while 41 states implicitly include or do not include them — related

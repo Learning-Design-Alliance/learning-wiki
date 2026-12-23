@@ -46,10 +46,8 @@ The review describes an "invisible tax" of extra, unrecognized, and uncompensate
 
 
 ## Related Claims
-- Teachers of color report workplace racism with mental-health toll, and the 'invisible tax' of extra duties — possibly the same claim (merge candidate)
 - [Students of color benefit academically and behaviorally from having teachers of the same race.](same-race-teacher-benefits.md) — related
 - [Teachers of color in focus groups report five workforce challenges: antagonistic culture, feeling undervalued, deprived agency and autonomy, unfavorable working conditions, and high personal costs](five-challenges-teachers-of-color-face.md) — a broader claim this one bears on
-- Teachers of color report more workplace stress and dissatisfaction than White teachers — related
 - [Minority teachers are disproportionately employed in high-poverty, high-minority, urban public schools](minority-teachers-disproportionately-in-hard-to-staff-schools.md) — related
 - [Underprepared teachers are two to three times more likely to leave than prepared teachers, driving a revolving door in high-poverty schools](underprepared-teachers-leave-two-to-three-times-more.md) — related
 - [Hiding one's LGBT+ identity imposes extra emotional effort that saps energy and impacts productivity, according to the Guide's account of isolation and invisibility](identity-concealment-emotional-toll-productivity.md) — related

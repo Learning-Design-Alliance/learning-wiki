@@ -48,4 +48,4 @@ A framework of three factors determines whether a diagram will enhance learning:
 -
 
 ## Key Sources
-- Jodi L. Davenport, David Yaron, David Klahr and Kenneth Koedinger. (2007). When do diagrams enhance learning? A framework for designing relevant representations. https://scholar.google.com/scholar?q=%22When+do+diagrams+enhance+learning%22
+- Jodi L. Davenport, David Yaron, David Klahr and Kenneth Koedinger. (2007). When do diagrams enhance learning? A framework for designing relevant representations. [doi:10.22318/icls2008.1.191](https://doi.org/10.22318/icls2008.1.191)

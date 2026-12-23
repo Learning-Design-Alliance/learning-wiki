@@ -39,7 +39,7 @@ The article recommends evaluating interface design at an early stage of developm
 
 ## Claims
 
-- [Expert evaluators judged APi's features suitable for preschool children in colour, fonts and buttons, but button position and background theme needed changes](../claims/api-features-suitable-button-position-changes.md) [+W]
+- [Six expert evaluators all rejected the controller button position in the APi fire safety game prototype for preschool children, and were split on its background colour and fonts](../claims/api-features-suitable-button-position-changes.md) [+W]
 - [A Cognitive Walkthrough with six expert evaluators identified interface design and functionality problems in the low-fidelity APi fire safety game prototype](../claims/cognitive-walkthrough-six-experts-api-prototype.md) [+W]
 
 ## Related Strategies

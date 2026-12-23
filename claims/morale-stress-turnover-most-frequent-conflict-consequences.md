@@ -46,6 +46,4 @@ Systematic categorisation of consequences of conflicts across the 14 included st
 
 ## Related Claims
 - [Collaborative resolution, collaborative support and balanced compromise are the most frequent characteristics of nurse managers' conflict management competency](collaborative-characteristics-most-frequent-nurse-manager-conflict-management.md) — related
-- Teachers with high job and workplace satisfaction have less than half the predicted turnover of teachers with low satisfaction (8.0% vs. 22.0%) — related
 - [Teachers' job satisfaction is negatively associated with turnover intentions (pooled r = −0.46)](job-satisfaction-negative-turnover-intentions.md) — related
-- Teachers of color report more workplace stress and dissatisfaction than White teachers — related

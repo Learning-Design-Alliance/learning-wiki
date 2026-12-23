@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Case-based learning prevented the increase in surface approach to learning observed across the semester in the non-CBL group
-description: Case-based learning prevented the increase in surface approach to learning observed across the semester in the non-CBL group
+title: "Self-reported surface approach to learning rose across the semester in a non-CBL group but showed a negligible increase in a case-based learning group"
+description: "Self-reported surface approach to learning rose across the semester in a non-CBL group but showed a negligible increase in a case-based learning group"
 id: cbl-prevents-surface-approach-increase-biochemistry
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Case-based learning prevented the increase in surface approach to learning observed across the semester in the non-CBL group
+# Self-reported surface approach to learning rose across the semester in a non-CBL group but showed a negligible increase in a case-based learning group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

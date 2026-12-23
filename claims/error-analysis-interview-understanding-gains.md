@@ -64,6 +64,6 @@ Pre- and post-test performance of the six interviewed students was examined agai
 - [Proportional Reasoning](../learner-variables/proportional-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Error analysis-based learning produced a statistically significant improvement in seventh-grade students' proportional reasoning post-test scores, with a large effect](error-analysis-proportional-reasoning-gain.md) — related
+- [Seventh graders in a class taught proportion through error analysis scored higher on the proportional reasoning post-test than a parallel class taught without it, a large difference](error-analysis-proportional-reasoning-gain.md) — related
 - [Experimental-group students reported that error analysis-based learning reduced their fear of making errors and improved their attitudes toward learning mathematics](error-analysis-reduced-error-fear.md) — related
 - [Seventh-grade students frequently have misconceptions when solving ratio-proportion problems by confusing the direction of the operation in reducing and expanding the numbers constituting the proportion](ratio-proportion-direction-confusion-misconception.md) — related

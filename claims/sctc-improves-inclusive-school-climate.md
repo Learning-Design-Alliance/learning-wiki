@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 12-week structured counselor–teacher collaboration program significantly improves teacher-perceived inclusive school climate compared with routine practice in inclusive junior secondary schools
-description: A 12-week structured counselor–teacher collaboration program significantly improves teacher-perceived inclusive school climate compared with routine practice in inclusive junior secondary schools
+title: "Teachers in schools running a 12-week structured counselor–teacher collaboration program rated inclusive school climate higher than teachers in matched schools with routine practice"
+description: "Teachers in schools running a 12-week structured counselor–teacher collaboration program rated inclusive school climate higher than teachers in matched schools with routine practice"
 id: sctc-improves-inclusive-school-climate
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A 12-week structured counselor–teacher collaboration program significantly improves teacher-perceived inclusive school climate compared with routine practice in inclusive junior secondary schools
+# Teachers in schools running a 12-week structured counselor–teacher collaboration program rated inclusive school climate higher than teachers in matched schools with routine practice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -42,11 +42,10 @@ Multi-site cluster quasi-experiment with matched non-equivalent control groups (
 > "After controlling for baseline scores, intervention condition was a statistically significant predictor of post-test inclusive school climate (B = 0.41, SE = 0.06, p < 0.001). Teachers in experimental schools reported, on average, a 0.41-point higher ISCS score at post-test compared to teachers in control schools."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed effect sizes do not match the printed means: B = 0.41 with post-test SDs of 0.33–0.35 is about g = 1.2, not 0.76. The methods report coin-toss allocation of schools; the limitations say allocation was non-randomised.
 
 ## Related Claims
-- [Approximately 9% of variance in teacher-perceived inclusive school climate is attributable to between-school differences, and the intervention accounted for roughly 58% of that school-level variance](school-level-variance-inclusive-climate-icc.md) — related
-- [A 12-week school Baskin program produced significantly higher perceived inclusion, classroom cohesion and school motivation than regular physical education in secondary students](baskin-improves-inclusion-cohesion-motivation.md) — related
-- [The SCTC intervention significantly improved psychological safety, institutional support, and respect for diversity, with respect for diversity showing the smallest effect](sctc-secondary-dimension-effects.md) — a narrower finding that bears on this claim
-- [The SCTC intervention produced the largest dimension-level gains in collaborative professional culture and perceived belonging](sctc-largest-gains-collaboration-belonging.md) — a narrower finding that bears on this claim
+- [Secondary students in a 12-week school Baskin program reported higher perceived inclusion, classroom cohesion and school motivation than students in regular physical education classes that were not randomly assigned](baskin-improves-inclusion-cohesion-motivation.md) — related
+- [SCTC schools' teachers also rated psychological safety, institutional support and respect for diversity higher than matched comparison schools' teachers, with the smallest difference for respect for diversity](sctc-secondary-dimension-effects.md) — a narrower finding that bears on this claim
+- [Teacher-rated differences between SCTC and matched comparison schools were largest for collaborative professional culture and perceived belonging](sctc-largest-gains-collaboration-belonging.md) — a narrower finding that bears on this claim
 - [Teacher training in restorative practices did not significantly change student-reported school and classroom climate across two studies](rp-training-no-significant-climate-effects.md) — related

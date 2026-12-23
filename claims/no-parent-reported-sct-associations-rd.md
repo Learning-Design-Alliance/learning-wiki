@@ -45,7 +45,6 @@ Across all 16 regression and mixed-effects models in this RD cohort, parent-repo
 
 
 ## Related Claims
-- SCT is not associated with depression in children with reading disorder in adjusted cross-sectional and longitudinal analyses — related
 - [Teacher-reported SCT is positively associated with teacher-reported anxiety in children with reading disorder, cross-sectionally and longitudinally](sct-teacher-rated-associated-anxiety-rd.md) — related
 - [Teacher-reported SCT is negatively associated with academic performance in children with reading disorder, cross-sectionally and longitudinally](sct-associated-lower-academic-performance-rd.md) — related
 - [ADHD-IN moderates the longitudinal SCT–academic performance association, but not the cross-sectional one](sct-academic-moderated-by-adhd-in-longitudinal-only.md) — related

@@ -84,6 +84,4 @@ Chi-square analysis of the survey found a significant association (p = 0.032) be
 
 ## Related Claims
 - [Age was associated with having received formal internal medicine training, but not with perceived importance of that knowledge or interest in further training](age-associated-with-training-not-importance-or-interest.md) — related
-- Half of surveyed Monastir dentists had received no formal training in internal medicine related to dentistry — related
 - [Monastir dentists express strong demand for further internal medicine training, preferring workshops and online courses, and support curricular integration](monastir-dentists-demand-flexible-internal-medicine-training.md) — related
-- Dentists in Monastir overwhelmingly affirm the importance of internal medicine knowledge in dental practice — related

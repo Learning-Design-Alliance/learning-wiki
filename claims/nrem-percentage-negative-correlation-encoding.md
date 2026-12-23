@@ -47,6 +47,5 @@ Pearson correlation analysis of EEG-recorded nappers (n = 26) relating sleep-sta
 ## Related Claims
 - [Exploratory analysis finds moderate-magnitude correlation between central fast spindle density and retention of no-feedback retrieval-practice items](fast-spindle-density-correlates-nrp-retention.md) — related
 - [SWA, slow-oscillation and delta power density in a short nap do not correlate with subsequent encoding performance](swa-power-no-correlation-encoding.md) — related
-- Percentage of stage 1 sleep positively correlates with encoding performance in an exploratory analysis — related
 - [Sleep stage duration and architecture show no significant correlation with memory change in this nap paradigm](sleep-stage-architecture-no-memory-correlation.md) — reports the opposite
 - [A short pre-lesson nap improves immediate memory encoding of a biology lesson in high-school students](short-pre-lesson-nap-improves-encoding.md) — related

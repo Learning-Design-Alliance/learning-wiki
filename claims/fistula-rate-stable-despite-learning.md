@@ -65,7 +65,6 @@ Unadjusted multilevel logistic model comparing fistula rates between the 6-month
 
 
 ## Related Claims
-- Postoperative pancreatic fistula rates remain stable along the RDP learning curve — related
 - [Risk-adjusted learning-curve analysis showed a significant downward trend in predicted POPF risk and operative duration with increasing center experience, an upward trend in blood loss, and stable major complications](learnbot-learning-curve-popf-trend.md) — reports the opposite
 - [OSATS scores showed no predictive value for postoperative pancreatic fistula, postoperative pancreatic hemorrhage, or complications of Clavien-Dindo grade 3 or higher after robotic pancreatoduodenectomy](osats-rge-no-prediction-other-complications.md) — related
 - [In the TOPS trial, operation time decreased for surgeons with no pre-trial Sommerlad technique experience before plateauing, while remaining stable for experienced surgeons](operation-time-learning-curve-no-prior-technique-experience.md) — related

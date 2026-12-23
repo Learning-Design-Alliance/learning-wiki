@@ -46,12 +46,11 @@ Narrative review attributing this to Zhang et al.'s study in which students were
 
 
 ## Related Claims
-- In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures — a narrower finding that bears on this claim
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](scenario-simulation-improves-doctor-patient-communication.md) — related
 - [Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
 - [Candidates receiving additional musculoskeletal training (lectures, workshops, video, spaced education, or SCIM) scored higher or similar on OSCEs compared with controls](additional-msk-training-osce-higher-or-similar.md) — related
 - [Students achieved high and consistent OSCE handover performance across antenatal and postpartum stations after the intervention](isbar-osce-high-consistent-performance.md) — related
-- [Simulation-trained students showed higher mean scores across all four OSCE stations compared with clinically trained peers](sbt-higher-mean-scores-all-osce-stations.md) — a narrower finding that bears on this claim
+- [Simulation-trained students had higher mean scores on all four OSCE stations than clinically trained students at another university, significantly so on three of the four](sbt-higher-mean-scores-all-osce-stations.md) — a narrower finding that bears on this claim
 - [Simulation-trained students significantly outperformed clinically trained peers on the radiation safety procedures OSCE station](sbt-outperforms-cbt-safety-procedures-station.md) — related
 - [OSCE results validate improvements in technical accuracy and patient communication after training](osce-validates-bpm-skill-improvement.md) — a narrower finding that bears on this claim
 - [Case-based learning combined with multidisciplinary team teaching yields superior OSCE clinical skills scores, particularly in treatment planning and doctor-patient communication, but not in physical examination.](cbl-mdt-superior-osce-clinical-skills-treatment-planning-communication.md) — related
@@ -76,7 +75,6 @@ Narrative review attributing this to Zhang et al.'s study in which students were
 - [Simulation training is reported as the most effective way to train surgeons' non-technical skills](simulation-most-effective-nts-training-review.md) — related
 - [First-year medical students with enhanced medical improv training scored significantly higher on ECRS-rated OSCE communication than students with no medical improv](enhanced-medical-improv-higher-ecrs-osce-scores.md) — a narrower finding that bears on this claim
 - [Integrated training (simulation plus critical thinking strategies) yields higher OSCE performance than simulation-only training in nursing students](integrated-training-higher-osce-performance.md) — related
-- Experimental group outperformed control group at specific individual OSCE stations — a narrower finding that bears on this claim
 - [Training on standardized patients yields a small but statistically significant improvement in OSCE scores compared with traditional seminars](standardized-patients-small-osce-improvement.md) — related
 - [Full hands-on participants rated the educational environment higher than lecture-only observers on the DREEM (P=0.038)](abcs3-full-participants-higher-dreem-than-observers.md) — related
 - [Didactic lectures produced greater knowledge gain than asynchronous computer-based modules for novice learners in an acute care course](didactic-beats-asynchronous-knowledge-gain-novices.md) — related
@@ -94,5 +92,5 @@ Narrative review attributing this to Zhang et al.'s study in which students were
 - [Fourth-year medical students taught with 360° VR videos scored significantly higher on an OSCE of communication skills than students taught by interactive lecture](vr360-osce-higher-than-lecture.md) — a narrower finding that bears on this claim
 - [Digital game-based learning produced significantly higher clinical reasoning scores than conventional lecture-based education in surgical nursing students](dgl-higher-reasoning-than-lecture-surgical-nursing.md) — a narrower finding that bears on this claim
 - [In a real railway safety course, participants in all five digital training conditions had significantly higher odds of achieving the full score on the safety-critical exam item than training-as-usual participants](digital-add-ons-higher-odds-full-ssta-exam-score.md) — related
-- [Metaverse-based training produced significantly higher OSCE clinical competency scores than traditional training across emergency skill stations](metaverse-training-higher-osce-scores-than-traditional.md) — related
+- [Healthcare trainees in a metaverse-based training group scored higher on OSCE clinical competency stations than a traditional-training group, in a quasi-experimental comparison](metaverse-training-higher-osce-scores-than-traditional.md) — related
 - [Final-year medical student teams achieved strong emergency radiology case-resolution scores in virtual OSCE stations, with higher scores in the second cohort (8.41 vs 7.36 out of 10)](sl-osce-team-case-resolution-scores.md) — related

@@ -46,6 +46,5 @@ Crossover manikin study of 133 Singapore Armed Forces medical officer cadets int
 
 ## Related Claims
 - [The non-channeled King Vision laryngoscope produced markedly lower intubation success (24.8%) and longer time to intubation than direct laryngoscopy on the simulated difficult airway](kvnc-low-success-simulated-difficult-airway.md) — related
-- Successful intubation times did not differ significantly between DL, KVC and MG, and KVC and MG did not differ from each other in success or time — related
 - [Under cervical immobilization, novices using McGrath VL and Pentax AWS intubated faster and with higher first-attempt success than with the Macintosh laryngoscope](cervical-immobilized-vl-faster-higher-first-attempt-success.md) — related
 - [Video laryngoscope use is associated with higher first attempt success than direct laryngoscope among EM trainees](video-laryngoscope-higher-fas-than-direct.md) — a broader claim this one bears on

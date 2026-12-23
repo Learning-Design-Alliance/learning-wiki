@@ -47,7 +47,6 @@ Correlational study of 73 Grade 4 children who completed the WMPT at five diffic
 
 ## Related Claims
 
-- With increasing n-back task difficulty, reaction times increase and accuracy decreases — related
 - [Confidence on the WMPT predicts numeracy but not reading or spelling](confidence-predicts-numeracy-only.md)
 - [WMPT accuracy is positively correlated with reading, numeracy, spelling and composite achievement scores](wmpt-accuracy-correlates-achievement.md) — related
 - [WMPT accuracy, confidence, Bias Index and Absolute Accuracy Index all change significantly with task difficulty](wmpt-measures-vary-with-difficulty.md) — related

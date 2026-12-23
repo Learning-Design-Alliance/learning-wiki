@@ -47,4 +47,3 @@ Attitude item from the same poll of 38 undergraduates in the US and Russian Fede
 ## Related Claims
 - [Half of surveyed students believed infographics would increase interest in learning within the mathematical sciences](half-of-students-infographics-increase-interest.md) — a narrower finding that bears on this claim
 - [Students judge infographics most useful in natural science courses and least useful in social science courses](infographics-usefulness-varies-by-discipline.md) — related
-- Teachers, especially in the sciences, tend to hold a positive attitude toward using ChatGPT in the educational process (as reported in prior research cited by the article) — related

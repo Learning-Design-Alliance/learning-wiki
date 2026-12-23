@@ -67,7 +67,6 @@ Null findings from the same multiple linear regression (n = 166): four of the se
 - [Over 70% of preclinical dental students expressed satisfaction or high satisfaction with the digital inlay training platform](vr-inlay-platform-high-satisfaction.md) — related
 - [Cooperative program enrollment and specific professional interest remain significant independent predictors of academic motivation in multiple linear regression](mlr-cooperative-interest-predict-sdi.md) — related
 - [Study-related stress predicts higher fatigue; study satisfaction and emotional-intelligence components predict lower fatigue](fatigue-predictors-cross-sectional.md) — related
-- After using the digital inlay platform, preclinical dental students averaged 43.32 ± 16.17 out of 60 on a restorative-concepts exam, with 48.03% scoring 50 or higher — related
 - [Most students reported increased motivation for independent study and improved understanding of fundamental inlay/onlay concepts after platform use](vr-inlay-platform-motivation-and-concept-understanding.md) — related
 - [Satisfaction with the digital course correlates moderately with practical test scores and independently predicts them in regression (β = 0.28)](satisfaction-correlates-practical-performance.md) — related
 - [Medical students most commonly use paid e-learning resources to complement school exams and lectures rather than for board exams alone](medical-students-paid-elearning-use-purposes.md) — related

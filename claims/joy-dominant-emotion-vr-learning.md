@@ -47,5 +47,4 @@ Non-parametric analysis of facial-expression-time percentages (N = 77) across th
 
 ## Related Claims
 - [Instructors' and students' facial expressions of joy cross-recurred substantially above chance during a critical time window of about -2 to +3 seconds relative to instructors' expressions](above-chance-teacher-student-facial-joy-mimicry.md) — related
-- [The group-by-emotion interaction in facial-expression time was statistically significant, indicating prompt effects varied by emotion type](group-emotion-interaction-facial-expression-vr.md) — related
 - [Facially expressed joy during class correlated positively with post-session self-reported session joy for both students and instructors, though the instructor correlation did not reach significance](facial-joy-expression-correlates-with-self-reported-joy.md) — related

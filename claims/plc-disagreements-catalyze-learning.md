@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Disagreements within a PLC can catalyze teacher learning rather than impede it
-description: Disagreements within a PLC can catalyze teacher learning rather than impede it
+title: "One of three interviewed PLC leaders believed that disagreements in the group catalyze teacher learning, while another adjourned unproductive discussions"
+description: "One of three interviewed PLC leaders believed that disagreements in the group catalyze teacher learning, while another adjourned unproductive discussions"
 id: plc-disagreements-catalyze-learning
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Disagreements within a PLC can catalyze teacher learning rather than impede it
+# One of three interviewed PLC leaders believed that disagreements in the group catalyze teacher learning, while another adjourned unproductive discussions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`

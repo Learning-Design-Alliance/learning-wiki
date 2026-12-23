@@ -45,7 +45,7 @@ Interview data (Clip 7, two-thirds through the year) in which Violet recounts ma
 
 
 ## Related Claims
-- [Recruiting a student's relationship with biology into physics tasks engaged her in physics reasoning and increased her liking of physics](leveraging-biology-identity-engages-physics.md) — related
+- [In a case study of one biology major, physics tasks that drew on her biology knowledge were ones she engaged with more, and she reported liking physics more once she saw the connections](leveraging-biology-identity-engages-physics.md) — related
 - [In NEXUS/Physics test classes, biology students bring sophisticated reasoning from other courses and reconcile previously unnoticed inconsistencies in their knowledge.](nexus-physics-students-reconcile-inconsistencies.md) — a broader claim this one bears on
 - [A biology major's relationship with physics shifted over a year-long interdisciplinary physics course, from hatred and avoidance toward identification, mixed affect, and more expert-like ways of knowing](violet-expanding-relationship-with-physics.md) — related
 - [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](student-epistemology-shifts-interdisciplinary-biology.md) — related

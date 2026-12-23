@@ -49,13 +49,10 @@ The playbook cites Robinson, Lee, Dearing, & Rogers (2018), an intervention targ
 
 ## Related Claims
 - [Demopolis High School's Google Sheets-based student tracker was followed by a 7% drop in chronic absenteeism and over 3% change in graduation rate](dhs-sheets-tracker-absenteeism-graduation-gains.md) — related
-- EWIMS significantly reduces chronic absenteeism among grade 9 and 10 students after one year of implementation — related
-- As family circumstances that strain attendance pile up, preschool attendance gets worse, with children facing no obstacles missing 5.6 percent of school and those facing three or more missing 12.9 percent — related
 - [Family circumstances pile up to worsen preschool attendance, and parent beliefs about attendance importance are related to absence rates](family-circumstances-and-parent-beliefs-relate-to-preschool-attendance.md) — related
 - [RJ implementation is associated with improved attendance, including lower chronic absenteeism relative to non-RJ schools](rj-implementation-associated-with-improved-attendance.md) — related
 - [Historical legacy of boarding schools and biased attendance responses deepen generational distrust that undermines attendance partnerships with AI/AN families](boarding-school-legacy-distrust-undermines-attendance-efforts.md) — related
 - [Community schools are associated with positive student outcomes including reduced absenteeism, improved academics, and more positive school climates](community-schools-positive-outcomes.md) — a broader claim this one bears on
 - [EWIMS reduced the percentage of students who were chronically absent after one year of implementation](ewims-reduced-chronic-absence-one-year.md) — related
-- Teacher-to-parent communication reduces student absenteeism — related
 - [Interrupted time series analyses suggest absence reductions in UBC attendance-priority schools can be attributed to UBC participation](its-attributes-absence-reductions-to-ubc.md) — related
 - [Chronic absenteeism decreased from 54.2% to 35% in UBC schools that prioritized attendance](ubc-attendance-priority-chronic-absenteeism-decrease.md) — related

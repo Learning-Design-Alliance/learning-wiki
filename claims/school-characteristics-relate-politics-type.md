@@ -47,9 +47,7 @@ Descriptive analysis of school size and politics type. The report states "advers
 
 ## Related Claims
 - [The indicator system correctly classifies 96 percent of case-study schools' politics and 92 percent of their improvement approach](indicator-system-validity-96-92-percent.md) — related
-- The Chicago reform study joins the politics of local control to school change through intertwined narrative and quantitative analysis — a broader claim this one bears on
 - [An estimated 39-46% of Chicago elementary schools show consolidated principal power while 23-32% show strong democracy](prevalence-four-politics-types-chicago-elementary.md) — related
 - [School size is the characteristic most related to teachers' reform and school-quality ratings, with small schools (350 students or fewer) rated most positively](small-schools-more-positive-reform-quality.md) — related
-- Integrated, small, wealthier, and higher-achieving Chicago schools are far more likely to combine strong press and strong support than large, poor, racially isolated, low-achieving schools — related
 - [Teachers and principals in CHSRI small schools describe an environment marked by trust, commitment, and strong professional community in year two](chsri-small-schools-trust-professional-community.md) — related
 - [Small elementary schools (under 350 students) report more positive trust relations among teachers and between teachers and parents](small-school-size-facilitates-trust.md) — related

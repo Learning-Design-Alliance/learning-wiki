@@ -13,7 +13,7 @@ source_checked: 2026-11-05
 sources:
   - id: barbieri-2016
     resource: "https://doi.org/10.1016/j.lindif.2016.04.001"
-    title: "Barbieri, C. & Booth, J.L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. Learning and Individual Differences, 48, 36–44. https://www.google.com/search?q=%22Support+for+struggling+students+in+algebra%22+Barbieri+Booth+incorrect+worked+examples. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)"
+    title: "Barbieri, C. & Booth, J.L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. Learning and Individual Differences, 48, 36–44. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)"
     author: "Barbieri, C. & Booth, J.L."
     q: 3
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 2
   - id: barbieri-2016-2
     resource: "https://doi.org/10.1016/j.lindif.2016.04.001"
-    title: "Barbieri, C. & Booth, J.L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. Learning and Individual Differences, 48, 36–44. https://www.google.com/search?q=%22Support+for+struggling+students+in+algebra%22+Barbieri+Booth+incorrect+worked+examples. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)"
+    title: "Barbieri, C. & Booth, J.L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. Learning and Individual Differences, 48, 36–44. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)"
     author: "Barbieri, C. & Booth, J.L."
     q: 3
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Barbieri 2016
 
-Barbieri, C. & Booth, J.L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. Learning and Individual Differences, 48, 36–44. https://www.google.com/search?q=%22Support+for+struggling+students+in+algebra%22+Barbieri+Booth+incorrect+worked+examples. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)
+Barbieri, C. & Booth, J.L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. Learning and Individual Differences, 48, 36–44. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)
 
 `q3 · i?` · `causal · r2`
 
@@ -53,7 +53,7 @@ Multiple regression predicting post-test scores from pre-test, demographics, Tim
 
 ### Barbieri 2016 (2)
 
-Barbieri, C. & Booth, J.L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. Learning and Individual Differences, 48, 36–44. https://www.google.com/search?q=%22Support+for+struggling+students+in+algebra%22+Barbieri+Booth+incorrect+worked+examples. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)
+Barbieri, C. & Booth, J.L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. Learning and Individual Differences, 48, 36–44. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)
 
 `q3 · i?` · `causal · r2`
 
@@ -73,4 +73,3 @@ Follow-up split regressions by condition controlling for demographics and Time 1
 - [In one eye-tracking experiment, revising math-relevant visuals changes fixation length on them differently by prior knowledge group, with shorter fixations under the revised visuals for low prior knowledge students](revised-visuals-cognitive-load-math-visuals-interaction.md) — related
 - [Revised visuals reduce cognitive load while reading lesson text for low prior knowledge students but increase it for middle prior knowledge students](revised-visuals-cognitive-load-text-prior-knowledge-interaction.md) — related
 - [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) — related
-- Providing correct and incorrect worked examples can improve learning, perhaps especially for disadvantaged students — related

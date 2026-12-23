@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-perceived competitiveness showed no significant between-group effect on inclusive attitudes, though every competitiveness group improved significantly from pre-test to post-test
-description: Self-perceived competitiveness showed no significant between-group effect on inclusive attitudes, though every competitiveness group improved significantly from pre-test to post-test
+title: "Self-perceived competitiveness showed no significant between-group effect on inclusive attitudes, and general attitudes rose from pre-test to post-test in every competitiveness group"
+description: "Self-perceived competitiveness showed no significant between-group effect on inclusive attitudes, and general attitudes rose from pre-test to post-test in every competitiveness group"
 id: competitiveness-no-significant-effect-descriptive-pattern
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Self-perceived competitiveness showed no significant between-group effect on inclusive attitudes, though every competitiveness group improved significantly from pre-test to post-test
+# Self-perceived competitiveness showed no significant between-group effect on inclusive attitudes, and general attitudes rose from pre-test to post-test in every competitiveness group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Kruskal–Wallis tests found no significant effect of competitiveness level on general or specific attitudes. [→ Pablo Delgado-Sastre 2026](#pablo-delgado-sastre-2026)
-`q3 i3` The not competitive, somewhat competitive and very competitive groups each improved significantly, with general-dimension r = 0.60, r = 0.45 and r = 0.42 respectively. [→ Pablo Delgado-Sastre 2026 (2)](#pablo-delgado-sastre-2026-2)
+`q3 i3` The not competitive, somewhat competitive and very competitive groups each improved significantly on general attitudes (r = 0.60, r = 0.45 and r = 0.42 respectively); the not competitive group did not improve significantly on specific attitudes. [→ Pablo Delgado-Sastre 2026 (2)](#pablo-delgado-sastre-2026-2)
 
 ## Evidence
 

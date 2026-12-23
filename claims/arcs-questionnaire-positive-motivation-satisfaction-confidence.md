@@ -64,6 +64,4 @@ Questionnaire re-check reported in the conclusions: "nearly 80% students are sat
 
 
 ## Related Claims
-- Experimental-group students reported high positive motivation toward the AR-developed Ottoman vocabulary material across the ARCS sub-dimensions — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
-- The e-learning group reported significantly higher motivation to learn than the lecture-based group — related

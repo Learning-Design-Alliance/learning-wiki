@@ -45,6 +45,4 @@ Interaction analysis from the same cohort models, presented visually in Fig 1. T
 
 
 ## Related Claims
-- Children with at least one higher educated parent are not affected by neighbourhood poverty, while children of lower and middle educated parents are negatively impacted — related
 - [Exposure to neighbourhood affluence during childhood and adolescence is positively associated with educational attainment at age 23, with similar effects for whole-childhood and early-childhood exposure](affluence-exposure-positive-education-netherlands.md) — related
-- Exposure to neighbourhood poverty is negatively associated with educational attainment, with the strongest standardised effect during adolescence — related

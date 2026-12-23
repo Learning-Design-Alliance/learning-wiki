@@ -48,7 +48,6 @@ A 15-item, 5-point Likert-scale questionnaire adapted from Mesmeh (2012) was adm
 - [Students' perception that visual strategies are better than traditional methods strongly predicts their preference for using them.](perceived-usefulness-predicts-preference-for-visual-strategies.md) — related
 - [Adolescent EFL learners perceive cartoon-based pictorial elucidation as helpful for accurate vocabulary use and engagement](students-perceive-cartoons-helpful-vocabulary-accuracy.md) — related
 - [Visualisation strategies significantly improve L2 students' spelling skills compared to traditional memorisation methods.](visualisation-strategies-improve-l2-spelling-skills.md) — related
-- Despite implementation problems, teaching assistants and students rated Units of Sound positively, with 81% of surveyed students saying it helped them read better — related
 - [Students trained in visualisation strategies show greater weekly improvement in words memorised than control students.](visualisation-strategies-improve-weekly-word-retention.md) — related
 - [Integrating spelling games with visualisation strategies can re-motivate students when performance dips mid-intervention.](spelling-games-reinforce-visualisation-strategies.md) — related
 - [Students positively perceived YouTube's usefulness, ease of use, and their attitude toward it for vocabulary learning](student-positive-perceptions-youtube-vocabulary.md) — related
@@ -56,4 +55,3 @@ A 15-item, 5-point Likert-scale questionnaire adapted from Mesmeh (2012) was adm
 - [Students held positive attitudes toward the DGE, rating it helpful for learning limit concepts (3.73/5) and interesting (4.4/5)](positive-student-attitudes-toward-dge-limit-activities.md) — related
 - [Omani students hold positive attitudes towards using the 3D-lab in teaching](3dl-positive-student-attitudes-oman.md) — related
 - [Students were more enjoyable and performed better learning vocabulary with chatbots than with traditional learning methods](chatbots-vocabulary-learning-better-than-traditional-methods.md) — related
-- Experimental-group students rated the card game highly for interest and memory value, with 93% saying card matching helps associate symptoms with memory — related

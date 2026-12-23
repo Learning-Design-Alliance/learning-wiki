@@ -48,4 +48,3 @@ Descriptive analysis of 54 classroom help networks found "it is difficult to ide
 ## Related Claims
 - [Classroom help networks that are theoretically most beneficial for achievement are highly uncommon in practice](beneficial-help-networks-highly-uncommon.md) — related
 - [Density, proportion of isolates, and segmentation of classroom help networks show no significant association with academic achievement](density-isolates-segmentation-null-achievement.md) — related
-- Classrooms differ in network density and centrality, indicators of social cohesion — related

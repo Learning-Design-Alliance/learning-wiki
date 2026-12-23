@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both the SPARID hybrid and the passive-video groups significantly improved PPE skills and protection knowledge from baseline after training
-description: Both the SPARID hybrid and the passive-video groups significantly improved PPE skills and protection knowledge from baseline after training
+title: "PPE skills and protection knowledge scores were higher after training than before in both the SPARID hybrid group and the passive-video group"
+description: "PPE skills and protection knowledge scores were higher after training than before in both the SPARID hybrid group and the passive-video group"
 id: both-groups-improved-ppe-outcomes
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Both the SPARID hybrid and the passive-video groups significantly improved PPE skills and protection knowledge from baseline after training
+# PPE skills and protection knowledge scores were higher after training than before in both the SPARID hybrid group and the passive-video group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Personal protection skills and knowledge scores improved significantly from baseline within both the intervention and control groups (within-group P<0.05 for each). [→ Wu Juan 2026](#wu-juan-2026)
+`q3 i?` Personal protection skills and knowledge scores were significantly higher after training than at baseline within both the intervention and control groups (within-group P<0.05 for each). [→ Wu Juan 2026](#wu-juan-2026)
 
 ## Evidence
 
@@ -42,10 +42,8 @@ Within-group paired comparisons in the randomized controlled trial: Table 3 prin
 > "Post-intervention, personal protection skills scores significantly improved from baseline in both groups (within-group P<0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Satisfaction means (22.22 and 20.10) exceed the stated 0-20 maximum. The within-group skills P values (0.021, 0.016) are also far too large for a 13-point rise with SDs of 2-7 and n=30 per group.
 
 ## Related Claims
-- [At baseline the two randomized groups showed no significant differences in demographics, PPE protection knowledge, or skills](baseline-comparability-sparid-trial.md) — related
 - [The SPARID virtual hybrid group scored significantly higher on personal protection knowledge after training than the passive-video group](sparid-hybrid-higher-ppe-knowledge.md) — related
 - [Medical staff trained with the SPARID virtual hybrid format scored significantly higher on PPE donning and doffing skills than staff trained with passive video self-learning, both groups sharing the same face-to-face practice](sparid-hybrid-higher-ppe-skills.md) — related
-- [Training satisfaction was significantly higher among medical staff in the SPARID virtual hybrid group than in the passive-video control group](sparid-hybrid-higher-satisfaction.md) — related

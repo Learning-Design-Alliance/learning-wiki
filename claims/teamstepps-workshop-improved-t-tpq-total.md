@@ -45,7 +45,7 @@ Single-group pretest–posttest quasi-experiment of a 4-h TeamSTEPPS workshop wi
 
 
 ## Related Claims
-- [Communication-related knowledge test scores improved after the workshop (Cohen's d_z = 0.39)](teamstepps-workshop-improved-knowledge-scores.md) — related
+- [Communication-related knowledge test scores rose from pre-test to post-test after a 4-h TeamSTEPPS-based workshop, in a single-group pre-post study (Cohen's d_z = 0.39)](teamstepps-workshop-improved-knowledge-scores.md) — related
 - [All five self-rated T-TPQ domain scores rose from pre-test to post-test after the workshop in a single-group pre-post study, with the largest gains in mutual support, communication and situation monitoring and the smallest in team structure](t-tpq-domain-pattern-after-workshop.md) — a narrower finding that bears on this claim
 - [TPOT scores improved significantly across all five TeamSTEPPS domains, with greatest gains in team structure and leadership](ipstar-tpot-domain-gains.md) — related
 - [Post-course interpersonal trust and teamwork perceptions were negatively correlated with psychological distress, and were weakly but significantly positively correlated with each other](trust-teamwork-distress-correlations.md) — related

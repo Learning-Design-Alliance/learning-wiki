@@ -46,4 +46,3 @@ Multiple linear regression of overall course exam points on PCA-derived classroo
 
 ## Related Claims
 - [Neither self-assessment, self-efficacy change, nor self-video activity was significantly associated with OSCE performance in novice ultrasound training](no-quantitative-predictors-of-osce-ultrasound.md) — related
-- In multivariable logistic regression, neither group, GPA, nor their interaction significantly predicted Pre-CC OSCE performance — related

@@ -48,10 +48,10 @@ Quasi-experimental non-equivalent groups comparison of grades in the course "Did
 
 ## Related Claims
 - [The AI-enhanced flipped classroom improves comprehensive assessment and pre-class preparation/PPT quality over the flipped classroom, but not in-class presentation performance or professional knowledge mastery](ai-flipped-boundary-deep-mastery.md) — related
-- [Probability of notable grades is substantially higher under flipped classroom methodology](flipped-classroom-notable-grade-odds.md) — related
+- [Notable grades were far more common in the cohorts taught with the flipped classroom than in earlier cohorts taught traditionally (39% vs 6%)](flipped-classroom-notable-grade-odds.md) — related
 - [Probability of a passing grade (5–7) is higher under traditional methodology](traditional-methodology-higher-pass-band-probability.md) — related
-- [Teaching resources used within the flipped classroom years do not affect average grades, except for the year with reduced technology access](flipped-resources-no-effect-except-technology-classroom-year.md) — related
-- [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
+- [Average grades did not differ significantly between most flipped classroom years despite changing teaching resources, except between 2017/2018 and 2018/2019, when access to a technology classroom changed](flipped-resources-no-effect-except-technology-classroom-year.md) — related
+- [Failing is more common under traditional teaching than under the flipped classroom](traditional-methodology-higher-failure-probability.md) — related
 - [The AI-enhanced flipped classroom yields significantly higher in-class response rates than both the flipped and traditional classrooms in pharmacology for international medical students](ai-flipped-classroom-higher-response-rate.md) — related
 - [The AI-enhanced flipped classroom raises post-class assignment accuracy over the traditional classroom, an advantage the standard flipped classroom did not show](ai-enhancement-raises-assignment-accuracy.md) — related
 - [No significant difference in distinction grades by teaching methodology](no-methodology-difference-distinction-grades.md) — related
@@ -61,8 +61,6 @@ Quasi-experimental non-equivalent groups comparison of grades in the course "Did
 - [Flipped classroom effects do not differ significantly between theoretical and practical knowledge, though practical knowledge shows a slightly larger effect](flipped-classroom-knowledge-type-no-significant-difference.md) — related
 - [Flipped classroom instruction produced significantly higher calculus achievement than traditional instruction in a quasi-experiment at University of Tabuk](flipped-classroom-significant-achievement-gain-tabuk-calculus.md) — related
 - [First-year engineering students taught integration through group work achieved higher average exam performance ratios than a comparable class taught traditionally](group-work-higher-integration-performance-ratio.md) — related
-- Flipped courses show no reduction in academic performance compared with lecture-based courses. — reports the opposite
-- University students taught with a Blackboard-Mashup flipped classroom strategy scored significantly higher on an achievement test than students taught traditionally — related
 - [Medical students in an integrated histology course scored significantly higher on the end-of-semester exam than non-participants taught traditionally](integrated-histology-higher-test-scores.md) — related
 - [The vodcast-access cohort showed no significant improvement over the control cohort on the end-of-module exam.](no-vodcast-effect-on-eom-exam-performance.md) — related
 - [Both the flipped classroom and AI-enhanced flipped classroom groups achieved higher question accuracy than the traditional classroom group.](flipped-models-higher-question-accuracy.md) — related

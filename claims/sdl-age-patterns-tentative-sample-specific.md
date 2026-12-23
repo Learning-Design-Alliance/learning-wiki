@@ -51,4 +51,3 @@ In the Conclusions the authors state the observed differences are "best understo
 - [Mature nursing students more frequently report challenges with effective study techniques in self-directed learning than younger students](mature-students-study-technique-challenges-sdl.md) — related
 - [Self-reported ADHD and dyslexia constrain nursing students' self-directed learning, and procrastination appears in a minority of both age groups](health-constraints-and-procrastination-sdl-nursing.md) — a narrower finding that bears on this claim
 - [Younger nursing students more frequently report motivational challenges in self-directed learning than mature students](younger-students-motivation-challenges-sdl.md) — a narrower finding that bears on this claim
-- Students reported higher mean ratings of organizational challenges than academic teachers, as a descriptive pattern rather than a statistically verified difference — related

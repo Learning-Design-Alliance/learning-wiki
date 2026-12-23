@@ -61,7 +61,7 @@ Table 3 row for the cognitive maturity subscale in the same pre-post quasi-exper
 > "cognitive maturity 39.637 ± 8.846 43.615 ± 8.833 3.978 ± 6.645 (1.324, 6.632) 0.315 (0.107, 0.523) 0.004***"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right: the seven post-training subscale means sum to 256.88, not the printed total of 261.747 (the pre-training means do sum to 249.93), so the total gain would be about 6.9, not 11.813; the SDs of the changes do not match the printed confidence intervals and p values; the self-confidence interval (-3.891 to -0.131) excludes zero while p = 0.075.
 
 ## Related Claims
 - [CTDI-CV total critical thinking disposition scores rose from pre-test to post-test among young dental healthcare professionals in one uncontrolled pre-post study of one-year anti-involution training (mean pre-post difference 11.813 ± 6.752).](ait-increased-ctdi-cv-total-score-dental-clinics.md) — related

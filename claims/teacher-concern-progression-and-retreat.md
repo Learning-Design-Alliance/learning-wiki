@@ -43,15 +43,13 @@ Concern-pattern analysis across the three interviews (Table 7), where only two t
 > "the data of this study, particularly the patterns of concern, indicate that teacher development for many first-year and reentry teachers may better be characterized as one of progression and retreat"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: printed counts do not agree: the discussion gives 7 of 19 unmentored and 4 of 20 mentored teachers at the impact level in the last interview, but Tables 4 to 6 give 8 and 5
 
 ## Related Claims
 
 - [Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation](stages-of-concern-developmental-trend.md) — the general claim this finding bears on, with the studies behind it
-- Discipline concerns declined for all four teacher groups over the school year — a narrower finding that bears on this claim
-- First-year teachers with mentors declined in self and task concerns and increased impact concerns over the school year — a narrower finding that bears on this claim
-- [Teachers without mentors reached the impact level more often than mentored teachers, raising the question that mentoring may inhibit development](mentors-may-inhibit-concern-development.md) — related
-- Reentry teachers without mentors made the greatest progress through Fuller's stages; reentry teachers with mentors developed very limitedly — related
-- [First-year teachers without mentors declined in self and impact concerns but task concerns stayed at 50%](unmentored-first-year-task-concerns-flat.md) — related
+- [In a small volunteer study, unmentored teachers voiced impact concerns by the end of the year more often than mentored ones, but only among teachers returning to the job, not first-year teachers](mentors-may-inhibit-concern-development.md) — related
+- [First-year teachers without mentors showed fewer self concerns and more impact concerns over the year, while task concerns stayed at 50%](unmentored-first-year-task-concerns-flat.md) — related
 - [Progress in evidence-based solution development is not always linear; evidence determines phase movement](evidence-determines-nonlinear-phase-movement.md) — related
 - [Not all educators develop impact concerns even when colleagues do; concern change cannot be forced by an outside agent](not-all-educators-develop-impact-concerns.md) — related
 - [Students varied in the speed of their developmental progressions but all reached the highest phase](varied-progression-speed-area-reasoning.md) — related

@@ -40,9 +40,9 @@ Pre-registered randomized controlled trial with 82 first-cycle primary school ch
 > "post-intervention self-regulation scores were significantly higher in the experimental group compared with the control group, t(80) = 4.187, p < 0.001, Hedges' g = 0.91, 95% CI [0.45, 1.36]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: Table 2 and the figure captions show lability/negativity rising in the intervention group while the discussion reports a reduction, and SDQ baseline gaps (emotional symptoms 6.41 ± 0.54 vs 5.43 ± 0.76) are too large to be plausible under individual randomisation.
 
 ## Related Claims
 - [The combined intervention improves teacher-rated emotional regulation in young primary school children](soroban-motor-games-intervention-improves-emotional-regulation.md) — related
 - [Eight weeks of soroban abacus training improved concentration but not selective attention in primary school children](abacus-concentration-improved-attention-not.md) — related
-- [The intervention reduces emotional symptoms (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related
+- [Teacher-rated emotional symptoms (SDQ) fell more in the motor-games and soroban group than in controls but stayed higher at post-test (exploratory)](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related

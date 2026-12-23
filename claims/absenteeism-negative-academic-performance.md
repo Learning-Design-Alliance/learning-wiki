@@ -49,5 +49,4 @@ Regression analysis in the cross-sectional study; absenteeism coefficients were 
 
 ## Related Claims
 - [Community schools are associated with positive student outcomes including reduced absenteeism, improved academics, and more positive school climates](community-schools-positive-outcomes.md) — related
-- Smoking is significantly negatively associated with academic performance — related
 - [Dietary diversity score is a significant positive predictor of academic performance in mathematics and French among Moroccan adolescents](dds-significant-predictor-academic-performance-moroccan-adolescents.md) — related

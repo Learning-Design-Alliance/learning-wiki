@@ -95,7 +95,6 @@ The review narrates a TeamSTEPPS study in surgical and pediatric intensive care 
 - [In situ simulation improved teamwork behaviours in 12 of 14 domains during the simulation phase, but benefits returned to baseline when the program was discontinued](in-situ-simulation-teamwork-gains-lost-without-continuation.md) — related
 - [Teamwork training showed significant effects on teamwork behaviors when two or more teamwork dimensions were targeted, but not when only one was](multiple-dimensions-needed-for-teamwork-gains.md) — related
 - [Simulation-based CRM training transfers to the workplace: three of four studies found simulation-enhanced CRM training significantly more effective than no intervention or didactic teaching](simulation-crm-training-transfers-to-workplace.md) — a narrower finding that bears on this claim
-- All mentored teachers maintained scores above 80% over a 21-day follow-up, while non-mentored teachers' scores were variable and largely not sustained — related
 - [Short-term skill retention after AR-guided training was stable for time and imaging metrics at a minimum one-day follow-up](ar-simulator-short-term-retention-stable.md) — related
 - [A hospital disaster management skill training program improved nurse educators' knowledge, skills, attitudes, and behavior](hdm-skill-training-improved-nurse-educators.md) — a narrower finding that bears on this claim
 - [Providers reported increased skill, knowledge, and confidence after training interventions](provider-confidence-knowledge-skill-increased-after-training.md) — related
@@ -126,4 +125,4 @@ The review narrates a TeamSTEPPS study in surgical and pediatric intensive care 
 - [Mozart K448's flow-enhancing effect diminished after 30 days of daily familiarization](mozart-flow-effect-habituation-30-days.md) — related
 - [CRM training in acute care produces large effects on participants' knowledge (d=1.05)](crm-training-large-knowledge-effect-acute-care.md) — related
 - [In the real ED workplace, interprofessional performance scores showed a small but significant rise from pre-test to post-test 10 days to 2 months after ER-VIPE in one single-group pre-post study, with communication showing the greatest gain](er-vipe-ed-workplace-mtpot-gain.md) — a narrower finding that bears on this claim
-- [Communication-related knowledge test scores improved after the workshop (Cohen's d_z = 0.39)](teamstepps-workshop-improved-knowledge-scores.md) — a narrower finding that bears on this claim
+- [Communication-related knowledge test scores rose from pre-test to post-test after a 4-h TeamSTEPPS-based workshop, in a single-group pre-post study (Cohen's d_z = 0.39)](teamstepps-workshop-improved-knowledge-scores.md) — a narrower finding that bears on this claim

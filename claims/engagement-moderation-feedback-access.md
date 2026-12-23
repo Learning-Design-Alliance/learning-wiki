@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Academic engagement marginally moderated the relationship between feedback format and students’ decisions to access and review feedback
-description: Academic engagement marginally moderated the relationship between feedback format and students’ decisions to access and review feedback
+title: "Academic engagement did not significantly moderate the relationship between feedback format and students’ decisions to access and review feedback (p = .059)"
+description: "Academic engagement did not significantly moderate the relationship between feedback format and students’ decisions to access and review feedback (p = .059)"
 id: engagement-moderation-feedback-access
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Academic engagement marginally moderated the relationship between feedback format and students’ decisions to access and review feedback
+# Academic engagement did not significantly moderate the relationship between feedback format and students’ decisions to access and review feedback (p = .059)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The interaction between feedback format and academic engagement on feedback access was only marginally significant (p =.059). [→ Máñez 2025](#manez-2025)
+`q2 i?` The interaction between feedback format and academic engagement on feedback access did not reach significance (p =.059; the authors call it marginal), and the overall model was not significant. [→ Máñez 2025](#manez-2025)
 
 ## Evidence
 

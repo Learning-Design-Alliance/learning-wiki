@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Class attendance and assignment submission strongly and positively predict final grades in engineering mathematics courses
-description: Class attendance and assignment submission strongly and positively predict final grades in engineering mathematics courses
+title: "Class attendance and assignment submission correlate strongly with final grades in engineering mathematics courses whose grades themselves count attendance (10%) and assignments (20%)"
+description: "Class attendance and assignment submission correlate strongly with final grades in engineering mathematics courses whose grades themselves count attendance (10%) and assignments (20%)"
 id: engagement-predicts-math-grades
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Class attendance and assignment submission strongly and positively predict final grades in engineering mathematics courses
+# Class attendance and assignment submission correlate strongly with final grades in engineering mathematics courses whose grades themselves count attendance (10%) and assignments (20%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
@@ -46,7 +46,7 @@ Hadas Levi Gamlieli and Ronen Porat. (2026). The Impact of the Intensive Learnin
 
 `q2 · i3` · `causal · r1`
 
-Pearson correlations on aggregated student averages (n = 66) across the three mathematics courses, from the quasi-experimental cohort dataset. Grades correlated positively and significantly with both engagement measures, with printed coefficients "r = 0.814" for attendance and "r = 0.680" for submission; the article describes them as "strong, positive, and statistically significant".
+Pearson correlations on aggregated student averages (n = 66) across the three mathematics courses, from the quasi-experimental cohort dataset. Grades correlated positively and significantly with both engagement measures, with printed coefficients "r = 0.814" for attendance and "r = 0.680" for submission; the article describes them as "strong, positive, and statistically significant". Attendance (10%) and assignments (20%) were themselves components of the final grade, so part of the correlation is built in.
 
 > "final mathematical grades demonstrated strong, positive, and statistically significant correlations with class attendance (r = 0.814, p < 0.001) and assignment submission (r = 0.680, p < 0.001)."
 
@@ -61,7 +61,7 @@ Multiple linear regression predicting aggregated final grades (n = 66) from grou
 > "Class attendance was the most influential independent predictor (B = 0.454, SE = 0.103, t = 4.412, p < 0.001), indicating that for every 1% increase in overall attendance, a student’s final grade increased by nearly half a point, holding all other variables constant."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The group effect on grades (p = 0.042) disappears in the authors' expanded model (F(1, 56) = 1.24, p = 0.271), which they acknowledge.
 
 ## Related Claims
 - [Students in the intensive learning model showed significantly higher overall engagement than traditional-model students, driven mainly by assignment submission rates](intensive-model-higher-engagement-manova.md) — related

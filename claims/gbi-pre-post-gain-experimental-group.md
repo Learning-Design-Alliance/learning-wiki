@@ -42,13 +42,12 @@ Paired-samples t-test on the 40 experimental participants' pre and posttest scor
 > "As it is seen in Table 3, the mean difference of the participants in experimental group in pre and posttest is 15.38, with the mean score of pretest being 52.12 and that of posttest being 67.50."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints a mean paired difference of -1.53750 with a 95% interval of -20.99 to -9.75; the means (52.12, 67.50) give -15.375, so this looks like a misplaced decimal. The text also reports the posttest significance as .000 where Table 6 prints .027.
 
 ## Related Claims
 - [Genre-based reading instruction produces significantly higher reading posttest scores than traditional instruction for Iranian female high school EFL learners](gbi-outperforms-traditional-reading-instruction-iranian-high-school.md) — related
 - [Seventh-grade Thai students taught with applied instruction through the genre-based approach achieved significantly higher English reading comprehension post-test scores than students taught with the teacher's manual](genre-based-approach-reading-comprehension-thai-grade7.md) — related
 - [Instructional strategy (Pre-question, genre-based, or combined) shows no significant main effect on science undergraduates' reading comprehension achievement](no-strategy-effect-reading-achievement-nigerian-undergraduates.md) — reports the opposite
-- Student success scores increased in both the traditional and the WhatsApp-supported environments — related
 - [ANOVA showed a significant difference in reading comprehension posttest performance among the three strategy groups](anova-significant-posttest-difference-three-groups.md) — related
 - [The experimental group showed a significant pre-to-post gain in reading comprehension after presentation strategy instruction](experimental-group-pre-post-reading-gain.md) — related
 - [The video-instructed experimental group improved significantly from pre-test to post-test](experimental-group-significant-pre-post-reading-gain.md) — related

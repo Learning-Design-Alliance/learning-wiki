@@ -13,7 +13,7 @@ sources:
   - id: khaleghian-h-2026
     title: Khaleghian H 2026
     q: 3
-    i: 2
+    i: 3
     kind: causal
     rigour: 1
 ---
@@ -21,11 +21,11 @@ sources:
 # Career interest scores rose significantly from post-lecture to post-VR in the matched pilot subset in a single-group pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Career interest scores increased significantly from the lecture condition to the VR condition with a large effect size. [→ Khaleghian H 2026](#khaleghian-h-2026)
+`q3 i3` Self-rated career interest scores increased significantly from the lecture condition to the VR condition with a large effect size. [→ Khaleghian H 2026](#khaleghian-h-2026)
 
 ## Evidence
 
@@ -33,7 +33,7 @@ sources:
 
 Khaleghian H, LiKamWa R and Finn E (2026) Making futures playable: role-based virtual reality career exploration to promote student imagination and creative self-efficacy. Front. Virtual Real. 7:1783996. https://doi.org/10.3389/frvir.2026.1783996
 
-`q3 · i2` · `causal · r1`
+`q3 · i3` · `causal · r1`
 
 Paired-samples t-tests on the N = 13 subset who completed both post-lecture and post-VR surveys, in a quasi-experimental within-subjects sequential design. The "mean increase of 0.92 (95% CI [0.32, 1.52])" was significant with "a large effect size (dz 0.92)".
 

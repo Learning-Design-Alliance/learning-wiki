@@ -49,4 +49,3 @@ Secondary analysis of Experiment 2 face-recognition data expressed as d' under c
 - [Ebbinghaus's 1885 savings function, reanalyzed, declines as a power function of time (97.8% variance accounted for)](ebbinghaus-savings-power-function.md) — related
 - [Forgetting across recall, recognition, and animal memory tasks is best described by a simple power function of time relative to five alternatives](forgetting-follows-power-function.md) — a broader claim this one bears on
 - [In short-term free recall of words, the power function fit the forgetting curve best (98.0% variance accounted for)](word-recall-power-function-fit.md) — related
-- Existing knowledge cannot answer how forgetfulness depends on time without repetitions, or what proportion increased certainty of reproduction bears to the number of repetitions. — related

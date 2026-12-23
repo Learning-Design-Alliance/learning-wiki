@@ -12,8 +12,8 @@ newest_evidence: 1984
 source_checked: 2026-10-20
 sources:
   - id: thomas-c-toppino-and-william-digeorge-1984
-    resource: "https://scholar.google.com/scholar?q=The+spacing+effect+in+free+recall+emerges+with+development+Memory+%26+Cognition+1984"
-    title: "Thomas C. Toppino and William DiGeorge. (1984). The spacing effect in free recall emerges with development. Memory & Cognition, 12(2), 118-122. https://scholar.google.com/scholar?q=The+spacing+effect+in+free+recall+emerges+with+development+Memory+%26+Cognition+1984"
+    resource: "https://doi.org/10.3758/bf03198425"
+    title: "Thomas C. Toppino and William DiGeorge. (1984). The spacing effect in free recall emerges with development. Memory & Cognition, 12(2), 118-122. [doi:10.3758/bf03198425](https://doi.org/10.3758/bf03198425)"
     author: Thomas C. Toppino and William DiGeorge
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Thomas C. Toppino and William DiGeorge 1984
 
-Thomas C. Toppino and William DiGeorge. (1984). The spacing effect in free recall emerges with development. Memory & Cognition, 12(2), 118-122. https://scholar.google.com/scholar?q=The+spacing+effect+in+free+recall+emerges+with+development+Memory+%26+Cognition+1984
+Thomas C. Toppino and William DiGeorge. (1984). The spacing effect in free recall emerges with development. Memory & Cognition, 12(2), 118-122. [doi:10.3758/bf03198425](https://doi.org/10.3758/bf03198425)
 
 `q3 · i?` · `causal · r2`
 
@@ -48,7 +48,6 @@ In Experiment 2's planned comparisons on 18 first-grade children (mean age 6-8),
 ## Related Claims
 - [Grade level and repetition spacing interact significantly in children's free recall](grade-by-spacing-interaction-free-recall.md) — related
 - [Preschool children do not exhibit a spacing effect in free recall, although they benefit from repetition](preschoolers-no-spacing-effect-free-recall.md) — related
-- A rehearsal-based deficient-processing account cannot explain the developmental emergence of the spacing effect — related
 - [Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings did not significantly alter this effect](spacing-effect-free-recall-dp-beats-mp.md) — a broader claim this one bears on
 - [Preschool children benefit from repetition in free recall, recalling repeated pictures better than once-presented ones](preschoolers-benefit-from-repetition-free-recall.md) — related
 - [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](distributed-beats-clustered-and-massed.md) — related

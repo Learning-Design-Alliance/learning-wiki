@@ -22,7 +22,7 @@ A five-point Likert self-report questionnaire developed by Al-Eidan et al. to me
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Within the experimental group, self-achievement rose significantly from pre- to post-measurement under Camtasia-supported flipped learning](../claims/experimental-group-pre-post-self-achievement-gain.md) [+M]
+- [Within the experimental group, self-rated self-learning achievement rose from pre- to post-measurement under Camtasia-supported flipped learning](../claims/experimental-group-pre-post-self-achievement-gain.md) [+M]
 
 ## Related Products and Programmes
 -

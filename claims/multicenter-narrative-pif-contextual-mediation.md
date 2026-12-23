@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2026
 sources:
-  - id: articles-2026
-    resource: "https://scholar.google.com"
-    title: "Articles, Volume 15, Issue 1, medical education journal issue. (2026). https://scholar.google.com"
-    author: Articles, Volume 15, Issue 1, medical education journal issue
+  - id: akturan-2026
+    resource: "https://doi.org/10.5334/pme.2658"
+    title: "Akturan, S., Saraçoğlu, M., Şafak, E. D., Keleş, Ş., Delibalta, B., Kumlu, G., et al. (2026). Professional Identity Formation in Clinical Medical Education: A Multicenter Narrative Study of Contextual Mediation and Reflective Meaning-Making. *Perspectives on Medical Education, 15*(1), 1159–1173. [doi:10.5334/pme.2658](https://doi.org/10.5334/pme.2658)"
+    author: Akturan, S., Saraçoğlu, M., Şafak, E. D., Keleş, Ş., Delibalta, B., Kumlu, G., et al
     q: 1
     i: "?"
     kind: qualitative
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Professional identity formation in clinical medical education is studied through a multicenter narrative design focused on contextual mediation and reflective meaning-making. [→ Articles 2026](#articles-2026)
+`q1 i?` Professional identity formation in clinical medical education is studied through a multicenter narrative design focused on contextual mediation and reflective meaning-making. [→ Akturan 2026](#akturan-2026)
 
 ## Evidence
 
-### Articles 2026
+### Akturan 2026
 
-Articles, Volume 15, Issue 1, medical education journal issue. (2026). https://scholar.google.com
+Akturan, S., Saraçoğlu, M., Şafak, E. D., Keleş, Ş., Delibalta, B., Kumlu, G., et al. (2026). Professional Identity Formation in Clinical Medical Education: A Multicenter Narrative Study of Contextual Mediation and Reflective Meaning-Making. *Perspectives on Medical Education, 15*(1), 1159–1173. [doi:10.5334/pme.2658](https://doi.org/10.5334/pme.2658)
 
 `q1 · i?` · `qualitative · r?`
 

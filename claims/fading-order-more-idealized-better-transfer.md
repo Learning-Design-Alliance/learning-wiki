@@ -47,7 +47,7 @@ The review attributes this to Fyfe et al. (2015): elementary students learned ma
 ## Related Claims
 - [Concreteness fading studies in mathematics show mixed transfer results, with some studies favoring fading and others favoring generic symbols or reversed sequences](math-concreteness-fading-mixed-transfer-results.md) — possibly the same claim (merge candidate)
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on
-- [Multi-stage concreteness fading progressions produce better transfer than instruction with a single representation, per studies the review reports](fading-progression-beats-single-representation.md) — related
+- [A two-stage concreteness fading progression produced better transfer than a single representation in one study the review reports, while generic-only instruction did better in another](fading-progression-beats-single-representation.md) — related
 - [A conference paper reports that, in McNeil and Fyfe (2012), undergraduates taught with concreteness fading outperformed those taught in generic or concrete conditions](fading-condition-outperformed-generic-and-concrete.md) — related
 - [Physics studies show no clear-cut advantage for concreteness fading, with some results favoring concrete-only or reversed (concreteness introduction) sequences](physics-concreteness-fading-no-clear-advantage.md) — related
 - [Undergraduates who learned via concreteness fading exhibited the best transfer performance across immediate, one-week, and three-week tests](concreteness-fading-best-transfer-undergraduates.md) — related

@@ -47,8 +47,4 @@ Interaction term from the 2x2 factorial ANCOVA: "The adjusted F-value for intera
 ## Related Claims
 - [Treatment effect on physics concept understanding holds in 2x2 factorial ANCOVA controlling pretest only](cam-treatment-effect-factorial-ancova.md) — related
 - [No significant treatment-by-intelligence interaction on physics concept understanding](no-treatment-intelligence-interaction-physics-concepts.md) — related
-- Male and female students show no significant difference in understanding of Light waves — related
-- No significant gender difference in performance among undergraduates exposed to e-learning — related
 - [ISIA effects showed no significant main effects of sex, but significant treatment-by-sex interactions for conceptual understanding and confidence](isia-sex-no-main-effect-interactions.md) — reports the opposite
-- Method-by-gender interaction is significant only for application of Light waves, not for understanding or analysis — related
-- No significant treatment-by-gender interaction and no pretreatment gender differences in recess physical activity self-efficacy — related

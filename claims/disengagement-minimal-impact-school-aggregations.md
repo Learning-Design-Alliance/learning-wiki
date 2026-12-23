@@ -48,7 +48,6 @@ Analysis of the Spring 2019 state summative assessment found that score aggregat
 - [Disengagement has a material impact on individual state summative test scores, though its impact on score aggregations may be relatively minor](disengagement-material-individual-summative-scores-minor-aggregations.md) — a broader claim this one bears on
 - [A meaningful percentage of Grade 8 state summative test events showed rapid guessing, varying by subject: 5.5% in mathematics, 6.7% in ELA, and 3.5% in science](rapid-guessing-state-summative-grade8-subject-rates.md) — related
 - [Two decades of research have produced advances in both the measurement of test-taking disengagement and understanding of its distortive impact on individual and aggregated scores](disengagement-research-advances-measurement-and-impact.md) — related
-- School officials regularly use school-aggregate test scores to monitor school performance and make policy decisions — related
 - [Even a small amount of rapid-guessing behavior can impact institutional rankings](small-rapid-guessing-impacts-institutional-rankings.md) — reports the opposite
 - [Accounting for test disengagement had minimal impact on estimates of school growth contributions, achievement gaps, and summer learning loss](disengagement-corrections-minimal-impact-effectiveness-estimates.md) — related
 - [Rapid guessing had mostly minimal effects on estimates of school contributions to student growth in this sample](rapid-guessing-minimal-school-growth-estimates.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: dahl-and-lochner-2011
-    resource: "https://scholar.google.com/scholar?q=The+Impact+of+Family+Income+on+Child+Achievement+Evidence+from+the+Earned+Income+Tax+Credit"
-    title: "Gordon B. Dahl and Lance Lochner. (2011). The Impact of Family Income on Child Achievement: Evidence from the Earned Income Tax Credit. https://scholar.google.com/scholar?q=The+Impact+of+Family+Income+on+Child+Achievement+Evidence+from+the+Earned+Income+Tax+Credit"
+    resource: "https://doi.org/10.2139/ssrn.2085200"
+    title: "Gordon B. Dahl and Lance Lochner. (2011). The Impact of Family Income on Child Achievement: Evidence from the Earned Income Tax Credit. [doi:10.2139/ssrn.2085200](https://doi.org/10.2139/ssrn.2085200)"
     author: Gordon B. Dahl and Lance Lochner
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Dahl and & Lochner 2011
 
-Gordon B. Dahl and Lance Lochner. (2011). The Impact of Family Income on Child Achievement: Evidence from the Earned Income Tax Credit. https://scholar.google.com/scholar?q=The+Impact+of+Family+Income+on+Child+Achievement+Evidence+from+the+Earned+Income+Tax+Credit
+Gordon B. Dahl and Lance Lochner. (2011). The Impact of Family Income on Child Achievement: Evidence from the Earned Income Tax Credit. [doi:10.2139/ssrn.2085200](https://doi.org/10.2139/ssrn.2085200)
 
 `q2 · i?` · `causal · r2`
 

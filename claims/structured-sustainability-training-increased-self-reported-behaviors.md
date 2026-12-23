@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A structured educational training program produced significantly higher self-reported sustainable behavior scores among nursing students than the standard curriculum
-description: A structured educational training program produced significantly higher self-reported sustainable behavior scores among nursing students than the standard curriculum
+title: "Nursing students who took a structured sustainability programme reported more sustainable behaviors at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline"
+description: "Nursing students who took a structured sustainability programme reported more sustainable behaviors at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline"
 id: structured-sustainability-training-increased-self-reported-behaviors
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A structured educational training program produced significantly higher self-reported sustainable behavior scores among nursing students than the standard curriculum
+# Nursing students who took a structured sustainability programme reported more sustainable behaviors at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -42,9 +42,9 @@ Post-test-only quasi-experimental comparison of self-reported sustainable behavi
 > "The total behavior score was 37.58 ± 2.60 for the study group compared to 25.15 ± 4.24 for controls (Cohen's d = 3.57, t = 27.371, p < 0.001), as presented in"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Knowledge is described as scored 0-9 (one point per correct answer) with "good" at 7-9 points, but Table 5 reports total knowledge means of 39.40 and 27.53, which only fit a 9-45 sum of agreement ratings.
 
 ## Related Claims
-- [A structured educational training program produced significantly higher total sustainability knowledge scores among nursing students than the standard curriculum](structured-sustainability-training-increased-nursing-students-knowledge.md) — related
-- [A structured educational training program produced significantly higher total sustainability attitude scores among nursing students than the standard curriculum](structured-sustainability-training-increased-nursing-students-attitudes.md) — related
-- [Nearly all intervention-group students reached good overall knowledge, attitude, and behavior levels, versus very few control students](intervention-group-mostly-good-sustainability-levels.md) — a narrower finding that bears on this claim
+- [Nursing students who took a structured sustainability programme agreed more strongly with sustainability knowledge statements at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline](structured-sustainability-training-increased-nursing-students-knowledge.md) — related
+- [Nursing students who took a structured sustainability programme reported more positive sustainability attitudes at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline](structured-sustainability-training-increased-nursing-students-attitudes.md) — related
+- [After a 12-week sustainability programme, over 92% of nursing students fell in the "good" band on self-rated knowledge, attitude and behavior questionnaires, against 5% or fewer of non-randomised controls measured only at post-test](intervention-group-mostly-good-sustainability-levels.md) — a narrower finding that bears on this claim

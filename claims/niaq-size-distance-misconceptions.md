@@ -46,7 +46,6 @@ Middle school NIAQ responses on size and distance items, before and after instru
 
 
 ## Related Claims
-- More than 80% of pre-service teachers believe life likely exists elsewhere in the universe, with belief bolstered by exoplanet coverage — related
 - [General-education astronomy students hold widespread misconceptions about the size, structure and age of the Universe before instruction](ge-students-cosmology-misconceptions-scale-age.md) — related
 - [Children's apparently inconsistent answers about the earth's shape are largely explained by consistent use of alternative mental models](childrens-inconsistent-earth-answers-reflect-coherent-mental-models.md) — related
 - [Preservice teachers largely lack correct explanations for astronomical elements of everyday language, such as shooting stars and the lucero (Venus)](daily-language-astronomy-questions-results.md) — related

@@ -42,7 +42,7 @@ Construct-specific random-effects meta-analysis of 11 randomized controlled tria
 > "For cognitive/knowledge outcomes, 11 datasets were included. VR was associated with a statistically significant small-to-moderate improvement compared with traditional teaching methods (SMD = 0.43, 95% CI 0.20 to 0.66; p = 0.0002), with moderate-to-substantial heterogeneity (I² = 54%)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The domain-difference test is printed as Q = 7.78, p = 0.005, but the two printed estimates (0.43, 95% CI 0.20 to 0.66; 0.90, 95% CI 0.43 to 1.37) give Q of about 3.1, p of about 0.08. Whether the procedural effect is significantly larger is therefore doubtful.
 
 ## Related Claims
 - [VR slightly improves postintervention knowledge of health professionals compared with traditional learning (SMD=0.44)](vr-improves-knowledge-versus-traditional-learning.md) — possibly the same claim (merge candidate)

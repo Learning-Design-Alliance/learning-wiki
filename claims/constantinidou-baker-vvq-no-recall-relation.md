@@ -53,4 +53,3 @@ Laboratory task relating adults' Visualizer–Verbalizer Questionnaire scores to
 - [Test items based on diagrams did not produce significantly higher scores than purely verbal items](diagram-items-not-significantly-higher-than-verbal-items.md) — related
 - [The included studies did not test the learning-style-by-instructional-method interaction, so the achievement gains cannot be attributed to matching instruction to styles](learning-styles-studies-lack-style-method-interaction-test.md) — related
 - [Learning style preference does not show the crossover interaction with listening versus reading aptitude predicted by the meshing hypothesis](no-crossover-style-aptitude-interaction.md) — related
-- [The study's design cannot support the learning-styles meshing hypothesis: the higher gain of students choosing manipulative activities is interpreted as a dose-response effect](meshing-hypothesis-not-tested-dose-response-interpretation.md) — related

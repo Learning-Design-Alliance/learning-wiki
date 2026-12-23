@@ -84,6 +84,4 @@ Correlation analysis of the survey found "no statistically significant correlati
 
 ## Related Claims
 - [Formal training in internal medicine and perceived importance of that knowledge are associated with interest in further training and support for curricular integration](internal-medicine-training-linked-to-integration-support.md) — related
-- Half of surveyed Monastir dentists had received no formal training in internal medicine related to dentistry — related
 - [Monastir dentists express strong demand for further internal medicine training, preferring workshops and online courses, and support curricular integration](monastir-dentists-demand-flexible-internal-medicine-training.md) — related
-- Dentists in Monastir overwhelmingly affirm the importance of internal medicine knowledge in dental practice — related

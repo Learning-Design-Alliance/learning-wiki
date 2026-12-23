@@ -67,4 +67,3 @@ Qualitative 'training needs' category from the text condensation. The article re
 - [Participants with disabilities reported that SonoUno allowed them to explore data and choose options at will, an autonomy they said few research tools offer](sonouno-choice-needs-autonomy.md) — related
 - [Participants without disabilities viewed the sonification tool primarily as outreach software, while participants with disabilities blamed themselves for tool problems](sonouno-social-aspects-outreach-self-blame.md) — related
 - [Focus group participants with and without visual impairment correctly identified a decreasing function and three spectral emission peaks via audio sonification](sonouno-audio-identification-peaks-decreasing-function.md) — related
-- All focus group participants expressed the need for information and confirmation about their actions, and screen-reader desynchronisation forced visually impaired participants into extra non-task actions — related

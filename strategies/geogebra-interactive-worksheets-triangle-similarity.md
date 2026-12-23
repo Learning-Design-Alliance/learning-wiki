@@ -17,7 +17,7 @@ sources:
 # Use GeoGebra worksheets with interactive, parameter-modifiable tasks for studying triangle similarity
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 During the research the authors developed interactive geometry worksheets in the GeoGebra environment for eighth-grade students on the topic "Similarity of Triangles". Each worksheet included one or more interactive tasks that allowed students to modify the parameters of the problem conditions and use computer animation features, hypothesizing that dynamic drawings would help students consolidate theoretical understanding and increase instructional effectiveness.
@@ -43,10 +43,9 @@ During the research the authors developed interactive geometry worksheets in the
 
 ## Claims
 
-- [GeoGebra-supported instruction produced significantly higher geometry achievement scores than conventional instruction, with a small effect](../claims/geogebra-instruction-higher-geometry-achievement.md) [+W]
-- [GeoGebra-supported instruction shifted more students from lower to higher performance levels than conventional instruction](../claims/geogebra-level-shift-lower-to-higher.md) [+W]
+- [Students in intact classes taught with GeoGebra-supported instruction scored higher in geometry achievement than conventionally taught classes, with a small difference](../claims/geogebra-instruction-higher-geometry-achievement.md) [+W]
+- [In non-randomised classes, the share of students at the low performance level fell more in the GeoGebra-supported group than in the conventional group](../claims/geogebra-level-shift-lower-to-higher.md) [+W]
 - [Post-intervention conceptual-structure level distributions differed significantly between groups, favoring the GeoGebra group](../claims/geogebra-posttest-level-distributions-differ.md) [+W]
-- [Study limitations: small effect, intact classes, no delayed post-test, no individual level transitions tracked](../claims/geogebra-study-limitations.md) [~W]
 
 ## Related Strategies
 - 

@@ -66,4 +66,3 @@ Cross-classified model (M2) of teacher lesson-reports nested in 20 teachers. The
 ## Related Claims
 - [Students' higher positive emotions predicted lower negative emotions in teachers](student-positive-emotions-lower-teacher-negative-emotions.md) — related
 - [Teachers' higher lesson-specific negative emotions predicted lower positive emotions in students](teacher-negative-emotions-lower-student-positive-emotions.md) — related
-- Teachers' negative emotions decreased during the school day while their positive emotions showed no change — related

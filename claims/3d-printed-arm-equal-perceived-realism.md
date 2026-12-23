@@ -46,7 +46,6 @@ Randomized, single-blind cross-over study of 68 hospital staff at OLVG, each tra
 
 ## Related Claims
 - [Training adequacy ratings did not differ significantly between the commercially available arm and the 3D-printed venipuncture arm](3d-printed-arm-equal-training-adequacy.md) — related
-- Perceived realism of the 3D-printed arm was significantly lower among participants who trained on it first, suggesting a sequence effect favoring the second arm — related
 - [The 3D-printed simulator differentiated skill level by ASSET score while the commercially available simulator did not](cl-asset-differentiation-3dp-not-control.md) — related
 - [An expert thoracic surgeon rated the 3D-printed EATEF phantom higher than a conventional simulator for effectiveness (5 vs 3) and rated its realism 5](expert-surgeon-phantom-evaluation-ratings.md) — related
 - [Participants rate the MaiSurge PVA model as realistic and at least as suitable for training as a silicone version and a commercial model](maisurge-subjective-realism-ratings.md) — related

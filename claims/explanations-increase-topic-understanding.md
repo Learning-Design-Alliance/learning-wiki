@@ -47,4 +47,4 @@ Exploratory regression on treated subjects from Studies 2 and 3 (n = 94) regress
 ## Related Claims
 - [Copy-and-paste-enabled substitutive LLM use trades topic volume for understanding: volume rises while understanding falls, leaving overall outcomes unchanged](substitution-volume-understanding-tradeoff.md) — related
 - [In a pilot study, students most often requested why explanations of hints, followed by how explanations](pilot-why-explanations-most-requested.md) — related
-- [Students' AI workflows shifted toward guided, step-by-step use and more sophisticated prompting and critical evaluation over the semester](ai-workflows-shifted-toward-guided-use.md) — related
+- [Students' written descriptions of their AI use mentioned guided step-by-step workflows, deliberate prompt constraints and skepticism about AI output more often at the end of the semester than at the start](ai-workflows-shifted-toward-guided-use.md) — related

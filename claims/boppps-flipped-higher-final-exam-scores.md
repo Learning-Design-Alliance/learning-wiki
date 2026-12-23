@@ -69,9 +69,7 @@ Descriptive distribution analysis of final grades across the 2021–2024 academi
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
 - [Final-test score distributions concentrated differently by group: the ChatGPT class peaked at interval 79-83 (32.26% of students) while the control class peaked at 56-61 (25.81%)](frequency-distribution-experimental-79-83-control-56-61.md) — related
-- By the end of the course the experimental group's final grade distribution was markedly skewed toward higher grades and poor project presenters fell from 22% to 5%, versus 28% in the control group — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related
-- Pre-reform survey found high flipped-classroom awareness but minimal BOPPPS familiarity and limited willingness to participate — related
 - [The BOPPPS-Rain Classroom group showed markedly higher classroom participation than the traditional lecture group](boppps-rain-classroom-higher-class-participation.md) — related
 - [BOPPPS-CBL instruction produces significantly higher post-training total test scores than traditional lecture-based teaching in pediatric dentistry clerkship](boppps-cbl-higher-pt-test-total-scores.md) — related
 - [Experimental group achieved superior theoretical and practical assessment scores compared to control group](flipped-boppps-superior-final-assessment-scores.md) — related
@@ -89,4 +87,4 @@ Descriptive distribution analysis of final grades across the 2021–2024 academi
 - [Semi-flipped classroom students achieved significantly higher weighted final-exam scores than traditional-course controls](sfc-improved-final-exam-scores-oral-medicine.md) — related
 - [Integrating a \"W + flipped classroom\" design with a \"B + BOPPPS\" model raised course scores, final-exam pass rate, and online learning engagement in Biological Separation Engineering](wfc-boppps-integration-improved-academic-performance.md) — related
 - [Score distributions shifted toward higher ranges in the combined teaching model group, but the between-group difference was not statistically significant](combined-group-score-distribution-shift-not-significant.md) — related
-- [OBE-based hybrid teaching produced substantially higher written examination scores than traditional instruction, with all three reform classes outperforming the control class](obe-hybrid-higher-written-exam-scores.md) — related
+- [Three cohorts taught with OBE-based hybrid teaching each scored higher on the written environmental health examination than an earlier cohort taught traditionally](obe-hybrid-higher-written-exam-scores.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SCTM improved mathematical communication most, with CI lowest and CAM intermediate
-description: SCTM improved mathematical communication most, with CI lowest and CAM intermediate
+title: "Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on mathematical communication, with cognitive apprenticeship alone (CAM) intermediate and conventional instruction (CI) lowest"
+description: "Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on mathematical communication, with cognitive apprenticeship alone (CAM) intermediate and conventional instruction (CI) lowest"
 id: sctm-communication-performance
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# SCTM improved mathematical communication most, with CI lowest and CAM intermediate
+# Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on mathematical communication, with cognitive apprenticeship alone (CAM) intermediate and conventional instruction (CI) lowest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2`
@@ -87,8 +87,8 @@ Post hoc communication comparisons: the CAM-versus-SCTM contrast showed "signifi
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [SCTM produced the highest application of mathematics to real-life contexts at both test times](sctm-application-performance.md) — related
-- [SCTM enhanced knowing and understanding most, outperforming CAM and CI both immediately and over time](sctm-knowing-understanding-performance.md) — related
-- [SCTM-based instruction produced the highest post-test mathematics performance, followed by CAM and then conventional instruction](sctm-post-test-overall-performance.md) — related
-- [SCTM produced superior investigative skills on the post-test and delayed post-test](sctm-investigating-patterns-performance.md) — related
-- [SCTM showed the strongest long-term retention, outperforming CAM and CI on the delayed post-test](sctm-delayed-post-test-retention.md) — related
+- [Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on applying mathematics to real-life contexts at both test times](sctm-application-performance.md) — related
+- [Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on knowing and understanding mathematics, ahead of the CAM and conventional groups on both the post-test and the delayed post-test](sctm-knowing-understanding-performance.md) — related
+- [Students taught with the stratified cognitive apprenticeship module (SCTM) had the highest post-test mathematics scores, followed by the CAM group and then the conventional group](sctm-post-test-overall-performance.md) — related
+- [Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on investigating mathematical patterns on the post-test and the delayed post-test](sctm-investigating-patterns-performance.md) — related
+- [Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on a delayed test two weeks after instruction, ahead of the CAM and conventional groups](sctm-delayed-post-test-retention.md) — related

@@ -143,7 +143,7 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 | [Eisenberger and Cameron 1996](https://doi.org/10.1037/0003-066x.51.11.1153) | q3 · review · r? | i? | this claim |
 | [Deci Koestner and Ryan 2001](https://doi.org/10.3102/00346543071001001) | q3 · review · r2 | i? | this claim |
 | Jim Reynolds 2006 | q1 · theoretical · r2 | i? | [The article argues extrinsic rewards such as grades can reduce intrinsic motivation and sh](extrinsic-rewards-undermine-intrinsic-motivation-argument.md) (supports) |
-| Lundberg & Rasmussen 2018 | q1 · theoretical · r2 | i? | [Grading practices can diminish interest, encourage easier paths, and reduce quality of thi](grading-harms-maker-education-outcomes.md) (supports) |
+| Lundberg & Rasmussen 2018 | q1 · theoretical · r2 | i? | [A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking](grading-harms-maker-education-outcomes.md) (supports) |
 | [Roland G. Fryer 2010](https://doi.org/10.3386/w15898) | q3 · causal · r2 | i? | [Financial incentives do not decrease intrinsic motivation, though point estimates are too ](incentives-no-intrinsic-motivation-harm.md) (counts against) |
 | Ward 1970 | q2 / q3 · causal · r2 | i? | [Concrete reward increases children's mean ideational fluency on creativity tasks relative ](concrete-reward-increases-mean-ideational-fluency.md) (qualifies); [Reward effects hold across individual creativity tasks, with immediate reward significant ](reward-effects-hold-across-individual-tasks.md) (qualifies); [Rewarding only 'good' ideas in a final task produced no incentive effect, but this conditi](good-idea-reward-no-incentive-effect.md) (qualifies) |
 | [Mueller & Dweck 1998](https://doi.org/10.1037/0022-3514.75.1.33) | q3 · causal · r? | i? | [Praise for intelligence, rather than for effort, after success undermines children's motiv](feedback-praise-reduces-learning.md) (qualifies) |
@@ -192,7 +192,6 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 - [Behaviorism](../theories/behaviorism.md) — the contrasting tradition in which reinforcement strengthens behavior; highlights the tension this claim creates
 - [Autonomy](../principles/autonomy.md) — the learner need most directly threatened by controlling reward structures
 - [A narrative review asserts, citing an earlier source second-hand, that behaviorist reinforcement methods are very effective in creating positive behavior in almost any learning environment](behaviorist-reinforcement-effective-positive-behavior.md) — reports the opposite
-- Useful cognitive associations acquire secondary-reward value, making information storage an operant event — related
 - [The article argues extrinsic rewards such as grades can reduce intrinsic motivation and should be phased out](extrinsic-rewards-undermine-intrinsic-motivation-argument.md) — a broader claim this one bears on
 - [Rewarding only 'good' ideas in a final task produced no incentive effect, but this condition was confounded and excluded from the main analysis](good-idea-reward-no-incentive-effect.md) — related
 - [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](feedback-praise-reduces-learning.md) — related
@@ -211,12 +210,10 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 - [Experienced effort-by-need frustration is neither a necessary requirement nor a typical concomitant of high-quality learning](need-frustration-not-necessary-for-learning.md) — related
 - [Extrinsic rewards deplete intrinsic motivation for already-motivated activities once the rewards are removed](extrinsic-rewards-deplete-intrinsic-motivation.md) — possibly the same claim (merge candidate)
 - [Being good role models, taking interest in students' lives outside class, and allowing students choices were the behaviours most consistently associated with positive change in engagement](role-modelling-interest-choice-top-engagement-predictors.md) — related
-- Behavior modification programs relying on rewards rarely produce lasting changes in attitudes or behavior, and children whose parents frequently use rewards tend to be less generous — related
 - [Reach — which lever settings remain in force when the student is alone with AI — is the framework's organizing question](reach-organizing-question-unsupervised-ai-use.md) — related
 - [Positive reinforcement and praise correlate positively with learning while criticism correlates negatively](praise-positive-criticism-negative-learning.md) — related
-- [Grading practices can diminish interest, encourage easier paths, and reduce quality of thinking in maker education](grading-harms-maker-education-outcomes.md) — related
+- [A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking](grading-harms-maker-education-outcomes.md) — related
 - [Extrinsic incentives have mixed results on effort and achievement, working better when immediate and larger](extrinsic-incentives-mixed-results-effort-achievement.md) — related
-- Rewards cause people to lose interest in whatever they were rewarded for doing, undermining intrinsic motivation — a narrower finding that bears on this claim
 - [Autonomy-supportive teaching contrasts with controlling teaching, and controlled students do poorly compared to autonomous students](autonomy-support-versus-controlling-teaching.md) — related
 - [People expecting a reward for a task perform worse than those expecting nothing, especially on tasks requiring cognitive sophistication and open-ended thinking](rewards-reduce-task-performance.md) — related
 - [Financial incentives do not decrease intrinsic motivation, though point estimates are too imprecise to detect any effect](incentives-no-intrinsic-motivation-harm.md) — reports the opposite
@@ -230,7 +227,6 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 - [In Experiment 1, both the high-grade and no-grade conditions produced higher continuing motivation for the task than the standard-grade condition](high-and-no-grade-raise-continuing-motivation.md) — a narrower finding that bears on this claim
 - [In Experiment 1, both the high-grade and no-grade conditions produced higher self-report task interest than the standard-grade condition](high-and-no-grade-raise-task-interest-vs-standard.md) — a narrower finding that bears on this claim
 - [Practice should always be considered in light of the pupil's interest and motivation; excess practice enjoyed by the pupil is not a grave defect](practice-must-be-motivated.md) — related
-- Gamification studies measure intrinsic motivation almost exclusively through self-report instruments, with no study using free-choice behavioral measures — related
 - [Reward contingency significantly moderates gamification's effect on intrinsic motivation, with 'each unit solved' contingencies showing larger effects](reward-contingency-moderates-gamification-effect.md) — related
 - [Behavior and contribution quality are shaped by platform incentives and features rather than self-reported motivations](platform-features-shape-behavior-and-quality.md) — related
 - [Autonomous or intrinsic motivation is positively associated with academic performance, while controlled or extrinsic motivation shows minimal or negative associations](autonomous-motivation-positive-controlled-motivation-not.md) — related

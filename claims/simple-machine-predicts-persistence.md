@@ -45,5 +45,3 @@ HLM dummy-coded contrasts against the lever reference group showed all four cate
 
 
 ## Related Claims
-- Downgrading to simpler code after failure on personally hard levels is negatively associated with persistence on an unsolvable task — related
-- Relative-Hards Solved Complex, a log measure of using complex code on personally difficult levels, predicts time spent on an unsolvable challenge task — related

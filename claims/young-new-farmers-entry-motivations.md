@@ -48,5 +48,3 @@ Chi-square analysis of work motivations among 302 young new farmers found policy
 ## Related Claims
 - [Young new farmers show high acceptance and proficiency with digital technologies and platforms.](young-new-farmers-digital-technology-acceptance.md) — related
 - [Most young new farmers lack formal agricultural education backgrounds, with over half having no agricultural background at all.](young-new-farmers-non-agricultural-backgrounds.md) — related
-- Young new farmers in Guangdong Province exhibit strong professional identity and positive career expectations. — related
-- Demographic characteristics of young new farmers show significant distribution differences across gender, age, and education level. — related

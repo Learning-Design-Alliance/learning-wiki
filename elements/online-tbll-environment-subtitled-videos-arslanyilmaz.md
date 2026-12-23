@@ -39,7 +39,7 @@ A purpose-built online task-based language learning environment presenting four 
 ## Claims
 
 - [Non-native speaker dyads provided with subtitled videos before tasks produce a significantly higher percentage of negotiated turns in online TBLL than dyads without videos](../claims/subtitled-videos-increase-negotiation-of-meaning-online-tbll.md) [+W]
-- [Completing meaning-focused tasks through CMC fosters negotiated interactions in all three modes (discussion board, text chat, videoconferencing)](../claims/cmc-meaning-focused-tasks-foster-negotiated-interactions.md) [+W]
+- [Learners completing meaning-focused tasks through CMC negotiated meaning in all three modes (discussion board, text chat, videoconferencing)](../claims/cmc-meaning-focused-tasks-foster-negotiated-interactions.md) [+W]
 
 ## Related Elements
 - 

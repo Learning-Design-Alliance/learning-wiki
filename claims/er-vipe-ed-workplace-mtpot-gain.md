@@ -66,10 +66,9 @@ Domain-level analysis of the same workplace mTPOT data, printed in the Results s
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Simulation baseline mTPOT scores were higher than real-world workplace baselines, giving pharmacists more room to improve in the ED](er-vipe-baseline-simulation-vs-workplace.md) — related
 - [ER-VIPE with co-debriefing significantly increased DSSQ-engagement relative to computer-based SIMBIE without debriefing at 1-month follow-up](ervipe-engagement-increase-versus-control.md) — related
 - [ER-VIPE with co-debriefing significantly lowered burnout relative to computer-based SIMBIE without debriefing, while the VR-based ER-VIPE arm showed no significant burnout differences](ervipe-burnout-reduction-versus-control.md) — related
-- [ER-VIPE increases near-miss prescription error reporting in the ED without significantly reducing harmful medication errors](er-vipe-near-miss-reporting-increase.md) — related
+- [Near-miss prescription error reports in one emergency department rose from 0.8% to 1.1% of visits after ER-VIPE training, with no significant change in harmful medication errors](er-vipe-near-miss-reporting-increase.md) — related
 - [Interprofessional TeamSTEPPS performance rose by +2.00 mTPOT points from pre-test to post-test after co-debriefed virtual SIMBIE simulation in one uncontrolled pre-post study, most for physicians](er-vipe-simulation-mtpot-gain.md) — related
 - [Simulation-based interprofessional education combining medical movies, MOOCs, 3D simulation, and co-debriefing significantly improves TeamSTEPPS team performance versus 3D simulation without preparation or debriefing](multimodal-simbie-codebriefing-improves-teamstepps-performance.md) — related
 - [Team training programs in hospitals produce sustained improvements in teamwork knowledge, skills, attitudes, and behaviors on the job, up to 12 months after training](team-training-sustained-ksa-transfer-hospitals.md) — a broader claim this one bears on

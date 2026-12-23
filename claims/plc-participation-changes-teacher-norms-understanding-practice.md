@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Participation in mathematics PLC changed teachers' collaboration norms, understanding of mathematics and its teaching, and ability to design and carry out teaching"
-description: "Participation in mathematics PLC changed teachers' collaboration norms, understanding of mathematics and its teaching, and ability to design and carry out teaching"
+title: "Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching"
+description: "Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching"
 id: plc-participation-changes-teacher-norms-understanding-practice
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Participation in mathematics PLC changed teachers' collaboration norms, understanding of mathematics and its teaching, and ability to design and carry out teaching
+# Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across the reviewed studies, teachers participating in PLC in mathematics changed their norms of collaboration, enhanced their understanding of mathematics and its teaching, and/or enhanced their ability to design and carry out mathematics teaching, including giving students more talking space. [→ Harvey 2022](#harvey-2022)
+`q2 i?` Across the reviewed studies, teachers participating in PLC in mathematics were described as having changed their norms of collaboration, enhanced their understanding of mathematics and its teaching, and/or enhanced their ability to design and carry out mathematics teaching, including giving students more talking space. [→ Harvey 2022](#harvey-2022)
 
 ## Evidence
 
@@ -63,9 +63,7 @@ Synthesis of outcome descriptions across the reviewed studies. Teachers were des
 ## Related Claims
 - [PLC in mathematics in prior research pursue three distinct objects, with developing teachers' repertoire of teaching actions the most common](plc-mathematics-three-objects-repertoire-most-common.md) — related
 - [Productive collaboration norms in mathematics PLC fall into three categories, with trust norms acting as prerequisites for critical inquiry, and develop over time](plc-norms-three-categories-trust-prerequisite.md) — related
-- Reported PLC outcomes frequently do not correspond with the stated object; complete object–outcome correspondence appeared in only three studies — related
 - [Current PLC formulations trivialize teacher practice, which the authors argue severely limits the model's usefulness](plc-literature-trivializes-teacher-practice.md) — related
-- Teaching science and mathematics through human modeling and collaborative cross-border projects can serve the purpose of developing tolerance and international understanding — related
 - [A small set of mathematics-only studies gives existence proof that teacher participation in a mathematics PLC can enhance student learning, but evidence is insufficient to link formal assessment results to PLC participation](stem-plc-math-student-learning-existence-proof.md) — related
 - [Participating in scoring performance assessments builds teacher capacity in several ways](scoring-activities-build-teacher-capacity.md) — related
 - [STEM teachers participating in learning teams deepen their mathematics and science content knowledge and feel more prepared to teach it](stem-plcs-deepen-teacher-content-knowledge.md) — a broader claim this one bears on
@@ -76,7 +74,6 @@ Synthesis of outcome descriptions across the reviewed studies. Teachers were des
 - [Metacognitive prompts during collaboration improve communication of knowledge and its underlying assumptions](metacognitive-prompts-improve-collaborative-communication.md) — related
 - [Existing STEM PLC research is methodologically weak by Standards of Evidence review, with no studies rated adequate, but collectively builds a supportive case for valued PLC effects](stem-plc-research-methodological-rigor-weak.md) — related
 - [Consistent participation in a cross-grade, cross-school professional learning community supported PKTP implementation and teacher learning](pktp-plc-supported-implementation.md) — a narrower finding that bears on this claim
-- Evidence on teacher attitude change as an outcome of team-based professional development in higher education is insufficient; only one study mentioned attitudes — related
 - [Team-based professional development is associated with shifts toward more student-centered teaching in qualitative studies, but not in one quantitative online-training study](team-pd-teaching-approach-shift.md) — a narrower finding that bears on this claim
 - [Students in the argumentation group most frequently reported teacher behaviors of respect and tolerance (31%) and letting student interaction (28%), while evidence use and example-giving were reported as insufficient](teacher-behaviors-develop-thinking-interview-frequencies.md) — related
 - [During a rural mathematics oTPD, teachers adopted more careful and concise mathematics language and used communities of practice to deepen understanding](otpd-community-practice-math-discourse-language.md) — a narrower finding that bears on this claim

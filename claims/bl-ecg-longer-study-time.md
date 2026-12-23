@@ -47,4 +47,3 @@ In the same quasi-experimental two-group post-test comparison, the blended learn
 ## Related Claims
 - [A blended learning ECG programme produces higher ECG interpretation and total knowledge scores than face-to-face lectures in undergraduate nursing education](bl-ecg-higher-interpretation-total-score.md) — related
 - [Blended learning and face-to-face groups show no significant difference in foundational ECG knowledge scores](bl-ecg-no-foundational-knowledge-difference.md) — related
-- Female medical students spend more time on the first attempt of an e-learning quiz than male students, while time until the first attempt is comparable between the sexes — related

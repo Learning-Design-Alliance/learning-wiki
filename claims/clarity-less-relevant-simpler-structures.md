@@ -43,12 +43,12 @@ Simple main effects tests in the Results section comparing clear vs. unclear con
 > "The clarity of a lesson presentation does not seem to be a significant variable affecting student achievement when a constant successive concept structure is given.Even though students receiving the clear lesson for the constant successive concept structure did better than the unclear lesson on all the dependent measures, there was no statistically significant difference found."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed shares of variance cannot be right: the application section's three effects sum to 140% (52%, 47%, 41%), and the printed F ratios imply much smaller shares (about 24-44% partial eta squared); the F tests themselves are usable.
 
 ## Related Claims
 
 - [Students accurately perceive differences between clear and unclear lessons regardless of concept structure](students-perceive-lesson-clarity.md) — related
 - [A clear variable coordinate lesson produced higher achievement than an unclear lesson with the same concept structure on all five measures](clear-variable-coordinate-beats-unclear.md) — related
-- [Instructional clarity is a significant main effect on concept achievement, accounting for roughly half of score variance across measures](instructional-clarity-main-effect-concept-achievement.md) — the same study's overall main effect of clarity, which this finding qualifies
-- [Clarity and concept structure interact for defining and applying concepts, each accounting for about 40-44% of variance](clarity-concept-structure-interaction.md) — related
+- [Instructional clarity has a significant main effect on concept achievement, reported by the authors to account for roughly half of score variance across measures](instructional-clarity-main-effect-concept-achievement.md) — the same study's overall main effect of clarity, which this finding qualifies
+- [Clarity and concept structure interact for defining and applying concepts, with the interaction reported to account for 41-44% of score variance](clarity-concept-structure-interaction.md) — related
 - [Under unclear presentation, a more complex concept structure lessens students' ability to identify concepts](unclear-presentation-complex-structure-penalty.md)

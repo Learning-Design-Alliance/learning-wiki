@@ -46,4 +46,4 @@ Quasi-experimental content analysis of narratives written on the first day of me
 
 ## Related Claims
 - [Medical students' self-rated competency in all seven CanMEDS roles rose significantly from pre-test to post-test after role plays in a preclinical biochemistry seminar, in a within-group analysis](role-play-biochemistry-canmeds-self-appraisal-gain.md) — related
-- [Students role-playing with standardised patients report larger learning gains in the CanMEDS roles Scholar and Professional than students role-playing with peers](sp-group-higher-scholar-professional-gains.md) — related
+- [Students role-playing with standardised patients report larger gains in self-rated competency in the CanMEDS roles Scholar and Professional than students role-playing with peers](sp-group-higher-scholar-professional-gains.md) — related

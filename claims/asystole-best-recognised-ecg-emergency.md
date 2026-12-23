@@ -53,4 +53,4 @@ Results on ECG emergency tracings in the cross-sectional questionnaire study of 
 - [Correct-answer rates varied by tracing category: ECG emergencies highest (26.3%), common abnormalities 10.3%, primary ECG parameters lowest (8.3%)](ecg-category-variation-correct-answers.md) — related
 - [Generalist practitioners in South Africa correctly interpreted only 14.7% of ECG tracings overall](sa-generalists-ecg-competence-14-7-percent.md) — related
 - [Diagnosis recognition, transfer persistence and communication are the weakest checklist items in simulated STEMI care](stemi-checklist-diagnosis-transfer-communication-gaps.md) — related
-- [Pretest knowledge gaps affect newer and established high-risk ACS ECG patterns equally, with STEMI mimics frequently misinterpreted by emergency care providers](ecg-gaps-newer-established-patterns-mimics.md) — related
+- [Emergency care providers' knowledge gaps affected newer and established high-risk ACS ECG patterns equally before and after a 30-minute session, and STEMI mimics were still often misread](ecg-gaps-newer-established-patterns-mimics.md) — related

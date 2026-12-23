@@ -68,7 +68,5 @@ Interview data on feedback during lesson planning: all experimental-group partic
 - [Teacher trainees who experienced the Clinical Supervision Model rated their university supervisors significantly higher than trainees under the traditional system](csm-higher-tt-supervisor-satisfaction.md) — related
 - [Classroom observations confirmed that SRI teachers modeled and evaluated strategies more frequently than control teachers](sri-implementation-observations-modeling-evaluation.md) — related
 - [Time spent on specific mentoring activities varied widely, with some teachers never observed by mentors and others observed an hour or more a month](mentoring-activity-time-varied-widely.md) — related
-- [Treatment teachers received more class observations and feedback from mentors than control teachers](cti-more-mentor-observations-feedback.md) — related
+- [Teachers in comprehensive induction reported more classroom observations by their mentor and more informal feedback on teaching than control teachers](cti-more-mentor-observations-feedback.md) — related
 - [Preceptor shortages leave pharmacy students on wards without supervision or feedback](preceptor-shortages-unsupervised-wards.md) — related
-- Hospital-based post-graduate feedback experiences were predominantly problematic or absent, and trainees developed coping strategies that cemented non-acceptance of supervision and feedback — related
-- 19 of 33 faculties with PAL programs regularly evaluate their tutors' work — related

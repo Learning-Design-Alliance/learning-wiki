@@ -46,7 +46,7 @@ Study of 60 Omani EFL learners divided into control and experimental groups (how
 
 ## Related Claims
 - [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot still scored higher than the control group on a delayed posttest](chatbot-punctuation-gains-retained-delayed-posttest.md) — related
-- [Chatbot-based punctuation practice produced significantly higher posttest scores than traditional paper exercises in a quasi-experimental pretest-posttest study](chatbot-practice-improves-punctuation-posttest-scores.md) — a narrower finding that bears on this claim
+- [Students who practised punctuation with a chatbot scored 3.7 points higher than those using paper exercises, but the study's own confidence interval includes no difference](chatbot-practice-improves-punctuation-posttest-scores.md) — a narrower finding that bears on this claim
 - [Extra interactive chatbot practice via WhatsApp produces significantly better vocabulary gains than face-to-face classes alone for intermediate EFL learners](whatsapp-chatbot-extra-practice-better-vocabulary-gains.md) — related
 - [Omani EFL students receiving instruction through an interactive WhatsApp chatbot completed more voluntary assignments than students receiving face-to-face instruction](chatbot-higher-voluntary-task-completion.md) — related
 - [Pre-intermediate EFL learners using an interactive WhatsApp chatbot alongside in-class grammar instruction made statistically significant greater posttest progress than learners receiving in-class instruction alone](whatsapp-chatbot-grammar-significant-posttest-gains.md) — related

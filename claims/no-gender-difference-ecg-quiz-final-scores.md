@@ -46,7 +46,6 @@ Observational analysis of quiz and OSCE ECG station scores for 1315 medical stud
 
 ## Related Claims
 - [Earlier quiz access and less time spent on the first attempt are associated with better final ECG examination performance](earlier-faster-quiz-access-better-final-exam.md) — related
-- Female medical students spend more time on the first attempt of an e-learning quiz than male students, while time until the first attempt is comparable between the sexes — related
 - [Male students show a trend toward more quiz attempts, and time spent per attempt decreases with each new attempt](males-trend-more-quiz-attempts.md) — related
 - [OSPE benefit scores differ by gender (females higher, P = .004) while OSCE benefit scores do not](gender-difference-ospe-benefit-score.md) — related
 - [Female participants scored significantly higher than male participants on perceived skills in promoting student SEL](lq-gender-difference-perceived-sel-skills.md) — related

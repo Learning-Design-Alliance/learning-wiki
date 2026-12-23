@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice"
-description: "Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice"
+title: "Students interviewed about dynamic visualization said its challenges (limited ICT skills, device access, technical problems) eased as they became familiar with the software"
+description: "Students interviewed about dynamic visualization said its challenges (limited ICT skills, device access, technical problems) eased as they became familiar with the software"
 id: dynamic-visualization-challenges-transitional-with-practice
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice
+# Students interviewed about dynamic visualization said its challenges (limited ICT skills, device access, technical problems) eased as they became familiar with the software
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`

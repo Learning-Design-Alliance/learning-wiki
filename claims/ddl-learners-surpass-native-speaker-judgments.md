@@ -47,6 +47,5 @@ Authors' interpretation of posttest results against the five native-speaker judg
 ## Related Claims
 - [Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction](ddl-semantic-prosody-improves-vocabulary-choice.md) — related
 - [Most treatment-group learners improved their vocabulary choice appropriateness scores by 3 to 7 points, with only one student not improving](ddl-treatment-individual-score-gains.md) — related
-- ESL participants showed significantly higher posttest word attack scores than native English speakers — related
 - [Corpus-based DDL shows large effects on L2 learning outcomes in meta-analytic evidence](ddl-meta-analysis-large-effects.md) — a broader claim this one bears on
 - [ESL adult readers outperformed native English speakers on word attack at posttest](esl-adults-higher-word-attack-than-native-speakers.md) — related

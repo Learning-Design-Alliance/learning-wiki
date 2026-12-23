@@ -45,7 +45,5 @@ Retrospective single-center chart review of 208 thyroid surgeries at St. Remigiu
 
 
 ## Related Claims
-- Consultants managed significantly heavier thyroid tissue than trainees, indicating a selection bias toward experienced surgeons for larger goiters — related
-- Postoperative hemorrhage rates are similar for trainees and consultants after sutureless thyroid surgery — a narrower finding that bears on this claim
 - [Transient hypocalcemia rates are similar for trainees and consultants in sutureless thyroid surgery](trainee-consultant-transient-hypocalcemia-similar.md) — a narrower finding that bears on this claim
 - [Trainees take significantly longer to perform sutureless thyroid surgery than consultants](trainees-longer-surgery-duration-thyroid.md) — related

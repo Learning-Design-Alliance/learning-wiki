@@ -27,4 +27,4 @@ Bingham's set of percentile-norm charts for seven Dartmouth freshman mental-abil
 -
 
 ## Key Sources
-- Bingham, W. V. (1916). Some Norms of Dartmouth Freshmen. The Journal of Educational Psychology, VII(3), 129-142. https://www.google.com/search?q=%22Some+Norms+of+Dartmouth+Freshmen%22+Bingham+1916
+- Bingham, W. V. (1916). Some Norms of Dartmouth Freshmen. The Journal of Educational Psychology, VII(3), 129-142. [doi:10.1037/h0074102](https://doi.org/10.1037/h0074102)

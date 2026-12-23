@@ -50,4 +50,4 @@ Anonymous 15-item Likert-style survey adapted from Bailey (2002), completed by 2
 - [Students using MIM (WeChat) were more behaviorally engaged than students using AOD (Moodle forum), producing more messages and showing higher participation and interaction rates](mim-higher-behavioral-engagement-than-aod.md) — related
 - [The MIM group showed higher cognitive engagement than the AOD group, with more wayfinding interaction and more instances of the highest-level indicator creating](mim-more-creating-wayfinding-cognitive-engagement.md) — related
 - [Experimental-group students rated satisfaction, learning enthusiasm, comprehension, interaction, and interest in nephrology more favorably than control students](boppps-rain-classroom-favorable-student-evaluations.md) — related
-- [The experimental group showed significant group effects on emotional, behavioral, and cognitive learning engagement](ai-simulation-higher-learning-engagement.md) — related
+- [Nursing students in multimodal AI-supported simulation reported higher emotional, behavioral and cognitive engagement than those in conventional role-play](ai-simulation-higher-learning-engagement.md) — related

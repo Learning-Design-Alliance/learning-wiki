@@ -42,8 +42,8 @@ Paired-samples t-test within the tutor-intervention group (n = 30) comparing pre
 > "It can be concluded that tutor-intervention had no significant effect on writing development of Iranian intermediate EFL learners. Although the students outperfor med in post test but the di fference with pre test was not significant."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 22 prints identical means (7.79) for both groups with t = 2.65, which is impossible; the R = .582 printed for t(58) = 3.27 should be about .39.
 
 ## Related Claims
-- [Peer-assisted mediation within dynamic assessment produced significantly greater writing development than tutor-intervention for intermediate EFL learners.](peer-mediation-beats-tutor-intervention-writing.md) — a broader claim this one bears on
+- [A peer-assisted mediation class scored higher than a tutor-intervention class on a writing posttest, but it had also started higher](peer-mediation-beats-tutor-intervention-writing.md) — a broader claim this one bears on
 - [Learners' writing scores rose significantly from pretest to posttest within the peer-assisted mediation group.](peer-mediation-within-group-writing-gain.md) — related

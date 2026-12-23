@@ -12,7 +12,7 @@ generated:
 # Heuristic evaluation of e-learning applications
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 7 claims (7 for) · 6 studies (5 design, 1 theoretical), `q1`–`q2` · 0 of 6 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 5 studies (5 design), `q2` · 0 of 5 report an effect size · 6 claims rest on one study
 
 ## Description
 Heuristic evaluation (HE) is described as "the most widely-used usability evaluation method". In this research it was applied to a web-based learning application by a complementary team of experienced experts, using a synthesised framework of usability and learning criteria, and was found effective in identifying problems that corresponded with learner survey findings.
@@ -29,7 +29,6 @@ Heuristic evaluation (HE) is described as "the most widely-used usability evalua
 - [Heuristic evaluation by a human factors engineer identified no critical usability issues but several major or moderate issues, which were addressed through simulator refinement](../claims/dka-simulator-usability-testing.md) [+M]
 - [Expert heuristic evaluation identified interface and content improvements before the student pilot](../claims/heuristic-evaluation-expert-feedback-improvements.md) [+M]
 - [Expert reviewers attributed OLabX usability weaknesses to standard ease-of-use provisions rather than core OLabX functionality](../claims/olabx-weaknesses-ease-of-use-not-core.md) [+M]
-- [The authors report that the user-based heuristic evaluation method is an easier and more cost-effective way to evaluate the usability of educational websites](../claims/heuristic-evaluation-cost-effective-educational-websites.md) [+W]
 
 ## Related Research Methods
 

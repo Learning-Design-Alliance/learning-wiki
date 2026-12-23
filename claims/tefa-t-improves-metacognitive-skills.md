@@ -75,4 +75,4 @@ Per-indicator comparison of the self-report Likert metacognition scale, plotted 
 - [The TEFA-T model improves students' critical thinking skills on all measured indicators compared with conventional instruction](tefa-t-improves-critical-thinking-skills.md) — related
 - [The TEFA-T model syntax meets goodness-of-fit criteria in confirmatory factor analysis, supporting its construct validity](tefa-t-syntax-construct-validity-cfa.md) — related
 - [The TEFA-T model and its supporting products are rated Very Practical by instructors and students](tefa-t-very-practical-rating.md) — related
-- [Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation](cirgi-mean-differences-all-metacognitive-indicators.md) — related
+- [CirGI students scored higher than conventionally taught students on planning and evaluation, while monitoring post-test means were almost the same (60.71 vs 60.51) despite a reported significant difference](cirgi-mean-differences-all-metacognitive-indicators.md) — related

@@ -53,9 +53,6 @@ Modified SUS questionnaire interviews with 71 fourth-year clinical medical stude
 - [The e-learning course achieves above-average perceived usability (mean SUS 80.8) among health, fitness and lifestyle professionals](sci-pa-elearning-course-above-average-usability.md) — related
 - [The Ethics Quarter e-learning intervention achieves good usability among nurse managers (mean SUS 85.40)](ethics-quarter-good-usability-sus-85.md) — related
 - [Learning Moment achieved high perceived usability, with a mean System Usability Scale score of 80.9 among medical and physician assistant students](lm-mean-sus-score-80-9.md) — related
-- Learner satisfaction with the telestroke simulation training is excellent, with more than 95% rating it 5/5 — related
-- Third- and fourth-year medical students reported high overall satisfaction (85%) with simulation based learning — related
 - [The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06).](ar-lorentz-force-sus-80-excellent-usability.md) — related
 - [The IVR prototype achieved a high System Usability Scale score of 85.88, superior to over 96 percent of evaluated systems](ivr-prototype-sus-85-88.md) — related
 - [The contextual VR condition was rated far more usable than the non-contextual condition on a modified SUS-style scale](contextual-vr-usability-4-62-noncontextual-2-96.md) — related
-- The AI-powered NLP digital assistant achieved a System Usability Scale score of 71.05, which the study interprets as good usability, among 100 Indonesian vocational school students. — related

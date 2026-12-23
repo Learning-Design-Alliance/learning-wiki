@@ -49,4 +49,4 @@ This strategy, drawn from the facilitators' actual moves in the workshop, is to 
 -
 
 ## Key Sources
-- Ayush Gupta, Andrew Elby, Luke D. Conlin. (2013). How substance-based ontologies for gravity can be productive: A case study. https://www.google.com/search?q=%22How+substance-based+ontologies+for+gravity+can+be+productive%22
+- Ayush Gupta, Andrew Elby, Luke D. Conlin. (2013). How substance-based ontologies for gravity can be productive: A case study. [doi:10.1103/physrevstper.10.010113](https://doi.org/10.1103/physrevstper.10.010113)

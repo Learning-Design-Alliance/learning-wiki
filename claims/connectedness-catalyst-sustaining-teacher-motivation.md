@@ -47,7 +47,6 @@ Qualitative content analysis of 37 interviews with Iranian medical sciences univ
 ## Related Claims
 - [Eight enabling factors support relationship-centered school transformation in comprehensive high school settings](enabling-factors-relationship-centered-transformation.md) — related
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related
-- A second rationale treats the network as a catalyst for enactment and sustainability of reforms with TPD (15 studies, mostly US) — related
 - [Key officials describe a shift from a punitive top-down accountability approach to a collaborative, improvement-focused model that fostered trust and communication](ri-charter-shift-punitive-to-collaborative-culture.md) — related
 - [Pleasure in the teaching profession, via multidimensionality and positive self-worth, sustains teachers' motivation](pleasure-in-teaching-profession-sustains-teacher-motivation.md) — related
 - [Autonomy for exploration sustains teachers' motivation](autonomy-for-exploration-sustains-teacher-motivation.md) — related

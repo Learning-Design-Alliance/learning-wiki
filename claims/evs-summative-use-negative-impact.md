@@ -48,7 +48,5 @@ Non-parametric comparison across three types of EVS use (non-summative, combinat
 - [Learning benefits and challenges of EVS differ significantly across subject groups, with HHS reporting higher learning benefits and SSAH reporting higher challenges](evs-subject-group-differences.md) — a broader claim this one bears on
 - [Summative assessment and staff competencies are the most frequently reported challenges in students' free-text responses about EVS dissatisfaction](evs-summative-staff-competencies-challenges.md) — a broader claim this one bears on
 - [As students' experience with EVS increases across academic years, learning benefits and classroom benefits increase while challenges decrease](evs-experience-trend-over-years.md) — related
-- Students' perceptions of electronic voting systems cluster into four distinct dimensions: learning benefits, student-centered and technology-related challenges, ease of use, and classroom-related benefits — related
-- Formative peer evaluation improves students' perceptions of the learning climate and competence, but not doubt, compared to summative-only peer evaluation. — related
 - [Most respondents associate WBA purpose with a summative rather than formative definition](poor-formative-assessment-understanding-wba.md) — related
 - [Most studies used peer feedback formatively, and multiple evaluations across contexts are recommended](peer-feedback-formative-use-multiple-evaluations.md) — related

@@ -47,4 +47,3 @@ Subgroup analysis within the multicenter randomized trial: the article reports "
 ## Related Claims
 - [The tele-education program showed a nonsignificant trend toward more appropriate NPH and regular insulin prescriptions in hospitalized patients](nonsignificant-trend-appropriate-insulin-prescriptions.md) — related
 - [A tele-education program (online lecture plus one month of WhatsApp microlearning) improved internal medicine residents' knowledge of inpatient hyperglycemia compared with no intervention](teleeducation-improved-resident-hospital-hyperglycemia-knowledge.md) — a broader claim this one bears on
-- In exploratory analyses, the only factor significantly associated with prolonged length of stay was the study center — related

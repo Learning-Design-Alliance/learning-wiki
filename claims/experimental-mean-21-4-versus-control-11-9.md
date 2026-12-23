@@ -50,5 +50,4 @@ Descriptive statistics from Table 1 of the quasi-experiment: the control group (
 - [Post-test reading comprehension means were 87.72 for the trained group versus 72.32 for the control group](speed-reading-posttest-means-87-72-vs-72-32.md) — related
 - [iPod inquiry teaching produced significantly more positive scientific attitudes than regular teaching for third graders](ipod-inquiry-improves-scientific-attitudes.md) — related
 - [iPod inquiry teaching produced significantly better air concept comprehension than regular teaching for third graders](ipod-inquiry-improves-air-concept-comprehension.md) — related
-- At post-test, the e-learning experimental group significantly outperformed the control group in scientific thinking — related
 - [Experimental group post-test mean (77.8571) exceeded control group mean (56.3143) with lower score variability](infusion-posttest-means-779-vs-563.md) — related

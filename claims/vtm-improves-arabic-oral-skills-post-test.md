@@ -45,14 +45,8 @@ Quasi-experiment with 48 purposefully selected third graders randomly assigned t
 
 
 ## Related Claims
-- Upper basic students taught Basic Technology practical skills via field trip scored higher on a post-test than students taught by expository method — related
 - [Students learning with the software showed higher learning motivation at post-test than students taught by traditional method](motion-vector-software-raises-learning-motivation.md) — related
 - [Think–Pair–Share instruction produces a large statistically significant achievement advantage over traditional teaching in third-grade science](tps-large-achievement-advantage-third-grade-science.md) — related
 - [Participants in the 360° VR video condition report higher interest and enjoyment than those learning via traditional video or posters](360-vr-higher-interest-enjoyment.md) — related
-- Educational trips produced higher adjusted environmental knowledge scores than service learning, which in turn exceeded control — related
-- GIS-based teaching produced significantly higher post-test achievement scores than traditional teaching among underachieving Geography students, with a large-sized between-group effect — related
-- Intermediate first-grade students taught Arabic grammar with a computerized program achieved significantly higher adjusted scores than students taught the usual way — related
-- Computer-based science and technology instruction produces significantly higher corrected post-test problem solving skill scores than traditional teaching — related
 - [First graders taught Arabic literacy with the systemic approach scored higher on a reading achievement test than traditionally taught peers](systemic-approach-improves-first-grade-reading-achievement.md) — related
 - [The program significantly improved linguistic life skills (oral interpersonal communication) versus control](childrens-literature-program-improves-oral-communication.md) — related
-- Reviewed Arab-world studies report statistically significant achievement differences favoring e-lab or computer-simulation groups over traditional-method groups — a broader claim this one bears on

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Microlearning-based training produced higher post-test digital self-efficacy than traditional instruction (moderate-to-large effect d = 0.86)
-description: Microlearning-based training produced higher post-test digital self-efficacy than traditional instruction (moderate-to-large effect d = 0.86)
+title: "Female college students trained by microlearning reported higher post-test digital self-efficacy than students taught traditionally (d = 0.86)"
+description: "Female college students trained by microlearning reported higher post-test digital self-efficacy than students taught traditionally (d = 0.86)"
 id: microlearning-higher-digital-self-efficacy
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: al-qahtani-am-2026
     title: Al-Qahtani AM 2026
@@ -19,11 +18,11 @@ sources:
     rigour: 2
 ---
 
-# Microlearning-based training produced higher post-test digital self-efficacy than traditional instruction (moderate-to-large effect d = 0.86)
+# Female college students trained by microlearning reported higher post-test digital self-efficacy than students taught traditionally (d = 0.86)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Al-Qahtani AM 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
@@ -45,8 +44,8 @@ Independent-samples t-test on post-test Digital Self-Efficacy Scale scores in th
 
 
 ## Related Claims
-- [Microlearning-based training produced higher post-test cognitive achievement in electronic visual note-taking than traditional instruction (moderate effect d = 0.75)](microlearning-higher-cognitive-achievement-note-taking.md) — related
-- [Microlearning-based training produced higher post-test practical performance in electronic visual note-taking than traditional instruction (moderate effect d = 0.63)](microlearning-higher-practical-performance-note-taking.md) — related
-- [AI-assisted microlearning produced significantly higher overall student engagement than traditional online instruction in a higher-education multimedia course.](ai-microlearning-overall-engagement.md) — related
+- [Female college students taught electronic visual note-taking by microlearning scored higher on a post-test of knowledge than students taught traditionally (d = 0.75)](microlearning-higher-cognitive-achievement-note-taking.md) — related
+- [Female college students taught electronic visual note-taking by microlearning scored higher on an observed practical performance checklist than students taught traditionally (d = 0.63)](microlearning-higher-practical-performance-note-taking.md) — related
+- [Students given AI-assisted microlearning reported higher overall engagement than students given traditional online materials in a higher-education multimedia course](ai-microlearning-overall-engagement.md) — related
 - [Learning-style based reading activities produce higher English self-efficacy than traditional reading activities in EFL freshmen classes](learning-style-activities-improve-english-self-efficacy.md) — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related

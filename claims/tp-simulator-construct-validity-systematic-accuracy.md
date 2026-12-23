@@ -48,6 +48,4 @@ Construct validity assessment in a district general hospital with 3 expert and 4
 ## Related Claims
 - [Content validity: expert consensus identified six essential TP biopsy skills, with zone identification rated most important by 100% of respondents](tp-biopsy-essential-skills-content-validity.md) — related
 - [The simulator shows construct validity for target biopsy: all experts identified the target lesion on ultrasound versus no novices (p = 0.01)](tp-simulator-target-lesion-identification-construct-validity.md) — related
-- Participants rated the simulator highly for educational value: 4.86/5 for confidence improvement and 85.7% strongly agreed it improved their confidence — related
 - [The simulator shows face validity: overall realism rated 4.57/5 with no significant expert–novice differences](tp-simulator-face-validity-realism-ratings.md) — related
-- Time taken for systematic template biopsy did not differ significantly between experts and novices (p = 0.188) — related

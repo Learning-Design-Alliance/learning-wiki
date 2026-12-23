@@ -45,8 +45,6 @@ Longitudinal GEE analysis of the GUTS cohort (N = 12,288; 189 homeschooled in th
 
 
 ## Related Claims
-- E-value analyses indicate homeschooling associations are moderately robust to unmeasured confounding, whereas private and religious school associations are fragile — related
 - [Homeschooling shows suggestive evidence of higher probable PTSD risk and lower marijuana use and fewer lifetime sexual partners, not surviving multiple-testing correction](homeschooling-ptsd-marijuana-partners-suggestive.md) — related
 - [Religious schooling versus public schooling shows modest associations with later religious attendance, voting, overweight, sexual partners, and binge drinking that do not survive multiple-testing correction](religious-vs-public-modest-nonrobust-associations.md) — related
 - [Homeschooling is negatively associated with college degree attainment in young adulthood](homeschooling-lower-college-attainment.md) — related
-- Homeschooled adolescents fall behind academically and face more social difficulties — related

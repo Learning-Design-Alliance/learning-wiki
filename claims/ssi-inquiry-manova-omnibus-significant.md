@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Inquiry learning using SSI context produced a significant simultaneous difference in students' SHOM and chemical literacy versus the scientific-approach control (MANOVA p = 0.000, 32.3% effective contribution)"
-description: "Inquiry learning using SSI context produced a significant simultaneous difference in students' SHOM and chemical literacy versus the scientific-approach control (MANOVA p = 0.000, 32.3% effective contribution)"
+title: "Students taught by inquiry with socio-scientific issues differed significantly from a scientific-approach class on habits of mind and chemical literacy taken together (MANOVA p = 0.000, 32.3% effective contribution)"
+description: "Students taught by inquiry with socio-scientific issues differed significantly from a scientific-approach class on habits of mind and chemical literacy taken together (MANOVA p = 0.000, 32.3% effective contribution)"
 id: ssi-inquiry-manova-omnibus-significant
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Inquiry learning using SSI context produced a significant simultaneous difference in students' SHOM and chemical literacy versus the scientific-approach control (MANOVA p = 0.000, 32.3% effective contribution)
+# Students taught by inquiry with socio-scientific issues differed significantly from a scientific-approach class on habits of mind and chemical literacy taken together (MANOVA p = 0.000, 32.3% effective contribution)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -40,12 +40,12 @@ Quasi-experimental pre-/posttest study with 32 students per class (cluster rando
 > "the result of MANOVA analysis (see Table 3) showed that there was a signiﬁcant diﬀerence in students' SHOM and chemical literacy between experimental and control groups with p = 0.000 and had an eﬀective contribution of 32.3%."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed SHOM statistics cannot all be right: Table 2 means rise from 56.843 to 69.656 (12.8 points) but Table 4 gives a paired difference of 2.812 (69.656 is probably a misprint for 59.656); as printed, the post-test means also contradict the between-group p = 0.663; and the within-class d values (2.94 for SHOM, 1.85 for chemical literacy) do not fit the printed t-tests.
 
 ## Related Claims
-- [Within the experimental class, chemical literacy improved significantly from pre- to post-test (d = 1.85, effect 0.448, small-moderate)](chemical-literacy-prepost-gain-experimental-class.md) — related
+- [In the class taught by inquiry with socio-scientific issues, chemical literacy scores were significantly higher at post-test than at pre-test (printed d = 1.85)](chemical-literacy-prepost-gain-experimental-class.md) — related
 - [The between-group advantage of SSI-inquiry learning held for chemical literacy (p = 0.000, 32.2%) but not for SHOM (p = 0.663; d = 0.025, zero effect size)](ssi-inquiry-between-subjects-literacy-yes-shom-no.md) — related
-- [Within the experimental class, SHOM scores rose significantly from pre- to post-test (d = 2.94, effect size 0.662, moderate), with open-mindedness showing the largest gain (0.312) and objectivity decreasing](shom-prepost-gain-experimental-class.md) — related
+- [In the class taught by inquiry with socio-scientific issues, self-rated scientific habits of mind were moderately higher after than before, with the largest rise in open-mindedness and a slight fall in objectivity](shom-prepost-gain-experimental-class.md) — related
 - [Problem-based learning with local wisdom oriented to socio-scientific issues significantly improves both conceptual knowledge and environmental literacy compared with traditional learning (Manova)](manova-pbl-local-wisdom-ssi-significant-multivariate-effect.md) — related
-- [Networked-based Inquiry produces significantly higher 21st-century skills than inquiry-based learning in senior high school physics](networked-based-inquiry-higher-21st-century-skills-than-inquiry.md) — related
+- [Senior high school physics students taught with Networked-based Inquiry were rated higher on 21st-century skills than comparison classes taught with inquiry-based learning](networked-based-inquiry-higher-21st-century-skills-than-inquiry.md) — related
 - [The SSI-context-based SOIE strategy significantly improves university students' chemical literacy compared with expository teaching](soie-ssi-improves-chemical-literacy.md) — related

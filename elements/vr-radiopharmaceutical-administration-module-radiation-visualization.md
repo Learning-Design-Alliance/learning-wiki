@@ -42,11 +42,11 @@ A VR training module for radiopharmaceutical administration built in Unity with 
 ## Claims
 
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](../claims/conventional-training-higher-realism-immersion.md) [-W]
-- [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](../claims/no-difference-operational-skills-usability.md) [~W]
-- [Qualitative analysis found radiation became perceptible in VR for all participants, while all reported operability differences favoring conventional training](../claims/qualitative-themes-visualization-versus-operability.md) [+W]
+- [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](../claims/no-difference-operational-skills-usability.md) [~W]
+- [In open-ended responses, all 20 students said radiation became perceptible in VR, and all 20 described operability differences between VR and conventional training](../claims/qualitative-themes-visualization-versus-operability.md) [+W]
 - [VR-based training with radiation field visualization received significantly higher ratings for radiation understanding and visualization than conventional training (r=0.878)](../claims/vr-radiation-visualization-higher-understanding-ratings.md) [+W]
-- [Students' ratings for medical safety awareness and radiation protection rose significantly from pre-test to post-test after VR-based training in one single-group pre-post study with no comparison group (r=0.856)](../claims/vr-training-higher-safety-awareness-ratings.md) [+W]
-- [In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training](../claims/vr-training-higher-satisfaction-self-evaluation.md) [+W]
+- [Students rated their medical safety awareness and radiation protection higher after VR-based training than after conventional training, which all of them completed first (r=0.856)](../claims/vr-training-higher-safety-awareness-ratings.md) [+W]
+- [Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first](../claims/vr-training-higher-satisfaction-self-evaluation.md) [+W]
 
 ## Related Elements
 - 

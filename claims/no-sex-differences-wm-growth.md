@@ -56,6 +56,5 @@ Robustness check interacting biological sex with age in the PSID-CDS cubic model
 - [Female children and adolescents recognize vocal emotions more accurately than males, with no interaction between sex and age](female-advantage-vocal-emotion-recognition-stable.md) — related
 - [Cool executive function measures show ascending age-related growth across adolescence, with a growth spurt around age 14–15](cool-ef-ascending-growth-adolescence.md) — related
 - [The simulation advantage and interest differences hold across subgroups of age, gender, school form, and grade](no-subgroup-differences-method-comparison.md) — related
-- No differences in attention span based on sex were found or expected in this age group — related
 - [No differences in VWM performance were observed between males and females across the entire age range](no-sex-difference-in-vwm-across-lifespan.md) — related
 - [A low-GI breakfast improved short-term memory in girls only on the backward digit span task, with a significant treatment × sex interaction](low-gi-breakfast-short-term-memory-girls.md) — related

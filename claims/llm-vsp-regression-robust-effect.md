@@ -48,7 +48,6 @@ Multivariate linear regression on the matched sample (n=80) adjusting for baseli
 - [LLM-VSP advantages appear in both content and communication skills subscores](llm-vsp-content-and-skills-subscores.md) — related
 - [LLM-VSP self-practice improves medical history-taking performance in matched comparison (Cohen d=0.52)](llm-vsp-improves-history-taking-matched.md) — a broader claim this one bears on
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — related
-- ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences. — related
 - [Intervention students had significantly greater improvement in all skills after adjusting for demographic and school characteristics (regression coefficients β = 0.17–0.44)](steps-for-life-adjusted-regression-gains.md) — related
 - [Medical interns in a 3D printing-assisted family-school-hospital programme had higher doctor-patient communication (SEGUE) scores after baseline adjustment than a non-randomised traditional-teaching group](fsph-3d-model-improves-doctor-patient-communication.md) — possibly the same claim (merge candidate)
 - [Self-directed learning ability did not differ after baseline adjustment between medical interns in a 3D printing-assisted family-school-hospital programme and a non-randomised traditional-teaching group](fsph-3d-model-improves-self-directed-learning.md) — related
@@ -68,9 +67,9 @@ Multivariate linear regression on the matched sample (n=80) adjusting for baseli
 - [Adjusted multivariable analysis shows AI-human collaborative teaching remains associated with higher composite score after adjustment for demographics and training year](ai-collaborative-teaching-adjusted-composite-association.md) — related
 - [Training frequency was positively associated with SEGUE score improvement (r = 0.41, P = 0.012)](vsp-training-frequency-correlates-with-score-gain.md) — related
 - [The flipped classroom score advantage remained significant after adjusting for baseline covariates, and gender was independently associated with examination scores](mooc-flipped-adjusted-score-advantage.md) — related
-- [The association between the humanism-centered approach and higher humanistic competence remains significant after adjustment for baseline characteristics](adjusted-regression-humanism-hpas-hsp.md) — related
-- [In multivariable regression, group membership remained a significant positive predictor of post-test scores on five of six outcomes after demographic covariates](regression-confirms-group-predictor.md) — related
+- [The association between the humanism-centered approach and higher questionnaire-rated humanistic competence remains significant after adjustment for baseline characteristics](adjusted-regression-humanism-hpas-hsp.md) — related
+- [Dental students who took a 14-week sustainability module reported stronger climate-health perceptions and willingness to act than students at another university after adjusting for demographics, but not on oral-health perceptions](regression-confirms-group-predictor.md) — related
 - [The integrated theory–practice group showed greater skill improvement than the conventional group after baseline adjustment in a non-randomized cohort of undergraduates](integrated-model-greater-skill-improvement-ancova.md) — related
 - [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related
 - [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
-- [Intervention effects on self-defense capacity remained robust after baseline-adjusted ANCOVA](pst-effects-robust-to-baseline-adjustment.md) — related
+- [Gains in perceived self-defense capacity after psychological skills training remained significant after baseline-adjusted ANCOVA in elite female wrestlers](pst-effects-robust-to-baseline-adjustment.md) — related

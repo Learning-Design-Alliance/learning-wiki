@@ -62,6 +62,6 @@ Bonferroni post-hoc comparisons of engagement in the same study showed 'a lower 
 
 ## Related Claims
 - [Engagement Maintained Intervention Group Ert](engagement-maintained-intervention-group-ert.md)
-- [A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching](srl-intervention-increased-srl-efl-undergraduates.md) — related
+- [EFL undergraduates given a 10-week intracurricular program on self-regulated learning (SRL) during emergency remote teaching reported higher SRL afterwards than a non-randomised group from another degree program](srl-intervention-increased-srl-efl-undergraduates.md) — related
 - [No statistically significant pre-test–post-test differences in Motivational Beliefs and Self-Regulation Strategies construct means during the 2019–2020 emergency remote teaching semester](pbl-prepost-srl-constructs-no-difference-2020.md) — related
 - [Disengagement decreased after playful service-learning and increased after the traditional methodology](playful-sl-reduced-disengagement-versus-traditional.md) — related

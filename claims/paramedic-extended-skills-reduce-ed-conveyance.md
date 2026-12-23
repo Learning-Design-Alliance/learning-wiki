@@ -45,6 +45,5 @@ Cluster randomised controlled trial (Mason et al 2007) reported in the review's 
 
 
 ## Related Claims
-- Systematic reviews suggest nurse-led services achieve outcomes at least as good as traditional physician-led models, with some evidence of cost-effectiveness — a broader claim this one bears on
 - [Self-reported perceived competence scores among paramedic students were significantly higher after simulation-based education than before it across all assessed skill areas, in one uncontrolled pre-post study](simulation-training-increased-perceived-competence.md) — related
 - [Paramedics trained in specialised skills for children with special healthcare needs made more appropriate interventions, but this did not change transport or admission rates](specialised-training-children-appropriate-care.md) — related

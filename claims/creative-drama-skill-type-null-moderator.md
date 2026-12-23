@@ -45,13 +45,11 @@ Moderator analysis across the three skill categories (social f=22, basic languag
 
 
 ## Related Claims
-- The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement — related
 - [The creative drama method has a large positive effect on students' skill development](creative-drama-large-effect-skills.md) — related
 - [Effect size of creative drama on skills does not vary significantly by practitioner (researcher vs teacher)](creative-drama-practitioner-null-moderator.md) — related
-- Effect size of creative drama on skills varies significantly by publication type, with theses showing larger effects than articles — related
 - [Effect size of creative drama on skills varies significantly with duration of experimental application, with longer applications showing larger effects](creative-drama-duration-moderator.md) — related
 - [Effect of creative drama on skills varies significantly by level of schooling, highest at pre-school and lowest at high school](creative-drama-schooling-level-moderator.md) — related
 - [Creative drama's effect on achievement does not significantly differ by subject field (p > .05), though the English-lesson effect size (ES = 3.37) was descriptively highest](creative-drama-effect-no-subject-field-difference.md) — related
-- [Thematic analysis of 14 studies of student views found creative drama produced influential outcomes across cognitive, creative/critical-thinking, learning-environment, and social-affective domains, along with negative aspects](creative-drama-thematic-outcomes-domains.md) — related
+- [In 14 studies of student views, students described benefits of creative drama for cognition, creative and critical thinking, the learning environment, and social-affective growth, along with drawbacks such as confusion and time cost](creative-drama-thematic-outcomes-domains.md) — related
 - [The effect of drama on social communication skills does not differ significantly by subject area, with Mathematics showing the lowest effect size](drama-effect-no-difference-subject-area.md) — related
 - [Drama method has a large, positive effect on social communication skills according to a random-effects meta-analysis of 24 studies](drama-large-positive-effect-social-communication-skills.md) — related

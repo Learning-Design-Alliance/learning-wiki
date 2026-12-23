@@ -52,9 +52,7 @@ Narrative review attribution in the Person dimension section: the article states
 - [The article argues education for global citizenship has the potential to improve quality of life and lessen inter- and intra-group violence toward a culture of peace](gced-potential-culture-of-peace.md) — related
 - [Some SSWs hold deficit-based racial attitudes, conflating structural constraints with immigrant cultural values and misreading trauma responses](ssws-deficit-racial-attitudes.md) — related
 - [The six key principles of a trauma-informed approach span safety, trustworthiness, peer support, collaboration, empowerment, and cultural issues](six-key-principles-trauma-informed-approach.md) — related
-- Culturally and religiously grounded educational contexts function as sensitivity amplifiers revealing conditional dynamics of AI integration — related
 - [Review reports a multicultural collaborative competence model offering a more vivid image of online intergroup discussion quality than a general model](editorial-mcc-vivid-image-collaboration-sensitive-topics.md) — related
 - [Dialogic leadership values diversity as an asset and fosters inclusion of marginalized groups](dialogic-leadership-diversity-inclusion.md) — related
-- The multicultural education programme showed no significant effect on students' attitude towards cultural diversity — related
 - [Leadership-level training increased school-wide endorsement of multiculturalism, more strongly in schools with more racial minority and low-income students and teachers](elt-training-increased-multiculturalism-diverse-schools.md) — a narrower finding that bears on this claim
 - [Leadership-level culture cycle training decreased school-wide endorsement of color blindness among teachers](elt-training-decreased-school-wide-colorblindness.md) — related

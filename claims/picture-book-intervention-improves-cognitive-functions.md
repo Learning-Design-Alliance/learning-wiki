@@ -41,7 +41,7 @@ Results section of the cluster randomized trial of 120 children (60 per group) i
 > "Sustained attention duration, attention span, visuospatial cognition score, and working memory capacity were all significantly higher in the experimental group than in the control group. The reaction time in the Stroop task was significantly shorter in the experimental group"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed effect sizes do not match the printed means and SDs: emotion recognition 84.72 ± 5.36 vs 68.54 ± 6.72 gives d of about 2.7, not 1.86, and negative-emotion duration 4.32 ± 1.25 vs 7.86 ± 1.58 gives about 2.5, not 1.23; the within-group t values also do not follow from the printed change scores.
 
 ## Learner Variables
 - [Attention](../learner-variables/attention.md) — outcome: measured as an outcome of the instruction studied

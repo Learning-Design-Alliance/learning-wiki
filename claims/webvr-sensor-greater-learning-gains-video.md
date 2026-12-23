@@ -43,9 +43,9 @@ Randomized experiment (N = 93) assigning undergraduate engineering students to W
 > "Students in the WebVR-sensor group improved their post-test scores by an average of 12%, compared to 4% in the control group (t = 3.45, df = 91, p < 0.01, Cohen’s d = 0.72)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: motivation is 4.10 vs 3.20 in the text but 3.79 vs 2.78 in Table 1; the printed change-in-R2 values do not give the printed F values (0.09 with total R2 0.60 on 1,90 df gives about 20, not 7.12); Table 3 and Table 2 disagree with the text on the predictors and correlations; and perceived interaction control has no score for the control group although the regression uses all 93 students.
 
 ## Related Claims
 - [The WebVR group reported significantly higher motivation than the video-based learning group](webvr-higher-motivation-video-instruction.md) — related
-- [Gender and prior VR experience did not significantly moderate outcomes in the engineering cohort](gender-prior-vr-nonsignificant-moderators.md) — related
+- [Gender and prior VR experience did not significantly add to the prediction of motivation in the engineering cohort](gender-prior-vr-nonsignificant-moderators.md) — related
 - [A modality-aware reference model outperforms sensor-free, statistical, deep temporal, foundation-model, and LLM-based baselines for estimating minute-level attention difficulty from wearable and camera-based sensing](edugage-modality-aware-model-outperforms-baselines.md) — related

@@ -47,5 +47,3 @@ Authors' interpretive assertion in the K-12 outreach section, citing education l
 ## Related Claims
 - [Festival outreach reaches tens of thousands of people who would not normally seek out science](festival-outreach-reaches-non-science-seeking-audiences.md) — related
 - [An interdisciplinary physics-mathematics modelling laboratory engaged teachers deeply but retained only 4 of about 10 participants, and few of its paths were tested in class](modelling-laboratory-high-stimulation-low-retention.md) — related
-- The dominant motivation for EPO engagement among DES researchers is a desire to educate the general public, followed by personal enjoyment — related
-- Of 62 physics students surveyed, 29 reported increased confidence in choosing physics as a major after participating in outreach — related

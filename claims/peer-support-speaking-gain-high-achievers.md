@@ -48,4 +48,3 @@ ANOVA on the high-achievement subsample (n = 12 with peer support, 13 without) f
 - [Peer support significantly improves oral production in both reading aloud and speaking among low English achievers](peer-support-gains-low-achievers.md) — related
 - [Immersive multimedia learning with peer support significantly improves oral production in reading aloud across all rubric aspects compared with no peer support](peer-support-immersive-multimedia-reading-aloud.md) — related
 - [Peer support does not significantly improve reading-aloud oral production among high English achievers](peer-support-no-reading-gain-high-achievers.md) — related
-- Peer-supported low-achieving university students significantly outperformed unsupported controls on English posttest scores after a 15-week LTA program — related

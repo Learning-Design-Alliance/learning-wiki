@@ -45,6 +45,3 @@ Post-film behavioral observations in the two-film comparison included use of PX 
 
 
 ## Related Claims
-- The two hygiene films were about equally effective in teaching shared factual content, with each film superior on facts it emphasized filmically — related
-- Neither the singing-commercial nor the straightforward hygiene training film changed observed basic personal hygiene behavior of military trainees to any significant degree as normally used — related
-- The straightforward instructional approach was somewhat superior in the proportion of trainees indicating a favorable attitude toward it as an instructional device — related

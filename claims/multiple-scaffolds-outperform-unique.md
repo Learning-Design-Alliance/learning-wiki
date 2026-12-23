@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Multiple kinds of scaffolds are more effective than a unique scaffold for academic performance
-description: Multiple kinds of scaffolds are more effective than a unique scaffold for academic performance
+title: "In a meta-analysis, studies using multiple kinds of SRL scaffolds showed larger effects on academic performance than studies using a single scaffold"
+description: "In a meta-analysis, studies using multiple kinds of SRL scaffolds showed larger effects on academic performance than studies using a single scaffold"
 id: multiple-scaffolds-outperform-unique
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Multiple kinds of scaffolds are more effective than a unique scaffold for academic performance
+# In a meta-analysis, studies using multiple kinds of SRL scaffolds showed larger effects on academic performance than studies using a single scaffold
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
@@ -46,7 +46,7 @@ Moderator analysis under a random effects model comparing 18 studies coded as mu
 
 ## Related Claims
 - [Individual treatment organization and delivery form significantly moderate scaffold effects; classroom settings and Web-based environments show the largest effects](delivery-organization-environment-moderators.md) — related
-- [Combining domain-general and domain-specific scaffolds yields the highest effect, and domain-general scaffolds outperform domain-specific ones](domain-general-scaffolds-outperform-domain-specific.md) — related
-- [Scaffolds supporting the whole SRL process are more helpful than scaffolds supporting a single phase](whole-process-srl-scaffolding-more-effective.md) — related
-- [Scaffold effects peak at 2–4 weeks of treatment and decrease dramatically for treatments lasting 9–24 weeks](treatment-duration-moderates-scaffold-effects.md) — related
+- [In a meta-analysis, SRL scaffold studies using domain-general scaffolds showed larger effects than the three using domain-specific ones, and the single study combining both showed the largest](domain-general-scaffolds-outperform-domain-specific.md) — related
+- [Scaffolds supporting the whole SRL process did not differ significantly in effect from scaffolds supporting a single phase](whole-process-srl-scaffolding-more-effective.md) — related
+- [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](treatment-duration-moderates-scaffold-effects.md) — related
 - [SRL scaffolds in computer-based learning environments produce a medium, significantly positive effect on academic performance (ES = 0.438)](srl-scaffolds-positive-effect-academic-performance.md) — a broader claim this one bears on

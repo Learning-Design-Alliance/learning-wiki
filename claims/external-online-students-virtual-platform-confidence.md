@@ -47,5 +47,5 @@ Interview finding from the learner-experiences theme (Section 5.3). One external
 ## Related Claims
 - [Clinical educators and midwifery graduates hold disparate definitions of what constitutes telehealth, with some excluding telephone care](disparate-telehealth-definitions-educators-graduates.md) — related
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — a broader claim this one bears on
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — a broader claim this one bears on
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — a broader claim this one bears on
 - [Within one cohort of the same simulation curriculum, educators taught the telehealth scenario in three different modalities, affecting graduates' learning](three-teaching-modalities-telehealth-simulation.md) — related

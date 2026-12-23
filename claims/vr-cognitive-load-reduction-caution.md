@@ -42,7 +42,7 @@ Authors' interpretive conclusion from the quasi-experimental study: selective wo
 > "statements regarding an overall reduction in cognitive load should be considered with caution"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Perceived mental workload does not differ between 3D VR and 2D video acclimatisation groups](nasa-tlx-no-difference-3d-vr.md) — related

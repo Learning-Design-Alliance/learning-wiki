@@ -49,5 +49,4 @@ Linear regression in the results section of the cross-sectional survey. The quot
 - [Childhood ADHD symptoms are associated with higher late-adolescent depressive symptoms in a population cohort](childhood-adhd-predicts-adolescent-depressive-symptoms.md) — related
 - [Inattention symptoms, but not hyperactivity-impulsivity symptoms, predict academic performance and academic adjustment in South African first-year undergraduates](inattention-not-hyperactivity-predicts-academic-success.md) — related
 - [The ADHD–depression association does not significantly differ by sex, though point estimates are slightly stronger in females](adhd-depression-association-sex-interaction-null.md) — related
-- GD severity correlates with gaming hours (stronger on non-university days) and negatively with sleep hours, with frequent nocturnal awakenings to game in the GD group — related
 - [Gaming disorder prevalence among university students is 4.3% and higher in males (5.3%) than females (1.2%)](gd-prevalence-4-percent-university-students-male-skew.md) — related

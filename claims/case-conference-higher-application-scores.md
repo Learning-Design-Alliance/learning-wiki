@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the same randomised trial, the EBP conference group scored higher than the didactic lecture group on EBP application: 18.7 (4.3) vs. 15.3 (3.9), P=0.001. [→ Kyriakoulis Konstantinos 2016](#kyriakoulis-konstantinos-2016)
+`q3 i?` In one comparison study, the EBP conference group scored higher than the didactic lecture group on EBP application: 18.7 (4.3) vs. 15.3 (3.9), P=0.001. [→ Kyriakoulis Konstantinos 2016](#kyriakoulis-konstantinos-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Mata
 
 `q3 · i?` · `review · r2`
 
-Randomised controlled trial comparing a weekly EBP-structured case conference with didactic lectures for final-year medical students (n=94) in Taiwan. Table 2 reports "EBP-P: 18.7 (4.3) vs. 15.3 (3.9), P=0.001" for the application domain, alongside the knowledge-domain difference.
+Comparison (the review does not say how students were assigned, and does not list it among its four controlled trials) of a weekly EBP-structured case conference with didactic lectures for final-year medical students (n=94) in Taiwan. Table 2 reports "EBP-P: 18.7 (4.3) vs. 15.3 (3.9), P=0.001" for the application domain, alongside the knowledge-domain difference.
 
 > "EBP-P: 18.7 (4.3) vs. 15.3 (3.9), P=0.001"
 

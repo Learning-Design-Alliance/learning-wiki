@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: ebadi-and-pourzandi-2015
-    resource: "https://scholar.google.com/scholar?q=The+Effects+of+Explicit+and+Implicit+Pragmatic+Instruction+on+the+Development+of+Compliments+and+Compliment+Responses"
-    title: "Saman Ebadi, Mahsa Pourzandi. (2015). The Effects of Explicit and Implicit Pragmatic Instruction on the Development of Compliments and Compliment Responses. li-manager's Journal of English Language Teaching, Vol. 5, No. 4, October - December. https://scholar.google.com/scholar?q=The+Effects+of+Explicit+and+Implicit+Pragmatic+Instruction+on+the+Development+of+Compliments+and+Compliment+Responses"
+    resource: "https://eric.ed.gov/?id=EJ1097389"
+    title: "Saman Ebadi, Mahsa Pourzandi. (2015). The Effects of Explicit and Implicit Pragmatic Instruction on the Development of Compliments and Compliment Responses. li-manager's Journal of English Language Teaching, Vol. 5, No. 4, October - December. https://eric.ed.gov/?id=EJ1097389"
     author: Saman Ebadi, Mahsa Pourzandi
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ebadi and Pourzandi 2015
 
-Saman Ebadi, Mahsa Pourzandi. (2015). The Effects of Explicit and Implicit Pragmatic Instruction on the Development of Compliments and Compliment Responses. li-manager's Journal of English Language Teaching, Vol. 5, No. 4, October - December. https://scholar.google.com/scholar?q=The+Effects+of+Explicit+and+Implicit+Pragmatic+Instruction+on+the+Development+of+Compliments+and+Compliment+Responses
+Saman Ebadi, Mahsa Pourzandi. (2015). The Effects of Explicit and Implicit Pragmatic Instruction on the Development of Compliments and Compliment Responses. li-manager's Journal of English Language Teaching, Vol. 5, No. 4, October - December. https://eric.ed.gov/?id=EJ1097389
 
 `q2 · i?` · `causal · r1`
 
@@ -42,10 +42,7 @@ Post-test analysis of the explicit instruction group's DCT responses in this qua
 > "It was the explicit instruction group with the total percentage of 86.19% that deployed almost all strategies in both parts of the questionnaire. 79.93% of participants in explicit instruction group could use at least 9 strategies out of 11 strategies provided for both parts of the questionnaire."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed 79.93% of the explicit group cannot be a share of its 19 students (15/19 is 78.95%, 16/19 is 84.21%), and the article says both that the explicit group did better on Figure 2 and that the implicit group did.
 
 ## Related Claims
-- Before instruction, only 16.20% of participants deployed proper compliment and compliment-response strategies — related
 - [Implicitly instructed learners used 8 strategies (83% of the group) compared with only 3 strategies in the control group](implicit-group-eight-strategies-versus-control-three.md) — related
-- Both explicit and implicit pragmatic instruction significantly improved EFL learners' use of compliments and compliment responses while the uninstructed control group's patterns did not change — a broader claim this one bears on
-- After instruction, learners used all 8 possible complimenting strategies, whereas the three groups mainly used three strategies in the pre-test — related

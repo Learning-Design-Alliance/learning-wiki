@@ -67,8 +67,6 @@ Item‐level descriptive results from the skills subscale (Table 3); the article
 ## Related Claims
 - [Nursing students struggle to label observed changes as delirium and often misinterpret them as other conditions](students-misattribute-delirium-symptoms.md) — related
 - [SVVR training produces a larger immediate increase in nurses' confidence in delirium management than noninteractive video, but the between-group difference is not sustained at 1-month follow-up](svvr-immediate-confidence-gain-not-sustained.md) — related
-- Only 32% of Jordanian ICU nurses had received formal mental health training, and 79% felt they could be better prepared with additional education — related
-- Jordanian ICU nurses report moderate self‐perceived knowledge, skills and attitudes toward mental health care (means 3.19–3.28 on a 5‐point scale) — related
 - [Round 1 participants most strongly endorsed risk identification and collaborative safety planning, while hospital admission outcomes received the lowest endorsements](round1-risk-safety-planning-highest-endorsement.md) — related
 - [Spirometry was the lowest-rated domain at baseline and remained lowest post-training; self-rated knowledge, skills, and confidence rose from baseline to post-training in one single-group pre-post study](spirometry-lowest-rated-domain-pr-training.md) — related
 - [Nurses reported low confidence in using validated malnutrition screening tools and very low awareness of the regional regulation mandating nutritional screening](low-confidence-malnutrition-screening-tools.md) — related

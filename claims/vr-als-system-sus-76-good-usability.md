@@ -68,6 +68,5 @@ Standardized SUS questionnaire administered to the 101 participants (Fig. 4 dist
 - [The VR MVF system achieves above-average usability and a substantial level of presence](vr-mvf-system-usability-presence-ratings.md) — related
 - [Usability testing with five child-caregiver dyads showed high usability, immersion, and willingness to eat healthier](vr-usability-study-high-immersion-children.md) — related
 - [Nursing category was positively associated with higher IVR ratings, while hospital physicians gave the lowest ratings to VR](nurses-higher-physicians-lowest-ivr-ratings.md) — related
-- [Users rated the gesture-learning totem as highly usable, with a System Usability Scale median of 82.5, above the threshold of 68](sus-median-82-5-gesture-totem.md) — related
 - [System Usability Scale ratings did not differ meaningfully between the 360° video and 2D conditions (p = 0.25), and both exceeded the SUS = 68 benchmark](sus-usability-comparable-360-vs-2d.md) — related
 - [The VR system's usability fell below the commonly cited acceptability threshold of 68](vr-medication-system-usability-below-threshold.md) — related

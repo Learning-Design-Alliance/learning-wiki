@@ -45,6 +45,5 @@ Same five-trainee retrospective Likert questionnaire on step-1 simulator trainin
 
 
 ## Related Claims
-- Trainees performing their first 15 independent thrombectomies with RESS support reported a high subjective sense of safety across all procedural steps — related
 - [Trainees rate simulator-based virtual thrombectomy training as highly beneficial for learning mechanical thrombectomy and for building confidence before treating patients](simulator-vt-training-learning-benefit-confidence-gain.md) — related
 - [Surgeons rate the simulation model as educationally beneficial, immersive and realistic, and overwhelmingly agree more complication-management training is needed](surgeon-questionnaire-support-for-pcr-simulation-model.md) — related

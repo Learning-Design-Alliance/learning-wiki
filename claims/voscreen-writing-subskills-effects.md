@@ -48,5 +48,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Classroom observations recorded nudging-responsive engagement behaviors in the Voscreen group](voscreen-engagement-observation-patterns.md) — related
 - [Jordanian EFL university students in a section taught with Voscreen scored higher on a writing post-test than a section taught traditionally](voscreen-improves-writing-jordanian-efl.md) — a broader claim this one bears on
-- [Corpus-based high-frequency word instruction produced gains across multiple writing subskills, largest in discourse coherence, cohesive device density, and collocational accuracy](corpus-intervention-multidimensional-subskill-gains.md) — related
+- [Scores on multiple writing subskills rose from pre-test to post-test during corpus-based high-frequency word instruction, notably in discourse coherence, cohesive device density, and collocational accuracy, in one group with no comparison group](corpus-intervention-multidimensional-subskill-gains.md) — related
 - [Jordanian EFL university students in a section taught with Voscreen scored higher on a reading comprehension post-test than a section taught traditionally](voscreen-improves-reading-jordanian-efl.md) — related

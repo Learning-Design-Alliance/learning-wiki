@@ -47,4 +47,4 @@ Qualitative analysis of limited dialogues (episodes) from a teaching experiment 
 ## Related Claims
 - [Female students' difficulties in the experiment stemmed from persistent Euclidean-geometry conceptions and algebraic-tool difficulties, yet they independently generated a compression explanation](girls-euclidean-conceptions-compression-explanation.md) — possibly the same claim (merge candidate)
 - [Two boys in the experiment appeared to perceive the concept of metric as an additional structure on the underlying two-dimensional space](metric-as-additional-structure-conception.md) — related
-- [Interviewed about small-group PBL, six pre-service teachers mentioned being open to new ideas, handling problems from different angles and imagining various solutions](pbl-small-group-creativity.md) — related
+- [PBL pre-service teachers reported being open to new ideas, handling problems from different angles and imagining various solutions, which the author links to small-group work](pbl-small-group-creativity.md) — related

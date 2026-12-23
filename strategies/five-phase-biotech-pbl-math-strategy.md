@@ -17,7 +17,7 @@ sources:
 # Five-phase biotechnology PBL strategy for teaching mathematical functions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's PBL workflow for mathematics has five phases: "The main steps to development the PBL strategy were: (1) master class; (2) project proposals based on innovation, entrepreneurship, and technology topics (3) solution implementation by PBL strategy; (4) prototype and scientific report presentation and (5) results evaluation based on several instruments." Teachers plan rules, form teams, instruct and monitor; students present prototypes and reports.
@@ -42,10 +42,7 @@ The article's PBL workflow for mathematics has five phases: "The main steps to d
 
 ## Claims
 
-- [Kruskal–Wallis tests revealed significant differences among the three groups (A-B-C) for each analyzed variable (p < 0.001)](../claims/kruskal-wallis-three-group-differences.md) [+W]
-- [Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)](../claims/pbl-biotech-math-higher-scores.md) [+W]
-- [The two PBL experimental groups (A and B) did not differ significantly in Project/Test scores](../claims/pbl-experimental-groups-no-difference.md) [+W]
-- [Majorities of PBL students reported learning to apply functions as models, to plan research projects, and to see mathematics' applicability in their careers](../claims/student-perceptions-pbl-biotech-math.md) [+W]
+- [Biotechnology PBL groups earned higher total marks in mathematical functions than a traditionally taught group (p < 0.001), but 4 of the 10 marks came from a project for them and from a test for the control group](../claims/pbl-biotech-math-higher-scores.md) [+W]
 
 ## Related Patterns
 - [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern

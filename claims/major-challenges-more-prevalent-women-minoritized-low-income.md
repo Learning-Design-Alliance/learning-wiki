@@ -92,7 +92,6 @@ Same challenge-scale analysis by household income (Table 2); the report also fou
 - [Technology access problems during the COVID shift were more prevalent among minoritized students and students from lower-income households](covid-stem-tech-access-inequity.md) — related
 - [Despite more challenges, minoritized, female, and lower-income students were more likely to rate their online STEM experience as good as or better than in person](minoritized-female-low-income-rated-online-experience-equal-or-better.md) — related
 - [Students experiencing more major challenges reported lower satisfaction with their post-COVID STEM course and learning](more-challenges-lower-post-covid-satisfaction.md) — related
-- Students of color receive disparaging signals about belonging and ability that their White upper-middle-class peers are far less likely to receive — related
 - [Hispanic students reported higher frequencies of six of the seven non-technology challenges measured in the survey](hispanic-students-six-of-seven-challenges-higher.md) — a narrower finding that bears on this claim
 - [The COVID-19 pandemic pushed institutions globally to abruptly shift instruction digital](covid-19-abrupt-digital-shift-instruction.md) — related
 - [The COVID-19 shift to digital revealed inequality in access to education caused by technology access and online delivery that may not address student voice](pandemic-revealed-inequality-in-access-to-education.md) — a broader claim this one bears on
@@ -100,4 +99,3 @@ Same challenge-scale analysis by household income (Table 2); the report also fou
 - [Underrepresented students in a large remote CS course were more likely to request software-matched study groups than majority-group peers](underrepresented-students-request-software-matched-groups-more.md) — related
 - [Minoritized race/ethnicity college students in the US were more likely to experience frequent internet connectivity problems than non-minoritized students during remote learning](minoritized-students-connectivity-problems-us-remote-learning.md) — related
 - [In 16 of 17 comparable courses, the pandemic online cohort was equally or more likely to earn an A grade than the pre-pandemic face-to-face cohort](online-cohort-equivalent-or-better-a-grades-16-of-17.md) — related
-- The remote study recruited a lower frequency of white participants than in-lab comparison studies, another online study, and the 2020 US Census — related

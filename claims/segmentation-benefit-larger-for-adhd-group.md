@@ -64,6 +64,7 @@ Simple-effects table (Table 8) of segmentation benefit by group on hesitations: 
 > "HesitationsControl (Non-ADHD) 2.71 .010* 0.72 Medium ADHD Group 4.70 <.001*** 1.14 Large"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printed effect sizes are internally inconsistent: the paper sets rate ratios of 3.47 and 6.71 as the medium and large thresholds, yet Table 8 labels a hesitation ratio of 4.70 as d=1.14 (Large) and gives d=0.85 for the bigger error ratio of 7.75. The Medium/Hard dataset is given as N=104, but 27 participants x 4 tasks is 108.
 
 ## Learner Variables
 - [Attention](../learner-variables/attention.md) — moderator: an instructional effect differs with it
@@ -77,5 +78,3 @@ Simple-effects table (Table 8) of segmentation benefit by group on hesitations: 
 - [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) — the general claim this finding bears on, with the studies behind it
 - [ADHD medication status shows no significant interaction with segmentation, though medicated participants made fewer hesitations](medication-status-segmentation-interaction-null.md) — related
 - [Segmented videos reduce hesitations for participants with ADHD by approximately 79% compared to non-segmented videos](segmentation-reduces-hesitations-adhd-participants.md) — related
-- [Easy tasks showed a floor effect across all participants and were excluded from hypothesis testing](easy-task-floor-effect-excluded.md) — related
-- Respondent segmentation yielded 64 High acceptors (62.14%), 31 Moderate (30.10%), and 8 Low (7.77%) — related

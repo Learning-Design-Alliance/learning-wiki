@@ -67,4 +67,3 @@ Same survey 3 student questionnaire (n = 109). More than half wished for more se
 - [In examination weeks, students revisited prior topics and used exercises, whose deadlines had passed, as formative practice for the exams](exam-weeks-exercises-as-formative-practice.md) — related
 - [Imminent clinical skills examinations were the dominant incentive for SDL engagement, with students practising mainly equipment-dependent skills](imminent-exams-incentivise-sdl.md) — related
 - [Students perceive cumulative midterms as more beneficial for retention regardless of the format they experienced](students-prefer-cumulative-midterms.md) — related
-- The TSS/QI ratio during the surgical and internal medicine semesters stays mainly below 1.0 and exceeds 1.0 only prior to exams — related

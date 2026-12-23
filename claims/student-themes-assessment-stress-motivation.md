@@ -96,4 +96,4 @@ Under the effort-outcome alignment theme, students reported disconnects between 
 - [In the 2016 course evaluation, most students reported clear grade attainability and perceived learning benefits, while 45% reported increased stress from frequent checks](achievement-system-student-feedback-2016.md) — related
 - [Students preferred frequent, low-stakes assessments in online courses, citing feedback, low anxiety, and flexibility](frequent-low-stakes-assessments-preferred.md) — related
 - [Poor motivation and expectation are barriers to e-learning in health sciences education](poor-motivation-expectation-barrier-e-learning.md) — related
-- [The one course where the online cohort underperformed had misaligned assessment and unclear expectations](ics-ii-online-underperformance-misaligned-assessment.md) — a narrower finding that bears on this claim
+- [In the one course where the online cohort earned fewer A grades, some students said the assessment did not match the course materials and the expectations were unclear](ics-ii-online-underperformance-misaligned-assessment.md) — a narrower finding that bears on this claim

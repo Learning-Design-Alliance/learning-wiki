@@ -44,7 +44,6 @@ Simulation evaluation across three environments (gridworld, continuous control, 
 
 ## Related Claims
 - [In robosuite Door, SEBN-guided curriculum policies transfer to an unseen heavy door environment, obtaining a reward of 240 versus 150 without a curriculum](sebn-robosuite-heavy-door-transfer.md) — a narrower finding that bears on this claim
-- In DoorKey, SEBN-guided curriculum policies generalize better to an unseen 32x32 grid (93 percent success versus 82 percent without a curriculum) — a narrower finding that bears on this claim
 - [SEBN-guided curriculum learning curves show much higher variance than other methods due to approximate candidate search](sebn-curriculum-higher-variance.md) — related
 - [In the sparse-reward ball-catching environment all curricula enable learning with similar reward, and initializing the context distribution does not significantly change performance](all-curricula-enable-learning-ball-catching.md) — related
 - [SPDL significantly increases asymptotic reward on the target task in the Point Mass environment compared to all other curriculum methods](spdl-significantly-increases-asymptotic-reward-point-mass.md) — related

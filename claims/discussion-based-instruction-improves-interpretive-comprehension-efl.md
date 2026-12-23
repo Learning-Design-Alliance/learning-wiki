@@ -44,10 +44,10 @@ One-way ANOVA on post-treatment interpretive comprehension scores across four co
 > "the ANOV A for the Interpretive Comprehension Test revealed a significant difference ( F = 6.97; p = .000). Scheffe post-hoc comparison tests indicated that experimental lessons had a significantly higher score of interpretive comprehension than the control lesson did."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7's basal mean of 18.17 contradicts Table 8 and the text; every Table 8 difference implies 15.17, so it is probably a misprint.
 
 ## Related Claims
-- [One EFL study reports that discussion-based instruction improved transfer of reading comprehension to beyond-lesson texts, but its printed means favour the control group](discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) — related
+- [In one EFL study, students taught with discussion-based approaches scored higher than basal-instruction students on comprehension of texts beyond the lessons, though the printed basal mean appears to be a misprint](discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) — related
 - [Discussion-based instruction improves theme-related essay performance over basal instruction](discussion-based-instruction-improves-theme-essays-efl.md) — related
 - [Discussion-based instruction does not improve factual comprehension relative to basal instruction](discussion-based-instruction-no-factual-comprehension-advantage.md) — related
 - [The article concludes that reading comprehension in general is enhanced through collaboration and interaction](comprehension-enhanced-through-collaboration-interpretation.md) — a broader claim this one bears on

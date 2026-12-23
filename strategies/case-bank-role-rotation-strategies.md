@@ -42,7 +42,7 @@ To address foreseeable hurdles, the article recommends building a dynamic case b
 
 ## Claims
 
-- [Permanent group membership over a six-week course may cause students to lose motivation, and rotating group members is recommended.](../claims/permanent-groups-reduce-motivation-rotation-recommended.md) [+W]
+- [A few students in a six-week jigsaw course disliked staying in the same group, and the authors suggest rotating group membership](../claims/permanent-groups-reduce-motivation-rotation-recommended.md) [+W]
 - [Role rotation created opportunities for perspective-taking and collaborative accountability, but also produced difficulty adapting to unfamiliar roles and uneven participation](../claims/role-rotation-perspective-taking-and-challenges.md) [+M]
 - [Systematic role rotation structured pre-service educational psychologists' engagement in AI-supported case-based learning by distributing problem-framing, analytical, intervention-oriented, and reflective responsibilities](../claims/role-rotation-distributes-professional-engagement-ai-cases.md) [+W]
 

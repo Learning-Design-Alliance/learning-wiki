@@ -86,7 +86,5 @@ Results overview across the elementary and high school outcomes. The report stat
 - [5Essentials Survey measures predicted school improvement in both high- and low-poverty schools at elementary and high school levels](5essentials-predicts-improvement-high-low-poverty.md) — possibly the same claim (merge candidate)
 - [Among elementary schools with strong 5Essentials results, high-poverty schools improved more than low-poverty schools on more than one-half of measures](high-poverty-strong-schools-improved-more.md) — related
 - [Freshman OnTrack rates improved by as much as 3.25 percentage points more in high schools with strong 5Essentials Survey measures](freshman-ontrack-strong-5essentials-measures.md) — a narrower finding that bears on this claim
-- Base strength predicted outcome improvement better than growth in aggregate, and pooled regression estimates exceeded school fixed effects estimates — related
 - [Elementary attendance improved more in schools that were strong or growing on 5Essentials Survey measures, in both pooled and within-school models](elementary-attendance-improves-strong-5essentials-measures.md) — a narrower finding that bears on this claim
-- Multiple student survey measures negatively predicted GPA; significant negative associations were otherwise rare — related
 - [Yearly high school attendance grew up to 3.55 percentage points more in schools with strong 5Essentials Survey measures than in schools with average scores](high-school-attendance-strong-5essentials-measures.md) — a narrower finding that bears on this claim

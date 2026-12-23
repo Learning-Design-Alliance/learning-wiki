@@ -45,4 +45,3 @@ Bar-chart analysis (Figure 2) of questionnaire Question 4, in which students cir
 
 
 ## Related Claims
-- [Learning is effective when it builds on children's existing knowledge in real-world contexts, and early fraction foundations matter because many older children struggle with rational numbers](early-fraction-foundations-given-rational-number-difficulty.md) — related

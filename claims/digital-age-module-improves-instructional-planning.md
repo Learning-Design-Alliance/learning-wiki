@@ -44,6 +44,8 @@ highly signiﬁcant, F
 planning skills."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 3 prints identical pre-test and post-test means and SDs for the control group in all four domains (for example 16.32 ± 6.48 both times), which cannot be right for 139 people measured twice eight weeks apart.
+
 The article prints the same control-group mean and standard deviation before and after the course in Table 3, so the control comparison is doubtful.
 
 
@@ -51,5 +53,5 @@ The article prints the same control-group mean and standard deviation before and
 - [Pre-service teachers given a digital-age teaching module rated their ability to facilitate collaborative learning higher than controls did](digital-age-module-improves-collaborative-learning.md) — related
 - [Pre-service teachers given a digital-age teaching module rated their digital literacy higher than controls did, after controlling for prior ratings](digital-age-module-improves-digital-literacy.md) — related
 - [Pre-service teachers given a digital-age teaching module rated their competence higher than controls in all four assessed domains](digital-age-module-gains-across-four-domains.md) — a broader claim this one bears on
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group](ict-pedagogy-posttest-higher-teaching-competence.md) — related

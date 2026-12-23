@@ -48,4 +48,3 @@ Control experiment in naive animals: anisomycin (n = 15) or vehicle (n = 18) was
 - [Anisomycin infused into the GC 3 days after weak CTA acquisition enhances LTM persistence when memory is tested 14 days later](gc-anisomycin-3-days-enhances-ltm-at-14-days.md) — related
 - [Anisomycin infusion into the gustatory cortex 20 min before CTA acquisition impairs long-term memory tested 3 days later in rats](gc-anisomycin-before-acquisition-impairs-cta-ltm.md) — reports the opposite
 - [Anisomycin infusion into the GC 3 days after CTA acquisition does not impair memory when tested 4 days later, under both standard and weak protocols](gc-anisomycin-3-days-no-effect-4-day-test.md) — related
-- Anisomycin infusion into the GC reduces dendritic spine density and length in the gustatory cortex — related

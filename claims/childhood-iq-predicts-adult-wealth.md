@@ -48,7 +48,4 @@ Structural equation modeling (Fig 1, N = 410) testing direct and indirect paths 
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Childhood math does not directly predict adult wealth in VP/VLBW and term adults — related
-- Mediation of VP/VLBW birth's effect on adult wealth via childhood math and IQ is not confirmed — related
-- VP/VLBW adults accumulate significantly lower overall wealth at 26 years than term-born comparison adults — related
 - [VP/VLBW children show lower mathematic and general cognitive abilities than term comparisons at 8 years](vpvlbw-lower-math-cognition-age-8.md) — related

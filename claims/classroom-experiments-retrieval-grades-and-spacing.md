@@ -61,7 +61,7 @@ The commentary attributes this follow-up classroom experiment finding to McDanie
 > "lessons with three spaced opportunities for retrieval practice was optimal for increasing learning, even when measured nine months later (McDaniel et al., 2011)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — related

@@ -46,5 +46,4 @@ The article reports a December 2024 Higher Education Policy Institute survey of 
 
 
 ## Related Claims
-- Student generative AI use is near-normalised in some jurisdictions while outright non-use remains low — possibly the same claim (merge candidate)
 - [Surveys show young adults are the heaviest educational ChatGPT users and most worry about data privacy](student-ai-adoption-and-concerns-surveys.md) — related

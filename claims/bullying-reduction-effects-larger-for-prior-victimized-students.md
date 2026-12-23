@@ -49,7 +49,5 @@ Subgroup analysis within the same quasi-experimental study of Chicago Public Sch
 
 ## Related Claims
 - [Attending a high school that reduces the fear of bullying raises students' graduation rates](bullying-fear-reduction-raises-graduation-rates.md) — a broader claim this one bears on
-- Victimized students reported negative school conditions at higher rates than nonvictims — related
-- Victims of any crime, theft, and violence reported fearing attack or harm at school at higher rates than nonvictims — related
 - [Schools with higher 5Essentials Survey scores, especially more Supportive Environments, are more likely to reduce students' fear of bullying](supportive-environment-predicts-bullying-fear-reduction.md) — related
 - [Escaping a bottom-tier school raises four-year graduation rates, by 10 percentage points for top-tier schools and 3 for mid-tier schools](escaping-bottom-tier-schools-raises-graduation-rates.md) — related

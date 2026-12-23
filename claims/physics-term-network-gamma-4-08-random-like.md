@@ -46,6 +46,5 @@ Analysis of 243 physics terms with 852 word-to-word connections from the achieve
 
 ## Related Claims
 - [KPNs of NCEE physics examinations are scale-free, strongly assortative, and mostly small-world networks](kpn-topological-properties.md) — related
-- Both students' and researchers' forma mentis networks show a small-world structure distributing connectivity mainly through hubs rather than clustering — related
 - [An amorphous random link matrix requires an unacceptably extreme recall-function exponent](amorphous-matrix-requires-huge-gamma.md) — related
 - [In a word-morph navigation game, participants learned to use hubs and high-closeness-centrality words as landmarks to improve performance](word-morph-game-network-landmarks.md) — related

@@ -47,4 +47,4 @@ Mean-rank analysis of cohesion and competitiveness items from the My Class Inven
 ## Related Claims
 - [First-grade high school students in a gamified physics class perceived the classroom environment significantly more positively than students in traditionally taught control classes](gamification-improves-classroom-environment-perceptions-physics.md) — a broader claim this one bears on
 - [Students in the gamified physics class were happier in class and had more fun than control-group students](gamified-group-happier-more-fun.md) — related
-- [Gamified cooperative learning produced statistically significant improvement over directive teaching on all study variables (the nine classroom flow factors), with big effect sizes](gamification-improves-classroom-flow-znts.md) — related
+- [Students taught with gamified cooperative learning reported larger gains than directively taught students on all nine classroom flow factors, with medium-to-large effect sizes](gamification-improves-classroom-flow-znts.md) — related

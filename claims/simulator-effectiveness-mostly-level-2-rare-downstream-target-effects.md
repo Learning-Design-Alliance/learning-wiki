@@ -37,16 +37,16 @@ Lee Roxanne, Raison Nicholas, Lau Wai Yan, Aydin Abdullatif, Dasgupta Prokar, Ah
 
 `q3 · i?` · `review · r3`
 
-The review's synthesis using its adaptation of McGaghie's translational outcome levels, where level 2 is changes in performance in the simulation context, level 3 is behavioural changes in the clinical context, and level 5 is changes on a wider, systemic level such as cost saving or skill retention.
+The review's synthesis using its adaptation of McGaghie's translational outcome levels, where level 2 is changes in performance in the simulation context, level 3 is behavioural changes in the clinical context, and level 5 is changes on a wider, systemic level such as cost saving or skill retention. The article is inconsistent here: its framework table defines target effects (direct changes to patient outcomes) as level 4 and level 5 as collateral effects, while its text calls the Eyesi's level 5 "target effects".
 
 > "Effectiveness ratings for simulator models were mostly limited to level 2 (contained effects) with the exception of the Sophocle vitreoretinal surgery simulator, which was shown at level 3 (downstream effects), and the Eyesi at level 5 (target effects) for cataract surgery."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 defines level 4 as target effects and level 5 as collateral effects, but the abstract calls the Eyesi's level 5 'target effects'.
 
 ## Related Claims
 - [Twenty-eight studies of the Eyesi cataract training modules collectively demonstrated all five sources of validity evidence, with strong data for each parameter except response processes.](eyesi-cataract-all-five-validity-sources-28-studies.md) — related
 - [Validity evidence across ophthalmic simulators is sparse: only two studies provided evidence for all five sources of validity assessment, and the Eyesi Surgical is the most extensively assessed model with 33 validity studies.](only-two-studies-all-five-validity-sources-eyesi-most-assessed.md) — related
-- [Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone](vrs-safer-than-supervised-cataract-training.md) — related
+- [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — related
 - [Significant patient-safety improvements were found in 80% of comparative virtual reality simulation studies for cataract surgery training](vrs-comparative-studies-safety-improvements.md) — related
 - [The simulation model achieved Level 1 (internal acceptability) and Level 2 (contained effects) on McGaghie's translational outcomes framework](mcgaghie-level-1-and-2-achieved.md) — related

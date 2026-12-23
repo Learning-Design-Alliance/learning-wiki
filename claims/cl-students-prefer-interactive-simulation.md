@@ -45,7 +45,7 @@ Descriptive survey feedback from the same 29 students after both simulations: "2
 
 
 ## Related Claims
-- [Local interactive simulation may yield higher technology acceptance and authenticity than remote delivery (exploratory)](cl-local-int-simulation-higher-acceptance-authenticity.md) — related
+- [Nursing students rated an interactive simulation higher on acceptance and authenticity when it was run locally than an earlier group did remotely (exploratory, procedures differed)](cl-local-int-simulation-higher-acceptance-authenticity.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
 - [SVVR training produces greater gains in nurses' delirium care knowledge than noninteractive video education immediately after training and at 1-month follow-up](svvr-greater-delirium-knowledge-gains-than-video.md) — related
 - [Interactive video simulation was perceived as more authentic than noninteractive video simulation by nursing students](cl-vpe-higher-interactive-than-video.md) — related

@@ -48,5 +48,4 @@ Single-centre observational prospective study of 56 undergraduate medical studen
 - [A specific prebriefing warning of possible manikin death makes no significant difference to students' perceived self-efficacy compared with a conventional prebriefing](death-prebriefing-no-pse-difference.md) — a narrower finding that bears on this claim
 - [Self-rated perceived self-efficacy for managing sudden-death situations rose significantly from before to after the debriefing phase of a simulation involving unexpected manikin death](debriefing-increases-pse-after-simulated-death.md) — related
 - [The unexpected character of the confrontation with death was considered the key to the simulation's success](unexpected-death-confrontation-key-to-success.md) — related
-- The study's findings characterise attitudinal acceptance of the possibility of simulated death, not the lived reaction to an experienced death — related
 - [Prior experimental evidence on simulated death is divided and drawn almost exclusively from novice learners, pointing to developmental stage as the critical moderator](simulated-death-evidence-divided-novice-learners.md) — related

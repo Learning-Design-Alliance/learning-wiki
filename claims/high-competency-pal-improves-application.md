@@ -42,7 +42,7 @@ A 2x2 between-subjects factorial experiment with 72 undergraduates in a computer
 > "Students in the high-competency condition (M = 2.63, SD = 1.39) scored significantly higher than students in the low-compe tency condition (M = 2.03, SD = 1.19). The standardized effect size for this dif ference was Cohen 's d = 0.46"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [The review reports that highly competent PALs increased learners' application of acquired knowledge while low-competent PALs increased self-efficacy](pal-competency-self-efficacy-application-tradeoff.md) — possibly the same claim (merge candidate)

@@ -45,7 +45,7 @@ Pre/post t-test comparison of an LBD honors science class (N=90 in 2002-03) agai
 
 
 ## Related Claims
-- [Students in a technology-enhanced modeling physics class learned significantly more than students in an otherwise identical no-technology class](real-time-data-collection-increases-modeling-physics-learning.md) — related
+- [Students in a technology-enhanced modeling physics class scored higher on the FCI than the previous year’s no-technology class](real-time-data-collection-increases-modeling-physics-learning.md) — related
 - [Introductory physics students taught with Just-in-Time Teaching showed larger overall Force Concept Inventory gains (37.6%±2.0%) than students in traditional lecture courses (17.9%±2.5%)](jitt-larger-fci-gains-than-lecture.md) — related
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related
 - [Newtonian concept performance declines significantly at intermediate points during an iteratively structured unit, with declines timed differently across concepts](intermediate-concept-performance-declines.md) — related

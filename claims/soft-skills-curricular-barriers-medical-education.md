@@ -72,7 +72,6 @@ The review's second barrier category states institutions "may lack the necessary
 - [Professional learning on emerging technologies is widely available but misaligned with faculty workload, time, and incentives](professional-learning-misaligned-faculty-workload.md) — related
 - [Teachers used student perception data to shift lesson design, modify norms, and target personalized intervention, but heavy workload inhibited data integration](perception-data-use-and-workload-barrier.md) — related
 - [Clinician attitudes toward serious illness conversations function as both enablers and barriers, and shifting values toward a person focus is achievable](sic-attitudes-enabler-barrier.md) — related
-- Teachers identified time demands, class size, and curriculum coverage requirements as the main obstacles to differentiating instruction — related
 - [Workload was the number one challenge to effective teaching identified by faculty (341 comments).](workload-top-faculty-teaching-challenge.md) — related
 - [Structural and institutional constraints — time limitations, large class sizes, and dense curricular content — restrict implementation of active learning in nursing education](structural-institutional-constraints-active-learning-nursing.md) — related
 - [Faculty report using active methodologies, case studies, clinical simulation, and portfolios to develop soft skills, but teaching occurs predominantly implicitly and without systematization](implicit-unsystematized-soft-skills-teaching.md) — related
@@ -94,7 +93,5 @@ The review's second barrier category states institutions "may lack the necessary
 - [The top five global challenges to IVE implementation were time and effort to develop VE, technology incompatibility, lack of incentives, political regulation, and lack of processes for curricular change](ive-top-five-global-implementation-challenges.md) — related
 - [Midwifery faculty shortage and heavy workload hindered skills teaching, student supervision and mentoring](midwifery-faculty-shortage-workload-barrier.md) — related
 - [Preschool educators face implementation challenges including misalignment between home and preschool values, cultural diversity, administrative burdens, and a lack of professional development](ve-implementation-challenges-preschool-educators.md) — related
-- Most students report positive attitudes toward STEM-based instruction for soft-skills development — related
 - [Adoption of active methodologies faces workload, large-class, schedule, and assessment-alignment barriers, and effective implementation depends on teacher training and ongoing support](active-methodologies-barriers-and-teacher-training.md) — related
 - [Barriers to GbL integration are primarily institutional while enablers are primarily individual](institutional-barriers-individual-enablers-gbl.md) — related
-- Nursing undergraduate students perceive socio-emotional skills as secondary to academic content in their education — related

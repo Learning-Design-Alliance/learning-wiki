@@ -17,7 +17,7 @@ sources:
 # Evaluate engagement-based interventions with verified measurement procedures, appropriate longitudinal analyses, and transparent reporting
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on this study's verification problems, the authors recommend that future evaluations of academic engagement-based interventions in Kuwaiti higher education use "verified measurement procedures, appropriate longitudinal analyses, and transparent reporting". This means testing Group × Time interactions with mixed-design ANOVA or mixed-effects models, reporting paired-samples statistics with correct degrees of freedom, printing effect sizes and confidence intervals, documenting instrument provenance, and reconciling summary-table arithmetic.
@@ -41,9 +41,6 @@ Based on this study's verification problems, the authors recommend that future e
 
 ## Claims
 
-- [Post-test academic boredom scores are reported as lower in the experimental group than the control group across all dimensions](../claims/engagement-program-lower-posttest-academic-boredom.md) [+W]
-- [No statistically significant baseline differences were detected between groups on psychological inertia or academic boredom, which does not establish equivalence](../claims/no-baseline-differences-inertia-boredom.md) [~W]
-- [The academic boredom and psychological inertia scales show satisfactory reported reliability, but the boredom CFA model is just-identified so its fit statistics cannot evidence construct validity](../claims/scale-reliability-and-just-identified-cfa.md) [+W]
 
 ## Related Strategies
 - 

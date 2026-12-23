@@ -61,9 +61,9 @@ Partial correlation for the laboratory safety outcome: "no significant correlati
 > "There was no significant correlation observed between the gain of declarative knowledge of laboratory safety and the perceived authenticity, both immediately after the intervention (p = 0.185) and at the 6-week follow-up-test (p = 0.863)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: One printed statistic cannot be right: the lab-safety ANCOVA treatment effect F(3, 224) = 17.23 implies a partial eta squared of about 0.19, not the printed 0.088 (which would need F of about 7.2).
 
 ## Related Claims
 - [Perceived authenticity differed significantly across the four interventions, with the wet lab group differing from every other group and the blended group also differing from regular teaching](perceived-authenticity-differs-across-lab-formats.md) — related
 - [Molecular biology knowledge retention at six weeks: large effect for the wet lab group, small effects for blended and virtual groups, no significant retention for regular teaching](molecular-biology-retention-lab-groups.md) — related
-- [Only the wet lab group significantly outperformed regular teaching in molecular biology knowledge at post-test](wet-lab-beats-regular-teaching-molecular-biology.md) — related
+- [Only the wet lab group had significantly higher molecular biology knowledge than the regular teaching group in post hoc comparisons across the three test points](wet-lab-beats-regular-teaching-molecular-biology.md) — related

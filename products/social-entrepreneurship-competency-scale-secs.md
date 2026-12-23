@@ -13,7 +13,7 @@ generated:
 # Social Entrepreneurship Competency Scale (SECS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (3 causal), `q2` · 0 of 3 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The SECS is a higher-education assessment instrument developed by Capella-Peris and colleagues to measure social entrepreneurship competency across personal, social, and innovative features.
@@ -24,8 +24,7 @@ The SECS is a higher-education assessment instrument developed by Capella-Peris 
 - **Social Entrepreneurship Competency Scale (SECS), Spanish version**: The Social Entrepreneurship Competency Scale (SECS), applied here in a Spanish version, is a 30-item self-report instrument measuring social entrepreneurship through "3 categories of features (i.e., personal, social, and innovative)" and seventeen specific features such as confidence, creativity, leadership, and ability to identify opportunities. In this study it was administered as a pre-test and post-test measure around the service-learning programme and showed good internal consistency (Cronbach's α = 0.896). (María Maravé-Vivas et al. (2021))
 
 ### Claims
-- [Significant social entrepreneurship competency gains from pre-test to post-test in both intervention groups of PETE students, in a pre-post study without a comparison group](../claims/sl-sec-significant-prepost-gains-both-groups.md) [+M]
-- [SEC categories and features correlated positively and significantly, with all three category correlations and 92 of 136 feature correlations significant](../claims/sec-category-feature-positive-correlations.md) [~M]
+- [Social entrepreneurship competency scale scores of PETE students rose significantly from pre-test to post-test in both service-learning groups, in a pre-post study without an untreated comparison group](../claims/sl-sec-significant-prepost-gains-both-groups.md) [+M]
 - [In one uncontrolled one-group pre-test/post-test study, pre-service teachers' self-reported social entrepreneurship competence, overall and in all three feature categories, was significantly higher after a physical education service-learning programme](../claims/sl-programme-improves-sec-pst.md) [+M]
 
 ## Related Products and Programmes

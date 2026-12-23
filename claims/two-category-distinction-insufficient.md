@@ -47,7 +47,6 @@ This is the article's theoretical-framework argument, grounded in the distinctio
 ## Related Claims
 - [Life-science students rarely think of or talk about physics in everyday life yet make a variety of connections to the real world](life-science-students-rarely-think-physics-but-connect.md) — a narrower finding that bears on this claim
 - [Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections](disciplinary-identity-shapes-physics-connections.md) — a narrower finding that bears on this claim
-- Reduced-basis factor analysis on statement subsets split the combined real-world/personal-interest category into two categories matching student interview distinctions — related
 - [Personal Interest and Real World Connection categories shift differently across courses in response to instruction](personal-interest-and-real-world-shift-differently-by-course.md) — related
 - [Students may make real-world physics connections without valuing or labeling them as physics, adding complexity to interpreting attitude measures](connections-without-labeling-as-physics.md) — a narrower finding that bears on this claim
 - [Concurrent enrollment in a disciplinary course alongside physics amplified a life-science major's sense of physics relevance through mesosystem connections](mesosystem-cross-course-connections-amplify-relevance-maria.md) — related

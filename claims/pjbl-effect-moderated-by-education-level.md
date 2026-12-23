@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The effect of project-based learning on English proficiency differs significantly by level of education
-description: The effect of project-based learning on English proficiency differs significantly by level of education
+title: "The effect of project-based learning on English proficiency was larger in secondary school studies (d = 1.29) than in college studies (d = 0.37)"
+description: "The effect of project-based learning on English proficiency was larger in secondary school studies (d = 1.29) than in college studies (d = 0.37)"
 id: pjbl-effect-moderated-by-education-level
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The effect of project-based learning on English proficiency differs significantly by level of education
+# The effect of project-based learning on English proficiency was larger in secondary school studies (d = 1.29) than in college studies (d = 0.37)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Education level (university, college, secondary, primary) moderates the effect of PjBL on English language proficiency. [→ Mujiono 2023](#mujiono-2023)
+`q3 i?` Education level moderates the effect of PjBL on English language proficiency: d = 1.29 in secondary school studies and 0.37 in college studies; no estimate is given for university or primary. [→ Mujiono 2023](#mujiono-2023)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Mujiono, Weganofa, R., & Herawati, S. (2023). Project-based learning interventio
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Moderator analysis within the meta-analysis compared effect sizes across university, college, secondary and primary education levels; the article reports 'the differences in education levels show significant differences' in the PjBL effect.
+Moderator analysis within the meta-analysis compared effect sizes between college and secondary studies (university and primary are named, but their rows are empty); the article reports 'the differences in education levels show significant differences' in the PjBL effect.
 
 > "Four types of levels of education in the moderator variable are university, college, secondary, and primary. The findings showed that the differences in education levels show significant differences."
 

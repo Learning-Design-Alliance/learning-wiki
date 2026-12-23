@@ -51,7 +51,7 @@ SEM analysis in the same one-group pretest-posttest quasi-experiment (N=550); ga
 
 ## Related Claims
 - [Among young adult binge drinkers, higher AUDIT-C scores predict more risky in-game alcohol decisions in a serious game](audit-c-predicts-in-game-risky-alcohol-decisions.md) — related
-- [Game enjoyment mediates the effects of game time and risky alcohol decisions on intention to drink less and drinking refusal self-efficacy](enjoyment-medies-in-game-factors.md) — a broader claim this one bears on
+- [In a one-group study, game enjoyment statistically mediated the associations of game time and risky alcohol decisions with intention to drink less and drinking refusal self-efficacy](enjoyment-medies-in-game-factors.md) — a broader claim this one bears on
 - [Game enjoyment predicts increases from pregame to postgame in intention to drink less and drinking refusal self-efficacy](enjoyment-predicts-postgame-alcohol-outcomes.md) — related
 - [AUDIT-C did not significantly predict time spent playing the serious game](audit-c-no-effect-on-game-time.md) — related
 - [After playing the serious game, intention to drink less increased and 5 of 7 drinking refusal self-efficacy items improved from pregame to postgame](one-shot-prepost-improvements-intention-self-efficacy.md) — related

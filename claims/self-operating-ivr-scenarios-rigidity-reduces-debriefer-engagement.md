@@ -46,6 +46,5 @@ Finding from the 10-interview qualitative study's appraisal and engagement theme
 
 ## Related Claims
 - [Trainer interview findings support the sociocultural framing of the IVR safety training model, including the social setting around individual IVR scenarios](sociocultural-context-supports-ivr-safety-training-model.md) — related
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [IVR's animated, novel environment can act as a safe zone easing speaking up about mistakes, but recording and occluded vision can threaten psychological safety](ivr-psychological-safety-safe-zone-and-threats.md) — related
 - [Debriefing description phase enacts conversational remembering that turns private recollections into a public, shared epistemic artifact](debriefing-conversational-remembering-public-artifact.md) — related

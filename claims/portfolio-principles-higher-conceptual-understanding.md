@@ -42,7 +42,7 @@ All four classes, including a non-Knowledge Forum comparison class submitting pa
 > "An ANCOVA controlling for differences in academic achievement indicated that significant differences were obtained favoring Knowledge Forum with portfolios and principle class over the other classes, F (3, 145) = 10.95, p < .001, )2 = .19."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: sample sizes do not agree: 119 students in four classes are reported, but the three Knowledge Forum classes alone total 111 and the four-class essay ANCOVA prints F(3, 145), which needs about 150 students
 
 ## Related Claims
 - [Students with portfolios and knowledge-building principles asked more questions and higher-level questions than both comparison classes](portfolio-principles-more-high-level-questions.md) — related

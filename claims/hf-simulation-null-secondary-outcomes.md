@@ -62,7 +62,7 @@ Retention analysis of four RCTs measuring knowledge three months after training.
 > "Four RCTs [19, 32, 36, 40] measured knowledge 3 months after training and have reported that both groups suffered a loss of knowledge (P < 0.001). However, no significant difference was observed between the HF and control groups (P = 0.28)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed results conflict: skill SMD = 0.63 (I2 = 92%) lies outside both its comparator subgroups (0.36 and -0.08, each I2 = 0%); the text calls it non-significant with P = 0.003; and knowledge versus traditional training is 0.71 in the results but 0.51 in the abstract.
 
 ## Related Claims
 - [HF simulation improves ALS knowledge at course conclusion more than LF simulation or traditional training (pooled SMD = 0.38)](hf-simulation-improves-als-knowledge-course-conclusion.md) — related
@@ -78,7 +78,6 @@ Retention analysis of four RCTs measuring knowledge three months after training.
 - [Workshop, simulation, and team-review methods significantly improve teamwork behaviors, while the pooled effect of didactic education alone was not significant](didactic-education-fails-to-improve-teamwork.md) — reports the opposite
 - [Teamwork training interventions produce significant positive effects on teamwork behaviors in controlled studies](teamwork-training-improves-teamwork-behaviors.md) — related
 - [High-fidelity simulation yields higher student satisfaction and self-confidence in learning than low-fidelity models](hfs-3d-printer-moulage-higher-satisfaction-selfconfidence.md) — reports the opposite
-- [Nursing students report high satisfaction and self-confidence after hybrid simulation training](high-satisfaction-self-confidence-hybrid-simulation-nursing.md) — related
 - [Simulation alone significantly improves satisfaction and self-confidence within both groups regardless of feedback condition](simulation-alone-improves-satisfaction-both-groups.md) — reports the opposite
 - [Perceived confidence in CPR skill retention improved markedly between 3 and 6 months in both groups](retention-confidence-self-report-trajectory.md) — related
 - [Teachers report significantly higher satisfaction with the MOOC-HFS blended model across all questionnaire items](mooc-hfs-higher-teacher-satisfaction.md) — reports the opposite

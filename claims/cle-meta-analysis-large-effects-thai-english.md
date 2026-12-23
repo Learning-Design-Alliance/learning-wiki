@@ -42,11 +42,11 @@ Meta-analysis of 76 graduate students' research studies on CLE instruction in Th
 > "98.30% (d = 2.12) for the kindergarten level, 97.44% (d = 1.95) for grades one to two (model 1), 93.45% (d = 1.51) for grades three to four (Model 2), and 72.57% (d = 0.60) for grades five to six (Model 3) in the Thai language program"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed effect sizes are implausible: d = 8.55 for the English program in grades one to two, and 2.61 and 3.40 in other grades.
 
 ## Related Claims
-- [Blind students taught with CLE performed significantly better in Thai language development than traditionally taught students at the .01 level, with one small kindergarten group as an exception](cle-blind-students-significant-thai-language.md) — a narrower finding that bears on this claim
-- [In the large-scale Thai CLE project (2,945 experimental vs 2,397 control students), 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communicative performance](cle-thailand-large-scale-experiment-73-74-percent.md) — a narrower finding that bears on this claim
+- [Blind students taught with CLE gained more in Thai language performance than traditionally taught students in grades 1 and 2, but not in kindergarten](cle-blind-students-significant-thai-language.md) — a narrower finding that bears on this claim
+- [In the large-scale Thai CLE project, 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communicative performance](cle-thailand-large-scale-experiment-73-74-percent.md) — a narrower finding that bears on this claim
 - [The 1987 Surin pilot of the Thai-language CLE program in two poor schools produced significant results in Thai language development and personal developments such as creativity, self-confidence, and responsibility](cle-surin-pilot-significant-results.md) — a narrower finding that bears on this claim
 - [CLE classes showed more frequent learning behaviors, emotional-intelligence behaviors, and student-centered teacher behaviors than traditional classes, by Chi-Square comparison](cle-blind-study-behaviors-chi-square.md) — related
 - [CLE Model III instruction significantly improves English creative writing ability in eleventh-grade Thai students](cle-model-iii-improves-creative-writing.md) — a narrower finding that bears on this claim

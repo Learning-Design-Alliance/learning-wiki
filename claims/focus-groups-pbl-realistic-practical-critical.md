@@ -45,5 +45,4 @@ Qualitative thematic analysis of 14 focus group interview sessions in the case s
 
 
 ## Related Claims
-- Student and teacher interviews identified three themes: a new learning experience, enhanced clinical critical thinking, and suggestions for improvement — related
 - [Students' experiences of PBL in two medical programmes are organized around three themes: collective learning, clinical relevance, and the tutorial process](pbl-three-themes-collective-clinical-tutorial.md) — related

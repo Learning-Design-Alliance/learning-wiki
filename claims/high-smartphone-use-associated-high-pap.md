@@ -45,7 +45,4 @@ Group-comparison results (Table 3, one-way ANOVA/chi-square) across low (n = 574
 
 
 ## Related Claims
-- Personal profiles, family environment, smartphone use patterns, and SA differ significantly across low, average, and high PAP groups — related
 - [Smartphone addiction significantly predicts low perceived academic performance among Filipino high school students](sa-predicts-low-pap-filipino-high-school.md) — related
-- Father's education and smartphone addiction are significant predictors of both low and average perceived academic performance — related
-- Nomophobia and smartphone addiction are highly prevalent among Filipino high school students — related

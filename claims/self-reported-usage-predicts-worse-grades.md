@@ -47,4 +47,3 @@ Multiple regression (Table 4) predicting grade average from gender, age, years o
 ## Related Claims
 - [Children's degree of addictive use of digital devices is not significantly correlated with academic performance, contrary to hypothesis](addictive-use-grade-average-null-children.md) — related
 - [Better self-control predicts better grade averages in elementary-school children](self-control-predicts-academic-success-children.md) — related
-- Self-reported usage relates to addictive use but not to delay discounting in children — related

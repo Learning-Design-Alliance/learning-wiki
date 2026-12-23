@@ -47,5 +47,3 @@ Thematic analysis finding from interviews with 20 quantum industry managers; the
 
 ## Related Claims
 - [Quantum companies are shifting from requiring PhD-level expertise toward hiring masters-level and engineering staff with QT awareness](qt-phd-to-masters-shift.md) — related
-- Managers anticipate expansion of the quantum talent pipeline beyond scientists and engineers into soft-skill-based and integration roles — a narrower finding that bears on this claim
-- Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles — related

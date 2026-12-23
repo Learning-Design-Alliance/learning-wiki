@@ -46,7 +46,6 @@ Quantitative analysis in a multimethods quasi-experimental longitudinal study co
 
 ## Related Claims
 - [Supervision training produced significant, sustained self-rated gains in confidence and knowledge from baseline to 3-month follow-up in all four delivery modes](significant-sustained-knowledge-confidence-gains-supervision-training.md) — related
-- Participants across the four delivery modes used different terminology to describe their training experiences — related
 - [Qualitative data identified the facilitator as a key learning resource across delivery modes, with face-to-face and videoconference participants describing the facilitator's value most explicitly](facilitator-key-resource-all-training-modes.md) — related
 - [Significant main effect of examination topic on learning outcomes, with no significant mode × topic interaction](topic-effect-no-mode-topic-interaction-anatomy.md) — related
 - [No significant differences between online and face-to-face students on the written assignment, electronic test, or examination](no-mode-differences-identical-assessments.md) — related

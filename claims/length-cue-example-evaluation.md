@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners partly use example length as a cue when evaluating their self-generated examples
-description: Learners partly use example length as a cue when evaluating their self-generated examples
+title: "Learners tend to rate their longer self-generated examples higher, so they may partly use length as a cue to quality"
+description: "Learners tend to rate their longer self-generated examples higher, so they may partly use length as a cue to quality"
 id: length-cue-example-evaluation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Learners partly use example length as a cue when evaluating their self-generated examples
+# Learners tend to rate their longer self-generated examples higher, so they may partly use length as a cue to quality
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3` · `i1` small

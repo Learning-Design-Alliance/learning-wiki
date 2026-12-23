@@ -47,7 +47,6 @@ Quasi-experimental event-study analysis of CPS principals and residency particip
 ## Related Claims
 - [A leaky pipeline limits the residency program's district benefits: only about half of completers became CPS principals within four years, at roughly $535,000 cost per new principal](residency-leaky-pipeline-limited-roi.md) — related
 - [After three years with a new principal, the average DCPS student's reading achievement increased by 4 percentile points (0.09 standard deviations) relative to retained-principal comparison schools](dcps-new-principals-reading-gain-4-percentile-points.md) — related
-- Residency-completer principals remained in CPS at similar rates as other principals, with no evidence of differential exit or transfer — related
 - [Effective principals have positive effects on student outcomes including grades, test scores, attendance, discipline, and long-term attainment](effective-principals-positive-student-outcomes.md) — a broader claim this one bears on
 - [The treatment effect size of .09 is within expectation for high school interventions tested with broadly focused standardized tests](effect-size-within-expectation-broad-standardized-test.md) — related
 - [A 1 standard deviation increase in principal effectiveness raises typical student achievement by 0.13 standard deviations in math and 0.09 in reading](principal-effectiveness-achievement-effect-size.md) — related

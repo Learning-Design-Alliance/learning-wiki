@@ -47,4 +47,4 @@ The article closes by calling for further study of the relation between time mea
 -
 
 ## Key Sources
-- Myers, G. C. (1913). Some correlations between learning and recall. Communications and Discussions. https://www.google.com/search?q=%22Some+correlations+between+learning+and+recall%22+Myers
+- Myers, G. C. (1916). Some correlations between learning and recall. *Journal of Educational Psychology, 7*(9), 546-547. [doi:10.1037/h0069876](https://doi.org/10.1037/h0069876)

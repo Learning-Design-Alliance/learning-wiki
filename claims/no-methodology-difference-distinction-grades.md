@@ -45,11 +45,11 @@ Fisher exact test on the Distinction (A) grade band for 522 traditional and 635 
 
 
 ## Related Claims
-- [Probability of notable grades is substantially higher under flipped classroom methodology](flipped-classroom-notable-grade-odds.md) — related
+- [Notable grades were far more common in the cohorts taught with the flipped classroom than in earlier cohorts taught traditionally (39% vs 6%)](flipped-classroom-notable-grade-odds.md) — related
 - [Probability of a passing grade (5–7) is higher under traditional methodology](traditional-methodology-higher-pass-band-probability.md) — related
 - [Teaching methodology has no effect on student withdrawal from the exam](no-methodology-effect-exam-withdrawal.md) — related
-- [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
+- [Failing is more common under traditional teaching than under the flipped classroom](traditional-methodology-higher-failure-probability.md) — related
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
-- [Teaching resources used within the flipped classroom years do not affect average grades, except for the year with reduced technology access](flipped-resources-no-effect-except-technology-classroom-year.md) — related
+- [Average grades did not differ significantly between most flipped classroom years despite changing teaching resources, except between 2017/2018 and 2018/2019, when access to a technology classroom changed](flipped-resources-no-effect-except-technology-classroom-year.md) — related
 - [Students achieving an A grade accessed e-modules on more days than B–C and D–F bands, and accessed them earlier than the B–C band](grade-band-regularity-timeliness-association.md) — related
 - [Kahoot! grades showed positive predictive values of 60.3% for passing, 96.0% for notable and 26.5% for outstanding final grades](kahoot-positive-predictive-values-final-grade-bands.md) — related

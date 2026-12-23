@@ -46,5 +46,4 @@ Descriptive quiz-score comparison from the same small quasi-experiment; the arti
 
 ## Related Claims
 - [High school students using the Every Circuit virtual module scored higher on the post-quiz than the paper-based control group after starting with nearly identical pre-quiz scores](every-circuit-post-quiz-outperformed-control.md) — a broader claim this one bears on
-- 77.78% of experimental-group students reported that Every Circuit helped them better understand the circuits topic — related
 - [Concept quiz scores increased for both virtual-lab groups (MV 7.69%, VM 23.1%) while the control group's scores decreased (-28.6%)](virtual-lab-quiz-gains-over-control.md) — reports the opposite

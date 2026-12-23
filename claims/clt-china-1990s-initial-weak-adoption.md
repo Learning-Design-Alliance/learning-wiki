@@ -47,4 +47,3 @@ The article's historical account states that in 1992 the SEDC introduced a funct
 
 ## Related Claims
 - [Most teachers in China's middle schools used traditional grammar-focused methods in the late 1980s](china-middle-school-teachers-used-traditional-methods-late-1980s.md) — related
-- China's Matriculation English Test ignores speaking skills despite adding communicative components after 1992 — related

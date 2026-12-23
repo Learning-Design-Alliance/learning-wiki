@@ -49,5 +49,4 @@ Multivariate regression Model 2 (Table 3) with parenting style and demographics;
 
 ## Related Claims
 - [Authoritative parenting prospectively predicts higher academic achievement of Lebanese adolescents six months later, compared to neglectful, permissive and authoritarian styles](authoritative-parenting-predicts-achievement-lebanese-adolescents.md) — related
-- Children aged 7–10 years had significantly higher odds of good academic performance than children aged 11–14 years in northern Ethiopian urban primary schools — related
 - [Both private educational expenditure and parent–child communication positively predicted later perceived academic performance](investments-predict-academic-performance-korea.md) — related

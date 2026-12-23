@@ -46,5 +46,4 @@ Modified e-Delphi methodological study in two rounds with nurse researchers and 
 
 
 ## Related Claims
-- Four items failed to reach consensus in round one and were reformulated or excluded — related
 - [The final indicator system shows good reliability (ICC = 0.86) and content validity (S-CVI = 0.92; I-CVI 0.85–1.00)](icc-and-cvi-reliability-validity-tb-educator-indicator-system.md) — related

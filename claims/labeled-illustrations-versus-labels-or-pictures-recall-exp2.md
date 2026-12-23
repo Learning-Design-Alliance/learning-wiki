@@ -79,7 +79,7 @@ Separate analysis of variance on explanative recall only, in Experiment 2 with t
 > "A separate ANOVA conducted on the explantive recall data only revealed that the groups differed significantly in their recall of explan- ative information, ftl, 41) = 7.654, MSe = .008, p \< .001"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Experiment 1 recall interaction, F(1, 32) = 4.513, is printed as p < .02 but gives about p = .04; still significant.
 
 ## Related Claims
 - [Labeled illustrations shifted unknowledgeable college students' recall toward explanative information in Experiment 1](labeled-illustrations-explanative-recall-exp1.md) — related

@@ -45,19 +45,9 @@ Post-test gender comparison in the same quasi-experiment: males (N=26) M=19.35, 
 
 
 ## Related Claims
-- Achievement differences favor females over males under both teaching conditions, with a small effect — reports the opposite
 - [No significant gender difference in Arabic oral skills gains when both groups are taught with VTM or traditional methods](vtm-arabic-oral-skills-no-gender-effect.md) — related
-- Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
-- Gender shows no significant difference in inferring word meanings between experimental and control groups — related
-- No statistically significant gender difference in chemistry achievement among students taught through computer-based simulations — related
-- No significant difference in achievement between male and female students taught Technical Drawing with PowerPoint presentation — related
-- The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students — reports the opposite
 - [Post-training communication skills did not differ significantly between male and female participants](cort-breadth-no-sex-difference-communication.md) — related
-- No statistical gender difference appeared in pre-test or comparison scores in either control group — related
-- Gender has no significant main effect on gifted students' post-test achievement in the study — related
 - [Male students showed no performance differences by condition in either study](male-students-no-condition-differences.md) — related
 - [No significant gender differences in overall chemistry achievement or retention](no-gender-difference-achievement-retention.md) — related
 - [Gender has a statistically significant but small main effect on algebra achievement favouring male students](gender-small-main-effect-algebra.md) — related
-- Learning achievement in game-based learning shows no significant difference between males and females — related
 - [Male students reported higher confidence than female students despite no performance difference](male-students-report-higher-confidence-no-performance-difference.md) — related
-- [The significant difference on the integrative achievement test does not by itself demonstrate better performance because task content differed between groups](integrative-test-difference-not-interpretable.md) — related

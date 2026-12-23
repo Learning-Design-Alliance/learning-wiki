@@ -65,7 +65,7 @@ Problems in the article itself, found on checking this page against it: The text
 
 ## Related Claims
 - [Baseline self-reported holistic care competence, not years of experience, was the strongest predictor of self-reported gains, which the authors attribute to ceiling effects](baseline-competence-strongest-gain-predictor-ceiling.md) — related
-- [Baseline holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type](experience-graded-baseline-competence-no-profession-differences.md) — related
+- [Baseline self-reported holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type](experience-graded-baseline-competence-no-profession-differences.md) — related
 - [Experienced professionals reported significantly smaller spiritual-dimension gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension](spiritual-gains-experience-gradient.md) — related
 - [Self-rated therapeutic relationship skills rose after online seminars, with no further significant rise after a simulation workshop](therapeutic-relationship-skills-phase-one-limited-gains.md) — related
 - [Oncology nursing professionals rated their holistic care competence higher again after an online simulation workshop that followed introductory seminars (n = 34)](phase-two-simulation-improved-holistic-competence.md) — related

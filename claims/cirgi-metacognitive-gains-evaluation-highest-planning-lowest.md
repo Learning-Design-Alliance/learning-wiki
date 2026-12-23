@@ -81,10 +81,10 @@ The planning indicator showed the lowest descriptive gain in the experimental cl
 > "the lowest score was the original planning indicator at an average of 40.61 to 62.55, with a difference of 21.94 and a percentage increase of 35.08."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 6 reports a significant monitoring difference (p = 0.049) on post-test means of 60.71 and 60.51 with 35 students per class, which cannot be right; class means also differ between Table 5 and the text (61.77 vs 62.07; 58.54 vs 56.97).
 
 ## Related Claims
-- [Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation](cirgi-mean-differences-all-metacognitive-indicators.md) — related
+- [CirGI students scored higher than conventionally taught students on planning and evaluation, while monitoring post-test means were almost the same (60.71 vs 60.51) despite a reported significant difference](cirgi-mean-differences-all-metacognitive-indicators.md) — related
 - [A 16-week personalized teaching intervention was associated with significantly higher posttest metacognitive strategy use across planning, monitoring, and evaluation among vocational college students.](personalized-teaching-higher-metacognitive-strategy-use.md) — related
 - [After controlling for pretest scores, students taught with the CirGI model achieved higher posttest metacognitive skills scores than students taught with conventional learning](cirgi-raises-metacognitive-skills-versus-conventional.md) — related
 - [Prospective teachers’ overall metacognition awareness (MAI) rose significantly from pre-test to post-test after inquiry learning in three classes with no control group, at moderate overall n-gain in each class](inquiry-learning-increases-metacognition-awareness-mai.md) — related

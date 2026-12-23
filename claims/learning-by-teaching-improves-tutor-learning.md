@@ -134,7 +134,6 @@ This meta-analysis synthesised 65 independent evaluations of school tutoring pro
 - [Retrieval practice improves retention.](retrieval-practice-improves-retention.md) — preparing to teach functions as a demanding retrieval and organization task, a proposed mechanism for the effect.
 - [Cognitive load theory](../theories/cognitive-load-theory.md) — explains why teach-before-study can overload novices
 - [Drawing improves STEM learning by a small-to-moderate amount over not drawing and over other active study strategies, in one meta-analysis](drawing-improves-learning.md) — related
-- The FTS proposes that fading distinguishes expert from non-expert peers via a game-progress threshold, and peer-tutoring collaboration is expected to improve non-expert game progress and knowledge gained — related
 - [Tutoring benefits both tutors and tutees](peer-tutoring-improves-achievement.md) — related
 - [Peer-assisted learning interventions improve achievement for elementary students](peer-assisted-learning-improves-achievement.md) — related
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — related
@@ -160,4 +159,3 @@ This meta-analysis synthesised 65 independent evaluations of school tutoring pro
 - [Each agent role produces a distinct qualitative interaction pattern: Tutee elicits scaffolded cognitive acts, Peer sustains collaborative elaboration, Challenger prompts metacognitive self-monitoring, and Control collapses into turn-closing](role-specific-interaction-patterns.md) — related
 - [Students can learn as much by observing peers learn a task as by performing it themselves (vicarious learning)](vicarious-learning-observing-peers-claim.md) — related
 - [Assuming the peer educator role increases students' self-reported preparation time for small-group sessions (Cohen's d 1.3)](peer-educator-role-increases-preparation-time.md) — related
-- Thirteen subordinate concepts in three categories describe the interactions among tutees, tutors and faculty in CYPT — related

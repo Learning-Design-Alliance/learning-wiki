@@ -46,6 +46,7 @@ Authors' interpretation in the discussion, not a tested result: they state the i
 > "It would not be expected that a standard lecture-based mechanics course that switches from low-tech, traditional labs to high-tech traditional labs would have the same increase in learning gains."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The printed effect sizes (d = 2.13 and d = 4.06) cannot be right: the article’s own means, SDs and t(87) = 2.80 and 2.90 give d of about 0.6.
 
 ## Related Claims
 
@@ -60,8 +61,6 @@ Authors' interpretation in the discussion, not a tested result: they state the i
 - [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) — a broader claim this one bears on
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related
 - [Teachers in ALCs use more student-centred and collaborative pedagogies than in traditional classrooms](alc-student-centred-pedagogy.md) — related
-- The authors report an 18% increase in performance in the experimental group attributed to use of the interaction model — related
-- The authors attribute the achievement difference to continuous time-and-space-independent interaction, greater academic engagement, and more active participation in the DWT environment — related
 - [The article argues that traditional teacher-centered lecturing fails to provide interaction and that active engagement is measurably more effective for understanding](traditional-lecture-fails-interaction-active-engagement-more-effective.md) — a broader claim this one bears on
 - [Active teacher engagement in designing and implementing laboratory-based learning paths is an essential step toward changing current physics teaching practice](teacher-engagement-in-lab-design-essential-for-practice-change.md) — related
 - [Stand-alone intro labs provide no added value to lecture content learning whether their goals target content reinforcement or modeling and experimentation](stand-alone-labs-no-content-value-either-goal-set.md) — related

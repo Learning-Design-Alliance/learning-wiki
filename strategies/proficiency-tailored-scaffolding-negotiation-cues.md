@@ -17,7 +17,7 @@ sources:
 # Proficiency-tailored scaffolding and negotiation cues during chatbot interaction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 3 studies (1 quant-synthesis, 1 review, 1 design), `q2` · 0 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 3 studies (2 review, 1 design), `q2` · 0 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 The scaffolded-support principle recommends that teachers "Demonstrate interactions with the AI chatbot and have learners model their behavior accordingly", then provide cues such as confirmation of understanding, requests for clarification, and repetition requests (e.g., "What do you mean?", "One more time") when learners struggle. Scaffolding should be tailored to proficiency because it is effective for novice learners but may be disruptive for advanced learners.

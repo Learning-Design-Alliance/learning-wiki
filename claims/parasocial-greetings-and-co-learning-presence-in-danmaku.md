@@ -52,5 +52,4 @@ Qualitative analysis of socio-emotional behaviors in danmaku found learners "eng
 - [Interaction in danmaku and discussion boards spanned A3C levels from attendance through cooperation, with collaboration rare and limited to knowledge discussions](a3c-joint-interaction-levels-in-scaled-mooc-tools.md) — related
 - [Disclosing personal histories related to course topics tends to lead to longer and deeper discussion threads, especially when instructors encourage such identity presence](identity-presence-deeper-discussion-threads.md) — related
 - [Danmaku primarily carries tacit knowledge sharing via personal experience while the discussion board carries explicit mathematical knowledge](danmaku-tacit-versus-board-explicit-knowledge-sharing.md) — related
-- CASTLE's interaction hypothesis states that social processes influence and are influenced by motivational, emotional, and metacognitive processes — a broader claim this one bears on
 - [The chatbot method showed no advantage for skills students already possessed at a high level (initiating, greeting, closing a dialogue)](chatbot-no-gain-on-high-baseline-skills.md) — related

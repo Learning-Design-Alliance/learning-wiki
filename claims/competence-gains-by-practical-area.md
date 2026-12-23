@@ -48,4 +48,3 @@ Descriptive comparison of the 13 capability items in the FKÜP questionnaire (fo
 - [Students most frequently watched and requested surgery/suturing and animal-handling content, and analytics show suturing videos are the most viewed internationally](suturing-and-handling-content-most-demanded.md) — related
 - [Self-assessed acquisition rates were high for habituation (98%) and restraint (91%) but lower for vaginal smear sampling (68%)](self-assessed-technique-acquisition-rates.md) — related
 - [Learning Opportunities is the lowest-scoring STEEM subscale for podiatric surgical trainees (70.81%), driven mainly by emergency-procedure items](podiatric-theatre-learning-opportunities-lowest-70-8-percent.md) — related
-- Resource values of veterinary students during curative work placements remain within the normal range — related

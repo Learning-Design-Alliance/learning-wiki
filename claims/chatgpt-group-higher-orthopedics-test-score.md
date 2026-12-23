@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention
-description: ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention
+title: "Medical students who reviewed with ChatGPT for a week scored higher on an orthopedics examination than students who reviewed with the internet"
+description: "Medical students who reviewed with ChatGPT for a week scored higher on an orthopedics examination than students who reviewed with the internet"
 id: chatgpt-group-higher-orthopedics-test-score
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention
+# Medical students who reviewed with ChatGPT for a week scored higher on an orthopedics examination than students who reviewed with the internet
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,12 +37,12 @@ Gan, W., Ouyang, J., Li, H., Xue, Z., Zhang, Y., Dong, Q., Huang, J., Zheng, X.,
 
 `q3 · i?` · `causal · r2`
 
-Randomized controlled trial: 110 third-year medical students (56 control, 54 ChatGPT) randomized by sealed envelope after a 1-week orthopedics course and 1-week review with their assigned tool. The article reports the between-group difference as significant at P=.04.
+Randomized controlled trial: 110 third-year medical students (56 control, 54 ChatGPT) completed the trial; they were randomized by sealed envelope after a 1-week orthopedics course, then reviewed for 1 week with their assigned tool (ChatGPT or the internet). The article reports the between-group difference as significant at P=.04.
 
 > "the ChatGPT group answered more questions correctly than the control group (ChatGPT group: mean 141.20, SD 26.68; control group: mean 130.80, SD 25.56; P=.04) in the orthopedics test"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ChatGPT group's orthopedics mean is 141.20 (SD 26.68) in the abstract but 138.46 (SD 26.97) in the results; the printed difference of 10.40 fits only the abstract's figure.
 
 ## Related Claims
 - [ChatGPT-assisted students score higher on end-of-semester surgery and obstetrics-gynecology final examinations](chatgpt-long-term-surgery-obgyn-final-gains.md) — related

@@ -52,5 +52,3 @@ Cross-sectional online survey administered during a SARS-CoV-2 screening campaig
 - [Decreased number of exams taken is strongly associated with self-reported academic decline](fewer-exams-taken-associated-with-decline.md) — related
 - [Decreased family financial resources are associated with greater odds of academic decline after adjustment](decreased-financial-resources-predict-academic-decline.md) — related
 - [Students reporting academic decline rated the effects of distance/mixed learning more negatively on exams, study hours, focus, and social relationships](distance-learning-perceived-worse-by-academic-decliners.md) — related
-- COVID-19 substantially disrupted medical education, with most surveyed students reporting declined quality — related
-- Bachelor enrollments in physics at German universities declined 15% in the three years following the onset of the COVID-19 pandemic — related

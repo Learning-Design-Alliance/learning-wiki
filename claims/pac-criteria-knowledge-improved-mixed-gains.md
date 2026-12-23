@@ -85,6 +85,5 @@ Pre-post comparison of the IRF admission criterion item in the N = 53 cohort; re
 ## Related Claims
 - [Self-reported confidence in determining appropriate PAC discharge destinations rose significantly from preintervention to postintervention in one single-group pre-post study with no comparison group](confidence-pac-discharge-planning-increased.md) — related
 - [Correct responses on vignettes rose from pre-test to post-test for IRF and LTACH cases and also rose without statistical significance for SNF and home-care cases, in one uncontrolled pre-post study](pac-vignette-gains-varied-by-setting.md) — related
-- PAC didactic lecture combining CMS eligibility criteria with patient case scenarios within a PM&R clerkship — related
 - [Combined knowledge scores on PAC placement questions improved significantly after a targeted educational module within a mandatory PM&R clerkship](pac-knowledge-improved-after-pmr-clerkship-module.md) — a broader claim this one bears on
 - [Accuracy in identifying the most appropriate PAC placement across six clinical vignettes rose from 57.2% to 83.9% from pre-test to post-test in one group with no comparison group](vignette-accuracy-improved-pac-placement.md) — related

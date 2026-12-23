@@ -48,4 +48,3 @@ Problems in the article itself, found on checking this page against it: Several 
 - [Dual-task walking (TWT3) was faster after eight weeks of either VR or video-based training in a subgroup of completers, but not in the intention-to-treat analysis](both-programs-improve-dual-task-walking.md) — related
 - [Four weeks after training ended, letter cancellation scores had kept rising in the video-training group but fallen back in the VR group, a pattern not confirmed by the intention-to-treat analysis](divergent-retention-patterns-rt-lct.md) — related
 - [VR exergaming was followed by greater Trail Making Test gains than matched video training among participants who completed the program, but not in the intention-to-treat analysis](vr-greater-tmt-gains-than-sfv.md) — related
-- VR exergaming produced greater gains than video training on the Fitts3 pointing task, and VR responses were faster at retention — related

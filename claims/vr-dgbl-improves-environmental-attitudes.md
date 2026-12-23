@@ -42,10 +42,10 @@ Same quasi-experiment; ANCOVA on the environmental-attitudes subscale with pre-t
 > "After adjustment, the between-group effect was significant, F (1, 30) = 25.75, p < 0.001, indicating that even after controlling for pre-test differences the VR group outperformed the Web group on the post-test measure of environmental attitudes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: the knowledge ANCOVA prints sums of squares (58.80 group, 146.48 error) larger than the total variation its own post-test means and SDs allow (about 91), and the cognitive-load t values (2.82, 3.67) do not follow from the printed means and SDs (about 4.9 and 6.3).
 
 ## Related Claims
 - [The VR intervention did not significantly improve environmental sensitivity relative to the Web platform, despite a greater descriptive gain](no-significant-vr-effect-environmental-sensitivity.md) — related
-- [VR game-based learning significantly improved elementary students' environmental knowledge relative to Web-based learning](vr-dgbl-improves-environmental-knowledge.md) — related
+- [VR game-based learning raised elementary students' scores on an environmental-knowledge scale with self-report items relative to Web-based learning](vr-dgbl-improves-environmental-knowledge.md) — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — reports the opposite
 - [An outdoor education program produced higher post-test environmental attitudes, uses and concern than traditional lecturing among pre-service classroom teachers](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related

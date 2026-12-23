@@ -68,6 +68,5 @@ Comparison of standardized coefficients across outcomes. The legal protest scale
 - [Civic Mindedness](../learner-variables/civic-mindedness.md) — outcome: instruction changes it
 
 ## Related Claims
-- Robustness of the lockdown-civic outcome associations varies by outcome, with legal protest and trust/closure results most consistent — related
 - [Lockdown measures are positively associated with expected political participation but show null or negative associations with expected electoral participation](lockdown-political-up-electoral-null-negative.md) — a broader claim this one bears on
 - [Longer school closures are associated with greater declines in grade 8 civic knowledge](school-closure-duration-civic-knowledge-declines.md) — related

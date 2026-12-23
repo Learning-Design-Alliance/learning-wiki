@@ -67,8 +67,4 @@ Table 3 reports female graduate percentages for the last 5 years: 50% for daytim
 ## Related Claims
 - [Female participation at UFSM increases from undergraduate to graduate physics courses, contrary to the national average trend](ufsm-female-participation-increases-undergrad-to-grad.md) — related
 - [The female percentage of UFSM physics graduates rises over time, but the correlation with graduation year is statistically significant only for the daytime licenciatura course](ufsm-female-share-rising-significant-only-daytime-licenciatura.md) — related
-- UFSM undergraduate physics graduation rates are roughly constant at 7.6, 7.3 and 6.5 graduates per year, and fewer than 30% of entrants complete the degree — related
-- In the licenciatura (physics teaching) course at UFSC, success rates are 17,7% for women and 19% for men (23% after excluding recent incomers). — related
-- In the bacharelado (bachelor in physics) course at UFSC, success rates are 13,4% for women and 16,8% for men (19,6% and 21,4% after correction). — related
 - [Women physics degree recipients increased 200%, from a yearly average of 0.75 to 2.4, reaching about 30% of graduates](women-physics-graduates-200-percent-increase.md) — related
-- Female students constitute about 35% of Bachelor's but only about 23% of Master's Physics students in Germany, indicating fewer women pursue advanced degrees — related

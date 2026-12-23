@@ -17,7 +17,7 @@ sources:
 # Encourage early childhood and Arabic language teachers to implement the direct instruction routine in teaching reading skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the finding that the direct instruction routine significantly improved third-grade reading comprehension, the authors recommend that schools and ministries encourage early childhood teachers and Arabic language teachers to implement the direct instruction routine strategy in teaching reading skills, and give Arabic language teachers more attention and training on employing modern teaching strategies to develop reading comprehension skills at all academic levels. They further recommend adopting the direct reading activity strategy for fifth-grade students and conducting similar studies for other educational stages.
@@ -41,8 +41,6 @@ Based on the finding that the direct instruction routine significantly improved 
 
 ## Claims
 
-- [Direct instruction routine produced higher reading comprehension post-test scores than conventional teaching among third-grade students](../claims/direct-instruction-routine-improves-third-grade-reading-comprehension.md) [+M]
-- [No statistically significant interaction between teaching method and gender on third-grade reading comprehension scores](../claims/no-method-gender-interaction-reading-comprehension.md) [+W]
 
 ## Related Patterns
 - [Direct Instruction](../patterns/direct-instruction.md): carries out the whole pattern

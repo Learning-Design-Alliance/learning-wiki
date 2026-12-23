@@ -15,7 +15,7 @@ sources:
     title: "Cabero-Almenara, J.; Fernández-Scagliusi, M.V.; Palacios-Rodríguez, A.; Piñero-Virué, R. (2026). Differential Effects of Desktop and Immersive Virtual Reality on Learning, Cognitive Load and Attitudes of University Students. Appl. Sci. 16(7), 3595. https://doi.org/10.3390/app16073595"
     author: Cabero-Almenara, J.; Fernández-Scagliusi, M.V.; Palacios-Rodríguez, A.; Piñero-Virué, R.
     q: 3
-    i: 2
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Immersive VR imposes slightly higher global cognitive load than desktop VR, though both remain low-to-moderate
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` In the randomized two-group study, immersive VR produced significantly higher global NASA-TLX cognitive load than desktop VR, F(1, 133) = 17.875, p < 0.001, partial η² = 0.118. [→ Cabero-Almenara 2026](#cabero-almenara-2026)
+`q3 i?` In the randomized two-group study, immersive VR produced significantly higher global NASA-TLX cognitive load than desktop VR, F(1, 133) = 17.875, p < 0.001, partial η² = 0.118. [→ Cabero-Almenara 2026](#cabero-almenara-2026)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Cabero-Almenara, J.; Fernández-Scagliusi, M.V.; Palacios-Rodríguez, A.; Piñero-Virué, R. (2026). Differential Effects of Desktop and Immersive Virtual Reality on Learning, Cognitive Load and Attitudes of University Students. Appl. Sci. 16(7), 3595. https://doi.org/10.3390/app16073595
 
-`q3 · i2` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-ANCOVA on Raw NASA-TLX global scores with pretest as covariate. "partial η 2 = 0.118" for the condition effect. Table 4 reports Global (Raw TLX) of 4.27 (desktop) and 4.36 (immersive) on a 1–10 scale, which the authors characterize as low-to-moderate in both conditions.
+ANCOVA on Raw NASA-TLX global scores with pretest as covariate. "partial η 2 = 0.118" for the condition effect. Table 4 reports Global (Raw TLX) of 4.27 (desktop) and 4.36 (immersive) on a 1–10 scale, which the authors characterize as low-to-moderate in both conditions. A 0.09-point difference is too small to give an F of 17.875 with 136 students and item SDs near 2, so the printed effect size is not relied on here.
 
 > "An ANCOVA with pretest score as the covariate revealed a statistically significant difference in global cognitive load between conditions, F(1, 133) = 17.875, p < 0.001, partial η 2 = 0.118, indicating that students in the immersive condition experienced higher cognitive load than those in the desktop condition."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The learning-gain statistic (F = 31.420, partial eta squared 0.191) is the pretest covariate in Table 6, not a pre-to-post change. The cognitive-load F of 17.875 cannot follow from group means of 4.27 and 4.36.
 
 ## Related Claims
 - [Training and navigation with the omnidirectional treadmill imposed significantly higher task load than the gamepad](treadmill-higher-task-load-than-gamepad.md) — related

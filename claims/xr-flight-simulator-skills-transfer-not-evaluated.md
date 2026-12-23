@@ -45,5 +45,3 @@ A research-gap finding from the review's synthesis: across the included literatu
 
 
 ## Related Claims
-- Within academia, hardware constraints have hindered the ability to provide positive empirical evidence of flight simulator XR effectiveness — related
-- Extended reality in flight simulators is being introduced in the commercial and military aviation sectors — related

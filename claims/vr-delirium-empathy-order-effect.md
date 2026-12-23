@@ -58,7 +58,6 @@ This was a prospective, single-centre, quasi-experimental crossover study with 1
 - [A VR simulation of psychosis reduced stigma and increased empathy and knowledge among medical students](vr-psychosis-empathy-stigma.md) — related
 - [A docudrama helped graduate nurses gain empathy and understanding of families experiencing dementia](docudrama-built-graduate-nurse-empathy-dementia.md) — related
 - [Simulation-based interventions produce a small but statistically significant improvement in nursing students' empathy](simulation-small-significant-empathy-gain.md) — related
-- In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures — related
 - [The Through the D'mentia Lens virtual reality simulation improved caregivers' empathy and confidence in caring](tdl-virtual-reality-improved-empathy-confidence.md) — related
 - [VR-based safety training enhances self-efficacy more effectively than traditional lecture-based training](vr-safety-training-enhances-self-efficacy.md) — related
 - [Simulation-based learning is associated with statistically significant improvements in self-efficacy, engagement (vigor, absorption, total), and empathy (compassionate care, total) among undergraduate physiotherapy students, with small effect sizes](sbl-improves-self-efficacy-engagement-empathy-pt-students.md) — related
@@ -67,7 +66,6 @@ This was a prospective, single-centre, quasi-experimental crossover study with 1
 - [In one single-group pre-post study, children's nurses self-reported small rises in positive attitudes and empathy and small falls in negative attitudes towards CYP who self-harm from before to after e-learning training](rlo-elearning-small-attitude-empathy-gains.md) — related
 - [Registered children's nurses who completed the co-produced digital educational intervention showed a statistically significant increase in knowledge of self-harm in CYP (Cohen's d = 0.69 in completers)](coproduced-rlo-knowledge-gains-self-harm-nurses.md) — related
 - [VR training produces significantly larger self-assessed gains in empathy, active listening, and conflict handling than traditional training](vr-training-self-assessed-soft-skill-gains.md) — related
-- Empathy is identified as a mediating factor strengthening the connection between immersion and knowledge retention — related
 - [Clinicians' self-efficacy rose and their negative beliefs about exposure fell after VR practice with a distressed virtual patient that followed didactic training, while their exposure knowledge did not change](setvr-experiential-improves-self-efficacy-beliefs-not-knowledge.md) — related
 - [Students taught history with VR rated their empathy higher than a non-randomised group taught with text and lectures](vr-enhances-student-empathy.md) — related
 - [Immersive VR produces a significantly stronger long-term effect on empathy than non-immersive VR](immersive-vr-stronger-long-term-empathy-effect.md) — related

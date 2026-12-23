@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "TBL enhances students' communication skills more than LBL according to student questionnaires"
-description: "TBL enhances students' communication skills more than LBL according to student questionnaires"
+title: "More TBL than LBL students report that their pedagogy greatly enhanced their communication skills"
+description: "More TBL than LBL students report that their pedagogy greatly enhanced their communication skills"
 id: tbl-enhances-communication-skills-questionnaires
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-10
 sources:
   - id: lang-bingchen-2019
     resource: "https://doi.org/10.1186/s12909-019-1724-6"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# TBL enhances students' communication skills more than LBL according to student questionnaires
+# More TBL than LBL students report that their pedagogy greatly enhanced their communication skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A larger proportion of TBL students reported the pedagogy greatly enhanced their communication skills (93.18% TBL vs 76.15% LBL; RR = 1.22, 95% CI [1.10, 1.36]). [→ Lang Bingchen 2019](#lang-bingchen-2019)
@@ -43,11 +42,11 @@ Meta-analysis of two studies involving 262 students (132 receiving TBL) pooling 
 > "The results from the questionnaires demonstrated that TBL method enhanced students' communication skills obviously (the ratio of students thinking the pedagogy method had great influence on enhancing communication skills: 93.18% in TBL group vs 76.15% in LBL group, RR = 1.22 with 95% CI [1.10,1.36], p < 0.0001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed p values do not fit their confidence intervals (e.g. SMD = 4.37, 95% CI [1.33, 7.40] is given p < 0.00001 but implies about .005; RR = 1.45 [1.04, 2.02] is given p < 0.0001 but implies about .03); the results stay significant.
 
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it
 
 ## Related Claims
 - [More PBL than LBL students report satisfaction with improved communication skills (RR = 1.66)](pbl-satisfaction-communication-skills.md) — related
-- [TBL develops more students' learning enthusiasm than LBL according to student questionnaires](tbl-increases-learning-enthusiasm-questionnaires.md) — related
+- [More TBL than LBL students report that their pedagogy greatly developed their learning enthusiasm](tbl-increases-learning-enthusiasm-questionnaires.md) — related

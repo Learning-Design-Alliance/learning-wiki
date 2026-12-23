@@ -47,7 +47,6 @@ Quasi-experiment with 50 electrical workers at PT.PLN ULP Bantul, randomly separ
 ## Related Claims
 - [Worker age and length of employment showed no significant correlation with OSH knowledge scores or gains in VR training](no-significant-correlation-age-employment-knowledge-scores.md) — related
 - [Knowledge test scores rose from pre-test to immediately after immersive LV VR electrical safety training in one group with no comparison group, with Cohen's d greater than 0.80 for all knowledge categories and total score](vr-lv-electrical-knowledge-gain.md) — related
-- Graduate students reported positive user experience and usability of VR for OSH learning, with most adapting quickly — related
 - [Oral placement therapists viewing unmodified 2D lecture video scored higher on a knowledge test than those viewing modified stereoscopic 3D VR video (92.00% vs 77.80% average)](vr-video-lower-knowledge-test-than-2d-lecture.md) — related
 - [Scenario-based 3D simulator training produced statistically significant pre-to-post improvements across all evaluated perception domains in first-year medical students](scenario-3d-ica-significant-gains-all-domains.md) — related
 - [Trainee teachers who receive voice training with VR classroom simulations show greater improvement in communication self-efficacy in noise than those receiving an information session only](vr-voice-training-greater-self-efficacy-gains-than-information-only.md) — related

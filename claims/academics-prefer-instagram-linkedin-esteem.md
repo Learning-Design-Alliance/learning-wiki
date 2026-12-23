@@ -49,4 +49,3 @@ Content analysis of Table 4 tool frequencies from the 20-academician case study;
 - [Academics most often name Gmail and Google Drive as the Web 2.0 tools they use to realise safety needs](academics-prefer-gmail-google-drive-safety.md) — related
 - [Academics most often name YouTube and Instagram as the Web 2.0 tools they use to realise self-actualisation needs](academics-prefer-youtube-instagram-self-actualisation.md) — related
 - [Academics most often name smartphones and personal computers as the tools they use to realise physiological needs](academics-prefer-smartphones-pcs-physiological.md) — related
-- Academics hold both positive and negative views of Web 2.0 tools for self-actualisation, with creativity skills the most frequent positive and time loss the most frequent negative — related

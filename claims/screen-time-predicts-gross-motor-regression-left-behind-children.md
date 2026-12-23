@@ -64,7 +64,6 @@ Same regression model, standardized coefficient as printed: "for every 1-unit ch
 
 
 ## Related Claims
-- Gross motor movement scores of left-behind children increase significantly with age from 3 to 6 years — related
 - [Screen time is negatively correlated with gross motor movement in left-behind children aged 3–6 years](screen-time-gross-motor-negative-correlation-left-behind-children.md) — a broader claim this one bears on
 - [Average daily screen time of left-behind children increases with age, with >2 h/d detection rates ranging from 22.43% to 33.73%](screen-time-increases-with-age-left-behind-children.md) — related
 - [Lower total screen time at baseline predicts better school grades in Mathematics 12 months later, independently of physical activity and baseline grades](screen-time-predicts-lower-mathematics-grades-longitudinally.md) — related

@@ -46,7 +46,6 @@ Validation study (study 2): input factors from 29 participants (expert group 12,
 
 
 ## Related Claims
-- Machine-learning optimization of the network reached a correct judgment ratio of 0.99 on the training dataset by the seventh trial — related
 - [In the narrative synthesis, deep learning models classify surgeon skill levels from kinematic data with accuracy up to 95.4%](deep-learning-skill-classification-up-to-95-percent.md) — a broader claim this one bears on
 - [The skill assessment network distinguishing novice from expert surgeons reached only 56% test accuracy, failing to achieve useful performance](skill-assessment-network-56-percent-accuracy-failed.md) — related
 - [Deep learning models trained on JIGSAWS kinematic and video data achieve high accuracy in predicting surgeon skill level and mOSATS scores](deep-learning-high-accuracy-skill-prediction-jigsaws.md) — related

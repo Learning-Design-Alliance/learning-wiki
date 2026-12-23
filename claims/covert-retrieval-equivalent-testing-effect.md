@@ -50,7 +50,7 @@ Experiment 3 (25 subjects, timing-deadline procedure forcing covert retrieval, m
 - [Both overt and covert retrieval practice outperform restudy when practice and test match (the testing effect)](both-retrieval-formats-beat-restudy.md) — related
 - [Transfer across response formats is incomplete: practicing terms benefited definition recall, but practicing definitions showed no overt-over-covert advantage on a term test](transfer-across-term-definition-formats-mixed.md) — related
 - [Covert retrieval via delayed JOL yielded a weaker testing effect than overt retrieval in Experiment 2 (boundary condition)](jol-covert-weaker-with-feedback.md) — reports the opposite
-- [The testing effect is driven by the covert act of retrieval rather than the outward production of a response](covert-retrieval-produces-testing-effect.md) — a broader claim this one bears on
+- [Covert retrieval followed by feedback, with no overt response, is enough to produce a testing effect over restudy](covert-retrieval-produces-testing-effect.md) — a broader claim this one bears on
 - [Overt retrieval practice produces higher delayed recall of definitions than covert retrieval practice for learners studying declarative concepts](overt-beats-covert-retrieval-definitions.md) — reports the opposite
 - [Overt retrieval also outperforms covert retrieval for key terms, but with a smaller advantage than for definitions](overt-beats-covert-retrieval-key-terms-smaller.md) — reports the opposite
 - [First-test response mode (typed vs. spoken) does not affect delayed final-test performance](first-test-response-mode-no-final-test-effect.md) — related

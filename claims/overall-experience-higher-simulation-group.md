@@ -47,4 +47,4 @@ Between-group comparison of overall experience scores in the quasi-experimental 
 ## Related Claims
 - [Students rated course content (68.6% substantial) and teaching quality (64.5% satisfied) more positively than method diversity (52.8%) and encouragement to participate (50.0%)](content-rated-above-interactive-teaching-dimensions.md) — related
 - [Scenario-based 3D simulator training produced statistically significant pre-to-post improvements across all evaluated perception domains in first-year medical students](scenario-3d-ica-significant-gains-all-domains.md) — related
-- [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related
+- [Medical students scored higher on short assessments after preparing with AI tools than after preparing with traditional resources (68.70% vs 62.84%)](ai-based-learning-higher-scores-than-traditional-resources.md) — related

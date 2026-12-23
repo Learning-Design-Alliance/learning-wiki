@@ -48,4 +48,3 @@ Descriptive comparison of the average certainty of slip feature, the first featu
 - [Rapid-guessing behavior can distort test scores and adversely affect measurement](rapid-guessing-distorts-test-scores-and-measurement.md) — related
 - [Guessing biases calibration measures toward underconfidence, strongest for the lowest performers](guessing-biases-calibration-toward-underconfidence.md) — related
 - [E-M scoring leaves residual score distortion, suggesting some disengaged test responses are nonrapid rather than rapid guesses](nonrapid-disengaged-responses-residual-distortion.md) — related
-- [Heat maps suggest students who complete a task more slowly focus on different screen points for longer, indicating cognitive effort](eba-heatmap-slow-completers-focus-longer.md) — related

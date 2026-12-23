@@ -43,7 +43,7 @@ The same pre- and post-test assessments revealed the contrasting outcome: ChatGP
 > "while ChatGPT significantly enhanced foundational skills (remembering, understanding, applying), it showed negligible effects on higher-order critical thinking (analyzing, evaluating, creating)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics look wrong: in Table 3 the ChatGPT group's post-test SDs are 0.12 to 0.18 (pre-test 1.25 to 1.40), and the printed t values (4.10, 3.75, 2.95) do not follow from the printed means and SDs with 50 per group (about 7.6, 7.3 and 5.0). The two qualitative tallies (33 and 72 'of 100') exceed 100, and include the control group, which did not use ChatGPT. The abstract sentences quoted on the claims come from an earlier abstract and are not in the published article.
 
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied

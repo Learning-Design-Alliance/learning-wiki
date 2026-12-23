@@ -53,4 +53,4 @@ Satisfaction analysis across the three delivery formats found overall teaching q
 - [Nurses generally report satisfaction with e-learning in continuing education, though dissatisfaction arises from technical difficulties and preference for face-to-face formats](nurse-satisfaction-e-learning-ce-mixed-drivers.md) — related
 - [Comparative studies of delivery formats show mixed results: one found higher competency gains online-only, others found no format differences or f2f-driven gains](otpd-format-comparison-mixed-findings.md) — related
 - [E-learning was largely equivalent to face-to-face teaching in OT education, though one workshop study favored face-to-face for satisfaction](e-learning-ot-equivalent-f2f-outcomes.md) — related
-- [Satisfaction was similarly high across e-learning and face-to-face modalities, though F2F was preferred overall except among fifth-year students](satisfaction-similar-across-modalities.md) — related
+- [Satisfaction ratings did not differ significantly between e-learning and face-to-face disaster medicine training, overall or in any year group](satisfaction-similar-across-modalities.md) — related

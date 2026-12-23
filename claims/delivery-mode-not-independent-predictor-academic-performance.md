@@ -45,8 +45,3 @@ Multivariable logistic regression in the same cross-sectional study of 481 pupil
 
 
 ## Related Claims
-- Exclusive breastfeeding doubled the odds of good academic performance — related
-- Children of self-employed mothers had significantly lower odds of good academic performance than children of government-employed mothers — related
-- Birth weights of 2.5–3.9 kg and ≥ 4.0 kg were associated with reduced odds of good academic performance compared with < 2.5 kg — related
-- Vaginally delivered pupils showed a crude bivariate association with better academic performance than cesarean-delivered pupils — related
-- Mode of delivery was significantly associated with whether a neonate cried immediately after birth, but not with time taken to cry — related

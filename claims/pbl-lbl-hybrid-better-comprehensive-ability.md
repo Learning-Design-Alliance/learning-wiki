@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-05
 sources:
   - id: liu-cx-2020
     resource: "https://doi.org/10.1097/MD.0000000000019687"
@@ -25,10 +24,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students taught with PBL+LBL scored significantly higher on comprehensive ability measures than students taught with LBL alone (RR = 9.13, 95% CI 8.42–9.84, P < .00001). [→ Liu CX 2020](#liu-cx-2020)
+`q3 i?` Students taught with PBL+LBL scored significantly higher on comprehensive ability measures than students taught with LBL alone (pooled estimate 9.13, 95% CI 8.42–9.84, P < .00001; the article labels it RR, but for a score it looks like a mean difference). [→ Liu CX 2020](#liu-cx-2020)
 
 ## Evidence
 
@@ -38,12 +37,12 @@ Liu CX, Ouyang WW, Wang XW, Chen D, Jiang ZL. (2020). Comparing hybrid problem-b
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Meta-analysis of the 8 studies reporting the comprehensive ability score, analyzed with a random effects model (I2 = 97%). The pooled relative risk favored PBL+LBL: "RR = 9.13, 95% CI: 8.42∼9.84".
+Meta-analysis of the 8 studies reporting the comprehensive ability score, analyzed with a random effects model (I2 = 97%). The pooled estimate, which the article labels a relative risk although the outcome is a score, favored PBL+LBL: "RR = 9.13, 95% CI: 8.42∼9.84".
 
 > "As shown by meta-analysis results, the comprehensive ability performance of students was significantly superior in PBL+LBL group to in LBL group (RR = 9.13, 95% CI: 8.42∼9.84, P < .00001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The pooled score outcomes are printed as relative risks (4.84, 1.60, 3.44, 9.13), which test scores cannot give; their intervals are symmetric on the raw scale, so they are almost certainly mean differences mislabelled as RR.
 
 ## Related Claims
 

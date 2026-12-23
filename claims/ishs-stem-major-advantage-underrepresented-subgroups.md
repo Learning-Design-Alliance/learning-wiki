@@ -55,4 +55,3 @@ Subgroup propensity score-weighted HLM analyses of Texas records (Hispanic n = 5
 - [Attending an inclusive STEM high school is not associated with declaring a STEM major at a two-year college](ishs-no-two-year-stem-major-effect.md) — related
 - [Attending an inclusive STEM high school nearly triples the odds of declaring a Core STEM major at a four-year college two years after high school graduation](ishs-triples-odds-four-year-stem-major.md) — a broader claim this one bears on
 - [ISHS attendance is associated with 75 to 80 percent higher odds of economically disadvantaged students entering a Texas four-year college, with no significant college-entry difference for students overall](ishs-four-year-entry-economically-disadvantaged.md) — related
-- Most reviewed studies used samples composed of at least 40 percent economically disadvantaged students — related

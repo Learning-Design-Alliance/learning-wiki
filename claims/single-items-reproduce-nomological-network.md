@@ -47,6 +47,6 @@ Nomological-network comparison of single-item and full-scale correlations with a
 
 ## Related Claims
 - [Three-item short forms reproduce the information of the corresponding long scales (corrected correlations .83-.88 for anxiety)](short-forms-reproduce-long-scale-information.md) — related
-- [Short forms reproduce the nomological network of the long scales: no correlation with external student characteristics differs significantly](short-forms-reproduce-nomological-network.md) — related
+- [Three-item short forms closely reproduce the nomological network of the long scales: for academic anxiety no correlation with external student characteristics differs significantly, for self-concept the differences are small](short-forms-reproduce-nomological-network.md) — related
 - [Single-item measures of academic anxiety and academic self-concept show low to modest reliability (omega .22-.72)](single-item-measures-low-modest-reliability.md) — related
 - [Three-item short forms of academic anxiety and academic self-concept scales show satisfactory reliability (omega .75-.89)](three-item-short-forms-satisfactory-reliability-motivational-affective.md) — related

@@ -46,4 +46,3 @@ The authors' overall evaluation of their hypothesis-driven test in 40 girls aged
 
 ## Related Claims
 - [Diligence shows no clear association with striatal activation, striatal gray matter volume, or fronto-striatal connectivity in adolescent girls](no-diligence-striatal-or-connectivity-association.md) — possibly the same claim (merge candidate)
-- Higher diligence is associated with less gyrification of the right inferior frontal gyrus (exploratory), with no association for cortical thickness or fractal dimension — related

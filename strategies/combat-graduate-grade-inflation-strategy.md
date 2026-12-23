@@ -17,7 +17,7 @@ sources:
 # Combat graduate grade inflation with standardized grading rubrics, faculty assessment coaching, rethinking student evaluations in tenure decisions, and alternative feedback methods
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 10 claims (7 for, 2 mixed, 1 against) · 5 studies (2 associational, 2 design, 1 review), `q2`–`q3` · 1 of 5 report an effect size · 10 claims rest on one study
+> **Evidence** · 9 claims (7 for, 2 mixed) · 4 studies (2 associational, 1 review, 1 design), `q2`–`q3` · 1 of 4 report an effect size · 9 claims rest on one study
 
 ## Description
 The authors' discussion lays out responses to graduate grade inflation. They recommend that "educators might consider implementing standardized grading rubrics or offering coaching sessions to help faculty develop standardized assessment practices" and that institutions "rethink the use of student evaluations in tenure and promotion decisions" because instructors may be incentivized toward leniency. They also point to peer assessment and narrative feedback as alternatives when grades lose signal.
@@ -46,7 +46,6 @@ The authors' discussion lays out responses to graduate grade inflation. They rec
 - [The magnitude of graduate grade inflation differs between master's and doctoral programs, with slightly higher cumulative inflation for master's programs](../claims/inflation-magnitude-masters-vs-doctoral.md) [+W]
 - [Bayesian multilevel ordinal models confirm the upward GPA trend, with cumulative odds of a higher GPA category 43% greater for 2020 than 1999 admits](../claims/ordinal-model-confirms-upward-gpa-trend.md) [+W]
 - [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](../claims/expert-triad-high-inter-rater-reliability-bash-grading.md) [+W]
-- [In one community-college lab class, six scorers rating six teams with an engineering rubric differed by a mean of 1.2 of 9 points, which the authors read as a sign the rubric may not be reliable](../claims/engineering-rubric-low-scoring-reliability.md) [-W]
 - [In one reviewed study, GPT-4 automated essay scoring showed score inflation, with AI–human rating discrepancies exceeding 1.5 standard deviations in 38% of graduate-level bibliographies](../claims/gpt4-essay-score-inflation.md) [~W]
 - [Automated essay scoring can achieve high agreement with human raters but faces calibration constraints](../claims/aes-high-agreement-calibration-constraint.md) [~W]
 

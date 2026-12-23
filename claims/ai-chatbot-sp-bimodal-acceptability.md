@@ -48,10 +48,7 @@ Voluntary post-session survey of the 2026 cohort (20 of 24 students completed) c
 - [Mann-Whitney U tests found no significant difference between human SP and AI chatbot groups on any survey question](no-significant-difference-human-vs-ai-sp-acceptability.md) — related
 - [Students rated the human standardized patient customer discovery simulation highly, with 85% agreeing it met learning objectives](human-sp-customer-discovery-simulation-high-acceptability.md) — related
 - [Expert raters rated the virtual patients' profile consistency, character cohesion, and dialogue realism favorably across 20 interviews](virtual-patient-qualitative-realism-ratings.md) — related
-- [A formative study with 12 clinical-year medical students produced four design-oriented themes for AI-SP consultation practice](formative-study-four-design-themes-ai-sp.md) — related
+- [Medical students in a formative study wanted AI standardized-patient practice to extend beyond dialogue, connect activities across the encounter and support post-session review](formative-study-four-design-themes-ai-sp.md) — related
 - [Virtual standardized patient interview comprehensiveness rose across successive SP consultations in the AI-assisted group, in one uncontrolled pre-post study](virtual-sp-interview-comprehensiveness-increases-sp1-sp3.md) — related
-- All respondents reported confidence in performing virtual consultations after the experiential learning phase — related
 - [90% of MOOC exit survey respondents agreed or strongly agreed that the virtual patient exercise was helpful to their learning](vp-mooc-90-percent-helpful.md) — related
 - [90% of surveyed students (18/20) identified the expert and non-expert interviews as helpful or very helpful methodological instruments](cds-90-percent-interviews-helpful.md) — related
-- Critical thinking performance in the Kakuma intervention cohort showed a bimodal distribution on the oral exam's clinical application question — related
-- Help and Support was the highest-rated survey category, with about 75% of users agreeing — related

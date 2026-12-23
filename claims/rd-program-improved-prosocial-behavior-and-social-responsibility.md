@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Treatment students significantly increased in prosocial behaviors and social responsibility, and were less excluded by peers, while control students decreased in these behaviors.
-description: Treatment students significantly increased in prosocial behaviors and social responsibility, and were less excluded by peers, while control students decreased in these behaviors.
+title: "Teachers rated treatment students as increasing in prosocial behaviors and social responsibility and as less excluded by peers, while ratings of control students declined"
+description: "Teachers rated treatment students as increasing in prosocial behaviors and social responsibility and as less excluded by peers, while ratings of control students declined"
 id: rd-program-improved-prosocial-behavior-and-social-responsibility
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     title: "Katz, J., & Porath, M. (2011). Teaching to diversity: Creating compassionate learning communities for diverse elementary school students. International Journal of Special Education, 26(2), 29–39. https://eric.ed.gov/?id=EJ937173"
     author: "Katz, J., & Porath, M."
     q: 3
-    i: 3
+    i: "?"
     kind: causal
     rigour: 2
   - id: katz-2011-2
@@ -23,20 +23,20 @@ sources:
     title: "Katz, J., & Porath, M. (2011). Teaching to diversity: Creating compassionate learning communities for diverse elementary school students. International Journal of Special Education, 26(2), 29–39. https://eric.ed.gov/?id=EJ937173"
     author: "Katz, J., & Porath, M."
     q: 3
-    i: 2
+    i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Treatment students significantly increased in prosocial behaviors and social responsibility, and were less excluded by peers, while control students decreased in these behaviors.
+# Teachers rated treatment students as increasing in prosocial behaviors and social responsibility and as less excluded by peers, while ratings of control students declined
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Prosocial behaviors increased for students in treatment classes and decreased for students in control classes. [→ Katz 2011](#katz-2011)
-`q3 i2` Students in treatment classes were less excluded by peers and increased in social responsibility. [→ Katz 2011 (2)](#katz-2011-2)
+`q3 i?` Teacher-rated prosocial behaviors increased for students in treatment classes and decreased for students in control classes. [→ Katz 2011](#katz-2011)
+`q3 i?` By teacher ratings, students in treatment classes were less excluded by peers and increased in social responsibility. [→ Katz 2011 (2)](#katz-2011-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Katz, J., & Porath, M. (2011). Teaching to diversity: Creating compassionate learning communities for diverse elementary school students. International Journal of Special Education, 26(2), 29–39. https://eric.ed.gov/?id=EJ937173
 
-`q3 · i3` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 Teacher-report Child Behavior Scale data analyzed via repeated measures MANCOVA controlling for grade showed significant increases in prosocial behaviors for treatment students and decreases for control students (partial η = .15).
 
@@ -54,17 +54,13 @@ Teacher-report Child Behavior Scale data analyzed via repeated measures MANCOVA 
 
 Katz, J., & Porath, M. (2011). Teaching to diversity: Creating compassionate learning communities for diverse elementary school students. International Journal of Special Education, 26(2), 29–39. https://eric.ed.gov/?id=EJ937173
 
-`q3 · i2` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 Teacher-report Child Behavior Scale data analyzed via repeated measures MANCOVA controlling for grade showed treatment students were less excluded by peers (partial η = .10) and increased in social responsibility.
 
 > "As well, students in treatment group classes were less excluded by peers F (1, 209) = 3.72, p = .05, partial η = .10, and increased in social responsibility F(1, 209) = 3.9, p = .05 partial η = .97."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The teacher-rating effect sizes cannot be right: partial eta = .97 is printed for F(1, 209) = 3.9 (about .02), and .15, .10 and .11 for F = 5.15, 3.72 and 4.07.
 
 ## Related Claims
-- In control schools, problem behaviors decreased and prosocial behaviors increased significantly over time, while GPA showed no significant growth — reports the opposite
-- Students in treatment schools had higher baseline problem behaviors than control students, while baseline GPA and prosocial behaviors did not differ — related
-- No statistically significant difference was found between treatment and control schools in the growth rate of prosocial school behaviors — reports the opposite
-- The Respecting Diversity program significantly increased students' self-respect, awareness of others, and respect for others, while control students decreased in these factors. — related

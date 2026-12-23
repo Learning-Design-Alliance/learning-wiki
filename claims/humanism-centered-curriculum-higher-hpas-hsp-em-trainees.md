@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Emergency medicine trainees receiving a medical humanism–centered curriculum show higher posttraining humanistic competence than conventionally trained peers
-description: Emergency medicine trainees receiving a medical humanism–centered curriculum show higher posttraining humanistic competence than conventionally trained peers
+title: "Emergency medicine trainees who received a medical humanism–centered curriculum score higher on a humanistic-competence questionnaire after training than an earlier conventionally trained cohort"
+description: "Emergency medicine trainees who received a medical humanism–centered curriculum score higher on a humanistic-competence questionnaire after training than an earlier conventionally trained cohort"
 id: humanism-centered-curriculum-higher-hpas-hsp-em-trainees
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Emergency medicine trainees receiving a medical humanism–centered curriculum show higher posttraining humanistic competence than conventionally trained peers
+# Emergency medicine trainees who received a medical humanism–centered curriculum score higher on a humanistic-competence questionnaire after training than an earlier conventionally trained cohort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
@@ -64,7 +64,7 @@ Same cohort, domain-level HPAS-HSP comparisons printed in Table 3: all three dom
 
 
 ## Related Claims
-- [The association between the humanism-centered approach and higher humanistic competence remains significant after adjustment for baseline characteristics](adjusted-regression-humanism-hpas-hsp.md) — related
+- [The association between the humanism-centered approach and higher questionnaire-rated humanistic competence remains significant after adjustment for baseline characteristics](adjusted-regression-humanism-hpas-hsp.md) — related
 - [The humanism-centered approach is associated with greater HPAS-HSP improvement across most trainee subgroups, with no significant difference in the very small doctoral subgroup](humanism-subgroup-analyses-hpas.md) — a narrower finding that bears on this claim
 - [Humanism-centered training is associated with higher professionalism, physician–patient communication, and empathy scores than conventional training](humanism-curriculum-secondary-outcomes.md) — related
 - [Trainees in the humanism-centered group report higher satisfaction across all assessed aspects of the training program](humanism-curriculum-trainee-satisfaction.md) — related

@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Satisfaction on the five questionnaire items followed the ordering experimental group 2 > experimental group 1 > control group (P < 0.05). [→ Yun Shang 2025](#yun-shang-2025)
+`q2 i?` Satisfaction on the five questionnaire items followed the ordering experimental group 2 > experimental group 1 > control group; the three groups differed on every item (P < 0.05), but no pairwise tests are reported. [→ Yun Shang 2025](#yun-shang-2025)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Yun Shang, Kun-Feng Cao, Jun-Yan Yue, Shu-Zhen Zhao, Shang-Hui Hao, Ya-Zhou Sun,
 
 `q2 · i?` · `causal · r2`
 
-Anonymous five-item satisfaction questionnaire administered after the course in the three-group comparison. Satisfaction "was higher in experimental group 2 than in experimental group 1, and higher in experimental group 1 than in the control group" (P < 0.05).
+Anonymous five-item satisfaction questionnaire administered after the course in the three-group comparison. Satisfaction "was higher in experimental group 2 than in experimental group 1, and higher in experimental group 1 than in the control group"; the P < 0.05 is for the three groups together, and no pairwise tests are reported.
 
 > ""Increased interest in learning", "The efficiency of learning has been improved", "Disease awareness", and "Ability to diagnose diseases" was higher in experimental group 2 than in experimental group 1, and higher in experimental group 1 than in the control group."
 
@@ -60,7 +60,7 @@ Authors' summary in the Discussion that "students in experimental group 2 were m
 > "The questionnaire survey showed that students in experimental group 2 were most satisfied with the teaching mode they received."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed F values (7.62, 9.18, 8.36) do not match the printed means and SDs with n = 30 per group, which give F of roughly 30 or more; the year of the cohort is also given as both 2020 and 2023.
 
 ## Related Claims
 - [Symptom-focused CBL residents reported significantly higher satisfaction than controls across five competencies including clinical reasoning and documentation quality](limited-mouth-opening-cbl-higher-satisfaction-competencies.md) — related

@@ -77,4 +77,4 @@ Narrative report of Study 18 (Montafej et al.), a quasi-experiment comparing HPB
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — related
 - [The article reports that PBL raised average creative thinking ability above a class taught with the ATI model, which it calls the control class](pbl-above-control-creative-thinking.md) — related
 - [PBL activities improve EFL learners' critical thinking skills compared with traditional teaching methods, according to studies the review narrates](pbl-enhances-cts-versus-traditional-teaching-song-2024.md) — related
-- [Instructional condition significantly affects posttest CT dispositions in inquiry-based writing, with multimodal GenAI outperforming text-based GenAI and no-GenAI control](multimodal-genai-ct-dispositions-main-effect.md) — related
+- [In inquiry-based writing, the class using multimodal GenAI had higher self-reported CT dispositions at posttest than the text-based GenAI and no-GenAI classes, adjusting for pretest](multimodal-genai-ct-dispositions-main-effect.md) — related

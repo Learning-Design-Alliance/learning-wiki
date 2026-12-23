@@ -46,7 +46,6 @@ Stratified analysis of fourth-year students (n = 120 pre, n = 113 post) using Ma
 
 ## Related Claims
 - [Aging simulation suit improves the Perspective Taking and Compassionate Care subscales of clinical empathy but not Standing in the Patient's Shoes](aging-suit-perspective-taking-compassionate-care.md) — a narrower finding that bears on this claim
-- A total of 1,441 students completed the four-year SBEP and 80% of physiotherapy faculty were trained in simulation methodology — related
 - [Second-year physiotherapy students showed statistically significant decreases in engagement (dedication, absorption, total) and empathy (perspective taking) after simulation-based learning, unlike third- and fourth-year students](sbl-decreases-engagement-empathy-second-year-students.md) — reports the opposite
 - [Simulation-based learning is associated with statistically significant improvements in self-efficacy, engagement (vigor, absorption, total), and empathy (compassionate care, total) among undergraduate physiotherapy students, with small effect sizes](sbl-improves-self-efficacy-engagement-empathy-pt-students.md) — a broader claim this one bears on
 - [Post-simulation satisfaction, self-confidence, and perceptions of educational practices differ significantly by academic year, with higher values among students in more advanced years and large effect sizes](sbl-satisfaction-confidence-increase-with-academic-year.md) — related
@@ -54,5 +53,5 @@ Stratified analysis of fourth-year students (n = 120 pre, n = 113 post) using Ma
 - [Respectful and compassionate care competency did not show a statistically significant change from pre-test to post-test among nursing students in one group with no comparison group](rcc-training-no-significant-change-nursing-students.md) — related
 - [Role-playing empathy training significantly raises all three Jefferson Scale dimensions — perspective-taking, compassionate care, and standing in patient's shoes — versus control](empathy-training-raises-all-jse-dimensions.md) — related
 - [After the online course, learning no longer differed between early-year and late-year nursing students](bls-online-learning-no-year-group-difference.md) — related
-- [The intervention significantly increased both engagement dimensions (vigor and dedication) only in the intervened group](cbt-intervention-increases-engagement-vigor-dedication.md) — related
-- [Multimodal AI-supported simulation produced higher baseline-adjusted postintervention self-reported empathy than conventional role-play in undergraduate nursing students](ai-simulation-higher-empathy-nursing-students.md) — related
+- [Self-reported engagement (vigor and dedication) rose only among students who chose a cognitive-behavioral pre-exam anxiety programme, not in two non-randomised comparison groups](cbt-intervention-increases-engagement-vigor-dedication.md) — related
+- [Undergraduate nursing students in multimodal AI-supported simulation had higher baseline-adjusted self-reported empathy than those in conventional role-play](ai-simulation-higher-empathy-nursing-students.md) — related

@@ -47,6 +47,5 @@ Comparative analysis of Table I offerings for the second-year AP physics exams (
 
 ## Related Claims
 - [Course-offering parity between demographic cohorts declines with the popularity of the AP STEM exam, from near parity for Calculus AB to 50% and below for second-year AP courses](ap-stem-parity-declines-with-exam-popularity.md) — a broader claim this one bears on
-- Calculus BC is offered at 72.1% of Cohort 1 schools but only 36.2% of Cohort 2 schools, a parity of 50% — related
 - [Roughly one-in-two Cohort 1 schools versus about one-in-eight Cohort 2 schools offer Calculus BC, AP Biology, AP Chemistry, and at least one AP Physics](full-ap-stem-combination-one-in-two-versus-one-in-eight.md) — related
 - [Schools with higher %Hispanic and %SED offer less physics access: 73.8% of lower-left-quadrant schools offered at least one AP course versus 39% of upper-right-quadrant schools](quadrant-ap-access-gap.md) — related

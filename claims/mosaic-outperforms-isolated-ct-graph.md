@@ -45,5 +45,3 @@ Simulation study on the CT-graph image sequence learning benchmark: 28 tasks, fi
 
 
 ## Related Claims
-- Ablations show similarity-based selection, performance-based selection, and reward-guided initialization each contribute to MOSAIC's performance or stability — related
-- Cosine similarity on Wasserstein task embeddings reconstructs task group structure, and policy reuse weights align with task similarity after fine-tuning — related

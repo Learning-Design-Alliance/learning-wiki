@@ -13,7 +13,7 @@ generated:
 # Interdisciplinary Problem-Solving Ability Level Analysis Framework (three cognitive processes, Levels 0–3)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A framework developed by Zhang et al. (2025) for assessing middle-school students' interdisciplinary problem-solving ability through understanding and representation, planning and execution, and evaluation and reflection indicators scored across Levels 0–3.
@@ -22,7 +22,6 @@ A framework developed by Zhang et al. (2025) for assessing middle-school student
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The problem-solving level analysis framework's indicators were rated appropriate by experts (means above 2.7) with an inter-rater consistency coefficient of 0.882](../claims/framework-indicators-expert-rated-and-interrater-consistent.md) [+W]
 
 ## Related Products and Programmes
 -

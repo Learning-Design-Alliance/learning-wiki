@@ -49,4 +49,4 @@ Cross-sectional survey of 26 conference attendees rating presenters on a five-po
 - [Students who completed the Effective Presentations course showed significantly better delivery skills than non-course students](cr752-better-delivery-skills.md) — related
 - [Students who completed the Effective Presentations course showed significantly better poise than non-course students](cr752-better-poise-skills.md) — related
 - [Students who completed the Effective Presentations course used significantly better visual aids than non-course students](cr752-better-visual-skills.md) — related
-- [Public capstone ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work](public-capstone-epportfolio-showcase-audience-effect.md) — related
+- [In one capstone, the authors report that public ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work](public-capstone-epportfolio-showcase-audience-effect.md) — related

@@ -26,7 +26,7 @@ sources:
 > **Design limits** · Zhao Y 2026: no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i3` Larger increments in movement-based load were moderately to strongly associated with improved FG%, AST/TO, self-efficacy, and cohesion (ρ = 0.36–0.66). [→ Zhao Y 2026](#zhao-y-2026)
+`q2 i3` Larger increments in distance and PlayerLoad were moderately to strongly associated with improved FG% and AST/TO (ρ = 0.44–0.66); gains in accelerations went with self-efficacy (ρ = 0.31) and gains in jumps with cohesion (ρ = 0.60). [→ Zhao Y 2026](#zhao-y-2026)
 
 ## Evidence
 
@@ -36,15 +36,15 @@ Zhao Y, Gu Y, Liu L, Ma C and Li Z (2026) Psychological readiness mediates perfo
 
 `q3 · i3` · `causal · r2`
 
-Bootstrapped Spearman correlation analysis of change scores across all participants (Table 3). "positively correlated with heightened psychological readiness, particularly self-efficacy and group cohesion"; Table 3 reports ρ = 0.660 (PlayerLoad–FG%) and ρ = 0.596 (jumps–cohesion), all p ≤ 0.002.
+Bootstrapped Spearman correlation analysis of change scores across all participants (Table 3). "positively correlated with heightened psychological readiness, particularly self-efficacy and group cohesion"; Table 3 reports ρ = 0.660 (PlayerLoad–FG%) and ρ = 0.596 (jumps–cohesion), both p < 0.001; accelerations–self-efficacy is ρ = 0.311 (p = 0.032) in Table 3, where the text gives 0.36.
 
 > "Likewise, the accumulation of dynamic actions (accelerations and jumps) was positively correlated with heightened psychological readiness, particularly self-efficacy and group cohesion (ρ = 0.36–0.60, both p ≤ 0.013; Figures 3e,f)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed statistics contradict each other: the abstract gives d = 0.62 (FG%, +3.3) and 0.55 (AST/TO, +0.19), Table 2 gives g = 1.95 (+2.59) and 1.68 (+0.111); the abstract gives a distance gain of +11.4%, while the Table 1 and 2 means give about +24%; and the FG% g of 1.95 does not follow from its own means and SDs (about 1.2).
 
 ## Related Claims
-- [Constraints-led training produced greater external-load engagement gains (distance, PlayerLoad, accelerations, jumps) than technique-then-scrimmage training at matched internal load](constraints-led-external-load-engagement.md) — related
-- [A constraints-led, game-based basketball program produced larger gains in field-goal percentage and assist-to-turnover ratio than technique-then-scrimmage training over 8 weeks](constraints-led-basketball-performance-transfer.md) — related
+- [Players in constraints-led training showed greater external-load gains (distance, PlayerLoad, accelerations, jumps) than players in technique-then-scrimmage training at matched internal load](constraints-led-external-load-engagement.md) — related
+- [Collegiate players in a constraints-led, game-based basketball program gained more in field-goal percentage and assist-to-turnover ratio over 8 weeks than players in technique-then-scrimmage training](constraints-led-basketball-performance-transfer.md) — related
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](need-supports-relate-to-need-satisfaction-and-frustration.md) — related
 - [Satisfaction of basic psychological needs is positively associated with autonomous motivation, with competence the strongest predictor](basic-needs-satisfaction-autonomous-motivation.md) — related

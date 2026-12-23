@@ -49,5 +49,4 @@ Pre-post skills testing of birth attendants on a neonatal simulator using the BM
 - [Bag-and-mask, pre-birth preparation, and OSCE skill scores rose from baseline to immediately after HBB training and were retained at 6 months in one single-group pre-post study with no comparison group](hbb-qic-skill-scores-retained-6-months.md) — related
 - [Community midwives' OSCE B (bag-mask ventilation and decision-making) pass rates rose from pre-test to post-test after each of three simulation-based high-frequency HBB training sessions, in one uncontrolled pre-post study](hbb-osce-b-improved-each-training.md) — related
 - [Use of stimulation, suction, and bag-mask ventilation increased from baseline to the intervention period and decreased afterward](resuscitation-interventions-increased-during-campaign.md) — related
-- Students rated bag and mask ventilation, routine care and initial steps as the most important and most helpful lecture topics — related
 - [Bag-mask ventilation technique scores improved significantly after simulation training and remained above baseline at 12 months](cl-bag-mask-ventilation-gain-retained-12-months.md) — related

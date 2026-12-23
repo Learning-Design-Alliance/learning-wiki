@@ -64,10 +64,10 @@ Planned comparisons in the same experiment: testing with keywords beat keyword-o
 
 
 ## Related Claims
-- [The catalytic keyword-testing interaction emerged with two rounds of retrieval practice but was absent with four rounds (Experiment 3)](catalytic-interaction-limited-to-low-testing-dose.md) — related
+- [The planned catalytic keyword-testing contrast was significant with two rounds of retrieval practice but not with four; at two rounds the overall interaction was only marginal (Experiment 3)](catalytic-interaction-limited-to-low-testing-dose.md) — related
 - [Across three experiments, retrieval practice without keywords showed no benefit (d = .06) and the catalytic testing × keyword interaction was reliable](combined-analyses-testing-keyword-interaction-reliable.md) — related
 - [Retrieval practice alone (two rounds) did not enhance 48-h-delayed vocabulary test performance relative to restudying (Experiment 1)](exp1-no-testing-effect-without-keyword-48h.md) — related
 - [Keyword instruction improved final test performance across testing conditions (Experiments 2 and 3)](keyword-instruction-main-effect-final-test.md) — related
-- [Keyword-mediated retrieval was more effective than other retrieval routes for correct recall (Experiment 2)](keyword-mediated-retrieval-more-effective.md) — related
+- [Final-test responses reported as keyword-mediated were correct more often than those reported through other retrieval routes (Experiment 2)](keyword-mediated-retrieval-more-effective.md) — related
 - [Both the KimposedTT and KinducedTT keyword-retrieval groups outperformed the SRR restudy and STT retrieval-practice groups on the delayed final test](keyword-retrieval-combination-beats-restudy-retrieval-l2.md) — related
 - [In the two-time testing condition, the STT retrieval-practice group did not significantly differ from the SRR restudy group on the delayed final test](two-time-retrieval-no-benefit-over-restudy-l2-vocabulary.md) — related

@@ -29,7 +29,7 @@ A pronunciation diagnostic assessment that uses the Rainbow passage, automatic s
 - **Rainbow passage with ASR transcription and segmental error rate (SER) as a pronunciation diagnostic instrument**: A diagnostic assessment instrument combining the Rainbow passage (adapted from Fairbanks, 1960, and validated for Korean pronunciation assessment by Yang, 2020) with ASR speech-to-text transcription. The study "combined Penkhae's (2020) focus on problematic sounds with Yang's (2020) simplified rubric", narrowing the focus from whole words to commonly mispronounced sounds. Recordings are transcribed by Google Cloud speech to text, errors are categorized against a list of errors common to L1 Korean speakers, and a segmental error rate is computed over the passage's 131 syllables, enabling error diagnosis without subjective differences between raters. (Dillon et al. (2023))
 
 ### Claims
-- [ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced](../claims/asr-diagnostic-identification-pronunciation-errors.md) [+W]
+- [ASR transcripts flagged individual Korean learners' pronunciation errors, which the authors suggest could make ASR a diagnostic tool; errors with function words were most common](../claims/asr-diagnostic-identification-pronunciation-errors.md) [+W]
 - [An online word error rate checker correlates strongly with the study's segmental error rate measure, offering a quick pronunciation accuracy score](../claims/wer-tool-correlates-with-ser.md) [+W]
 
 ## Related Products and Programmes
@@ -68,7 +68,7 @@ A diagnostic assessment instrument combining the Rainbow passage (adapted from F
 
 ## Claims
 
-- [ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced](../claims/asr-diagnostic-identification-pronunciation-errors.md) [+W]
+- [ASR transcripts flagged individual Korean learners' pronunciation errors, which the authors suggest could make ASR a diagnostic tool; errors with function words were most common](../claims/asr-diagnostic-identification-pronunciation-errors.md) [+W]
 - [An online word error rate checker correlates strongly with the study's segmental error rate measure, offering a quick pronunciation accuracy score](../claims/wer-tool-correlates-with-ser.md) [+W]
 
 ## Related Elements

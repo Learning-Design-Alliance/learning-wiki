@@ -47,5 +47,4 @@ Scoping review in which two independent reviewers scored validity evidence for 2
 
 ## Related Claims
 - [Only 24 procedure-specific assessment tools exist across orthopaedic surgery, covering only trauma, sports medicine, spine, and upper extremity subspecialties](few-procedure-specific-tools-limited-subspecialties.md) — related
-- Validity-evidence patterns in orthopaedic surgery mirror those in general surgery and cardiothoracic reviews, with strong content evidence and weak response-process and consequences evidence — a narrower finding that bears on this claim
 - [Across the five validity domains, tools scored highest on content and very poorly on consequences, with 15 of 24 tools scoring 0 in the consequences domain](validity-domains-content-highest-consequences-lowest.md) — a narrower finding that bears on this claim

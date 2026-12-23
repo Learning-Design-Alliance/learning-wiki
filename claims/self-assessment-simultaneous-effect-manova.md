@@ -47,9 +47,7 @@ One-way MANOVA testing the joint effect on independence and writing competence; 
 ## Related Claims
 - [Self-assessment has a significant positive effect on seventh-grade EFL students' independence compared with conventional teacher assessment](self-assessment-significant-effect-student-independence-efl.md) — related
 - [Self-assessment has a significant positive effect on seventh-grade EFL students' writing competence compared with conventional teacher assessment](self-assessment-significant-effect-writing-competence-efl.md) — a narrower finding that bears on this claim
-- Learning method significantly influences conceptual understanding and learning independence simultaneously in physics learning — related
 - [The CEA learning model has a significant simultaneous effect on EFL students' speaking performance and feedback literacy](cea-simultaneous-effect-speaking-feedback-literacy.md) — related
 - [MANOVA shows a significant multivariate class effect favoring the video group on SPS and concept mastery combined](manova-significant-class-effect-sps-cm.md) — related
-- Learning method has a significant multivariate effect on the combined personal intelligence outcomes (interpersonal and intrapersonal) — related
 - [Problem-based learning together with problem-solving skills significantly influences students' scientific writing skills](pbl-and-problem-solving-influence-scientific-writing.md) — related
-- [Formative assessment produced a significant multivariate effect on EFL students' motivation at Time 3 but not at Time 2](fa-motivation-multivariate-effect-time3-not-time2.md) — related
+- [EFL students' self-reported motivation differed significantly between formative-assessment and conventional classes at Time 3 but not at Time 2](fa-motivation-multivariate-effect-time3-not-time2.md) — related

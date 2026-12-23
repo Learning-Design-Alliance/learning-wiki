@@ -47,4 +47,4 @@ Descriptive baseline data from the first questionnaire in the Practice habits se
 
 ## Related Claims
 - [Dental students' immediate post-injury performance knowledge, PEP knowledge, and needle-covering knowledge rose significantly from pre-test to post-test after an animated-video educational intervention, in one group with no comparison group](animated-video-improves-soi-knowledge-dental-students.md) — related
-- [Hybrid simulation with role-playing improves hand hygiene compliance and PPE use in medication administration among nursing students](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related
+- [Among nursing students, hand hygiene compliance and PPE use in medication administration rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related

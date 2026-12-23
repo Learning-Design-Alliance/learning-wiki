@@ -46,6 +46,5 @@ A randomized three-group experimental study (iCST n = 28, VR n = 29, iCST+VR n =
 
 
 ## Related Claims
-- This is reported as the first study to prove VR's effectiveness in increasing medical students' communication skills in cancer truth-telling — related
 - [Medical students' self-rated cancer truth-telling did not differ significantly between VR and in-person communication training over six months](vr-comparable-to-icst-truth-telling-perspectives.md) — reports the opposite
 - [Medical students' self-rated communication confidence rose over time after in-person, VR and combined training, with no significant differences between groups](confidence-improved-all-groups-no-differences.md) — related

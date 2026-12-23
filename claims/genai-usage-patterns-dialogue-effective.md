@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Case analysis assistance and Socratic dialogue simulation dominated GenAI usage, and dialogue-based interaction patterns were associated with better outcomes than passive use
-description: Case analysis assistance and Socratic dialogue simulation dominated GenAI usage, and dialogue-based interaction patterns were associated with better outcomes than passive use
+title: "Case analysis assistance and Socratic dialogue simulation were the most common GenAI uses in a property law course, and the author judged dialogue-based use more effective than passive use without testing it"
+description: "Case analysis assistance and Socratic dialogue simulation were the most common GenAI uses in a property law course, and the author judged dialogue-based use more effective than passive use without testing it"
 id: genai-usage-patterns-dialogue-effective
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Case analysis assistance and Socratic dialogue simulation dominated GenAI usage, and dialogue-based interaction patterns were associated with better outcomes than passive use
+# Case analysis assistance and Socratic dialogue simulation were the most common GenAI uses in a property law course, and the author judged dialogue-based use more effective than passive use without testing it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q1`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q1 i?` Case analysis help was the most frequent usage type (42%), followed by Socratic dialogue simulation (38%), legal writing feedback (28%), research assistance (19%), and concept clarification (15%). [→ Haifang Liu 2026](#haifang-liu-2026)
-`q1 i?` Efficient patterns incorporated dialogue interactions rather than passive analysis of AI output, suggesting engagement with GenAI as a learning partner matters more than using it as an answer resource. [→ Haifang Liu 2026 (2)](#haifang-liu-2026-2)
+`q1 i?` The author describes efficient patterns as those incorporating dialogue interactions rather than passive analysis of AI output, and suggests, without a statistical test, that engagement with GenAI as a learning partner matters more than using it as an answer resource. [→ Haifang Liu 2026 (2)](#haifang-liu-2026-2)
 
 ## Evidence
 

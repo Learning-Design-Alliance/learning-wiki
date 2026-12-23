@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Case-based learning does not produce a larger increase in self-reported theory-based knowledge usage than studying with theoretical models
-description: Case-based learning does not produce a larger increase in self-reported theory-based knowledge usage than studying with theoretical models
+title: "Pre-service teachers who studied with cases did not report a larger increase in theory-based knowledge usage than those who studied with theoretical models"
+description: "Pre-service teachers who studied with cases did not report a larger increase in theory-based knowledge usage than those who studied with theoretical models"
 id: no-group-difference-theory-usage-increase
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Case-based learning does not produce a larger increase in self-reported theory-based knowledge usage than studying with theoretical models
+# Pre-service teachers who studied with cases did not report a larger increase in theory-based knowledge usage than those who studied with theoretical models
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
@@ -47,7 +47,7 @@ Group-by-time interaction from the repeated-measures ANOVA on theory-based knowl
 
 ## Related Claims
 - [Neither intervention changes pre-service teachers' self-reported reliance on experience-based knowledge when analysing classroom situations](experience-based-knowledge-usage-unchanged.md) — related
-- [Both case-based and model-based interventions increase pre-service teachers' self-reported use of theory-based knowledge when analysing classroom situations](both-interventions-increase-theory-based-knowledge-usage.md) — related
+- [Pre-service teachers reported drawing more on theoretical knowledge when analysing classroom situations after either a case-based or a model-based intervention](both-interventions-increase-theory-based-knowledge-usage.md) — related
 - [The case-based intervention was perceived as connecting theory to practice more strongly than the model-based comparison intervention](case-intervention-higher-theory-practice-connection.md) — related
-- [Studying theoretical content with text-based cases yields a small advantage in productive scientific knowledge application over studying the same content with theoretical models](text-based-cases-small-advantage-knowledge-application.md) — related
+- [Pre-service teachers who studied theory with text-based cases scored slightly higher on applying scientific knowledge than a non-randomised group who studied it with theoretical models](text-based-cases-small-advantage-knowledge-application.md) — related
 - [Pre-service teachers studying with text-based cases report higher situational interest than those studying the same content with theoretical models](text-based-cases-higher-situational-interest.md) — related

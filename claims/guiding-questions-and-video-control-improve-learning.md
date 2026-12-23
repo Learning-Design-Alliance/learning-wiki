@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Guiding questions and student control over video movement improve learning outcomes and satisfaction
-description: Guiding questions and student control over video movement improve learning outcomes and satisfaction
+title: "In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied"
+description: "In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied"
 id: guiding-questions-and-video-control-improve-learning
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-15
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-12-05
 sources:
   - id: brame-cynthia-j-2016
     resource: "https://doi.org/10.1187/cbe.16-03-0125"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Guiding questions and student control over video movement improve learning outcomes and satisfaction
+# In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students provided with eight guiding questions while watching a video scored significantly higher on a later test than students watching without special instructions. [→ Brame Cynthia J 2016](#brame-cynthia-j-2016)

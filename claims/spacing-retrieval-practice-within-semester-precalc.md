@@ -45,9 +45,9 @@ Within-subjects ANOVA of final-exam proportion correct in a precalculus course f
 
 
 ## Related Claims
-- [The retention benefit of additional retrieval practice is time-limited: it improves within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
+- [Among students who went on to calculus, extra retrieval practice improved within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
 - [Precalculus knowledge declines substantially between the end of a precalculus course and the start of a calculus course four weeks later](precalc-knowledge-loss-across-semester-break.md) — related
-- [Increasing the spacing of retrieval practice improves across-semester retention of precalculus knowledge measured at the start of a subsequent calculus course](spacing-retrieval-practice-across-semester-precalc.md) — related
+- [Increasing the spacing of retrieval practice improves retention of precalculus knowledge across the final exam and a test at the start of a calculus course four weeks later](spacing-retrieval-practice-across-semester-precalc.md) — related
 - [Spaced quizzing increases end-of-semester retention of calculus learning objectives relative to massed quizzing](spacing-increases-calculus-retention.md) — related
 - [Spaced recall quizzing significantly improves overall post-test performance on fundamental mathematics, with no significant difference on the exam covering current material](spaced-recall-improves-posttest-without-harming-new-learning.md) — related
 - [Quiz-only testing with open-ended questions produced a modest but statistically significant increase in recall accuracy across spaced sessions](quiz-only-modest-recall-increase.md) — related

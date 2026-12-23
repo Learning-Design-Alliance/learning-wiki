@@ -47,6 +47,4 @@ Problems in the article itself, found on checking this page against it: The abst
 ## Related Claims
 - [VR-EBTM produced greater improvement in composite shooting accuracy than the comparator over four weeks](vr-ebtm-improves-shooting-accuracy-short-term.md) — related
 - [All five tactical indices favoured VR-EBTM over the comparator after four weeks](vr-ebtm-improves-tactical-indices.md) — related
-- Expert domain ratings of the VR-EBTM application content ranged from 94% to 97% (mean 95.5%) — related
-- Adolescent athletes rated the VR-EBTM application usable, with SUS scores reported as (89.70 / 84.20) out of 100 — related
 - [Injured tennis players given VR-based rehabilitation reached higher dynamic balance scores after 8 weeks than players given conventional rehabilitation](vr-rehab-higher-dynamic-balance-improvement-tennis.md) — related

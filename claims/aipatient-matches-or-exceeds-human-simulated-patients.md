@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a paired crossover study, the AIPatient GenAI system matched or exceeded human-simulated patients on emotional realism, technical reliability, and clinical reasoning support
-description: In a paired crossover study, the AIPatient GenAI system matched or exceeded human-simulated patients on emotional realism, technical reliability, and clinical reasoning support
+title: "In a paired crossover study, medical students rated the AIPatient GenAI system higher than human-simulated patients on emotional realism, technical reliability, and support for clinical reasoning"
+description: "In a paired crossover study, medical students rated the AIPatient GenAI system higher than human-simulated patients on emotional realism, technical reliability, and support for clinical reasoning"
 id: aipatient-matches-or-exceeds-human-simulated-patients
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# In a paired crossover study, the AIPatient GenAI system matched or exceeded human-simulated patients on emotional realism, technical reliability, and clinical reasoning support
+# In a paired crossover study, medical students rated the AIPatient GenAI system higher than human-simulated patients on emotional realism, technical reliability, and support for clinical reasoning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` AIPatient scored significantly higher than H-SPs on emotional realism (4.37 vs 3.74, P<.01), technical reliability (4.39 vs 3.79, P<.01), and improving clinical reasoning skills (4.41 vs 3.97, P<.05). [→ Jiang Juming 2026](#jiang-juming-2026)
+`q2 i?` On a 5-point questionnaire, students rated AIPatient significantly higher than H-SPs on emotional realism (4.37 vs 3.74, P<.01), technical reliability (4.39 vs 3.79, P<.01), and perceived improvement of clinical reasoning skills (4.41 vs 3.97, P<.05). [→ Jiang Juming 2026](#jiang-juming-2026)
 
 ## Evidence
 

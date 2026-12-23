@@ -46,5 +46,5 @@ Anecdotal classroom observations, not a measured comparison: the author observed
 
 ## Related Claims
 - [Post-lab quiz scores showed no statistically significant difference between Maximally Scaffolded and Reduced Scaffolding groups in an undergraduate electronics lab](no-significant-difference-ms-rs-postlab-quiz.md) — related
-- [Students' documented modeling completeness varied across three lab activities with differing degrees of scaffolding, with more scaffolded activities resulting in more thorough engagement with the modeling process](scaffolding-levels-affect-documented-modeling-completeness.md) — related
+- [Documented completion of a modeling cycle varied across three lab activities with differing scaffolding (74%, 53% and 68%), and in the least scaffolded one no student iterated on their model](scaffolding-levels-affect-documented-modeling-completeness.md) — related
 - [Pre-lab prediction work improves the lab experience and cooperative groups reduce frustration](pre-lab-prediction-improves-lab-experience.md) — related

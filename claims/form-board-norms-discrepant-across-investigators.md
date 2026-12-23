@@ -46,6 +46,3 @@ Comparison of the author's norms with Goddard's and Sylvester's published norms 
 
 
 ## Related Claims
-- Psycho-motor capacity as measured by the form board increases at every age from two to seventeen — related
-- The fairest single index of form-board psycho-motor efficiency is the best record in three trials — related
-- Psycho-motor capacity varies with grade of intelligence, with epileptic children responding most slowly — related

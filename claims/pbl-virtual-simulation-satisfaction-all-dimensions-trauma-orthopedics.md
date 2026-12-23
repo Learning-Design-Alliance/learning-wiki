@@ -77,7 +77,6 @@ Dimension-level teaching satisfaction results in the same assessor-blinded RCT o
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — related
 - [Nursing students using the NSTIS-based simulation rated overall classroom teaching effectiveness higher than students using printed materials](nstis-higher-teaching-effect-questionnaire-total.md) — related
 - [NSTIS students reported significantly higher learning outcomes on enhancing learning interest and satisfying the need for relevant case information](nstis-higher-learning-interest-and-case-information.md) — related
-- Students in the experimental group reported high satisfaction with the BOPPPS-based “One Case to the End” reform — related
 - [Flipped classroom students reported higher satisfaction with the teaching model and course duration and higher learning interest](flipped-classroom-satisfaction-interest-gains.md) — related
 - [Students in the 3D+CBL group rated the teaching higher than the CBL group on hip fundamentals, diagnostic and treatment-planning ability, interest, willingness to communicate, and satisfaction](3d-cbl-higher-questionnaire-ratings-ddh.md) — related
 - [Teaching satisfaction did not differ significantly between O2O/PBL and LBT trainees across five surveyed aspects](o2o-pbl-teaching-satisfaction-no-difference-nephrology.md) — reports the opposite
@@ -91,7 +90,6 @@ Dimension-level teaching satisfaction results in the same assessor-blinded RCT o
 - [Interns rated the BOPPPS model higher than traditional teaching on course satisfaction, student–teacher interaction, and four self-evaluated abilities](boppps-higher-questionnaire-ratings-thoracic-surgery.md) — related
 - [93.4% of hybrid BOPPPS trainees reported improved case analysis ability versus 79.8% under traditional teaching](boppps-gyn-case-analysis-satisfaction.md) — related
 - [Students taught with BOPPPS plus virtual simulation reported higher learning-method and learning-emotion engagement than traditionally taught students](boppps-virtual-simulation-higher-ses-method-emotion.md) — related
-- [Student satisfaction with the metaverse virtual reality course reached 88.46%, with 100% approval of improved control over learning time and location and comfort lowest at 69.23%](metaverse-emergency-training-student-satisfaction-88.md) — related
 - [Students taught under the BPNN-based industry–education integration model reported higher satisfaction with the model than control-group students](bpnn-integration-user-satisfaction-gain.md) — related
 - [Students and instructors in the experimental groups reported higher satisfaction with the digital learning environment across all four subscales than control-group participants](experimental-hybrid-group-higher-digital-environment-satisfaction.md) — related
 - [Questionnaire satisfaction was higher in experimental group 2 than in experimental group 1, and higher in experimental group 1 than in the control group, across the five questionnaire items](satisfaction-exp2-exp1-control-ordering.md) — related

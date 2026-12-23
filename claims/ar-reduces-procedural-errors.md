@@ -99,5 +99,5 @@ Parallel RCT (n=40 medical students) across 10 ex vivo laparoscopic cholecystect
 - [AR telestration reduces total laparoscopic training time by about 30% compared with verbal guidance only in novices](ar-telestration-faster-laparoscopic-training.md) — related
 - [AR telestration reduces error rates and raises scored points across laparoscopic training tasks compared with verbal guidance only](ar-telestration-reduces-training-errors.md) — a narrower finding that bears on this claim
 - [AR telestration guidance increases achievement of the critical view of safety and successful completion within the 90-minute limit despite more difficult livers](isurgeon-cvs-and-successful-completion.md) — related
-- [AR telestration guidance reduces intraoperative complications in novice-performed laparoscopic cholecystectomies compared with verbal-only guidance](isurgeon-fewer-complications.md) — related
+- [AR telestration guidance reduces intraoperative complications when novices perform laparoscopic cholecystectomies on ex vivo porcine livers, compared with verbal-only guidance](isurgeon-fewer-complications.md) — related
 - [AR telestration guidance (iSurgeon) yields higher cumulative global and task-specific OSATS and GOALS scores than verbal-only guidance across ten repeated laparoscopic cholecystectomies](isurgeon-telestration-higher-osats-goals-scores.md) — related

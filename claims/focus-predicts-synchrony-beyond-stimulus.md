@@ -47,6 +47,4 @@ Multiple regression analyses assessed TI against individual variables with teach
 
 ## Related Claims
 - [Group affinity and empathy each predict student-to-group synchrony independently of teaching style](affinity-empathy-predict-synchrony.md) — related
-- Day-by-day student ratings and group synchrony were not correlated — related
-- Student-to-group synchrony correlates strongly with post-semester teaching-style ratings (r = .61) — reports the opposite
 - [Teaching style significantly affects both student ratings and brain-to-brain synchrony, with videos and discussions preferred over lectures and reading aloud](teaching-style-affects-brain-synchrony-and-ratings.md) — related

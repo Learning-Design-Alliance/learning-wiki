@@ -47,7 +47,7 @@ Peer-reviewed experimental study in Studies in Second Language Acquisition. The 
 
 ## Related Claims
 - [The study's objective was to determine empirically whether feedback can help learners learn abstract constraints on an overgeneral rule, not merely surface forms.](feedback-abstract-constraints-overgeneral-rule-objective.md) — possibly the same claim (merge candidate)
-- [Metalinguistic feedback outperforms recasts on the immediate post-test, but the two do not differ significantly on the delayed post-test](metalinguistic-beats-recasts-immediate-not-delayed.md) — a narrower finding that bears on this claim
+- [In a study of four intact EFL classes, the class given metalinguistic feedback outscored the class given recasts on an immediate wh-question grammaticality test, but not significantly on the delayed test](metalinguistic-beats-recasts-immediate-not-delayed.md) — a narrower finding that bears on this claim
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [Metalinguistic feedback's gains on wh-question performance decline over a ten-day delay while recast gains hold, leaving the two no different](recasts-more-enduring-than-metalinguistic-feedback.md) — related
 - [Successes of form-focused manipulation of input in adult L2 are illusory with respect to linguistic competence, affecting only performance](form-focused-input-manipulation-illusory-for-competence.md) — related

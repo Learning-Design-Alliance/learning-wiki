@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Most experimental-group students (61%) showed evidence of reflection in their portfolio writing"
-description: "Most experimental-group students (61%) showed evidence of reflection in their portfolio writing"
+title: "Similar shares of students in the CLIL class (61%) and the textbook class (57%) showed evidence of reflection in their portfolio writing"
+description: "Similar shares of students in the CLIL class (61%) and the textbook class (57%) showed evidence of reflection in their portfolio writing"
 id: portfolio-reflection-61-percent-experimental
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-12-22
 sources:
   - id: oliva-parera-2015
     resource: "https://doi.org/10.26817/16925777.269"
@@ -21,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Most experimental-group students (61%) showed evidence of reflection in their portfolio writing
+# Similar shares of students in the CLIL class (61%) and the textbook class (57%) showed evidence of reflection in their portfolio writing
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` For the criterion 'student reflects on his/her learning', most experimental-group students (61%) showed evidence of reflection in their writing. [→ Oliva Parera 2015](#oliva-parera-2015)
+`q2 i?` For the criterion 'student reflects on his/her learning', 61% of experimental-group students and 57% of control-group students showed evidence of reflection in their writing. [→ Oliva Parera 2015](#oliva-parera-2015)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Oliva Parera, P. M., & Núñez Delgado, M. P. (2015). An Approach to Integration
 
 `q2 · i?` · `causal · r1`
 
-Results of the portfolio analysis for the experimental group; reflection evidence was collected from assessment needs, linguistic bibliography, and long- and short-term learning goals sections of the portfolios. Descriptive percentage only.
+Results of the portfolio analysis: 61% of the experimental group and 57% of the control group showed reflection; for the experimental group the evidence was collected from assessment needs, linguistic bibliography, and long- and short-term learning goals sections of the portfolios. Descriptive percentages only.
 
 > "In terms of “student reflects on his/her learning” (see rubric- section b), the results show the following: most students (61%) show evidence of reflection in their writing."
 
@@ -47,6 +46,5 @@ Results of the portfolio analysis for the experimental group; reflection evidenc
 
 ## Related Claims
 - [Portfolio analysis showed 85% of experimental-group students completed all portfolio parts versus 57% of control-group students](portfolio-completion-85-versus-57.md) — related
-- Review-reported studies: writing portfolios were valued for improving writing and reflection and reported to reduce EFL learners' test anxiety — a broader claim this one bears on
 - [Collaborative analytics-supported reflective assessment helps PSTs develop collaborative inquiry competencies for community knowledge advancement in a knowledge building course](collab-analytics-reflective-assessment-developed-pst-collaborative-inquiry-competencies.md) — related
 - [E-portfolio content analysis shows groups addressed conceptualisation, practicality, and knowledge application in CBR](eportfolios-show-conceptualisation-practicality-application.md) — related

@@ -304,15 +304,7 @@ actions:
     source:
       anchor: Sequence and conditional policy
       quote: Teams meet in scheduled rounds. A duty team officiates, scores and keeps season records
-    evidence:
-    - claim: team-management-plan-perception
-      marker: ~M
-      anchor: Sequence and conditional policy
-      contrast: descriptive
-      scope:
-        slot: setting
-        in:
-        - online-instructor-led
+    evidence: []
     next_observation: Keep a visible results table and a simple written record of who did which duty.
   hold-culminating-event-and-followup:
     status: untested

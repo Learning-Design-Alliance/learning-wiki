@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students struggle to distinguish the excluded region from the region of interest, and tutorial scaffolding improved this understanding
-description: Students struggle to distinguish the excluded region from the region of interest, and tutorial scaffolding improved this understanding
+title: "Interviewed physics students struggled to tell the excluded region from the region of interest, and distinguished them after working through tutorial scaffolding"
+description: "Interviewed physics students struggled to tell the excluded region from the region of interest, and distinguished them after working through tutorial scaffolding"
 id: excluded-region-difficulty-tutorial-support
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Students struggle to distinguish the excluded region from the region of interest, and tutorial scaffolding improved this understanding
+# Interviewed physics students struggled to tell the excluded region from the region of interest, and distinguished them after working through tutorial scaffolding
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r3` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Interviewed students often could not distinguish the excluded region, where image charges must be placed, from the region of interest where potential is calculated. [→ Kashyap 2026](#kashyap-2026)
-`q2 i?` After working through tutorial problems labeling the two regions and reflecting on hypothetical-student dialogues, students demonstrated improved understanding. [→ Kashyap 2026 (2)](#kashyap-2026-2)
+`q2 i?` After working through tutorial problems labeling the two regions and reflecting on hypothetical-student dialogues, interviewed students distinguished the two regions more clearly; there was no comparison group. [→ Kashyap 2026 (2)](#kashyap-2026-2)
 
 ## Evidence
 
@@ -65,5 +65,5 @@ Interview evidence after tutorial revision: two figures asking students to label
 
 ## Related Claims
 - [Upper-level students commonly fail to recognize when Laplace's equation applies, often selecting configurations with charge in the region of interest, and tutorial dialogues and checkpoints addressing this improved later interview performance](difficulty-recognizing-laplace-equation-applicability.md) — related
-- [Additional scaffolding on a twelve-fold symmetry problem in the tutorial improved interviewed students' performance on the six-fold symmetry posttest problem](twelve-fold-scaffolding-improved-six-fold-posttest.md) — related
+- [Interviewed students did better on a six-fold symmetry problem after a tutorial with a scaffolded twelve-fold problem, but the class given that version did no better than an earlier class without it](twelve-fold-scaffolding-improved-six-fold-posttest.md) — related
 - [A guided inquiry-based tutorial on Laplace's equation improved upper-level E&M students' ability to recognize when the equation applies and to solve such problems after lecture-based instruction](laplace-tutorial-improves-recognition-and-solving.md) — related

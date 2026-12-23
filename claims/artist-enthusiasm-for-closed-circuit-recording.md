@@ -45,5 +45,3 @@ The article reports artist reactions to the closed circuit video recording metho
 
 
 ## Related Claims
-- Visual presentation, especially motion pictures, dispenses largely with the teacher's personal influence and the group's social interaction — related
-- Naval trainees generally liked television instruction, with over half the comments being favorable. — related

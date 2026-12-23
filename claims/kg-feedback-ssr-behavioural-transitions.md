@@ -64,7 +64,7 @@ The same lag sequential analysis applied to control groups' transcripts: "In con
 
 
 ## Related Claims
-- [Knowledge graph-based automated assessment and feedback improved college students' group performance on posttests and group artefacts in online collaborative learning](kg-feedback-group-performance-posttest-artefacts.md) — related
-- [Knowledge graph-based automated assessment and feedback promoted knowledge elaboration in online collaborative learning](kg-feedback-knowledge-elaboration.md) — related
+- [College student groups given knowledge graph-based automated assessment and feedback scored higher on posttests and group artefacts than groups without it in online collaborative learning](kg-feedback-group-performance-posttest-artefacts.md) — related
+- [Groups given knowledge graph-based automated assessment and feedback showed greater knowledge elaboration in their online discussions than groups without it](kg-feedback-knowledge-elaboration.md) — related
 - [Transitions among higher-order collaborative behaviors were observed from pre-test to post-test after role design in human-GAI collaboration, among 58 students in 16 teams with no comparison group](role-design-facilitates-higher-order-behavior-transitions.md) — related
 - [Students perceived the knowledge graph-based assessment and feedback approach as improving group performance, promoting knowledge elaboration, and facilitating socially shared regulation](kg-feedback-student-perceptions.md) — a broader claim this one bears on

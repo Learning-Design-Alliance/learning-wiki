@@ -45,7 +45,6 @@ Hayes Model 7 first-stage moderated mediation on the A/B subsample (n = 273, G =
 
 
 ## Related Claims
-- [AI and dose-matched human process feedback show no average difference in metacognitive regulation, though the trial was underpowered so equivalence is not inferable](ai-human-feedback-no-average-difference-metacognition.md) — related
+- [AI and dose-matched human process feedback show no average difference in self-reported metacognitive regulation, though the trial was underpowered so equivalence is not inferable](ai-human-feedback-no-average-difference-metacognition.md) — related
 - [The serial indirect effect of AI literacy on continued use is weaker at higher levels of AI anxiety (moderated mediation)](moderated-mediation-anxiety-serial-path.md) — related
-- AI usage pressure attenuates the indirect association of course development satisfaction with psychological adjustment through AI proficiency (moderated mediation index = −0.051) — related
 - [The indirect association through social motivation is model-dependent: negative in the unconditional model but positive and attenuating with higher perceived AI literacy in the moderated model](social-motivation-model-dependent-indirect-pathway.md) — related

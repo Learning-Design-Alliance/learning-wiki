@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The jigsaw method produced significantly higher learning scores than both flipped classroom and lecture-based teaching in nursing students
-description: The jigsaw method produced significantly higher learning scores than both flipped classroom and lecture-based teaching in nursing students
+title: "Nursing students in a jigsaw cohort scored significantly higher on a learning posttest than cohorts taught by flipped classroom or lecture"
+description: "Nursing students in a jigsaw cohort scored significantly higher on a learning posttest than cohorts taught by flipped classroom or lecture"
 id: jigsaw-higher-learning-scores-than-fc-and-lbt
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The jigsaw method produced significantly higher learning scores than both flipped classroom and lecture-based teaching in nursing students
+# Nursing students in a jigsaw cohort scored significantly higher on a learning posttest than cohorts taught by flipped classroom or lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Nursing students taught with the jigsaw method scored significantly higher on a 20-item MCQ learning posttest than students taught with flipped classroom or lecture-based teaching (p = 0.004, eta squared = 0.09). [→ Khodadadeh Alireza 2025](#khodadadeh-alireza-2025)
+`q2 i2` Nursing students taught with the jigsaw method scored significantly higher on a 20-item MCQ learning posttest than students taught with flipped classroom or lecture-based teaching (p = 0.045 and p = 0.006, Bonferroni; three-group ANOVA p = 0.004, eta squared = 0.09). [→ Khodadadeh Alireza 2025](#khodadadeh-alireza-2025)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Khodadadeh Alireza, Rivaz Mozhgan, Torabizadeh Camellia. (2025). The effects of 
 
 `q2 · i2` · `causal · r2`
 
-Quasi-experimental posttest study of 111 nursing students allocated to flipped classroom (n = 35), jigsaw (n = 43), or lecture (n = 34) over four sessions. ANOVA gave learning means of 12.23, 14.00, and 11.73 with "significantly higher learning scores (p < 0.05)" and eta squared 0.09.
+Quasi-experimental posttest study of 111 nursing students in three semester cohorts, each cohort allocated to one method: flipped classroom (n = 35), jigsaw (n = 43), or lecture (n = 34), over four sessions. ANOVA gave learning means of 12.23, 14.00, and 11.73 with "significantly higher learning scores (p < 0.05)" and eta squared 0.09.
 
 > "Compared with the other two methods, the jigsaw method resulted in significantly higher learning scores (p < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: Levene F = 4.02 with p = 0.21 is not possible for three groups of this size, group sizes sum to 112 against a stated 111, and the flipped-lecture mean difference is printed as 0.63 where the means give 0.50. The conclusions do not turn on these.
 
 ## Related Claims
 - [No statistically significant difference in retention of course content among flipped classroom, jigsaw, and lecture groups six weeks after the intervention](no-retention-difference-three-methods.md) — related

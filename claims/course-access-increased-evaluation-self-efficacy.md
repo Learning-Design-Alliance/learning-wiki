@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Course access significantly increased evaluation self-efficacy, with GPT access alone showing a marginal, non-significant effect
-description: Course access significantly increased evaluation self-efficacy, with GPT access alone showing a marginal, non-significant effect
+title: "Course access significantly increased evaluation self-efficacy; the overall effect of GPT access was marginally non-significant, and an interaction qualified both"
+description: "Course access significantly increased evaluation self-efficacy; the overall effect of GPT access was marginally non-significant, and an interaction qualified both"
 id: course-access-increased-evaluation-self-efficacy
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Course access significantly increased evaluation self-efficacy, with GPT access alone showing a marginal, non-significant effect
+# Course access significantly increased evaluation self-efficacy; the overall effect of GPT access was marginally non-significant, and an interaction qualified both
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium

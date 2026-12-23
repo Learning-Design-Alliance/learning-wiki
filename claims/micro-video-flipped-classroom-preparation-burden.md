@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The micro-video flipped classroom model imposes substantially increased preparation time and pressure on both teachers and students
-description: The micro-video flipped classroom model imposes substantially increased preparation time and pressure on both teachers and students
+title: "The authors report that the micro-video flipped classroom demands more preparation time from teachers and students and puts them under more pressure (not measured)"
+description: "The authors report that the micro-video flipped classroom demands more preparation time from teachers and students and puts them under more pressure (not measured)"
 id: micro-video-flipped-classroom-preparation-burden
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# The micro-video flipped classroom model imposes substantially increased preparation time and pressure on both teachers and students
+# The authors report that the micro-video flipped classroom demands more preparation time from teachers and students and puts them under more pressure (not measured)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
@@ -44,7 +44,6 @@ Authors' interpretation in the Discussion, not a tested result: designing and re
 
 ## Related Claims
 - [Teachers invested far more preparation time in the flipped classroom than in lecture-based learning](teacher-time-investment-flipped-higher.md) — a narrower finding that bears on this claim
-- [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
 - [Students reported implementation challenges with flipped learning: technical difficulties, workload, and deadlines](fl-implementation-challenges-technical-workload-deadlines.md) — related
 - [Students reported higher pre-class burden with FC+CBL but no increase in in-class pressure relative to LBC](fc-cbl-pre-class-burden-not-in-class-pressure.md) — related
-- [Pre-class self-study in the inverted classroom increased the learning burden for a substantial minority of students](inverted-classroom-increased-learning-burden.md) — related
+- [A substantial minority of inverted-classroom students (39 of 98) reported that self-study before class increased their learning burden](inverted-classroom-increased-learning-burden.md) — related

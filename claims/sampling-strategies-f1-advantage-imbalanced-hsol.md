@@ -46,5 +46,3 @@ Full-dataset fine-tuning results on the imbalanced HSOL dataset (Table 1, §5.1)
 
 ## Related Claims
 - [In full-dataset fine-tuning, the proposed difficulty-based sampling strategies, especially PMD, achieve top performance on multiple datasets for both BERT and RoBERTa](pmd-top-performance-full-dataset.md) — related
-- Dataset difficulty moderates the benefit of difficulty-based sampling: performance differences are more pronounced on challenging datasets like SST-5 and XNLI than on easier ones — reports the opposite
-- In few-shot fine-tuning with 64 instances, most proposed sampling strategies outperform both baselines on SST-2 and SST-5 except E2D, indicating hard examples are particularly important in few-shot learning — related

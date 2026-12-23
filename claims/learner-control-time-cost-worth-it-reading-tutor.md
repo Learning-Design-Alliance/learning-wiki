@@ -8,19 +8,19 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-12
 evidence_strength: weak
-newest_evidence: 2006
+newest_evidence: 2007
 sources:
   - id: beck-2006
-    resource: "https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22"
-    title: "Beck, J. (2006). Does learner control affect learning? https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22"
+    resource: "https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf"
+    title: "Beck, J. (2007). Does learner control affect learning? https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf"
     author: Beck, J.
     q: 1
     i: "?"
     kind: associational
     rigour: 2
   - id: beck-2006-2
-    resource: "https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22"
-    title: "Beck, J. (2006). Does learner control affect learning? https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22"
+    resource: "https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf"
+    title: "Beck, J. (2007). Does learner control affect learning? https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf"
     author: Beck, J.
     q: 1
     i: "?"
@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q1`
-> **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Weighting tutor-chosen reading at 80% effectiveness yields 2845 comparable hours, fewer than the 3053 hours students actually spent reading, so choice is worth the time cost. [→ Beck 2006](#beck-2006)
@@ -42,7 +42,7 @@ sources:
 
 ### Beck 2006
 
-Beck, J. (2006). Does learner control affect learning? https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22
+Beck, J. (2007). Does learner control affect learning? https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf
 
 `q1 · i?` · `associational · r2`
 
@@ -52,7 +52,7 @@ The authors' simple time-cost model combining the log-data time totals with the 
 
 ### Beck 2006 (2)
 
-Beck, J. (2006). Does learner control affect learning? https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22
+Beck, J. (2007). Does learner control affect learning? https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf
 
 `q1 · i?` · `associational · r2`
 

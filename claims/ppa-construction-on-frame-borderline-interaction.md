@@ -42,8 +42,8 @@ Mixed ANOVA result for the construction-on-the-frame reproduction type in the pr
 > "However, a borderline significant time × group interaction was found (F(1,46) = 3.54, p = 0.066, η2p = 0.071), indicating a trend in which improvements were predominantly driven by the experimental group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The BVMT-R memory results (eta squared 0.937, g = 5.14, exactly zero change in every control child) are called implausible by the authors themselves; no claim rests on them, except that the ANCOVA claim's 'every outcome' includes them.
 
 ## Related Claims
 - [PPA program improved RCFT copy score (visuospatial organization/planning) relative to control](ppa-improved-rcft-copy-planning.md) — related
-- [PPA program produced favorable pre-to-post changes in mathematical, linguistic, and social competence (school readiness)](ppa-school-readiness-domain-gains.md) — related
+- [PPA program produced larger pre-to-post gains than regular physical education in curriculum-based mathematical and linguistic scores and in teacher-rated social competence (school readiness)](ppa-school-readiness-domain-gains.md) — related

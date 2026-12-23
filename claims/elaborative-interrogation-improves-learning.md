@@ -126,7 +126,6 @@ Open questions for future enrichment: effect sizes relative to other learning te
 - [Low reading-group first graders read far fewer words than high-group peers, limiting elaboration](low-group-first-graders-read-few-words.md) — related
 - [The quality of elaborative-interrogation answers had little effect on retention; even failed or inadequate why-answers facilitated learning relative to reading](response-quality-little-effect-on-elaborative-interrogation-retention.md) — a narrower finding that bears on this claim
 - [Answering history explanation questions often requires causal inferences because causal relationships are frequently left implicit in textbooks](causal-links-implicit-in-history-textbooks.md) — related
-- [Instructor-scripted self-explanation prompts have limitations, motivating computer-generated prompts](computer-generated-self-explanation-prompts-recommendation.md) — related
 - [Existing theoretical accounts attributing the testing effect to enhanced semantic elaboration receive limited support](limited-support-semantic-elaboration-testing-accounts.md) — related
 - [Self-explanation prompting is potentially effective across a range of instructional conditions](self-explanation-effective-across-instructional-conditions.md) — related
 - [Elaborative interrogation improved true/false test performance in an introductory biology course context](elaborative-interrogation-biology-course-context.md) — a narrower finding that bears on this claim
@@ -136,7 +135,6 @@ Open questions for future enrichment: effect sizes relative to other learning te
 - [Self-explanation promotes transfer of general patterns but can reduce recall of details and cause overgeneralization](self-explanation-improves-transfer-reduces-detail-recall.md) — related
 - [Active processing of instructional explanation prompts increase coverage of main content items](active-processing-prompts-increase-main-content-coverage.md) — related
 - [Training seventh graders to elaborate produced better long-term recall than questions stimulating elaboration, and the training transferred to new passages](trained-elaboration-beats-question-stimulated-elaboration.md) — related
-- Generating a good question for a topic strongly predicts answering the matching test item correctly — related
 - [Elaborative-interrogation learning gains are durable, with performance maintained up to six months after study](durable-elaborative-interrogation-gains-six-months.md) — a narrower finding that bears on this claim
 - [Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) — related
 - [Elaborative interrogation produced greater pretest-to-posttest gains on items about common misbeliefs than reading control in Experiment 2](elaborative-interrogation-improves-misbelief-items-pretest-posttest.md) — a narrower finding that bears on this claim
@@ -144,10 +142,9 @@ Open questions for future enrichment: effect sizes relative to other learning te
 - [Receiving elaborate explanations benefits learning only when the receiver can apply the explanation in a related task](receiving-explanations-effective-when-applicable.md) — related
 - [Bilinguals may have a specific advantage in transferring understanding of novel symbolic rules to new contexts](bilingual-transfer-novel-symbolic-rules.md) — related
 - [Question-asking practice does not increase prompted question generation on a novel-animal task, nor the content categories of those questions](no-transfer-to-prompted-question-generation.md) — related
-- An AP Chemistry learnersourcing crossover design comparing student-written explanations with answer-only practice produced no substantiated results because the posttest was never assigned — related
 - [Building Understanding towards an Answer Mode: consonant, elaborative discussion of abstract physics concepts prior to answering](building-understanding-mode-elaborative-abstract.md) — related
 - [Students who include more elaborations in their instructional explanations learn better](elaborations-in-explanations-predict-learning.md) — related
-- [Quality of prompt elaboration has a positive, large effect on argumentation competence after the intervention (Study 1, experimental condition).](prompt-elaboration-quality-large-effect-posttest.md) — related
+- [Students who elaborated on the prompts better had higher argumentation competence after the intervention (Study 1, experimental condition, η² = 0.24)](prompt-elaboration-quality-large-effect-posttest.md) — related
 - [Strategy training produced significantly greater gains in elaborating the main ideas of the text](bielaczyc-1995-main-idea-elaboration-gains.md) — a narrower finding that bears on this claim
 - [Both trained and control groups significantly increased example elaborations focused on the main lesson topic](bielaczyc-1995-topic-focused-example-elaborations-increase.md) — a narrower finding that bears on this claim
 - [Content-free prompting to self-explain produced larger learning gains for eighth graders reading a circulatory-system passage](content-free-prompted-self-explanation-gains-eighth-graders.md) — a narrower finding that bears on this claim

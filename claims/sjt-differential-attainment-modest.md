@@ -68,4 +68,3 @@ Citing a book-chapter review (Oostrom, De Soete & Lievens), the article asserts 
 - [Differences between gateway and SEMED students are smaller at graduation than on entry, providing modest evidence that gateway courses help students realise greater academic potential](gateway-exit-gap-smaller-than-entry.md) — related
 - [The UKFPO SJT is reliable and adds validity over the EPM in predicting Foundation Programme completion](ukfpo-sjt-validity-over-epm.md) — related
 - [Students attending fee-paying schools performed significantly more weakly on EPM decile, EPM total and UKFPO total, but not the SJT, than those attending other school types](fee-paying-schools-weaker-epm-ukfpo-not-sjt.md) — related
-- Female sex, white ethnicity, and higher UKCAT scores are significant predictors of FPAS SJT score among graduate entrants — related

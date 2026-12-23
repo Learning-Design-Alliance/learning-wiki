@@ -48,4 +48,3 @@ Descriptive analysis of SJT score distributions among the 402 participants (186 
 ## Related Claims
 - [An Integrity SJT combining inductive and deductive development approaches shows convergent validity with integrity-related measures and discriminant validity with self-efficacy in prospective medical school applicants](integrity-sjt-convergent-discriminant-validity.md) — related
 - [Novice-based scoring keys are comparable to expert-based keys for the Integrity SJT](novice-expert-scoring-key-comparability.md) — related
-- Relative SJT scores are not symmetrically distributed but cluster in the high range above 0.6 — related

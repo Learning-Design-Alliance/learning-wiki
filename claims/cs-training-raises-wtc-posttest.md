@@ -47,7 +47,6 @@ Quasi-experiment with 8 intact pre-intermediate classes (experimental N = 58, co
 ## Related Claims
 - [Control-group learners showed no statistically significant change in Willingness to Communicate from pre-test to post-test](control-group-wtc-unchanged.md) — related
 - [Experimental-group learners became significantly more willing to communicate after receiving communication strategy training](experimental-group-wtc-gain.md) — related
-- Before treatment, experimental and control groups did not differ significantly in Willingness to Communicate — related
 - [Group dynamics-oriented instruction significantly improves Iranian EFL learners' willingness to communicate](gdoi-improves-wtc-iranian-efl.md) — related
 - [ESL learners' self-reported Willingness to Communicate scores rose from pre-test to post-test within the Debate and Philosophy Inquiry groups over a semester](debate-and-pi-increase-esl-wtc.md) — related
 - [Flipped classroom instruction increases Iranian eleventh-grade EFL students' willingness to communicate compared with traditional instruction](flipped-classroom-increases-efl-willingness-to-communicate.md) — related

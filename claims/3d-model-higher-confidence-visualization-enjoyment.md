@@ -70,9 +70,7 @@ Post-studying Likert reflection in the pilot trial. Visualization agreement was 
 - [Virtual dissection showed tendential benefit on muscle listing and 2D/3D reporting of anatomical structures, but not on listing vessels, nerves and bones](virtual-dissection-2d-3d-reporting-tendential-benefit.md) — related
 - [First-year osteopathy students report strongly positive perceptions of 3D-printed anatomy models' usefulness for review, viva preparation, independent learning, motivation, and viva performance, with only note-reduction rated neutrally](3dp-bones-survey-positive-perceptions-block-mode.md) — related
 - [The tactile, kinesthetic nature and take-home availability of 3D-printed bones increased students' engagement with class activities and unit content](3dp-bones-tactile-engagement-behavioral-theme.md) — related
-- Participants give positive feedback on AR visual and audio perception and on gesture and voice interaction — related
 - [Students reported that the 3D simulation improved their visualization and understanding of satellite motion](ejs-3d-simulation-improved-student-visualization.md) — related
-- Students were highly engaged with the 3D-printed height models and largely accepted them as a helpful learning tool — related
 - [The tactile sky models were well accepted by sighted students and teachers in outreach activities](tactile-models-accepted-sighted-students-teachers.md) — related
 - [Interactive photorealistic 3D visualization produces a significantly greater pre-to-post learning effect than flyover video across THA tasks](iv-greater-learning-effect-than-flyover-video.md) — related
 - [VR-based medical education with interactive 3D visualization enhances spatial comprehension of anatomy](vr-3d-visualization-enhances-anatomical-spatial-comprehension.md) — a broader claim this one bears on

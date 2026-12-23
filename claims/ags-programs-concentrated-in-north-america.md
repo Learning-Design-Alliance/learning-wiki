@@ -48,7 +48,6 @@ Descriptive mapping of program country of origin across WHO regions. The review 
 ## Related Claims
 - [Most academic global surgery programs are delivered in person, though hybrid and online formats are also present](ags-most-programs-delivered-in-person.md) — related
 - [There is no universally accepted core competency framework currently guiding academic global surgery programs, and this lack of standardization hampers evaluation of program scope, depth, and quality](ags-no-universal-core-competency-framework.md) — related
-- The evidence base on anatomy teacher profiles is geographically skewed toward the Americas and toward medicine, limiting generalizability — a broader claim this one bears on
 - [Research on generative AI in secondary STEM education is concentrated in the Global North, with 73% of affiliations and the United States accounting for 30% of publications](global-north-concentration-generative-ai-stem-research.md) — a broader claim this one bears on
 - [Adoption of Wikipedia assignments shows a global digital divide, concentrated in English-speaking countries](wikipedia-assignments-global-digital-divide.md) — a broader claim this one bears on
 - [School belonging research is geographically concentrated in WEIRD contexts, with entire world regions virtually absent from the evidence base](weird-concentration-school-belonging-research.md) — a broader claim this one bears on

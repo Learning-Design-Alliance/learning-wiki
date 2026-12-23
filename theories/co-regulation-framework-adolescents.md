@@ -38,7 +38,7 @@ Co-regulation is the supportive process between adults and youth through which s
 
 ### Claims
 
-- [Training SRAE facilitators significantly increased their self-reported knowledge of self-regulation](../claims/srae-co-regulation-training-increases-self-regulation-knowledge.md) [+W]
+- [SRAE facilitators rated their own knowledge of self-regulation higher after an initial training than before it](../claims/srae-co-regulation-training-increases-self-regulation-knowledge.md) [+W]
 
 ## Related Theories
 

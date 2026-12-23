@@ -43,7 +43,7 @@ Subjective questionnaire responses from students and teachers at both universiti
 > "Users identified 30 problems and after closer review and classification, we found the following seven unique problems: 1) There is no back to top page button. 2) Sometimes users face difficulty in finding required content."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed tables are unreliable: Table XX, given as the 10 teachers' difficulty ratings, repeats the 140 students' ratings in Table XV figure for figure, so the claim teachers-quiz-creation-difficult rests on the text only; Table IX counts more respondents (for example 83 students at U1) than the 72 reported; and r = 0.989 between two single Likert items is implausibly high.
 
 ## Related Claims
 - [Moodle lacks several navigational features identified as essential: back to top link, site map, proper help, powerful search, and shortcut keys](moodle-missing-navigational-features.md) — possibly the same claim (merge candidate)

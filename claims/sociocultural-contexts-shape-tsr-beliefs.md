@@ -67,5 +67,5 @@ Theoretical argument that stereotypes and a predominantly White teaching force m
 ## Related Claims
 - [Teachers are unlikely to build positive TSRs unless they believe relationship-building is their role](teacher-role-beliefs-drive-tsr-effort.md) — a broader claim this one bears on
 - [Teachers' subjective task values for TSRs—intrinsic, attainment, utility, and cost—shape their motivation to build relationships](teacher-values-shape-tsr-motivation.md) — related
-- [NCLB had negative effects on AI/AN education, including declines in Navajo students' standardized test scores of up to 50 percent over three years under scripted English-only programs](nclb-negative-effects-ai-an-students.md) — a narrower finding that bears on this claim
+- [A 2015 WestEd report attributes harm to AI/AN education to NCLB, citing research in which Navajo students' standardized test scores fell by as much as 50 percent over three years in highly scripted English programs](nclb-negative-effects-ai-an-students.md) — a narrower finding that bears on this claim
 - [Participation in STEM PLCs positively impacts teachers' understanding of or preparedness to teach content and attitudes toward teaching methods](stem-plc-teacher-knowledge-attitude-gains.md) — related

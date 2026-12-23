@@ -46,4 +46,3 @@ Motivation was measured with the 20-item German Language Learning Motivation Sca
 
 ## Related Claims
 - [University students in a blended learning German course showed significantly greater achievement gains than students in a traditional face-to-face course over 10 weeks](blended-learning-greater-german-achievement-gains.md) — related
-- Prospective teachers taught with an activity-based blended learning strategy reported significantly higher motivation than those taught with conventional blended learning — related

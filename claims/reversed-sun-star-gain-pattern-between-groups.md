@@ -45,5 +45,5 @@ Descriptive comparison of gains in the two-treatment pretest-posttest study (Tab
 
 
 ## Related Claims
-- [Planetarium immersion coincides with gains on daily motion of stars, while school-only 3D-model exercises coincide with gains on annual star trails](per-question-gain-differences-daily-vs-annual-star-motion.md) — reports the opposite
-- [A school learning module and a school-plus-planetarium sequence produce similarly limited overall learning gains on the AMoSS test](taste-similar-limited-learning-gains-both-treatments.md) — related
+- [Students who added a planetarium visit gained most on the daily motion of stars, while students taught only at school gained on annual star trails](per-question-gain-differences-daily-vs-annual-star-motion.md) — reports the opposite
+- [Students taught with a school module and students taught with a school-plus-planetarium sequence showed similarly limited overall gains on the AMoSS test](taste-similar-limited-learning-gains-both-treatments.md) — related

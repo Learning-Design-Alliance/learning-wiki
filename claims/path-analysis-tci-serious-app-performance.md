@@ -65,6 +65,4 @@ Path analysis of TCI factors onto the two performance outcomes. "Theoretical per
 
 ## Related Claims
 - [Elite sports students score higher than general students on novelty seeking, reward dependence, persistence, self-directedness, and self-transcendence](elite-sports-students-higher-tci-scores.md) — related
-- Serious app use time correlates with novelty seeking, reward dependence, and self-transcendence, with the pattern stronger in the elite group — related
 - [Elite students use serious apps longer than general students, while total smartphone use time does not differ](elite-students-longer-serious-app-use.md) — related
-- TCI traits and serious app use time predict elite student group membership in hierarchical logistic regression — related

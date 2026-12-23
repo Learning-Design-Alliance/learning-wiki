@@ -17,7 +17,7 @@ sources:
 # Use haptic tactile simulation of traditional craftsmanship in virtual heritage exhibitions for education and preservation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A strategy of integrating haptic feedback into virtual heritage exhibitions so that learners can feel simulated tactile qualities of traditional architectural elements rather than only seeing them. The article reports that this opens "new pathways for immersive heritage preservation and education," linking embodied tactile experience to engagement with and comprehension of traditional craftsmanship such as carved woodwork, stone textures, and brick patterns.
@@ -39,10 +39,8 @@ A strategy of integrating haptic feedback into virtual heritage exhibitions so t
 
 ## Claims
 
-- [Ethnographic interviews with fifteen traditional craftsmen inform how tactile simulation represents traditional craftsmanship](../claims/craftsman-ethnographic-interviews-inform-tactile-simulation.md) [+W]
 - [Haptic integration improves cultural comprehension, with material identification accuracy improving by 34%](../claims/haptic-integration-improves-material-identification-accuracy.md) [+M]
 - [Haptic integration significantly enhances user engagement in virtual heritage exhibitions, with a mean increase of 1.4 points on a seven-point scale](../claims/haptic-integration-increases-engagement-virtual-heritage.md) [+M]
-- [Tactile simulation can bridge the sensory gap between physical and virtual heritage experiences](../claims/tactile-simulation-bridges-sensory-gap-virtual-heritage.md) [+W]
 
 ## Related Strategies
 

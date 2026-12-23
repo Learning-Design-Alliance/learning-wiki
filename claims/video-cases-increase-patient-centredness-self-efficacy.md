@@ -46,7 +46,6 @@ Quasi-experimental intervention study of fourth-year medical students in a psych
 
 
 ## Related Claims
-- Post-clerkship attitudes towards psychiatry were positively correlated with self-efficacy in patient-centredness in both groups — related
 - [Neither video cases nor text-based material changed medical students' attitudes towards psychiatry](video-cases-no-change-attitudes-psychiatry.md) — related
 - [Psychiatry clerkship grade inversely and mildly predicted learning self-efficacy among fourth-year medical students](psychiatry-clerkship-inverse-learning-self-efficacy.md) — related
 - [Virtual patient simulation sessions significantly increase medical students' clinical reasoning scores without lecturer supervision](vps-increases-clinical-reasoning-scores.md) — related

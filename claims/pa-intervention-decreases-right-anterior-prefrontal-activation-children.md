@@ -67,6 +67,5 @@ Exploratory planned comparison within the physical activity group (n = 14) in th
 ## Related Claims
 - [At post-test, physical activity children matched young adults in incongruent accuracy and right anterior prefrontal activation, while wait-list controls still differed](pa-children-adult-like-accuracy-activation-posttest.md) — related
 - [No significant fMRI activation changes occurred in the anterior cingulate cortex for either group, and children matched young adults in ACC activation](no-acc-activation-changes-physical-activity-children.md) — related
-- Exercise altered brain activation during antisaccade performance: increased bilateral prefrontal and decreased bilateral posterior parietal activity versus controls — related
 - [Overweight children assigned to 8-month aerobic exercise show decreased antisaccade-task brain activation over time relative to an attention control group](exercise-decreases-antisaccade-activation-overweight-children.md) — related
 - [Waiting-list control children showed no significant changes in outcome variables across follow-ups except a decline in physical activity knowledge at 6 months](abc-control-group-no-significant-change.md) — related

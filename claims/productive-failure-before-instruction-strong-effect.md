@@ -47,13 +47,12 @@ The review reports, citing Sinha and Kapur (2021), a meta-analysis of instructio
 ## Related Claims
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — possibly the same claim (merge candidate)
 - [Guidance during initial problem solving does not translate into better learning from subsequent instruction](initial-guidance-does-not-improve-learning-from-instruction.md) — a narrower finding that bears on this claim
-- [PF students did not outperform DI students when learning social science research methods in two quasi-experimental studies with 10th graders, failing to replicate the STEM-domain PF effect](pf-effect-not-replicated-non-stem-research-methods.md) — related
-- [PF design fidelity predicts larger PS-I effects, with four fidelity criteria showing significant subgroup differences](pf-fidelity-predicts-psi-effect-size.md) — related
+- [Productive Failure did not beat direct instruction for 10th graders learning social science research methods: direct instruction did better in one quasi-experimental study and the two did not differ in the other](pf-effect-not-replicated-non-stem-research-methods.md) — related
+- [PF design fidelity predicts larger PS-I effects, with four of seven fidelity criteria showing significant or marginally significant subgroup differences](pf-fidelity-predicts-psi-effect-size.md) — related
 - [Direct instruction's advantages do not persist over the longer term](direct-instruction-advantages-vanish-long-term.md) — related
 - [Practice-problem performance favored PS-I overall, but the advantage was concentrated on the first two worksheets (d = 0.52)](practice-problems-favor-ps-i-first-worksheets.md) — related
 - [PF students outperformed direct-instruction students on conceptual understanding and transfer without compromising procedural fluency](pf-outperformed-di-variance-conceptual-transfer.md) — a narrower finding that bears on this claim
 - [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — reports the opposite
-- [The manipulation worked as intended: I-PS students largely succeeded on the problem-solving sheets while PS-I students largely failed](ps-i-manipulation-check-problem-solving-sheets.md) — related
 - [Of eight PF-similar studies of problem solving prior to instruction in non-STEM or domain-general settings, only Schwartz and Bransford (1998) found a positive learning effect](pf-similar-studies-mostly-null-negative.md) — related
 - [DI-PS significantly outperformed PS-DI on the two supplier-reasoning problem-solving criteria (d = .60 and d = .64)](di-ps-outperforms-ps-di-supplier-reasoning-criteria.md) — a narrower finding that bears on this claim
 - [Overall problem-solving performance did not differ significantly between DI-PS and PS-DI (p = .08)](overall-problem-solving-performance-no-significant-difference.md) — related

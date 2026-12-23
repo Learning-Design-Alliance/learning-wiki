@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2007
 sources:
   - id: xie-fang-2007
-    resource: "https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching"
-    title: "XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching"
+    resource: "https://eric.ed.gov/?id=ED502653"
+    title: "XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://eric.ed.gov/?id=ED502653"
     author: XIE Fang, JIANG Xue-mei
     q: 1
     i: "?"
@@ -35,7 +35,7 @@ sources:
 
 ### XIE Fang 2007
 
-XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching
+XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://eric.ed.gov/?id=ED502653
 
 `q1 · i?` · `theoretical · r2`
 
@@ -49,8 +49,5 @@ Definitional/theoretical statement in §3, attributed to Brown (2000). The artic
 ## Related Claims
 - [Learner errors arise from interlingual transfer, intralingual overgeneralization, cultural interference, and communicative strategies](error-sources-interlingual-intralingual-cultural.md) — related
 - [Errors serve as valuable feedback for teachers and learners, but unhandled errors risk fossilization](errors-as-feedback-fossilization-risk.md) — related
-- Error analysis has stated limitations: overattention to errors, overstressing production data, failure to account for avoidance, and language-specific focus — related
-- Children follow a similar four-stage sequence in acquiring specific syntactic forms, from no usage through error-filled production to correct usage — related
 - [Awareness of how learners' conceptual representations deviate from native-speaker preferences can help teachers decide where to focus classroom attention, promoting conceptual fluency](conceptual-deviation-awareness-guides-teacher-attention.md) — related
 - [Preselection of grammar points in proactive FOF reduced learners' repetition and fossilization of erroneous forms](proactive-fof-reduces-error-fossilization.md) — related
-- Growth is not uniform but proceeds with variations in the limbs, trunk, and head, so gross measures require finer analysis — related

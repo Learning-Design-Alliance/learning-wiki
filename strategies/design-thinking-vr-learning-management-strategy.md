@@ -17,7 +17,7 @@ sources:
 # Teach vocational engineering drawing through learning management plans that combine design thinking with VR technology
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 This strategy implements engineering drawing instruction through learning management plans that integrate design thinking processes with VR technology, as the article's experimental treatment. The article reports that "One class (36 students) served as the experimental group and learned through design thinking and VR technology, while the control group (36 students) learned through the traditional approach", and that the integrated approach produced significantly higher drawing ability than the traditional approach. It is suited to vocational drawing courses where spatial visualization can be supported by VR.

@@ -46,7 +46,4 @@ Reliability generalization on the four-item fraud scale: coefficient alpha and i
 
 
 ## Related Claims
-- SAM mediation analysis on WVS estimates average indirect effect 0.1311 and direct effect 0.5636, with wave predicting the direct but not the indirect effect — related
-- A one-factor 'fraud' model fitted via SAM and MASEM on WVS correlation matrices fits reasonably well (RMSEA = 0.0230, SRMR = 0.0472) — related
-- With a stratified split, mixed-effects meta-analysis with wave as moderator shows all regression slope effects significant except sex — related
 - [Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — a broader claim this one bears on

@@ -46,6 +46,5 @@ Cross-sectional survey of 312 nursing intern students from five tertiary hospita
 
 ## Related Claims
 - [The religious attachment dimension of spiritual health scored lowest and showed only a weak correlation with core competencies](religious-attachment-lowest-weak-correlation-competencies.md) — a narrower finding that bears on this claim
-- Core competencies differ by place of birth, reason for choosing nursing, and employment intention, with effect sizes near moderate — related
 - [Core competencies of nursing intern students are at a medium level, with critical thinking and reasoning the weakest dimension](nursing-intern-competencies-medium-critical-thinking-lowest.md) — related
 - [Spiritual health is the strongest predictor of core competencies, explaining 42.9% of variance after controlling for demographic factors](spiritual-health-strongest-predictor-competencies-42-9-variance.md) — related

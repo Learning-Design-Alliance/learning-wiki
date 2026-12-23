@@ -47,5 +47,4 @@ Categorical and meta-regression moderator analyses across the 88-study database 
 ## Related Claims
 - [Computer-tailored interventions produce a small but clinically significant mean effect (g = 0.17) on health behavior change across four behaviors](computer-tailored-interventions-overall-effect-g-017.md) — related
 - [The PSU–achievement relationship is not significantly moderated by sex, region, age, year of publication, study quality, achievement indicator, PSU assessment format, or publication status](psu-achievement-link-robust-to-methodological-demographic-moderators.md) — related
-- [Human-AI tutoring increases IXL time on task by 25% with no significant difference between proactive and reactive groups](human-ai-tutoring-increases-time-on-task.md) — related
-- No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis — related
+- [IXL time on task was 25% higher in the human-AI tutoring period than in the earlier AI-only period, with no significant difference between proactive and reactive groups](human-ai-tutoring-increases-time-on-task.md) — related

@@ -45,6 +45,4 @@ Whole-network metric computed for the Advanced Thermodynamics channel network (1
 
 
 ## Related Claims
-- PICUP Slack channels show three distinct levels of user engagement, with Receivers (zero out-strength) consistently the largest category — related
-- Few PICUP Slack users are active across multiple channels — related
 - [All three measured collaboration networks were highly reciprocal, with Mines at .990 and CU Boulder at .861 and .848, indicating reciprocity is a real signal of student collaboration rather than an artifact of data processing](high-reciprocity-in-collaboration-networks.md) — related

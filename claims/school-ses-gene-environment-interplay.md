@@ -49,9 +49,6 @@ Final ACE-moderation model (Model 4, Table 2) on the Dutch twin administrative s
 
 ## Related Claims
 - [The gene-environment interplay in Dutch educational performance is an SES composition effect rather than a school quality effect](gene-env-interplay-ses-composition-effect.md) — related
-- Non-parametric moderation analyses show more genetic variance in the lowest-quality schools, with only the first-versus-fourth quantile difference statistically significant — related
 - [Non-shared environmental variance in educational performance decreases with increasing school SES, but this moderation appears attributable to parental SES](nonshared-env-decreases-school-ses.md) — related
-- Moderation findings are sensitive to the assumed genetic relatedness of same-sex twins: no school-quality moderation at rSSG 0.75 or 0.80, and the gene-SES moderation holds at 0.75 but not 0.80 — related
 - [School quality does not moderate genetic and shared-environmental influences on educational performance once moderation by school SES and parental SES is considered](school-quality-no-moderation-gene-env.md) — related
-- Genetic and environmental variance components of educational achievement decrease with increasing parental SES — related
 - [High-SES students' expectations are also less responsive to a genetic disposition unique to educational expectations, independent of performance and cognitive ability](ses-moderation-genetic-factor-unique-expectations.md) — related

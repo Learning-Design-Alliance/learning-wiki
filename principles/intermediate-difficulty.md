@@ -23,7 +23,7 @@ sources:
 # Intermediate Difficulty (Goldilocks)
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 31 claims (8 for, 21 mixed, 2 against) · 28 studies (9 theoretical, 7 causal, 5 quant-synthesis, 3 review, 2 associational, 2 qualitative), `q1`–`q4` · 6 of 28 report an effect size · 30 claims rest on one study
+> **Evidence** · 30 claims (8 for, 20 mixed, 2 against) · 27 studies (8 theoretical, 7 causal, 5 quant-synthesis, 3 review, 2 associational, 2 qualitative), `q1`–`q4` · 6 of 27 report an effect size · 29 claims rest on one study
 
 ## Conditional relationship
 
@@ -76,7 +76,7 @@ Record performance at a stated difficulty with the support given; "too hard" is 
 
 - The adaptive-difficulty experiments disagree: helpful for some groups in fraction learning and vocational practice (Bach 2025, Hofer 2025 on the claim pages), and no benefit for second graders' mathematics (Sibley 2026, i0). None compares intermediate difficulty with fixed easy and fixed hard tasks directly; that comparison is absent in this wiki.
 - The desirable-difficulties evidence is meta-analytic for retrieval and spacing (achievement g = 0.499; spaced over massed retrieval g = 0.74), with interleaving depending on the material. The claim that a difficulty must be one the learner can respond to is a theoretical argument ([Bjork 2020](https://doi.org/10.1016/j.jarmac.2020.09.003)), not a tested threshold.
-- The ZPD claims in this wiki are theoretical or descriptive ([learning pitched at the edge of current ability](../claims/zpd-edge-learning-english-learners.md) [~W]; [a ZPD-based model is more complete than mastery criteria](../claims/zpd-more-complete-than-mastery-criteria.md) [~W]).
+- The ZPD claim cited here is a theoretical argument ([learning pitched at the edge of current ability](../claims/zpd-edge-learning-english-learners.md) [~W]).
 
 ## Claims
 

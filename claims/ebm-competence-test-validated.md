@@ -69,6 +69,6 @@ Reliability analysis of the competence test scoring, with two independent resear
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
 - [The EBMQ discriminated between doctors with and without EBM training for 24 of 42 items](ebmq-discriminative-validity-ebm-training.md) — related
 - [Item discrimination was low when computed on overall test scores but acceptable (over 0.2) when computed by EBM topic or cognitive level](discrimination-acceptable-by-domain-not-overall.md) — related
-- [An elective EBM course for pharmacy students improved pre-post course scores from 8.6/15 to 13.7/15, with preceptors and students reporting improved literature critique and interpretation confidence](pharmacy-elective-course-gains-and-preceptor-views.md) — related
+- [Pharmacy students' course scores rose from 8.6/15 before an elective EBM course to 13.7/15 after it, and preceptors and students reported better literature critique and interpretation confidence](pharmacy-elective-course-gains-and-preceptor-views.md) — related
 - [A one-week EBM training course for patient and consumer representatives is feasible and accepted, with 156 of 161 participants finishing](ebm-course-feasible-patient-representatives.md) — related
 - [Course participants achieved EBM competence-test scores statistically comparable to trained undergraduate health sciences students](ebm-scores-comparable-to-students.md) — related

@@ -47,4 +47,3 @@ Qualitative classification of Physics items across the 2009-2011 ENEM Natural Sc
 ## Related Claims
 - [ENEM 2009 percent correct is lower on Physics items requiring specific disciplinary knowledge](enem-2009-disciplinary-knowledge-items-lower-correct.md) — related
 - [ENEM 2009 percent correct is lower on quantitative Physics items than on qualitative ones](enem-2009-quantitative-items-lower-correct.md) — related
-- Percent correct on ENEM 2009 Natural Sciences items is almost always low and nearly identical for concluintes and all participants — related

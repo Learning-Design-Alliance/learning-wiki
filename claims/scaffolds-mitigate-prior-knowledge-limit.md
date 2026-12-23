@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Scaffolding mitigated the limiting effect of low prior knowledge: prior knowledge predicted posttest irrelevant-evidence reasoning only under the control condition"
-description: "Scaffolding mitigated the limiting effect of low prior knowledge: prior knowledge predicted posttest irrelevant-evidence reasoning only under the control condition"
+title: "Prior knowledge predicted third-graders' posttest reasoning from irrelevant evidence in classes without extra scaffolds, but not significantly in scaffolded classes"
+description: "Prior knowledge predicted third-graders' posttest reasoning from irrelevant evidence in classes without extra scaffolds, but not significantly in scaffolded classes"
 id: scaffolds-mitigate-prior-knowledge-limit
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: "?"
 ---
 
-# Scaffolding mitigated the limiting effect of low prior knowledge: prior knowledge predicted posttest irrelevant-evidence reasoning only under the control condition
+# Prior knowledge predicted third-graders' posttest reasoning from irrelevant evidence in classes without extra scaffolds, but not significantly in scaffolded classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -70,8 +70,8 @@ Latent transition analysis of the 70 control-condition students: students in the
 
 ## Related Claims
 - [The general additive model estimated a main effect of intervention condition on posttest reasoning from irrelevant events](scaffolds-improve-irrelevant-evidence-reasoning-third-graders.md) — related
-- [Teacher-judged logical reasoning combined with prior knowledge to predict learning only under the control condition; scaffolding almost fully diminished the disadvantage of lower logical reasoning](scaffolds-diminish-logical-reasoning-disadvantage.md) — related
-- [Scaffolding enabled students' inhibition ability to contribute to learning reasoning from irrelevant events: inhibition predicted posttest scores only under the experimental condition](scaffolds-enable-inhibition-contribution.md) — related
+- [Teacher-judged logical reasoning combined with prior knowledge to predict third-graders' learning from irrelevant evidence only in classes taught without the extra scaffolds, not in scaffolded classes](scaffolds-diminish-logical-reasoning-disadvantage.md) — related
+- [Inhibition ability predicted third-graders' posttest reasoning from irrelevant events in classes given extra scaffolds, but not in classes without them](scaffolds-enable-inhibition-contribution.md) — related
 - [BKT scaffolding significantly benefits low prior knowledge students, who outperformed low prior knowledge controls](bkt-benefits-low-prior-knowledge-students.md) — related
 - [Adaptive scaffolding policies (BKT and DRL) significantly improve posttest performance over a non-adaptive control in a logic ITS](adaptive-icap-scaffolding-improves-posttest-logic-tutor.md) — related
 - [All training policies narrowed the prior-knowledge achievement gap from pretest to posttest, with BKT achieving the largest reduction (77.1%)](bkt-largest-achievement-gap-reduction.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Team-based mixed reality CPR simulation produced higher learning immersion in simulation than written CPR materials
-description: Team-based mixed reality CPR simulation produced higher learning immersion in simulation than written CPR materials
+title: "Nurses in a team-based mixed reality CPR simulation group reported higher learning immersion than a non-randomised group given written CPR materials"
+description: "Nurses in a team-based mixed reality CPR simulation group reported higher learning immersion than a non-randomised group given written CPR materials"
 id: mr-team-cpr-simulation-learning-immersion-increase
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Team-based mixed reality CPR simulation produced higher learning immersion in simulation than written CPR materials
+# Nurses in a team-based mixed reality CPR simulation group reported higher learning immersion than a non-randomised group given written CPR materials
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -40,12 +40,12 @@ Nonequivalent control group pretest-posttest study in hospital nurses; MR group 
 > "The learning immersion in simulation scores of the experimental group participants were 4.01 (±0.40) points, significantly higher than those of the control group with 3.52 (±0.45) points (Z = -4.40, p < .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Critical thinking after-program scores are printed two ways: 4.01 ±0.40 vs 3.52 ±0.45 in the text (identical to the learning immersion scores) and 3.97 ±0.35 vs 3.45 ±0.40 in Table 2, with the same Z; the text figures look like a copying error.
 
 ## Related Claims
-- [Team-based mixed reality CPR simulation increased critical thinking disposition in nurses compared with written CPR materials](mr-team-cpr-simulation-critical-thinking-increase.md) — related
-- [Team-based mixed reality CPR simulation increased nurses' communication confidence compared with written CPR materials](mr-team-cpr-simulation-communication-confidence-increase.md) — related
-- [Team-based mixed reality CPR simulation increased nurses' motivation of learning transfer compared with written CPR materials](mr-team-cpr-simulation-learning-transfer-motivation.md) — related
+- [Nurses in a team-based mixed reality CPR simulation group rated their critical thinking disposition higher than a non-randomised group given written CPR materials](mr-team-cpr-simulation-critical-thinking-increase.md) — related
+- [Nurses in a team-based mixed reality CPR simulation group rated their communication confidence higher than a non-randomised group given written CPR materials](mr-team-cpr-simulation-communication-confidence-increase.md) — related
+- [Nurses in a team-based mixed reality CPR simulation group reported higher motivation to transfer their learning than a non-randomised group given written CPR materials](mr-team-cpr-simulation-learning-transfer-motivation.md) — related
 - [No significant difference in communication clarity between the MR simulation group and the written-material control group](mr-team-cpr-simulation-communication-clarity-null.md) — related
 - [Virtual reality sickness remained low and unchanged across the MR session, indicating the MR application was well tolerated](mr-vrsq-low-well-tolerated.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related

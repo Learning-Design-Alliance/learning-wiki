@@ -56,7 +56,6 @@ FDR-controlled (0.25) correlations between change in anxiety and academic perfor
 - [Male physics students show significant anxiety–tripartite-network connectivity correlations at pre- and post-instruction, while female students show none](male-specific-anxiety-network-connectivity.md) — related
 - [Female students had higher math course grades than male students, with no interactions between gender, math anxiety, and intervention group](female-students-higher-grades-no-gender-moderation.md) — related
 - [No GPA difference between male and female older learners, or across faculties](no-gender-faculty-gpa-difference-older-learners.md) — related
-- Student personal and educational characteristics (gender, age, grade, GPA, courses taken, SAE type) were descriptively profiled for the 102 participants in the two groups — related
 - [Time Management correlates with first-semester GPA and pre-clerkship GPA across four cohorts](time-management-correlates-gpa-medical-students.md) — related
 - [Anxiety and loneliness show moderate negative correlations with GPA among physiotherapy students](anxiety-loneliness-moderate-negative-gpa-correlations-physiotherapy.md) — related
 - [Female physiotherapy students achieve higher GPAs than male students](female-students-higher-gpa-physiotherapy.md) — related
@@ -67,6 +66,5 @@ FDR-controlled (0.25) correlations between change in anxiety and academic perfor
 - [Concentration, Motivation, and Time Management predict performance more strongly for female than male medical students despite showing no gender difference in scores](concentration-motivation-time-management-stronger-female-predictors.md) — related
 - [Absence rate was significantly correlated with final grades for male students but not for female students](absenteeism-grade-correlation-males-only.md) — related
 - [The author concludes absenteeism is a negative predictor of academic success for male but not female medical sciences students in Saudi Arabia](absenteeism-negative-predictor-males-not-females.md) — related
-- Preliminary course data showed a higher proportion of female students earning A+ grades than male students — related
 - [Female students earn lower grades than equivalently prepared male counterparts in most courses studied (β −0.021 to −0.133; up to 0.303 grade points lower)](gender-gap-upper-level-life-science-courses.md) — related
 - [No significant gender difference in the math anxiety-performance link](gender-not-moderator-ma-math-link.md) — related

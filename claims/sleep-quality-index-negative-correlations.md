@@ -49,5 +49,4 @@ Pearson correlation analysis in a cross-sectional survey of 334 nursing students
 
 ## Related Claims
 - [Sleep quality has a significant direct effect on average academic grade, with non-significant indirect effects through diet adherence and self-efficacy](direct-effect-sleep-quality-grades-mediation.md) — related
-- Adherence to the Mediterranean diet differs between students with higher and lower average grades, though the text and table disagree on direction — related
 - [Sleep quality and Mediterranean diet adherence each relate to nursing students' self-efficacy](sleep-and-diet-predict-self-efficacy.md) — related

@@ -42,11 +42,10 @@ Moderator analysis of type of control group across the meta-analysis (Qw = 0.462
 > "these results suggest that achievement results of students using guided notes were significantly higher when compared to students generating their own notes, relative to the achievement results of students using guided notes when compared to students who were provided with professor generated notes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics disagree: Q values of 0.43 to 0.67 are reported as significant at p < .05, and the stated minimum effect size of -.008 conflicts with negative effects down to about -.37 in Table 1.
 
 ## Related Claims
 - [Guided notes produce a moderate positive effect on post-secondary student achievement overall](guided-notes-moderate-overall-effect.md) — a broader claim this one bears on
-- [Guided-notes effect sizes differ by study sample size, with the smallest and largest samples showing the largest effects](guided-notes-sample-size-moderator.md) — related
 - [Guided notes increase achievement and participation compared with lecture outlines, lecture only, or lecture plus slides](guided-notes-increase-achievement-participation.md) — related
 - [Guided Notes Improve Note Accuracy](guided-notes-improve-note-accuracy.md) — related
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on

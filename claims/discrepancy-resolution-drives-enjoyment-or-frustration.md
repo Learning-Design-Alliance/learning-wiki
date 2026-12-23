@@ -69,9 +69,8 @@ Same Model 2 analysis of 275 preservice teachers: the confidence-enjoyment link 
 
 ## Related Claims
 - [Prior knowledge and epistemic self-efficacy as an evaluator of knowledge are important themes in detecting and efficiently resolving conceptual discrepancies](prior-knowledge-and-epistemic-self-efficacy-support-discrepancy-detection.md) — related
-- Whether conceptual discrepancies are noticed (or not) and how they are resolved can be traced through concurrent think-aloud protocols and retrospective interviews — related
 - [Making high-confidence errors about educational misconceptions intensifies preservice teachers' surprise, curiosity, confusion, and achievement-related anger](high-confidence-errors-intensify-epistemic-emotions-and-anger.md) — related
 - [Intra-individual effects of high-confidence errors, discrepancy resolution, and emotions on exploration did not vary significantly between persons](no-inter-individual-variation-in-emotional-mechanisms.md) — related
-- [Without explicit prompting, students do not resolve discrepancies between model and measurement even when aware of them](students-do-not-resolve-discrepancies-unprompted.md) — related
+- [In a traditional electronics lab whose guide did not explicitly prompt model revision, most students identified why model and measurement disagreed but only 27% refined the model](students-do-not-resolve-discrepancies-unprompted.md) — related
 - [Concept tests prompted active peer discussion in which students eager to resolve discrepancies between their answers and the correct view](concept-tests-spur-active-peer-discussion.md) — related
 - [Masking resolvability succeeded: the unresolvable-read group rated the gender-stereotype information as more contradictory than both resolvable groups](manipulation-check-contradictoriness-unresolvable.md) — related

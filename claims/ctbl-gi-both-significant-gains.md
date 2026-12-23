@@ -61,8 +61,6 @@ Paired t-test on the CTBL experimental group's pre-test (X1 = 17.6) and post-tes
 > "This time the t-observed (16.8) far exceeded the value of t -critical (2.045) at a probability level of P  0.05."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 prints t = 16.8 for the between-group posttest, the same value as the within-group test in Table 3; Table 4's means and SDs give about 3.5. The df (29 and 58) imply 30 students per group where the text says 35.
 
 ## Related Claims
-- CTBL produced greater language proficiency gains than GI in Iranian EFL intermediate students — related
-- Both groups improved from pre-test to post-test, but the experiment group's within-group gains in mastery goal and achievement were larger than the control group's — related

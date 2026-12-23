@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In Experiment 1, dyads that more often chose maximum CSCL scaffolding had lower post-test socio-discursive MAS
-description: In Experiment 1, dyads that more often chose maximum CSCL scaffolding had lower post-test socio-discursive MAS
+title: "In Experiment 1, learners who more often chose maximum CSCL scaffolding had lower post-test socio-discursive MAS"
+description: "In Experiment 1, learners who more often chose maximum CSCL scaffolding had lower post-test socio-discursive MAS"
 id: more-maximal-script-choices-correlated-lower-socio-discursive-mas
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# In Experiment 1, dyads that more often chose maximum CSCL scaffolding had lower post-test socio-discursive MAS
+# In Experiment 1, learners who more often chose maximum CSCL scaffolding had lower post-test socio-discursive MAS
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -38,12 +38,12 @@ Vogel, F., Kollar, I., Fischer, F., Reiss, K., & Ufer, S. (2022). Adaptable scaf
 
 `q2 · i2` · `causal · r2`
 
-Pearson two-tailed correlation analyses in Experiment 1 between frequency of adapting to maximum scaffolding (M=6.49, SD=4.49, range 0–18) and outcome measures. Post-test socio-discursive MAS correlation significant and negative (r=-0.36, p=0.04); self-regulation correlation (r=-0.30, p=0.09) not significant.
+Pearson two-tailed correlation analyses in Experiment 1 between frequency of adapting to maximum scaffolding (M=6.49, SD=4.49, observed range 0–15 of 18 possible) and outcome measures. Post-test socio-discursive MAS correlation significant and negative (r=-0.36, p=0.04); self-regulation correlation (r=-0.30, p=0.09) not significant.
 
 > "Yet, there was a significant negative correlation between actual regulation and post-test socio-discursive MAS (r = -0.36, p = 0.04). This means, learners who chose more often the maximum CSCL script showed lower learning outcomes while learners who chose the minimum script more often showed better learning outcomes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 10's maximal and adaptable rows (coefficients and R2) are identical to Table 9's although the outcome differs, so one of the two tables is misprinted.
 
 ## Related Claims
 - [In Experiment 1, self-regulation skills significantly predicted socio-discursive MAS only in the adaptable CSCL script condition](self-regulation-predicts-socio-discursive-mas-adaptable-script.md) — related

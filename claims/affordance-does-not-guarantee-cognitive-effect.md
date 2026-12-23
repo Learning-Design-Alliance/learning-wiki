@@ -51,8 +51,6 @@ The authors' theoretical argument, citing Seidman (1983), that assuming unique f
 
 ## Related Claims
 - [One-session checklist (CRAAP) instruction in source evaluation did no better than the alternative methods it was compared with in two quasi-experiments](checklist-evaluation-ineffective-online.md) — related
-- Learners' beliefs about a medium and its processing demands influence the mental effort they invest in processing it — related
-- Reported PLC outcomes frequently do not correspond with the stated object; complete object–outcome correspondence appeared in only three studies — a broader claim this one bears on
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Students can only improve if they develop the capacity to monitor the quality of their own work during actual production](self-monitoring-during-production-premise.md) — related
 - [Learning from visual displays often yields disappointing outcomes because displays pose substantial demands on learners](visual-displays-pose-demands-disappointing-outcomes.md) — a narrower finding that bears on this claim
@@ -61,7 +59,6 @@ The authors' theoretical argument, citing Seidman (1983), that assuming unique f
 - [Writing is presented as uniquely corresponding to the features of successful learning](writing-uniquely-corresponds-features-successful-learning.md) — related
 - [A tool's effectiveness results from the whole configuration of events, activities, and contexts in which it is used](tool-effectiveness-depends-on-context-configuration.md) — related
 - [Review reports exposure abroad alone does not guarantee gains in social-change competencies, calling the learning mechanism a black box](social-change-exposure-black-box.md) — a narrower finding that bears on this claim
-- Learning is assumed to be a non-symbolic inductive process enhanced by formal systems acting as tools — related
 - [Learning is a process of development in which the beginner's mode of working constantly changes and cannot use expert methods](learning-is-developmental-beginner-methods-differ-from-experts.md) — related
 - [Tight correspondence between a scientific hypothesis and the experimental method is the most important feature of a successful student science project](tight-hypothesis-method-correspondence-science-projects.md) — related
 - [Experiential exposure to AI failure modes is argued to be necessary because declarative instruction alone does not produce debiasing](experiential-exposure-beats-declarative-instruction.md) — related

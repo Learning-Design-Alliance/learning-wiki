@@ -47,5 +47,4 @@ Year 2 estimates represent the cumulative two-year impact, controlling for basel
 ## Related Claims
 - [The intervention had a positive impact on Year 1 mathematics achievement of about four weeks of learning, with a similar but non-significant Year 2 impact and no significant reading/ELA impact in either year](feedback-intervention-year1-math-achievement-gain.md) — possibly the same claim (merge candidate)
 - [Providing educators with performance feedback and offering pay-for-performance bonuses can improve student achievement, with positive cumulative impacts on math or reading in some years](performance-feedback-and-pay-for-performance-improve-achievement.md) — a broader claim this one bears on
-- Recent IES evaluations detected impacts well below Cohen's 0.20 SD 'small' benchmark — related
 - [The feedback intervention improved principal leadership, raising teacher-principal trust in Year 1 and both instructional leadership and trust in Year 2](feedback-improved-principal-leadership-trust.md) — related

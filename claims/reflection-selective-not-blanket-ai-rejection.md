@@ -41,6 +41,7 @@ Figure 2 analysis of AI-consistent final responses by advice correctness and tas
 > "This pattern strengthens the interpretation that reﬂection improved discriminative reliance–students remained able to use helpful AI advice while becoming less vulnerable to plausible but incorrect ChatGPTrecommendations."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit together. (1) Table 3's behavioural reliance (0.59 open, 0.47 reflection, defined as the share of all AI trials where the final answer matched ChatGPT) cannot hold with 62.4% acceptance of incorrect advice and 72.4% final accuracy when ChatGPT was right on 66.3% of trials: that accuracy needs about 90% agreement with correct advice, so reliance near 0.8. (2) Signed discrepancies are differences of z-scores standardised across the two AI groups, so equal-sized groups must average to zero, but the printed means are -0.22 and -0.02.
 
 ## Related Claims
 

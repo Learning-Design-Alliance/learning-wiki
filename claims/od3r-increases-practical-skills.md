@@ -47,5 +47,4 @@ In the same one-group pretest-posttest quasi-experiment, practical skills were m
 ## Related Claims
 - [The OD3R method improves students' ability to write biochemistry laboratory reports, with all assessed report components increasing significantly](od3r-improves-laboratory-report-writing.md) — related
 - [All categories of students' scientific attitudes improve after implementation of the OD3R method, with responsibility showing the highest score](od3r-improves-scientific-attitudes.md) — related
-- Students respond positively to the OD3R method, reporting the course becomes more fun and laboratory reports easier to prepare — related
-- [PBL combined with virtual simulation improved theoretical knowledge and practical skills in clinical biochemistry](pbl-virtual-simulation-improves-theory-and-skills.md) — related
+- [Students taught with PBL plus virtual simulation scored higher in clinical biochemistry theory and practical skills than a non-randomised group taught by lectures and traditional labs](pbl-virtual-simulation-improves-theory-and-skills.md) — related

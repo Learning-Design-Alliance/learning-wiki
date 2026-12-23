@@ -41,7 +41,7 @@ In the article's semester-long TA training course, graduate students solved the 
 
 ## Claims
 
-- [Working in groups improved graduate students' FCI-related PCK performance, and discussions tended to converge on more common student alternate conceptions](../claims/group-discussion-improves-graduate-fci-pck.md) [+M]
+- [Graduate TAs identified students' common physics misconceptions better in groups than they had alone, and disagreements usually settled on the more common misconception](../claims/group-discussion-improves-graduate-fci-pck.md) [+M]
 - [Graduate students' identification of introductory students' alternate conceptions on the FCI rose from the individual task to group discussion in one group with no comparison group](../claims/group-discussion-improves-pck.md) [+W]
 - [Physics instructors and graduate TAs identified students' most common incorrect FCI answers better than random guessing but did not differ from each other overall](../claims/instructors-tas-beat-random-guessing-fci-pck.md) [+M]
 - [Physics instructors and graduate TAs perform better than random guessing at identifying introductory students' most common incorrect FCI answers, but both average only about two-thirds of the maximum possible PCK score](../claims/instructors-tas-above-chance-fci-pck.md) [+M]

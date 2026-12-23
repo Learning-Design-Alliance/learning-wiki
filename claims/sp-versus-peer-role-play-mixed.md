@@ -67,7 +67,7 @@ The review reports other SP-versus-role-play comparison studies found "higher le
 ## Related Claims
 - [Conversation analytic comparisons show role-played and simulated interactions differ systematically from real interactions](ca-shows-simulation-inauthenticity.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related
-- [Direct comparisons find simulated patients as effective as real patients for CST outcomes](sp-equivalent-to-real-patients-cst.md) — related
+- [Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes](sp-equivalent-to-real-patients-cst.md) — related
 - [Competency-based progression simulation combined with e-learning yields higher communication competence than e-learning alone or standard simulation](competency-based-progression-simulation-communication.md) — related
 - [AI-powered simulations show short-term gains in communication confidence and structured knowledge in RCTs, with limited or inferior effects for tactile psychomotor skills](ai-simulation-short-term-gains-nursing.md) — related
 - [Literature offers no consensus on whether video demonstration or standardized patient teaching is better for psychomotor skills, motivating direct comparison](no-consensus-vd-vs-sp-psychomotor-teaching.md) — related
@@ -77,4 +77,4 @@ The review reports other SP-versus-role-play comparison studies found "higher le
 - [Peer-to-peer simulated tasks are identified as lacking effectiveness for developing CEP practical competencies](peer-simulation-lacking-effectiveness-cep.md) — reports the opposite
 - [Students express far more desire for additional simulated-patient practice than for additional role-play](students-want-more-sp-practice.md) — related
 - [Trainees showed greater communication practice improvements than practitioners](hds-trainees-greater-communication-gains.md) — related
-- [Students role-playing with standardised patients report larger learning gains in the CanMEDS roles Scholar and Professional than students role-playing with peers](sp-group-higher-scholar-professional-gains.md) — reports the opposite
+- [Students role-playing with standardised patients report larger gains in self-rated competency in the CanMEDS roles Scholar and Professional than students role-playing with peers](sp-group-higher-scholar-professional-gains.md) — reports the opposite

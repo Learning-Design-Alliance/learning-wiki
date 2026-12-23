@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Affective outcomes are the most consistently reported benefit of VR-based learning, appearing in 48.6% of primary studies"
-description: "Affective outcomes are the most consistently reported benefit of VR-based learning, appearing in 48.6% of primary studies"
+title: "In a review of VR-based learning, 18 of 37 primary studies (48.6%) reported affective benefits such as motivation and engagement, fewer than reported cognitive benefits (24, 64.9%)"
+description: "In a review of VR-based learning, 18 of 37 primary studies (48.6%) reported affective benefits such as motivation and engagement, fewer than reported cognitive benefits (24, 64.9%)"
 id: vr-affective-outcomes-most-consistently-reported
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Affective outcomes are the most consistently reported benefit of VR-based learning, appearing in 48.6% of primary studies
+# In a review of VR-based learning, 18 of 37 primary studies (48.6%) reported affective benefits such as motivation and engagement, fewer than reported cognitive benefits (24, 64.9%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across the 37 primary studies, VR most consistently enhances motivation, engagement, interest, satisfaction, and immersion (18 of 37; 48.6%). [→ Ayu Fadhilah 2026](#ayu-fadhilah-2026)
+`q2 i?` Across the 37 primary studies, 18 (48.6%) reported affective benefits (motivation, engagement, interest, satisfaction, immersion) and 24 (64.9%) reported cognitive benefits, although the review calls affective outcomes the most consistently reported. [→ Ayu Fadhilah 2026](#ayu-fadhilah-2026)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Thematic synthesis of the review's 37 primary studies in the learning-outcome re
 > "Affective outcomes are the most consistently reported benefit (18 of 37 primary studies; 48.6%): VR enhances motivation, engagement, interest, satisfaction, and immersion across contexts [54]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review calls affective outcomes the most consistently reported benefit (18 of 37, 48.6%) while printing a higher count for cognitive benefits (24 of 37, 64.9%). It also says VR research is concentrated in higher education on 10 of 37 studies (27.0%), while describing its own corpus as predominantly school-oriented.
 
 ## Related Claims
 - [Immersive VR-haptic and ITS modalities are more often associated with objective psychomotor and cognitive gains, while generative AI platforms are more often associated with affective outcomes](ads-modality-domain-patterns.md) — related

@@ -56,4 +56,3 @@ ANCOVA on the alternating attention subscale in the 66-student quasi-experiment 
 - [VR training significantly improved focused attention while computerized APT did not](vr-improves-focused-attention-apt-does-not.md) — related
 - [No significant difference between VR and APT training effectiveness on divided attention](no-group-difference-divided-attention.md) — related
 - [VR training produced lower learning anxiety and cognitive load than computerized APT](vr-lower-anxiety-cognitive-load-than-apt.md) — related
-- [The between-group post-test difference remained significant in Quade’s nonparametric ANCOVA and in a linear mixed-effects model accounting for game-group clustering](smrpg-effect-robust-sensitivity-analyses.md) — related

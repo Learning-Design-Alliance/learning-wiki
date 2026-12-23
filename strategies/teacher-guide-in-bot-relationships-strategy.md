@@ -17,7 +17,7 @@ sources:
 # Strengthen the teacher's role as a guide supporting children and adolescents in their relationships with chatbots
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends positioning the teacher as an active guide in the world of relationships with bots, complementing curriculum-level programmes. It names "wzmocnienia roli nauczyciela jako przewodnika w świecie relacji z botami" as part of the educational response. The strategy treats educators as mediators who discuss chatbot friendships with pupils rather than leaving such relationships to unguided home use.
@@ -39,9 +39,8 @@ The article recommends positioning the teacher as an active guide in the world o
 
 ## Claims
 
-- [Growing tendencies to treat chatbots as friends create new educational dilemmas](../claims/chatbot-as-friend-educational-dilemmas.md) [+W]
-- [In extreme cases, chatbot relationships intensify loneliness and suicide risk among children and adolescents](../claims/chatbot-extreme-loneliness-suicide-risk.md) [+W]
-- [Chatbots can be perceived as safe conversation partners supporting reflection and confession, while simultaneously fostering isolation, emotional dependence and deterioration of interpersonal relationships](../claims/chatbot-safe-confidant-but-isolation-dependence.md) [+M]
+- [Case and media reports describe intense chatbot relationships escalating self-destructive thinking in already vulnerable people, without showing that chatbots cause suicide](../claims/chatbot-extreme-loneliness-suicide-risk.md) [+W]
+- [Chatbots can be perceived as safe conversation partners supporting reflection and confession, but may also promote isolation, emotional dependence and deterioration of interpersonal relationships](../claims/chatbot-safe-confidant-but-isolation-dependence.md) [+M]
 
 ## Related Strategies
 

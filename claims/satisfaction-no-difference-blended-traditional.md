@@ -46,6 +46,5 @@ Problems in the article itself, found on checking this page against it: The abst
 
 ## Related Claims
 - [Among family medicine residents, a blended socioconstructivist course did not differ from a traditional face-to-face course on self-assessed knowledge and skills (Cohen d=0.21; P=.19)](blended-traditional-no-difference-self-assessed-knowledge-skills.md) — related
-- [Course satisfaction was high in both groups with no significant between-group differences, and 71.67% of students said blended teaching most helped knowledge integration and clinical transformation](high-satisfaction-knowledge-integration.md) — related
 - [Interns in the ChatGPT-supported arm reported higher self-reported mastery and teaching satisfaction than control-arm interns](chatgpt-arm-higher-mastery-and-satisfaction.md) — related
 - [In the same RCT, PBL combined with virtual simulation received significantly higher student evaluations of teaching effectiveness (17.72 ± 1.24 vs. 12.72 ± 1.02, p < 0.01) and teaching satisfaction (86.96 ± 6.46 vs. 70.24 ± 8.71, p < 0.05)](pbl-virtual-simulation-higher-satisfaction-trauma-orthopedics.md) — related

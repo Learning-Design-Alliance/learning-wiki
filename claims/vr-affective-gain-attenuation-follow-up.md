@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention
-description: Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention
+title: "Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study"
+description: "Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study"
 id: vr-affective-gain-attenuation-follow-up
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention
+# Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Chang et al. found self-efficacy gains significant at one week were no longer statistically significant at three weeks; two of three studies with follow-up documented attenuation of reported gains. [→ Wei Liu 2026](#wei-liu-2026)
+`q2 i?` Chang et al. found self-efficacy gains significant at one week were no longer statistically significant at three weeks; across all outcomes, two of three studies with follow-up documented attenuation, the other being a loss of cognitive gains at six months. [→ Wei Liu 2026](#wei-liu-2026)
 
 ## Evidence
 

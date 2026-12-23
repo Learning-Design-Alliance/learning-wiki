@@ -46,4 +46,4 @@ Independent samples t-tests of proprietary NeuroSky attention and meditation met
 
 
 ## Related Claims
-- [Within this study's scope, VR without prior knowledge did not show automatic benefits for novice learners; baseline familiarity was equivalent across groups](vr-not-automatically-beneficial-novices.md) — a broader claim this one bears on
+- [Novices learning unfamiliar Mars content by VR video did no better than PC learners on any of four tests, and did worse on memory after a second viewing](vr-not-automatically-beneficial-novices.md) — a broader claim this one bears on

@@ -50,4 +50,4 @@ One-way ANCOVA on AI readiness (18-item scale, four dimensions) with pretest as 
 - [Unscaffolded GenAI access did not significantly change pre-service teachers' self-regulated learning relative to traditional learning](unscaffolded-genai-no-srl-change.md) — related
 - [Unscaffolded GenAI access was not associated with a significant difference in pre-service teachers' critical thinking relative to traditional learning](unscaffolded-genai-no-critical-thinking-difference.md) — related
 - [Both the GenAI-permitted and control groups improved significantly in instructional design performance and AI readiness over the course, but not in SRL or critical thinking](within-group-gains-design-and-ai-readiness-only.md) — related
-- [Teacher-guided GenAI use yields higher adjusted posttest GenAI literacy than both self-directed GenAI use and traditional instruction](teacher-guided-genai-higher-literacy.md) — related
+- [Pre-service teachers in a class given teacher-guided GenAI use had higher adjusted GenAI literacy test scores than classes with self-directed GenAI use or traditional instruction](teacher-guided-genai-higher-literacy.md) — related

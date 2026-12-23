@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` SEL and behaviour programmes such as Incredible Years, PedaSens, ASP, and Kids' Skills show positive effects generally of small size, though the PATHS intervention showed no clear added benefit in its context. [→ Elin Førde 2026](#elin-frde-2026)
+`q3 i?` SEL and behaviour programmes such as Incredible Years (effects generally small), PedaSens (when teacher stress is low), ASP, and Kids' Skills report positive effects, small to moderate overall, though the PATHS intervention showed no clear added benefit in its context. [→ Elin Førde 2026](#elin-frde-2026)
 
 ## Evidence
 

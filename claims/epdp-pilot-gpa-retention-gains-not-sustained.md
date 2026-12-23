@@ -62,12 +62,8 @@ Follow-up observation reported by the authors, citing Buyarski (2016): after the
 
 
 ## Related Claims
-- [ePortfolio produced more powerful outcomes when faculty and staff received extended intensive professional development than brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — a broader claim this one bears on
+- [ePortfolio outcomes were reported as stronger where faculty and staff had extended intensive professional development than where they had brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — a broader claim this one bears on
 - [Compared with non-ePortfolio peers, students in courses requiring ePortfolios were generally more engaged, earned higher grades, and were more likely to complete and persist, per the 26-institution project evidence](epportfolio-courses-engagement-grades-persistence.md) — a broader claim this one bears on
-- Faculty contact relates to retention: part-time instruction lowers odds, interaction frequency raises intent to stay — related
-- First-year seminars populated by major or advisor show higher retention than unconnected seminars — related
-- First-year seminar participation is associated with higher retention and graduation rates — related
-- The ePortfolio social pedagogy ecosystem appears to be an effective way for students to integrate deeper learning and document developing information literacy competencies as self-assessment — related
 - [Colleges adopted new technology platforms to increase efficiencies, but face challenges sustaining their use after the grant ends](technology-platforms-efficiency-adoption-sustainability-challenge.md) — related
 - [First-semester transfer students taking one general education course persisted at rates 15-20% lower than similar non-takers, an effect absent when the course was taken in a later term](first-term-transfer-persistence-penalty-specific-course.md) — related
 - [Follow-up or post-implementation contact by change agents relates most strongly to adoption success; without it adoption falters](follow-up-contact-strongest-adoption-success-factor.md) — related
@@ -76,4 +72,3 @@ Follow-up observation reported by the authors, citing Buyarski (2016): after the
 - [Sustaining a strengthened PE program in high-stakes academic settings is difficult, and discontinuation erodes its academic benefits](pe-program-sustainability-challenge-exam-pressure.md) — related
 - [Learning gains from the transformed course persisted when taught four years later by a different instructor using the same materials](deliberate-practice-gains-sustain-second-instructor.md) — related
 - [Courses taught by part-time or non-tenure-track faculty are associated with lower persistence and graduation outcomes (as reported by the chapter, citing Supiano 2018)](part-time-faculty-lower-persistence-graduation.md) — related
-- SBP academic evaluations rely mainly on subsequent course performance, retention or graduation rates, and GPA, mostly short-term — a broader claim this one bears on

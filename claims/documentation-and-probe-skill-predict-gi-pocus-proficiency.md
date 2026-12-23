@@ -67,7 +67,4 @@ Same regression model on the cross-sectional survey. Probe-operation skill indep
 - [Training participation predicts progression from poor to general GI-POCUS proficiency but not from general to good](training-predicts-early-but-not-advanced-gi-pocus-proficiency.md) — related
 - [Low-frequency GI-POCUS users have substantially lower odds of good proficiency than high-frequency users](usage-frequency-predicts-gi-pocus-proficiency.md) — related
 - [A staged GI-POCUS training pathway — foundational probe skills, intermediate quantitative interpretation, advanced complex-image judgment — is supported by the proficiency predictors](staged-gi-pocus-training-pathway.md) — related
-- Nurses in departments where GI-POCUS examinations are billable report higher proficiency than those in nonbillable settings — related
 - [ICU nurses apply GI-POCUS mainly to routine enteral nutrition tasks while recognition of complex pathology and image findings lags far behind](gi-pocus-application-stratified-routine-versus-complex.md) — related
-- Only a minority of Chinese ICU nurses rate their GI-POCUS proficiency as good, with most rating it poor — related
-- Nurses perceiving higher diagnostic sensitivity of GI-POCUS are significantly more likely to report good than poor proficiency — related

@@ -75,7 +75,6 @@ The review reports, citing Stieger et al. (2020a, b), a two-week digital coachin
 - [In trait-change interventions, participants who completed more trait-relevant behavioural challenges showed greater trait change over 15 weeks](behavioural-challenges-produce-trait-change.md) — related
 - [Exploratory 3-month follow-up suggested a sleeper effect on parent-rated empathy, but no maintained gains in other outcomes](zirkus-empathico-followup-sleeper-empathy.md) — related
 - [Cognitive training gains are maintained or further enhanced at two-month follow-up](act-cognitive-gains-sustained-follow-up.md) — a narrower finding that bears on this claim
-- Longitudinal program evaluation strategies were described in only three studies — related
 - [Digital interventions show sustained improvements in performance and retention, with confidence and diagnostic ability remaining elevated four months post-intervention in some studies](digital-learning-knowledge-retention-four-months.md) — a narrower finding that bears on this claim
 - [The training effect on academic procrastination persisted at a four-week follow-up](cbt-procrastination-effect-persisted-follow-up.md) — related
 - [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](fadeout-both-skill-types-larger-effects-fade-more.md) — reports the opposite

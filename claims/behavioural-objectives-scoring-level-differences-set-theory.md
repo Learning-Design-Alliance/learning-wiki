@@ -47,9 +47,5 @@ Analysis of Covariance on the experimental group (n = 88) categorized into low, 
 
 ## Related Claims
 - [SS2 students taught set theory with prior presentation of behavioural objectives scored significantly higher on the Mathematics Academic Performance Test than control students taught without them](behavioural-objectives-prior-presentation-improve-mathematics-performance.md) — related
-- Achievement level significantly differentiated posttest performance among students taught with PowerPoint, with high achievers outperforming medium and low achievers — related
-- All achievement levels benefited from PowerPoint instruction, with mean gains for high, medium and low achievers alike — related
-- Under the Target-Task Model, high, medium and low scoring students differed significantly in post-test performance, with low scorers showing the largest mean gain — related
 - [Medium and low achievement students benefited most from storytelling in fraction teaching, while high achievers showed no significant difference](storytelling-benefits-medium-low-achievers-fractions.md) — related
-- Performance under the Polya Problem-Solving Model differed significantly by scoring level, with high scorers gaining most — related
 - [No significant difference in achievement across high, medium and low scoring students taught with mastery learning](mastery-learning-levels-scoring-students-equally.md) — related

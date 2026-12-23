@@ -45,4 +45,4 @@ Organizer observation across both hackathons (eleven groups total). The authors 
 
 
 ## Related Claims
-- [After the TBL module, students were better prepared to design and implement independent final research projects](tbl-module-prepares-independent-projects.md) — related
+- [Instructors of one behavioural genetics laboratory course judged students better prepared for independent final research projects after a two-week TBL module; no measure or comparison is reported](tbl-module-prepares-independent-projects.md) — related

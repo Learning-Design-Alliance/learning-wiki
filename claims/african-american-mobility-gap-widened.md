@@ -48,7 +48,6 @@ Descriptive analysis of mobility indicators by race/ethnicity in Chapter 2 (Figu
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Residential mobility explains 55-61 percent of the school-year race gap in mobility, school average achievement an additional 16 percent, and access to school choice options increasingly explains the summer gap — related
 - [Elementary student mobility in CPS is predominantly a within-district phenomenon, with CPS-to-CPS transfers accounting for 50-60 percent of school-year transfers and two-thirds of summer transfers](elementary-mobility-within-district.md) — related
 - [Elementary student mobility in CPS decreased between 1995 and 2007, with school-year stability rising from 87.9 to 91.2 percent and school-year in-mobility falling from 11.4 to 7.1 percent](cps-elementary-mobility-decreased-1995-2007.md) — related
 - [Racial achievement gaps in Chicago increased in all three eras, with African American students falling behind all other groups, especially in Era 3](cps-racial-gaps-increased-african-american-students.md) — related

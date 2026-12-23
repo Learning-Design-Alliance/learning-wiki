@@ -42,7 +42,7 @@ Leveraging MI's two-stage design, the instructor "replaced some of the worksheet
 
 ## Claims
 
-- [Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome](../claims/students-criticize-inquiry-worksheets-low-thinking.md) [+W]
+- [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](../claims/students-criticize-inquiry-worksheets-low-thinking.md) [+W]
 
 ## Related Strategies
 - 

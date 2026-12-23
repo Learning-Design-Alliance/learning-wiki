@@ -43,6 +43,7 @@ Eye-tracking experiment with 62 middle-school students reading a CMP2-derived le
 > "As predicted, there was an interaction between condition and prior knowledge group, F(2, 51) = 47.27, p < .001 (see Figure 4). Participants in the low prior knowledge group had longer average fixation lengths on the text in the original condition than the revised condition, F(1, 21) = 45.42, p < .001."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Several printed F and p values do not agree with the printed df, e.g. F(1, 15) = 9.74, p = .003 (gives about .007), F(1, 15) = 9.82, p = .002 and F(2, 51) = 52.41, p = .01 (gives < .001); and the sentence on the middle group's total fixation on math visuals states the opposite direction from the conclusion that follows it.
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it

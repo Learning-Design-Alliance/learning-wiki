@@ -66,4 +66,4 @@ Authors' observational note in the Discussion on interns in the midfacial fractu
 ## Related Claims
 - [No significant differences in fracture probability ratings were found between assessors of different experience levels before or after the standardized examination](no-inter-assessor-differences-in-fracture-ratings.md) — related
 - [A standardized clinical examination shifts emergency physicians' fracture probability ratings toward the eventual radiological diagnosis in maxillofacial injury patients](standardized-exam-improves-fracture-probability-ratings.md) — a broader claim this one bears on
-- [Clinical experience moderates case-report effects: junior physicians (≤5 years) show significant differences across domains, while physicians with >15 years show none](case-report-experience-moderation-junior-senior.md) — related
+- [In exploratory subgroup analyses, case-report exposure was associated with significant rating differences among junior physicians (≤5 years), mostly on airway strategies, while none reached significance in a small subgroup with more than 15 years of practice](case-report-experience-moderation-junior-senior.md) — related

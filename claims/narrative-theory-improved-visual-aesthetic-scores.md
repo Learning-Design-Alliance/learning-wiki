@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Narrative theory instruction improved students' visual aesthetic scores for poster design"
-description: "Narrative theory instruction improved students' visual aesthetic scores for poster design"
+title: "Students taught with narrative theory scored higher on visual aesthetics in poster design than a matched group taught by the case method"
+description: "Students taught with narrative theory scored higher on visual aesthetics in poster design than a matched group taught by the case method"
 id: narrative-theory-improved-visual-aesthetic-scores
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Narrative theory instruction improved students' visual aesthetic scores for poster design
+# Students taught with narrative theory scored higher on visual aesthetics in poster design than a matched group taught by the case method
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group scored significantly higher than the control group on the visual aesthetic dimension (M 20.73 vs 19.60, F(1, 88) = 5.14, p = .031). [→ Chao-Ming Yang & Tzu-Fan Hsu 2017](#chao-ming-yang-tzu-fan-hsu-2017)
+`q2 i?` The experimental group scored significantly higher than the control group on the visual aesthetic dimension (M 20.73 vs 19.87, F(1, 88) = 5.14, p = .031). [→ Chao-Ming Yang & Tzu-Fan Hsu 2017](#chao-ming-yang-tzu-fan-hsu-2017)
 
 ## Evidence
 
@@ -42,12 +42,11 @@ One-way ANOVA on the visual aesthetic dimension of posttest poster scores in the
 > "for visual aesthetic, a significance level of .031 ( p < .05) was reached between both groups with F(1, 88) = 5.14 ( Mexperimental group = 20.73 > Mcontrol group = 19.60)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: the ANOVA has 88 error df for 30 students (mean squares and p values fit 28), and its within-group sums of squares do not match the printed SDs (thematic concept 36.93 printed, about 58 from the SDs; visual aesthetic 30.67 printed, about 70 from the SDs). From the printed means and SDs, visual aesthetic would not be significant and thematic concept would be borderline.
 
 ## Related Claims
-- [Narrative theory instruction improved students' image creativity scores for poster design](narrative-theory-improved-image-creativity-scores.md) — related
-- [Narrative theory instruction improved students' thematic concept scores for poster design](narrative-theory-improved-thematic-concept-scores.md) — related
-- [Narrative theory instruction improved overall public welfare poster design performance in a 4-week university graphic design course](narrative-theory-instruction-improved-total-poster-design-score.md) — a broader claim this one bears on
+- [Students taught with narrative theory scored higher on image creativity in poster design than a matched group taught by the case method](narrative-theory-improved-image-creativity-scores.md) — related
+- [Students taught with narrative theory scored higher on thematic concept in poster design than a matched group taught by the case method](narrative-theory-improved-thematic-concept-scores.md) — related
+- [Students taught with narrative theory scored higher on overall public welfare poster design than a matched group taught by the case method over 4 weeks](narrative-theory-instruction-improved-total-poster-design-score.md) — a broader claim this one bears on
 - [Narrative theory instruction did not significantly change expressive technique scores for poster design](narrative-theory-no-significant-expressive-technique-difference.md) — related
-- [Posttest scoring by three judges showed high inter-judge reliability across all four poster dimensions](posttest-judge-reliability-kendall-w.md) — related
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related

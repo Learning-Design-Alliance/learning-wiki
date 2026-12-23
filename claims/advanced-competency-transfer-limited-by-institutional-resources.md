@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Advanced competencies such as complex case management, advanced monitoring, and precision-treatment nursing often could not be fully implemented after training because of limited case exposure, insufficient technical platforms, or immature multidisciplinary systems. [→ Liang 2026](#liang-2026)
+`q2 i?` Advanced competencies such as complex case management, advanced monitoring, and precision-treatment nursing in some cases could not be fully implemented after training because of limited case exposure, insufficient technical platforms, or immature multidisciplinary systems. [→ Liang 2026](#liang-2026)
 
 ## Evidence
 
@@ -49,5 +49,4 @@ Qualitative subtheme from interviews across three participant groups; participan
 - [Basic perioperative care competencies transfer most smoothly to clinical practice after neurosurgical specialty nurse training](basic-perioperative-competencies-transfer-readily-neurosurgical-nurses.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Training transfer among neurosurgical specialty nurses is an adaptive reconstruction process, not linear replication of training content](training-transfer-as-adaptive-reconstruction.md) — related
-- The framework adapts Benner's novice-to-expert model because UK nurses now enter practice at degree level with baseline clinical competencies already attained — related
 - [Managers report training gaps in didactic knowledge, IT competencies, and audiovisual systems](manager-reported-training-gaps.md) — related

@@ -64,5 +64,4 @@ t-test comparison of coverage between schools with and without an evolutionary m
 
 
 ## Related Claims
-- Reported coverage of evolutionary medicine topics in North American medical schools increased between 2003 and 2013, though the size of the increase is uncertain — related
 - [Medical schools' rated importance of evolutionary medicine topics is strongly correlated with their reported curricular coverage](evolution-topic-importance-coverage-correlation.md) — related

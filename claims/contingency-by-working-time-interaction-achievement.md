@@ -1,7 +1,7 @@
 ---
 type: claim
-title: When controlling for task effort, low contingent support improved multiple-choice achievement with short independent working time whereas high contingent support improved it with long independent working time
-description: When controlling for task effort, low contingent support improved multiple-choice achievement with short independent working time whereas high contingent support improved it with long independent working time
+title: "With task effort controlled, multiple-choice scores rose with low contingent support when groups worked alone for short periods, and with high contingent support when they worked alone for long periods"
+description: "With task effort controlled, multiple-choice scores rose with low contingent support when groups worked alone for short periods, and with high contingent support when they worked alone for long periods"
 id: contingency-by-working-time-interaction-achievement
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-22
 sources:
   - id: van-de-pol-2015
     resource: "https://doi.org/10.1007/s11251-015-9351-z"
@@ -29,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# When controlling for task effort, low contingent support improved multiple-choice achievement with short independent working time whereas high contingent support improved it with long independent working time
+# With task effort controlled, multiple-choice scores rose with low contingent support when groups worked alone for short periods, and with high contingent support when they worked alone for long periods
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The three-way interaction between occasion, contingency and independent working time on multiple-choice scores was significant when task effort was included as a covariate. [→ van de Pol 2015](#van-de-pol-2015)
-`q3 i?` Short independent working time favored low contingency; long independent working time favored high contingency, on multiple-choice scores. [→ van de Pol 2015](#van-de-pol-2015)
+`q3 i?` With short independent working time, scores rose under low contingency; with long independent working time, they rose under high contingency. Without task effort in the model the interaction was not significant. [→ van de Pol 2015](#van-de-pol-2015)
 
 ## Evidence
 
@@ -68,7 +67,7 @@ Direction of the significant three-way interaction on multiple-choice scores as 
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Low contingent support increased task effort when independent working time was short; with long independent working time task effort decreased under both contingencies but less so with high contingency](contingency-working-time-task-effort-interaction.md) — related
+- [Students' self-reported task effort rose under low contingent support when independent working time was short; when it was long, effort fell under both, but less with high contingency](contingency-working-time-task-effort-interaction.md) — related
 - [On the knowledge assignment, neither the occasion-by-contingency interaction nor the three-way interaction with independent working time was significant](knowledge-assignment-null-contingency-effects.md) — related
 - [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Higher levels of contingent support were related to higher appreciation of support, regardless of measurement occasion or independent working time](contingency-relates-to-appreciation-of-support.md) — related

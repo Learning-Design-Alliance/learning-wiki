@@ -66,7 +66,6 @@ The same paired t-test analysis (Table 2, n = 65) shows the motivation post mean
 ## Related Claims
 - [Self-assessment correlates medium-to-strongly with self-regulated learning (MSLQ) in the PBL tutorial context](self-assessment-correlates-srl-pbl.md) — related
 - [After the Student Success Course, test anxiety significantly decreased while intrinsic goal orientation and self-efficacy significantly increased, but task value and control beliefs did not improve](ssc-motivation-changes-test-anxiety-self-efficacy.md) — related
-- Reflective journal writing significantly improved the learning strategies subscale of self-regulation — related
 - [The combined training-plus-diary condition improved specific SRL components: SRL knowledge, metacognitive strategies, cognitive strategies (elaboration, organisation, critical thinking), and resource management strategies (time-management, effort regulation)](combined-condition-improved-specific-srl-components.md) — related
 - [Motivational strategy use differed little between blended and didactic learning, and test anxiety, time management and effort regulation showed no group differences](motivational-strategies-little-difference-bl-dt.md) — related
 - [AR and non-AR groups showed no significant difference in motivation (intrinsic value, task anxiety, self-regulated learning) on the MSLQ-based survey](mslq-motivation-no-group-differences.md) — reports the opposite
@@ -74,7 +73,7 @@ The same paired t-test analysis (Table 2, n = 65) shows the motivation post mean
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
 - [The online formative assessment interface produced significant pre-to-post differences in 12 of 20 motivation survey questions, grouped into view of society about science, enjoyment of science, and anxiety about science](interface-motivation-12-of-20-questions-significant.md) — related
 - [Formative assessment intervention effects on intrinsic motivation emerged by posttest and showed no decrease after the transition to secondary education](formative-assessment-intrinsic-motivation-gains-persist-transition.md) — related
-- [Both feedback types increased self-efficacy, test anxiety and cognitive/metacognitive strategy scores; extrinsic motivation rose only in the VDO-feedback group](feedback-improves-motivation-and-learning-strategies.md) — related
+- [Self-efficacy, test anxiety and cognitive/metacognitive strategy ratings rose in both feedback groups from before the course to after the OSCE; extrinsic motivation rose only with video feedback](feedback-improves-motivation-and-learning-strategies.md) — related
 - [No statistically significant pre-test–post-test differences in Motivational Beliefs and Self-Regulation Strategies construct means during the 2019–2020 emergency remote teaching semester](pbl-prepost-srl-constructs-no-difference-2020.md) — related
 - [The adaptive gamified group reported higher post-study intrinsic motivation and self-efficacy than the control group](adaptive-gamification-intrinsic-motivation-self-efficacy-gains.md) — related
 - [Post-intervention motivation increased from 2.83 to 4.12 and correlated with writing improvement (r = 0.49)](corpus-instruction-motivation-gain.md) — related

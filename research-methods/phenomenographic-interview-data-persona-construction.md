@@ -34,6 +34,6 @@ A reusable procedure for constructing personas from existing qualitative data, w
 -
 
 ## Key Sources
-- Tra Huynh, Adrian M. Madsen, and Eleanor C. Sayre. (2019). Undergraduate Researcher Personas. https://scholar.google.com/scholar?q=%22Undergraduate+Researcher+Personas%22
+- Tra Huynh, Adrian M. Madsen, and Eleanor C. Sayre. (2019). Undergraduate Researcher Personas. [doi:10.22318/icls2020.1557](https://doi.org/10.22318/icls2020.1557)
 - Shams El-Adawy, Alexandra C. Lau, Eleanor C. Sayre, and Claudia Fracchiolla. (2023). Motivation and needs of informal physics practitioners. https://arxiv.org/abs/2305.19040
 - Dunbar-Wallis, A. K., Meeder, A., Schwartz, Z., Groenevelt, E., Bilinski, T., Jaeger, D., Baumgartner, L., Littman, P., Prater, M., & Corwin, L. (2026). Instructor Development of Technological Pedagogical Content Knowledge (TPACK) Self-Efficacy within a PoP-CURE Professional Development Community of Practice. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.25-10-0224

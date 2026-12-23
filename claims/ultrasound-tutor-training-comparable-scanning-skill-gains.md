@@ -64,7 +64,6 @@ Authors' interpretation in the Discussion of their own pre-post results: the one
 
 
 ## Related Claims
-- At baseline the three tutor-training groups were essentially comparable except the course-only group's slightly better pre-OSCE scores — related
 - [In one uncontrolled pre-post study, tutees of student-tutors trained by a course, an internship, or both had significantly higher ultrasound scanning skills at post-test in all three groups, with comparable gains](tutee-scanning-gains-comparable-across-tutor-training-types.md) — possibly the same claim (merge candidate)
 - [All three tutor-training concepts produced significant and comparable gains in the student-tutors' own theoretical knowledge and scanning skills](tutor-training-gains-comparable-all-concepts.md) — related
 - [Course-based, internship, and combined peer teacher training approaches yield equivalent learning outcomes](training-format-equivalence-celebi.md) — a broader claim this one bears on

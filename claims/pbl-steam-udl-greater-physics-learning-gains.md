@@ -45,7 +45,7 @@ Quasi-experimental pretest–posttest study with two intact classes (experimenta
 
 ## Related Claims
 - [Descriptive perception-scale results indicated more favorable student engagement in the PBL–STEAM–UDL condition across emotional engagement, cognitive persistence, and emotional regulation](descriptive-engagement-favorable-pbl-steam-udl.md) — related
-- [PBL students showed significantly greater post-test gains in conceptual understanding and problem-solving than lecture-based controls, with a very large effect size (Cohen's d = 1.85) versus a moderate one (d = 0.72)](pbl-physics-large-gains-conceptual-problem-solving.md) — related
+- [PBL students gained more from pre- to post-test in conceptual understanding and problem-solving than lecture-taught controls (19.9 versus 6.6 points)](pbl-physics-large-gains-conceptual-problem-solving.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Descriptive engagement differences favored the experimental group on all three perception-scale dimensions](engagement-dimension-differences-descriptive.md) — related
 - [Within-group pretest–posttest improvement was statistically significant in the PBL–STEAM–UDL group but not in the ERCA-with-UDL control group](within-group-significant-exp-not-control.md) — related

@@ -44,7 +44,7 @@ Team-based learning (TBL) is a student-centered instructional format that, as th
 ### Claims
 
 - [Team Rat Scores Higher Than Individual Rat](../claims/team-rat-scores-higher-than-individual-rat.md) [+M]
-- [After the TBL module, students were better prepared to design and implement independent final research projects](../claims/tbl-module-prepares-independent-projects.md) [+M]
+- [Instructors of one behavioural genetics laboratory course judged students better prepared for independent final research projects after a two-week TBL module; no measure or comparison is reported](../claims/tbl-module-prepares-independent-projects.md) [+M]
 - [Students' IRAT scores were consistently poorer than their TRAT scores, suggesting team collaboration benefits team test performance](../claims/trat-scores-exceed-irat-scores.md) [+W]
 
 ## Related Theories

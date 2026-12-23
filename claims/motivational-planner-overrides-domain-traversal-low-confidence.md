@@ -1,18 +1,18 @@
 ---
 type: claim
-title: Motivational planning deliberately avoids advancing to a harder topic for low-confidence students who succeed, disagreeing with the domain-based planner
-description: Motivational planning deliberately avoids advancing to a harder topic for low-confidence students who succeed, disagreeing with the domain-based planner
+title: "MORE's motivational planner avoids advancing to a harder topic when a low-confidence student succeeds only with considerable effort, disagreeing with the domain-based planner"
+description: "MORE's motivational planner avoids advancing to a harder topic when a low-confidence student succeeds only with considerable effort, disagreeing with the domain-based planner"
 id: motivational-planner-overrides-domain-traversal-low-confidence
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-12-12
 evidence_strength: weak
-newest_evidence: 1994
+newest_evidence: 1995
 sources:
   - id: del-soldato-and-boulay-1994
-    resource: "https://scholar.google.com/scholar?q=Implementation+of+motivational+tactics+in+tutoring+systems"
-    title: "TERESA DEL SOLDATO and BENEDICT DU BOULAY. (1994). Implementation of motivational tactics in tutoring systems. https://scholar.google.com/scholar?q=Implementation+of+motivational+tactics+in+tutoring+systems"
+    resource: "https://eric.ed.gov/?id=EJ523171"
+    title: "TERESA DEL SOLDATO and BENEDICT DU BOULAY. (1995). Implementation of motivational tactics in tutoring systems. https://eric.ed.gov/?id=EJ523171"
     author: TERESA DEL SOLDATO and BENEDICT DU BOULAY
     q: 1
     i: "?"
@@ -20,24 +20,24 @@ sources:
     rigour: 2
 ---
 
-# Motivational planning deliberately avoids advancing to a harder topic for low-confidence students who succeed, disagreeing with the domain-based planner
+# MORE's motivational planner avoids advancing to a harder topic when a low-confidence student succeeds only with considerable effort, disagreeing with the domain-based planner
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 1994 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1995 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` When a student with low confidence succeeds, the motivational planner deliberately avoids traversing the domain to the next harder topic and instead selects a task likely to be solved successfully again, disagreeing with the domain-based planner. [→ del Soldato and Boulay 1994](#del-soldato-and-boulay-1994)
+`q1 i?` When a student with low confidence succeeds with considerable effort, the motivational planner deliberately avoids traversing the domain to the next harder topic and instead selects a task likely to be solved successfully again, disagreeing with the domain-based planner. [→ del Soldato and Boulay 1994](#del-soldato-and-boulay-1994)
 
 ## Evidence
 
 ### del Soldato and Boulay 1994
 
-TERESA DEL SOLDATO and BENEDICT DU BOULAY. (1994). Implementation of motivational tactics in tutoring systems. https://scholar.google.com/scholar?q=Implementation+of+motivational+tactics+in+tutoring+systems
+TERESA DEL SOLDATO and BENEDICT DU BOULAY. (1995). Implementation of motivational tactics in tutoring systems. https://eric.ed.gov/?id=EJ523171
 
 `q1 · i?` · `design · r2`
 
-Design analysis of the planner's student-succeeds decisions: with low confidence, a tactic is to 'increase the student's experience of success' by selecting a similar task rather than the harder next topic a domain-based planner would choose; no empirical test reported.
+Design analysis of the planner's student-succeeds decisions: with low confidence and high effort, a tactic is to 'increase the student's experience of success' by selecting a similar task rather than the harder next topic a domain-based planner would choose. If success took little effort, even an insecure student is moved to harder tasks; no empirical test reported.
 
 > "This is a clear example of disagreement between the domain-based and the motivational planner, since simply traversing the domain to the next harder topic has been deliberately avoided."
 

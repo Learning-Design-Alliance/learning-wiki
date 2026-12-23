@@ -64,6 +64,5 @@ Analysis of valid code rate, defined as the percentage of executable code genera
 
 
 ## Related Claims
-- Instruction-based fine-tuning on LAZY REVIEW significantly improves LLM lazy-thinking detection over zero-shot and few-shot baselines — related
 - [Prompting technique effects are task-dependent: few-shot and self-consistency help, while chain-of-thought helps praise detection but hurts error recognition](prompting-techniques-task-dependent-tutor-moves.md) — related
 - [Adding textual rationales to code-based ones helps general-purpose LLMs slightly but negatively impacts code-specialized models](math-text-supplement-depends-on-model-type.md) — related

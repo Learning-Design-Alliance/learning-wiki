@@ -46,8 +46,6 @@ Multivariable logistic regression in the cross-sectional survey of 252 acute car
 
 ## Related Claims
 - [Attendance at in-service training or workshops is associated with roughly tenfold higher odds of knowledge of nosocomial infection preventive measures among Ghanaian nurses](in-service-training-nci-knowledge-odds.md) — related
-- Nurses with a master's degree had almost four times higher odds of good practice regarding ACS care than nurses with a bachelor degree (AOR=4.258) — related
 - [The study found no statistically significant association between work experience and nursing practice in the care of patients with ACS](no-association-work-experience-acs-practice.md) — related
 - [Among acute care nurses in three Addis Ababa tertiary hospitals, 131 (52%) had good knowledge and 121 (48%) had poor knowledge regarding the care of ACS](nurses-acs-knowledge-suboptimal-addis-ababa.md) — related
-- Only 112 (44.4%) of acute care nurses had good practice regarding care of patients with ACS, while 140 (55.6%) had poor practice — related
 - [Pre-service sex education training is independently associated with good sex education practice among special education teachers (OR = 3.27)](pre-service-sex-education-training-associated-good-secd-practice.md) — related

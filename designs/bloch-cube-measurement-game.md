@@ -56,4 +56,4 @@ A reusable lesson-level pattern in which students simulate quantum measurement w
 -
 
 ## Key Sources
-- Jeremy Levy and Chandralekha Singh. (2024). Teaching Quantum Formalism and Postulates to First-Year Undergraduates. https://www.google.com/search?q=Teaching+Quantum+Formalism+and+Postulates+to+First-Year+Undergraduates
+- Jeremy Levy and Chandralekha Singh. (2024). Teaching Quantum Formalism and Postulates to First-Year Undergraduates. [doi:10.1119/5.0209945](https://doi.org/10.1119/5.0209945)

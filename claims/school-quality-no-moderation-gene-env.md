@@ -49,16 +49,9 @@ ACE-moderation analysis (Model 4, Table 2) of Cito scores for 18,384 same-sex an
 
 ## Related Claims
 - [The gene-environment interplay in Dutch educational performance is an SES composition effect rather than a school quality effect](gene-env-interplay-ses-composition-effect.md) — a broader claim this one bears on
-- Non-parametric moderation analyses show more genetic variance in the lowest-quality schools, with only the first-versus-fourth quantile difference statistically significant — related
-- Moderation findings are sensitive to the assumed genetic relatedness of same-sex twins: no school-quality moderation at rSSG 0.75 or 0.80, and the gene-SES moderation holds at 0.75 but not 0.80 — related
-- Genetic and environmental variance components of educational achievement decrease with increasing parental SES — related
-- Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects — related
 - [Genetic variance in educational performance decreases with increasing school SES, partly independent of parental SES](school-ses-gene-environment-interplay.md) — related
 - [Non-shared environmental variance in educational performance decreases with increasing school SES, but this moderation appears attributable to parental SES](nonshared-env-decreases-school-ses.md) — related
 - [School quality is positively but weakly associated with Cito performance (b = 0.61, β = 0.06), much more weakly than parental SES (b = 2.89, β = 0.30)](school-quality-small-association-cito.md) — related
-- In Dutch twin data, 61–91% of variance in Cito educational performance is attributable to genetic variance, 0–15% to shared environmental and 9–24% to non-shared environmental variance, depending on the assumed genetic relatedness of same-sex twins — related
-- Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability — related
 - [Delaying definite tracking is associated with a larger genetic influence and a lower shared-environmental influence on secondary educational attainment among Dutch twins](delayed-tracking-larger-genetic-influence.md) — related
-- High heritability does not imply that environmental interventions to modify a trait are doomed to failure — related
 - [Twin ratings show chaos in the home is partially genetically confounded with school achievement (22% genetic variance; 37% of association via shared genes)](chaos-home-genetic-confound-school-achievement.md) — related
 - [Twins assigned to different classrooms show larger additive genetic and non-shared environmental variance and smaller twin-shared environmental variance than twins sharing a classroom](classroom-separation-lower-twin-shared-environment.md) — related

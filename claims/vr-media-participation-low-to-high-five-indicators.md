@@ -61,10 +61,10 @@ Observational participation data from the same VR deployment; answers to teacher
 > "The number of answers from students to their professors when the content was explained utilizing traditional learning media and virtual reality media increased by roughly 50 percent."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Control N-gain is printed as 0.2 (text) and 0.02 (Table 10), and the printed means give about 0.11. The experimental paired t-test has df = 62 for a stated N of 69. The text says students were randomly assigned, but the two arms were different schools.
 
 ## Related Claims
-- [VR contextual media significantly improved grade X history learning outcomes from pretest to post-test in the experimental class](vr-media-improved-history-learning-outcomes-quasi-experiment.md) — related
-- [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related
+- [Grade X history scores rose significantly from pretest to post-test in the class taught with VR contextual media, while the change in a smaller comparison class from another school was not significant](vr-media-improved-history-learning-outcomes-quasi-experiment.md) — related
+- [Normalized gain for the VR class was 0.5 (medium category) and was low for the conventional class, printed as 0.2 in the text and 0.02 in the table](vr-medium-n-gain-medium-vs-control-low.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [Cybersickness remains a persistent practical challenge, affecting approximately 42% of VR users, and can occur in AR where symptoms may exceed those in VR](cybersickness-prevalence-vr-ar-immersive-learning.md) — related

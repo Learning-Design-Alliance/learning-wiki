@@ -45,8 +45,6 @@ Analysis of the IEP Competency Scale in the same 66-participant randomised exper
 Problems in the article itself, found on checking this page against it: The "t" values are F values: t = 11.797 with 64 df would give eta squared of about 0.68, while F = 11.797 gives the printed 0.158 (likewise 0.270, p = 0.605).
 
 ## Related Claims
-- Expert scorers rated students' IEPs consistently, with no significant differences across scorers on the IEP Quality Evaluation Scale — related
 - [A flipped IEP course raises pre-service special education teachers' IEP academic achievement more than traditional instruction over a 10-week course](flipped-iep-course-academic-achievement-gain.md) — related
 - [Flipped and traditional instruction did not differ in students' technological perception scores](flipped-classroom-no-technological-perception-difference.md) — related
 - [IEP quality scores are not significantly correlated with academic achievement or IEP efficacy among pre-service special education teachers](iep-quality-uncorrelated-achievement-efficacy.md) — related
-- Pre-service teachers viewed the flipped IEP course as supporting permanence, understandability, enjoyable practice-based learning and increased classroom interaction — reports the opposite

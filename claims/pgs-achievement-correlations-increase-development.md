@@ -51,9 +51,6 @@ Correlational analyses in TEDS on unrelated individuals examined associations be
 - [EduYears polygenic scores predict achievement increasingly with age (about 4% at KS1 to 10% at GCSE) and show largely stable effects, with less than 1% age-specific prediction](eduyears-gps-increasing-stable-prediction-achievement.md) — related
 - [Polygenic scores based on the Lee et al. (2018) GWAS show a meta-analytic association of ρ = 0.27 with educational attainment](pgs-educational-attainment-rho-27-meta.md) — related
 - [Polygenic scores show a meta-analytic association of ρ = 0.24 with educational achievement](pgs-educational-achievement-rho-24-meta.md) — related
-- Polygenic score correlations with academic achievement strengthen over compulsory education, with the EA PGS correlation rising from 0.20 at age 7 to 0.36 at age 16 — possibly the same claim (merge candidate)
-- Family environments, especially family SES, mediate polygenic score effects on academic achievement across development, with SES mediating nearly one third of the EA PGS prediction at some ages — related
 - [Non-cognitive skills predict academic achievement beyond cognitive ability at every stage of compulsory education, with self-reported prediction increasing from β = 0.10 at age 9 to β = 0.58 at age 16](ncs-predict-achievement-beyond-cognition.md) — related
 - [NonCog polygenic score prediction of academic achievement increases across development, reaching effects comparable to the Cog PGS by age 16 (β = 0.22)](noncog-pgs-prediction-increases-development.md) — related
-- Within-family sibling-difference analyses show the direct NonCog PGS effect on achievement also increases from age 7 to 16, while direct Cog PGS effects remain stable — related
 - [Prediction of educational achievement from GPS and SES increases steadily from age 7 to age 16](gps-ses-prediction-increases-school-years.md) — related

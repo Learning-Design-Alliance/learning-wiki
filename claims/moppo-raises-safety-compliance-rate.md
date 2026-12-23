@@ -47,7 +47,7 @@ Haiyan Fu. (2026). The impact of GenAI-assisted instructional design on the teac
 
 `q2 · i?` · `causal · r2`
 
-Ablation experiments (Fig. 8, Table 5) isolating component contributions: removing MOPPO lowered compliance to 78.5% (GPT-4 baseline level per Table 8 sensitivity rows); the full model reached 98.2% compliance.
+Ablation experiments (Fig. 8, Table 5) isolating component contributions: removing MOPPO lowered compliance to 78.5% (the value Table 8 gives for a logic-only 1.0:0.0 reward weighting); the full model reached 98.2% compliance.
 
 > "Detailed data in Table 5 shows that the MOPPO algorithm can improve the safety compliance rate from 78.5% to 98.2%; meanwhile, it can maintain high-intensity exercise design through multi-objective balance"
 
@@ -62,9 +62,8 @@ Ablation experiment results shown in Fig. 8: the w/o FitRec configuration sharpl
 > "removing FitRec data (w/o FitRec) will cause a sharp increase in load prediction error, resulting in a serious intensity hallucination"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text cites Table 5 for a rise in safety compliance from 78.5% to 98.2% that Table 5 does not contain; it says a 0.4 load weight minimises prediction error, but Table 8 prints lower errors (2.15, 1.98) at 0.6 and 0.8; the study is called quasi-experimental although students were randomised.
 
 ## Related Claims
 - [MoE-Trans-MOPPO reduces lesson-plan preparation time and subjective cognitive load in pre-service PE teachers](moe-trans-moppo-reduces-preparation-time-cognitive-load.md) — related
-- [Reward weight ratio of logic 0.6 to load 0.4 yields a Pareto-optimal trade-off between text quality and load safety](reward-weight-logic-load-pareto-optimal.md) — related
 - [MoE-Trans-MOPPO predicts physiological load of generated PE lesson plans far more accurately than general models (MSE = 2.41)](moe-trans-moppo-load-prediction-accuracy.md) — related

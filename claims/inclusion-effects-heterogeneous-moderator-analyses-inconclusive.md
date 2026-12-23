@@ -9,7 +9,6 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-13
 sources:
   - id: dalgaard-2022
     resource: "https://doi.org/10.1002/cl2.1291"
@@ -25,10 +24,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-13 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Primary studies showed a wide range of both large positive and large negative effect sizes, and planned moderator analyses (gender, age, type and severity of special need, part- or full-time inclusion, co-teaching) yielded inconclusive results. [→ Dalgaard 2022](#dalgaard-2022)
+`q2 i?` Primary studies showed a wide range of both large positive and large negative effect sizes, and the moderator analyses that could be run (type of disability, mean age, co-teaching) yielded inconclusive results; the other planned moderators could not be analysed. [→ Dalgaard 2022](#dalgaard-2022)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Dalgaard, N. T., Bondebjerg, A., Viinholt, B. C. A., & Filges, T. (2022). The ef
 
 `q2 · i?` · `quant-synthesis · r3`
 
-Across the review's random effects meta-analyses, the authors report "a moderate amount of heterogeneity" and that single factor sub-group analyses of moderators were inconclusive; no moderator effect sizes are printed.
+Across the review's random effects meta-analyses, the authors report "a moderate amount of heterogeneity" and that single factor sub-group analyses of moderators were inconclusive; the printed subgroup effects had overlapping confidence intervals.
 
 > "There was some inconsistency in the direction and magnitude of the effect sizes between the primary studies in all analyses and a moderate amount of heterogeneity. We attempted to investigate the heterogeneity by single factor sub‐group analyses, but results were inconclusive."
 
@@ -51,9 +50,5 @@ Across the review's random effects meta-analyses, the authors report "a moderate
 - [For assessments taken less than 24 months since exposure, the evidence on deployment effects on mental health is inconclusive](deployment-short-term-evidence-inconclusive.md) — related
 - [Individually analyzed method and approach studies show widely varying effects, with analogy-enhanced teaching rated most effective and two studies insignificant](method-approach-effect-sizes-vary-analogy-largest.md) — related
 - [Inclusion in general is very unlikely to increase or decrease learning and psychosocial adjustment of children with special needs](inclusion-general-no-increase-or-decrease-learning-psychosocial.md) — related
-- The review planned meta‐analytic synthesis but could not use it because only one study met the inclusion criteria — related
-- Meta-analysis offers additional strengths of increased statistical power, moderator analyses, and model testing — a broader claim this one bears on
 - [Planned moderator subgroup analyses could not be conducted because fewer than 10 studies per subgroup were available](subgroup-analyses-underpowered-moderators.md)
 - [Intelligence and personality factors show no relationship to the influence of conclusion-drawing](no-intelligence-personality-relation-conclusion-drawing.md) — a narrower finding that bears on this claim
-- Moderator analyses for manipulative effects are inconclusive, with no discernable heterogeneity across participant and intervention characteristics — related
-- Students created their own analogies after being introduced to analogies, and in-group activities increased — related

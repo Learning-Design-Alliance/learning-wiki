@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: a-pradheepa-2025
     resource: "https://doi.org/10.29140/ajal.v8n1.2073"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A meta-analysis by Tsai and Liu (2018), as reported by this review, found digital games effective for SLV acquisition with positive long-term retention effects. [→ A. Pradheepa 2025](#a-pradheepa-2025)
@@ -38,7 +37,7 @@ A. Pradheepa, K. Gurusamy & T. Pushpanathan. (2025). The role of language games 
 
 `q2 · i?` · `quant-synthesis · r2`
 
-The review attributes this to Tsai and Liu (2018), reporting that learners using gamified tools showed improved retention compared with counterparts using conventional approaches; no effect size is printed in the text provided.
+The review attributes the long-term retention finding to Tsai and Liu (2018); separately, from the studies it read, it says learners using gamified tools showed improved retention compared with counterparts using conventional approaches. No effect size is printed in the text provided.
 
 > "A meta-analysis by Tsai and Liu (2018) found that digital games are very effective for Second Language Vocabulary (SLV) acquisition and their long-term retention has positive effects"
 
@@ -54,7 +53,7 @@ The review attributes this to Tsai and Liu (2018), reporting that learners using
 - [Game design, not learner age or linguistic background, determines DGBL effectiveness; adventure games outperform non-adventure games](game-design-moderates-dgbl-effectiveness.md) — related
 - [Adventure video games with supplementary vocabulary material outperform control conditions on receptive and productive vocabulary tests](adventure-games-supplementary-material-vocabulary.md) — related
 - [Task-essentialness and productive use of new words in goal-directed activity may positively affect vocabulary learning and retention](task-essentialness-goal-directed-vocabulary-retention.md) — related
-- [Incidental vocabulary gains show retention problems, with losses over time moderated by feedback timing and topic interest](incidental-vocabulary-retention-problems.md) — reports the opposite
+- [Findings on how well incidental vocabulary gains last are mixed, with delayed feedback and interesting topics linked to better retention](incidental-vocabulary-retention-problems.md) — reports the opposite
 - [Practice defined as meaningful language use plus effortful practice of difficult features is beneficial and even essential for second language acquisition](meaningful-effortful-practice-beneficial-essential-l2.md) — related
 - [Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](captioning-second-language-videos-large-benefits.md) — related
 - [Extramural English gaming relates to better L2 proficiency, but effects vary by activity type and strategy](extramural-gaming-vocabulary-effects-mixed.md) — related
@@ -62,8 +61,6 @@ The review attributes this to Tsai and Liu (2018), reporting that learners using
 - [Children's vocabulary acquisition benefited from the robot tutor's instruction and knowledge demonstration](robot-tutor-role-vocabulary-gains.md) — related
 - [The article identifies creative drama, cooperative learning, educational games, and animations as particularly beneficial vocabulary-teaching methods](innovative-methods-beneficial-vocabulary-acquisition.md) — related
 - [Cooperative learning, computer-supported collaborative learning, and digital games probably improve learning.](cooperative-learning-cscl-and-digital-games-probably-improve-learning.md) — a broader claim this one bears on
-- Educational computer games are effective for vocabulary acquisition in foreign language learning, per a systematic review of six studies — related
-- Word analysis of 103 educational digital game studies reveals diverse terminology for the same concept — related
 - [Among the vocabulary-teaching methods used, students most often named computer games as the most enjoyable (57%), most beneficial (40%) and preferred (61%) option](students-prefer-computer-games-percentages.md) — a narrower finding that bears on this claim
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — a narrower finding that bears on this claim
 - [Design thinking cultivation, interest-based goals, and knowledge integration capabilities showed good improvement and long-term learning effects](design-thinking-knowledge-integration-improvement.md) — related

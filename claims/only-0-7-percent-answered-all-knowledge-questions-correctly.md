@@ -46,7 +46,5 @@ Overall knowledge score from the MENA physician survey (n = 999). The article re
 
 
 ## Related Claims
-- 83.1% of surveyed MENA physicians considered childhood obesity a serious issue, while 16.9% did not — related
 - [Only 25.2% and 46.6% of surveyed physicians knew the correct cut-off criteria for infant overweight and obesity](poor-knowledge-infant-overweight-obesity-cutoffs.md) — a narrower finding that bears on this claim
-- Many surveyed physicians did not recognize long-term complications of early childhood obesity — a narrower finding that bears on this claim
 - [At least half of surveyed pediatricians gave incorrect answers on physical activity to fight obesity in youth](pediatricians-incorrect-obesity-pa-answers.md) — related

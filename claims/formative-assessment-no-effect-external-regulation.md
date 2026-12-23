@@ -25,7 +25,7 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` None of the conditions were affected by the intervention on external regulation scores; condition, time, and condition × time effects were not significant. [→ Beekman K 2021](#beekman-k-2021)
+`q3 i?` None of the conditions were affected by the intervention on external regulation scores; condition and condition × time effects were not significant, while Table 6 marks a significant time effect. [→ Beekman K 2021](#beekman-k-2021)
 
 ## Evidence
 
@@ -40,7 +40,7 @@ Multilevel analysis of external regulation scores across pretest, posttest, and 
 > "none of the conditions were affected by the intervention on external regulation scores,nordidscoresdiffersigniﬁcantly between conditions; both condition and time revealed no signiﬁcant effects."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 6 marks F = 0.65 (time, self-regulation) as p < 0.05, which is impossible, and the text contradicts the table on time effects for external regulation and extrinsic motivation. The condition and condition × time results the claims rest on are consistent.
 
 ## Learner Variables
 - [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied

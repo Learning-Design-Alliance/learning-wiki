@@ -49,7 +49,7 @@ Experiment 1 (bicycle tire pump lesson) compared concurrent, four successive, an
 - [Animation without concurrent narration was no more effective than no instruction for meaningful learning](animation-alone-no-better-than-no-instruction.md) — related
 - [Concurrent animation with narration improved problem-solving transfer over all other formats in the brake lesson replication](mayer-anderson-1992-concurrent-problem-solving-brakes.md) — related
 - [Students learning from an animation with concurrent narration outperform students learning with concurrent on-screen text on retention, transfer, and matching (Experiment 1)](narration-beats-on-screen-text-exp1.md) — related
-- [All narration or animation treatments produced equivalent retention that exceeded a no-instruction control in the pump lesson](mayer-anderson-1992-retention-pumps.md) — related
+- [All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments](mayer-anderson-1992-retention-pumps.md) — related
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related
 - [Adding background music to a narrated animation led students to produce significantly fewer problem solutions in two experiments](music-impairs-transfer-narrated-animation.md) — related
 - [Pre-training before the animation outperformed identical training after it on pump transfer in Experiment 3](pretraining-order-effect-pump-transfer.md) — related

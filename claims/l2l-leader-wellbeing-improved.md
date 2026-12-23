@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Learning to Lead student Leaders' self-reported wellbeing improved significantly versus control (d = 0.07)"
-description: "Learning to Lead student Leaders' self-reported wellbeing improved significantly versus control (d = 0.07)"
+title: "Learning to Lead student Leaders' self-reported wellbeing declined less than control Leaders' over the program (d = 0.07)"
+description: "Learning to Lead student Leaders' self-reported wellbeing declined less than control Leaders' over the program (d = 0.07)"
 id: l2l-leader-wellbeing-improved
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Learning to Lead student Leaders' self-reported wellbeing improved significantly versus control (d = 0.07)
+# Learning to Lead student Leaders' self-reported wellbeing declined less than control Leaders' over the program (d = 0.07)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q4` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i0` Intervention Leaders improved significantly more than controls on the Short Warwick Edinburgh Mental Wellbeing Scale (d = 0.07). [→ Wade 2026](#wade-2026)
+`q4 i0` Intervention Leaders' scores on the Short Warwick Edinburgh Mental Wellbeing Scale declined significantly less than controls' (−0.28 vs −1.04 units; d = 0.07). [→ Wade 2026](#wade-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Wade, L., Beauchamp, M. R., Nathan, N., Smith, J. J., Leahy, A. A., Bao, R., Ken
 
 `q4 · i0` · `causal · r2`
 
-Secondary outcome of the cluster RCT using the Short Warwick Edinburgh Mental Wellbeing Scale (α = 0.80) at baseline and intervention end. The adjusted improvement was "0.77 units (95% CI 0.09–1.44, d = 0.07)", a small effect.
+Secondary outcome of the cluster RCT using the Short Warwick Edinburgh Mental Wellbeing Scale (α = 0.80) at baseline and intervention end. Scores fell in both groups; the adjusted difference was "0.77 units (95% CI 0.09–1.44, d = 0.07)", a small effect.
 
 > "There were statistically significant improvements in Leaders’ wellbeing: 0.77 units (95% CI 0.09–1.44, d = 0.07) and time on-task in the classroom (expressed as the percentage of time spent on-task): 7% (95% CI 3–12, d = 0.14) favoring the intervention condition."
 

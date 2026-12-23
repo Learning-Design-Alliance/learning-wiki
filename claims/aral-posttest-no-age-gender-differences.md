@@ -45,9 +45,7 @@ Secondary comparison of post-test scores grouped by age and gender in the same 4
 
 
 ## Related Claims
-- The difference between ARAL pre-test and post-test scores was statistically significant (t = -5.952, p = 0.001) — related
 - [Grade 1 pupils' mean reading score increased from 8.56 at pre-test to 15.02 at post-test after implementation of the ARAL Reading Program](aral-reading-pre-post-mean-increase.md) — related
-- Most Grade 1 pupils performed at low reading levels before the ARAL intervention — related
 - [No significant age effect on reading performance of pupils with hearing impairment taught with the embossed picture technique](no-age-effect-embossed-picture-reading.md) — related
 - [WLEIS and ARP scores did not differ significantly by gender, years of study or age in either group](no-demographic-differences-ei-aq-scores.md) — related
 - [No significant gender difference in Arabic oral skills gains when both groups are taught with VTM or traditional methods](vtm-arabic-oral-skills-no-gender-effect.md) — related

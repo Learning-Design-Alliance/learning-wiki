@@ -68,6 +68,6 @@ Bayesian network meta-analysis of clinical practice capacity reported in 2 studi
 - [For literature reading ability in TACE teaching, PBL combined with CBL ranked best, followed by PBL alone](pbl-cbl-best-literature-reading-ability-tace.md) — related
 - [For method satisfaction degree in TACE teaching, PBL combined with CBL was the most satisfied among students, followed by PBL alone](pbl-cbl-most-satisfied-tace-students.md) — related
 - [For theoretical knowledge examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL combined with CBL](pbl-tbl-best-theoretical-knowledge-scores-tace.md) — related
-- [For learning interest and learning efficiency in TACE teaching, PBL combined with TBL ranked best, followed by PBL combined with CBL](pbl-tbl-best-learning-interest-efficiency-tace.md) — related
+- [For questionnaire-rated learning interest and efficiency in TACE teaching, PBL combined with TBL ranked best, followed by PBL combined with CBL, with PBL plus TBL tested in only one study](pbl-tbl-best-learning-interest-efficiency-tace.md) — related
 - [In TACE clinical teaching in China, combining PBL and CBL shows more effectiveness than other compared teaching methods across nine measured outcomes](pbl-cbl-combination-most-effective-tace-teaching.md) — a broader claim this one bears on
-- [For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone](pbl-tbl-best-practical-skills-scores-tace.md) — related
+- [For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone, with PBL plus TBL tested in only one study](pbl-tbl-best-practical-skills-scores-tace.md) — related

@@ -45,7 +45,6 @@ Prospective two-stage observational study of 10 European EMS sites (n = 200 adul
 
 
 ## Related Claims
-- Participants rate real-time objective feedback as highly useful and easy to use during CPR manikin training — related
 - [Real-time objective feedback significantly improves infant CPR performance, with a larger improvement than for adult CPR](real-time-feedback-improves-infant-cpr-performance.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — a broader claim this one bears on

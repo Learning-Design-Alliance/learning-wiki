@@ -52,7 +52,6 @@ Baseline cross-sectional correlations from a latent variable cross-lagged panel 
 - [GPA correlates positively and significantly with almost all motor competence and physical fitness measures but negatively with BMI in young school-aged children](gpa-correlates-positively-motor-competence-fitness-negatively-bmi.md) — related
 - [Neither sex nor age group moderates the motor competence–physical activity relationships in preschoolers, and adjustment for SES and BMI does not change the effects](no-sex-age-moderation-mc-pa-preschool.md) — related
 - [Physical activity is not a longitudinal determinant of motor competence in preschoolers, nor motor competence of physical activity (negligible cross-lagged effects)](null-cross-lagged-mc-pa-preschoolers.md) — related
-- On average, preschool children performed better on motor competence tests and were more physically active at one-year follow-up than at baseline — related
 - [Preschoolers receiving the All 4 Kids© intervention improved more in the 12-skill composite than children receiving usual physical activity programming](all4kids-12skills-intervention-beats-comparison.md) — related
 - [Higher BMI is negatively correlated with motor coordination, stability, and the skill composite, but not with object control skill competency](bmi-negative-correlate-motor-competence.md) — related
 - [Longitudinal evidence links childhood object control skill to adolescent physical activity, but locomotor skill does not](childhood-object-control-predicts-adolescent-pa.md) — related

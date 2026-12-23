@@ -47,7 +47,7 @@ Repeated measures ANOVA on the two groups over three assessments one week apart 
 ## Related Claims
 - [Operating room trainees assessed with the Mini-CEX score significantly higher than trainees assessed with the routine Logbook](mini-cex-higher-scores-than-logbook-operating-room-trainees.md) — related
 - [Mean assessment scores rise across the three tests in both groups (Mini-CEX 81.57 to 97.42; Logbook 44.36 to 65.64)](mini-cex-logbook-scores-rise-across-three-tests.md) — related
-- [An operational exercise empowerment program increased nurses' disaster response competence across all domains, with a significant group-by-time interaction](operational-exercise-program-increased-disaster-competence.md) — related
+- [Nurses in an operational exercise empowerment program had higher disaster response competence than a comparison group after the program and at three months, in a quasi-experimental study](operational-exercise-program-increased-disaster-competence.md) — related
 - [ATLS simulation training produces a significantly greater improvement in clinical decision-making scores over time than no training (significant time × group interaction).](atls-simulation-improves-trauma-decision-making-nursing-students.md) — related
 - [Self-directed learning scores increase significantly across the three measurements over the semester](self-directed-learning-increases-across-three-measurements.md) — related
 - [Some instruments show construct-validity indications from ratings increasing over time, but for most instruments validity evidence remains to be provided](construct-validity-inferred-from-ratings-increasing-over-time.md) — related

@@ -54,4 +54,3 @@ In the linear mixed-effects model of 80 students' overall scores, the interactio
 - [Session-level effect sizes for the group difference grew to a moderate level approaching Hattie's hinge point](session-level-effect-sizes-approach-hinge-point.md) — related
 - [Theoretical exam scores did not differ between conventional, digital-only, and hybrid instructional groups](theoretical-exam-scores-similar-three-instructional-models.md) — related
 - [No statistically significant interaction between educational approach (gamified vs conventional) and time of testing on theoretical knowledge or practical skills scores in POCUS training](gamified-conventional-no-interaction-pocus.md) — related
-- The post-training between-group difference approached but did not reach conventional statistical significance (P = 0.06) — related

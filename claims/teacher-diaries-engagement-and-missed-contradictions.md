@@ -45,7 +45,7 @@ Qualitative thematic analysis of the reflective diaries teachers submitted after
 
 
 ## Related Claims
-- [AI use raised ethical dilemmas about empathy and academic integrity while fostering metacognitive reflection through fact-checking](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
+- [Undergraduates using ChatGPT worried about lost human connection and unclear academic-integrity rules, and a few said checking its output made them more critical](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
 - [The combined training-plus-diary condition improved specific SRL components: SRL knowledge, metacognitive strategies, cognitive strategies (elaboration, organisation, critical thinking), and resource management strategies (time-management, effort regulation)](combined-condition-improved-specific-srl-components.md) — related
 - [Word cloud analysis prompted qualitative changes in student thinking including objective analysis and purposeful reflection](word-clouds-prompt-changes-in-thinking.md) — related
 - [Reflective diaries indicate students with engagement-style and information-seeking-style CT articulated different forms of growth in VaKE forums, while reporting insufficient teacher-student interaction](vake-forum-diaries-style-differences-and-facilitation-gaps.md) — related

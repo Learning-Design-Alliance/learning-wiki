@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A cyber–physical ball unit providing multiple representations improved tenth-graders' physics grades more than video-and-numerical-exercise instruction"
-description: "A cyber–physical ball unit providing multiple representations improved tenth-graders' physics grades more than video-and-numerical-exercise instruction"
+title: "Tenth-graders in the class that used a cyber–physical ball alongside videos scored higher on physics quizzes than the class that did numerical exercises instead (p = 0.05)"
+description: "Tenth-graders in the class that used a cyber–physical ball alongside videos scored higher on physics quizzes than the class that did numerical exercises instead (p = 0.05)"
 id: cps-ball-improves-physics-grades
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-11
 sources:
   - id: guentulle-2024
     resource: "https://doi.org/10.3390/educsci14030293"
@@ -29,16 +28,16 @@ sources:
     rigour: 2
 ---
 
-# A cyber–physical ball unit providing multiple representations improved tenth-graders' physics grades more than video-and-numerical-exercise instruction
+# Tenth-graders in the class that used a cyber–physical ball alongside videos scored higher on physics quizzes than the class that did numerical exercises instead (p = 0.05)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Guentulle 2024 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` At baseline, the experimental and control groups did not differ significantly in physics grades. [→ Guentulle 2024](#guentulle-2024)
-`q2 i?` After the five-session unit, the experimental group achieved significantly better grades than the control group. [→ Guentulle 2024 (2)](#guentulle-2024-2)
+`q2 i?` On quizzes given during the five-session unit, the experimental class scored higher than the control class (p = 0.05). [→ Guentulle 2024 (2)](#guentulle-2024-2)
 
 ## Evidence
 
@@ -63,9 +62,8 @@ Post-intervention ANOVA on the mean score from four in-class quizzes of five tru
 > "When analyzing the data on academic performance following the intervention, the ANOVA test revealed significant differences between the experimental group and the control group (F(1,46) = 3.76; p = 0.05), in favor of the experimental group"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed degrees of freedom and p values do not agree: the creativity ANCOVAs are F(2,25) with 49 students, F(2,25) = 8.11 is printed as p < 0.001 (it gives about 0.002), and F(2,25) = 0.30 as p = 0.58 (it gives about 0.74).
 
 ## Related Claims
-- [The cyber–physical ball unit improved students' creativity fluency and flexibility relative to the control group](cps-ball-improves-creativity-fluency-flexibility.md) — related
+- [Students in the class taught with a cyber–physical ball scored higher than the comparison class on creative fluency and flexibility after the unit](cps-ball-improves-creativity-fluency-flexibility.md) — related
 - [No significant difference between the experimental and control groups in creativity originality after the intervention](cps-ball-originality-no-significant-difference.md) — related
-- Focus-group students valued the ball activities as their favorite part of class and related them to the theory — related

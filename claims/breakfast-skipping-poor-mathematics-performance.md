@@ -46,8 +46,6 @@ Table 3 secondary exposure, Mathematics outcome, adjusted multilevel logistic re
 
 ## Related Claims
 - [Breakfast skipping is associated with poor academic performance among Ethiopian students (pooled effect size 3.47)](breakfast-skipping-poor-academic-performance-ethiopia.md) — a broader claim this one bears on
-- Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students — related
-- Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors — reports the opposite
 - [Regular breakfast consumption is associated with increased odds of high academic achievement in Norwegian adolescent girls and boys, most strongly in girls](regular-breakfast-associated-high-academic-achievement-norwegian-adolescents.md) — related
 - [Increased frequency of habitual breakfast is consistently positively associated with academic performance in children and adolescents](habitual-breakfast-frequency-academic-performance.md) — a broader claim this one bears on
 - [Eating breakfast at least 4 days per week is associated with higher subjective academic achievement among university students](breakfast-four-days-higher-saas.md) — related

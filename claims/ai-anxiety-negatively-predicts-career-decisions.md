@@ -51,8 +51,6 @@ SEM path analysis of survey data from 315 Chinese college students. AI anxiety d
 ## Related Claims
 - [AI anxiety correlates negatively with career adaptability, self-efficacy, and career decisions in Chinese college students](ai-anxiety-negative-correlations-career-variables.md) — related
 - [Career adaptability partially mediates the negative effect of AI anxiety on career decisions, accounting for 63.35% of the total effect](career-adaptability-mediation-ai-anxiety-career-decisions.md) — possibly the same claim (merge candidate)
-- AI employment threat perception positively predicts career decision-making anxiety among Chinese college students — related
-- Perceived employability partially mediates the relationship between AI employment threat perception and career decision-making anxiety — related
 - [Career adaptability positively predicts college students' career decisions](career-adaptability-positively-predicts-career-decisions.md) — related
 - [Perceived employability negatively predicts career decision-making anxiety among Chinese college students](perceived-employability-negatively-predicts-career-anxiety.md) — related
 - [AI employment threat perception negatively predicts perceived employability among Chinese college students](ai-threat-negatively-predicts-perceived-employability.md) — related

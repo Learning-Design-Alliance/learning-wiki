@@ -38,7 +38,7 @@ In a month-long intensive program, the authors managed mental and physical fatig
 
 ## Claims
 
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](../claims/cmb-vigour-concentration-fatigue.md) [+W]
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](../claims/cmb-vigour-concentration-fatigue.md) [+W]
 - [A 10-minute run break midway through a lecture improves objectively measured visual attention in university students](../claims/cmb-run-improves-visual-attention.md) [+W]
 
 ## Related Strategies

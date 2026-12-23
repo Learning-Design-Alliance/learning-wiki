@@ -43,13 +43,12 @@ Bonferroni post hoc analysis of learning scores in the three-group quasi-experim
 > "However, no significant difference was detected between the FC and control groups (p > 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: Levene F = 4.02 with p = 0.21 is not possible for three groups of this size, group sizes sum to 112 against a stated 111, and the flipped-lecture mean difference is printed as 0.63 where the means give 0.50. The conclusions do not turn on these.
 
 ## Related Claims
 - [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — reports the opposite
 - [Flipped learning produced no statistically significant difference in post-test video-production skill and knowledge scores compared with traditional lectures](flipped-learning-no-posttest-advantage-video-production.md) — possibly the same claim (merge candidate)
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-laboratory-ospe-immunohematology.md) — reports the opposite
-- Both the flipped-learning group and the lecture-based control group showed statistically significant within-group gains from pre-test to post-test — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — reports the opposite
 - [Undergraduate medical students taught acute coronary syndrome with combined PBL, MDT, and flipped classroom methods scored higher on a theoretical exam than students taught by traditional didactic lectures](pbl-mdt-flipped-higher-theoretical-exam-scores-acs.md) — reports the opposite
 - [The flipped classroom model does not significantly enhance student course interaction in live online classes](fcm-loc-no-interaction-difference.md) — related
@@ -71,7 +70,7 @@ Bonferroni post hoc analysis of learning scores in the three-group quasi-experim
 - [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — related
 - [Flipped-classroom ACLS instruction produces no statistically significant difference in simulation-based competency scores versus lecture-based instruction among senior medical students](flipped-classroom-acls-simulation-competency-null.md) — a narrower finding that bears on this claim
 - [Freshmen's physics test scores showed statistically significant gains from pre-test to post-test after an integrated teaching methodology combining peer learning, technology and lectures in large size classes, in a within-group pre-post analysis](itm-effective-physics-large-size-classes.md) — related
-- [The flipped classroom approach significantly enhanced senior high school students' learning achievement in textile weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-achievement-shs.md) — reports the opposite
-- [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-self-efficacy.md) — related
+- [First-year senior high school students in a flipped-classroom weaving class scored higher on the textile weaving post-test than a class taught in the traditional teacher-centred way](fc-enhances-weaving-achievement-shs.md) — reports the opposite
+- [Students in a flipped-classroom weaving class rated their self-efficacy higher after the course than a class taught in the traditional teacher-centred way](fc-enhances-weaving-self-efficacy.md) — related
 - [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — reports the opposite
 - [Online blended flipped case-study teaching achieved significantly higher academic performance than live broadcast teaching, while blended roleplay teaching did not differ significantly](online-blended-case-studies-outperform-live-broadcast-performance.md) — related

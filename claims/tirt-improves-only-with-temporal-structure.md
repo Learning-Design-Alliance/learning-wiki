@@ -48,4 +48,3 @@ Cross-validated online prediction across three datasets. On Knewton, TIRT accura
 ## Related Claims
 - [Hierarchical IRT, which exploits item grouping structure, was the best-performing model across the board except on one metric](hirt-best-performing-item-grouping.md) — related
 - [Simple IRT-based models do as well or significantly better than DKT across all three evaluated datasets on online response prediction](irt-models-match-or-beat-dkt-online-prediction.md) — related
-- A windowed percent-correct analysis shows an optimal window length only in the Knewton dataset, indicating nontrivial temporal structure there — a narrower finding that bears on this claim

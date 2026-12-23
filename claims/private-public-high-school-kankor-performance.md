@@ -48,7 +48,6 @@ Descriptive comparison of three high-reputation Herat schools (two public, one p
 - [High school scores are not strongly related to success in Kankor because some schools' scoring systems are untrustworthy, so direct admission based on high school grades is not recommended](high-school-grades-weakly-related-to-kankor-success.md) — related
 - [Success in Kankor is not dependent on any particular category of questions; candidates need high scores across all categories to reach a preferred institution](kankor-success-not-dependent-on-question-category.md) — related
 - [Most Kankor candidates score below 200 points, and admission outcomes depend on the slots available at educational institutions rather than on score alone](kankor-score-distribution-and-slot-dependent-admission.md) — related
-- Urban, private, and larger schools tend to have higher SES and higher achievement in the Chinese sample — a broader claim this one bears on
 - [AP and IB programs in neighborhood high schools serve students with higher-than-average but below selective-enrollment achievement](ap-ib-fill-gap-for-mid-high-achievers.md) — related
 - [Private schools outperform subsidised schools, which outperform public schools, on eighth-grade academic performance](institution-type-performance-gradient-chile.md) — a broader claim this one bears on
 - [No school type stood out on TAP performance, but charter schools had substantially lower dropout rates after controlling for incoming student characteristics](chicago-charter-schools-lower-dropout-rates.md) — related

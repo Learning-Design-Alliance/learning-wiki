@@ -17,7 +17,7 @@ sources:
 # Evaluate an instructional web system's usability with a scenario-based heuristic walkthrough using pretests, observed task scenarios, and posttests.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article adopts the scenario-based heuristic walkthrough (Sears, 1997) as the most suitable usability evaluation method when both low-level and high-level problems must be revealed and only a few experts are available. Experts perform a series of operations while thinking aloud; an observer records completion, durations and behaviours with software (Data Logger Tool v4.2). The article's procedure used a pretest for demographics and experience, role-specific scenarios (20 tasks for academics, 19 for students), and a posttest on satisfaction, taking about 30 minutes.
@@ -39,9 +39,8 @@ The article adopts the scenario-based heuristic walkthrough (Sears, 1997) as the
 
 ## Claims
 
-- [Academic participants failed to complete 5 of 20 scenario tasks, with difficulties concentrated in creating a Web Macerası, adding tasks and steps, and writing feedback with scores.](../claims/instructors-failed-5-of-20-tasks.md) [+W]
+- [Some academics could not complete 5 of 20 scenario tasks: creating and updating a Web Macerası, adding tasks and steps, and writing feedback with scores](../claims/instructors-failed-5-of-20-tasks.md) [+W]
 - [Student participants completed 12 of 19 scenario tasks, with most difficulty in passport application, file upload, and locating feedback and scores.](../claims/students-completed-12-of-19-tasks.md) [+W]
-- [Task completion times averaged 33.3 minutes for academics across 20 tasks and 26.6 minutes for students across 19 tasks.](../claims/task-completion-times-both-groups.md) [+W]
 - [In a heuristic walkthrough usability test, both the student and academic participant groups completed the scenario tasks with approximately 75% success.](../claims/web-macerasi-usability-75-percent-success.md) [+W]
 
 ## Related Strategies

@@ -47,6 +47,5 @@ Ordinal logistic regression models on belief ratings from the 117-teacher survey
 ## Related Claims
 - [More extensive AI training is associated with more frequent use of AI for pronunciation teaching](ai-training-associated-with-more-frequent-pronunciation-ai-use.md) — related
 - [Fear that AI will replace jobs creates significant barriers to workforce engagement in AI literacy training](job-replacement-fear-barriers-ai-training.md) — related
-- MA holders agree more on AI's effectiveness and MA and PhD holders express less concern about data collection than BA holders — related
 - [Agency metaphors expressed fear that GenAI steals human agency and threatens jobs, reflecting a binary human-versus-machine model](agency-metaphors-genai-fear-of-agency-loss.md) — related
 - [Comparing their own analyses with LLM outputs empowered students' sense of competence and reduced concerns about LLMs replacing human expertise](llm-comparison-empowers-competence.md) — related

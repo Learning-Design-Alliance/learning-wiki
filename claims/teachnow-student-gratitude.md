@@ -44,5 +44,4 @@ Student-perspective data gathered through the post-session thank-you mechanism i
 ## Related Claims
 - [As an optional feature, TeachNow delivered over 12,300 minutes of 1:1 help to 375 unique students in one MOOC](teachnow-deployment-usage-scale.md) — related
 - [A single teacher-initiated TeachNow session increases student course progression and retention in a MOOC](teachnow-session-increases-retention.md) — related
-- Residents overwhelmingly endorse simulation training sessions as part of the residency curriculum after the course — related
 - [Most volunteer teachers who used TeachNow rated it among their most enjoyable, impactful, and professionally developing course activities](teachnow-teacher-perceptions.md) — related

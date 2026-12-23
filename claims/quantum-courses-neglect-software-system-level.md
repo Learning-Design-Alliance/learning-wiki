@@ -47,4 +47,3 @@ The authors' own narrative review of existing quantum computing courses (univers
 
 ## Related Claims
 - [The workload and topic coverage of the first course offering were too ambitious for the average CS student, and the programming competition added undue pressure](course-workload-too-ambitious-first-offering.md) — related
-- The QuCS lecture series reached a large global audience, hosting nearly 40 lectures with over 40 speakers from more than eight countries and over 1000 subscribers — related

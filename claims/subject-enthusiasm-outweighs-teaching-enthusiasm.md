@@ -45,5 +45,4 @@ Mahler Daniela, Großschedl Jörg, Harms Ute. (2018). Does motivation matter? �
 
 
 ## Related Claims
-- Open-mindedness facets show no significant unique associations with student-rated teaching quality or teacher enthusiasm in bifactor-(S-1) models — related
 - [Teachers' subject-specific enthusiasm is significantly positively related to students' performance](subject-specific-enthusiasm-positive-student-performance.md) — possibly the same claim (merge candidate)

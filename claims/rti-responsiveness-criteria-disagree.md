@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Different responsiveness-determination approaches (status vs. slope, criteria, domains, cut points) identify different students as adequate and inadequate responders, with little or no overlap
-description: Different responsiveness-determination approaches (status vs.
+title: "Different ways of determining response to intervention (status vs. slope, criteria, domains, cut points) are likely to identify different students as adequate and inadequate responders, and there may be little or no overlap"
+description: "Different ways of determining response to intervention (status vs. slope, criteria, domains, cut points) are likely to identify different students as adequate and inadequate responders, and there may be little or no overlap"
 id: rti-responsiveness-criteria-disagree
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Different responsiveness-determination approaches (status vs. slope, criteria, domains, cut points) identify different students as adequate and inadequate responders, with little or no overlap
+# Different ways of determining response to intervention (status vs. slope, criteria, domains, cut points) are likely to identify different students as adequate and inadequate responders, and there may be little or no overlap
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -52,7 +52,6 @@ The review states the four dimensions on which responsiveness methods differ (st
 - [Both inadequate responder groups show more teacher-rated attention problems and lower self-reported self-efficacy than typical readers](inadequate-responders-attention-self-efficacy-deficits.md) — related
 - [Inadequate responders to fourth-grade reading intervention show lower verbal knowledge and listening comprehension than adequate responders and typical readers](inadequate-responders-lower-oral-language-than-adequate.md) — related
 - [The multivariate omnibus test shows significant cognitive profile differences across the four reader groups](omnibus-cognitive-profile-differences-four-groups.md) — related
-- Included studies show considerable variation in the cut-off criteria used to identify students with co-occurring mathematics and reading difficulties — related
 - [Inadequate response rates are far higher when indexed by final performance level than by normalized growth](inadequate-response-rates-growth-versus-final-status.md) — a narrower finding that bears on this claim
 - [Pre-intervention math performance does not forecast which at-risk students will respond inadequately to intervention](pre-intervention-skill-not-forecast-inadequate-response.md) — related
 - [In a school sample of 325 fifth graders, reading deficits occurred at 3.69% and numerical deficits at 7.08%, with high overlap (58.3% of readers, 30.4% of children with numerical deficits also failing the other domain)](dyslexia-dyscalculia-prevalence-overlap-school-sample.md) — related

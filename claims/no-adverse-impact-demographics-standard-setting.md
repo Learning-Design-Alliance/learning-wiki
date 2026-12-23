@@ -43,7 +43,7 @@ Demographic characteristics of failing students under conjunctive, raw-score com
 > "We failed to find adverse impact with the study of demographics, but this aspect of the study was not especially strong."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says adjustment raised grade 8 and lowered grade 10 fail rates, but Tables 9 and 10 show the reverse (grade 8 52.2% to 42.6%, grade 10 44.5% to 50.5%); the text's conjunctive agreement figures (.699, .702, .706, .547) also do not match Table 10's proportions.
 
 ## Related Claims
 - [No significant correlation between demographic variables and the trainee-supervisor rating difference](no-demographic-correlation-with-rating-difference.md) — related

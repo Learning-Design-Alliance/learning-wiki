@@ -62,7 +62,7 @@ Information-curve comparison result for the twenty vocabulary items: "Multiple s
 > "Multiple scoring proves substantially more precise for subjects of less than median ability, and about equally precise for subjects above the median."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [The nominal category latent trait model shows excellent fit by chi-square criterion in an application to twenty vocabulary items](nominal-model-excellent-fit-vocabulary-items.md) — related

@@ -63,10 +63,10 @@ The same thematic analysis found control students "more often described audio-on
 > "Control students more often described audio-only tasks as fast, monotonous, and discouraging, reporting word-by-word breakdowns and reduced effort."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The listening ANCOVA prints F(1, 55) = 16.45 with an adjusted difference of 6.40, 95% CI [4.85, 7.95]; that interval implies an F near 69, and the posttest means and SDs (21.80 vs 15.40, SDs about 3) imply a d above 2. The printed statistics disagree with each other, so the F and partial eta squared may be wrong.
 
 ## Related Claims
-- [Online digital storytelling improved Grade 7 EFL learners' comprehension of authentic listening materials more than conventional instruction](odst-authentic-listening-comprehension-gains.md) — related
+- [Grade 7 EFL learners in an online digital storytelling class scored higher on authentic listening comprehension than a class given conventional instruction](odst-authentic-listening-comprehension-gains.md) — related
 - [Within the ODST group, gains in listening comprehension were positively associated with increases in overall engagement (r = .47)](odst-listening-engagement-gain-correlation.md) — related
 - [Qualitative interviews suggest narrative features acted as a catalyst for meaning-making and peer-assisted elements provided social scaffolding for skill development](nm-pal-qualitative-mechanisms-meaning-making-scaffolding.md) — related
-- [ODST yielded significantly higher post-intervention behavioral, emotional, and cognitive engagement than conventional instruction](odst-engagement-dimensions-gains.md) — related
+- [Grade 7 EFL learners in an online digital storytelling class reported higher behavioral, emotional and cognitive engagement than a class given conventional instruction](odst-engagement-dimensions-gains.md) — related

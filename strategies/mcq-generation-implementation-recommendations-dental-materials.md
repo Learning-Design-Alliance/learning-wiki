@@ -17,7 +17,7 @@ sources:
 # Implement MCQ generation after instruction with templates, distractor guidelines, 90–120 minutes of moderated discussion, and a question repository
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 3 studies (3 causal), `q2`–`q3` · 1 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 3 studies (3 causal), `q2`–`q4` · 1 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors' five-step implementation recipe for dental curricula: "Begin with structured templates that prompt students to create questions at different cognitive levels"; provide clear guidelines for constructing distractors that reveal common misconceptions; "Allocate sufficient time (90–120 min) for faculty-moderated discussion of student-generated questions"; place the activity after traditional instruction but before summative assessments; and create repositories of high-quality student-generated questions for future teaching. The article states this requires minimal resources beyond faculty moderation time and can be integrated without major curricular reorganization.
@@ -45,7 +45,6 @@ The authors' five-step implementation recipe for dental curricula: "Begin with s
 
 - [Student MCQ generation after a didactic lecture yields higher post-test scores than additional study time in dental restorative composites (Phase 1)](../claims/student-mcq-generation-higher-posttest-phase1.md) [+M]
 - [The MCQ-generation advantage replicates in Phase 2 on glass ionomer cements after crossover (d = 1.22)](../claims/student-mcq-generation-higher-posttest-phase2.md) [+M]
-- [Students rated the MCQ-generation activity positively, with about 87% reporting enhanced understanding of dental materials concepts](../claims/student-mcq-generation-positive-feedback.md) [+W]
 - [Instructor review of student-authored MCQs retained most of them in a repository whose questions spanned diverse taxonomic levels of knowledge](../claims/student-mcq-repository-quality.md) [+W]
 - [Only a minority of five-option MCQs have four effective distractors, with 19% of questions having four effective distractors and 32% having three](../claims/mcq-minority-four-effective-distractors.md) [~W]
 

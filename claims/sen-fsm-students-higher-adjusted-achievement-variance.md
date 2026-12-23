@@ -45,7 +45,6 @@ Model 7 adds student age, gender, first language, SEN, and FSM status to the mea
 
 
 ## Related Claims
-- Residual variance in student adjusted achievement increases significantly but only weakly with student prior achievement — related
 - [Additive main effects of the sociodemographic components explain almost all intersectional stratum variance in achievement (PCV approximately 97% at age 11 and 96% at age 16)](additive-main-effects-dominate-intersectional-variance.md) — related
 - [Intersectional strata explain around 30% (age 11) and 25% (age 16) of the overall variance in London students' achievement](intersectional-strata-vpc-achievement-london.md) — related
 - [Univariate achievement gaps at age 11: FSM-eligible students score 0.48 SD lower and SEN students 1.14 SD lower than their counterparts](univariate-sociodemographic-achievement-gaps-london.md) — related

@@ -46,5 +46,3 @@ Secondary-outcome logistic regression with generalized estimating equations in t
 
 ## Related Claims
 - [Risk of obtaining a GPA below passing level does not differ significantly between O-GDM and O-BP](ogdm-below-passing-gpa-no-difference.md) — related
-- O-GDM have a higher risk of not having a GPA registered at compulsory school graduation (aOR 1.38) — related
-- Offspring exposed to gestational diabetes have a marginally lower GPA at compulsory school graduation than background-population offspring (adjusted mean difference –0.36, Cohen's D 0.14) — related

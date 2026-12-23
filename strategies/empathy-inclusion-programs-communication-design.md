@@ -54,4 +54,4 @@ The article's analysis of communication and contextual information carries desig
 -
 
 ## Key Sources
-- Merrill, R., Hamdan, A., Bista, A., & Franklin, S. (2023). Physics Faculty and Empathy in Academic Spaces. https://scholar.google.com/scholar?q=Physics+Faculty+and+Empathy+in+Academic+Spaces
+- Merrill, R., Hamdan, A., Bista, A., & Franklin, S. (2023). Physics Faculty and Empathy in Academic Spaces. [doi:10.22318/icls2024.398159](https://doi.org/10.22318/icls2024.398159)

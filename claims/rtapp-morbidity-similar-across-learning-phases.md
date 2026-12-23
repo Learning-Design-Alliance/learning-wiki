@@ -47,8 +47,5 @@ Within-surgeon comparison of 90-day postoperative morbidity before versus after 
 ## Related Claims
 - [After completion of the learning phase, the experienced robotic surgeon's skin-to-skin operative time was significantly shorter than the trainee's (52 vs 65 min, p = 0.0001)](post-learning-skin-to-skin-expert-shorter.md) — related
 - [Perioperative outcomes vary significantly across learning-curve phases, with morbidity peaking at 80% in the Proficiency phase when major resections begin](outcomes-vary-across-learning-phases-morbidity-peaks-phase-2.md) — reports the opposite
-- Major complications occurred only after the learning phase, and phase differences in severe complications and anastomotic leakage were not statistically significant — related
 - [Trainee operations show longer hospital stay and higher perioperative blood loss than experienced surgeons, while experienced-surgeon patients report more days of painkillers at home](tvt-resource-outcome-differences.md) — related
-- A prospective comparison of Hugo RAS versus da Vinci Xi for robotic inguinal hernia repair showed no measurable learning curve in operative time for a da Vinci-experienced surgeon, with significant postoperative quality-of-life improvements — related
-- Postoperative complications and hospital stay do not differ between ESSQS-qualified and non-qualified surgeon groups — related
 - [Meta-analysis found significantly lower major postoperative morbidity after resident-performed loop ileostomy reversal (OR = 0.66)](meta-analysis-resident-ileostomy-lower-major-morbidity.md) — related

@@ -66,5 +66,4 @@ Stage-wise physiological analysis across orientation, interaction, and problem-s
 ## Related Claims
 - [Participants in the VR condition showed on average less physiological arousal during training than those in the physical condition](vr-training-lower-physiological-arousal.md) — related
 - [Physiological stress markers (SCL and nsSCR) increased significantly from baseline during VR emergency scenarios, peaking in the repetition phase](eda-stress-markers-elevated-vr-emergency-training.md) — related
-- A U-shaped EDA curve was found during physics tasks: arousal increased at the start, dropped during the first part, and increased again at the end. — related
 - [The effect of VR interaction modality on cognitive-load physiology in an IVR serious game is phase-dependent, with no uniform main effect on blink rate or EDA peaks](ivr-interaction-modality-cognitive-load-phase-dependent.md) — related

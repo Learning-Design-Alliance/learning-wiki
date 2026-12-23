@@ -23,7 +23,7 @@ sources:
     title: "Sarah R Powell. (2011). Solving Word Problems using Schemas: A Review of the Literature. Learn Disabil Res Pract. https://doi.org/10.1111/j.1540-5826.2011.00329.x"
     author: Sarah R Powell
     q: 3
-    i: 1
+    i: 2
     kind: review
     rigour: 2
 ---
@@ -31,12 +31,12 @@ sources:
 # Schema-broadening tutoring with mathematical equations improves word-problem outcomes for students at-risk for or with LD
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2` · `q3` · `i1`–`i3`
+> **Evidence** · 1 study (2 entries) · review `r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In the pilot study, schema-broadening tutoring students showed significantly better growth on experimenter-designed word problems (ES = 1.80) and on externally designed problems (ES = 0.69), with no significant differences on a standardized test. [→ Powell 2011](#powell-2011)
-`q3 i1` In the expanded study, word-problem tutoring outperformed number-combinations tutoring (ES = 0.83) and control (ES = 0.79), and difficulty subtype did not moderate effects. [→ Powell 2011 (2)](#powell-2011-2)
+`q3 i2` In the expanded study, word-problem tutoring outperformed number-combinations tutoring (ES = 0.83) and control (ES = 0.79), and difficulty subtype did not moderate effects. [→ Powell 2011 (2)](#powell-2011-2)
 
 ## Evidence
 
@@ -54,7 +54,7 @@ The review reports Fuchs, Seethaler, et al. (2008) randomly assigned 35 third-gr
 
 Sarah R Powell. (2011). Solving Word Problems using Schemas: A Review of the Literature. Learn Disabil Res Pract. https://doi.org/10.1111/j.1540-5826.2011.00329.x
 
-`q3 · i1` · `review · r2`
+`q3 · i2` · `review · r2`
 
 The review reports Fuchs et al. (2009) randomly assigned 133 third-grade students to word-problem tutoring, number-combinations tutoring, or control; word-problem tutoring "significantly outperformed students in number-combinations tutoring and in the control group (ESs = 0.83 and 0.79, respectively)" with printed effect sizes 0.83 and 0.79, and ES = 0.28 over control on a standardized test.
 
@@ -64,7 +64,7 @@ The review reports Fuchs et al. (2009) randomly assigned 133 third-grade student
 
 
 ## Related Claims
-- [Explicit multiplication instruction outperformed constructivist and control instruction for students with LD](explicit-instruction-beats-constructivist-for-ld.md) — related
+- [Explicit multiplication instruction outperformed constructivist and control instruction for students with LD or behavior disorders](explicit-instruction-beats-constructivist-for-ld.md) — related
 - [Students at-risk for or with LD perform significantly worse on word problems than peers without LD](ld-word-problem-difficulty.md) — related
 - [Schema-based instruction outperformed general-strategy instruction on word-problem measures](schema-based-instruction-outperforms-general-strategy.md) — related
 - [Single-subject schema-based instruction improved word-problem solving for three students with LD](schema-based-single-subject-jitendra-hoff.md) — related

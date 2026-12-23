@@ -46,7 +46,5 @@ Post-course descriptive survey of ten students (six graduate, four undergraduate
 
 
 ## Related Claims
-- Students entered the course with low quantum familiarity but high prior project-based learning experience — related
 - [The assignment created specific pressure points around workload, lecture preparedness, and computational skill gains](quantum-pbl-pressure-points-workload.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [In a six-student pilot, third-year students rated the QSim quantum simulation as useful and reported improved confidence with quantum concepts](qsim-pilot-evaluation.md) — related

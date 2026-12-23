@@ -42,11 +42,11 @@ Experiment 1 cued-retention measure, counting idea units students added with a c
 > "Listening to the sounds did not prove to help students cue the recall of the idea units."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: In Experiment 2 the printed music means run opposite to the stated results: retention 3.57 with music against 2.76 without, and transfer 4.40 against 3.37, while the text says music lowered both. The labels look swapped; the follow-up tests support the text.
 
 ## Related Claims
 - [In awake participants, the same sound cues presented after learning did not reliably influence recall accuracy](awake-sound-cues-no-reliable-recall-effect.md) — related
 - [Sounds associated with learned objects, replayed during non-REM sleep, improve later spatial recall of the cued objects' locations compared with uncued objects](auditory-cues-during-sleep-improve-spatial-recall.md) — reports the opposite
 - [TMR can be used to selectively weaken or promote forgetting of specific memories during sleep](tmr-promotes-selective-forgetting.md) — a broader claim this one bears on
-- [The combination of music and sounds (Group NSM) was particularly detrimental to learning, with significant music-by-sounds interactions](music-sounds-combination-worst-group.md) — related
+- [Combining music with environmental sounds was particularly detrimental to retention and transfer in Experiment 1, while in Experiment 2 narration alone beat every version with added sound on transfer](music-sounds-combination-worst-group.md) — related
 - [TMR-SD auditory cues presented during sleep did not reliably weaken week-old spatial memories compared to uncued objects](tmr-sd-no-weakening-week-old-memories.md) — related

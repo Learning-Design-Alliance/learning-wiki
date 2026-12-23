@@ -48,5 +48,5 @@ Quasi-experimental pre-test-post-test paired control group study; t-test on the 
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Layered Curriculum activities produced a significant pre-to-post gain in experimental students' problem solving skills scores](layered-curriculum-prepost-gain.md) — related
+- [Problem solving skills scores of students taught with Layered Curriculum activities rose significantly from pre-test to post-test, while the control group's did not](layered-curriculum-prepost-gain.md) — related
 - [Experimental group students significantly outperformed control group students on the post-test of problem solving skills](layered-curriculum-posttest-group-difference.md) — related

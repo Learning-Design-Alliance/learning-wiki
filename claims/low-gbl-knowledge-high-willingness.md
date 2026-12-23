@@ -51,6 +51,5 @@ Instructor and student survey items on GbL knowledge and willingness. Willingnes
 - [Instructors and students strongly support GbL as a strategy for teaching and learning NbS in public health](strong-support-gbl-for-teaching-nbs.md) — related
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
 - [Nurses substantially overestimated their end-of-life care competence: about 80% rated themselves competent or confident while only 15% passed the knowledge quiz](nurses-overestimate-eol-competence.md) — related
-- A majority of participants in both groups said they would play the game again and would be open to using such a game in their own future classrooms — related
 - [Instructors and students show moderate-to-low familiarity with NbS and perceive it mainly as direct interaction with nature](nbs-familiarity-moderate-low-nature-interaction.md) — related
 - [76.2% of intervention students reported positive perceptions of the puzzle-based GBL experience](positive-perceptions-puzzle-gbl-cardiology.md) — related

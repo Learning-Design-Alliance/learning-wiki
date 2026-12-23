@@ -42,7 +42,7 @@ Feasibility outcome reported in the Results of the randomized curricular study: 
 > "Every student successfully completed the practical skills training and the implementation of each feedback method within the curricular structure of the training was possible without any complication."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent for the venous catheter: the DEF group has the largest drop from post-test to OSCE (20.13 to 17.33, d = -1.55), yet only the smaller IVF and UVF drops are reported as significant; "no significant improvement between T1 and T2 in the UVF group (p > 0.9)" conflicts with the significant UVF deterioration T1-T2 (p = 0.042) and appears to mean T0-T2.
 
 ## Related Claims
 - [A Mental Training protocol was feasible to implement in a curricular setting with full participation](mental-training-curricular-feasibility.md) — related

@@ -45,17 +45,11 @@ One-way ANOVA on writing pre-test scores reported in Table 2 (Between Groups F=1
 
 
 ## Related Claims
-- The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881) — related
 - [One-way ANOVAs found no differences among the ASR, Non-ASR and Control groups on pretest or posttest in either /y/ production or perception](anova-no-group-differences-pre-post.md) — related
-- The experimental and control groups were homogeneous in English proficiency before the intervention — related
 - [The four groups were equivalent in prior science knowledge before the intervention](gpa-study-pretest-equivalence.md) — related
-- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
 - [The three intact classes were equivalent in general proficiency before treatment, supporting comparability of groups](pretest-homogeneity-three-intact-classes.md) — related
-- Male and female experimental and control students were homogeneous in reading comprehension before the treatment — related
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](absl-social-studies-pretest-equivalence.md) — related
 - [Treatment and comparison groups showed no prior differences in physics and chemistry achievement before the intervention](absi-groups-equivalent-prior-achievement.md) — related
 - [Medical record writing scores do not differ between TSP, spRP, and non-spRP groups](no-difference-medical-record-writing.md) — related
 - [At pre-test the control group scored higher than the experimental group on object control, with no other baseline differences between groups](pretest-object-control-favored-control.md) — related
-- [A multicultural and contextual understanding-based textbook effectively improved Buddhist college students' scientific writing skills, with significant differences between the experimental group and control groups 1 and 2 (one-way ANOVA, Fcal > Ftable: 47.74 > 3.09)](anova-significant-difference-multicultural-textbook-scientific-writing.md) — related
-- The IVR and control groups showed equivalent social studies prior knowledge before the intervention, with no significant pre-test difference — related
-- [Randomization succeeded: no significant baseline differences among the three groups on anxiety, motivation, or achievement](ai-gilp-baseline-equivalence-confirmed.md) — related
+- [Buddhist college students taught with a multicultural, contextual textbook scored higher on scientific writing than two groups taught with conventional textbooks (one-way ANOVA, F = 47.74)](anova-significant-difference-multicultural-textbook-scientific-writing.md) — related

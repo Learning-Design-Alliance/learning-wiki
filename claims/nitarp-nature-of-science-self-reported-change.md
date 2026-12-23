@@ -49,9 +49,6 @@ Self-report survey analysis of 74 NITARP educators (2010-2017 classes) at up to 
 
 ## Related Claims
 - [NITARP educators' self-described motivations span a whole inward-to-outward range and shift along the continuum during the program year](educators-shift-inward-outward-motivation-continuum.md) — related
-- At least 60% of NITARP educators express a desire to include richer, more authentic science activities in their classrooms — related
-- At least 12% of NITARP educators report substantially changing career paths in part due to the program, and 14% call the experience life changing — related
-- About 40% of NITARP educators report that the experience changed their approach to learning, reflecting growing comfort with complex new concepts — related
 - [Teamwork and collaboration emerge as a powerful, previously unanticipated outcome of the NITARP research experience](nitarp-teamwork-powerful-motivator.md) — related
 - [NITARP educators report feeling more comfortable talking with scientists and speaking the language of science because of the experience](nitarp-educators-comfortable-with-scientists.md) — related
 - [Nature-of-science perceptions showed no statistically significant change after the astronomy program, but the majority of students' beliefs aligned with NOS tenets throughout](dsbk-nos-perceptions-unchanged-yet-aligned.md) — related

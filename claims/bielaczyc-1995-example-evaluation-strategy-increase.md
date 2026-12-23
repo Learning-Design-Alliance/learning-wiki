@@ -66,5 +66,4 @@ The article states the finding in plain terms: instructional-group participants 
 ## Related Claims
 - [Strategy training produced significantly greater gains in elaborating the main ideas of the text](bielaczyc-1995-main-idea-elaboration-gains.md) — related
 - [Strategy training produced significantly greater programming performance gains than the control interventions](bielaczyc-1995-strategy-training-error-gains-interaction.md) — related
-- [Strategy use increased overall from pre- to postinterventions lessons in both groups](bielaczyc-1995-phases-main-effect-strategy-use.md) — related
 - [Both trained and control groups significantly increased example elaborations focused on the main lesson topic](bielaczyc-1995-topic-focused-example-elaborations-increase.md) — related

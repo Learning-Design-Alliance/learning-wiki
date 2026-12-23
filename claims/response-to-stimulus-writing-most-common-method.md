@@ -46,4 +46,3 @@ Review's taxonomy of pedagogical methodologies: "Several pedagogical methodologi
 
 ## Related Claims
 - [Most studies combined multiple teaching methods, typically didactic instruction followed by templates, writing practice, and feedback](combined-teaching-methods-sequence-documentation.md) — related
-- [Included studies used a varied range of simulation modalities, from Deaf standardized patients to VR with manipulated audio and 360 video](varied-simulation-modalities-deaf-patient-education.md) — related

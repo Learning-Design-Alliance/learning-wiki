@@ -47,7 +47,7 @@ Same within-participants experiment (n=29); perceived authenticity was higher fo
 
 
 ## Related Claims
-- [Local interactive simulation may yield higher technology acceptance and authenticity than remote delivery (exploratory)](cl-local-int-simulation-higher-acceptance-authenticity.md) — related
+- [Nursing students rated an interactive simulation higher on acceptance and authenticity when it was run locally than an earlier group did remotely (exploratory, procedures differed)](cl-local-int-simulation-higher-acceptance-authenticity.md) — related
 - [Nursing students overwhelmingly preferred interactive over noninteractive simulation](cl-students-prefer-interactive-simulation.md) — related
 - [Interactive video simulation yielded higher overall technology acceptance than noninteractive video simulation in undergraduate nursing students](cl-tam-higher-interactive-than-video.md) — related
 - [Interactive simulation scored higher on five of six authenticity items covering decisions, nursing care, information gathering, and priorities](cl-vpe-items-decisions-care-info-priorities.md) — a narrower finding that bears on this claim

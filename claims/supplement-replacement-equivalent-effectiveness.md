@@ -45,5 +45,4 @@ School-level factor synthesis: the review reports that only two of the included 
 
 
 ## Related Claims
-- Comparing how activation signatures develop can identify harmonious interventions for integration — related
 - [Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies](prior-math-ability-mixed-moderator.md) — related

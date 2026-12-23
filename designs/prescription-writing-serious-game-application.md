@@ -17,7 +17,7 @@ sources:
 # Windows-based prescription-writing serious game with 24 validated clinical scenarios and a life-point feedback system
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A Windows application developed in this study that presents users with "Ten pre-selected clinical scenarios, randomly chosen by researchers from a pool of 24" describing oral-disease cases. Users select the correct medication from four options, attending to drug name, form, dosage and administration method; a wrong answer deducts 10 points from a starting 100-point life bar and displays the reason for the error, and a life bar of zero forces a restart. Scenarios were validated by eight dental experts (CVR 0.75, CVI 0.87).
@@ -38,7 +38,6 @@ A Windows application developed in this study that presents users with "Ten pre-
 
 ### Claims
 - [Serious Game App Raises Dental Prescription Knowledge](../claims/serious-game-app-raises-dental-prescription-knowledge.md) [+M]
-- [High Satisfaction Dental Prescription App](../claims/high-satisfaction-dental-prescription-app.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

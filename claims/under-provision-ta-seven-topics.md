@@ -46,6 +46,4 @@ Chi square goodness of fit tests compared the number of grantees with each topic
 
 
 ## Related Claims
-- Grantees reported very high satisfaction with NTTAC technical assistance and products — related
-- TA usage varied by jurisdiction, with tribal grantees more likely to be high users than local or state grantees — related
 - [High users of TA reported significantly less implementation progress than low users on three of five SAIS domains](high-ta-users-less-reported-progress.md) — related

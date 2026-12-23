@@ -64,7 +64,6 @@ The regression found "No significant association was observed between other diet
 
 
 ## Related Claims
-- Smoking is significantly negatively associated with academic performance — related
 - [Waterpipe smoking, physical activity, and BMI relate to academic achievement in bivariate analysis but do not remain significant in the multivariable model](bivariate-only-health-factors-saas.md) — reports the opposite
 - [Waterpipe use during exam periods shows an unexpected positive association with average grades, which the authors attribute to confounding rather than a real effect](waterpipe-use-positive-grades-confounding.md) — reports the opposite
 - [Cigarette smoking and khat use were bivariably associated with poor academic performance](smoking-khat-bivariable-poor-academic-performance.md) — related

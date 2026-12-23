@@ -46,7 +46,6 @@ Qualitative component: semi-structured interviews with 10 of the 36 students, pu
 
 ## Related Claims
 - [Students collectively submitted 108 photographs capturing community-level factors affecting child health such as play, injury and safety, child labor, air pollution, and nutrition](photovoice-108-photographs-child-health-factors.md) — related
-- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [A formative study with 7 students and 3 instructors identified five key challenges impeding exploratory learning in existing supply chain simulations.](five-barriers-exploratory-scm-simulation.md) — related
 - [Over 90% of nursing students agreed that Photovoice combined with team-based learning enhanced motivation, active participation, teamwork, and overall learning experience](photovoice-tbl-high-agreement-motivation-teamwork.md) — related

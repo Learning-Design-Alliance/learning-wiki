@@ -42,9 +42,9 @@ The authors recommend adding brief gamified cellular-device mirror training alon
 
 - [Gamified smartphone indirect vision training significantly reduces cavity outline percentage error in four of six parameters compared with conventional training in preclinical dental students](../claims/gamified-indirect-vision-training-reduces-cavity-outline-error.md) [+W]
 - [Total cavity outline error is significantly lower in the gamified training group than in the control group](../claims/gamified-training-lower-total-error.md) [+W]
-- [Overall average cavity outline error is lower in the gamified training group, but the difference is only borderline significant](../claims/overall-average-error-borderline-significant.md) [+W]
+- [Premolar average cavity outline error was lower in the gamified training group than in the control group, but the difference was not statistically significant (p = 0.053)](../claims/overall-average-error-borderline-significant.md) [+W]
 - [Premolar left cavity outline error does not differ significantly between gamified training and control groups](../claims/premolar-left-error-null-result.md) [+W]
-- [The gamified training group shows generally lower task times and higher CADEP ergonomic scores than the control group](../claims/training-group-lower-time-higher-cadep.md) [+W]
+- [The gamified training group generally took less time on the coloring task than the control group; its higher posture (CADEP) scores cannot be read as better posture](../claims/training-group-lower-time-higher-cadep.md) [+W]
 
 ## Related Strategies
 

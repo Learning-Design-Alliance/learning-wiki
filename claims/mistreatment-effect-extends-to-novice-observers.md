@@ -46,7 +46,6 @@ Discussion section comparing the present randomized experiment (n = 68, d = 0.58
 
 ## Related Claims
 - [Vicarious exposure to mistreatment lowers novice medical students' free recall of a scientific text](vicarious-mistreatment-lowers-novice-recall.md) — possibly the same claim (merge candidate)
-- The mistreatment priming video successfully triggered more negative emotions without differing in realism — related
 - [The emotional video version triggered significantly higher reported emotion levels than the neutral version](emotional-video-priming-manipulation-check.md) — related
 - [Residents primed with negative emotions spend significantly less time studying a scientific text than controls](negative-emotions-reduce-resident-study-time.md) — related
 - [Novice medical students who watched mistreatment did not differ significantly from controls in study time or self-reported cognitive engagement](mistreatment-no-difference-engagement-study-time.md) — related

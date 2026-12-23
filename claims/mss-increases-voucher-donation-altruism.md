@@ -42,7 +42,7 @@ Prespecified secondary altruism measure in the same randomised trial, based on v
 > "Post-intervention and during the examination period, more participants in the MSS group than the support as usual group donated their vouchers offered to recompense participation (appendi p 19)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract prints the exam-period adjusted mean difference as -0.14 (p=0.001); Table 3 and the Results give -0.25 for that outcome and -0.14 for post-intervention. The wiki claims use neither figure.
 
 ## Related Claims
 - [Peer-exemplar effects on service engagement were domain-specific: significant for youth, religion-related, and art organizations but not general charities](peer-exemplar-domain-specific-engagement.md) — related

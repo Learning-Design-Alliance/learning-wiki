@@ -66,6 +66,5 @@ Definitional description from the learning-process section: the modeler updates 
 
 ## Related Claims
 - [The proposed system adapts content, presentation method and learner level dynamically during training based on learner feedback](dynamic-adaptation-during-training-feedback.md) — possibly the same claim (merge candidate)
-- The proposed system adjusts tutoring method to a learner level graded as weak, slow learner, smart or genius and updates it from feedback during training — related
 - [The proposed system updates question selection with rules of non-repetition, uniform concept coverage and level-matched question sequencing](question-selection-rules-non-repetition-uniform-coverage.md) — related
 - [The proposed system adopts Jackson's learning styles profiler, with five styles, to model each learner's style](jackson-learning-styles-profiler-learner-model.md) — related

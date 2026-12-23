@@ -46,4 +46,3 @@ The authors' observation from the same revision-based assignments, illustrated b
 
 ## Related Claims
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — related
-- Profile-based shortening removed more sentences and more presentation time than script writers' cuts — related

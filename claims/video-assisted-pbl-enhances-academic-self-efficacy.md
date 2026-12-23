@@ -43,7 +43,7 @@ The randomized trial reported the video-assisted PBL group achieved the highest 
 > "The video-assisted PBL group achieved the highest post-intervention mean scores in total knowledge (77.30 ± 4.42), academic self-efficacy (72.16 ± 6.18), and self-directed learning readiness (118.38 ± 3.76)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Post hoc knowledge differences (8.10, 23.14, 15.04) do not match the means they compare (77.30, 72.22, 59.98 give 5.08, 17.32, 12.24), and the baseline p values in Table 9 are copied from Table 7. The direction of the results is unaffected.
 
 ## Related Claims
 - [Video-assisted PBL enhances self-directed learning readiness more than traditional PBL](video-assisted-pbl-enhances-self-directed-learning-readiness.md) — related

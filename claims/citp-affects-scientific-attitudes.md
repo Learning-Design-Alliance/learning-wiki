@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The CITP learning model affects class X students' scientific attitudes on Ecosystem material compared with conventional learning"
-description: "The CITP learning model affects class X students' scientific attitudes on Ecosystem material compared with conventional learning"
+title: "Class X students taught Ecosystem material with the CITP learning model had higher adjusted observed scientific attitude scores than conventionally taught students, though the article's own tests conflict on significance"
+description: "Class X students taught Ecosystem material with the CITP learning model had higher adjusted observed scientific attitude scores than conventionally taught students, though the article's own tests conflict on significance"
 id: citp-affects-scientific-attitudes
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The CITP learning model affects class X students' scientific attitudes on Ecosystem material compared with conventional learning
+# Class X students taught Ecosystem material with the CITP learning model had higher adjusted observed scientific attitude scores than conventionally taught students, though the article's own tests conflict on significance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` ANCOVA showed the learning model significantly affected students' scientific attitudes (p<0.05), with a post hoc mean difference of 14.7 points favoring CITP, though the LSD test reported no significant difference between the two models. [→ Rumahlatu 2020](#rumahlatu-2020)
+`q2 i?` In a quasi-experiment with intact classes, ANCOVA showed a significant difference between learning models in students' scientific attitudes (p<0.05), with a post hoc mean difference of 14.7 points favoring CITP, though the LSD test reported no significant difference between the two models. [→ Rumahlatu 2020](#rumahlatu-2020)
 
 ## Evidence
 
@@ -42,12 +42,12 @@ Quasi-experimental ANCOVA on scientific attitudes observed during learning with 
 > "Table 8 shows that the learning model affects students’ scientific attitude (p<sig.0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Every ANCOVA is highly significant (F from 275 to 3578) while the post hoc LSD test on the same two groups is reported as not significantly different, which cannot both hold; the scientific-attitudes ANCOVA (F = 3578, covariate with 0 df and 0 sum of squares) is not a valid table.
 
 ## Related Claims
-- [The CITP learning model affects class X students' cognitive learning results on Ecosystem material compared with conventional learning](citp-affects-cognitive-learning-results.md) — related
-- [The CITP learning model affects class X students' critical thinking skills on Ecosystem material compared with conventional learning](citp-affects-critical-thinking-skills.md) — related
-- [The CITP learning model affects class X students' metacognitive skills on Ecosystem material compared with conventional learning](citp-affects-metacognitive-skills.md) — related
-- [The CITP learning model affects class X students' retention of Ecosystem material two weeks after learning compared with conventional learning](citp-affects-retention.md) — related
-- [The CITP learning model affects class X students' creative thinking skills on Ecosystem material compared with conventional learning](citp-affects-creative-thinking-skills.md) — related
+- [Class X students taught Ecosystem material with the CITP learning model had higher adjusted cognitive learning scores than conventionally taught students, though the article's own tests conflict on significance](citp-affects-cognitive-learning-results.md) — related
+- [Class X students taught Ecosystem material with the CITP learning model had higher adjusted critical thinking scores than conventionally taught students, though the article's own tests conflict on significance](citp-affects-critical-thinking-skills.md) — related
+- [Class X students taught Ecosystem material with the CITP learning model had higher adjusted metacognitive skill scores than conventionally taught students, though the article's own tests conflict on significance](citp-affects-metacognitive-skills.md) — related
+- [Class X students taught Ecosystem material with the CITP learning model had higher adjusted retention scores two weeks after learning than conventionally taught students, though the article's own tests conflict on significance](citp-affects-retention.md) — related
+- [Class X students taught Ecosystem material with the CITP learning model had higher adjusted creative thinking scores than conventionally taught students, though the article's own tests conflict on significance](citp-affects-creative-thinking-skills.md) — related
 - [The earthcomm learning model significantly improves high school students' environmental attitudes compared to conventional learning](earthcomm-improves-environmental-attitudes.md) — related

@@ -64,5 +64,4 @@ Second exploratory regression on experimental-group data with knowledge of progr
 
 
 ## Related Claims
-- Among workshop participants, the three questionnaire dimensions were positively and significantly intercorrelated, with the highest association between block-based programming familiarity and active-learning perceptions — related
 - [Favorable overall self-reported perceptions coexisted with lower self-reported familiarity in specific technical areas: machine learning, prior block-based programming experience, and game-engine programming](item-level-familiarity-gaps-ml-blocks-game-engines.md) — related

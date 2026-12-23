@@ -49,7 +49,6 @@ Correlation analysis using self-reported previous term grades and the written ph
 - [Affect Regulation](../learner-variables/affect-regulation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Test anxiety does not correlate with depressiveness in early-year medical students — related
 - [OSCE results were not related to anxiety levels in either cohort](osce-results-unrelated-to-anxiety.md) — possibly the same claim (merge candidate)
 - [Self-reported test anxiety is higher before oral than before written exams in second-year medical students](test-anxiety-higher-before-oral-than-written-exams.md) — related
 - [Pre-exam anxiety did not correlate with OSCE score, and women reported higher pre-exam anxiety than men](pre-exam-anxiety-no-score-link-gender-difference.md) — possibly the same claim (merge candidate)

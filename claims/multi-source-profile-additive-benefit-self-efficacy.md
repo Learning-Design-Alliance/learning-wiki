@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2012
 sources:
   - id: chen-2012
-    resource: "https://www.google.com/search?q=Profiles+of+the+Sources+of+Science+Self-Efficacy"
-    title: "Jason A. Chen, Ellen L. Usher. (2012). Profiles of the Sources of Science Self-Efficacy. https://www.google.com/search?q=Profiles+of+the+Sources+of+Science+Self-Efficacy"
+    resource: "https://doi.org/10.1016/j.lindif.2012.11.002"
+    title: "Jason A. Chen, Ellen L. Usher. (2012). Profiles of the Sources of Science Self-Efficacy. [doi:10.1016/j.lindif.2012.11.002](https://doi.org/10.1016/j.lindif.2012.11.002)"
     author: Jason A. Chen, Ellen L. Usher
     q: 3
     i: 2
     kind: associational
     rigour: 2
   - id: chen-2012-2
-    resource: "https://www.google.com/search?q=Profiles+of+the+Sources+of+Science+Self-Efficacy"
-    title: "Jason A. Chen, Ellen L. Usher. (2012). Profiles of the Sources of Science Self-Efficacy. https://www.google.com/search?q=Profiles+of+the+Sources+of+Science+Self-Efficacy"
+    resource: "https://doi.org/10.1016/j.lindif.2012.11.002"
+    title: "Jason A. Chen, Ellen L. Usher. (2012). Profiles of the Sources of Science Self-Efficacy. [doi:10.1016/j.lindif.2012.11.002](https://doi.org/10.1016/j.lindif.2012.11.002)"
     author: Jason A. Chen, Ellen L. Usher
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Chen 2012
 
-Jason A. Chen, Ellen L. Usher. (2012). Profiles of the Sources of Science Self-Efficacy. https://www.google.com/search?q=Profiles+of+the+Sources+of+Science+Self-Efficacy
+Jason A. Chen, Ellen L. Usher. (2012). Profiles of the Sources of Science Self-Efficacy. [doi:10.1016/j.lindif.2012.11.002](https://doi.org/10.1016/j.lindif.2012.11.002)
 
 `q3 · i2` · `associational · r2`
 
@@ -52,7 +52,7 @@ Wald chi-square equality-of-means tests with Cohen's d (pooled SDs) across laten
 
 ### Chen 2012 (2)
 
-Jason A. Chen, Ellen L. Usher. (2012). Profiles of the Sources of Science Self-Efficacy. https://www.google.com/search?q=Profiles+of+the+Sources+of+Science+Self-Efficacy
+Jason A. Chen, Ellen L. Usher. (2012). Profiles of the Sources of Science Self-Efficacy. [doi:10.1016/j.lindif.2012.11.002](https://doi.org/10.1016/j.lindif.2012.11.002)
 
 `q3 · i?` · `associational · r2`
 

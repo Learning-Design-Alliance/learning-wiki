@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Formative evaluation increased intern nurses' academic satisfaction with in-class teaching, clinical teaching, and support and resources, but not with the internship program"
-description: "Formative evaluation increased intern nurses' academic satisfaction with in-class teaching, clinical teaching, and support and resources, but not with the internship program"
+title: "Intern nurses mentored with formative evaluation reported higher satisfaction with in-class teaching, clinical teaching, and support and resources than the comparison group, but not with the internship program"
+description: "Intern nurses mentored with formative evaluation reported higher satisfaction with in-class teaching, clinical teaching, and support and resources than the comparison group, but not with the internship program"
 id: formative-evaluation-ed-intern-satisfaction-mixed
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Formative evaluation increased intern nurses' academic satisfaction with in-class teaching, clinical teaching, and support and resources, but not with the internship program
+# Intern nurses mentored with formative evaluation reported higher satisfaction with in-class teaching, clinical teaching, and support and resources than the comparison group, but not with the internship program
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`

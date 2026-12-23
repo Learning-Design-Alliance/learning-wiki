@@ -48,9 +48,8 @@ The editorial describes the concluding article of the issue as a small-scale pil
 
 - [This issue's Knowledge Forum study is reported to show a clear impact of meta-discourse on collaboration that widened over time](meta-discourse-impact-widened-over-time.md) — related
 - [Sequential analysis methods for discussion forums avoid the loss of sequential interaction information in coded-posting statistics](sequential-analysis-preserves-interaction-information.md)
-- [A student-led small-group discussion assessment sustained online participation and produced denser peer interaction than a standard teacher-led discussion board](student-led-discussion-task-sustains-online-participation.md) — related
+- [In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board](student-led-discussion-task-sustains-online-participation.md) — related
 - [Courses with a low number of forum interactions show inconsistent participation-dimension results, while eigenvector centrality remains robust there.](low-interaction-courses-inconsistent-participation-measures.md) — related
 - [Effective collaborative learning in discussion forums requires relatively small group sizes](forum-collaborative-learning-small-group-sizes.md) — related
 - [Courses without pre-defined forum tasks or assessment-driven activity had forums with low posting activity](no-task-courses-low-posting-activity.md) — related
-- Some students committed plagiarism in forum posts, detected and flagged by peers and tutors — related
 - [Moving the activity to an online forum with task-based prompts produced no student-to-student interaction and an assessment-centered discussion](online-forum-implementation-no-interaction-assessment-centered.md) — related

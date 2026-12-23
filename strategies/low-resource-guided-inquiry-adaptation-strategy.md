@@ -17,7 +17,7 @@ sources:
 # Adapt guided inquiry laboratory instruction to resource-limited settings using locally available materials, virtual labs, and teacher training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 3 studies (1 causal, 1 design, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (1 causal, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 The article recommends that resource-limited schools implement guided inquiry laboratory instruction by using locally available materials for cost-effective experiments, incorporating virtual laboratory tools to simulate processes that limited equipment cannot support, and providing comprehensive teacher training in inquiry-based pedagogy. It also recommends gender-sensitive teaching practices so that both boys and girls participate actively in inquiry-based learning.
@@ -46,7 +46,6 @@ The article recommends that resource-limited schools implement guided inquiry la
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](../claims/giblei-within-group-sps-gain-wilcoxon.md) [+W]
 - [Science process skills post-test scores did not differ significantly by gender in either the guided-inquiry or the traditional instruction group](../claims/no-gender-difference-in-sps-posttest.md) [+W]
 - [Science process skills scores fell from pretest to posttest within the control group under traditional laboratory instruction, without a significant change](../claims/traditional-lab-instruction-no-sps-improvement.md) [+W]
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
 - [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](../claims/phase-appropriate-guidance-benefits-inquiry-labs.md) [+W]
 
 ## Related Strategies

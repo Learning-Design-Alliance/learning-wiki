@@ -42,7 +42,7 @@ This is the authors' interpretive argument (type e) from the abstract, not a tes
 > "We argue that specific game features scaffold this thinking process, creating supports for student thinking non-existent in most inquiry-based learning environments."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [The authors of three case studies (roughly 28 students) argue that a place-based augmented reality game, Mad City Mystery, holds potential for engaging students in scientific argumentation](mad-city-mystery-ar-argumentation-cases.md) — related

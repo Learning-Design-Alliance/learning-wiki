@@ -47,4 +47,3 @@ Problems in the article itself, found on checking this page against it: The moti
 
 ## Related Claims
 - [Students taught with a chatbot-supported system that included a new distance course showed larger gains in digital-culture levels than a traditionally taught control group](chatbot-system-effective-digital-culture.md) — a broader claim this one bears on
-- At baseline, students showed high motivation for digital culture formation but low knowledge: over 70% (73.6% EG, 72.5% CG) revealed low and average levels on the knowledge criterion — related

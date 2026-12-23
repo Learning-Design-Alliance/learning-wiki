@@ -46,6 +46,5 @@ Focus group content analysis on attitudes: "the distribution of the themes from 
 
 ## Related Claims
 - [Flipped Classroom Improved Attitudes English Course](flipped-classroom-improved-attitudes-english-course.md)
-- [The multimedia tool was reported to motivate students and support positive attitudes toward the course](mbio-motivates-and-positive-attitudes.md) — related
 - [Teachers observing game-based lessons reported that authentic childhood games motivated and entertained students and eased English learning, but required strong classroom management](teacher-views-authentic-childhood-games.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related

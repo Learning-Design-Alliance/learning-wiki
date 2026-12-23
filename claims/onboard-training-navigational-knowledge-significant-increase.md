@@ -45,7 +45,6 @@ Paired-samples t-test in a one-group pretest–posttest quasi-experiment with 40
 Problems in the article itself, found on checking this page against it: The knowledge t-test table (Table 5) is misprinted: it is captioned as a Mann-Whitney test between experimental and control groups, and prints the attitude means (3.14 and 3.60) beside the knowledge difference of 12. The attitude posttest SD is 0.30 in the text and 1.30 in the tables.
 
 ## Related Claims
-- Cadets' manual and digital Great Circle navigation calculations showed high computational consistency (differences of 0.000% to 0.050%) — related
 - [After onboard navigational training, one group of cadets scored 12.00 points higher on a navigational knowledge test and 0.46 higher on self-rated attitude toward the training than before it](onboard-training-mean-gains-knowledge-attitude.md) — possibly the same claim (merge candidate)
 - [The pretest–posttest changes show a very large effect size for navigational knowledge (d_z = 4.45) and a large effect size for attitude (d_z = 0.79)](onboard-training-effect-sizes-dz.md) — a narrower finding that bears on this claim
 - [Thematic analysis of cadets' reflections yields three themes: theory–practice integration, confidence and professional readiness, and safety awareness and teamwork](onboard-training-reflections-three-themes.md) — related

@@ -66,4 +66,3 @@ Review synthesis of outcome studies: the review reports undirected learning was 
 ## Related Claims
 - [Meaning-directed learning is positively related to academic performance while undirected learning is consistently negatively related](meaning-directed-positive-undirected-negative-performance.md) — possibly the same claim (merge candidate)
 - [Cross-country meta-analysis: meaning-directed, reproduction-directed and undirected patterns are universal, while application-directed, passive-idealistic and passive-motivational patterns are context-specific](learning-patterns-cross-country-universality.md) — related
-- Four learning patterns (meaning-, reproduction-, application-, and undirected) form a replicable factor structure in first-year higher education students — related

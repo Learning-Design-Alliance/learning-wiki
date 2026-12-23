@@ -45,7 +45,7 @@ Pre/post questionnaire analysis of 363 respondents (191 boys, 157 girls, 15 unsp
 
 
 ## Related Claims
-- [Aspiration change after the role model show differed by gender, with the largest shift being girls moving from 'no' to 'maybe'](gendered-aspiration-shift-no-to-maybe.md) — a narrower finding that bears on this claim
+- [After a role model show, the most common change in STEM job aspirations was from 'no' to 'maybe', made by 53% of the girls and 46% of the boys who had said 'no'](gendered-aspiration-shift-no-to-maybe.md) — a narrower finding that bears on this claim
 - [Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes](deeper-programmes-measurable-aspiration-impacts.md) — a broader claim this one bears on
 - [Short series of STEM interventions show some impacts but limited evidence of lasting aspiration change](short-series-interventions-limited-aspiration-evidence.md) — reports the opposite
 - [Students tended to choose same-gender role models, an effect larger among female students](same-gender-role-model-selection.md) — related

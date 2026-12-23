@@ -56,4 +56,4 @@ Students built an L-shaped apparatus in which "The load was applied at one end o
 -
 
 ## Key Sources
-- Campbell Jr., T.A., & Okutsu, M. (2016). Model Rocket Project for Aerospace Engineering Course: Trajectory Simulation and Propellant Analysis. https://scholar.google.com/scholar?q=Model+Rocket+Project+for+Aerospace+Engineering+Course+Trajectory+Simulation+and+Propellant+Analysis
+- Campbell Jr., T.A., & Okutsu, M. (2016). Model Rocket Project for Aerospace Engineering Course: Trajectory Simulation and Propellant Analysis. [doi:10.48550/arxiv.1708.01970](https://doi.org/10.48550/arxiv.1708.01970)

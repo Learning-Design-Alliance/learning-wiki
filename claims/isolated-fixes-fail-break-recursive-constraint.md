@@ -46,8 +46,6 @@ Meta-synthesis of 33 empirical studies. The review reports that current algorith
 
 
 ## Related Claims
-- Explicit algorithmic approaches were identified in 13 of the 33 reviewed studies — related
 - [Challenges interact dynamically to form a self-reinforcing recursive constraint](self-reinforcing-recursive-constraint-srl-recommenders.md) — related
-- Technical reframings of AIED criticism fail to address the fundamental political questions — a broader claim this one bears on
 - [School reform efforts often narrowly focus on instruction, curriculum and pedagogy while overlooking organizational and community conditions](reform-narrowly-focuses-on-instruction.md) — a broader claim this one bears on
 - [A student model that is easily ported to another ITS may still fail there, because student behaviour depends on domain, interface, and the system that generated training data, so ported models must be re-tested.](ported-models-context-sensitive-must-be-retested.md) — related

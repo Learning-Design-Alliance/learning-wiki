@@ -60,6 +60,5 @@ Comparative study in which 16 ninth-graders studied a 1,650-word history text th
 - [A general self-report metacognition questionnaire shows no relationship with word problem solving performance and no convergence with on-line metacognitive measures in grade 5](self-report-questionnaire-no-convergence-online-metacognition.md) — related
 - [Think-aloud reports are incomplete and sometimes nonveridical, particularly for metacognitive processes](think-aloud-veridicality-incomplete-reports.md) — related
 - [The strength of the relationship between metacognitive measures and academic achievement depends on the operationalisation, with think-aloud protocols correlating highly and self-report questionnaires weakly](protocol-type-moderates-metacognition-achievement-link.md) — a broader claim this one bears on
-- The authors report that measured achievement differences between the experimental and reference groups were marginal — related
 - [The multi-context educational data mining method finds a much stronger state-behavior relationship (r2 = 0.55) than traditional questionnaire methods (r2 under 0.07)](multi-context-eddm-more-powerful-than-questionnaires.md) — related
 - [Questionnaire item referent and answering scale type moderate the effectiveness of student feedback interventions](item-referent-and-scale-type-moderate-feedback-effect.md) — related

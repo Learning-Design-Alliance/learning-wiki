@@ -51,4 +51,4 @@ The review sets a forward-looking agenda for the field and recommends specific d
 -
 
 ## Key Sources
-- Yiping Zhao. (2025). Smartphone-Based Undergraduate Physics Labs: A Comprehensive Review of Innovation, Accessibility, and Pedagogical Impact. https://scholar.google.com/scholar?q=Smartphone-Based+Undergraduate+Physics+Labs
+- Yiping Zhao. (2025). Smartphone-Based Undergraduate Physics Labs: A Comprehensive Review of Innovation, Accessibility, and Pedagogical Impact. [doi:10.1088/1361-6404/ae2a80](https://doi.org/10.1088/1361-6404/ae2a80)

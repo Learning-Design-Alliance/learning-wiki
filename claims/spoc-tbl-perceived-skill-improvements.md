@@ -42,7 +42,7 @@ Questionnaire self-evaluation items in the RCT; corresponding t-tests in Table 6
 > "students in the observation group reported improvements in teamwork (91.18%), communication (91.18%), creativity (85.29%), and critical thinking (88.24%), all of which were significantly higher than in the control group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 prints control-group before-after effect sizes that its means and SDs cannot give (learning motivation 33.81 to 34.47, SD about 2.2, printed d = 2.210; self-management 31.72 to 31.81, printed d = 2.171), and Table 2 prints P = .649 for t = 1.879 and P = .032 for t = 3.061. The between-group d values used in the claims do fit their means.
 
 ## Related Claims
 - [A larger share of the SPOC+TBL group reached excellent or good overall grades](spoc-tbl-excellent-good-rate-ophthalmology.md) — related

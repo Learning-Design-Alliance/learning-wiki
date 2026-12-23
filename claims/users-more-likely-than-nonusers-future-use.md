@@ -47,6 +47,5 @@ Questionnaire survey; respondents rated how likely they were to use academic det
 ## Related Claims
 - [Spending office time doing CME, scheduling time to see the detailer, and having CME provided by a non-physician most discourage non-users](office-time-scheduling-nonphysician-discourage-nonusers.md) — related
 - [Overall feedback on the storytelling activity was very positive, with 86.8% of students willing to participate again](positive-overall-feedback-willingness-participate-again.md) — related
-- More than 80% of participants indicated they will apply simulation learning when caring for a resident who falls — related
 - [Youth most positively reported Project With's impact on goal setting, with 81 percent saying it made them more likely to make plans to reach their goals](project-with-perceived-impact-goal-setting.md) — related
 - [Users of academic detailing rate it as being of higher or much higher value than other forms of CME](users-rate-academic-detailing-higher-value-than-other-cme.md) — related

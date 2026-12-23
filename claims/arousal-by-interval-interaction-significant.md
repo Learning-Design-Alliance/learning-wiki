@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1963
 sources:
   - id: kleinsmith-and-kaplan-1963
-    resource: "https://scholar.google.com/scholar?q=Kleinsmith+Kaplan+1963+paired-associate+arousal+interpolated+interval"
-    title: "Lewis J. Kleinsmith and Stephen Kaplan. (1963). Paired-associate learning as a function of arousal and interpolated interval. Journal of Experimental Psychology, 65(2), 190-193. https://scholar.google.com/scholar?q=Kleinsmith+Kaplan+1963+paired-associate+arousal+interpolated+interval"
+    resource: "https://doi.org/10.1037/h0040288"
+    title: "Lewis J. Kleinsmith and Stephen Kaplan. (1963). Paired-associate learning as a function of arousal and interpolated interval. Journal of Experimental Psychology, 65(2), 190-193. [doi:10.1037/h0040288](https://doi.org/10.1037/h0040288)"
     author: Lewis J. Kleinsmith and Stephen Kaplan
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kleinsmith and Kaplan 1963
 
-Lewis J. Kleinsmith and Stephen Kaplan. (1963). Paired-associate learning as a function of arousal and interpolated interval. Journal of Experimental Psychology, 65(2), 190-193. https://scholar.google.com/scholar?q=Kleinsmith+Kaplan+1963+paired-associate+arousal+interpolated+interval
+Lewis J. Kleinsmith and Stephen Kaplan. (1963). Paired-associate learning as a function of arousal and interpolated interval. Journal of Experimental Psychology, 65(2), 190-193. [doi:10.1037/h0040288](https://doi.org/10.1037/h0040288)
 
 `q3 · i?` · `causal · r1`
 

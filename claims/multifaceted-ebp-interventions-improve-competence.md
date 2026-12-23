@@ -37,7 +37,7 @@ Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Mata
 
 `q2 · i?` · `review · r2`
 
-Narrative synthesis of the review's 20 included studies, comparing multifaceted interventions (MI) with single interventions (SI) or no intervention. The review states that "MI have been demonstrated more likely to improve knowledge, skills, and attitudes compared to SI offered over a short duration or to no interventions"; no meta-analysis was performed due to heterogeneity.
+Discussion statement in a narrative review of 20 studies, 16 of them uncontrolled pre-post studies; none of the studies it tabulates compares a multifaceted intervention (MI) directly with a single intervention (SI). The review states that "MI have been demonstrated more likely to improve knowledge, skills, and attitudes compared to SI offered over a short duration or to no interventions"; no meta-analysis was performed due to heterogeneity.
 
 > "Existing evidence supports, however, the idea that MI have been demonstrated more likely to improve knowledge, skills, and attitudes compared to SI offered over a short duration or to no interventions [4,27]."
 
@@ -52,10 +52,8 @@ Narrative synthesis of the review's 20 included studies, comparing multifaceted 
 - [EBP interventions significantly increased nursing students' EBP efficacy scores from a mean of 2.30 ('a little confident') to 3.05 ('confident')](nursing-ebp-efficacy-scores-increased.md) — a narrower finding that bears on this claim
 - [An EBP-structured case conference produced significantly higher post-intervention EBP knowledge scores than a weekly didactic lecture among final-year medical students](case-conference-beat-didactic-lecture-ebp-knowledge.md) — a narrower finding that bears on this claim
 - [EBP attitude change depends on measurement timing: immediate post-test measures show no difference while longer-term measures show improvement](ebp-attitude-change-timing-longer-term.md) — related
-- [A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years](west-longitudinal-ebm-curriculum-knowledge-gains.md) — a narrower finding that bears on this claim
+- [Medical students' Berlin questionnaire and Fresno test scores rose significantly over two and three years of a longitudinal multifaceted EBM curriculum](west-longitudinal-ebm-curriculum-knowledge-gains.md) — a narrower finding that bears on this claim
 - [Mentoring within multifaceted interventions outperformed single interventions (educational materials alone or educational meetings) on knowledge, beliefs, and evidence-use outcomes in several trials](mentoring-multifaceted-versus-single-intervention-gains.md) — a narrower finding that bears on this claim
-- A single experiment-based session within a lecture-dominated course produces no significant overall learning gains on a post-experiment questionnaire — a narrower finding that bears on this claim
-- Children in the seven-month computer intervention reported more positive computer attitudes post-intervention, including doubled confidence — a narrower finding that bears on this claim
 - [A culturally informed online intervention improved the knowledge domain of cultural competence in emergencies but not attitudes or encounters](culturally-informed-online-intervention-knowledge-domain-only.md) — a narrower finding that bears on this claim
 - [A seven-week, 21-hour EBP course significantly increased general EBP knowledge in the intervention group, with a mean gain of 19.1%](ebp-course-increases-general-ebp-knowledge-rct.md) — a narrower finding that bears on this claim
 - [Dental students' knowledge and confidence scores rose significantly from pre-course to post-course for didactic lecture-based and PBL items over a Head and Neck Anatomy course, in one single-group pre-post study](pbl-didactic-short-term-knowledge-confidence-gains.md) — a narrower finding that bears on this claim

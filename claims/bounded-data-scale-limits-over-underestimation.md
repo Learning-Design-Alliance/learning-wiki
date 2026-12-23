@@ -49,8 +49,6 @@ Authors' interpretive discussion (type e) of a statistical explanation for the o
 - [The Dunning-Kruger effect manifests consistently across semester cohorts and genders, with negative correlations in every cohort for both female and male students](dke-consistent-across-cohorts-and-genders.md) — related
 - [Female first-semester medical students tend to overestimate their performance while male students tend to underestimate theirs, with realistic self-assessment more common among women](gender-differences-over-underestimation-first-semester.md) — related
 - [Most first-semester medical students misjudge their oral anatomy exam performance: 35.5% overestimate, 46.0% underestimate, and only 18.5% assess themselves accurately](self-assessment-accuracy-distribution-first-semester.md) — related
-- The better residents perform objectively, the more they underestimate their performance, while the worst quartile overestimates it — a narrower finding that bears on this claim
-- The worst-performing surgical residents self-rate their performance similarly to the best-performing residents despite large objective differences, demonstrating the Dunning-Kruger effect — related
 - [Self-assessment is often inaccurate: high performers underestimate and lower performers overestimate their performance](self-assessment-inaccuracy-high-low-performers.md) — related
 - [On the knowledge test, the highest performers significantly underestimated their scores while lower performers significantly overestimated theirs](high-performers-underestimate-low-overestimate-knowledge-test.md) — related
 - [Fairness of opportunity necessarily leads to identical grades for everyone, making it inapplicable to examinations](fairness-of-opportunity-identical-grades.md) — related

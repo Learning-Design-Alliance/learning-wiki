@@ -46,7 +46,7 @@ Paired samples t-test on the quasi-experimental study's experimental group (n = 
 Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: independent t-tests on 25 + 25 students are given df = 49 (should be 48), and the pre-test achievement t of 0.83 does not follow from the printed means and SDs (21.68, 2.06 vs 21.20, 6.38 give about 0.36). The post-test t values do reproduce.
 
 ## Related Claims
-- [An eight-week MLP-SRL intervention significantly increases high school students’ self-regulation scores relative to a control group following the existing curriculum](mlp-srl-increases-self-regulation.md) — related
+- [High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in self-regulation than a comparison class following the existing curriculum](mlp-srl-increases-self-regulation.md) — related
 - [Vocational students given a 20-session metacognitive and social cognitive strategy intervention rated their self-regulated learning higher at post-test than a control class](integrated-strategies-post-test-self-motivation-advantage.md) — related
 - [A 16-week personalized teaching intervention was associated with significantly higher posttest metacognitive strategy use across planning, monitoring, and evaluation among vocational college students.](personalized-teaching-higher-metacognitive-strategy-use.md) — related
 - [Experimental-group students' self-regulated learning skills scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-srls-gain.md) — related

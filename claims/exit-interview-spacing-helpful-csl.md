@@ -45,6 +45,6 @@ Exit interviews conducted after the reading task: "21 out of the 24 L2 learners 
 
 
 ## Related Claims
-- [Initial landing positions fell further into the word for spaced than unspaced text, native speakers fixated closer to word center than L2 learners, and L2 learners targeted word beginnings in unspaced text but word centers in spaced text](landing-positions-spacing-word-center-csl.md) — related
-- [Nonword-spaced Chinese text was the most disruptive presentation condition for intermediate CSL learners, producing the longest total passage reading times](nonword-spaced-text-most-disruptive-csl.md) — related
-- [Word-spaced Chinese text was the easiest for intermediate CSL learners to process, showing the fewest fixations and regressions and the shortest regression path durations](word-spaced-text-easiest-csl-eye-movements.md) — related
+- [When reading Chinese, native speakers' eyes landed closer to word centers than L2 learners' did, and word spacing shifted landing positions only slightly toward the center](landing-positions-spacing-word-center-csl.md) — related
+- [Nonword-spaced Chinese text was the most disruptive for intermediate CSL learners, drawing more fixations and regressions than word-spaced text and the longest reading times](nonword-spaced-text-most-disruptive-csl.md) — related
+- [Word-spaced Chinese text drew the fewest fixations and regressions from intermediate CSL learners, significantly fewer than nonword-spaced and pinyin text but not than normal unspaced text](word-spaced-text-easiest-csl-eye-movements.md) — related

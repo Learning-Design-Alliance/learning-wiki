@@ -48,4 +48,4 @@ Observations and teacher interviews in the quasi-experimental study identified r
 ## Related Claims
 - [Inquiry-based learning positively changed students' resistance behaviors during the experimental process](inquiry-positive-effect-on-resistance-behaviors.md) — related
 - [Aggressive humour has mixed effects on adolescent students' educational experiences, with reported increases in anger, boredom and resistance but some students reporting sarcasm improved rapport](aggressive-humour-mixed-student-effects.md) — related
-- [Teachers observed that cooperative learning boosted participation, confidence, and motivation, including among weak and shy students](cooperative-learning-teacher-observations-participation-confidence.md) — related
+- [The teacher of a cooperative-learning geometry class reported more participation, effort and confidence, including among weak and shy students](cooperative-learning-teacher-observations-participation-confidence.md) — related

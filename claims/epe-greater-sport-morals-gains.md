@@ -1,7 +1,7 @@
 ---
 type: claim
-title: EPE yields greater pre–post gains in sport morals than conventional PE (partial η² = 0.06)
-description: EPE yields greater pre–post gains in sport morals than conventional PE (partial η² = 0.06)
+title: "Students at a school offering elective PE reported larger pre-post gains in sport morals than students at a school keeping conventional PE (partial η² = 0.06)"
+description: "Students at a school offering elective PE reported larger pre-post gains in sport morals than students at a school keeping conventional PE (partial η² = 0.06)"
 id: epe-greater-sport-morals-gains
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# EPE yields greater pre–post gains in sport morals than conventional PE (partial η² = 0.06)
+# Students at a school offering elective PE reported larger pre-post gains in sport morals than students at a school keeping conventional PE (partial η² = 0.06)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Sport morals showed a modest but clear differential gain favoring EPE over conventional PE. [→ Wang X 2026](#wang-x-2026)
+`q2 i2` Self-rated sport morals showed a modest but clear differential gain in the elective PE group compared with the conventional PE group at another school. [→ Wang X 2026](#wang-x-2026)
 
 ## Evidence
 
@@ -43,6 +43,6 @@ The repeated-measures ANOVA showed a significant time × group interaction for t
 
 
 ## Related Claims
-- [EPE yields greater pre–post gains in athletic ability than conventional PE (partial η² = 0.08)](epe-greater-athletic-ability-gains.md) — related
+- [Students at a school offering elective PE reported larger pre-post gains in perceived athletic ability than students at a school keeping conventional PE (partial η² = 0.08)](epe-greater-athletic-ability-gains.md) — related
 - [High school PE students taught a Sport Education season had higher post-test levels than traditionally taught students on four of five sportsmanship orientations, but not on negative approach](se-season-higher-posttest-sportsmanship-than-tt.md) — related
 - [Enriched PE improved aiming/catching skills and inhibition more than conventional PE, but groups did not differ at post-test](enriched-pe-secondary-motor-cognitive-outcomes.md) — related

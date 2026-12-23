@@ -42,8 +42,8 @@ Bonferroni-adjusted pairwise comparisons in the repeated-measures analysis of th
 > "Bonferroni-adjusted pairwise comparisons showed that significant increases occurred at T4 compared with earlier assessments, whereas no significant differences were observed between T1, T2, and T3."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2's totals do not equal the sums of their subscales (reflective thinking at T4 34.25 against a sum of 32.29; PSI at T4 67.27 against 63.63), and the text says habitual action changed least although its printed effect (0.289) is second largest and understanding's (0.166) is smallest.
 
 ## Related Claims
 - [Self-rated Problem-Solving Inventory scores decreased significantly across four assessment points after integrating Borton's reflective model into routine morning reports, in one single-group pre-post study](borton-morning-report-psi-decrease.md) — a broader claim this one bears on
-- [Integrating Borton's reflective model into routine morning reports is associated with a significant increase in overall reflective thinking among medical residents and interns](borton-morning-report-reflective-thinking-increase.md) — related
+- [Self-reported overall reflective thinking scores rose among medical residents and interns after Borton's reflective model was integrated into routine morning reports, in one single-group pre-post study](borton-morning-report-reflective-thinking-increase.md) — related

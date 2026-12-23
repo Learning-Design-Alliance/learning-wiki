@@ -214,7 +214,6 @@ This study found that the seductive details effect was not uniform: readers with
 - [Expertise reversal effect](../theories/expertise-reversal-effect.md) — explains why seductive details harm novices more than experts
 - [Activation improves learning](activation-improves-learning.md) — relevant pre-instruction content can help, distinguishing activation from seductive details
 - [Cognitive load reduction improves learning](cognitive-load-reduction-improves-learning.md) — the broader family of load-reduction interventions to which removing seductive details belongs
-- Previous knowledge and management experiences can inhibit new teachers' learning of new classroom management models — related
 - [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
 - [Redundancy Effect Impairs Learning](redundancy-principle.md) — related
 - [Rewarding an already-intrinsically-motivating activity can reduce future engagement with it](rewards-undermine-intrinsic-motivation.md) — both describe a well-intentioned motivational tactic that can backfire under identifiable conditions
@@ -240,7 +239,6 @@ This study found that the seductive details effect was not uniform: readers with
 - [Interest-evoking text revision strategies raised fourth and sixth graders' recall of a history passage but not acquisition of abstract, general information](interest-evoking-strategies-recall-history-passage.md) — related
 - [Distraction during maintenance impairs working memory, with distractor processing inversely related to recognition accuracy](distraction-during-maintenance-impairs-wm.md) — a narrower finding that bears on this claim
 - [Seductive detail amount did not increase learners' intrinsic motivation in either study](sd-amount-no-motivation-effect.md)
-- Reading passages without intent to learn was classified as rest because participants were not informed of a later test — related
 - [Hints that instruction is suboptimal trigger compensatory self-regulation, but self-management carries cognitive and motivational costs that deplete over time](suboptimal-design-hints-trigger-costly-self-management.md) — related
 - [Individual interest is a stable positive predictor of academic achievement, while seductive details harm recall and transfer](individual-interest-predicts-achievement.md) — a narrower finding that bears on this claim
 - [Cluttered classroom walls distract children and reduce learning, while intermediate-stimulation orderly classrooms support it](orderly-classroom-environments-support-learning.md) — related
@@ -267,16 +265,14 @@ This study found that the seductive details effect was not uniform: readers with
 - [Visual sophistication of emotional design materials varies substantially and may act as a boundary condition for emotional design effects](design-sophistication-boundary-condition.md) — related
 - [Embodied action can harm learning when it adds motor demands, redundant cues, or irrelevant activity without improving understanding](action-hurts-when-adding-motor-demands.md) — a narrower finding that bears on this claim
 - [In literature teaching, a method using a sympathetic approach with opportunity for picturing and imaging the experiences in the selection was found superior to one stressing technique, analysis and factual detail](sympathetic-approach-literature-teaching-superior-to-technique-analysis.md) — related
-- Emotions aroused by pictures and literature are aesthetic 'pseudo-emotions' that differ from real emotions and are less fatiguing — related
 - [Beginning readers make more gaze shifts away from text when reading a book with extraneous illustrations than a streamlined version](extraneous-illustrations-increase-gaze-shifts-away-from-text.md) — a narrower finding that bears on this claim
 - [In the lab study, adding irrelevant information impaired performance only among low-working-memory participants in the distal condition](irrelevant-info-impairs-low-kmax-distal.md) — a narrower finding that bears on this claim
-- [Control experiment shows streamlined-book effects are not due to enhanced text saliency and replicate the negative gaze-comprehension association](control-experiment-rules-out-text-saliency.md) — a narrower finding that bears on this claim
+- [Control experiment suggests streamlined-book effects are not solely due to enhanced text saliency, and replicates the negative gaze-comprehension association](control-experiment-rules-out-text-saliency.md) — a narrower finding that bears on this claim
 - [In the Standard condition, gaze shifts away from text and fixations to extraneous details are negatively associated with reading comprehension](extraneous-fixations-negatively-associated-comprehension.md) — a narrower finding that bears on this claim
 - [Reading comprehension is significantly higher when extraneous illustrations are removed from beginning reader books](streamlined-illustrations-improve-reading-comprehension.md) — a narrower finding that bears on this claim
 - [Activated prior knowledge must be relevant to the task; irrelevant knowledge can hamper learning](relevance-irrelevant-knowledge-hampers.md) — a narrower finding that bears on this claim
 - [Decorating curriculum diagrams with pictorial elements may engender 'graph-as-picture' misconceptions in students](diagram-decoration-graph-as-picture-risk.md) — a narrower finding that bears on this claim
 - [Adding distractors made the MOT game substantially more difficult for children than adults, interpreted as immature attentional inhibition of distractors](distractors-impair-children-more-than-adults.md) — related
-- Research on pictures and graphs as aids to learning from print has focused on which aids are chosen or liked, leaving retention, learner, and material questions largely unaddressed — related
 - [Background music with lyrics impaired reading comprehension and listening performance, especially under high linguistic load](lyrical-bgm-interference.md) — a narrower finding that bears on this claim
 - [The main disadvantages of AR in physics teaching are software and hardware shortcomings (e.g., camera freeze, visualization delay) and extraneous cognitive load from attending to secondary details](ar-physics-disadvantages-technical-and-extraneous-load.md) — related
 - [Materials-only instruction with increasing irrelevant propositions improves experimental problem-solving accuracy for children with MD](materials-only-improves-md-experimental-problem-solving.md) — reports the opposite

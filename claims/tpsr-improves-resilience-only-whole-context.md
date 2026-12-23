@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TPSR may improve student resilience, but only when applied across school subjects; the PE-only group showed no resilience improvements
-description: TPSR may improve student resilience, but only when applied across school subjects; the PE-only group showed no resilience improvements
+title: "Self-reported resilience rose among students taught with TPSR across school subjects, but not among students taught with it in PE only"
+description: "Self-reported resilience rose among students taught with TPSR across school subjects, but not among students taught with it in PE only"
 id: tpsr-improves-resilience-only-whole-context
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# TPSR may improve student resilience, but only when applied across school subjects; the PE-only group showed no resilience improvements
+# Self-reported resilience rose among students taught with TPSR across school subjects, but not among students taught with it in PE only
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors conclude TPSR may be effective at improving students' resilience, while no improvements were found in the group where it was applied in PE only. [→ Manzano-S├Īnchez D. 2021](#manzano-sinchez-d-2021)
+`q2 i?` Self-reported resilience rose in the group taught with TPSR across subjects and not in the PE-only group; the authors conclude TPSR may be effective at improving resilience, though the groups were not randomised. [→ Manzano-S├Īnchez D. 2021](#manzano-sinchez-d-2021)
 
 ## Evidence
 
@@ -42,10 +42,10 @@ Authors' discussion of the RS-14 resilience results in the eight-month study: "T
 > "We concluded that TPSR may be effective at improving studentsŌĆÖ resilience. However, it would be essential to apply it to all school subjects, since no improvements were found in the group where it was applied in PE only."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives p < 0.001 for the between-group differences in school climate and prosocial behaviour, but Tables 6 and 7 print 0.003 and 0.016; it also gives the sample's mean age as 15.97 in the abstract and 15.28 in the methods, and counts 151 boys although the per-group female percentages imply more girls than boys.
 
 ## Related Claims
-- [Secondary students taught with TPSR across at least 60% of subjects showed a moderate-to-high pre-to-post improvement in social responsibility and small-to-moderate improvements in other variables](tpsr-global-education-improves-responsibility.md) — related
-- [Girls improved intrinsic motivation to experience, autonomy, and all climate-related variables under TPSR, with additional gains in the whole-context group](tpsr-female-students-broader-improvements.md) — a narrower finding that bears on this claim
-- [TPSR improved self-determined motivation in both experimental groups and satisfaction of basic psychological needs in the whole-context group](tpsr-improves-self-determined-motivation-needs.md) — a broader claim this one bears on
+- [Secondary students taught with TPSR across at least 60% of teaching time reported moderately higher social responsibility, resilience, and teacher climate after eight months than before](tpsr-global-education-improves-responsibility.md) — related
+- [Among girls, both TPSR groups reported higher intrinsic motivation to experience, autonomy, and climate at post-test than the control group, with more differences in the whole-context group](tpsr-female-students-broader-improvements.md) — a narrower finding that bears on this claim
+- [Self-reported self-determined motivation rose in both TPSR groups, and basic need satisfaction rose in the whole-context group, but the motivation change did not differ significantly from the control group's](tpsr-improves-self-determined-motivation-needs.md) — a broader claim this one bears on
 - [In the EG-PE group, pre-to-post differences were observed in motivation regulations, climate, prosocial behaviour, and the self-determination index, but not in all variables under study](tpsr-pe-only-limited-improvements.md) — related

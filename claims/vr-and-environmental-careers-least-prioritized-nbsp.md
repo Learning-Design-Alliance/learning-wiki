@@ -65,9 +65,7 @@ Same pattern match analysis, reporting the highest-rated clusters. Figure 4 capt
 
 ## Related Claims
 - [Digital flexibility and hybrid teaching environments are identified as necessary to meet allied health students' varied learning needs and circumstances](digital-flexibility-inclusive-nbsp-learning-environments.md) — related
-- Stakeholders rate forty of one hundred brainstormed statements as highly relevant for inclusive and effective NbSP course design for allied health professionals — related
 - [Go Zone quadrant 4 priorities center on experiencing and connecting with nature, widening participation, and reflective learning about nature connection](go-zone-quadrant4-nature-connection-priorities.md) — a broader claim this one bears on
 - [Importance and feasibility ratings of NbSP teaching actions show high agreement (Pearson r = 0.93) among stakeholders](importance-feasibility-congruence-r-093-nbsp.md) — related
 - [Stakeholders prefer students experience social prescriptions in real nature with community organizations, viewing VR as an addition rather than a replacement](prefer-direct-nature-experience-over-virtual.md) — related
 - [Stakeholder statements cluster into seven themes for NbSP pedagogy, with highest congruence in nature self-development and nature-connection clusters](seven-stakeholder-clusters-nbsp-pedagogy.md) — related
-- Students identified a shift from theory-oriented to application-oriented teaching content as the most important focus of environmental health teaching reform (40.66%) — related

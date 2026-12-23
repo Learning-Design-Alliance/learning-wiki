@@ -53,4 +53,4 @@ Univariate repeated-measures ANOVA table for the Emotional Quotient Inventory to
 - [The training program increases teachers' emotional intelligence on the EQ-i](teacher-training-increases-emotional-intelligence-eqi.md) — related
 - [A 15-session socio-emotional competencies program significantly reduced school violence among third-grade primary students relative to a regular-curriculum control group](socio-emotional-program-reduced-school-violence-third-grade.md) — related
 - [Control-group students showed no improvement in emotional competence over the seven-week period](control-group-no-ei-improvement.md) — related
-- [An eight-session curriculum-integrated EI programme produces significantly higher post-test self-reported EI (EQ-i) than control, with a large effect size](ei-programme-improves-eq-i-posttest-trainee-teachers.md) — related
+- [Trainee teachers given an eight-session curriculum-integrated EI programme score higher on post-test self-reported EI (EQ-i) than control classes, with a large difference](ei-programme-improves-eq-i-posttest-trainee-teachers.md) — related

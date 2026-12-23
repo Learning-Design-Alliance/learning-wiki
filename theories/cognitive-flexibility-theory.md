@@ -65,7 +65,7 @@ The pattern often relies on case collections, cross-linking, comparison, and rev
 
 ### Claims
 
-- [Multiple representations and explanations of math concepts aid student understanding, but faculty lack time to source or develop them](../claims/multiple-representations-aid-understanding-faculty-time.md) [+W]
+- [In a study of faculty and student perspectives on gateway math, multiple representations and explanations were seen as aiding understanding, but faculty lack time to source or develop them](../claims/multiple-representations-aid-understanding-faculty-time.md) [+W]
 - [Students reported similar perceived information quantity across conditions, indicating diverse explanations did not produce perceived information overload](../claims/diverse-explanations-no-perceived-information-overload.md) [+W]
 - [Completing the CFT-based Handling Transfusion Hazards module significantly improved medical students' transfusion medicine test scores](../claims/cft-module-pretest-posttest-score-gains.md) [+W] — attached 2026-12-01 from Heath Scott et al. (2008), which proposed "Cognitive Flexibility Theory for advanced knowledge acquisition in ill-structured domains".
 

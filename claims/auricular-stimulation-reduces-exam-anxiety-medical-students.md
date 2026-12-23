@@ -72,4 +72,3 @@ Within-condition comparison from the same crossover trial: state anxiety "decrea
 - [Exam performance (pass or fail) was comparable across the auricular stimulation, expressive writing, and no-intervention conditions](exam-performance-comparable-three-conditions.md) — related
 - [Expressive writing did not reduce exam anxiety; state anxiety increased from baseline through exam day and was indistinguishable from the no-intervention condition](expressive-writing-no-anxiety-reduction-this-trial.md) — related
 - [First-year medical students volunteering for the study had trait anxiety higher than the female population norm (46 vs. 36; d = 0.9), and systolic blood pressure and heart rate rose before the exam in all conditions](elevated-trait-anxiety-and-hemodynamic-exam-response.md) — related
-- At baseline, state anxiety correlated positively with use of anxiety words and negatively with positive-emotion words in pre-exam expressive writing essays — related

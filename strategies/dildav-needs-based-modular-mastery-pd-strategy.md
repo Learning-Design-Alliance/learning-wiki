@@ -17,7 +17,7 @@ sources:
 # Design online teacher PD around needs-analysis-identified challenges with modular mastery-based progression
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (2 causal), `q1`–`q2` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q1`–`q2` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's implementation combines (a) deriving program content from a needs analysis of teachers' most frequent and most difficult classroom challenges, (b) organizing it into modular sections combining written booklets, video presentations, and assessments, and (c) enforcing "structured and traceable learning" through per-section pre/post knowledge tests with a 70% mastery threshold before advancing. The authors attribute the observed knowledge gains partly to this needs-based structure and multi-component, mastery-based design, aligning with cited literature on interactive, multi-component online PD.
@@ -46,8 +46,6 @@ The article's implementation combines (a) deriving program content from a needs 
 - [Post-test knowledge scores of experimental group teachers were significantly higher than control group teachers, after baseline equivalence was established](../claims/dildav-pilot-posttest-between-group-difference.md) [+W]
 - [The time × group interaction was statistically significant: knowledge gains over time were substantially greater for teachers in the DilDav experimental group than for control group teachers](../claims/dildav-pilot-time-group-interaction-knowledge-gain.md) [+W]
 - [Participating teachers perceived the DilDav program as useful, applicable, and instructive, reporting gains in awareness, behavior analysis, and language-sensitive interaction](../claims/dildav-pilot-qualitative-teacher-perceptions.md) [+W]
-- [Teachers rated the DilDav program highly on a 13-item satisfaction survey, with an overall mean of 4.33 on a five-point scale](../claims/dildav-pilot-satisfaction-survey-4-33.md) [+W]
-- [Within the control group, the change from pre-test to post-test knowledge scores was not statistically significant](../claims/dildav-pilot-control-group-no-significant-change.md) [~W]
 
 ## Related Strategies
 

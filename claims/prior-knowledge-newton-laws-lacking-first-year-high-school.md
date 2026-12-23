@@ -46,5 +46,4 @@ Qualitative research applying an initial prior-knowledge questionnaire (GIORDAN,
 
 ## Related Claims
 - [After the didactic sequence, correct questionnaire answers rose from 4% to 51% of total questions, while blank answers fell from 29% to 3%](final-questionnaire-gains-newton-sequence.md) — related
-- Prior-knowledge and final questionnaires bracket the sequence, with student responses documented per student and per group — related
 - [Gains on the final questionnaire occurred for each Newton's law individually, with the second law showing the best result (77% correct answers)](per-law-gains-second-law-best-result.md) — related

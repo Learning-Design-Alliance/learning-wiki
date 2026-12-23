@@ -42,9 +42,8 @@ Quasi-experimental study in which experimental groups learned acid-base chemistr
 > "The results at the four schools above indicate the value of zcount > ztable and tcount>ttable, H1 is accepted, and H0 is rejected, which means the working hypothesis is accepted, so in general there is an influence of the CDL model on students' academic honesty."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text and tables disagree: control groups’ highest scores (48, 48, 56, 48) are called poor although Table 1 puts them in fair or good; exam behaviours are called poor in all classes although Table 4 rates several fair or good; the same test statistic, 6.18, is printed for three of the four schools.
 
 ## Related Claims
 - [Students taught with CDL showed higher academic honesty scores than students taught without CDL](cdl-higher-honesty-scores-than-control.md) — possibly the same claim (merge candidate)
-- [Doing own tasks and drawing conclusions reached sufficient categories under CDL, but exam-related honesty behaviors remained poor in all classes](exam-honesty-behaviors-remained-poor.md) — reports the opposite
-- Interviewed students did not regard academic honesty as a main concern, and many reported little parental guidance at home — related
+- [Under contextual-based discovery learning, exam-related honesty stayed weaker than doing one’s own tasks and drawing one’s own conclusions, ranging from poor to good across schools](exam-honesty-behaviors-remained-poor.md) — reports the opposite

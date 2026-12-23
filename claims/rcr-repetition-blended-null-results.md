@@ -64,11 +64,8 @@ Hypothesis H8 tested against pooled outcomes in the meta-regression; the authors
 
 
 ## Related Claims
-- [Knowledge acquisition in RCR training benefits from individualized learning and application of ethical guidelines, and is hindered by mandatory status and purely theoretical emphasis](rcr-knowledge-moderators-individual-guidelines.md) — related
+- [Knowledge gains in RCR training were larger in courses with individual learning and applied ethical guidelines, and smaller in mandatory and purely theoretical courses](rcr-knowledge-moderators-individual-guidelines.md) — related
 - [Mono-disciplinary RCR courses were not more effective than multi-domain courses, contradicting prior reviews](rcr-mono-disciplinary-not-replicated.md) — related
 - [A practical, experiential course emphasis is the best predictor of effective research integrity training across learning outcomes](rcr-experiential-emphasis-best-predictor.md) — related
 - [RCR courses produce a pooled mean effect of g = 0.52, with knowledge (0.64) and behavior (0.69) outcomes showing larger average effects than judgment (0.41)](rcr-training-pooled-main-effects.md) — related
-- In the narrative synthesis, blended and purely online conditions within a single study generally produced similar learning outcomes, and media elements such as video or online quizzes did not appear to influence learning. — related
-- The authors interpret their findings as evidence for the cognitive challenge hypothesis and against purely natural maturation, while noting the two processes could coexist. — related
-- A blend of learning activities works best: students find learning by doing essential but not exclusively experiential learning — reports the opposite
 - [Result scores on the Aizhixing system tended to increase from earlier to later examinations after practice repetitions in one group with no comparison group, but the trend was not statistically significant](aizhixing-score-trend-not-significant.md) — related

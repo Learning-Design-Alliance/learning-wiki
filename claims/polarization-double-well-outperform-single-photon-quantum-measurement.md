@@ -45,7 +45,6 @@ In the reported cluster-randomized field trial of 181 secondary students, the ar
 
 
 ## Related Claims
-- A cluster-randomized field trial involving 181 students compared three inquiry-based, two-state approaches to teaching quantum measurement in secondary school — related
 - [Students in the which-path-encoded single-photon approach more often retained mixed-thinking frameworks, while polarization and double-well students developed toward quantum thinking](single-photon-mixed-frameworks-polarization-quantum-thinking.md) — possibly the same claim (merge candidate)
 - [The two-state context chosen to teach quantum measurement (single photon, polarization or double-well potential) influences secondary students' conceptual development](experimental-context-choice-influences-quantum-conceptual-development.md) — a broader claim this one bears on
 - [Twelfth-graders introduced to quantum physics via coincidence and correlation experiments with heralded photons developed conceptions of quantum objects' properties and behavior significantly less influenced by mechanistic thinking than traditionally taught peers](heralded-photon-course-less-mechanistic-conceptions.md) — related

@@ -84,8 +84,6 @@ Analysis of chatbot log files (Table 1) also reported 7.8% system error frequenc
 Problems in the article itself, found on checking this page against it: Printed statistics conflict: Table 3's t(94) = 2.85 and 3.12 imply d of about 0.6, not 0.89 and 1.02; the total language score (85.2 ± 7.3 vs 68.5 ± 10.1) gives d of about 1.9, not 1.08; and control post-test means differ between Table 3 (3.8, 3.9) and the text (3.5, 3.8).
 
 ## Related Claims
-- NLP metrics indicate the chatbot's response quality reached BLEU 75% and ROUGE-L 82% — possibly the same claim (merge candidate)
-- Chatbot-supported students produced higher response relevance than control students — related
 - [Cluster membership showed a strong multivariate effect on standard text-similarity metrics (Pillai's trace = 0.85, F(12, 248) = 15.31, p < 0.001)](manova-cluster-effect-text-metrics.md) — related
 - [Automatic text-similarity metrics do not correlate with manual evaluation for Socratic utterance generation](automatic-metrics-uncorrelated-socratic-manual-eval.md) — reports the opposite
 - [BLEU-4 scored zero on all 179 mathematical-proof responses, which the authors interpret as a property of n-gram metrics rather than system failure](bleu4-zero-mathematical-proofs-metric-limitation.md) — related

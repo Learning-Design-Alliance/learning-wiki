@@ -46,10 +46,7 @@ The commentary's audit of systematic reviews and meta-analyses in the topical co
 
 ## Related Claims
 - [Research on generative AI in secondary STEM education is concentrated in the Global North, with 73% of affiliations and the United States accounting for 30% of publications](global-north-concentration-generative-ai-stem-research.md) — related
-- Ten years of AIED publications were predominantly by and for the Western world (reported by Blanchard, 2014) — related
 - [Cultural variations exist in emotion and other psychological topics of interest to AIED, so psychology research influencing AIED is likely WEIRD-imbalanced](cultural-variation-emotion-aied-topics.md) — a broader claim this one bears on
-- General chemistry assessment research is geographically concentrated in developed countries and published in a small set of high-quartile chemistry education journals — a narrower finding that bears on this claim
-- Paediatric SBE research is geographically concentrated in high- and upper-middle-income regions, with no studies from the Middle East/North Africa region in the specified timeframe — related
 - [The vast majority of academic global surgery programs are based in the Region of the Americas (North America), particularly in high-income countries](ags-programs-concentrated-in-north-america.md) — a narrower finding that bears on this claim
 - [Virtual patient effectiveness was demonstrated in both high-income and low- and middle-income countries, supporting global applicability](vp-global-applicability-hic-lmic.md) — related
 - [Only 6% of classroom retrieval practice experiments were conducted in non-WEIRD countries, with no K-12 experiments outside WEIRD countries](weird-country-gap-classroom-retrieval-practice.md) — a narrower finding that bears on this claim

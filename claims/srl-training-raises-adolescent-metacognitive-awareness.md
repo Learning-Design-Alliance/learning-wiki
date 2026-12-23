@@ -15,7 +15,7 @@ sources:
     title: "Shruti Athavale, Lyn Lim, Maria Bannert. (2026). Effects of a self-regulated learning training on adolescents’ metacognitive awareness, learning processes and outcomes: a multi-method perspective. Metacognition and Learning. https://doi.org/10.1007/s11409-026-09500-1"
     author: Shruti Athavale, Lyn Lim, Maria Bannert
     q: 2
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -23,13 +23,13 @@ sources:
 # A brief digital SRL training raised secondary students’ self-reported metacognitive awareness, including planning and monitoring awareness
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Shruti Athavale 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` Experimental-group students reported higher overall metacognitive awareness than control-group students after the training. [→ Shruti Athavale 2026](#shruti-athavale-2026)
-`q2 i?` The experimental group also reported higher planning and monitoring awareness than the control group. [→ Shruti Athavale 2026](#shruti-athavale-2026)
+`q2 i2` Experimental-group students reported higher overall metacognitive awareness than control-group students after the training (d = 0.50). [→ Shruti Athavale 2026](#shruti-athavale-2026)
+`q2 i2` The experimental group also reported higher planning and monitoring awareness than the control group. [→ Shruti Athavale 2026](#shruti-athavale-2026)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Shruti Athavale, Lyn Lim, Maria Bannert. (2026). Effects of a self-regulated learning training on adolescents’ metacognitive awareness, learning processes and outcomes: a multi-method perspective. Metacognition and Learning. https://doi.org/10.1007/s11409-026-09500-1
 
-`q2 · i?` · `causal · r2`
+`q2 · i2` · `causal · r2`
 
-Between-group comparisons in the quasi-experimental field study (EG n = 37, CG n = 32) on the Metacognitive Awareness Inventory planning and monitoring scales showed the EG 'reported higher overall metacognitive awareness as well as higher planning and monitoring awareness than the CG, with small to moderate effect sizes (see Table 2)'. The article states no numerical effect sizes in the text.
+Between-group comparisons in the quasi-experimental field study (EG n = 37, CG n = 32) on the Metacognitive Awareness Inventory planning and monitoring scales showed the EG 'reported higher overall metacognitive awareness as well as higher planning and monitoring awareness than the CG, with small to moderate effect sizes (see Table 2)'. Table 2 prints d = 0.50 (total) and 0.45 (monitoring) and a rank-biserial r of .31 in size (planning).
 
 > "Between-group comparisons showed that the EG reported higher overall metacognitive awareness as well as higher planning and monitoring awareness than the CG, with small to moderate effect sizes (see Table 2)."
 

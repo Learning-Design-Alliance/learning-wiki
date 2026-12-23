@@ -49,8 +49,6 @@ The HTKS, described as a validated measure of young children's behavioral self-r
 - [In first grade, students with lower fall self-regulation (HTKS) scores demonstrated weaker literacy skill gains by spring](fall-htks-predicts-literacy-gains.md) — related
 - [HTKS scores show validity evidence for first graders, associating with teacher-rated social skills and problem behavior](htks-validity-first-graders.md) — related
 - [For first graders with weak initial self-regulation, ISI is associated with greater self-regulation gains, increasing with teachers' A2i use](isi-greater-gains-weak-initial-self-regulation.md) — reports the opposite
-- Children in the PBS KIDS Transmedia Math Supplement condition scored significantly higher on the Supplement-based Assessment than children in the Business as Usual condition — related
-- The Building Blocks condition showed sizeable early treatment effects on pretest measures collected after the school year began — reports the opposite
 - [Body-oriented programs increase preschoolers' behavioral self-regulation (HTKS) within groups over 12 weeks](body-oriented-programs-increase-preschool-self-regulation-htks.md) — reports the opposite
 - [Preschoolers in the OUT to IN group improved significantly more than controls on the Day and Night and HTKS tasks after a 10-week outdoor body-oriented intervention](out-to-in-improves-preschooler-self-regulation-tasks.md) — reports the opposite
 - [YMP interventions improved behavioral self-regulation as measured by the HTKS task](ymp-improve-htks-behavioral-self-regulation.md) — reports the opposite

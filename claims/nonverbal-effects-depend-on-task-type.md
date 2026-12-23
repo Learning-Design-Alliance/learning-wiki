@@ -42,7 +42,7 @@ The review reports, citing Baylor and Kim (2008), that "facial expressions were 
 > "Baylor and Kim (2008) showed that the effects of nonverbal behavior are dependent on the task: facial expressions were particularly valuable for attitudinal learning, but detrimental for procedural learning."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Pedagogical agents significantly improve learners' self-efficacy expectations (g = 0.29), with effects moderated by grade level, facial expressions, and reliability reporting](pa-improve-self-efficacy-expectations.md) — related

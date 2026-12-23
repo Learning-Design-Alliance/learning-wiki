@@ -46,4 +46,4 @@ A theoretical model developed by Beatty identifying the key elements and dynamic
 -
 
 ## Key Sources
-- Ian D. Beatty and Lauren A. Harris. (2014). Pwning Level Bosses in MATLAB: Student Reactions to a Game-Inspired Computational Physics Course. https://scholar.google.com/scholar?q=Pwning+Level+Bosses+in+MATLAB
+- Ian D. Beatty and Lauren A. Harris. (2014). Pwning Level Bosses in MATLAB: Student Reactions to a Game-Inspired Computational Physics Course. [doi:10.1119/perc.2014.pr.006](https://doi.org/10.1119/perc.2014.pr.006)

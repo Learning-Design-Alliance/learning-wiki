@@ -47,6 +47,6 @@ Authors' observational report from the discussion section of the same study; no 
 ## Related Claims
 - [Teaching philosophy for children increased reflective skepticism among female first-grade junior high students](p4c-increased-reflective-skepticism.md) — related
 - [Efficiency in the work curve is conditioned by factors beyond fatigue proper: practice, adaptation, preparedness, warming up, spurts, voluntary effort, ennui, and diurnal rhythms (Offner)](work-curve-factors-beyond-fatigue.md) — a broader claim this one bears on
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — related
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [The authors observed higher course motivation among students using the analogy-based simulations](observed-motivation-analogy-simulation-students.md) — related
 - [Teachers and pupils reported improved respect, behaviour, communication and thinking skills during P4C, though these are perception-based](p4c-teacher-pupil-perceived-gains.md) — related

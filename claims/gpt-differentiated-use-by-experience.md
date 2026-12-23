@@ -42,7 +42,7 @@ Interpretive analysis of logs and reflections in the 14-student cohort; Student 
 > "Lower-experience students frequently employed GPTs as conceptual tutors, asking for simplified analogies or incremental problem-solving steps."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 gives 89%, 90% and 82% agreement for n = 14, which 14 respondents cannot produce, and the 12 interview groups of 6 to 8 do not fit a cohort of 14. No claim uses these figures.
 
 ## Related Claims
 - [Students used GPT dialogue to manage perceived conceptual complexity, with simplification the most evident cognitive load management strategy, though cognitive load was not measured directly](gpt-cognitive-load-management-strategies.md) — related

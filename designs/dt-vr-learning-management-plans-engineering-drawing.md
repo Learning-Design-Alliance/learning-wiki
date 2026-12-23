@@ -17,7 +17,7 @@ sources:
 # Integrated design thinking and VR technology learning management plans with an engineering drawing ability assessment
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The study's instructional package consists of learning management plans that integrate design thinking with VR technology, delivered to second-year vocational engineering students, alongside a traditional-approach plan set and an engineering drawing ability assessment used to measure outcomes. The article states: "The research instruments included the traditional approach learning management plans, the integrated design thinking and VR technology learning management plans, and an engineering drawing ability assessment." The plans were implemented across two intact classes of 36 students each.

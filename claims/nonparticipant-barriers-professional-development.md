@@ -49,10 +49,9 @@ Following the non-participant study, the Partnership added general-topic offerin
 ## Related Claims
 
 - [Effective professional development is content focused, active, collaborative, modeled, coached, feedback-rich, and sustained over time](effective-pd-seven-features.md) — the general claim this finding bears on, with the studies behind it
-- [Intensive three-year professional development changed Leader Teachers' practice dramatically, but peer diffusion of reform was uneven](leader-teacher-diffusion-uneven.md) — related
+- [Leader Teachers’ practice changed dramatically over three years of intensive professional development, but spread of the reform to colleagues was uneven](leader-teacher-diffusion-uneven.md) — related
 - [Working conditions shape educator retention and also influence recruitment decisions and the effectiveness of collaborative evaluation and induction](working-conditions-shape-retention-and-recruitment.md) — related
 - [PD support type and salience depends on a teacher team's current phase in the adaptive learning cycle](pd-support-salience-depends-on-adaptive-cycle-phase.md) — related
-- An intensive competency-based mastery workshop can be an effective diffusion strategy for statewide curriculum leaders to develop learning systems — related
 - [Instructional coaching provides individualized support adapted to teachers' needs and classroom contexts, in contrast to traditional professional development workshops](coaching-individualized-support-versus-workshops.md) — related
 - [Professional learning, broadly defined to include teacher collaboration, coaching, and workshops, was the most important support strategy for instructional change](professional-learning-most-important-support.md) — related
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — related
@@ -63,4 +62,3 @@ Following the non-participant study, the Partnership added general-topic offerin
 - [One year after the workshops, more than 90% of respondents attribute high importance of participation to their work in student assessment](one-year-late-effects-high-importance-assessment.md) — related
 - [Undergraduate participation in ECOSCOPE data science workshops rose from 0% to 8.8% to 23% of total registrants after partnership with EDUCE](educe-workshop-undergraduate-participation-increase.md) — related
 - [K-12 teachers who attended the NiCE workshop reported large increases in both their knowledge of network concepts and their likelihood of using them in the classroom](nice-workshop-teacher-knowledge-use-increase.md) — related
-- 85% of German physics teachers participated in at least one professional development program within two years, but non-participants report organizational barriers and disappointing experiences — related

@@ -50,7 +50,5 @@ Cross-sectional questionnaire administered to 176 nurses from the Murcian Health
 - [Many nurses in SSA have adequate knowledge of diabetes self-management support and care in some studies](ssa-nurses-adequate-diabetes-care-knowledge.md) — related
 - [Confidence in dressing selection and use is limited: 42.6% felt confident selecting dressings by healing phase and 48.3% were unsure they used dressings correctly](nurse-dressing-selection-confidence-limited.md) — related
 - [Nurses begin with low baseline knowledge of diabetic foot care, and educational qualifications may moderate post-training knowledge gains](low-baseline-nurse-knowledge-moderated-by-qualification.md) — related
-- Forty-seven percent of surveyed Namibian nursing students self-reported being clinically competent while 53% reported not being competent. — related
 - [Baseline survey revealed deficiencies in nurses' familiarity and confidence regarding treatment decision knowledge](baseline-deficiencies-nurse-treatment-decision-knowledge.md) — related
 - [Intermediate diabetic foot risk stratification remained poor from pre-test to post-test in one single-group pre-test/post-test study, with no improvement for non-palpable pulses](intermediate-foot-risk-stratification-poor-after-training.md) — related
-- Baseline use of the NHMRC foot risk guidelines was low and assessment resources were scarce in rural and remote health services — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The basic tools stage with reality and activity principles led students to the fluency aspect of creative thinking
-description: The basic tools stage with reality and activity principles led students to the fluency aspect of creative thinking
+title: "In the basic tools stage of a Treffinger-RME unit, most students gave more than one relevant idea per problem, which the authors read as fluency"
+description: "In the basic tools stage of a Treffinger-RME unit, most students gave more than one relevant idea per problem, which the authors read as fluency"
 id: basic-tools-stage-fluency-finding
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The basic tools stage with reality and activity principles led students to the fluency aspect of creative thinking
+# In the basic tools stage of a Treffinger-RME unit, most students gave more than one relevant idea per problem, which the authors read as fluency
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -49,7 +49,7 @@ Authors' interpretation of student responses at the basic tools stage of the eig
 - [Creativity](../learner-variables/creativity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The practice-with-process stage with interaction, reality, and activity principles led students to the originality aspect of creative thinking](practice-process-stage-originality-finding.md) — related
-- [The working-with-real-problems stage with guidance, networking, and gradation principles supported multiple correct solution paths](working-problems-stage-flexibility-finding.md) — related
+- [In the practice-with-process stage of a Treffinger-RME unit, most students gave correct answers using uncommon ideas, which the authors read as originality](practice-process-stage-originality-finding.md) — related
+- [In the working-with-real-problems stage of a Treffinger-RME unit, students solved problems correctly in more than one way, which the authors read as flexibility](working-problems-stage-flexibility-finding.md) — related
 - [Students' mathematical creative thinking ability is lowest on complex tasks requiring idea extension and linking facts to mathematical models](creative-thinking-lowest-on-complex-tasks.md) — related
 - [Fifth graders taught mathematics through the Treffinger learning model with RME principles showed simultaneously better creative thinking skill and mathematics learning outcome than peers taught through the conventional learning model](treffinger-rme-better-creative-thinking-and-math-outcome-simultaneously.md) — related

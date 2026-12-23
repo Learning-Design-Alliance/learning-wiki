@@ -45,7 +45,7 @@ Second pilot program (1987) conducted in two poor schools in Surin province, nor
 
 
 ## Related Claims
-- [Blind students taught with CLE performed significantly better in Thai language development than traditionally taught students at the .01 level, with one small kindergarten group as an exception](cle-blind-students-significant-thai-language.md) — related
+- [Blind students taught with CLE gained more in Thai language performance than traditionally taught students in grades 1 and 2, but not in kindergarten](cle-blind-students-significant-thai-language.md) — related
 - [A meta-analysis of 76 CLE research studies found students taught with CLE models 1-3 in Thai and English achieved at much higher percentages than traditionally taught students, with printed effect sizes from d = 0.60 to d = 8.55](cle-meta-analysis-large-effects-thai-english.md) — a broader claim this one bears on
 - [A replicated grade-11 study of CLE model III used a one-experimental-group time-series design with MANOVA repeated measures, reporting significant development in reading and creative writing at the .001 level](cle-model-3-grade-11-time-series.md) — related
-- [In the large-scale Thai CLE project (2,945 experimental vs 2,397 control students), 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communicative performance](cle-thailand-large-scale-experiment-73-74-percent.md) — related
+- [In the large-scale Thai CLE project, 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communicative performance](cle-thailand-large-scale-experiment-73-74-percent.md) — related

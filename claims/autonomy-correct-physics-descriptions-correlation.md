@@ -47,4 +47,3 @@ Correlation matrix entering GUI-description categories and precision alongside t
 ## Related Claims
 - [Physics interest was strongly correlated with interest/enjoyment, value/usefulness, autonomy, and performance-approach orientation](physics-interest-intrinsic-motivation-correlations.md) — related
 - [Psychological needs correlate more strongly with more self-determined motivation types, from intrinsic motivation down to near-zero with external regulation](needs-gradient-correlations-motivation-types.md) — related
-- Students reported above-average interest/enjoyment after playing Quantum Dreams, but did not perceive it as feeling like other good games — related

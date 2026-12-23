@@ -47,5 +47,4 @@ Multiple linear regression on survey responses of 276 nursing students (FFMQ plu
 ## Related Claims
 - [The describing facet of mindfulness shows the strongest association with GPA among Saudi nursing students](describing-facet-strongest-gpa-association.md) — a narrower finding that bears on this claim
 - [High-GPA nursing students score significantly higher on total mindfulness and on observing, awareness, and describing facets than average/low-GPA students](high-gpa-students-higher-mindfulness-scores.md) — possibly the same claim (merge candidate)
-- Mindfulness facet scores differ by gender among Saudi nursing students, with small-to-medium effect sizes — related
 - [Non-reactive and non-judging mindfulness facets show no association with GPA among Saudi nursing students](nonreactive-nonjudging-facets-no-gpa-association.md) — related

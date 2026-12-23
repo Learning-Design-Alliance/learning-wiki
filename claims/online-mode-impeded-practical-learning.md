@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The online mode impeded practical learning for students in practice-based subjects, though video demonstrations helped in some cases
-description: The online mode impeded practical learning for students in practice-based subjects, though video demonstrations helped in some cases
+title: "Students in practice-based subjects reported that the online mode impeded their practical learning, though video demonstrations helped in some cases"
+description: "Students in practice-based subjects reported that the online mode impeded their practical learning, though video demonstrations helped in some cases"
 id: online-mode-impeded-practical-learning
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# The online mode impeded practical learning for students in practice-based subjects, though video demonstrations helped in some cases
+# Students in practice-based subjects reported that the online mode impeded their practical learning, though video demonstrations helped in some cases
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students found the online mode impeded practical learning; in some subjects practical components became theoretical despite virtual alternatives, while video demonstrations succeeded in mediating practical learning for medical students. [→ Dilani Gedera · Dianne Forbes · Cheryl Brown · Maggie Hartnett · Ashwini Datt 2023](#dilani-gedera-dianne-forbes-cheryl-brown-maggie-hartnett-ashwini-datt-2023)
+`q2 i?` Students found the online mode impeded practical learning; in some subjects practical components became theoretical despite virtual alternatives, while video dissection demonstrations were described as helpful for medical students. [→ Dilani Gedera · Dianne Forbes · Cheryl Brown · Maggie Hartnett · Ashwini Datt 2023](#dilani-gedera-dianne-forbes-cheryl-brown-maggie-hartnett-ashwini-datt-2023)
 
 ## Evidence
 

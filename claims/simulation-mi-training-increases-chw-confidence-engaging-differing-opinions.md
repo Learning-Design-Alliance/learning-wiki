@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Simulation-based MI training significantly improves CHW trainees' confidence in engaging in conversations with individuals holding differing opinions"
-description: "Simulation-based MI training significantly improves CHW trainees' confidence in engaging in conversations with individuals holding differing opinions"
+title: "CHW trainees rated their confidence in talking with people who hold differing opinions higher after a one-day MI lecture and simulation training than before it (single group, no comparison)"
+description: "CHW trainees rated their confidence in talking with people who hold differing opinions higher after a one-day MI lecture and simulation training than before it (single group, no comparison)"
 id: simulation-mi-training-increases-chw-confidence-engaging-differing-opinions
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Simulation-based MI training significantly improves CHW trainees' confidence in engaging in conversations with individuals holding differing opinions
+# CHW trainees rated their confidence in talking with people who hold differing opinions higher after a one-day MI lecture and simulation training than before it (single group, no comparison)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2` · `i2` medium
@@ -42,11 +42,11 @@ A paired-samples t-test on pre- and post-training confidence surveys of 277 CHW 
 > "Trainees (n = 277) reported greater confidence in engaging in conversations with individuals who hold differing opinions following the training, t(276) = 8.30, p <.001. The corresponding effect size, d = 0.50, 95% CI [0.47, 0.62], indicated a statistically significant moderate improvement from pre- to post-training."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The interval printed for d = 0.50 is [0.47, 0.62], which is not centred on 0.50; with n = 277 the lower limit should be about 0.37, so it is probably a misprint.
 
 ## Related Claims
-- [Simulation-based MI training significantly improves CHW trainees' confidence in applying MI skills to promote health behavior change](simulation-mi-training-increases-chw-confidence-applying-mi-skills.md) — related
-- [Simulation-based MI training significantly improves CHW trainees' confidence in using culturally appropriate resources to combat health misinformation](simulation-mi-training-increases-chw-confidence-combatting-misinformation.md) — related
+- [CHW trainees rated their confidence in applying MI skills higher after a one-day MI lecture and simulation training than before it (single group, no comparison)](simulation-mi-training-increases-chw-confidence-applying-mi-skills.md) — related
+- [CHW trainees rated their confidence in using culturally appropriate resources against health misinformation higher after a one-day MI lecture and simulation training than before it (single group, no comparison)](simulation-mi-training-increases-chw-confidence-combatting-misinformation.md) — related
 - [CHW trainees value structured preparation, pre-briefing, and immediate SP feedback in simulation-based MI training](chws-value-structure-preparation-and-feedback-in-mi-simulation-training.md) — related
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) — related
 - [CHW trainees value real-time SP feedback and debriefing for refining MI techniques and deepening learning](chws-value-sp-feedback-and-debriefing-in-mi-simulation-training.md) — related

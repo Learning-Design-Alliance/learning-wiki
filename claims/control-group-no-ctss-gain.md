@@ -41,10 +41,10 @@ Paired Samples T-Test on the control group (n = 22) who studied textbook materia
 > "it is determined that there is no statistically significant difference between the arithmetic mean of the pre-test scores and the arithmetic mean of the post-test scores of the control group students."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed degrees of freedom (20 and 40) do not fit the stated 22 students per class (21 and 42).
 
 ## Related Claims
-- [Seventh-graders' critical thinking skills scores rose significantly from pretest to posttest after advertising film-supported activities, in one uncontrolled pre-post study (η² = 0.84)](advertising-film-activities-raise-ctss-posttest.md) — related
+- [Seventh-graders' self-rated critical thinking rose from pretest to posttest over 12 weeks of advertising film-supported activities (within-group η² = 0.84)](advertising-film-activities-raise-ctss-posttest.md) — related
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — reports the opposite
 - [Students taught Elementary Algebra with e-books showed significantly higher mathematical critical thinking gains than students taught with conventional textbooks](ebooks-higher-critical-thinking-gain-than-textbooks.md) — related
 - [Normalized gain in mathematical critical thinking was 0.83 in the e-book class versus 0.76 in the conventional-textbook class](n-gain-083-ebook-vs-076-control.md) — related

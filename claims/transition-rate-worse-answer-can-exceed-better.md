@@ -45,7 +45,6 @@ Analysis of the Rice University transition matrix for FCI Question 18 (Table 1).
 
 
 ## Related Claims
-- The ranking of incorrect FCI answer choices comes from item response curves relating answer choice selection to total score as a proxy for understanding — related
 - [Transition matrix analysis of FCI Question 18 shows post-instruction movement to better incorrect answer choices that dichotomous scoring does not reveal](transition-matrices-richer-than-dichotomous-scoring.md) — related
 - [Most movement toward the correct answer among wrong-choice respondents is a direct migration from the fictitious-force choice X to the correct choice](wrong-choice-migration-x-to-correct-choice.md) — related
 - [In a test-retest situation with no learning, nearly 18% of FCI answers change at a true score of 50% because item characteristic curves overlap](fci-answer-change-test-retest.md) — related

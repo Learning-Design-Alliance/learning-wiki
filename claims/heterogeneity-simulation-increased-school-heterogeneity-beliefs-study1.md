@@ -67,4 +67,3 @@ Study 1 simple main effects within the heterogeneity simulation condition (50 pa
 - [Both the heterogeneity simulation and the heterogeneity text increased pre-service teachers' beliefs about responding to university students' heterogeneity in both studies](simulation-and-text-increase-university-heterogeneity-beliefs.md) — related
 - [In the Study 2 replication, the effect of the heterogeneity simulation on school-heterogeneity beliefs narrowly missed statistical significance](heterogeneity-simulation-school-beliefs-replication-nonsignificant.md) — related
 - [Reading a scientific text on heterogeneity did not increase beliefs about responding to school students' heterogeneity, indicating self-experience is the crucial element](heterogeneity-text-no-effect-school-beliefs-self-experience-crucial.md) — related
-- Teachers' beliefs about the universality of abilities improved over time regardless of condition (main effect of time, no interaction) — related

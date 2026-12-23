@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both VR and conventional instruction produced substantial pretest-to-posttest declarative knowledge gains in CECT brain procedural workflow
-description: Both VR and conventional instruction produced substantial pretest-to-posttest declarative knowledge gains in CECT brain procedural workflow
+title: "Declarative knowledge scores on CECT brain workflow rose substantially from pretest to posttest with both VR and conventional document-based instruction"
+description: "Declarative knowledge scores on CECT brain workflow rose substantially from pretest to posttest with both VR and conventional document-based instruction"
 id: both-methods-substantial-knowledge-gains-cect
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Both VR and conventional instruction produced substantial pretest-to-posttest declarative knowledge gains in CECT brain procedural workflow
+# Declarative knowledge scores on CECT brain workflow rose substantially from pretest to posttest with both VR and conventional document-based instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A significant main effect of test confirmed that both instructional methods substantially improved knowledge scores from pretest to posttest. [→ Jongwat Cheewakul 2026](#jongwat-cheewakul-2026)
+`q3 i?` A significant main effect of test showed that knowledge scores rose substantially from pretest to posttest under both instructional methods. [→ Jongwat Cheewakul 2026](#jongwat-cheewakul-2026)
 
 ## Evidence
 

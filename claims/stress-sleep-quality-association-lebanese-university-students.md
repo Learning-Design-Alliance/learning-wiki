@@ -65,6 +65,5 @@ Simple logistic regression with sleep quality as dependent variable: students wi
 
 ## Related Claims
 - [62.1% of university students in Lebanon surveyed reported poor sleep quality](poor-sleep-quality-62-percent-lebanese-university-students.md) — related
-- Most Lebanese university students surveyed reported moderate stress (65.8%) and 22.9% reported high stress — related
 - [High rates of academic stress, sleep disturbance, and depressive symptoms were reported: 79.6% poor sleep quality and 60.2% high depressive symptoms](high-prevalence-sleep-disturbance-depressive-symptoms.md) — related
 - [Higher psychological distress is associated with lower subjective academic achievement among university students](psychological-distress-lower-saas.md) — related

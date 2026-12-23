@@ -46,5 +46,4 @@ Discussion of the ANOVA comparing KASRP scores across ICU positions in the 112-n
 
 ## Related Claims
 - [Most critical care nurses at a Saudi university hospital had inadequate knowledge and attitudes toward pain management, with only 7.1% scoring at a good level](critical-care-nurses-poor-pain-knowledge-kasrp.md) — related
-- Nurses' pain management knowledge and attitude scores showed no association with most demographic variables except current ICU position (p=0.043) — possibly the same claim (merge candidate)
 - [Pain management knowledge did not differ significantly by working place, ICU type, or workshop attendance in the survey](pain-knowledge-null-demographic-contrasts.md) — related

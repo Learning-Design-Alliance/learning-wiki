@@ -13,7 +13,7 @@ generated:
 # iSELF professional development program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 iSELF is a professional-development programme developed for primary teachers that combines SRL theory training, lesson-planning support, coached lesson observation, and reflective feedback to promote explicit, integrated SRL instruction.

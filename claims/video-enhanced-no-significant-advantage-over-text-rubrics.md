@@ -47,10 +47,8 @@ In the mixed ANOVA comparing the video-enhanced (n = 51) and text-based (n = 57)
 
 ## Related Claims
 - [Formative assessment with validated analytic rubrics in the Viewbrics tool produced higher oral presentation performance than conventional rating-scale rubrics in Dutch secondary education](analytic-rubrics-outperform-conventional-rubrics-oral-presentation.md) — related
-- Before their first presentation, students in the two experimental groups did not differ in anxiety, preparedness, or motivation — related
 - [Oral presentation performance improved significantly over time, but only control-group students showed statistically significant growth between the two presentations](performance-growth-over-time-only-control-significant.md) — related
 - [Experimental and control groups differed only in use of instructional videos](experimental-control-groups-differed-only-in-video-use.md) — related
-- The authors report that measured achievement differences between the experimental and reference groups were marginal — related
 - [A single exposure to video materials produced a marginal advantage in comprehension and vocabulary test scores over text-based materials in an ESP setting](single-video-exposure-marginal-advantage-esp-comprehension.md) — related
 - [Experimental group outperformed control group on oral presentation of text](sct-tblt-oral-presentation-outperformed.md) — related
 - [Video and text presentations of the same oral history interviews produced no statistically significant differences in achievement or student reports](video-versus-text-oral-history-no-difference.md) — related

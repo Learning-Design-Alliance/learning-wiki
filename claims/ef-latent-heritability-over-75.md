@@ -46,7 +46,6 @@ Twin behavioral-genetic analyses decompose EF variance using monozygotic and diz
 
 
 ## Related Claims
-- Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability — related
 - [Heritability estimates are population-specific parameters, and the heritability of cognitive skills rises gradually through childhood and adolescence](heritability-population-specific-rises-through-childhood.md) — related
 - [Latent non-cognitive skill factors show high heritability (70–93%), varying by rater and developmental stage](latent-ncs-heritability-70-93-percent.md) — related
 - [Individual differences in EFs show developmental stability: age-17/age-23 latent correlations of .82 (Common EF), 1.00 (updating-specific), and .93 (shifting-specific)](ef-latent-stability-ages-17-23.md) — related

@@ -45,7 +45,6 @@ Pre/post-course Likert-scale feedback from the 63 students who completed all sev
 
 
 ## Related Claims
-- Baseline survey of course completers confirmed deficiencies in undergraduate trauma teaching exposure — related
 - [Students reported high confidence gains in history-taking, differential diagnosis, and management planning from AIVP](aivp-survey-confidence-gains.md) — related
 - [E-learning significantly increased participants' satisfaction with knowledge and self-assessed ability to diagnose and manage patients, and by more than knowledge and practices scores.](mali-elearning-confidence-gains-exceed-knowledge.md) — related
 - [Self-reported perceived competence scores among paramedic students were significantly higher after simulation-based education than before it across all assessed skill areas, in one uncontrolled pre-post study](simulation-training-increased-perceived-competence.md) — related

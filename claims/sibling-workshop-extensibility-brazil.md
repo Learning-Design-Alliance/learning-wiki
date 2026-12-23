@@ -46,5 +46,4 @@ Authors' forward-looking statement in the Conclusions section, offered without d
 
 ## Related Claims
 - [Students' science fair topic choices are responsive to their context, as shown by time- and region-linked topics such as dengue disease and Covid-19](student-topic-choice-responsive-to-context.md) — related
-- In 2015, 70% of respondents said the event is useful to promote the researcher's role and 40% said it could encourage young people toward scientific careers — related
 - [The scheduled ARISS contact was successfully executed, lasting approximately 10 minutes of live real-time Q&A with NASA astronaut Nichole Ayers](ariss-africa-contact-execution-ten-minutes.md) — related

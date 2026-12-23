@@ -67,7 +67,6 @@ From the same regression (Table 6), the no-prior-chemistry coefficient was −19
 ## Related Claims
 - [Students with less prior chemistry coursework used the optional intervention modules more, while overall module use was 35%](module-usage-less-chemistry-experience.md) — related
 - [Opportunity gaps in prior chemistry coursework are present among introductory biology students, with historically underserved students reporting less high school chemistry](opportunity-gaps-chemistry-coursework-intro-biology.md) — related
-- In preintervention quarters, PEER students received lower first-exam scores than their classmates in introductory biology — related
 - [Student chemistry content knowledge scores rose from first attempts to highest attempts in one group with no comparison group, with median scores of 95% versus 74%](postquiz-scores-improve-mastery.md) — related
 - [High school girls and boys take largely similar math and science coursework, with girls more likely to complete biology and chemistry and boys more likely to complete physics and calculus](gender-parity-high-school-math-science-course-taking.md) — related
 - [Students in online practice systems differ widely in initial knowledge but very little in learning rate per practice opportunity](students-differ-in-initial-knowledge-not-learning-rate.md) — related

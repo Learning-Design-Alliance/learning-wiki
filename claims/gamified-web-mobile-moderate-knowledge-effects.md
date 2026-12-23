@@ -15,7 +15,7 @@ sources:
     title: "Chen W.-L., Winitchayothin S., Cheng C.-H., Tonapa S.I., Chou F.-H., & Zimmerman P.-A. (2026). A systematic review and meta-analysis of the effect of gamified clinical skill learning on learning outcomes in undergraduate nursing education. The Journal of Nursing Research. https://doi.org/10.1097/jnr.0000000000000772"
     author: "Chen W.-L., Winitchayothin S., Cheng C.-H., Tonapa S.I., Chou F.-H., & Zimmerman P.-A."
     q: 4
-    i: 1
+    i: 2
     kind: quant-synthesis
     rigour: 3
 ---
@@ -23,11 +23,11 @@ sources:
 # Gamified web and mobile learning show moderate knowledge effects with greater variability than serious games
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i1` small
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i1` Gamified web/mobile interventions showed a moderate pooled knowledge effect (SMD=0.55, 95% CI [0.23, 0.87]) with substantial heterogeneity (I2=70%). [→ Chen W.-L. 2026](#chen-w-l-2026)
+`q4 i2` Gamified web/mobile interventions showed a moderate pooled knowledge effect (SMD=0.55, 95% CI [0.23, 0.87]) with substantial heterogeneity (I2=70%). [→ Chen W.-L. 2026](#chen-w-l-2026)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Chen W.-L., Winitchayothin S., Cheng C.-H., Tonapa S.I., Chou F.-H., & Zimmerman P.-A. (2026). A systematic review and meta-analysis of the effect of gamified clinical skill learning on learning outcomes in undergraduate nursing education. The Journal of Nursing Research. https://doi.org/10.1097/jnr.0000000000000772
 
-`q4 · i1` · `quant-synthesis · r3`
+`q4 · i2` · `quant-synthesis · r3`
 
 Subgroup analysis of six RCTs (n=295) of gamified web/mobile platforms in the knowledge meta-analysis. The review reports a moderate pooled effect, SMD = 0.55, quoting "a moderate pooled effect (SMD=0.55, 95% CI [0.23, 0.87])" with substantial heterogeneity (I2=70%).
 
 > "These interventions (six studies, n=295) exhibited a moderate pooled effect (SMD=0.55, 95% CI [0.23, 0.87]) with substantial heterogeneity (I 2=70%). They incorporated web-based or mobile platforms with embedded gamification elements, including quizzes, badges, and leaderboards."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The flipped-classroom subgroup prints SMD = 1.62, 95% CI [0.18, 3.43] but the text says the interval crosses zero; 1.62 is the midpoint of [-0.18, 3.43], so a minus sign was probably dropped.
 
 ## Related Claims
 - [Gamified flipped classroom/animation knowledge effects are inconclusive due to few studies and extreme heterogeneity](gamified-flipped-classroom-inconclusive-knowledge.md) — related
@@ -57,4 +57,3 @@ Subgroup analysis of six RCTs (n=295) of gamified web/mobile platforms in the kn
 - [Game-based school nutrition education consistently improves nutrition knowledge, attitudes, and psychosocial determinants, but evidence for sustained dietary behavior change is heterogeneous](game-based-nutrition-education-knowledge-gains-heterogeneous-behavior.md) — related
 - [Greater question spacing in a gamified spaced-education game (four questions every 4 days) yields higher posttest scores than two questions every 2 days](spaced-education-question-spacing-improves-knowledge.md) — related
 - [Gamification has a statistically significant, moderate positive effect on learner behavioral change in educational settings](gamification-moderate-positive-behavioral-change-effect.md) — related
-- [The gamified intervention yielded a 23.7% increase in pharmacology exam scores (Cohen's d = 1.2, 95% CI (1.0–1.5))](pharmaquest-237-percent-exam-increase.md) — a narrower finding that bears on this claim

@@ -70,4 +70,3 @@ A theoretical proposition from the validation agenda of this conceptual article,
 - [A multimethod approach provides a richer portrayal of young children's performance than any single measure.](multimethod-approach-richer-portrayal-child-performance.md) — related
 - [Static individual assessment misses developing functions; ZPD-based assessment reveals potential competencies](static-assessment-misses-emerging-functions.md) — related
 - [Structural assessment measures domain understanding differently from verbal assessment](structural-assessment-differs-from-verbal-assessment.md) — a narrower finding that bears on this claim
-- [The proposed XR design guidelines are theoretically motivated design propositions not yet empirically validated](xr-guidelines-not-yet-empirically-validated.md) — related

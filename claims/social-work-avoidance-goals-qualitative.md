@@ -45,6 +45,3 @@ This is the printed title of a Dowson and McInerney study cited in the tribute's
 
 
 ## Related Claims
-- McInerney's work invited reconsideration of how motivation research is conceptualized, assessed, and applied in teaching and learning practices — a broader claim this one bears on
-- McInerney's scholarly position holds that culture is a missing link in most motivation research — related
-- Mainstream motivation theories require cross-cultural testing to establish whether they apply to culturally diverse groups — related

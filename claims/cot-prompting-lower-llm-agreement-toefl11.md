@@ -53,4 +53,3 @@ Full three-level meta-regression over 89 QWK estimates from 12 studies; 40 of 91
 - [Newer-generation LLMs show significantly higher agreement with human raters than older-generation models on TOEFL11 (β = 0.102)](newer-llms-higher-agreement-than-older-toefl11.md) — related
 - [In-context learning did not consistently improve LLM annotation reliability over zero-shot prompting for engagement coding](icl-no-better-than-zero-shot-engagement-coding.md) — related
 - [LLM-generated scores show moderate agreement (pooled QWK = .572) with human ratings on TOEFL11 essays](pooled-qwk-0572-toefl11-llm-aes.md) — related
-- [Heterogeneity in LLM–human agreement on TOEFL11 is distributed between studies (47.1%) and within studies (52.9%)](toefl11-qwk-heterogeneity-between-within.md) — related

@@ -48,4 +48,3 @@ Independent-sample t-test comparing 70 students who watched 360° videos with ca
 - [Students reported the VR headset added little over the 360-video viewed on a phone, citing setup effort and cost as barriers.](headset-added-little-over-360-video.md) — related
 - [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — related
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — related
-- Participants agreed that the Merge headset added to the learning experience and aided critical thinking, though it provoked cybersickness in some — reports the opposite

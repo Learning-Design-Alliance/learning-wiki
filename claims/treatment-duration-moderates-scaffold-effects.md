@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Scaffold effects peak at 2–4 weeks of treatment and decrease dramatically for treatments lasting 9–24 weeks
-description: Scaffold effects peak at 2–4 weeks of treatment and decrease dramatically for treatments lasting 9–24 weeks
+title: "Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect"
+description: "Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect"
 id: treatment-duration-moderates-scaffold-effects
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Scaffold effects peak at 2–4 weeks of treatment and decrease dramatically for treatments lasting 9–24 weeks
+# Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2016 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Treatments of 2–4 weeks had the highest effect size (ES = 0.776) while 9–24 week treatments had a negative effect size (ES = -0.032); the overall duration moderator test was not significant (Q = 9.83, df = 5, p = 0.080). [→ Lanqin Zheng 2016](#lanqin-zheng-2016)
+`q3 i?` The seven studies of 2–4 weeks had the highest effect size (ES = 0.776) and the single 9–24 week study a slightly negative one (ES = -0.032); the overall duration moderator test was not significant (Q = 9.83, df = 5, p = 0.080). [→ Lanqin Zheng 2016](#lanqin-zheng-2016)
 
 ## Evidence
 
@@ -52,10 +52,10 @@ Moderator analysis of treatment duration across six coded bands in the 29 studie
 - [Individual treatment organization and delivery form significantly moderate scaffold effects; classroom settings and Web-based environments show the largest effects](delivery-organization-environment-moderators.md) — related
 - [Interventions longer than one month showed the largest effect size for robot-assisted STEM learning, though duration was not a significant moderator overall](duration-over-one-month-largest-robotics-effect.md) — related
 - [Teacher-supported learning scaffolds show the largest effect (ES = 0.92), and longer intervention durations yield larger effects](teacher-scaffolds-and-longer-duration-stronger-cps-effects.md) — reports the opposite
-- [Scaffolds supporting the whole SRL process are more helpful than scaffolds supporting a single phase](whole-process-srl-scaffolding-more-effective.md) — related
+- [Scaffolds supporting the whole SRL process did not differ significantly in effect from scaffolds supporting a single phase](whole-process-srl-scaffolding-more-effective.md) — related
 - [Motor skill interventions for DCD improve motor, cognitive, and emotional outcomes, with dose (duration and frequency) influencing treatment effects and interventions of at least 9 weeks tending to be more effective](dcd-motor-intervention-dose-response-yu-review.md) — reports the opposite
 - [Educational level, instructor support, instructional strategy, interactive type, intervention duration, robotic type, and control group condition were not significant moderators of robotics effects](non-significant-moderators-robotics-stem.md) — related
-- [Multiple kinds of scaffolds are more effective than a unique scaffold for academic performance](multiple-scaffolds-outperform-unique.md) — related
+- [In a meta-analysis, studies using multiple kinds of SRL scaffolds showed larger effects on academic performance than studies using a single scaffold](multiple-scaffolds-outperform-unique.md) — related
 - [Scaffolding shows a particularly large pre–post effect among students with learning disabilities (ḡ = 3.13), though this estimate is tentative, and a large effect among ELL students (ḡ = 0.92)](scaffolding-learning-disabilities-large-effect.md) — related
 - [mCSCL effects vary significantly by intervention duration, peaking at 1–4 weeks](mcscl-intervention-duration-moderator.md) — related
 - [SRL intervention effects are moderated by delivery agent, duration, domain, and student age, with inconsistent duration findings](srl-intervention-moderators-agent-domain-age.md) — related

@@ -47,7 +47,6 @@ Narrative synthesis across 62 included studies found "the presence of an expert 
 ## Related Claims
 - [Cook et al. found multiple learning strategies was the only instructional design feature with a significantly positive pooled effect on Kirkpatrick level 4 patient outcomes (0.53, p < 0.001)](multiple-learning-strategies-pooled-patient-outcomes.md) — related
 - [Isolated feature comparisons: multiple learning strategies with repetitive practice increased self‐reported block success, and AI‐assisted nerve identification reduced patient complications](usra-isolated-feature-trials.md) — related
-- Fewer studies assessed Kirkpatrick level 3 behaviour and level 4 patient outcomes, and higher‐level feature combinations remain unclear — related
 - [Students perceived instructor's supportive guidance and portable ultrasound practicality as key features of the learning environment](supportive-guidance-portable-ultrasound-environment.md) — related
 - [Interactivity, practice sessions, repetition and feedback are key e-learning features associated with improved learning outcomes (cited meta-analytic evidence)](interactivity-practice-repetition-feedback-key-features.md) — related
 - [More interactive, repetitive and distributed simulation experiences show greater effects, while other design features show inconsistent effects](simulation-design-features-interactive-repetitive-distributed.md) — related

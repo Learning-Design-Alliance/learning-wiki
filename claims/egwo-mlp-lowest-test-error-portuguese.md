@@ -65,5 +65,4 @@ Statistical tests (Table 8) show significant differences versus AGWO-MLP (P=0.00
 
 
 ## Related Claims
-- The shrinking, resilient surrounding, and weighted candidate mechanisms accelerate convergence, avoid local stagnation, and balance exploration and exploitation — related
 - [EGWO-MLP shows a significant advantage in Mathematics achievement prediction over AGWO-MLP, GWO-MLP, and GA-MLP, but is worse than evolutionary algorithms in training](egwo-mlp-significant-advantage-mathematics.md) — related

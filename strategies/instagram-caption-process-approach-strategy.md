@@ -40,7 +40,7 @@ This strategy uses the Instagram posting workflow as the vehicle for process-app
 
 ## Claims
 
-- [Vocational high school students who wrote Instagram captions through a process approach scored higher on English recount writing than a comparison class](../claims/instagram-caption-process-approach-writing-effect.md) [+W]
+- [Vocational high school students who wrote Instagram captions through a process approach scored higher in recount writing than a conventionally taught class](../claims/instagram-caption-process-approach-writing-effect.md) [+W]
 
 ## Related Strategies
 

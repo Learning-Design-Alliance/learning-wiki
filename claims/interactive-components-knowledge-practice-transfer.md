@@ -46,7 +46,7 @@ Qualitative finding from the interviews and open survey comments on desired cour
 
 ## Related Claims
 - [Oncology health care professionals rate interpretation of PRO data, clinical benefits of PRO assessment, and implementation of routine PRO assessment as the most relevant e-learning content topics](hcp-highest-relevance-interpretation-benefits-implementation-pros.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
 - [International students wanted more global cases and closer connections between case analyses and their local work contexts](lack-of-global-cases-local-relevance.md) — related
 - [Students recommend integrating computer-based simulation cases into each course to make learning more concrete](students-recommend-simulation-in-each-course.md) — a broader claim this one bears on
 - [Trainees propose five strategy areas for improving SDL: mindset, goal setting, teaching methods, communication and institutional support](trainee-proposed-sdl-improvement-strategies.md) — related

@@ -46,7 +46,6 @@ Post-viewing satisfaction survey (13 Likert-scale items) administered to the 360
 
 
 ## Related Claims
-- The authors state that educational effectiveness of 3DOVR-DR on clinical skills remains untested and requires quantitative assessment — related
 - [Most sixth-year medical students gave a positive evaluation of fully online virtual reality training during the COVID-19 pandemic](positive-evaluation-online-vr-training-covid.md) — related
 - [Adding a 360° VR video of a caesarean section to the obstetrics internship curriculum did not improve long-term retention of specific or general obstetric knowledge](360-vr-video-no-knowledge-retention-gain.md) — related
 - [Watching the 360° VR video did not reduce students' anxiety at their first in-person attendance of a caesarean section](vr-video-no-anxiety-reduction-first-cs.md) — related

@@ -46,5 +46,3 @@ A short narrative review with no stated search method. It reports "current gaps 
 Problems in the article itself, found on checking this page against it: The cited 19.35% of 29 students is not a possible share of 29 (it is 6 of 31).
 
 ## Related Claims
-- Design approaches must adapt to the diverse needs of users and systems — related
-- Design quality relates to user perception of products — related

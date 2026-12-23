@@ -48,4 +48,3 @@ Null secondary outcomes from the same meta-analysis (Fig. 4e–h): pooled ORs fo
 - [In the single-center cohort, resident-performed reversals had shorter operative times and hospital stays, and residents more often performed direct stoma closure](resident-reversals-shorter-operative-time-and-stay.md) — related
 - [Independent senior-resident femoral IMN yields overall surgical complication rates comparable to fellowship-trained surgeons after propensity matching](resident-imn-comparable-complication-rates.md) — related
 - [Trainee operations show longer hospital stay and higher perioperative blood loss than experienced surgeons, while experienced-surgeon patients report more days of painkillers at home](tvt-resource-outcome-differences.md) — related
-- Postoperative hospital stay was shorter in trainee cases than consultant cases, reflecting case mix rather than trainee performance — related

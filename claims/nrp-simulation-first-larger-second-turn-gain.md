@@ -46,6 +46,6 @@ Prospective cohort study; the article reports "a significant difference between 
 
 ## Related Claims
 - [Final NRP test scores did not differ significantly between lecture-then-simulation and simulation-then-lecture training orders](nrp-final-scores-no-order-difference.md) — related
-- [Among trainees with under 24 months of experience, lecture-then-simulation produced larger early gains while simulation-then-lecture produced larger gains after the lecture turn](nrp-junior-trainees-sequence-dependent-gains.md) — related
+- [Among trainees with under 24 months of experience, those taught lecture-first gained more by the interim test and those taught simulation-first gained more after their lecture, with no difference in final scores](nrp-junior-trainees-sequence-dependent-gains.md) — related
 - [In high-fidelity simulation NRP training, lecture-then-simulation trainees showed significantly larger score gains after the first training turn than simulation-then-lecture trainees](nrp-lecture-first-larger-interim-gains.md) — related
-- [Among trainees with 24 or more months of experience, simulation-then-lecture produced a significantly larger score increase after the second turn](nrp-senior-trainees-simulation-first-gain.md) — a narrower finding that bears on this claim
+- [Among 11 trainees with 24 or more months of experience, those taught simulation-first gained more in the second turn (the lecture) than those taught lecture-first, but final scores and total gains did not differ significantly](nrp-senior-trainees-simulation-first-gain.md) — a narrower finding that bears on this claim

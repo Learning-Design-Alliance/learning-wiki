@@ -42,10 +42,9 @@ Narrative synthesis of the systematic review of 18 publications on accessible sc
 > "The results emphasize the value of alternate sensory-based experiments, assistive technology and tactile materials in improving understanding and engagement."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Multi-sensory teaching benefits students of all levels of sight, according to interviewed BVI researchers](multisensory-teaching-benefits-all-sight-levels.md) — related
 - [Combining voiced auditory descriptions with tactile graphics increased braille readers' likelihood of answering assessment items correctly](auditory-descriptions-plus-tactile-graphics-improve-bvi-assessment.md) — a narrower finding that bears on this claim
 - [High-school students rate multi-sensory astronomy exploration as highly engaging and report increased confidence that astronomy is accessible for blind and visually impaired people](hs-students-multisensory-engaging-accessibility-confidence.md) — a narrower finding that bears on this claim
-- [A systematic review of 18 research publications identifies accessibility solutions for science laboratories serving students with visual impairments](systematic-review-18-publications-lab-accessibility-solutions.md) — possibly the same claim (merge candidate)

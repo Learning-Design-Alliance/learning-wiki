@@ -49,4 +49,3 @@ The abstract states this point based on the reported empirical study of ninth gr
 - [The idea of discreteness is a fundamental presupposition that constrains students' understanding of the density of rational numbers](discreteness-presupposition-constrains-density-understanding.md) — related
 - [Prior knowledge about natural numbers supports students dealing with algebraic properties of rational numbers](natural-number-knowledge-supports-algebraic-properties-rational-numbers.md) — related
 - [Rational-number CCS test performance is predicted by working memory capacity and, to a lesser extent, by intrusion errors in the listening span](rational-number-ccs-predicted-by-wm-and-intrusions.md) — related
-- [Learning is effective when it builds on children's existing knowledge in real-world contexts, and early fraction foundations matter because many older children struggle with rational numbers](early-fraction-foundations-given-rational-number-difficulty.md) — related

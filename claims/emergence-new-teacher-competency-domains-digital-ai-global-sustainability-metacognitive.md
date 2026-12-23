@@ -12,8 +12,8 @@ newest_evidence: 2026
 recheck_by: 2031
 sources:
   - id: sablić-2026
-    resource: "https://scholar.google.com/scholar?q=TRI-model+teacher+competencies+systematic+review"
-    title: "Sablić, M. and Jukić, R. (2026). Developing the three-dimensional integrative model of teacher competencies (TRI-model) through a systematic review of teacher competencies for twenty-first century education. https://scholar.google.com/scholar?q=TRI-model+teacher+competencies+systematic+review"
+    resource: "https://doi.org/10.63384/spb61z910a"
+    title: "Sablić, M. and Jukić, R. (2026). Developing the three-dimensional integrative model of teacher competencies (TRI-model) through a systematic review of teacher competencies for twenty-first century education. [doi:10.63384/spb61z910a](https://doi.org/10.63384/spb61z910a)"
     author: Sablić, M. and Jukić, R.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Sablić 2026
 
-Sablić, M. and Jukić, R. (2026). Developing the three-dimensional integrative model of teacher competencies (TRI-model) through a systematic review of teacher competencies for twenty-first century education. https://scholar.google.com/scholar?q=TRI-model+teacher+competencies+systematic+review
+Sablić, M. and Jukić, R. (2026). Developing the three-dimensional integrative model of teacher competencies (TRI-model) through a systematic review of teacher competencies for twenty-first century education. [doi:10.63384/spb61z910a](https://doi.org/10.63384/spb61z910a)
 
 `q2 · i?` · `review · r2`
 
@@ -46,4 +46,3 @@ Trend synthesis across the reviewed competency models. The analysis reports "the
 
 
 ## Related Claims
-- LDA topic modeling of 242 LDT syntheses reveals eight thematic areas, with computational tools most prevalent (21.7%) and generative AI integration emerging (8.2%) — related

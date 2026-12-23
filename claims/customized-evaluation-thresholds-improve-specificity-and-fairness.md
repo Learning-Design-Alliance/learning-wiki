@@ -60,6 +60,5 @@ Fairness evaluation of threshold methods on direct transfer models for gender an
 
 ## Related Claims
 - [Default random forest settings classify only 16% of DFW students correctly in Sample 1, and tuning the decision threshold raises DFW accuracy to 43%](default-rf-poor-dfw-tuning-raises-43-percent.md) — related
-- An optimized random forest classifier for physics grades used a 50% test-train split, no downsampling, and tuned decision thresholds — related
 - [Optimizing the classification threshold improves cross-dataset mind wandering detection, raising person-level correlation from 0.48 to 0.8](threshold-optimization-improves-cross-dataset-detection.md) — related
 - [Classification accuracy of the optimized physics-grade model varies across demographic subgroups](subgroup-variation-physics-grade-classification.md) — related

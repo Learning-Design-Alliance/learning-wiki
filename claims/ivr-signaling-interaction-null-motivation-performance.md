@@ -44,5 +44,5 @@ In the same 40-participant IVR ANOVA, the interaction was non-significant for po
 
 ## Related Claims
 - [Signaling has no significant main effect on cognitive load, intrinsic motivation, or learning performance in an IVR laboratory](ivr-signaling-no-main-effect.md) — related
-- [In an IVR laboratory, signaling and prior knowledge interact significantly on cognitive load, with signals reducing load for low-prior-knowledge learners and increasing it for high-prior-knowledge learners (expertise reversal)](ivr-signaling-prior-knowledge-cognitive-load-interaction.md) — related
+- [In an IVR laboratory, signaling and prior knowledge interact on self-rated cognitive load: with signals, low-prior-knowledge learners rated their load lower and high-prior-knowledge learners rated it higher](ivr-signaling-prior-knowledge-cognitive-load-interaction.md) — related
 - [Interviewed learners found object highlighting helpful for IVR operation, while some high-prior-knowledge learners reported text annotations interrupted their thinking](ivr-signal-qualitative-learner-views.md) — related

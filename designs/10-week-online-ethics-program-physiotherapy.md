@@ -17,7 +17,7 @@ sources:
 # 10-week online ethics program for physiotherapy students combining synchronous and asynchronous activities, gamification, and personalized feedback
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A structured online learning program on professional ethics delivered via Moodle and Blackboard Collaborate to 3rd-year physiotherapy students. It combined synchronous online classes with recorded sessions, student-compiled glossaries, bullet-point videos with video quizzes, podcasts, links to professional society websites, gamification elements such as mobile apps and an online crossword, and teacher feedback. The article states "The program incorporated synchronous and asynchronous learning approaches to provide a comprehensive learning experience", organized across 5 core themes from introduction to professional ethics to ethical decision-making.
@@ -41,7 +41,6 @@ A structured online learning program on professional ethics delivered via Moodle
 ### Claims
 - [Knowledge Scores Increase Online Ethics Program Physiotherapy](../claims/knowledge-scores-increase-online-ethics-program-physiotherapy.md) [+M]
 - [Essq Dimensions Increase Overall Unchanged Online Ethics](../claims/essq-dimensions-increase-overall-unchanged-online-ethics.md) [+M]
-- [High Engagement Online Ethics Program T3](../claims/high-engagement-online-ethics-program-t3.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

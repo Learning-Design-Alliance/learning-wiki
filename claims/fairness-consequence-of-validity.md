@@ -45,4 +45,3 @@ Concluding argument of the Fairness and Beyond section: the author reports that 
 
 
 ## Related Claims
-- Fairness of treatment merely propagates the fairness or unfairness of pre-existing rules and is inapplicable to exam design as a whole — reports the opposite

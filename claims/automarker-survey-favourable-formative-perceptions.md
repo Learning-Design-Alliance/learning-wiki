@@ -47,4 +47,3 @@ Anonymous voluntary survey over two DSA course offerings yielded 46 responses fr
 ## Related Claims
 - [Students reported that automarker clues and comments were extremely helpful for completing their programming assignments](automarker-clues-extremely-helpful-30-responses.md) — related
 - [Most surveyed students actively engaged in resolving coding errors based on automarker feedback](automarker-feedback-active-error-resolution-37.md) — related
-- Students' self-rated C programming skill before the DSA course was evenly split between good/excellent and average/poor — related

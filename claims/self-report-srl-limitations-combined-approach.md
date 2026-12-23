@@ -50,7 +50,6 @@ In the limitations section, the authors discuss the contested status of self-rep
 
 - [Trace data tend to predict achievement better than self-reports, but self-reports of global SRL intensity can outperform traces](traces-predict-achievement-better-than-self-reports.md)
 - [Questionnaire data may capture learners' perceptions rather than the strategies they actually performed](questionnaires-measure-perception-not-performed-strategies.md) — possibly the same claim (merge candidate)
-- Findings are limited by perception-based self-report measures and a single online context, requiring further research on generalizability — related
 - [Integrating behavioral trace data with outcomes and self-report reveals feedback effects that perception and performance measures alone miss](behavioral-data-essential-for-feedback-evaluation.md) — possibly the same claim (merge candidate)
 - [Self-report survey measures of integrity may diverge from actual behaviour, as illustrated by participants' self-perceptions versus admitted conduct](self-report-diverges-from-behaviour-ri.md) — a narrower finding that bears on this claim
 - [Self-reported perceptions of regulatory activities often differ from learners' actual regulatory behaviour](self-reports-differ-actual-regulation-behaviour.md) — related

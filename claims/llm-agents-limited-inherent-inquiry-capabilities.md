@@ -46,7 +46,6 @@ Benchmark evaluation of seven LLMs (six open-source plus GPT-4o) on 174 multivar
 
 
 ## Related Claims
-- Domain priors from meaningful variable names improve LLM mathematical model discovery compared with abstract variable names — related
 - [LLM agents rarely explore strategically without guidance; GIL scaffolding raises the proportion of strategic exploration steps](gil-raises-strategic-exploration-proportion.md) — related
 - [Guided Inquiry Learning scaffolding improves LLM agents' equation-discovery success over unguided IL for most models](gil-scaffolding-improves-llm-equation-discovery.md) — related
 - [LLM equation-discovery accuracy drops sharply as the number of independent variables increases](llm-inquiry-accuracy-declines-with-equation-complexity.md) — related

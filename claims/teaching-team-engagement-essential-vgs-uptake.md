@@ -46,5 +46,4 @@ The authors' experiential account of embedding a VGS in a year one health assess
 
 ## Related Claims
 - [Focus group study found students appreciated, engaged with, and learned from VGS and wanted more experiences](focus-group-students-engaged-learned-vgs.md) — related
-- Open questions remain on whether VGS improves clinical practice or can replace clinical hours — related
 - [Learners perceive the multimodal SimBIE curriculum as positively affecting satisfaction, engagement, knowledge, skills, attitudes, and confidence across Kirkpatrick levels 1-3](simbie-focus-group-kirkpatrick-positive-perceptions.md) — related

@@ -43,6 +43,5 @@ Descriptive ordering of pre-/post-test track finishing time differences (Table 7
 
 
 ## Related Claims
-- [The control group showed no significant pre-to-post difference in track total score or finishing time, and the four groups did not differ at pre-test on any station score or track measure](control-group-no-change-and-pretest-equivalence.md) — related
 - [The combined motor skill + imagery group showed the largest gain in skill-track total score (23.60 ± 8.80), followed by the motor skill group, the imagery group, and the control group](combined-group-largest-track-score-gain.md) — related
-- [Eight weeks of motor skill, imagery, or combined training produces significant between-group differences in post-test scores on seven of eight skill-track stations in 13-year-old boys](motor-imagery-between-group-station-score-differences.md) — related
+- [After eight weeks of motor skill, imagery, combined or no training, post-test scores differed significantly between groups on six of eight skill-track stations in 13-year-old boys](motor-imagery-between-group-station-score-differences.md) — related

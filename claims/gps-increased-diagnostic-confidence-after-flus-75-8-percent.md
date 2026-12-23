@@ -48,6 +48,5 @@ In Table 3 of the prospective cohort study reporting GPs' perception of FLUS imp
 - [GPs perceived that FLUS changed tentative diagnosis and/or treatment and/or visitation plans in 32% of patients](gps-perceived-flus-management-impact-32-percent.md) — related
 - [Under real-life conditions, FLUS image quality was rated acceptable or higher in 92.4% of patient examinations after training](gp-flus-image-quality-acceptable-92-percent.md) — related
 - [GPs interpreted FLUS pathology presence with moderate agreement with a specialist reference (78% agreement, kappa 0.56), tending to report more pathology](gp-flus-interpretation-moderate-agreement-kappa-056.md) — related
-- During 28-day follow-up, GPs initiated follow-up in 40.4% of patients and hospitalisations and complications occurred only in patients prescribed antibiotics at index consultation — related
 - [General practitioners who completed the tailored FLUS training program achieved high practical assessment scores (96-100% of maximum LUS-OSAUS)](gp-flus-training-high-practical-assessment-scores.md) — related
 - [FLUS was feasible in general practice (all but two scans completed, no unexpected events) but time-consuming (median 15 minutes)](flus-feasibility-general-practice-median-15-min.md) — related

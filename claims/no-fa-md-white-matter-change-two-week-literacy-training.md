@@ -45,8 +45,6 @@ dMRI LME analysis of 18 tracts (including left arcuate and left inferior longitu
 
 
 ## Related Claims
-- Bayesian analyses support the null hypothesis of no training-related white matter change in the majority of tracts, including all reading-circuitry tracts — possibly the same claim (merge candidate)
-- Individual improvements in letter knowledge and decoding did not correlate with structural changes of the left arcuate or left ILF after multiple-comparison correction — a narrower finding that bears on this claim
 - [A two-week Letter training program improves preschoolers' letter knowledge and decoding, while a print-free Language training program does not](letter-training-improves-preschooler-letter-knowledge-decoding.md) — related
 - [Neuroimaging measures can index individual differences in training success in elderly, as shown by DTI fractional anisotropy change relating to memory improvement](dti-fa-predicts-individual-training-success-elderly.md) — reports the opposite
 - [Only alphabet knowledge and decoding showed significant Training Type x Time interactions; phoneme matching, phoneme segmenting, vocabulary and narrative measures did not](null-interactions-other-behavioral-measures.md) — related

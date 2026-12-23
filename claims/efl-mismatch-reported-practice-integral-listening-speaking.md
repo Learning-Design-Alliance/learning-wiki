@@ -48,5 +48,4 @@ Concurrent mixed-methods study at Arba Minch and Wachemo Universities combining 
 - [Student questionnaire responses confirm the mismatch, with students reporting that integral listening-speaking teaching rarely occurs](student-questionnaire-confirms-integral-teaching-mismatch.md) — a narrower finding that bears on this claim
 - [Qualitative findings show EFL teachers frequently relied on non-authentic listening materials in integral lessons](efl-teachers-rely-on-non-authentic-listening-materials.md) — related
 - [Language features, listening-material features, and listening-phase implementation predict integral teaching practice, while instructional techniques was removed as a weak predictor](themes-predict-integral-listening-speaking-practice.md) — related
-- The study reports an eta-squared value of 75% indicating the variance in integral practice accounted for by the main themes — related
 - [The note-taking feature students requested was underused in practice, revealing a mismatch between stated needs and actual use](note-taking-feature-underused-mismatch.md) — related

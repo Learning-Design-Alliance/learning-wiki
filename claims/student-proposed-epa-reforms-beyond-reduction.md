@@ -45,7 +45,4 @@ Thematic analysis of open-ended responses; students suggested global weekly eval
 
 
 ## Related Claims
-- Over 90% of students report barriers to obtaining EPA observations — related
-- Students hold mixed perceptions of whether EPA observations support clinical development — related
-- Almost 90% of students recommend changes to EPAs, predominantly reducing EPA requirements — related
 - [Post-patient encounter form completion correlates with assessment scores, so PPEF scores were not compared between groups](ppef-completion-correlates-with-proficiency.md) — related

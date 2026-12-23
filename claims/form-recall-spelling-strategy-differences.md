@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repetition strategy type significantly affects form recall (spelling), with the oral+written group showing less attrition than the written group
-description: Repetition strategy type significantly affects form recall (spelling), with the oral+written group showing less attrition than the written group
+title: "Form recall (spelling) differed significantly between oral, written and oral+written repetition groups, with the oral+written group showing less attrition than the written group"
+description: "Form recall (spelling) differed significantly between oral, written and oral+written repetition groups, with the oral+written group showing less attrition than the written group"
 id: form-recall-spelling-strategy-differences
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Repetition strategy type significantly affects form recall (spelling), with the oral+written group showing less attrition than the written group
+# Form recall (spelling) differed significantly between oral, written and oral+written repetition groups, with the oral+written group showing less attrition than the written group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -37,7 +37,7 @@ Altalhab, S. (2018). Short- and Long-term Effects of Repetition Strategies on Vo
 
 `q3 · i?` · `causal · r1`
 
-Form recall (spelling) analysis of the three-group experiment. The oral+written group "achieved less attrition in all delayed post-tests than the written group", and the oral group showed attrition at one and six weeks. The article also states "the participants achieved better gains in spelling than meaning." No effect size is printed.
+Form recall (spelling) analysis of the three-group experiment; the article does not say how students were divided into groups, and the oral+written group spent more time practising. The oral+written group "achieved less attrition in all delayed post-tests than the written group", and the oral group showed attrition at one and six weeks. The article also states "the participants achieved better gains in spelling than meaning." No effect size is printed.
 
 > "The differences between these groups in these delayed post-tests were significant, (f (2.84) =13.75, p = 0.000) in the one week test with (f (2.84) =13.67, p = 0.000) for the six week test."
 
@@ -45,7 +45,7 @@ Form recall (spelling) analysis of the three-group experiment. The oral+written 
 
 
 ## Related Claims
-- [Repetition strategy type significantly affects meaning recall at one-week and six-week delays, with the oral group showing meaning attrition](meaning-recall-strategy-differences.md) — related
-- [Oral, written, and oral+written repetition strategies each produce significant vocabulary retention at one-week and six-week delayed post-tests](repetition-strategies-significant-delayed-retention.md) — a broader claim this one bears on
+- [Meaning recall differed significantly between oral, written and oral+written repetition groups at one-week and six-week delays, with the oral group lowest](meaning-recall-strategy-differences.md) — related
+- [Vocabulary retention at one week and six weeks differed significantly between groups using oral, written and oral+written repetition](repetition-strategies-significant-delayed-retention.md) — a broader claim this one bears on
 - [The oral+written repetition group achieved the highest delayed post-test scores while the oral group was least effective at six weeks](oral-written-superior-oral-least-effective.md) — related
 - [Immediate task effects differed by word-knowledge type: spelling and collocation benefited from output tasks, receptive meaning did not](reading-task-effects-immediate-word-knowledge-types.md) — related

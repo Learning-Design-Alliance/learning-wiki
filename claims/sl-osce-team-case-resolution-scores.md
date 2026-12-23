@@ -45,7 +45,5 @@ Quasi-experimental study comparing two consecutive cohorts (182 students in 2020
 
 
 ## Related Claims
-- More than 95% of students agreed the virtual OSCE case selection, contents, and teamwork were suitable, while under 60% agreed that playing and competing is a better way to learn — related
-- Students rated the gamified virtual-world experience highly (means above 8.0 on 7 of 9 items), with connectivity lowest and all ratings significantly lower in the second year — related
 - [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
 - [Medical students in an e-learning-based flipped classroom plus simulation training score significantly higher on a six-station emergency OSCE total score than students in classic classroom teaching with identical simulation training](flipped-classroom-higher-emergency-osce-total-score.md) — related

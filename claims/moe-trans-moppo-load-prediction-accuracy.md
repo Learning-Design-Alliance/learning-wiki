@@ -44,9 +44,8 @@ Technical performance evaluation comparing MoE-Trans-MOPPO with GPT-4, Llama 3 (
 > "in physiological load prediction accuracy (Fig. 7c), the proposed model reduces the MSE to 2.41, a decrease of approximately 84.8% compared with generic GPT-4 (15.82); its error distribution is extremely concentrated (SD = 0.4)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text cites Table 5 for a rise in safety compliance from 78.5% to 98.2% that Table 5 does not contain; it says a 0.4 load weight minimises prediction error, but Table 8 prints lower errors (2.15, 1.98) at 0.6 and 0.8; the study is called quasi-experimental although students were randomised.
 
 ## Related Claims
-- [Reward weight ratio of logic 0.6 to load 0.4 yields a Pareto-optimal trade-off between text quality and load safety](reward-weight-logic-load-pareto-optimal.md) — related
 - [MoE-Trans-MOPPO reduces lesson-plan preparation time and subjective cognitive load in pre-service PE teachers](moe-trans-moppo-reduces-preparation-time-cognitive-load.md) — related
 - [MOPPO optimization raises physiological safety compliance of generated lesson plans (78.5% to 98.2%)](moppo-raises-safety-compliance-rate.md) — related

@@ -47,6 +47,6 @@ Between-group Mann-Whitney U analysis of IPPI communication components (rapport,
 
 ## Related Claims
 - [Students learning venipuncture with a segmented-interactive video scored significantly higher on the technical component than students using a continuous video](segmented-interactive-video-technical-component-significant.md) — related
-- [More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% in the continuous-video control group)](segmented-interactive-video-competence-level-descriptive-advantage.md) — related
+- [More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% with a continuous video), but the group difference in competency was not statistically significant](segmented-interactive-video-competence-level-descriptive-advantage.md) — related
 - [Video-based learning shows a weak but statistically significant positive correlation with technical skill performance (r = 0.223, p = 0.012)](weak-significant-correlation-video-technical-skills.md) — related
 - [Video-based learning shows a weak but statistically significant positive correlation with communication skill performance (r = 0.179, p = 0.043)](weak-significant-correlation-video-communication-skills.md) — related

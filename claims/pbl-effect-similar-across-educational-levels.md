@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Despite apparent subgroup differences (high school 1.360, middle school 1.007, university 0.898, elementary 0.609), between-level heterogeneity was not significant (Q = 3.313, p > 0.5). [→ Ufuk Uluçınar 2022](#ufuk-ulucnar-2022)
+`q3 i?` Despite apparent subgroup differences (high school 1.360, middle school 1.007, university 0.898, elementary 0.609), between-level heterogeneity was not significant (Q = 3.313, p = 0.346). [→ Ufuk Uluçınar 2022](#ufuk-ulucnar-2022)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Moderator analysis by educational level across the 55 datasets (random effects m
 > "it is noteworthy that there was no significant difference in the effects of PBL on academic achievement in science between educational levels (Q=3.313; Ρ > 0.5)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Text and tables disagree: conference papers called 'significant and in the negative direction' though the 95% CI is -0.533 to 0.261; educational level given as p > 0.5 in the text and 0.346 in Table 6; science subject Q is 0.263 in the text and 0.233 in Table 5; middle and high school values are swapped in the text.
 
 ## Related Claims
 - [Instructional method does not significantly moderate Gen-AI's effect on HOT, though project-based learning shows the largest subgroup effect (ES = 0.717) and lecture-based instruction a small non-significant effect (ES = 0.396)](genai-instructional-method-moderator.md) — related

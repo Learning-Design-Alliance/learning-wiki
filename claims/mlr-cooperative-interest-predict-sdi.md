@@ -45,8 +45,6 @@ Multiple linear regression on the 111-respondent survey with multicollinearity c
 
 
 ## Related Claims
-- Cooperative program students report more specific professional interests but fewer regular daytime naps than domestic students — related
-- Gender, BMI, and sleep habits are not significantly associated with academic motivation in rehabilitation students — related
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](girls-confidence-interest-gap-self-concept-predicts-choices.md) — related
 - [Rehabilitation students with at least one specific professional interest report higher self-determined academic motivation than students without one](specific-interest-higher-sdi-rehabilitation-students.md) — related
 - [Regression analysis identifies interest, platform stability, and academic standardization of resources as significant positive predictors of student satisfaction, while convenience, operational flexibility, section organization, and resource richness are not significant](interest-stability-standardization-predict-satisfaction.md) — related

@@ -38,7 +38,7 @@ The article recommends that future TBL programs aiming at communication skills i
 
 ## Claims
 
-- [Three sessions of TBL did not significantly improve nursing students' communication ability relative to lectures](../claims/tbl-no-communication-effect-three-sessions.md) [+W]
+- [Nursing students' self-reported communication ability did not rise significantly more after three TBL sessions than after lectures](../claims/tbl-no-communication-effect-three-sessions.md) [+W]
 
 ## Related Strategies
 

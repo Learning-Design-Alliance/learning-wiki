@@ -47,4 +47,4 @@ Within the 30-student experimental group, 14 students in the 60–79 pre-test ba
 ## Related Claims
 - [In the e-textbook control group, the low-score subgroup improved significantly while the average/high-score subgroup did not](etextbook-low-score-subgroup-significant-gain.md) — related
 - [Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders](game-based-instruction-beats-etextbook-science-outcomes.md) — a broader claim this one bears on
-- [The grade-level improvement under constructive alignment was significant mainly in the 'good' grade band, with a shift from low- to high-scoring bands](constructive-alignment-good-grade-band-shift.md) — related
+- [More students earned a 'good' grade in a cohort taught with constructive alignment than in the previous, traditionally taught cohort; differences in the other grade bands were not significant](constructive-alignment-good-grade-band-shift.md) — related

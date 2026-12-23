@@ -47,7 +47,6 @@ Sensitivity analyses of the meta-analysis: no influential outliers met the state
 ## Related Claims
 - [Leave-one-out sensitivity analysis confirms the pooled productivity effect is robust (g = 0.24–0.38, all p < 0.05), with two studies (P002, P004) exerting disproportionate influence.](leave-one-out-productivity-robustness.md) — related
 - [The CBL exam-score advantage is robust to subgroup and leave-one-out sensitivity analyses but shows potential publication bias](cbl-exam-effect-robustness-publication-bias.md) — related
-- [The pooled TBL effect on examination scores is robust to leave-one-out sensitivity analysis and model choice, and publication bias was not detected](tbl-effect-robustness-sensitivity.md) — related
 - [The narrative advantage is larger for memory than for comprehension, though this moderator difference was not statistically significant](narrative-advantage-larger-for-memory-than-comprehension.md) — related
 - [Pooled satisfaction and self-confidence effects are sensitive to individual studies, while knowledge, performance and self-efficacy effects are robust in leave-one-out analysis](hfps-leave-one-out-sensitivity-pattern.md) — related
 - [Publication bias could not be ruled out in the pooled teacher-student SEC estimate, though the association persisted across sensitivity analyses](sec-pooled-estimate-publication-bias-caution.md) — related
@@ -55,4 +54,3 @@ Sensitivity analyses of the meta-analysis: no influential outliers met the state
 - [The pooled burnout–dropout intentions effect appears robust to outliers and minimally influenced by publication bias](meta-analysis-robustness-burnout-dropout.md) — related
 - [Learning effects model estimates were robust to missing experience data and to overly influential observations from sparse peripheral experience regions](rolarr-learning-model-robustness-checks.md) — related
 - [The overall effect is robust to one-study-removed and outlier analyses](chess-meta-analysis-robustness-sensitivity.md) — possibly the same claim (merge candidate)
-- [Class-aware sensitivity analyses yielded estimates of 5.32–6.42 skips and leave-one-class-out estimates of 5.87–6.92 skips, all directionally consistent with the primary estimate](sensitivity-analyses-directionally-consistent.md) — related

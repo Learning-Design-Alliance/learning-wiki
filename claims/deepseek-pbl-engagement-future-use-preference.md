@@ -45,6 +45,5 @@ Engagement and future-preference items on the end-of-course 15-item Likert quest
 
 
 ## Related Claims
-- [Students in the PBL-DeepSeek group report high satisfaction and would continue using the approach, but a minority worry about AI accuracy](deepseek-pbl-satisfaction-and-accuracy-concerns.md) — related
 - [DeepSeek-assisted PBL residents report higher trust in course information yet greater concern about inaccurate AI medical advice](deepseek-pbl-trust-paradox-inaccuracy-concern.md) — related
 - [Residents rate DeepSeek-assisted PBL as more effective for case analysis and feedback quality than traditional PBL](deepseek-pbl-perceived-effectiveness-case-analysis.md) — related

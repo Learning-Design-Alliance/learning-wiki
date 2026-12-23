@@ -62,6 +62,7 @@ The chapter reports Blunt and Karpicke (2014): on a 1-week short-answer assessme
 > "On a short-answer assessment 1 week after the learning session, students did better when they had learned by creating concept maps without viewing the texts, as a retrieval practice activity, than by creating maps while studying the texts."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Related Claims
 
@@ -75,6 +76,5 @@ The chapter reports Blunt and Karpicke (2014): on a 1-week short-answer assessme
 - [Students created and took peer assessments in Forms, learning through writing quiz questions and answer options](forms-peer-collaboration-quiz-authoring.md) — related
 - [Closed-book generative tasks can outperform open-book ones when learners can later reinspect the material](closed-book-advantage-with-reinspection.md) — related
 - [Formative assessment done often and kept low-stakes focuses on the distribution of answers and reasoning rather than the right answer](formative-assessment-informs-low-stakes-a2l.md) — related
-- The Open-Book Paradox: removing documentation during parameter updates (Closed-SFT) yields robust internalization, while Open-SFT fails completely without documentation at test time — related
 - [Reminders and pushed quizzes via chatbot improved pre-class preparation, and mind map guidance increased chatbot interaction](chatbot-reminders-improve-class-preparation.md) — related
 - [The retrieval practice hypothesis predicts closed-book explaining outperforms open-book explaining, but no data on retrieval effort exist yet](closed-book-explaining-predicted-to-outperform-open-book.md) — related

@@ -42,7 +42,7 @@ Heterogeneity assessment in the meta-analysis of 26 studies showed "significant 
 > "significant heterogeneity was observed across the studies (Tau² = 0.81; heterogeneity test p < 0.001, I² = 97%), with individual study effect estimates ranging from 0.18 to 4.79. The 95% prediction interval was − 0.59 to 3.19, crossing the null value, implying that future studies may yield a null or harmful effect."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The restricted analysis prints SMD = 1.46, 95% CI 0.97 to 1.95 with p = 0.02; that interval implies p < 0.001. Satisfaction is OR = 4.88 (2.83 to 8.42) in the text and OR = 4.77 (2.75 to 8.26) in Table 3.
 
 ## Related Claims
 - [Effects of the 5E model on science outcomes are highly heterogeneous, with a 95% prediction interval spanning −0.38 to 1.92](5e-science-effect-heterogeneity.md) — a broader claim this one bears on

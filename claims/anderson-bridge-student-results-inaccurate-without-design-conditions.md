@@ -45,4 +45,3 @@ Test experiment in which one careful undergraduate, given basic instructions and
 
 
 ## Related Claims
-- An Anderson bridge designed to satisfy the derived sensitivity conditions and the Maximum Power Transfer Theorem yields an accurate inductance value and a clearly resolvable balance point — reports the opposite

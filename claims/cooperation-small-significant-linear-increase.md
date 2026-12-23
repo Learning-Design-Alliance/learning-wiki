@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In Study 1, cooperation among colleagues showed a small but significant linear increase from pre-test to post-test after a game-based intervention targeting collaboration, in a single-group pre-post study with no comparison group.
-description: In Study 1, cooperation among colleagues showed a small but significant linear increase from pre-test to post-test after a game-based intervention targeting collaboration, in a single-group pre-post study with no comparison group.
+title: "In Study 1, employees' self-reported cooperation among colleagues showed a small but significant linear increase from baseline through follow-ups about 4 and 12 months after a game-based intervention, in a single group with no comparison"
+description: "In Study 1, employees' self-reported cooperation among colleagues showed a small but significant linear increase from baseline through follow-ups about 4 and 12 months after a game-based intervention, in a single group with no comparison"
 id: cooperation-small-significant-linear-increase
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# In Study 1, cooperation among colleagues showed a small but significant linear increase from pre-test to post-test after a game-based intervention targeting collaboration, in a single-group pre-post study with no comparison group.
+# In Study 1, employees' self-reported cooperation among colleagues showed a small but significant linear increase from baseline through follow-ups about 4 and 12 months after a game-based intervention, in a single group with no comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Cooperation showed a small but significant linear increase over time in a single-group longitudinal quasi-experimental design. [→ Diana Carbone 2026](#diana-carbone-2026)
+`q2 i?` Self-reported cooperation showed a small but significant linear increase over three waves (baseline, about 4 and about 12 months after the intervention) in a single-group longitudinal design; a check treating the waves as categories found no significant overall change (p = 0.117). [→ Diana Carbone 2026](#diana-carbone-2026)
 
 ## Evidence
 
@@ -45,5 +45,4 @@ Study 1 random-intercept linear mixed-effects model with repeated observations n
 
 
 ## Related Claims
-- In Study 1, the omnibus test for occasion on cooperation was not significant, and the T2-vs-baseline contrast did not remain significant after Tukey correction. — reports the opposite
 - [In Study 1, changes in cooperation were relatively specific: most theoretically related organizational variables remained stable, and peer support slightly decreased.](cooperation-changes-specific-peer-support-decreased.md) — related

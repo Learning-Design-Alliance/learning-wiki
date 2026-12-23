@@ -72,4 +72,3 @@ Interaction terms in the two moderation models: sleep duration*PWB (p = 0.462) a
 - [PA and sleep duration are independently associated with PWB, with no significant interaction between them](pa-sleep-independent-pwb-no-interaction.md) — related
 - [Native American college students with good sleep duration (≥7 h) report higher psychological well-being than those with poor sleep](good-sleep-higher-pwb-native-american-students.md) — related
 - [Psychological well-being significantly and positively predicts academic self-efficacy among pre-service teachers](pwb-predicts-ase-preservice-teachers.md) — related
-- Biological sex is associated with meeting PA guidelines (more males than females), but not with sleep duration, PWB, or academic performance — related

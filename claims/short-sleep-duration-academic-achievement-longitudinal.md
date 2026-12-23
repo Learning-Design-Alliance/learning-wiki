@@ -76,7 +76,6 @@ Same cohort analysis of baseline sleep duration categories (<9, 9-10, ≥10 hour
 - [Children who slept <10 hours/day at ages 3-4 years had worse maternal-reported executive function and behavioral difficulties at age 7 than children with age-appropriate sleep](short-sleep-3-4-years-worse-maternal-neurobehavioral-age-7.md) — related
 - [Children who slept <9 hours/day at ages 5-7 years had worse maternal-reported executive function and behavioral difficulties at age 7 than children sleeping ≥10 hours/day](short-sleep-5-7-years-worse-maternal-neurobehavioral.md) — related
 - [School-based sleep education improves children's sleep duration and quality](sleep-education-improves-childrens-sleep.md) — related
-- Shorter sleep duration is associated with higher adiposity in children aged 0–4 years, though evidence quality is low — related
 - [Infants who slept <11 hours/day showed no association with mother- or teacher-reported neurobehavioral outcomes at age 7 after full adjustment](infant-sleep-under-11-hours-no-association.md) — related
 - [Sleep duration shows an inverted U-shaped association with academic performance in all five subjects, with a peak around 8 hours of nightly sleep](inverted-u-sleep-duration-academic-performance.md) — related
 - [Each additional hour of homework is associated with about 0.335 fewer hours of nightly sleep, and electronic device use is also negatively associated](homework-device-use-reduce-sleep-duration.md) — related

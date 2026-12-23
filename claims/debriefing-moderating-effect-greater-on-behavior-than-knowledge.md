@@ -42,10 +42,10 @@ Between-group comparison of ηp2 learning gains plotted in Figure 4 from the RCT
 > "The effect sizes for knowledge acquisition and behavioral improvement were 0.368 and 0.611 for the treatment group, which were higher than those of the control group (0.240 and 0.222). This result indicates that the moderating effect of debriefing on behavior performance was far greater than that on knowledge acquisition"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: values printed as SD for the posttest differences (0.24, 0.33, 0.088, 0.057, 0.043) can only be standard errors given the printed mean differences and Cohen's d
 
 ## Related Claims
 - [Debriefing significantly moderates the effect of IVR experience on behavioral performance but not on knowledge acquisition](debriefing-moderates-ivr-behavior-not-knowledge.md) — related
-- [Debriefing raises both interpretation and decision-making knowledge scores, with a larger effect on decision making](debriefing-effect-decision-making-greater-than-interpretation.md) — related
+- [After an IVR pedestrian lesson, debriefed children scored higher on interpretation and especially decision-making questions, but their overall knowledge gain from pretest was not significantly larger](debriefing-effect-decision-making-greater-than-interpretation.md) — related
 - [Debriefing improves pedestrian behavior in the peer-influence and backing-vehicle challenges but not significantly in the flashing-light challenge](debriefing-behavior-gains-vary-by-challenge-difficulty.md) — related
 - [Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)](disney-nlp-gain-difference.md) — related

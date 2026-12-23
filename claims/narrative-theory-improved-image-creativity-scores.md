@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Narrative theory instruction improved students' image creativity scores for poster design"
-description: "Narrative theory instruction improved students' image creativity scores for poster design"
+title: "Students taught with narrative theory scored higher on image creativity in poster design than a matched group taught by the case method"
+description: "Students taught with narrative theory scored higher on image creativity in poster design than a matched group taught by the case method"
 id: narrative-theory-improved-image-creativity-scores
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-22
 sources:
   - id: chao-ming-yang-tzu-fan-hsu-2017
     resource: "https://doi.org/10.5430/ijhe.v6n2p188"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# Narrative theory instruction improved students' image creativity scores for poster design
+# Students taught with narrative theory scored higher on image creativity in poster design than a matched group taught by the case method
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group scored significantly higher than the control group on the image creativity dimension (M 21.87 vs 20.80, F(1, 88) = 5.95, p = .021). [→ Chao-Ming Yang & Tzu-Fan Hsu 2017](#chao-ming-yang-tzu-fan-hsu-2017)
@@ -43,13 +42,11 @@ One-way ANOVA on the image creativity dimension of posttest poster scores in the
 > "for image creativity, a significance level of .021 ( p < .05) was reached between the groups with F(1, 88) = 5.95 ( Mexperimental group = 21.87 > Mcontrol group = 20.80)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: the ANOVA has 88 error df for 30 students (mean squares and p values fit 28), and its within-group sums of squares do not match the printed SDs (thematic concept 36.93 printed, about 58 from the SDs; visual aesthetic 30.67 printed, about 70 from the SDs). From the printed means and SDs, visual aesthetic would not be significant and thematic concept would be borderline.
 
 ## Related Claims
-- [Narrative theory instruction improved overall public welfare poster design performance in a 4-week university graphic design course](narrative-theory-instruction-improved-total-poster-design-score.md) — a broader claim this one bears on
-- [Narrative theory instruction improved students' thematic concept scores for poster design](narrative-theory-improved-thematic-concept-scores.md) — related
-- [Narrative theory instruction improved students' visual aesthetic scores for poster design](narrative-theory-improved-visual-aesthetic-scores.md) — related
+- [Students taught with narrative theory scored higher on overall public welfare poster design than a matched group taught by the case method over 4 weeks](narrative-theory-instruction-improved-total-poster-design-score.md) — a broader claim this one bears on
+- [Students taught with narrative theory scored higher on thematic concept in poster design than a matched group taught by the case method](narrative-theory-improved-thematic-concept-scores.md) — related
+- [Students taught with narrative theory scored higher on visual aesthetics in poster design than a matched group taught by the case method](narrative-theory-improved-visual-aesthetic-scores.md) — related
 - [Narrative theory instruction did not significantly change expressive technique scores for poster design](narrative-theory-no-significant-expressive-technique-difference.md) — related
-- [Posttest scoring by three judges showed high inter-judge reliability across all four poster dimensions](posttest-judge-reliability-kendall-w.md) — related
 - [Students taught with activity-based posters scored significantly higher on a retention test 21 days after the post-test than the control group](activity-based-posters-higher-retention-21-days.md) — related
-- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related

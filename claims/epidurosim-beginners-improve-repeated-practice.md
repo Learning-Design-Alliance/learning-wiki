@@ -48,4 +48,3 @@ Figure 4 result described in text: across the 20 repeated same-day attempts, the
 - [The EpiduroSIM training score discriminates expertise: the expert group scored higher than the beginner group (75.00 vs. 67.50; P < 0.01)](epidurosim-training-score-distinguishes-expertise.md) — related
 - [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](vrs-simulator-performance-curves-improve.md) — a broader claim this one bears on
 - [After ten training sessions, junior and intermediate groups still scored significantly lower than the senior group](persistent-performance-gap-after-repeated-training.md) — related
-- [Experts also show significantly smaller minimum pellet distance than beginners, though with low observed power](expertise-effect-minimum-pellet-distance.md) — related

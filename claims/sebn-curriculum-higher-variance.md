@@ -45,4 +45,3 @@ Authors' observation in the BipedalWalker results section: because approximate s
 ## Related Claims
 - [SEBN-guided curricula produce more robust policies that reach success more quickly than other curricula in continuous control and robotics environments](sebn-curricula-outperform-baselines-continuous-robotics.md) — related
 - [In robosuite Door, SEBN-guided curriculum policies transfer to an unseen heavy door environment, obtaining a reward of 240 versus 150 without a curriculum](sebn-robosuite-heavy-door-transfer.md) — related
-- In DoorKey, SEBN-guided curriculum policies generalize better to an unseen 32x32 grid (93 percent success versus 82 percent without a curriculum) — related

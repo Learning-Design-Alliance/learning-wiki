@@ -47,4 +47,4 @@ Cross-domain comparison of tutor scores pooled across groups in the practical as
 
 ## Related Claims
 - [Tutors' independent ratings of student performance correlate strongly across assessment domains](tutor-inter-rater-correlation-strong.md) — related
-- [In a paired crossover study, the AIPatient GenAI system matched or exceeded human-simulated patients on emotional realism, technical reliability, and clinical reasoning support](aipatient-matches-or-exceeds-human-simulated-patients.md) — related
+- [In a paired crossover study, medical students rated the AIPatient GenAI system higher than human-simulated patients on emotional realism, technical reliability, and support for clinical reasoning](aipatient-matches-or-exceeds-human-simulated-patients.md) — related

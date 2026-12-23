@@ -43,12 +43,10 @@ The article's abstract reports the evaluation outcome: the prototype "is easy to
 > "As a result, the user interfaces prototype is easy to use and easy to understand based on the students' responses compared to the old version."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
-- [The UMN library website had never previously been examined for usability, motivating new interface recommendations](umn-library-website-first-usability-examination.md) — related
 - [Users preferred the VuFind discovery layer interface over the classic catalogue](vufind-preferred-over-classic-catalogue.md) — related
 - [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — related
 - [Usability tests with ten UNLV students found the library website was not as conducive to discovery of resources and services as hoped](unlv-student-usability-tests-site-hindered-discovery.md) — related
-- [The initial website scored 63% overall on the Travis checklist, with the lowest category scores for Home Page, Task Orientation & Site Functionality, Page Layout & Visual Design, and Help, Feedback & Error Tolerance](initial-review-63-percent-lowest-categories.md) — related
 - [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](digilib-unsri-redesign-satisfaction-085.md) — related

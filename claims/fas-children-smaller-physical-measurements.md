@@ -47,5 +47,4 @@ Anthropometric comparison from the screening and examination rounds of the FAS d
 
 ## Related Claims
 - [Head circumference-for-age Z-score correlates positively with SIMCE achievement while prenatal nutritional measures do not](head-circumference-correlates-simce-prenatal-measures-do-not.md) — related
-- In the adjusted model, height-for-age (HAZ) nutritional status did not statistically predict academic performance among urban primary school children in northern Ethiopia — related
 - [FAS prevalence in a rural Western Cape farm school is 127 per 1000 learners (12.7%)](fas-prevalence-127-per-1000-clanwilliam-school.md) — related

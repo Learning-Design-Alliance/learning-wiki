@@ -37,12 +37,12 @@ Fanta M, Barták M, Petruželka B, Zíka V, Rogalewicz V, Babor T. (2026). Eye-t
 
 `q3 · i?` · `causal · r2`
 
-Dunn post hoc tests following a significant Kruskal–Wallis test (p = 0.001) on knowledge scores (number of incorrect answers) from all 96 participants. Printed means were 6.5 (SD = 1.1) for Group A, 6.0 (SD = 0.9) for Group B, and 7.0 (SD = 1.0) for Group C; "adjusted p < 0.001" for text versus control.
+Dunn post hoc tests following a significant Kruskal–Wallis test (p = 0.001) on knowledge scores (number of incorrect answers) from all 96 participants. Printed means were 6.5 (SD = 1.1) for Group A, 6.0 (SD = 0.9) for Group B, and 7.0 (SD = 1.0) for Group C, where lower is better, although a five-item test cannot yield more than five incorrect answers; "adjusted p < 0.001" for text versus control.
 
 > "In contrast, participants receiving the text-based alcohol intervention performed significantly better than those in the control group (adjusted p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Knowledge means of 6.0 to 7.0 are printed as the number of incorrect answers on a five-item test, which allows at most 5.
 
 ## Related Claims
 - [The control group showed significantly poorer knowledge performance than the graphical intervention group across all covariate-adjusted proportional-odds regression models](control-poorer-than-graphical-adjusted-regression.md) — reports the opposite

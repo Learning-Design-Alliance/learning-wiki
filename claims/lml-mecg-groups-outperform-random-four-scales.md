@@ -1,7 +1,7 @@
 ---
 type: claim
-title: LML-based MECG heterogeneous groups perform significantly better than random groups on 4 of 6 team-performance scales in higher education
-description: LML-based MECG heterogeneous groups perform significantly better than random groups on 4 of 6 team-performance scales in higher education
+title: "Master's students rated teams formed by a learning-patterns (LML) grouping algorithm higher than randomly formed teams on 4 of 6 scales of how the team worked"
+description: "Master's students rated teams formed by a learning-patterns (LML) grouping algorithm higher than randomly formed teams on 4 of 6 scales of how the team worked"
 id: lml-mecg-groups-outperform-random-four-scales
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-22
 sources:
   - id: vallès-català-t-2023
     title: Vallès-Català T 2023
@@ -19,15 +18,15 @@ sources:
     rigour: 1
 ---
 
-# LML-based MECG heterogeneous groups perform significantly better than random groups on 4 of 6 team-performance scales in higher education
+# Master's students rated teams formed by a learning-patterns (LML) grouping algorithm higher than randomly formed teams on 4 of 6 scales of how the team worked
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Vallès-Català T 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q3 i?` LML-based MECG heterogeneous groups perform significantly better than random groups on 4 of 6 team-performance scales (effectiveness, uncertainty, interrelationship, maturity), and random groups never significantly outperform them. [→ Vallès-Català T 2023](#valles-catala-t-2023)
+`q3 i?` Students' questionnaire ratings of LML-based MECG heterogeneous groups were significantly better than of random groups on 4 of 6 scales (effectiveness, uncertainty, interrelationship, maturity), and random groups were never rated significantly better. [→ Vallès-Català T 2023](#valles-catala-t-2023)
 
 ## Evidence
 
@@ -45,6 +44,5 @@ Paired real-classroom experiment in which the same teacher-training master's stu
 
 
 ## Related Claims
-- [CHAEA-based MECG heterogeneous groups differ from random groups only in maturity, remaining indistinguishable on the other five scales](chaea-mecg-groups-differ-random-only-maturity.md) — related
-- [In synthetic classrooms, MECG partitions achieve lower entropy than random grouping and a genetic algorithm across all tested configurations](mecg-lower-entropy-than-random-genetic.md) — related
-- [On the fitness measure, genetic algorithms provide more inter-homogeneous groups while MECG provides more intra-heterogeneous groups](mecg-intra-heterogeneous-ga-inter-homogeneous.md) — related
+- [Students rated teams formed by a learning-styles (CHAEA) grouping algorithm higher than randomly formed teams only on group maturity, not on the other five scales](chaea-mecg-groups-differ-random-only-maturity.md) — related
+- [In synthetic classrooms, a genetic algorithm formed groups more alike to one another, while the authors suggest their entropy-based method (MECG) formed groups more mixed within](mecg-intra-heterogeneous-ga-inter-homogeneous.md) — related

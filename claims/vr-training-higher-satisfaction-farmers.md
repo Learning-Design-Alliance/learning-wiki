@@ -45,7 +45,7 @@ Questionnaire data from the same quasi-experiment measuring participants' percep
 
 
 ## Related Claims
-- [In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training](vr-training-higher-satisfaction-self-evaluation.md) — possibly the same claim (merge candidate)
+- [Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first](vr-training-higher-satisfaction-self-evaluation.md) — possibly the same claim (merge candidate)
 - [Students trained with MPathic-VR report significantly more positive attitudes toward their learning experience than computer-based learning students](mpathic-vr-more-positive-attitudes.md) — related
 - [Students report greater satisfaction with VR-based anatomy learning than with conventional or 2D methods](vr-anatomy-satisfaction-advantage.md) — a broader claim this one bears on
 - [Swiss farmers receiving VR-based agricultural training scored higher on an agricultural skills test than farmers receiving conventional training](vr-training-higher-skills-test-swiss-farmers.md) — related

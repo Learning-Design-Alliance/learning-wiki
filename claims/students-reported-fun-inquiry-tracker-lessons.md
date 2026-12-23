@@ -66,7 +66,4 @@ Another section V qualitative survey excerpt: a student said the lesson was "Ver
 ## Related Claims
 - [Students and teachers reported a need to balance student-directed inquiry with teacher-directed instruction when using the simulation](fgd-balance-student-inquiry-teacher-instruction.md) — related
 - [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](osp-community-remixed-75-ejs-models.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
-- Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation — related
-- Students reported that interactive engagement with the simulations was fun, engaging, and helped them remember how to read the scales — related
 - [Tracker video modeling lets students incrementally and iteratively improve self-proposed models of real motion using evidence from video analysis](tracker-video-modeling-iterative-self-invented-models.md) — related

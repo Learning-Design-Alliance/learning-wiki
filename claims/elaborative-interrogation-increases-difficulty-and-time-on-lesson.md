@@ -23,7 +23,7 @@ sources:
     title: "Clinton, V., Alibali, M. W., & Nathan, M. J. (2016). Learning About Posterior Probability: Do Diagrams and Elaborative Interrogation Help? The Journal of Experimental Education, 84(3), 579-599. https://doi.org/10.1080/00220973.2015.1048847"
     author: "Clinton, V., Alibali, M. W., & Nathan, M. J."
     q: 3
-    i: 1
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -31,12 +31,12 @@ sources:
 # Elaborative interrogation increased perceived difficulty and time spent with the lesson
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Participants in the elaborative-interrogation condition spent more time with the lesson than participants in the read-twice or embedded-questioning conditions. [→ Clinton 2016](#clinton-2016)
-`q3 i1` Participants in the elaborative-interrogation condition rated the lesson as more difficult than participants in the read-twice condition. [→ Clinton 2016 (2)](#clinton-2016-2)
+`q3 i2` Participants in the elaborative-interrogation condition rated the lesson as more difficult than participants in the read-twice condition. [→ Clinton 2016 (2)](#clinton-2016-2)
 
 ## Evidence
 
@@ -54,7 +54,7 @@ ANOVA on minutes spent with the lesson (square-root transformed prior to analysi
 
 Clinton, V., Alibali, M. W., & Nathan, M. J. (2016). Learning About Posterior Probability: Do Diagrams and Elaborative Interrogation Help? The Journal of Experimental Education, 84(3), 579-599. https://doi.org/10.1080/00220973.2015.1048847
 
-`q3 · i1` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
 ANOVA on 1-7 Likert difficulty self-ratings after the lesson. The elaborative-interrogation condition rated the lesson as more difficult than the read-twice condition, Cohen's d = .59; the embedded-questioning condition also rated it more difficult (d = .63).
 
@@ -70,10 +70,8 @@ ANOVA on 1-7 Likert difficulty self-ratings after the lesson. The elaborative-in
 - [Answers to elaborative interrogation questions were mostly poor in quality, and answer quality correlated positively with posttest scores](elaborative-interrogation-answer-quality-poor-correlates-with-posttest.md) — related
 - [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) — related
 - [The quality of elaborative-interrogation answers had little effect on retention; even failed or inadequate why-answers facilitated learning relative to reading](response-quality-little-effect-on-elaborative-interrogation-retention.md) — related
-- Open-ended responses rank the review section and practice questions as the most-liked lesson features — related
-- [Mental effort and study time increase with a topic's element interactivity level, making them indicators of element interactivity](mental-effort-study-time-indicate-element-interactivity.md) — related
+- [In the software group of one thermodynamics study, mental effort and study time per screen were higher for sessions experts rated higher in element interactivity](mental-effort-study-time-indicate-element-interactivity.md) — related
 - [AIDA-supported participants spent on average twice as long in the course platform as controls, but the difference in usage time was not statistically significant](aida-usage-time-doubled-not-significant.md) — related
-- Questioning-with-training produced higher posttest scores than read-reread study (Experiment 2) — related
 - [Participants rated the complex three-population scenario as more difficult than the simple one-population scenario](visigarp-scenario2-difficulty.md) — related
 - [Course sections given guided reflection assignments wrote roughly twice as much reflection as sections given free assignments](guided-reflection-produces-longer-reflections.md) — related
 - [Analogical reasoning problems were rated far more difficult than incremental concept learning problems, drawing more questions and time](ana-harder-than-inc.md) — related

@@ -48,6 +48,3 @@ Economic estimates section (§2.5) applying the cognitive human capital correlat
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- US population-average cognitive ability (17-year-olds) is projected to rise to about 103 (optimistic) or 102 (pessimistic) IQ by 2060, at 0.76 or 0.45 IQ points per decade — related
-- The projected US ability rise to 2060 is roughly a quarter to a sixth of the twentieth-century international Flynn-effect rate — related
-- Minority catch-up contributes about +2 IQ and demographic change about -1.4 IQ to the projected general rise of about 3 IQ, with a positive interaction of around 1 IQ — related

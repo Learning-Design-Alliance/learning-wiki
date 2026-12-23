@@ -47,7 +47,7 @@ The article, a conceptual and methodological framework with an explorative study
 
 ## Related Claims
 - [Performance cues were found most diagnostic for students' reading comprehension performance](performance-cues-most-diagnostic-reading-comprehension.md) — related
-- [Learners partly use example length as a cue when evaluating their self-generated examples](length-cue-example-evaluation.md) — a narrower finding that bears on this claim
+- [Learners tend to rate their longer self-generated examples higher, so they may partly use length as a cue to quality](length-cue-example-evaluation.md) — a narrower finding that bears on this claim
 - [Teachers' self-reported cue utilization attributes are not significantly correlated with their monitoring accuracy (Experiment 2).](teacher-self-reported-cue-use-not-linked-to-accuracy.md) — a narrower finding that bears on this claim
 - [Teachers judging student performance mostly use performance cues and, to a lesser extent, student cues](teachers-mostly-use-performance-cues-judging-performance.md) — related
 - [When making accurate judgments, teachers used diagnostic cues to a greater extent, but also used non-diagnostic cues (IQ and reading self-concept)](accurate-judgments-greater-diagnostic-cue-use-plus-nondiagnostic.md) — related
@@ -58,6 +58,5 @@ The article, a conceptual and methodological framework with an explorative study
 - [Teachers often rely on informal impressions rather than systematic, theory-grounded diagnostic procedures when judging students' SRL](teachers-rely-on-informal-diagnostic-judgments-srl.md) — related
 - [Perceived effort ratings are metacognitive judgments based on heuristic cue processing and prone to bias](perceived-effort-metacognitive-judgment.md) — a narrower finding that bears on this claim
 - [Students use invested mental effort as a cue when judging their learning, and self-rated mental effort is negatively related to judgments of learning](effort-cue-negative-jol-relation.md) — related
-- LAD evaluation methods are predominantly traditional, relying on surveys, quizzes and crude proxies prone to subjectivity bias — related
 - [Cue-only delayed judgments of learning are highly diagnostic of future performance](cue-only-delayed-jols-diagnostic.md) — related
 - [Fluency (processing speed) is a pervasive but often non-predictive cue that misleads monitoring](fluency-non-predictive-cue.md) — a narrower finding that bears on this claim

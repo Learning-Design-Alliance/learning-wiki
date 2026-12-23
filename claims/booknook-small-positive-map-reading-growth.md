@@ -45,12 +45,7 @@ Cluster-randomized study in six Rocketship public charter schools in Northern Ca
 
 
 ## Related Claims
-- Students receiving the recommended BookNook dosage of 20 or more sessions show markedly stronger reading gains (ES = +0.26) than the overall assigned sample — related
 - [Adequate-dose tutoring showed marginally significant effects for third graders on the NWEA MAP (ES = +0.27)](lightning-squad-adequate-dose-map-grade3.md) — related
-- Daily 15-minute one-to-one virtual tutoring improves first-grade foundational reading outcomes more than standard classroom instruction (ES = +0.21) — related
-- Students using Renzulli Learning for 16 weeks show significantly higher oral reading fluency growth than business-as-usual peers (effect size +0.10) — related
-- Chapter One tutoring significantly improves kindergarten students' oral reading fluency (ES = +0.23) — related
-- The Pathblazer reading component had a positive and statistically significant impact on grade 3–5 reading achievement in a one-semester cluster randomized trial — related
 - [High-dosage tutoring, frequent teacher feedback and coaching, and data-driven instructional practices show moderately strong evidence of association with charter-school achievement impacts](tutoring-coaching-data-use-charter-impacts.md) — a broader claim this one bears on
 - [High-dosage tutoring is positively associated with charter school achievement impacts](high-dosage-tutoring-associated-charter-success.md) — a broader claim this one bears on
 - [High dosage tutoring can produce accelerated academic growth for academically at-risk students if implemented effectively and at proper scale](high-dosage-tutoring-accelerated-growth-at-risk.md) — a broader claim this one bears on
@@ -62,6 +57,5 @@ Cluster-randomized study in six Rocketship public charter schools in Northern Ca
 - [OnYourMark tutoring did not produce significantly better performance on the NWEA MAP](onyourmark-no-significant-nwea-map-effect.md) — related
 - [Nature-based instruction improves academic achievement over traditional instruction, with larger gains at larger doses](nbi-outperforms-traditional-instruction-dose-response.md) — related
 - [The tutored group also obtained significantly higher final (indicative exam) grades than the non-tutored group after the 11-week intervention](peer-tutoring-final-grade-advantage.md) — a narrower finding that bears on this claim
-- At-risk first graders who received 47 hours of one-on-one tutoring read significantly more proficiently than matched at-risk non-tutored peers — related
 - [Participation in a 12-week peer tutoring reading programme is associated with statistically significant Reading Self-Concept gains in the intervention group, while a comparison group using the same Activity Sheets shows no significant change](peer-tutoring-reading-programme-rsc-gains-intervention-group.md) — related
 - [Fluency gains from peer tutoring appeared earlier for 4th graders and later but larger mid-intervention for 2nd graders](grade-dependent-fluency-gain-timing.md) — related

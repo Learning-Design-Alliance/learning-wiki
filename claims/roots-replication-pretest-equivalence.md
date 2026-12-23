@@ -51,8 +51,6 @@ Pretest condition-effect tests from the Time × Condition models in the 319-stud
 - [Kindergartners with mathematics difficulties randomly assigned to the ROOTS intervention made significantly greater fall-to-spring gains than control students on the NSB, ASPENS, TEMA-3, and RAENS](roots-replication-significant-gains-four-measures.md) — related
 - [ROOTS students also had higher covariate-adjusted SESAT posttest scores than control students](roots-replication-sesat-advantage.md)
 - [The ROOTS intervention produced greater fall-to-spring kindergarten gains than control instruction on four of five outcome measures for at-risk students](roots-greater-kindergarten-gains-four-of-five-measures.md) — related
-- An earlier preliminary investigation of ROOTS found small-to-medium positive effects on kindergarten mathematics achievement measures — related
-- Year 1 of the ROOTS efficacy trial used a classroom-blocked RCT assigning at-risk kindergartners to ROOTS-large, ROOTS-small, or no-treatment control conditions — related
 - [Transition out of the high-risk category (below the 10th TEMA percentile) did not differ significantly between ROOTS and control students](roots-risk-category-transitions-null.md) — related
 - [Student outcomes did not differ significantly between two-student and five-student ROOTS groups on any measure](no-group-size-effect-on-student-outcomes.md) — related
-- [The Project AIM Fraction Module produced a statistically significant adjusted posttest advantage on the Fraction Module Check, with a Hedges' g difference-in-differences effect size of 0.62](project-aim-fraction-module-check-significant-advantage.md) — related
+- [Students in Project AIM Fraction Module classrooms had significantly higher adjusted posttest Fraction Module Check scores than a business-as-usual classroom, with a Hedges' g difference-in-differences effect size of 0.62](project-aim-fraction-module-check-significant-advantage.md) — related

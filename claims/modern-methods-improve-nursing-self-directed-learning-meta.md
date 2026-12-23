@@ -46,4 +46,4 @@ Fixed-effects meta-analysis of 6 studies involving 815 nursing students, with lo
 
 ## Related Claims
 - [PBL and TBL significantly improve nursing students' self-directed learning](pbl-tbl-self-directed-learning-subgroups.md) — related
-- [Flipped classroom teaching improves nursing students' self-directed learning](fc-improves-self-directed-learning.md) — a narrower finding that bears on this claim
+- [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](fc-improves-self-directed-learning.md) — a narrower finding that bears on this claim

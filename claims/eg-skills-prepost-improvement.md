@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Within the game-based group, all tested tennis skills improved significantly from pre- to post-test, with forehand and backhand drives very significant
-description: Within the game-based group, all tested tennis skills improved significantly from pre- to post-test, with forehand and backhand drives very significant
+title: "In the game-based group, footwork and forehand and backhand drive scores rose significantly from pre- to post-test, while serve scores fell"
+description: "In the game-based group, footwork and forehand and backhand drive scores rose significantly from pre- to post-test, while serve scores fell"
 id: eg-skills-prepost-improvement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Within the game-based group, all tested tennis skills improved significantly from pre- to post-test, with forehand and backhand drives very significant
+# In the game-based group, footwork and forehand and backhand drive scores rose significantly from pre- to post-test, while serve scores fell
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group improved significantly on serve, footwork, forehand drive and backhand drive over the teaching period, with the drives showing very significant differences. [→ Liu Taofeng 2021](#liu-taofeng-2021)
+`q2 i?` The experimental group's footwork, forehand drive and backhand drive scores rose significantly over the teaching period, while its mean serve score fell significantly (25.16 to 24.16). [→ Liu Taofeng 2021](#liu-taofeng-2021)
 
 ## Evidence
 
@@ -37,17 +37,16 @@ Liu Taofeng, Lipowski Mariusz. (2021). Sports Gamification: Evaluation of Its Im
 
 `q2 · i?` · `causal · r1`
 
-Pre-post comparison of the EG's (n = 75) tennis skill tests across the 13-week game-based teaching; the article reports significant serve and footwork differences and very significant forehand and backhand drive differences. No effect sizes are printed.
+Pre-post comparison of the EG's (n = 75) tennis skill tests across the 13-week game-based teaching; the article reports significant serve and footwork differences and very significant forehand and backhand drive differences, but its Table 11 shows the serve difference was a decline (25.16 to 24.16). No effect sizes are printed.
 
 > "Specifically, the serve and footwork show significant differences, while the forehand and backhand drives show very significant differences."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: the t and p values of Table 12 (EG vs CG) are identical to those of Table 11 (EG pre-post); control-group footwork rises 15.36 to 18.62 with t = -0.06; external encouragement 7.66 vs 7.51 (SD 2.43, 3.26, n = 75 each) is given t = 2.46; Table 1 gives 110 control and 90 experimental students, which after the stated exclusions leaves 87 and 63, not 75 and 75.
 
 ## Related Claims
-- Before the intervention, the experimental and control groups were homogeneous, with no significant differences in motivation or skill measures — related
-- [Within the traditionally taught control group, only forehand and backhand drives improved significantly; serve and footwork did not change significantly](cg-skills-prepost-selective-improvement.md) — related
+- [In the traditionally taught control group, forehand and backhand drive scores rose significantly over the course, while serve and footwork were reported as not changing significantly](cg-skills-prepost-selective-improvement.md) — related
 - [Within the experimental group, all four motivation evaluation variables improved significantly from pre- to post-test, with vitality interest and active input very significant (p < 0.01)](eg-motivation-prepost-increase.md) — related
-- [After the intervention, the experimental group significantly outperformed the control group on tennis skill tests, with the forehand and backhand drive differences most significant](sports-gamification-better-tennis-skills.md) — related
-- [After game-based tennis teaching, the experimental group showed significantly better motivation evaluation variables than the control group, with active input (introjected regulation) most significant](sports-gamification-eg-motivation-better-than-cg.md) — related
+- [After a term of tennis classes, the game-based group scored significantly higher than the control group on forehand drive, backhand drive and footwork, but lower on serve](sports-gamification-better-tennis-skills.md) — related
+- [After game-based tennis teaching, the experimental group reported higher motivation than the control group on a questionnaire, most clearly for active input (introjected regulation)](sports-gamification-eg-motivation-better-than-cg.md) — related
 - [After 20 lessons, high school students taught table tennis through the Sport Education Model performed significantly better than traditionally taught peers on all four skill indicators](sem-table-tennis-posttest-skill-advantage.md) — related

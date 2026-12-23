@@ -23,9 +23,9 @@ Life Kinetik is a branded multidimensional training programme that combines coor
 - **Life Kinetik 8-week motor–cognitive exercise program**: Life Kinetik (LK) is a multidimensional training program the article describes as "simultaneously integrates coordinative, cognitive, and visual tasks". In this study it was delivered as 24 sessions over 8 weeks (60 min, three days per week) with exercises from Table 1 including line walking with clapping, single-leg jumps, ball toss–catch combinations, dribbling, and direction tasks with colored cards, at intensities rated 2–6 on a light-to-vigorous scale. Sessions were run by a certified physical education teacher with a familiarization session and adherence monitored via attendance logs. (Genç H et al. (2026))
 
 ### Claims
-- [Eight weeks of Life Kinetik exercise produces greater bilateral coordination improvement in male adolescents with mild intellectual disability than regular physical education](../claims/life-kinetik-bilateral-coordination-mid-improvement.md) [+M]
-- [Life Kinetik training yields a large improvement in upper-limb coordination in adolescents with mild intellectual disability relative to regular physical education](../claims/life-kinetik-upper-limb-coordination-mid.md) [+M]
-- [Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education](../claims/life-kinetik-d2-attention-improvements-mid.md) [+M]
+- [Boys with mild intellectual disability who added eight weeks of Life Kinetik to weekly physical education gained more in bilateral coordination than a non-randomised group with physical education only](../claims/life-kinetik-bilateral-coordination-mid-improvement.md) [+M]
+- [Boys with mild intellectual disability who added Life Kinetik training gained more in upper-limb coordination than a non-randomised group with regular physical education only](../claims/life-kinetik-upper-limb-coordination-mid.md) [+M]
+- [Boys with mild intellectual disability who added Life Kinetik training gained more on d2 test attention, concentration, speed and error measures than a non-randomised group with regular physical education only](../claims/life-kinetik-d2-attention-improvements-mid.md) [+M]
 
 ## Related Products and Programmes
 -

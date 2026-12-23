@@ -45,5 +45,4 @@ The interview restates the headline result of the 1997 year-long quasi-experimen
 
 
 ## Related Claims
-- The 1997 study triggered widespread dissemination of Cognitive Tutor courses, reaching about 3000 schools and over half a million students per year — related
 - [In a Moore, Oklahoma experiment, Cognitive Tutor students scored higher on the ETS Algebra I End-of-Course Assessment, received higher grades, reported greater confidence, and showed effect sizes of approximately 0.4 SDs](cognitive-tutor-moore-oklahoma-outcomes.md) — related

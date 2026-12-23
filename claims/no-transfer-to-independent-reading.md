@@ -23,7 +23,7 @@ sources:
     title: "Craigo L., Ehri, L. C., & Hart, M. (2017). Teaching community college students strategies for learning unknown words as they read expository text. Higher Learning Research Communications, 7(1). https://doi.org/10.18870/hlrc.v7i1.350"
     author: "Craigo L., Ehri, L. C., & Hart, M."
     q: 3
-    i: 0
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i0` On the transfer passage, treatment groups performed no better than controls on comprehension questions and cloze, with effect sizes close to zero. [→ Craigo L. 2017](#craigo-l-2017)
-`q3 i0` Definition recall on the transfer task showed no significant treatment effect, and definition-trained groups did slightly worse than Strategies and Control groups. [→ Craigo L. 2017 (2)](#craigo-l-2017-2)
+`q3 i0` On the transfer passage, treatment groups performed no better than controls on comprehension questions (ds .00 to .03) or cloze, where differences were negative but not significant (ds -.27 to -.43). [→ Craigo L. 2017](#craigo-l-2017)
+`q3 i?` Definition recall on the transfer task showed no significant treatment effect, and definition-trained groups did slightly worse than Strategies and Control groups. [→ Craigo L. 2017 (2)](#craigo-l-2017-2)
 
 ## Evidence
 
@@ -54,14 +54,14 @@ ANCOVA on the fourth passage, read independently without intervention, in the sa
 
 Craigo L., Ehri, L. C., & Hart, M. (2017). Teaching community college students strategies for learning unknown words as they read expository text. Higher Learning Research Communications, 7(1). https://doi.org/10.18870/hlrc.v7i1.350
 
-`q3 · i0` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 Transfer-task definition recall ANCOVA; the article notes definitions were not provided on the transfer task, so the definition application strategy could not be used, and definition-trained groups scored slightly worse (ds -.42 and -.10).
 
 > "The ANCOVA of transfer task perf ormance revealed no significant main effect of treatment, indicating that word learning strategies were not utilized when participants read text independently."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints a partial eta squared of 1.69 for strategy use, which is impossible; F(1, 18) = 3.66 gives about .169.
 
 ## Related Claims
 - [All three interventions significantly improved cloze performance on treatment passages, with a significant treatment-by-passage interaction driven by variable control-group means](cloze-treatment-effect-with-passage-interaction.md) — related

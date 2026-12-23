@@ -53,6 +53,5 @@ Multi-group CFA of the five-domain EF measurement model across gender, reported 
 - [The AGS shows scalar measurement invariance across gender among Chinese early adolescents](ags-scalar-invariance-gender.md) — related
 - [Measurement invariance of the C-Scale-I across education levels is supported by ΔCFI and ΔSRMR criteria](c-scale-i-measurement-invariance-education-level.md) — related
 - [The CAPS-14 shows configural and full metric invariance, partial scalar invariance, and structural invariance across middle and high school students](caps14-measurement-invariance-grade-levels.md) — related
-- [Measurement invariance of literacy-skill latent variables held at the metric level but not the scalar level across instructional conditions](metric-invariance-held-scalar-did-not.md) — related
 - [No sex differences in latent executive function at age 3, with full measurement invariance across boys and girls](no-sex-differences-latent-ef-age-3.md) — reports the opposite
 - [Measurement instruments showed measurement invariance across gender, permitting multigroup SEM comparison](measurement-invariance-gender-stem-sem.md) — reports the opposite

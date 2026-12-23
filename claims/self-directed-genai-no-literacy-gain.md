@@ -45,6 +45,6 @@ Post hoc pairwise comparison from the same ANCOVA on 102 pre-service teachers: t
 
 ## Related Claims
 - [Self-directed GenAI use does not significantly differ from traditional instruction on posttest Teaching Self-efficacy](self-directed-genai-no-efficacy-gain.md) — related
-- [Teacher-guided GenAI use yields higher adjusted posttest GenAI literacy than both self-directed GenAI use and traditional instruction](teacher-guided-genai-higher-literacy.md) — related
-- [Teacher-guided GenAI use yields higher adjusted posttest Teaching Self-efficacy than both comparison groups, with a modest effect](teacher-guided-genai-higher-self-efficacy.md) — related
+- [Pre-service teachers in a class given teacher-guided GenAI use had higher adjusted GenAI literacy test scores than classes with self-directed GenAI use or traditional instruction](teacher-guided-genai-higher-literacy.md) — related
+- [Pre-service teachers in a class given teacher-guided GenAI use reported higher adjusted posttest Teaching Self-efficacy than both comparison classes, a modest difference](teacher-guided-genai-higher-self-efficacy.md) — related
 - [Unscaffolded GenAI access did not significantly change pre-service teachers' self-regulated learning relative to traditional learning](unscaffolded-genai-no-srl-change.md) — related

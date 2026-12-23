@@ -47,7 +47,7 @@ Qualitative coding of the open-ended critical thinking questionnaire given to pe
 ## Related Claims
 - [Students attributed competencies in teamwork, time management, quick thinking, critical thinking, communication, and confidence to team-based gamified quizzing](student-reported-competencies-gamified-quizzing.md) — related
 - [Reflective narratives reveal five themes: student learning, perceived utility of videos, information and digital skills, teamwork and problem-solving, and challenges](five-themes-video-creation-reflections.md) — related
-- [Peer feedback promoted critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners](peer-feedback-soft-evaluative-judgement-statistics.md) — related
+- [Doctoral students described peer feedback as prompting critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners](peer-feedback-soft-evaluative-judgement-statistics.md) — related
 - [PLTL peer leaders show no significant overall critical thinking difference from a matched non-PLTL control group, though controls trended toward negative gains](pltl-vs-control-cctst-no-significant-interaction.md) — related
 - [Users report that Disha's Socratic hint-based guidance fosters independent thinking and critical problem-solving](disha-socratic-hints-foster-independent-thinking.md) — related
 - [Fourteen shared competency themes emerge from analysis of formal and informal learning goals](fourteen-learning-goal-themes-astro.md) — related

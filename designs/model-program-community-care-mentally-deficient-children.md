@@ -51,4 +51,4 @@ Presented in the reviewed book on the basis of the New Haven survey: its results
 -
 
 ## Key Sources
-- Pintner, R. (1921). New Publications in Educational Psychology and Related Fields of Education. The Journal of Educational Psychology. https://www.google.com/search?q=%22New+Publications+in+Educational+Psychology+and+Related+Fields+of+Education%22
+- Pintner, R. (1921). Three psychological studies of school children. *Journal of Educational Psychology, 12*(6), 355-356. [doi:10.1037/h0066094](https://doi.org/10.1037/h0066094)

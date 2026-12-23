@@ -65,7 +65,6 @@ Interview excerpt (Aaron) illustrating the theme 'Deterministic thought patterns
 
 ## Related Claims
 - [After the futures-and-quantum-computing course, upper-secondary students reported a more optimistic or hopeful outlook on the future](course-fostered-optimistic-futures-outlook.md) — related
-- Students perceived the future as more unpredictable after the course, often finding the openness liberating rather than distressing — related
 - [Students reported acquiring new futures thinking skills (scenario building, backcasting) that systematised their thinking](course-new-futures-thinking-skills-systematised.md) — related
 - [Students adopted nondeterministic (SCOT-like) views in which humans influence technological change, supporting agency](students-scot-views-human-steering-technology.md) — a narrower finding that bears on this claim
 - [Teachers perceived AI-supported futures as increasingly imaginable and linked to present actions](approaching-markers-future-attainability.md) — related

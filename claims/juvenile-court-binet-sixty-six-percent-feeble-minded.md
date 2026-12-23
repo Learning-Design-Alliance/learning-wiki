@@ -12,7 +12,7 @@ newest_evidence: 1914
 sources:
   - id: kohs-1914
     resource: "https://doi.org/10.1037/h0071799"
-    title: "Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)"
+    title: "Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)"
     author: Kohs, S. C.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kohs 1914
 
-Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)
+Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)
 
 `q2 · i?` · `review · r2`
 
@@ -46,6 +46,4 @@ The review attributes to Goddard's 1912 Journal of Criminal Law and Criminology 
 
 ## Related Claims
 - [Large majorities of delinquent and reformatory girls tested with the Binet scale were classified feeble-minded](reformatory-girls-binet-feeble-minded-majorities.md) — related
-- Goddard's Binet results indicated fifteen thousand feeble-minded children in the New York City public schools — related
-- Among 82 state charity cases of dependent children, the most conservative estimate put 19.5% feeble-minded and only about 37% testing up to normal — related
 - [Distributions of normal and feeble-minded groups overlap, with a borderzone between them, per Kohs's examination of 335 inmates](normal-feeble-minded-distributions-overlap-borderzone.md) — related

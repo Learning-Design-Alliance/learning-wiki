@@ -24,7 +24,7 @@ A structured clinical handover framework used by healthcare professionals and ed
 - **ISBAR handover framework**: ISBAR (Introduction, Situation, Background, Assessment, Recommendation) is a structured, mnemonic-based handover format used widely and endorsed by the World Health Organisation. The article reports it "has been shown to improve the content and clarity of inter-professional non face-to-face handover in hospital settings" and that it addresses the information-processing, stereotypical-narrative and resilience framings of handover. It served as the content basis for the CHAT items. (Moore Malcolm et al. (2017))
 
 ### Claims
-- [Nursing students' communication clarity rose significantly from before to after ISBAR-structured handover simulation teaching, in an uncontrolled pre-post study](../claims/isbar-simulation-improves-communication-clarity.md) [+W]
+- [Nursing students' self-rated communication clarity rose significantly from before to after ISBAR-structured handover simulation teaching, in an uncontrolled pre-post study](../claims/isbar-simulation-improves-communication-clarity.md) [+W]
 - [Students report that ISBAR provides a cognitive scaffold for organized handover expression](../claims/isbar-cognitive-scaffold-organized-expression.md) [+M]
 
 ## Related Products and Programmes

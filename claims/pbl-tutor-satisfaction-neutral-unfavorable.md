@@ -45,5 +45,4 @@ Synthesis of the 15 included publications analyzing tutor satisfaction, mostly s
 
 
 ## Related Claims
-- [Student satisfaction with PBL is generally high, though a minority of studies report neutral or negative satisfaction scores](pbl-high-student-satisfaction.md) — related
 - [Student satisfaction with CBL, PBL and TBL in public health education was high, reported in 21 of 22 studies (95.4%)](high-satisfaction-21-of-22-public-health-active-learning.md) — related

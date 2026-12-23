@@ -45,7 +45,7 @@ In the G2 vs. G3 Tukey-Kramer comparison, the tiered support "outperformed the s
 
 
 ## Related Claims
-- [The AI chatbot produced significant improvements over textual support across every post-test variable, with small-to-medium effects](chatbot-affective-gains-over-textbook-physics.md) — related
+- [Ninth-graders using an AI chatbot reported lower cognitive load and more positive affect than those using textbook-style support on every post-test scale, with small-to-medium effects](chatbot-affective-gains-over-textbook-physics.md) — related
 - [Both AI chatbot and tiered support significantly reduce intrinsic and extraneous cognitive load compared with static textbook-style support in ninth-grade physics problem solving](chatbot-tiered-support-reduce-cognitive-load-vs-textbook-physics.md) — a broader claim this one bears on
 - [Affective differences between the AI chatbot and tiered support were not statistically significant despite a consistent positive trend for the chatbot](chatbot-vs-tiered-affective-differences-null.md) — related
 - [Higher intrinsic cognitive load is associated with lower enjoyment and hope and higher hopelessness during physics problem solving](intrinsic-load-negative-affect-correlations-physics.md) — related

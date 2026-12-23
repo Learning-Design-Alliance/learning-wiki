@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A metacognitively guided food–climate unit improves ninth-grade students' sustainable food literacy knowledge more than traditional instruction"
-description: "A metacognitively guided food–climate unit improves ninth-grade students' sustainable food literacy knowledge more than traditional instruction"
+title: "A ninth-grade class taught a metacognitively guided food–climate unit gained more in sustainable food literacy knowledge than a class taught the same content traditionally"
+description: "A ninth-grade class taught a metacognitively guided food–climate unit gained more in sustainable food literacy knowledge than a class taught the same content traditionally"
 id: metacognitive-guidance-unit-sfl-knowledge-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A metacognitively guided food–climate unit improves ninth-grade students' sustainable food literacy knowledge more than traditional instruction
+# A ninth-grade class taught a metacognitively guided food–climate unit gained more in sustainable food literacy knowledge than a class taught the same content traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -47,8 +47,8 @@ Quasi-experimental pre–post study of two intact ninth-grade classes (N = 59) a
 
 ## Related Claims
 - [Post-intervention climate-change perceptions are the strongest predictor of constructive hope, unlike knowledge or attitudes](climate-perceptions-predict-constructive-hope.md) — related
-- [The metacognitively guided unit improves climate-change attitudes more than traditional instruction](metacognitive-unit-climate-attitudes-gains.md) — related
-- [The metacognitively guided unit improves climate-change perceptions substantially more than traditional instruction](metacognitive-unit-climate-perceptions-gains.md) — related
-- [The metacognitively guided unit improves students' constructive hope toward climate action more than traditional instruction](metacognitive-unit-constructive-hope-gains.md) — related
+- [Self-reported climate-change attitudes rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally](metacognitive-unit-climate-attitudes-gains.md) — related
+- [Self-reported climate-change perceptions rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally](metacognitive-unit-climate-perceptions-gains.md) — related
+- [Students' self-reported constructive hope about climate rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally](metacognitive-unit-constructive-hope-gains.md) — related
 - [Students describe reflection, self-monitoring, and learning artifacts as supporting understanding, responsibility, and perceived agency](interviews-reflective-processes-agency.md) — related
 - [Ninth-grade students in a Productive Failure design scored significantly higher than Direct Instruction students on complex systems explanatory knowledge about climate](pf-beats-di-complex-systems-explanatory-knowledge.md) — related

@@ -45,7 +45,6 @@ Authors' interpretation in the abstract, resting on the modeling result that the
 
 
 ## Related Claims
-- Cross-dataset testing and the 5x2 cv combined F-test indicate the admissions process changed after rubric implementation — related
 - [A conditional inference forest acceptably models pre-rubric physics graduate admissions decisions, with physics GRE score, quantitative GRE score, and undergraduate GPA the only meaningful features](pre-rubric-admissions-model-quantitative-metrics-meaningful.md) — related
 - [After rubric implementation, admissions decisions from application data could not be acceptably modeled, even with hyperparameter tuning](post-rubric-application-data-unmodelable.md) — related
 - [Only the general GRE and physics GRE rubric scores differed between applicants from more or less selective undergraduate institutions](rubric-selectivity-differences-gre-only.md) — related

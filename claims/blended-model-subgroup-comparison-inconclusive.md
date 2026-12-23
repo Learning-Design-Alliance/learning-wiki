@@ -42,9 +42,9 @@ Principal subgroup-level analysis of the quasi-experimental trial: six intact su
 > "Treating each of the six subgroups as one observational unit, the mean of the three blended subgroup means was 4.47 compared with 3.73 for the three traditional subgroup means (difference = 0.74 points). Welch's t-test applied to the six subgroup means gave t = 1.55, df = 2.27, p = 0.247, with an approximate 95% CI for the difference of -1.10 to 2.58."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The post-test is described as five one-point items, yet the article prints half-point scores (subgroup F, n = 31, median 4.5; quartiles of 3.5 and 4.5), which that scoring cannot give.
 
 ## Related Claims
 - [Student-level post-test scores were descriptively higher in the blended arm (Hedges' g = 0.64), but this exploratory result does not account for subgroup allocation](student-level-exploratory-score-advantage-blended.md) — related
-- [A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)](high-mcq-score-proportions-blended-arm.md) — related
+- [A larger share of blended-arm than traditional-arm dental students scored 4 or higher out of 5 (88.7% vs. 61.9%), in an exploratory comparison of non-randomized groups that ignores subgroup allocation](high-mcq-score-proportions-blended-arm.md) — related
 - [In the cluster-level sensitivity analysis of the primary outcome, the difference was not statistically significant (exact P = 0.333), indicating limited inferential resolution with two clusters per arm](cluster-level-sensitivity-analysis-not-significant.md) — related

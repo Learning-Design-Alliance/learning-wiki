@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students
-description: AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students
+title: "Medical students scored higher on short assessments after preparing with AI tools than after preparing with traditional resources (68.70% vs 62.84%)"
+description: "Medical students scored higher on short assessments after preparing with AI tools than after preparing with traditional resources (68.70% vs 62.84%)"
 id: ai-based-learning-higher-scores-than-traditional-resources
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students
+# Medical students scored higher on short assessments after preparing with AI tools than after preparing with traditional resources (68.70% vs 62.84%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -42,7 +42,7 @@ Abdul Sami, Munazza Asad, Hira Moin, Hania Syed and Muhammad Ahsan Javed. (2026)
 > "AI-based learning (68.70%±12.40) significantly improved academic outcomes among students compared to traditional-book based learning (62.84% ±17) (p-value: <0.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The overall AI-group score is printed as 68.70% in the text and abstract but 70.60% in Table 3.
 
 ## Related Claims
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher total critical thinking scores than lecture-based teaching (314.12 ± 10.68 vs. 270.28 ± 19.76, p < 0.05)](pbl-virtual-simulation-higher-critical-thinking-trauma-orthopedics.md) — related

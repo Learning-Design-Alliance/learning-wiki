@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Baskin's differentiated roles led students to revalue disability and diversity as a resource for the group rather than an obstacle"
-description: "Baskin's differentiated roles led students to revalue disability and diversity as a resource for the group rather than an obstacle"
+title: "Students in a Baskin programme with differentiated roles described coming to see disability and diversity as a resource for the group rather than an obstacle"
+description: "Students in a Baskin programme with differentiated roles described coming to see disability and diversity as a resource for the group rather than an obstacle"
 id: baskin-revalues-diversity-as-resource
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Baskin's differentiated roles led students to revalue disability and diversity as a resource for the group rather than an obstacle
+# Students in a Baskin programme with differentiated roles described coming to see disability and diversity as a resource for the group rather than an obstacle
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Students transformed their perception of diversity from obstacle to appreciation, describing it as a resource and an opportunity to learn. [→ Gianluca Gravino 2026](#gianluca-gravino-2026)
+`q1 i?` Students described moving from seeing diversity as an obstacle to appreciating it, calling it as a resource and an opportunity to learn. [→ Gianluca Gravino 2026](#gianluca-gravino-2026)
 
 ## Evidence
 
@@ -42,9 +42,9 @@ First of five thematic macro-categories from the inductive thematic coding of di
 > "Participants began to describe diversity as "a resource for the group" and "an opportunity to learn new things"."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on its qualitative sample: 40 interviews in the design and findings sections, but 20 students plus 10 teachers in the tools section; Table 1's values are missing from the source text, so the means quoted in the claims could not be checked.
 
 ## Related Claims
-- [A 12-week school Baskin program produced significantly higher perceived inclusion, classroom cohesion and school motivation than regular physical education in secondary students](baskin-improves-inclusion-cohesion-motivation.md) — related
-- [Students with disabilities or relational fragilities developed self-efficacy and self-esteem through recognition in responsible Baskin roles](baskin-self-efficacy-fragile-students.md) — related
-- [Role rotation and cooperative play restructured interpersonal relationships, reducing static subgroups and increasing relational permeability](baskin-reduces-static-subgroups.md) — related
+- [Secondary students in a 12-week school Baskin program reported higher perceived inclusion, classroom cohesion and school motivation than students in regular physical education classes that were not randomly assigned](baskin-improves-inclusion-cohesion-motivation.md) — related
+- [Several students with disabilities or relational fragilities described feeling more capable and valued through responsible roles in a Baskin programme](baskin-self-efficacy-fragile-students.md) — related
+- [Students and teachers described new relationships across the class and fewer static subgroups during a Baskin programme built on role rotation and cooperative play](baskin-reduces-static-subgroups.md) — related

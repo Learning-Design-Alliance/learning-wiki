@@ -51,7 +51,7 @@ Meta-analysis of WM training studies: 0.18 SD with passive controls (k = 34) ver
 - [Working memory training produces a robust near-transfer effect on other memory tasks regardless of control-group type](wm-training-near-transfer-memory-tasks.md) — related
 - [Because almost no study included an active control group, the effects of chess instruction could have been systematically overestimated via placebo effects](chess-placebo-overestimate-risk.md) — a broader claim this one bears on
 - [Control-group type (active vs. passive) slightly but significantly moderates n-back training transfer, with passive-control estimates higher](control-group-type-moderates-nback-transfer.md) — related
-- [Chess instruction significantly improved young children's patience compared with no-instruction controls (Cohen's d = 0.80)](chess-teaching-improves-patience-self-discipline.md) — related
+- [Young children given chess instruction scored significantly higher on patience than children given none (reported Cohen's d = 0.80)](chess-teaching-improves-patience-self-discipline.md) — related
 - [No evidence of publication bias in the far-transfer meta-analysis; duration of training is marginally inversely related to effect sizes](no-publication-bias-far-transfer-meta-analysis.md) — related
 - [Working memory training improves verbal working memory performance (near-transfer)](wm-training-verbal-wm-near-transfer.md) — related
 - [Music training shows slightly greater effects on intelligence (d = 0.35) and memory (d = 0.34) than on other outcome measures](music-training-intelligence-memory-effects.md) — reports the opposite

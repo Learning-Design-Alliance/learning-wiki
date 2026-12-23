@@ -52,4 +52,3 @@ The supplementary materials report, citing Pijeira-Díaz et al. (2018), a small 
 - [Skin conductance is higher during low-interest lecture segments than high-interest segments](low-interest-elevated-skin-conductance.md) — related
 - [The frequency of arousal episodes during an exam significantly correlated with exam grade (r = 0.66, p = 0.02).](eda-arousal-episodes-exam-grade-correlation.md) — possibly the same claim (merge candidate)
 - [Phasic EDA was a significant predictor of performance on easy aviation tasks, accounting for 30.4% of variance; for harder tasks, no significant predictive model was found.](phasic-eda-predicts-easy-aviation-task-variance.md) — related
-- A U-shaped EDA curve was found during physics tasks: arousal increased at the start, dropped during the first part, and increased again at the end. — related

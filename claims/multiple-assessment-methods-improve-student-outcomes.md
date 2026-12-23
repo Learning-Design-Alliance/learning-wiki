@@ -46,4 +46,4 @@ Narrative synthesis of student-assessment studies. It reports that "A combinatio
 
 ## Related Claims
 - [Teacher feedback as part of formative assessment has been shown by multiple studies to move student learning forward](teacher-feedback-moves-learning-forward.md) — related
-- [Online peer assessment shifts instructional assessment from teacher-controlled to a combination of teacher assessment and student peer assessment](online-peer-assessment-shifts-assessment-control-to-students.md) — related
+- [A 2007 report on online peer assisted learning asserts, without data, that online instruction has been shifting from teacher-controlled assessment to a combination of teacher and peer assessment](online-peer-assessment-shifts-assessment-control-to-students.md) — related

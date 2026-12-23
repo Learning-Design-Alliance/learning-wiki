@@ -49,7 +49,6 @@ Multilevel (3-level) models of Wave-1 and Wave-3 verbal ability in the combined 
 
 ## Related Claims
 - [Incremental R2s for offspring genome, genomic component in parental SES, and environmental SES are about 1.5%, 1.5%, and 7.8%, yielding total genomic R2 of 3% and environmental R2 of 7.8%](incremental-r2-genome-versus-ses.md) — related
-- Conditional on Wave-1 verbal ability, years of schooling by Wave 3 and Wave-1 neighborhood disadvantage remain significant predictors of Wave-3 verbal ability — related
 - [Including SES and offspring genome in the same model reduces the education PGS effect by more than 20% and SES effects by about 10–15%, implying 20–30% of parental SES effects are genomic](joint-model-corrects-upward-bias.md) — related
 - [Education and cognitive-ability polygenic scores significantly predict verbal ability, with the education PGS far more robust](pgs-predict-verbal-ability.md) — related
 - [A positive G×E interaction between the education PGS and SES indicates a favorable SES environment enhances the effect of offspring genome](gene-environment-interaction-ses-pgs.md) — related
@@ -60,5 +59,4 @@ Multilevel (3-level) models of Wave-1 and Wave-3 verbal ability in the combined 
 - [Pupils whose mothers have lower educational qualifications underperform their teachers' expectations relative to pupils of degree-educated mothers at ages 11 and 14](maternal-education-patterning-of-expectation-accuracy.md) — related
 - [Parents' socio-educational level predicts adolescent achievement, with maternal education a direct predictor and paternal education indirect](parental-education-predicts-adolescent-achievement.md) — related
 - [Most demographic variables do not significantly predict science literacy performance; high school background and mother education are non-significant in the multilevel models](demographics-nonsignificant-science-literacy-mms.md) — related
-- Male sex predicted 0.60 more years of education and each 1 SD higher household economic status predicted 0.82 more years, with no sex-by-HES interaction in phenotypic regression — related
 - [Credit constraints binding in early childhood affect adult outcomes, while constraints in the college-going years are quantitatively insignificant](credit-constraint-timing-early-vs-college-years.md) — related

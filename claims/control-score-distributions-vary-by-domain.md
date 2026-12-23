@@ -65,11 +65,9 @@ Same box-plot analysis of the four domains: HR shows the largest range (0–1) o
 
 
 ## Related Claims
-- Ability-distribution mismatch with the TESTFACT default does not significantly affect item difficulty estimates but slightly improves discrimination estimates — related
 - [Country classifications of control type differ sharply by domain: mixed control dominates assessment, internal control dominates curriculum](control-type-classification-counts-by-domain.md) — related
 - [Across 38 countries, external control is highest in assessment and lowest in curriculum and budget](external-control-highest-assessment-lowest-curriculum.md) — related
 - [Extreme country cases: Spain reports universal external control of hiring while the Netherlands reports universal internal control of HR, curriculum, and budget](extreme-country-control-cases-spain-netherlands.md) — related
 - [A few countries follow relatively pure accountability logics, but most countries follow mixed forms](most-countries-follow-mixed-accountability-logics.md) — related
 - [Accountability strengths lie in school climate and communication while stakeholder-involved vision evaluation scores lowest](accountability-indicator-strengths-weaknesses.md) — related
 - [Authorship scores were highly concentrated near the maximum of the rubric scale](authorship-ceiling-concentration.md) — related
-- Curriculum similarity across medical schools within the same country is reported in only 42.9% of surveyed countries. — related

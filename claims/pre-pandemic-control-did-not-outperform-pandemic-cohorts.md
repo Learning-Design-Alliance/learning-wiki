@@ -47,7 +47,6 @@ Authors' discussion of the retrospective cohort comparison: the pre-pandemic Cla
 
 ## Related Claims
 - [The Class of 2024, whose preclinical training used only plastic models but whose third- and fourth-year clinical training was uninterrupted, achieved the best results (43.0% adequate)](class-2024-uninterrupted-clinical-training-highest-adequacy.md) — possibly the same claim (merge candidate)
-- Overfilling-related inadequacy was most frequent in the Class of 2022 (30.3%) and underfilling-related inadequacy in the Class of 2024 (27.4%) — related
 - [The Class of 2022, despite completing full preclinical education, showed the highest rate of inadequate treatments (75.9%) after missing an entire year of clinical training](class-2022-greatest-clinical-disruption-lowest-adequacy.md) — a narrower finding that bears on this claim
 - [Per-criterion adequacy was 82.3% for length, 82.4% for taper, and 77.5% for homogeneity, with homogeneity lowest and mandibular molars lowest on all three criteria](criterion-level-adequacy-length-taper-homogeneity.md) — related
 - [Adequacy of root canal treatments differed statistically significantly across graduation years (p = 0.049, Cramér's V = 0.156)](rct-adequacy-differs-across-graduation-cohorts.md) — related

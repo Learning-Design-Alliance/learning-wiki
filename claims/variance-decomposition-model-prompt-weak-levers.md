@@ -48,10 +48,6 @@ Fully crossed random-effects variance decomposition (Table 1) of squared misalig
 
 
 ## Related Claims
-- Zero-shot prompt type has minimal impact on LLM-human coding concordance — related
-- Prompt type interacts with coding dimension in error rates: definitions and instructions can impair detection of listing — related
-- Prompt settings and temperature settings have significant main effects on correlations among the three LLM chatbots — related
-- LLM-human agreement is highest for identifying whether students listed a concept and lowest for judging definition correctness — related
 - [In classroom video labeling, high raw agreement (often exceeding 90%) co-occurred with low chance-corrected κ due to temporal misalignment](raw-agreement-kappa-paradox-classroom-video.md) — related
 - [LLM-assigned difficulty labels fail to predict empirical item difficulty in classroom retrieval practice (ρ=0.06), as do co-generated Bloom levels (ρ=0.02)](llm-difficulty-labels-fail-to-predict-empirical-item-difficulty.md) — related
 - [Off-the-shelf LLMs are systematically misaligned with human item-difficulty judgments and struggle to simulate lower-proficiency states](off-the-shelf-llms-misaligned-human-difficulty-judgments.md) — related
@@ -62,7 +58,6 @@ Fully crossed random-effects variance decomposition (Table 1) of squared misalig
 - [GPT-4o mini achieved the lowest ACT balance MAE (6.12) in replicating human supervisor ratings across 49 full transcripts](gpt-4o-mini-lowest-act-balance-mae.md) — related
 - [Prompt-level interventions to reduce cognates mostly failed, while lower sampling temperature and model self-checking offered partial mitigation](prompt-interventions-cognate-mitigation.md) — related
 - [LLMs struggle with nuanced coding schemes but binary question detection is feasible with simple prompts](llm-struggle-nuanced-coding-binary-feasible.md) — related
-- Sampling error accounts for only 0.015% of the variance, suggesting small bias from sampling error — related
 - [Model choice, prompting configuration, and rubric component all significantly affect LLM-human agreement, with significant interactions](mixed-effects-model-significant-main-and-interaction-effects.md) — related
 - [Higher GAI temperature setting (0.9) was associated with higher student ratings of virtual simulated patients, with a small effect](gai-temperature-0-9-higher-ratings.md) — related
 - [A small set of latent factors (3–4) predicts individual error patterns far better than graph-type or question-type decompositions](latent-factors-outperform-design-categories.md) — related

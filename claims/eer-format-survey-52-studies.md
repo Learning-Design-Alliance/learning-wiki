@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Across the 52 reviewed studies, most educational escape rooms used sequential puzzle pathways, team sizes of four to six, and 60-minute time limits
-description: Across the 52 reviewed studies, most educational escape rooms used sequential puzzle pathways, team sizes of four to six, and 60-minute time limits
+title: "Across the 52 reviewed studies, most educational escape rooms used sequential puzzle pathways; four to six was the most common team size and 60 minutes the most common time limit"
+description: "Across the 52 reviewed studies, most educational escape rooms used sequential puzzle pathways; four to six was the most common team size and 60 minutes the most common time limit"
 id: eer-format-survey-52-studies
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Across the 52 reviewed studies, most educational escape rooms used sequential puzzle pathways, team sizes of four to six, and 60-minute time limits
+# Across the 52 reviewed studies, most educational escape rooms used sequential puzzle pathways; four to six was the most common team size and 60 minutes the most common time limit
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review's survey of included EERs found the majority (n = 39) followed a sequential puzzle structure, with team sizes ranging from two to twelve and time limits from 15 to 75 minutes. [→ Sarin Jyoti 2025](#sarin-jyoti-2025)
+`q2 i?` The review's survey of included EERs found the majority (n = 39) followed a sequential puzzle structure, with four to six the most common team size (24 EERs; most teams had two to twelve members, the largest 48) and time limits from 15 to 75 minutes, most commonly 60. [→ Sarin Jyoti 2025](#sarin-jyoti-2025)
 
 ## Evidence
 

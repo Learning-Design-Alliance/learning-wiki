@@ -43,7 +43,7 @@ The article recommends 3D-printed difficult airway models as a supplement to com
 
 ## Claims
 
-- [FBI training with either 3D-printed difficult airway models or AirSim manikins significantly improved global rating scale operative performance, with no significant between-group difference in improvement](../claims/grs-fbi-improvement-both-models-no-group-difference.md) [+W]
+- [Residents' self-rated operative performance on a global rating scale rose from before to after FBI training with either 3D-printed difficult airway models or AirSim manikins, with no significant difference in improvement between the randomised groups](../claims/grs-fbi-improvement-both-models-no-group-difference.md) [+W]
 - [Exploratory post-hoc analysis: among non-novice residents, FBI time improved significantly only in the 3D-printed model group](../claims/non-novice-fbi-time-improved-only-3d-printed.md) [+W]
 - [Post-training ORSIM simulator performance did not differ significantly between the 3D-printed and manikin groups across five scenarios](../claims/orsim-no-between-group-difference.md) [+W]
 - [Trainees rated the 3D-printed model as more educationally effective than the AirSim manikin (8.6 ± 1.0 vs. 7.9 ± 1.0; p = 0.050)](../claims/trainee-rated-3d-printed-more-educationally-effective.md) [+W]

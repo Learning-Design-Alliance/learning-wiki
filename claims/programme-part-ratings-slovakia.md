@@ -45,6 +45,5 @@ Table 3 of the Slovak survey reports liked/did-not-like counts per programme par
 
 
 ## Related Claims
-- Slovak participants preferred follow-up events involving direct expert contact and practical exercises, with expert lectures (38%) and practical exercises (34%) the top choices — related
 - [In a survey of 590 Slovak masterclass participants, 72% expressed interest in pursuing a career in natural sciences (including informatics) or engineering](slovak-survey-career-interest.md) — related
 - [28% of Slovak masterclass participants reported at the end of the day that masterclasses influenced their choice of future studies](masterclass-influence-study-choice.md) — related

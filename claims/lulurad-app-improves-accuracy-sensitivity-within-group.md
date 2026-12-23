@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "App-based gamified training increased medical students' pneumothorax detection accuracy and sensitivity from pre- to post-test"
-description: "App-based gamified training increased medical students' pneumothorax detection accuracy and sensitivity from pre- to post-test"
+title: "Medical students' pneumothorax detection accuracy and sensitivity were higher after brief training with a gamified app than before it"
+description: "Medical students' pneumothorax detection accuracy and sensitivity were higher after brief training with a gamified app than before it"
 id: lulurad-app-improves-accuracy-sensitivity-within-group
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# App-based gamified training increased medical students' pneumothorax detection accuracy and sensitivity from pre- to post-test
+# Medical students' pneumothorax detection accuracy and sensitivity were higher after brief training with a gamified app than before it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Third-year medical students using the LuluRad app improved accuracy from 50.8% to 65.0% (r = 0.31) and sensitivity from 53.3% to 67.2% (r = 0.30); specificity did not change significantly. [→ Jacob Jalil Hassan 2026](#jacob-jalil-hassan-2026)
+`q3 i2` Among third-year medical students who used the LuluRad app, accuracy rose from 50.8% before to 65.0% after (r = 0.31) and sensitivity from 53.3% to 67.2% (r = 0.30); specificity did not change significantly. [→ Jacob Jalil Hassan 2026](#jacob-jalil-hassan-2026)
 
 ## Evidence
 
@@ -46,7 +46,6 @@ Within-group pre/post comparison (Wilcoxon test) in the randomized app group (n 
 
 ## Related Claims
 - [App-based learning produced significantly greater pre/post gains in accuracy and sensitivity than script-based learning](app-versus-script-change-accuracy-sensitivity.md) — related
-- [The post-test radiograph set was intrinsically more difficult than the pre-test set in an independent no-intervention sample](post-test-set-intrinsically-more-difficult.md) — reports the opposite
-- [Script-based self-study decreased sensitivity while increasing specificity, with no significant accuracy change](script-learning-sensitivity-decreased-specificity-increased.md) — related
+- [After script-based self-study, medical students' pneumothorax detection sensitivity was lower and specificity higher than before, on a post-test the authors found to be harder, with no significant accuracy change](script-learning-sensitivity-decreased-specificity-increased.md) — related
 - [App users spent more time on the intervention and more often learned collaboratively than script users](app-group-more-time-collaborative-use.md) — related
 - [Specificity change did not differ significantly between the app and script groups](specificity-change-no-between-group-difference.md) — related

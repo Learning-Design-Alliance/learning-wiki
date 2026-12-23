@@ -45,7 +45,6 @@ Study protocol describing the trial design as printed: a multi-centre stepped-we
 
 
 ## Related Claims
-- Power calculation: with 12 units, three intervention steps and average cluster size of 1200 births per semester, the trial can detect a 35% or greater reduction in the Apgar <7 rate — related
 - [PROMPT training implementation showed no significant reduction in term babies with Apgar<7 at 5 min in the intention-to-treat analysis of 12 Scottish maternity units](prompt-itt-non-significant-apgar-reduction.md) — related
 - [Duration of exposure to PROMPT training did not affect the Apgar<7 at 5 min outcome](prompt-exposure-duration-null.md) — related
 - [When actual implementation dates were used, PROMPT training showed no evidence of improvement in Apgar<7 at 5 min rates](prompt-as-implemented-no-effect.md) — related

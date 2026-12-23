@@ -41,7 +41,7 @@ Stratified analysis by question cognitive level in the same between-group exam c
 > "no no significant difference was observed in the basic question scores between the two groups (45.62 ± 5.18 vs. 46.12 ± 5.25, t = −0.43, p = 0.67, Cohen's d = −0.10"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed t statistics do not fit the printed means, SDs and n: total score t = 2.87 with p = 0.013 (the data give t of about 2.6), and analytical score t = 2.84 (the data give about 3.1). The effect sizes d = 0.54 and 0.66 do fit.
 
 ## Related Claims
 - [The collaborative learning group achieved significantly higher scores on comprehensive analytical exam questions, while basic knowledge question scores showed no significant difference](collaborative-model-higher-comprehensive-analytical-scores.md) — related

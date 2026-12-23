@@ -49,5 +49,4 @@ Interview theme 3: participants attributed persistence to periodic nurse contact
 - [Nurse-led patient education improved participants' knowledge of gout causes and long-term effects, which fostered engagement with urate-lowering therapy](nurse-education-knowledge-fostered-ult-engagement.md) — related
 - [Involving patients in shared decision-making about treatment options helped them make informed decisions and addressed patient-specific concerns](shared-decision-making-informed-ult-decisions.md) — related
 - [Patients experience healthcare professionals as competent in digital counselling when they support self-management through tailored guidance and disease-specific information](patients-experience-hcp-competence-self-management-support.md) — related
-- Treatment uncertainty and concerns about long-term medication use led one participant to discontinue ULT and another to halve the dose — related
 - [Awareness of the up-titration goal increased patients' confidence in ULT efficacy and encouraged them to begin and engage with therapy](uptitration-goal-awareness-increased-confidence.md) — related

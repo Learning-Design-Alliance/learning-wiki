@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Dyads trained with verbal instructions and static images planned the procedure faster, used fewer landmarks, displayed fewer slice views and penetrated organs less than dyads in the VI and VH conditions. [→ Amine Chellali 2011](#amine-chellali-2011)
+`q3 i?` Dyads trained with verbal instructions and static images planned the procedure faster, used fewer landmarks, and displayed fewer slice views than dyads in the VI and VH conditions, and penetrated organs less than VI dyads but not less than VH dyads. [→ Amine Chellali 2011](#amine-chellali-2011)
 
 ## Evidence
 

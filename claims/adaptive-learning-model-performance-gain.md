@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Model-based instruction produced the largest gains in instructional performance, exceeding motivational and cognitive interaction effects
-description: Model-based instruction produced the largest gains in instructional performance, exceeding motivational and cognitive interaction effects
+title: "Pre-service EFL teachers in a model-based course gained more on rated lesson projects than an intact cohort in conventional training, the largest group difference of the three competence domains"
+description: "Pre-service EFL teachers in a model-based course gained more on rated lesson projects than an intact cohort in conventional training, the largest group difference of the three competence domains"
 id: adaptive-learning-model-performance-gain
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Model-based instruction produced the largest gains in instructional performance, exceeding motivational and cognitive interaction effects
+# Pre-service EFL teachers in a model-based course gained more on rated lesson projects than an intact cohort in conventional training, the largest group difference of the three competence domains
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -36,7 +36,7 @@ Zhorabekova A, Kurmasheva M, Yesnazar A and Nuraliyeva A (2026) Developing pre-s
 
 `q3 · i3` · `causal · r2`
 
-Mixed ANOVA for the performance domain in the quasi-experimental study: the article reports "F(1,104) = 228.34, p < .001, partial η2 = .69, Cohen's d = 2.94", with experimental gain Δ = 13.67 versus control Δ = 4.02, and notes the performance interaction exceeded those for motivation and cognition.
+Mixed ANOVA for the performance domain in the quasi-experimental study: the article reports "F(1,104) = 228.34, p < .001, partial η2 = .69, Cohen's d = 2.94", with experimental gain Δ = 13.67 versus control Δ = 4.02, and notes the performance interaction exceeded those for motivation and cognition. The authors caution that the very large effect may reflect close alignment between the course activities and the assessment tasks.
 
 > "The exceptionally large interaction effect in the performance domain [F(1,104) = 228.34, p < .001, partial η2 = .69, Cohen's d = 2.94] warrants particular attention."
 
@@ -44,5 +44,5 @@ Mixed ANOVA for the performance domain in the quasi-experimental study: the arti
 
 
 ## Related Claims
-- [Model-based instruction produced significantly larger cognitive competence gains than conventional methodology training in pre-service EFL teachers](adaptive-learning-model-cognitive-gain.md) — related
-- [A 15-week model-based elective course produced a significantly larger motivational gain than conventional methodology training in pre-service EFL teachers](adaptive-learning-model-motivation-gain.md) — related
+- [Pre-service EFL teachers in a model-based course on digital adaptive learning gained more on a cognitive competence test than an intact cohort in conventional methodology training](adaptive-learning-model-cognitive-gain.md) — related
+- [Pre-service EFL teachers in a 15-week model-based elective course reported a larger motivation gain than an intact cohort in conventional methodology training](adaptive-learning-model-motivation-gain.md) — related

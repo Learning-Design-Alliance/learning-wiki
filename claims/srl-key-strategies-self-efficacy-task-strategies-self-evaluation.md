@@ -41,7 +41,7 @@ Random-effects synthesis of 263 independent samples reporting correlations betwe
 > "The eﬀect sizes of self-eﬃcacy, self-evaluation, and task strategies were relatively larger than other strategies. The eﬀect sizes of attribution and goal orientation were relatively small."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The pooled effect is 0.435 in the text but 0.365 with a CI of 0.392–0.401 in Table 2, which excludes its own estimate; the table row is misprinted.
 
 ## Related Claims
 - [Students under the higher-stakes policy report higher metacognition, effort regulation, time management, task value, self-efficacy and organisation, but not higher intrinsic goal orientation or elaboration](higher-stakes-policy-higher-srl-scores.md) — related

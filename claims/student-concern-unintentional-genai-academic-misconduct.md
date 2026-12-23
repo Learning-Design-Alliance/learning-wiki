@@ -51,5 +51,4 @@ Survey finding from the mixed-methods study of 149 first-year business undergrad
 - [Substantial proportions of students self-report cheating and misconduct during exams, with higher rates in high schools than colleges](self-reported-cheating-rates-college-high-school.md) — related
 - [Nursing academics link student GenAI misconduct to future unprofessional and unsafe clinical conduct](genai-misconduct-linked-to-professional-conduct.md) — related
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — a broader claim this one bears on
-- Student surveys show widespread AI use, desire for instructor guidance, and 'checking correctness' as a frequent use — related
 - [Adapting situational crime prevention techniques in an Australian business capstone reportedly reduced misconduct cases from 183 to 27 within a year](situational-crime-prevention-reduced-misconduct-183-to-27.md) — related

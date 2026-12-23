@@ -47,18 +47,15 @@ Pretest-posttest control group experiment with 62 tenth-grade students randomly 
 
 ## Related Claims
 - [Experimental group students reached three of four quadratic functions acquisitions at the .75 criterion level while control students reached none, and neither group reached the fourth acquisition](geogebra-group-reached-three-of-four-acquisitions.md) — related
-- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — a broader claim this one bears on
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [75% of experimental group students reached the pre-determined quadratic functions acquisitions versus 0% of control group students](seventy-five-percent-experimental-reached-acquisitions.md) — a narrower finding that bears on this claim
-- Use of the educational software during the experimental stage produced better worksheet grades for the experimental group, with the gap widening from Worksheet 1 to Worksheet 2 — related
 - [Geogebra-assisted instruction improves overall post-test scores on applications of derivative](geogebra-improves-overall-scores-applications-derivative.md) — related
 - [Geogebra-assisted instruction improves conceptual knowledge of applications of derivative compared to traditional instruction](geogebra-improves-conceptual-knowledge-applications-derivative.md) — related
 - [Deliberate practice produces better overall competency grades than conventional lecture, with no clear failures and seven good passes versus five clear failures and none](deliberate-practice-better-overall-grades-trauma.md) — related
 - [A single Sage worksheet resource can combine theoretical information with interactive examples of its practical application](sage-worksheet-theory-plus-interactive-examples.md) — related
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](geogebra-react-higher-geometry-concept-understanding.md) — related
 - [GeoGebra based teaching produces greater increases in students' self-efficacy than conventional learning](geogebra-teaching-increases-self-efficacy.md) — related
-- Before the intervention, the GeoGebra and control groups showed no significant difference in prerequisite function knowledge — related
 - [Experimental-group students outperformed control-group students on all three quadratic-function conceptual outcomes of the post-test](geogebra-improves-quadratic-conceptual-outcomes.md) — a narrower finding that bears on this claim
 - [GeoGebra-integrated instruction produced significantly higher Grade 9 post-test achievement in quadratic functions than traditional chalk-and-talk instruction](geogebra-instruction-improves-quadratic-achievement.md) — related
 - [Students taught with GeoGebra-integrated instruction reported high motivation and positive perceptions toward learning quadratic functions](geogebra-instruction-raises-quadratic-motivation.md) — related
-- [GeoGebra-supported instruction produced significantly higher geometry achievement scores than conventional instruction, with a small effect](geogebra-instruction-higher-geometry-achievement.md) — related
+- [Students in intact classes taught with GeoGebra-supported instruction scored higher in geometry achievement than conventionally taught classes, with a small difference](geogebra-instruction-higher-geometry-achievement.md) — related

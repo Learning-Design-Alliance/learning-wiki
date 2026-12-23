@@ -45,6 +45,5 @@ The review's cross-instrument domain analysis (Table 4) of the competencies expl
 
 
 ## Related Claims
-- Qualitative findings across four studies describe improved leadership knowledge, skills, beliefs, attitudes, and stakeholder engagement — related
 - [Safety competency domains are covered unevenly: risk management and team work dominate, while optimising human and environmental factors is least assessed](uneven-domain-coverage-safety-competency-tools.md) — related
 - [A systematic review following COSMIN identified ten instruments assessing first-, middle-, and top-level nurse managers' competencies](review-ten-nm-competency-instruments.md) — related

@@ -46,7 +46,6 @@ In-depth qualitative case analysis of group three's spatial reasoning session, t
 
 ## Related Claims
 - [In-situ analysis of challenge episodes reveals a wide range of cognitive, motivational, emotional, and socially oriented micro-level challenges in collaborative learning](challenge-episodes-reveal-micro-level-challenges.md) — a broader claim this one bears on
-- The usefulness of the GAP depends on players being sufficiently challenged in the game — related
 - [Introducing more challenging work without sufficient supports or attention to students' emotions and learning strategies can lead to frustration, withdrawal, disruption, and less learning](unsupported-challenge-backfires.md) — related
 - [Three recurring challenges disrupt parent-child math tutoring: cognitive misalignment, emotional escalation, and method mismatch](three-challenges-parent-child-math-tutoring.md) — related
 - [In a failing PBCL group, the member facing the most challenges relied on self-regulation instead of co- and socially-shared regulation](f3-self-regulation-only-group-failure.md) — related

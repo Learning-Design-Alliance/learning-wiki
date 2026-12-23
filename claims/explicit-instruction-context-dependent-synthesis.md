@@ -54,7 +54,7 @@ This is the reviewer's own narrative synthesis of the four studies (Andrews 2007
 - [Implicit learners do not outperform other learners on complex second language rules](implicit-not-superior-complex-rules.md) — related
 - [No differential effect of explicit instruction depending on the variable complexity](no-differential-explicit-instruction-effect-complexity.md) — reports the opposite
 - [Peer instruction is less effective than explicit teacher creativity teaching for lower-level students](peer-instruction-less-effective-low-achievers-creativity.md) — a narrower finding that bears on this claim
-- [Explicit teaching is more effective for EFL copular be learning but its effect is not durable](explicit-teaching-effective-but-not-durable.md) — a narrower finding that bears on this claim
+- [In three intact EFL classes, the class taught the copular be explicitly outperformed the implicitly taught and untaught classes, but the advantage did not last](explicit-teaching-effective-but-not-durable.md) — a narrower finding that bears on this claim
 - [High-explicitness rule-oriented instruction outperforms implicit instruction or no instruction](rule-oriented-explicit-outperforms-implicit.md) — a narrower finding that bears on this claim
 - [Majorities of students believed inductive instruction more effective for simple structures and, conversely, for difficult structures](student-beliefs-inductive-effectiveness-structure-complexity.md) — related
 - [Writing activities matter more than grammar instruction for developing EFL writing](writing-activities-over-grammar-instruction.md) — related

@@ -45,10 +45,7 @@ Phase I analysis of the cluster randomized trial. Treatment teachers had 62.79 (
 
 
 ## Related Claims
-- Treatment and control groups differed significantly in dosage of induction content, engagement in mentoring activities, and exposure to class observations and feedback — a broader claim this one bears on
-- [Treatment teachers received more class observations and feedback from mentors than control teachers](cti-more-mentor-observations-feedback.md) — related
+- [Teachers in comprehensive induction reported more classroom observations by their mentor and more informal feedback on teaching than control teachers](cti-more-mentor-observations-feedback.md) — related
 - [Higher participation in CTI programs did not lead to superiority in teaching practices compared with control teachers](cti-participation-no-teaching-practice-advantage.md) — related
-- Treatment teachers received significantly more mentors than control teachers in the CTI randomized trial — related
 - [TTI transfer teachers received less mentoring but provided more mentoring than control counterparts](tti-mentoring-received-less-provided-more.md) — related
 - [Comprehensive induction significantly increased beginning teachers' receipt of induction support during the treatment years](comprehensive-induction-increased-support-receipt.md) — a broader claim this one bears on
-- The zero effect of CTI programs cannot be attributed to lower participation rates, as treatment teachers participated at an equal or higher rate than control teachers — related

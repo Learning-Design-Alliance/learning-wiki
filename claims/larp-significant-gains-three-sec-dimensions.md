@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An 8-week educational LARP program produced significant pre-post gains in all three primary social–emotional competence dimensions for Chinese college students, with significant group×time interactions
-description: An 8-week educational LARP program produced significant pre-post gains in all three primary social–emotional competence dimensions for Chinese college students, with significant group×time interactions
+title: "Chinese college students in an 8-week educational LARP program gained significantly on all three self-rated social–emotional competence dimensions, with significant group×time interactions against an inactive control group"
+description: "Chinese college students in an 8-week educational LARP program gained significantly on all three self-rated social–emotional competence dimensions, with significant group×time interactions against an inactive control group"
 id: larp-significant-gains-three-sec-dimensions
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# An 8-week educational LARP program produced significant pre-post gains in all three primary social–emotional competence dimensions for Chinese college students, with significant group×time interactions
+# Chinese college students in an 8-week educational LARP program gained significantly on all three self-rated social–emotional competence dimensions, with significant group×time interactions against an inactive control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Chinese college students in an 8-week educational LARP program showed significant improvements in Engaging with others, Collaboration, and Open-mindedness, while the control group did not. [→ Zhang J 2025](#zhang-j-2025)
+`q3 i?` Chinese college students in an 8-week educational LARP program showed significant improvements in self-rated Engaging with others, Collaboration, and Open-mindedness, while the control group did not. [→ Zhang J 2025](#zhang-j-2025)
 `q3 i2` The group×time interaction was significant for all three dimensions, with the largest effect for Engaging with others (ηp² = 0.112). [→ Zhang J 2025 (2)](#zhang-j-2025-2)
 
 ## Evidence
@@ -64,7 +64,7 @@ Same repeated-measures ANOVA for Engaging with others: the group main effect was
 
 
 ## Related Claims
-- [Six of nine social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect](larp-improved-six-sec-subdimensions.md) — a narrower finding that bears on this claim
+- [Six of nine self-rated social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect](larp-improved-six-sec-subdimensions.md) — a narrower finding that bears on this claim
 - [The Energy and Trust sub-dimensions showed no significant improvement after the educational LARP program](larp-no-gains-energy-trust.md) — related
 - [Interviewed students reported enhanced sociability through peer interaction alongside heterogeneous assertiveness experiences](larp-qualitative-sociability-assertiveness-themes.md) — a narrower finding that bears on this claim
 - [Interviewed students reported empathy development through role-playing and enhanced cooperation awareness and skills](larp-qualitative-empathy-cooperation-themes.md) — a narrower finding that bears on this claim

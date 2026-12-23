@@ -48,4 +48,3 @@ Problems in the article itself, found on checking this page against it: Table 7'
 - [A 12-week dance program of 2 × 35 min per week improves static balance (one-legged standing on a beam, eyes open) in preschool children more than standard physical education](dance-2x35-static-balance-improvement.md) — related
 - [The experimental curriculum yielded superior fitness change scores to the conventional curriculum in most test-by-age comparisons over 12 weeks](leg-curriculum-outperforms-conventional-change-scores.md) — related
 - [Children aged 3–6 in conventional semi-structured and unstructured activities also scored better on most fitness tests after 12 weeks](conventional-curriculum-also-improves-fitness.md) — related
-- Physical fitness levels trend upward with age in children aged 3–6 under both curricula — related

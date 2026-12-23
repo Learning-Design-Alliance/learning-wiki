@@ -45,8 +45,5 @@ Randomized crossover pretest-posttest experiment: 51 final-year dental students 
 
 
 ## Related Claims
-- After the reflection exercise, 36% of students changed their statements on how certain they felt about their capacity to handle the case — related
-- Most final-year dental students felt uncertain about assessing the risk of apical periodontitis exacerbation yet comfortable handling the case at baseline — related
-- Dental students overwhelmingly believed an experienced colleague would feel certain about the same risk assessment — related
 - [Emotional comfort, internality and dominance scores did not change significantly after the 7-month exercise intervention](exercise-intervention-no-change-emotional-comfort-internality-dominance.md) — related
 - [Optional reflection attracted only about 10% participation in Study 2, and self-confidence did not change from pre-test to post-test within any condition](optional-reflection-low-participation-confidence-null.md) — related

@@ -48,4 +48,3 @@ Qualitative coding of the third exit-survey prompt (n = 272). The article report
 - [One-semester Phage Discovery students report similar or lower research-related gains than students who complete both SEA-PHAGES semesters](one-semester-gains-lower-than-two-semester.md) — related
 - [Interns reported enhanced skills toward a STEM career and a majority wanted to pursue particle physics research after their undergraduate degree](internship-enhanced-stem-skills-particle-physics-intent.md) — related
 - [Post-program surveys show most students felt more likely to pursue STEM, more comfortable in university labs, and found the program appropriately challenging](discovery-survey-attitudes-comfort-pursuit.md) — related
-- Most surveyed students say they are interested in science although most do not intend to become a scientist — related

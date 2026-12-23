@@ -48,4 +48,4 @@ Repeated-measures ANOVA on feedback specificity in the 62-supervisor vignette ex
 - [Adverse clinical outcomes increase negative feedback quantity via an outcome-by-valence interaction](adverse-outcomes-increase-negative-feedback-quantity.md) — related
 - [Nearly all supervisor feedback addresses process-related aspects regardless of outcome or valence](feedback-predominantly-process-focused.md) — related
 - [Supervisors use politeness strategies more than three times as often in negative as in positive feedback](politeness-strategies-more-in-negative-feedback.md) — related
-- [Videoconferencing was conducive to more negotiation of meaning than text chat and discussion board, measured as proportion of negotiated turns](videoconferencing-more-negotiated-turns-than-chat-and-board.md) — related
+- [Videoconferencing sessions contained a higher proportion of negotiated turns than text chat or discussion board interactions](videoconferencing-more-negotiated-turns-than-chat-and-board.md) — related

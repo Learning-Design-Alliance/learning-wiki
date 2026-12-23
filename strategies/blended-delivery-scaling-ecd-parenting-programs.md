@@ -38,11 +38,11 @@ This strategy pairs alternating home visits with telephone calls so a government
 
 ## Claims
 
-- [The blended-delivery intervention had an estimated annual cost of US $245.79 per child and a benefit-cost ratio of 12.3](../claims/blended-reach-up-cost-benefit-ratio-12-3.md) [+W]
+- [Blended delivery cost US $163.86 per child for 8 months (US $245.79 a year), with a projected benefit-cost ratio of 12.3](../claims/blended-reach-up-cost-benefit-ratio-12-3.md) [+W]
 - [Blended delivery of the Reach Up parenting program through government primary health care improved children's overall developmental quotient (effect size 0.17 SD)](../claims/blended-reach-up-improved-developmental-quotient.md) [+W]
 - [Blended delivery of the Reach Up program improved children's fine motor ability (effect size 0.19 SD)](../claims/blended-reach-up-improved-fine-motor.md) [+W]
 - [Blended delivery of the Reach Up program improved the quality of the home environment as measured by the HOME score (effect size 0.25 SD)](../claims/blended-reach-up-improved-home-environment.md) [+W]
-- [Caregivers in the blended-delivery intervention group were more likely to praise their child when the child behaved well and to have made toys for their child](../claims/blended-reach-up-increased-praise-and-toy-making.md) [+W]
+- [Caregivers in the blended-delivery intervention group were more likely to report praising their child for behaving well and making toys for the child](../claims/blended-reach-up-increased-praise-and-toy-making.md) [+W]
 - [Intervention impact did not vary significantly by child age, child sex, mother's educational level, or maternal depressive symptoms](../claims/blended-reach-up-no-significant-moderation.md) [+W]
 
 ## Related Strategies

@@ -82,4 +82,3 @@ The same interaction analyses found suggestive SES heterogeneity (3 of 16 intera
 - [Treatment effects show limited heterogeneity by student gender, grade and baseline school exam performance](limited-heterogeneity-treatment-effects.md) — related
 - [CSRP treatment effects on job stressors and confidence were not moderated by teacher race/ethnicity, education, teaching experience, or teacher type](no-moderation-csrp-stressor-effects.md) — related
 - [Sample type significantly moderates Montessori effects: significant for typically developing students (g = 0.56) but not for students with disabilities or combined populations](sample-type-moderator-montessori-effects.md) — related
-- VR effects on motivational profiles were moderated by socioeconomic status and disability status, while prior VR experience showed no significant effect — related

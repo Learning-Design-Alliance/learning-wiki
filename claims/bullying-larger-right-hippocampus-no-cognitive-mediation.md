@@ -66,7 +66,6 @@ Mediation and association analyses testing whether hippocampal volume related to
 
 ## Related Claims
 
-- Exploratory ROI volume–behavior correlations within SES groups did not survive FDR correction — related
 - [Bullied preadolescents show larger cortical volumes in left entorhinal, left superior parietal, and right fusiform regions than matched non-bullied peers](bullying-larger-cortical-volumes-entorhinal-parietal-fusiform.md)
 - [Lower-SES adolescents have smaller hippocampal and DLPFC volumes but do not differ in caudate volumes](ses-hippocampus-dlpfc-not-caudate-volumes.md) — related
 - [Caregiver-reported bullying victimization is associated with higher odds of NSSI/passive suicidality and active suicidality in preadolescent children](bullying-associated-with-nssi-and-suicidality-preadolescents.md) — related

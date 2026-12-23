@@ -48,6 +48,5 @@ Interviews with English teachers at MA Islamiyah Candi Sidoarjo identified the w
 ## Related Claims
 - [Learners' greatest self-reported writing difficulties before the experiment were content or idea and rhetorical organization, not vocabulary or fluency](efl-writing-difficulties-content-organization.md) — related
 - [Learners in the task-based writing course reported progress on content, organization, vocabulary, fluency and logic](tbl-writing-learner-reported-progress.md) — related
-- Writing an Instagram caption about a personal idol fulfilled the descriptive-text task criteria and drew teacher feedback in the comments — related
 - [Skilled EFL writers apply procedural planning strategies of brainstorming, organizing, and outlining before writing, and revising strategies of pause-to-think, reviewing, and local plus global revision.](skilled-writers-planning-revising-strategies.md) — related
 - [Time management is the most overwhelming writing difficulty reported by the EFL students, alongside spelling and grammatical mistakes](time-management-overwhelming-efl-writing-difficulty.md) — related

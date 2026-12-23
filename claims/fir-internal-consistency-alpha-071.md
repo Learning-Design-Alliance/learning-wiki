@@ -65,10 +65,9 @@ Station-level correlational analysis (mean of correlations across 8 stations, Ta
 
 
 ## Related Claims
-- [OSCEs used with physical therapy students show weak internal consistency, with a pooled Cronbach's alpha of 0.55 below the acceptable range](pt-osce-pooled-cronbach-alpha-weak.md) — related
+- [OSCEs used with physical therapy students show moderate internal consistency, with a pooled Cronbach's alpha of 0.55, slightly below the acceptable range](pt-osce-pooled-cronbach-alpha-weak.md) — related
 - [First impression correlated with MMI performance slightly more strongly when both were rated by the same rater (r = 0.44) than by different raters (r = 0.37), but the correlation persisted across raters](fir-mmi-correlation-persists-across-raters.md) — related
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related
-- Total scores for first impression and MMI performance correlated at r = 0.49 in the 2012 selection cohort — related
 - [First impression and MMI performance weakly predicted psychosocial OSCE performance 18 months later (8.4% explained variance, p(F) = 0.009)](weak-osce-prediction-fir-mmi.md) — related
 - [A generic rating scale shows higher internal consistency than an extended task-specific scale for basic abdominal ultrasound OSCE assessment](generic-scale-higher-cronbach-alpha-ultrasound-osce.md) — related
 - [Correlations between different OSCE station scores are weak, with a pooled Pearson correlation of 0.27](pt-osce-station-station-correlation-weak.md) — related

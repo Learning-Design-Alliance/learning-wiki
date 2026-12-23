@@ -67,8 +67,4 @@ Table 2 reports mean ranks (explicit post-test 47.57 vs implicit 25.53). The aut
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
 
 ## Related Claims
-- Five weeks of instruction in pragmatic routines significantly improved EFL learners' pragmatic competence relative to a control group — related
-- Treatment groups also significantly outperformed controls on categorizing pragmatic routines by function, with a medium effect size — related
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](explicit-teaching-complex-rules-only-advantage.md) — related
-- Learners reflected positively on pragmatic routine instruction, and most wanted more routines taught — related
-- Pragmatic routine instruction showed no effect on learners' spoken production three weeks into treatment — related

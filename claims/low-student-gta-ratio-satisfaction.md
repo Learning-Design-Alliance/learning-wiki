@@ -45,4 +45,3 @@ Cross-year comparison of SOLE comments against GTA staffing levels in a course o
 
 
 ## Related Claims
-- Undergraduate students rate ST-trained GTAs favorably on all teaching dimensions, with only small institution-to-institution rating differences — related

@@ -17,7 +17,7 @@ sources:
 # Entrepreneurship Learning Model based on Construction Building Project
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 An integrated instructional model for vocational entrepreneurship learning. The article states it "was developed from PjBL model and the Deming Plan-Do-Check-Action/Revision cycle model" and applies it across the CPE-SA-ECC Integrated Subject, in which students identify topics needed by construction business actors, develop business plans, produce products or services, and present them to teachers and business actors.
@@ -42,9 +42,6 @@ An integrated instructional model for vocational entrepreneurship learning. The 
 
 - [Construction Project Model Achievement Beats Lecture](../claims/construction-project-model-achievement-beats-lecture.md) [+M]
 - [Student Changes Barrow Syntax Observation](../claims/student-changes-barrow-syntax-observation.md) [+W]
-- [Implementation of the model is rated good by students and very good by teachers](../claims/construction-project-model-implementation-ratings.md) [+W]
-- [Simple house design planning quality is rated good by both industry and teachers](../claims/simple-house-design-planning-good-ratings.md) [+W]
-- [Final simple house design products are rated very good by both industry and teachers](../claims/simple-house-final-product-very-good-ratings.md) [+W]
 
 ## Patterns Used
 - [Project-Based Learning](../patterns/project-based-learning.md): The design's sequence runs the PjBL phases—students take an authentic problem drawn from real construction business actors' needs, develop business plans, produce a tangible product or service, and present it to teachers and business actors for evaluation—explicitly stating the model was developed from the PjBL model

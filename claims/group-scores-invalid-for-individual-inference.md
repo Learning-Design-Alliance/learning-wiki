@@ -48,7 +48,7 @@ Authors' interpretation drawn from the study's process-coding results: high grou
 ## Related Claims
 - [Personalized assignments promoted student collaboration and discussion while making mechanical copying much less likely](personalized-assignments-promote-collaboration-reduce-copying.md) — related
 - [Preclinical medical students use ChatGPT during case-based learning to automate answering workbook questions, bypassing retrieval, elaboration and group problem-solving](chatgpt-automates-cbl-workbook-effort.md) — related
-- [Students use standard GPT-4 access as a crutch—copying answers rather than engaging with the material—which explains the harm to learning](gpt-base-crutch-mechanism.md) — related
+- [Students mostly asked standard GPT-4 for answers rather than engaging with the material, which the authors suggest is the main way it harmed learning](gpt-base-crutch-mechanism.md) — related
 - [Whether students used group resources to try to understand procedures strongly predicted individual-test success](understanding-procedures-predicts-individual-success.md) — a narrower finding that bears on this claim
 - [Students who copied others' work or did not contribute to group discussion obtained high group scores but low individual test scores](copiers-and-noncontributors-low-individual-scores.md) — a narrower finding that bears on this claim
 - [Whether students tried to understand the group's procedures strongly predicted individual-test success: those who used group resources to understand had a .71 probability of a high individual score, versus zero for those who only obtained answers.](trying-to-understand-predicts-individual-success.md) — related

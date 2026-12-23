@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR interventions reduced anxiety or improved emotional state in six of seven CRC studies, with significant state-anxiety reductions in two RCTs
-description: VR interventions reduced anxiety or improved emotional state in six of seven CRC studies, with significant state-anxiety reductions in two RCTs
+title: "Six of seven CRC studies reported lower anxiety or better emotional state with VR, with significant state-anxiety reductions in two RCTs, one of which combined VR with exercise training"
+description: "Six of seven CRC studies reported lower anxiety or better emotional state with VR, with significant state-anxiety reductions in two RCTs, one of which combined VR with exercise training"
 id: vr-reduces-anxiety-crc-patients
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# VR interventions reduced anxiety or improved emotional state in six of seven CRC studies, with significant state-anxiety reductions in two RCTs
+# Six of seven CRC studies reported lower anxiety or better emotional state with VR, with significant state-anxiety reductions in two RCTs, one of which combined VR with exercise training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Statistically significant reductions in state anxiety were documented in two randomised trials of VR among colorectal cancer patients (both P < 0.001). [→ Huang Y 2026](#huang-y-2026)
+`q2 i?` Statistically significant reductions in state anxiety were documented in two randomised trials among colorectal cancer patients (both P < 0.001), one testing VR alone and one testing VR relaxation combined with exercise training. [→ Huang Y 2026](#huang-y-2026)
 
 ## Evidence
 
@@ -42,10 +42,10 @@ Narrative synthesis across the review's included RCTs (Turrado et al., n=126; Yu
 > "Statistically significant reductions in state anxiety (STAI and HAD‑A subscales) were documented in two RCTs (both P < 0.001) [31, 37]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review's figures conflict: comprehension accuracy for Shepherd et al. (n = 9) is 92% vs. 71% in the text and 100% vs. 80% in Table 1, and motion sickness cases are given as both three and two.
 
 ## Related Claims
-- [VR effects on quality of life and pain in CRC patients were inconclusive, with no significant improvement in overall QoL indices in two comparative studies](vr-qol-pain-effects-inconclusive.md) — related
+- [VR effects on quality of life and pain in CRC patients were inconclusive: one RCT reported quality-of-life gains, two comparative studies found none, and pain changes were not significant](vr-qol-pain-effects-inconclusive.md) — related
 - [VR interventions showed a favourable safety profile with only three mild motion sickness cases among 388 CRC participants](vr-safety-favorable-crc-review.md) — related
-- [VR-based 3D visualisation significantly enhanced CRC patients' comprehension of surgical procedures in preoperative education](vr-3d-visualisation-improves-surgical-comprehension.md) — related
+- [A review reports better understanding of surgery among CRC patients shown VR-based 3D visualisations before their operation, but the evidence is thin and its figures conflict](vr-3d-visualisation-improves-surgical-comprehension.md) — related
 - [VR intervention dosage varied enormously across CRC studies, reflecting the absence of an evidence-based dose-recommendation system](vr-dosing-heterogeneity-no-dose-recommendation.md) — related

@@ -8,12 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-12
 evidence_strength: weak
-newest_evidence: 2006
-recheck_by: 2009
+newest_evidence: 2007
+recheck_by: 2010
 sources:
   - id: beck-2006
-    resource: "https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22"
-    title: "Beck, J. (2006). Does learner control affect learning? https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22"
+    resource: "https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf"
+    title: "Beck, J. (2007). Does learner control affect learning? https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf"
     author: Beck, J.
     q: 2
     i: "?"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2009**: tool and model accuracy changes quickly
+> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2010**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Students the model predicted would benefit from learner control (N=261) had a median B of 0.66, versus 1.23 for those predicted to be hurt by it (N=61). [→ Beck 2006](#beck-2006)
@@ -34,7 +34,7 @@ sources:
 
 ### Beck 2006
 
-Beck, J. (2006). Does learner control affect learning? https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22
+Beck, J. (2007). Does learner control affect learning? https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf
 
 `q2 · i?` · `associational · r1`
 

@@ -45,7 +45,6 @@ Authors' summary of the two path models: in QNTS the direct paths from crystalli
 
 
 ## Related Claims
-- The reverse mediation model, with fluid abilities as mediator, fits the data poorly and is theoretically unlikely — related
 - [Bootstrapped indirect effects show fluid abilities reach achievement across primary school mainly through crystallized abilities and prior achievement](bootstrapped-mediated-fluid-effects-achievement.md) — related
 - [Preschool fluid abilities (visual-spatial skills, short-term memory) predict crystallized abilities, supporting the mediation sequence](fluid-abilities-predict-crystallized-factor.md) — related
 - [Preschool crystallized abilities are the strongest predictors of early-grade school achievement over and above fluid abilities and controls](preschool-crystallized-strongest-predictor-early-achievement.md) — related

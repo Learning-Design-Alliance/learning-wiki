@@ -66,6 +66,5 @@ Paired-samples t-test on the same 60-nurse single-group pilot, using a locally m
 - [Simulation problem-based learning significantly increased health profession undergraduates' team efficacy](spbl-increased-team-efficacy.md) — related
 - [Higher education students' academic self-efficacy scores rose from pre-test to post-test after a collaborative intervention with a professor, in one single-group pre-post study](collaborative-teacher-intervention-raises-academic-self-efficacy.md) — related
 - [Medical students' systems thinking scores rose modestly from pre-test to post-test after the e-learning course, in one single-group pre-post study](elpas-systems-thinking-gain.md) — related
-- Technical stream chapter: score gain and a collaborative-learning–efficacy correlation of 0.606 in an uncontrolled 20-student study — related
 - [Medical residents' basic oncology knowledge scores rose from pre-test to post-test after a psychoeducational intervention, in one uncontrolled pre-post study (small effect size ES = 0.38)](psychoeducation-increased-resident-oncology-knowledge.md) — related
 - [Nursing students taught with BOPPPS reported higher academic self-efficacy than an earlier cohort taught with traditional lectures in a blood purification nursing course](boppps-raises-academic-self-efficacy-blood-purification-nursing.md) — related

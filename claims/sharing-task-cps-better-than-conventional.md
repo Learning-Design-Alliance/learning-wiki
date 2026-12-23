@@ -47,6 +47,6 @@ Bonferroni post hoc comparison in the quasi-experiment: experimental class x2 (s
 ## Related Claims
 - [Jumping task based on CPS produces higher problem-solving ability than sharing task based on CPS, which in turn outperforms conventional instruction, in eighth-grade mathematics](jumping-task-cps-beats-sharing-task-cps-and-conventional.md) — a broader claim this one bears on
 - [Post-test problem-solving mean scores were 78.35 for the jumping-task CPS class, 67.12 for the sharing-task CPS class, and 58.76 for the conventional class](post-test-means-three-classes-jumping-sharing-conventional.md) — related
-- [Problem solving strategy is more effective than the scientific approach for students' ability to solve mathematical problems](problem-solving-strategy-more-effective-problem-solving.md) — related
+- [10th-grade students taught with a problem solving strategy scored higher in mathematical problem solving than students taught with the scientific approach in a quasi-experiment](problem-solving-strategy-more-effective-problem-solving.md) — related
 - [Experiential learning produces higher problem-solving ability than direct instruction in accounting vocational college students](experiential-learning-beats-direct-instruction-problem-solving.md) — related
 - [Creative problem-solving learning through open-ended experiments improved vocational students' understanding of separation of mixtures more than conventional learning](cps-open-ended-experiment-improved-understanding.md) — related

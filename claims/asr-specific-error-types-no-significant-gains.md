@@ -62,10 +62,10 @@ Analysis of error-type changes in Table 5 of the quasi-experiment found "some pr
 > "First, some pronunciation errors did not show improvement at all (Wh/F), while others showed regression (BPFV)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints a partial eta squared of 0.83 for F(1,57) = 5.176, which gives about 0.08; the wiki entry already says so and codes it i?.
 
 ## Related Claims
-- [ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced](asr-diagnostic-identification-pronunciation-errors.md) — related
+- [ASR transcripts flagged individual Korean learners' pronunciation errors, which the authors suggest could make ASR a diagnostic tool; errors with function words were most common](asr-diagnostic-identification-pronunciation-errors.md) — related
 - [Guided ASR practice improves overall pronunciation accuracy of Korean EFL learners more than ordinary classroom pronunciation practice alone](asr-guided-practice-improves-overall-pronunciation-accuracy.md) — related
 - [Amount of ASR practice (days per week, session length) showed no observable difference in pronunciation improvement](no-dose-response-asr-practice-time.md) — related
 - [CAPT software shows promising results for segmental pronunciation, while prosodic features and fluency still require further research and development](capt-strong-segmentals-weak-prosody.md) — reports the opposite

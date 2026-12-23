@@ -46,5 +46,4 @@ Thematic synthesis of nine included studies within the concept analysis identifi
 
 ## Related Claims
 - [Proposed definition: clinical readiness for practice is acquiring professional knowledge, skills, communication, self-management, and confident application](proposed-definition-clinical-readiness-nursing-students.md) — a broader claim this one bears on
-- [AI-enhanced simulation in high-acuity nursing training improves clinical confidence and emergency preparedness](ai-simulation-improves-clinical-confidence-nursing.md) — related
 - [The effect of high-fidelity simulation on practising nurses' self-confidence is inconclusive, varying by study design](hfs-self-confidence-inconclusive-design-dependent.md) — related

@@ -46,4 +46,3 @@ Conceptual-flow analysis of BERT-generated topics across grades 1-12 (Figure 6):
 
 ## Related Claims
 - [Semantic matching reveals high cross-subject overlap, including 76% between Visual Arts and Computing and 34% between Health Science and Biology.](cross-subject-overlap-percentages.md) — related
-- Health topics of school health-education interventions shifted over four decades and varied by region — related

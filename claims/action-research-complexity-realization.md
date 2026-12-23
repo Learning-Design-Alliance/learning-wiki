@@ -45,5 +45,4 @@ Qualitative finding from focus group sessions. Several teacher-researchers regar
 
 
 ## Related Claims
-- Teachers and principals reported the policy made them feel extra responsibility and more sensitive to student needs — related
 - [Implementation projects most commonly fail due to simplistic planning, lack of adaptation, and poor teamwork](implementation-failure-modes-planning-adaptation-teamwork.md) — related

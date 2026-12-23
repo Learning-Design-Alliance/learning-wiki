@@ -47,7 +47,6 @@ Educator interview findings (§5.3, Exacerbating Systemic Inequality). Some worr
 ## Related Claims
 - [The review identifies data privacy, algorithmic fairness, academic integrity, and unequal access as interconnected ethical concerns in AI-supported mathematics education](ai-math-ethical-concerns-interconnected.md) — related
 - [Assessments like PISA-VET risk reinforcing inequalities in VET if underlying socioeconomic inequities are unaddressed](pisa-vet-equity-risk.md) — related
-- AI's democratizing capacity is structurally contradictory: it amplifies existing capabilities rather than closing gaps between users — a broader claim this one bears on
 - [Computing education has historically excluded marginalized student populations, and large inequities in access persist](computing-education-historic-exclusion-inequity.md) — related
 - [Edtech providers focus primarily on technical harms while educators are most concerned about broader-impact harms of LLM-based edtech](provider-educator-harm-conception-gap.md) — related
 - [English dominates educational LLM innovations, and commercial model costs may exacerbate equality issues](llm-education-english-dominance-equality.md) — related

@@ -66,7 +66,6 @@ Theme 2 of the same interview study reports an "interactive information exchange
 ## Related Claims
 - [Stakeholders viewed the co-produced principles as distinct across organisational, sectoral and policy levels](principles-distinct-across-levels.md) — a narrower finding that bears on this claim
 - [The DD process and product cultivated commitment and trust among participants and informed a new university AI governance policy](dd-cultivated-trust-governance-policy.md) — a narrower finding that bears on this claim
-- The authors argue deliberative democracy theory needs elaboration to reflect real-life politics — related
 - [AI ethics principles alone do not enforce regulation, per the article's review of implementation evidence](ethics-principles-alone-insufficient.md) — related
 - [Mutual understanding on the euro prevailed among participants in the Danish Deliberative Poll](deliberative-poll-mutual-understanding.md) — related
 - [Deliberation in the Danish Deliberative Poll produced considerable opinion change, increased knowledge and improved ability to form reasoned opinions among participants](deliberative-poll-opinion-change-knowledge-reasoned-opinions.md) — related
@@ -74,4 +73,3 @@ Theme 2 of the same interview study reports an "interactive information exchange
 - [Uniting deliberate and aware epistemological perspectives is argued to benefit teachers' contextualized knowledge development, especially early in the career](uniting-epistemological-perspectives-benefits-teacher-knowledge.md) — related
 - [Stakeholder participants largely endorsed that the co-designed pedagogical design principles foster learning and motivation towards STEM](fg2-member-check-endorses-stem-design-principles.md) — related
 - [The article argues that traditional STEM ethics courses often fail to produce significant changes in ethical awareness and behavior, motivating humanities-informed curricula](traditional-ethics-courses-limited-behavior-change.md) — related
-- Experts identify the ethical awareness skills postgraduate students should possess, grouped into seven AI ethics principles — related

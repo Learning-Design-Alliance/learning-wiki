@@ -45,7 +45,6 @@ Retrospective binomial logistic regression on archival admissions and awards dat
 Problems in the article itself, found on checking this page against it: The contingency tables total 648 students while the study reports 644, and the limitations give 141 academic and 137 service awards where the results give 132 and 141. The odds ratios are not affected.
 
 ## Related Claims
-- Cohort year effects did not significantly improve model fit for any award outcome — related
 - [Top-quintile MCAT performers were not significantly more likely to receive an Academic award](mcat-top-quintile-academic-award-null.md) — related
 - [Admissions-assessment associations with award outcomes show domain specificity aligned with assessment constructs](admissions-assessment-domain-specificity.md) — a broader claim this one bears on
 - [Casper SJT is the only admissions assessment significantly associated with Clinical award receipt, with a non-significant top-quintile association](casper-predicts-clinical-awards.md) — related

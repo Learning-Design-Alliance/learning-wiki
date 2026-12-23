@@ -51,6 +51,5 @@ Multilevel mediation models on 32 days of data from 72 students. Positive affect
 - [Daily positive and negative affect both mediate the within-person relations of sleep quality and physical activity with daily learning goal achievement](daily-affect-mediates-within-person-health-behavior-learning-goal.md) — related
 - [Day-to-day physical activity shows no significant total association with daily learning goal achievement, reflecting inconsistent mediation via affect](daily-physical-activity-inconsistent-mediation-learning-goal.md) — related
 - [Sleep disturbances partially mediate the relationship between academic stress and depressive symptoms](sleep-disturbances-partial-mediation-stress-depression.md) — related
-- Self-reported wakefulness does not significantly mediate the effect of nighttime sleep awakening frequency on future GPA — related
 - [Cognition partially mediates the physical activity–academic performance association, which weakens but remains significant when cognition is included](cognition-partially-mediates-pa-academic-performance.md) — related
 - [Sleep duration, mental health, and cognitive performance mediate the screen time–academic performance association](sleep-mental-health-cognition-mediate-screen-academic-association.md) — related

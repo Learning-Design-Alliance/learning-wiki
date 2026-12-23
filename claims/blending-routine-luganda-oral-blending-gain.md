@@ -45,6 +45,6 @@ Cluster-randomized trial (24 schools randomized within language and school type;
 
 
 ## Related Claims
-- [The NCDC-aligned blending routine supports early reading instruction in both Luganda- and Lusoga-medium Ugandan Primary 3 classrooms.](ncdc-routine-effective-both-languages.md) — a broader claim this one bears on
+- [A 12-week NCDC-aligned blending routine improves oral blending in both Luganda- and Lusoga-medium Ugandan Primary 3 classrooms, but carry-over to decoding and word reading is uncertain in Lusoga](ncdc-routine-effective-both-languages.md) — a broader claim this one bears on
 - [The same blending routine produced a smaller adjusted oral-blending effect in Lusoga-medium classrooms (g = 0.31), with a language-by-condition contrast of 1.4 points.](blending-routine-lusoga-smaller-oral-blending-effect.md) — related
 - [Luganda showed descriptively larger intervention effects than Lusoga for segmentation, pseudoword decoding, and timed word reading.](luganda-descriptively-larger-secondary-effects.md) — related

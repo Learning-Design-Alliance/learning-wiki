@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Video viewing tasks also improve student teachers' triggered interest and self-efficacy in classroom management, though less than VR"
-description: "Video viewing tasks also improve student teachers' triggered interest and self-efficacy in classroom management, though less than VR"
+title: "Student teachers' triggered interest and self-efficacy in classroom management also rose from pretest to posttest with a video task, by less than with VR"
+description: "Student teachers' triggered interest and self-efficacy in classroom management also rose from pretest to posttest with a video task, by less than with VR"
 id: video-also-improves-interest-and-self-efficacy
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Video viewing tasks also improve student teachers' triggered interest and self-efficacy in classroom management, though less than VR
+# Student teachers' triggered interest and self-efficacy in classroom management also rose from pretest to posttest with a video task, by less than with VR
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
@@ -42,7 +42,7 @@ In the randomized experiment, the video condition (22 participants after attriti
 > "the finding that the video group also improved in triggered interest and self- efficacy in classroom management, although to a lesser extent, speaks to the long- acknowledged benefits of classroom recordings"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA on extraneous cognitive load reports F(1, 87), but the measure was taken once from 47 participants, which allows about 43 error degrees of freedom; the test appears to count each participant twice, so its p value and eta squared are doubtful.
 
 ## Related Claims
 - [Neither VR nor video significantly changed maintained interest in classroom management](maintained-interest-unchanged-vr-video.md) — related

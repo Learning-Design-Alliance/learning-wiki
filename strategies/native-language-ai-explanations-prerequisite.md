@@ -41,7 +41,7 @@ Because foreign-language delivery of technical content significantly reduces con
 
 ## Claims
 
-- [English-delivered AI explanations impose a double cognitive burden: foreign-language content significantly reduced learning outcomes versus native-language instruction in controlled higher-education studies](../claims/double-burden-language-of-ai-instruction.md) [+M]
+- [Content taught only in a foreign language produced lower learning outcomes than native-language or bilingual instruction in two studies, which a preprint extends by argument to English-only AI tutors](../claims/double-burden-language-of-ai-instruction.md) [+M]
 
 ## Related Strategies
 - 

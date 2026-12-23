@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teaching resources used within the flipped classroom years do not affect average grades, except for the year with reduced technology access
-description: Teaching resources used within the flipped classroom years do not affect average grades, except for the year with reduced technology access
+title: "Average grades did not differ significantly between most flipped classroom years despite changing teaching resources, except between 2017/2018 and 2018/2019, when access to a technology classroom changed"
+description: "Average grades did not differ significantly between most flipped classroom years despite changing teaching resources, except between 2017/2018 and 2018/2019, when access to a technology classroom changed"
 id: flipped-resources-no-effect-except-technology-classroom-year
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Teaching resources used within the flipped classroom years do not affect average grades, except for the year with reduced technology access
+# Average grades did not differ significantly between most flipped classroom years despite changing teaching resources, except between 2017/2018 and 2018/2019, when access to a technology classroom changed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Kruskal-Wallis test across the five flipped classroom years was significant (p < .002), but post-hoc comparisons show no significant year-to-year differences except 2017/2018 to 2018/2019, when a fully equipped technology classroom was unavailable. [→ Torres-Martín 2022](#torres-martin-2022)
+`q3 i?` Kruskal-Wallis test across the five flipped classroom years was significant (p < .002), but post-hoc comparisons show no significant year-to-year differences except 2017/2018 to 2018/2019, when a technology classroom was only occasionally available. [→ Torres-Martín 2022](#torres-martin-2022)
 
 ## Evidence
 

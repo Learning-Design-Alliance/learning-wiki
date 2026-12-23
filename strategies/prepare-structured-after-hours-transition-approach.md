@@ -45,4 +45,4 @@ The issue lists a Show and Tell article titled "Are You PREPAREd? A Structured A
 -
 
 ## Key Sources
-- Articles, Volume 15, Issue 1, medical education journal issue. (2026). https://scholar.google.com
+- Baten, Pool, Lammerts, Rovers, Fluit, & de Graaf. (2026). Are You PREPAREd? A Structured Approach to Support Safe and Confident Transitions to After-Hours Care. *Perspectives on Medical Education, 15*(1), 1050–1057. [doi:10.5334/pme.2504](https://doi.org/10.5334/pme.2504)

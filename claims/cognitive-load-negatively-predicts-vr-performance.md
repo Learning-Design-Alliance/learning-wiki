@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In VR labs, cognitive load negatively predicts academic performance: performance improves as cognitive load decreases"
-description: "In VR labs, cognitive load negatively predicts academic performance: performance improves as cognitive load decreases"
+title: "In VR labs, students reporting higher cognitive load had lower academic performance (r = −0.41)"
+description: "In VR labs, students reporting higher cognitive load had lower academic performance (r = −0.41)"
 id: cognitive-load-negatively-predicts-vr-performance
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     title: "Pingping Wen, Fei Lu, Ahmad Zamzuri Mohamad Ali. (2024). Using attentional guidance methods in virtual reality laboratories reduces students' cognitive load and improves their academic performance. Virtual Reality 28:110. https://doi.org/10.1007/s10055-024-01012-0"
     author: Pingping Wen, Fei Lu, Ahmad Zamzuri Mohamad Ali
     q: 2
-    i: 3
+    i: 2
     kind: causal
     rigour: 2
 ---
 
-# In VR labs, cognitive load negatively predicts academic performance: performance improves as cognitive load decreases
+# In VR labs, students reporting higher cognitive load had lower academic performance (r = −0.41)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Pingping Wen 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
-`q2 i3` Cognitive load correlated negatively with academic performance (r = −0.41) and significantly predicted it in linear regression (β = −0.41, R² = 0.17). [→ Pingping Wen 2024](#pingping-wen-2024)
+`q2 i2` Cognitive load correlated negatively with academic performance (r = −0.41) and significantly predicted it in linear regression (β = −0.41, R² = 0.17). [→ Pingping Wen 2024](#pingping-wen-2024)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Pingping Wen, Fei Lu, Ahmad Zamzuri Mohamad Ali. (2024). Using attentional guidance methods in virtual reality laboratories reduces students' cognitive load and improves their academic performance. Virtual Reality 28:110. https://doi.org/10.1007/s10055-024-01012-0
 
-`q2 · i3` · `causal · r2`
+`q2 · i2` · `causal · r2`
 
 Linear regression and Pearson correlation on the pooled 80-student quasi-experiment data. The article reports "the regression coefficient of cognitive load was β = − 0.41 (p < 0.05)" and an R² of 0.17, with the Durbin–Watson statistic d = 2.17.
 

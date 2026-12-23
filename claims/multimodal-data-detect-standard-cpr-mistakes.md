@@ -50,4 +50,3 @@ A quantitative observational study with 11 medical students performing 22 two-mi
 - [Models trained on pooled data generalised across learners because CPR is standardised, but only while the experimental setup remains unchanged](generalisation-across-learners-requires-unchanged-setup.md) — related
 - [Individual participants made only one type of mistake per indicator, so data from multiple participants is needed to cover the full range of mistakes](individual-mistake-distribution-not-representative.md) — related
 - [Multimodal data can detect additional CPR training mistakes not tracked by commercial manikins — locked arms and incorrect body weight — with over 93% accuracy](multimodal-detect-additional-cpr-mistakes.md) — related
-- An expert dataset of 4803 annotated chest compressions from 10 experts was collected and downsampled to 3434 samples to train the mistake-detection models — related

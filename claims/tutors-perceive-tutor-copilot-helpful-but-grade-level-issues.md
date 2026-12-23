@@ -48,7 +48,7 @@ Rose E. Wang, Ana T. Ribeiro, Carly D. Robinson, Susanna Loeb, and Dora Demszky.
 
 `q1 · i?` · `causal · r3`
 
-Qualitative interviews with approximately 20 treatment tutors conducted a week after the study concluded, exploring usage and how use evolved over time. The article reports themes, including usefulness for explaining difficult topics such as differentiating mean and median. No effect size applies.
+Qualitative interviews with 18 treatment tutors conducted a week after the study concluded, exploring usage and how use evolved over time. The article reports themes, including usefulness for explaining difficult topics such as differentiating mean and median. No effect size applies.
 
 > "Tutors generally found Tutor CoPilot helpful, particularly for its ability to provide well-phrased explanations and break down complex concepts on the spot."
 

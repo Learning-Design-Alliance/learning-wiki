@@ -42,8 +42,7 @@ Welch ANOVA on shooting change scores in the four-group RCT, printing effect siz
 > "Significant group effects were observed for ΔSST [F(3, 76) = 54.588, p < 0.001, ηp 2 = 0.685], ΔPST [F(3, 76) = 35.523, p <0.001, ηp 2 = 0.585], ΔTST [F(3, 76) = 26.528, p <0.001, ηp 2 = 0.518]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is internally inconsistent: LF/HF is printed as two to three times the ratio of the printed LF and HF means (CT post-test 31.83 against 1646.86/168.63, about 9.8; RFB 23.47 against about 9.4), so the HRV ratio results cannot be right as printed; the shooting results are unaffected.
 
 ## Related Claims
-- [In the routine-instruction control group, total shooting score rose slightly but significantly from pre-test to post-test, while static, rapid, and tactical scores showed no significant pre–post change](control-group-no-task-specific-shooting-gains.md) — related
 - [CT outperformed single-modality training on static shooting and over MT on rapid shooting, but its advantage over RFB and MT was only a non-significant trend in tactical shooting](ct-advantage-task-dependent-pairwise.md) — a narrower finding that bears on this claim

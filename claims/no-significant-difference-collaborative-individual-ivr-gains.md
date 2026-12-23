@@ -46,7 +46,7 @@ Gain Score Approach with Mann–Whitney U comparison of the two experimental gro
 
 
 ## Related Claims
-- [Collaborative iVR learning produces significantly higher use of cognitive resources than individual iVR learning](collaborative-ivr-higher-use-of-cognitive-resources.md) — related
-- [Collaborative learning of geography in immersive virtual reality significantly increases test score but not solving speed](collaborative-ivr-learning-increases-score-not-speed.md) — related
+- [Students learning collaboratively in iVR reported higher use of cognitive resources than students learning individually in iVR](collaborative-ivr-higher-use-of-cognitive-resources.md) — related
+- [In students who learned geography collaboratively in immersive virtual reality, test scores rose from pre-test to post-test but solving speed did not change significantly](collaborative-ivr-learning-increases-score-not-speed.md) — related
 - [Individual learning of geography in immersive virtual reality: hypsography test score and solving speed rose from pre-test to post-test in one uncontrolled pre-post study](individual-ivr-learning-increases-geo-score-and-speed.md) — related
 - [Collaborative and individual iVR learning show no statistically significant difference in performance motivation (flow)](no-motivation-difference-collaborative-individual-ivr.md) — related

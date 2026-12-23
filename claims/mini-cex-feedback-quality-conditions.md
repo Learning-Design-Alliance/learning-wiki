@@ -66,6 +66,5 @@ Subtheme of feedback within the perceived-outcome theme. The article contrasts t
 ## Related Claims
 - [The supervisor co-regulates all phases of the trainee's SRL cycle, with the perceived supervisor relationship impacting goals chosen, discomfort during performance and receptivity to feedback](supervisor-co-regulation-all-srl-phases.md) — related
 - [For some students, AI-generated feedback reduces the perceived personal risk of exposing weaknesses, functioning as a psychologically safe space for feedback seeking](ai-feedback-reduces-perceived-personal-risk.md) — related
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [Students perceive debriefing as meaningful when it is linked to simulation learning objectives and allows comparison of performance with outcomes](debriefing-linked-to-learning-outcomes-meaningful.md) — related
 - [Trainees perceive the mini-CEX as a cyclical process of goal setting, task translation and perceived outcome that maps onto the three SRL phases and is influenced throughout by supervisor co-regulation](mini-cex-srl-cyclical-four-themes.md) — a broader claim this one bears on

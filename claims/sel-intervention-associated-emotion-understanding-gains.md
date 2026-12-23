@@ -64,8 +64,7 @@ Authors' stated limitation of the same quasi-experimental design: with "the abse
 
 
 ## Related Claims
-- [In Early Childhood Education, the intervention produced moderate-to-large gains in emotion matching and labeling, with large effects for School B in emotional-situation knowledge](emt-gains-early-childhood.md) — possibly the same claim (merge candidate)
+- [In Early Childhood classrooms, emotion matching and labeling scores rose over a seven-month SEL intervention, by small-to-moderate amounts in one school and mostly moderate-to-large amounts in the other, with no control group](emt-gains-early-childhood.md) — possibly the same claim (merge candidate)
 - [Primary-stage gains concentrated in the Mental and Reflective TEC dimensions for School B, with a ceiling effect limiting External-dimension improvement](tec-dimension-gains-primary.md) — a narrower finding that bears on this claim
-- [Universal school-based SEL programs produce statistically significant positive effects on social-emotional and related outcomes, per two comprehensive meta-analyses](sel-meta-analyses-significant-positive-effects.md) — a broader claim this one bears on
+- [Students in universal school-based SEL programs had significantly better social-emotional and related outcomes than non-participants, per two comprehensive meta-analyses that included non-randomised studies](sel-meta-analyses-significant-positive-effects.md) — a broader claim this one bears on
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](sel-programs-improve-behavior-engagement-achievement.md) — a broader claim this one bears on
-- Pretest differences between the two schools favored the Venezuelan school, limiting direct cross-context comparison — related

@@ -45,7 +45,6 @@ Mutual information analysis in Table VII reports threshold values and chi-square
 
 
 ## Related Claims
-- Mutual information optimization yields predictability thresholds for each centrality measure, verified significant by chi-square test — possibly the same claim (merge candidate)
 - [Higher indegree, outdegree, and closeness at the end of a first-semester Modeling Instruction course predict enrolling in the second MI course](centrality-predicts-mi-persistence.md) — related
 - [Final grade adds predictive power beyond centrality for outdegree and closeness, but indegree no longer predicts persistence once grade is accounted for](grade-moderates-indegree-persistence-link.md) — related
 - [Higher degree, indegree and closeness centrality at the end of a first-semester mechanics Modeling Instruction course correlate with persistence in any second-semester physics](centrality-degree-closeness-persistence-physics.md) — related

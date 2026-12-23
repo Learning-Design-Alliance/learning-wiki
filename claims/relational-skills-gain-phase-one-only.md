@@ -48,7 +48,7 @@ Phase Two repeated-measures analysis of B-LRI:mini scores at T1, T2, T3. "the ma
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Holistic care competence scores rose from pre-test to post-test across all four dimensions in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — related
+- [Higher baseline self-rated therapeutic relationship skills predicted slightly larger self-reported gains in holistic care competence in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — related
 - [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — a broader claim this one bears on
 - [Healthcare professionals rated their holistic care competence and therapeutic relationship skills higher after four hours of online dialogic seminars than before (N = 337)](phase-one-dialogic-seminars-gains-holistic-competence.md) — related
 - [Self-rated therapeutic relationship skills rose after online seminars, with no further significant rise after a simulation workshop](therapeutic-relationship-skills-phase-one-limited-gains.md) — possibly the same claim (merge candidate)

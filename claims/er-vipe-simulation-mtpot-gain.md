@@ -46,9 +46,8 @@ Quasi-experimental simulation evaluation of 15 interprofessional teams (60 parti
 
 
 ## Related Claims
-- [Simulation baseline mTPOT scores were higher than real-world workplace baselines, giving pharmacists more room to improve in the ED](er-vipe-baseline-simulation-vs-workplace.md) — related
 - [In the real ED workplace, interprofessional performance scores showed a small but significant rise from pre-test to post-test 10 days to 2 months after ER-VIPE in one single-group pre-post study, with communication showing the greatest gain](er-vipe-ed-workplace-mtpot-gain.md) — related
-- [ER-VIPE increases near-miss prescription error reporting in the ED without significantly reducing harmful medication errors](er-vipe-near-miss-reporting-increase.md) — related
+- [Near-miss prescription error reports in one emergency department rose from 0.8% to 1.1% of visits after ER-VIPE training, with no significant change in harmful medication errors](er-vipe-near-miss-reporting-increase.md) — related
 - [Simulation-based interprofessional education combining medical movies, MOOCs, 3D simulation, and co-debriefing significantly improves TeamSTEPPS team performance versus 3D simulation without preparation or debriefing](multimodal-simbie-codebriefing-improves-teamstepps-performance.md) — a broader claim this one bears on
 - [VR-based and 3D computer-based SimBIE formats produce statistically equivalent TeamSTEPPS performance gains](vr-versus-computer-simbie-equivalent-team-performance.md) — related
 - [Teams score best in situation monitoring and worst in mutual support, with profession-specific strengths across TeamSTEPPS domains](teamstepps-domain-strengths-by-profession.md) — related

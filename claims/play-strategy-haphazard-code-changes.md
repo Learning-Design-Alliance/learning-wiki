@@ -66,6 +66,5 @@ Authors' classification of the observed actions during the resolution of the bug
 ## Related Claims
 - [During bug recognition, the P3 group attributed unexpected simulation output to their understanding of Python rather than to their understanding of physics](bug-recognition-blame-python-not-physics.md) — related
 - [The authors argue that the computational nature of P3 tasks — translating physics into code that must logically flow plus immediate visual display — produced learning opportunities that might otherwise have been missed in an analytic task](computational-translation-affords-learning-opportunities.md) — a broader claim this one bears on
-- Physics debugging in P3 is bounded by two phases, bug recognition and bug resolution, identified around (60 ± 5) minutes into the group's problem — related
 - [Physics-debugging groups in P3 exhibit a unique group interaction afforded by the practices specific to computational physics, namely problem debugging](physics-debugging-unique-group-interaction-p3.md) — a broader claim this one bears on
 - [In the physics-debugging phase, the P3 group used a more strategic strategy, self-consistency: confirming individual fundamental physics principles, the links between them, and the corresponding lines of code](self-consistency-strategy-physics-debugging.md) — reports the opposite

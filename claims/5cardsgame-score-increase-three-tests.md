@@ -47,4 +47,4 @@ Pre-experimental interrupted time-series study of 36 surgical technologist stude
 ## Related Claims
 - [Anesthesiology residents' anesthetic-drug knowledge scores rose significantly from pretest to posttest around a card-game session, in a single-group study with no control group](card-game-improves-anesthesiology-resident-pharmacology-knowledge.md) — a broader claim this one bears on
 - [Surgical technology students' cognitive function scores in the scrub technologist role rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled pre-post study](cabg-puzzle-game-improved-cognitive-function.md) — related
-- [Playing the CABG surgery puzzle game significantly improved surgical technology students' knowledge of CABG surgery stages and instruments](cabg-puzzle-game-improved-knowledge.md) — related
+- [Surgical technology students' knowledge scores on CABG surgery stages and instruments rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled study](cabg-puzzle-game-improved-knowledge.md) — related

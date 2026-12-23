@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "TBL develops more students' learning enthusiasm than LBL according to student questionnaires"
-description: "TBL develops more students' learning enthusiasm than LBL according to student questionnaires"
+title: "More TBL than LBL students report that their pedagogy greatly developed their learning enthusiasm"
+description: "More TBL than LBL students report that their pedagogy greatly developed their learning enthusiasm"
 id: tbl-increases-learning-enthusiasm-questionnaires
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# TBL develops more students' learning enthusiasm than LBL according to student questionnaires
+# More TBL than LBL students report that their pedagogy greatly developed their learning enthusiasm
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
@@ -42,10 +42,10 @@ Meta-analysis of four studies involving 567 participants (288 receiving TBL) usi
 > "the results from questionnaires indicated that the introduction of TBL pedagogy developed more students' learning enthusiasm (the ratio of students thinking the pedagogy method had great influence on developing learning enthusiasm: 95.49% in TBL group vs 64.87% in LBL group, RR = 1.38 with 95% CI [1.13,1.69], p < 0.0001, I2 = 83%)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed p values do not fit their confidence intervals (e.g. SMD = 4.37, 95% CI [1.33, 7.40] is given p < 0.00001 but implies about .005; RR = 1.45 [1.04, 2.02] is given p < 0.0001 but implies about .03); the results stay significant.
 
 ## Related Claims
-- [TBL develops more students' self-study ability than LBL according to student questionnaires](tbl-increases-self-study-ability-questionnaires.md) — related
-- [TBL enhances students' communication skills more than LBL according to student questionnaires](tbl-enhances-communication-skills-questionnaires.md) — related
+- [More TBL than LBL students report that their pedagogy greatly developed their self-study ability](tbl-increases-self-study-ability-questionnaires.md) — related
+- [More TBL than LBL students report that their pedagogy greatly enhanced their communication skills](tbl-enhances-communication-skills-questionnaires.md) — related
 - [More TBL than LBL students report that their pedagogy greatly developed their thinking ability, though with high heterogeneity driven by one study](tbl-increases-thinking-ability-questionnaires.md) — related
 - [More PBL than LBL students report satisfaction with improved thinking ability (RR = 1.42)](pbl-satisfaction-thinking-ability.md) — related

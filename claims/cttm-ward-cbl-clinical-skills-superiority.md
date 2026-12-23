@@ -62,7 +62,7 @@ Same three-group comparison; the article reports "no statistically significant d
 > "There was no statistically significant difference in the clinical skills scores between experimental group 1 and the control group (P > 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed F values (7.62, 9.18, 8.36) do not match the printed means and SDs with n = 30 per group, which give F of roughly 30 or more; the year of the cohort is also given as both 2020 and 2023.
 
 ## Related Claims
 - [Online PBL combined with lectures (experimental group 1) and the full combined mode (experimental group 2) both scored higher than lecture-only teaching on the theoretical exam, with no significant difference between the two experimental groups](online-pbl-plus-lbl-theoretical-exam-gains.md) — related

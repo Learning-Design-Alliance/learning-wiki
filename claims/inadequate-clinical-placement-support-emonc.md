@@ -45,7 +45,7 @@ sources:
 ## Subclaims
 `q2 i?` Students reported largely observing emergency obstetric care rather than participating in care during placements. [→ Shikuku DN 2024](#shikuku-dn-2024)
 `q2 i?` Lower-level/basic EmONC facilities away from the training region were used as clinical placement sites. [→ Shikuku DN 2024 (2)](#shikuku-dn-2024-2)
-`q2 i?` EmONC-trained hospital midwives supported students so that clinical practice was consistent with classroom teaching. [→ Shikuku DN 2024 (3)](#shikuku-dn-2024-3)
+`q2 i?` In some hospitals EmONC-trained midwives supported students so that clinical practice was consistent with classroom teaching; in others students met outdated practices from untrained staff. [→ Shikuku DN 2024 (3)](#shikuku-dn-2024-3)
 
 ## Evidence
 
@@ -83,7 +83,6 @@ Educator focus group discussion in the thematic analysis. An educator described 
 
 
 ## Related Claims
-- Educators, mentors and students viewed the EmONC-enhanced pre-service curriculum as relevant and valuable for improving midwifery practice — related
 - [Reduced curriculum duration constrained EmONC delivery, with colleges adopting blocked EmONC weeks or topic-integrated skills teaching](emonc-delivery-time-constraints-kenya.md) — related
 - [Collaboration between colleges and hospital staff promoted effective training and learning](school-hospital-collaboration-emonc-training.md) — related
 - [High-fidelity simulation serves as an alternative learning environment for male nursing students with limited hospital access and prepares them for real-world clinical practice](hfs-alternative-learning-environment-limited-clinical-access.md) — related

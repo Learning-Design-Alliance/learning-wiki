@@ -47,8 +47,6 @@ Descriptive results on the two four-point Likert attitude items: "87% of medical
 
 ## Related Claims
 - [Medical students report high overall satisfaction with an interprofessional simulation-based learning module](ipe-module-high-student-satisfaction.md) — related
-- Moderation, atmosphere and student involvement were the most highly rated aspects of the interprofessional module — related
 - [Interest in interprofessionalism significantly predicts satisfaction with learning outcomes in theory and practice](interest-predicts-learning-outcome-satisfaction.md) — related
 - [Most participants reported perceived competency gains in interprofessional collaboration, communication, teamwork and empathy, and professional knowledge and skills](mcleims-perceived-competency-gains.md) — related
-- Dietetic supervised practice directors most frequently rate 'perform effectively in an interprofessional team' and 'discuss obesity in a non-judgmental manner' as very important competencies — related
 - [Perceived importance of interprofessional communication education does not change significantly after training](ipe-importance-attitude-not-significant.md) — related

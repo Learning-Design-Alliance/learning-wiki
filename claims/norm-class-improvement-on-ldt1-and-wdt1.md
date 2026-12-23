@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2011
 sources:
-  - id: improving-word-reading-speed-individual-differences-interact-with-a-training-focus-on-successes-or-failures-2011
-    resource: "https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures"
-    title: "Improving word reading speed: individual differences interact with a training focus on successes or failures. (2011). https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures"
-    author: "Improving word reading speed: individual differences interact with a training focus on successes or failures"
+  - id: steenbeek-planting-et-al-2011
+    resource: "https://doi.org/10.1007/s11145-011-9342-7"
+    title: "Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R. (2011). Improving word reading speed: individual differences interact with a training focus on successes or failures. *Reading and Writing, 25*(9), 2061-2089. [doi:10.1007/s11145-011-9342-7](https://doi.org/10.1007/s11145-011-9342-7)"
+    author: "Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R."
     q: 3
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Compared to age norms, children scored in a higher norm class at posttest on LDT1 and WDT1 (Wilcoxon Signed Ranks Tests). [→ Improving word reading speed: individual differences interact with a training focus on successes or failures 2011](#improving-word-reading-speed-individual-differences-interact-with-a-training-focus-on-successes-or-failures-2011)
+`q3 i?` Compared to age norms, children scored in a higher norm class at posttest on LDT1 and WDT1 (Wilcoxon Signed Ranks Tests). [→ Steenbeek-Planting et al. 2011](#steenbeek-planting-et-al-2011)
 
 ## Evidence
 
-### Improving word reading speed: individual differences interact with a training focus on successes or failures 2011
+### Steenbeek-Planting et al. 2011
 
-Improving word reading speed: individual differences interact with a training focus on successes or failures. (2011). https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures
+Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R. (2011). Improving word reading speed: individual differences interact with a training focus on successes or failures. *Reading and Writing, 25*(9), 2061-2089. [doi:10.1007/s11145-011-9342-7](https://doi.org/10.1007/s11145-011-9342-7)
 
 `q3 · i?` · `causal · r2`
 
@@ -46,6 +46,5 @@ Secondary analysis comparing pre- and posttest scores of the training groups to 
 
 ## Related Claims
 - [Within the study group, social adaptation and skills scores improved significantly from pretest to posttest with no negative-rank changes](peaceful-life-skills-within-group-gains.md) — related
-- The control group showed no meaningful pretest-to-posttest change in creativity scores — related
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](giblei-within-group-sps-gain-wilcoxon.md) — related
 - [Reading speed of poor readers improved from pretest to posttest after the flashcard training](reading-speed-improved-pre-to-posttest-flashcard-training.md) — related

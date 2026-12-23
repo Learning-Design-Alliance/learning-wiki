@@ -52,7 +52,6 @@ Comparison of cumulative STEM GPA from institutional records for students who dr
 - [Among students who persisted and earned STEM degrees, women earned only slightly higher grades than men, with small effect sizes.](persisting-women-only-slightly-higher-grades-than-men.md) — related
 - [Women who drop STEM majors earn statistically significantly higher STEM GPAs than men who drop the same majors](women-drop-stem-majors-higher-gpa-than-men-who-drop.md) — related
 - [Among physics majors, men earn higher grades than women only in introductory physics courses, with small-to-medium effect sizes](gender-gap-only-introductory-physics-grades.md) — related
-- GPA differences between degree-earners and major-droppers vary by major cluster, from roughly 0.6 grade points in the first STEM cluster to roughly 0.2 in the second — related
 - [Women who drop the first cluster of STEM majors earn significantly lower grades than men who persist, while women who drop the second cluster earn the same grades as men who persist](women-drop-cluster1-grades-midway-men-drop-persist.md) — related
 - [Women earn higher grades than men in foundational mathematics, engineering, and chemistry courses, while men earn higher grades only in the two introductory physics courses](grade-gender-differences-vary-by-discipline.md) — related
 - [Engineering students reported medium-high rather than strong physics identity (mean 3.8 on 0-6), varying by major from 3.54 to 4.43](engineering-students-medium-high-physics-identity-by-major.md) — related

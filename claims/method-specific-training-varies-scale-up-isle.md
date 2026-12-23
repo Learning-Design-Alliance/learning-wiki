@@ -65,7 +65,5 @@ Interview coding of method-specific training for the five ISLE users (Fig. 3b). 
 
 ## Related Claims
 - [All interviewed implementers received at least one form of implementation support, with community support and instructor agency the most commonly reported across methods](implementation-supports-community-and-agency-most-common.md) — related
-- All interviewed named-method implementers received training on both evidence-based instructional practices generally and their named method specifically — related
 - [Instructors first learn about named active learning methods most often through direct engagement and professional development, with the dominant avenue differing by method](initial-exposure-pathways-vary-by-method.md) — a broader claim this one bears on
 - [Instructor values play a crucial role in the decision to implement a named method across all four methods, but SCALE-UP is the only method where institutional factors were the most salient reason](instructor-values-drive-method-adoption-except-scale-up.md) — related
-- Introductory physics instructors who implement named active learning methods are all engaged with the DBER community, and about half are DBER researchers themselves — related

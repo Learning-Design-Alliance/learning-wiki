@@ -47,10 +47,10 @@ Independent-samples t-tests compared post-test scores of two intact first-year h
 
 ## Related Claims
 - [Within the Sport Education Model group, skills, sport motivation, and social adaptation all improved significantly from pretest to posttest](sem-within-group-gains-all-outcomes.md) — related
-- [After game-based tennis teaching, the experimental group showed significantly better motivation evaluation variables than the control group, with active input (introjected regulation) most significant](sports-gamification-eg-motivation-better-than-cg.md) — related
-- [Within the traditionally taught control group, only forehand and backhand drives improved significantly; serve and footwork did not change significantly](cg-skills-prepost-selective-improvement.md) — related
+- [After game-based tennis teaching, the experimental group reported higher motivation than the control group on a questionnaire, most clearly for active input (introjected regulation)](sports-gamification-eg-motivation-better-than-cg.md) — related
+- [In the traditionally taught control group, forehand and backhand drive scores rose significantly over the course, while serve and footwork were reported as not changing significantly](cg-skills-prepost-selective-improvement.md) — related
 - [The Sport Education Model group obtained significantly higher total social adaptation scores than the control group](sem-social-adaptation-total-score-advantage.md) — related
-- [After the intervention, the experimental group significantly outperformed the control group on tennis skill tests, with the forehand and backhand drive differences most significant](sports-gamification-better-tennis-skills.md) — related
+- [After a term of tennis classes, the game-based group scored significantly higher than the control group on forehand drive, backhand drive and footwork, but lower on serve](sports-gamification-better-tennis-skills.md) — related
 - [The traditionally taught control group showed only modest pre-post improvements with generally small effect sizes](control-group-modest-gains-small-effects.md) — related
-- [Within the game-based group, all tested tennis skills improved significantly from pre- to post-test, with forehand and backhand drives very significant](eg-skills-prepost-improvement.md) — related
+- [In the game-based group, footwork and forehand and backhand drive scores rose significantly from pre- to post-test, while serve scores fell](eg-skills-prepost-improvement.md) — related
 - [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related

@@ -46,5 +46,5 @@ Multiple linear regression on post-intervention data (N = 59); the quoted fragme
 
 
 ## Related Claims
-- [The metacognitively guided unit improves students' constructive hope toward climate action more than traditional instruction](metacognitive-unit-constructive-hope-gains.md) — related
-- [A metacognitively guided food–climate unit improves ninth-grade students' sustainable food literacy knowledge more than traditional instruction](metacognitive-guidance-unit-sfl-knowledge-gains.md) — related
+- [Students' self-reported constructive hope about climate rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally](metacognitive-unit-constructive-hope-gains.md) — related
+- [A ninth-grade class taught a metacognitively guided food–climate unit gained more in sustainable food literacy knowledge than a class taught the same content traditionally](metacognitive-guidance-unit-sfl-knowledge-gains.md) — related

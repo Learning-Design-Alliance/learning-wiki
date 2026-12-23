@@ -45,6 +45,5 @@ Multiple linear regression in the Results section exploring factors influencing 
 
 
 ## Related Claims
-- Examiner characteristics relate to workload: male gender and longer preparation time increase it, while multiple specialties and another diploma are associated with lower task load — related
 - [A smaller proportion of hybrid-format examiners reported very high workload (TLX ≥ 80) compared with the other formats](hybrid-format-lower-very-high-workload-proportion.md) — possibly the same claim (merge candidate)
 - [EDAIC Part 2 examiners experience high perceived workload (mean NASA TLX 59.61 ± 14.13), with the online format scoring higher than hybrid but comparable to face-to-face](edaic-soe-high-examiner-workload-format-comparison.md) — related

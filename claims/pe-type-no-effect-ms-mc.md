@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PE intervention type did not significantly affect motor skill or motor cognition outcomes
-description: PE intervention type did not significantly affect motor skill or motor cognition outcomes
+title: "PE program type did not significantly affect motor skill, and results for motor cognition were mixed"
+description: "PE program type did not significantly affect motor skill, and results for motor cognition were mixed"
 id: pe-type-no-effect-ms-mc
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# PE intervention type did not significantly affect motor skill or motor cognition outcomes
+# PE program type did not significantly affect motor skill, and results for motor cognition were mixed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
@@ -32,7 +32,7 @@ sources:
 
 ## Subclaims
 `q2 i?` The main effect of intervention group on motor skill was not significant. [→ Zhang X 2026](#zhang-x-2026)
-`q2 i?` The main effect of intervention group on motor cognition was not significant. [→ Zhang X 2026 (2)](#zhang-x-2026-2)
+`q2 i?` The main effect of intervention group on motor cognition was not significant in the ANCOVA, but a separate post-test comparison favored the sports skill group over the fitness group (F = 3.10, p = 0.05, η2 = 0.10). [→ Zhang X 2026 (2)](#zhang-x-2026-2)
 
 ## Evidence
 
@@ -52,7 +52,7 @@ Zhang X, Fan R, Han X and Wu Z (2026) Comparative effects of physical education 
 
 `q2 · i?` · `causal · r1`
 
-In the motor cognition ANCOVA, "The main effect of group was also not significant (p > 0.05)", with no gender or interaction effects reported. No effect size was printed for this null finding.
+In the motor cognition ANCOVA, "The main effect of group was also not significant (p > 0.05)", with no gender or interaction effects reported. No effect size was printed for this null finding. Table 3 and the abstract instead report higher motor cognition in the sports skill group than in the fitness group.
 
 > "The main effect of group was also not significant (p > 0.05)."
 

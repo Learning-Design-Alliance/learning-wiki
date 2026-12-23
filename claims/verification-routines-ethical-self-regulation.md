@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Experimental-group students detected AI errors and enacted verification and ethical self-regulation as routine practices
-description: Experimental-group students detected AI errors and enacted verification and ethical self-regulation as routine practices
+title: "Experimental-group students reported detecting AI errors, checking AI claims against other sources and setting ethical limits on their AI use"
+description: "Experimental-group students reported detecting AI errors, checking AI claims against other sources and setting ethical limits on their AI use"
 id: verification-routines-ethical-self-regulation
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: alshehri-oao-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1830103"
@@ -29,15 +28,15 @@ sources:
     rigour: "?"
 ---
 
-# Experimental-group students detected AI errors and enacted verification and ethical self-regulation as routine practices
+# Experimental-group students reported detecting AI errors, checking AI claims against other sources and setting ethical limits on their AI use
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Alshehri OAO 2026: no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q1 i?` Students recognized hallucinated or fabricated AI content and verified AI claims through systematic triangulation with external sources, with verification becoming a habitual practice (Theme 2 in 100% of reflections; Theme 3 in 81%). [→ Alshehri OAO 2026](#alshehri-oao-2026)
+`q1 i?` Students reported recognizing hallucinated or fabricated AI content and verifying AI claims by triangulating with external sources, which the authors read as a habitual practice (Theme 2 in 100% of reflections; Theme 3 in 81%). [→ Alshehri OAO 2026](#alshehri-oao-2026)
 `q1 i?` Students articulated concrete self-regulation strategies for future AI use, including drafting independently first, restricting AI functions, and setting time limits (Theme 4, 100% of reflections). [→ Alshehri OAO 2026 (2)](#alshehri-oao-2026-2)
 
 ## Evidence
@@ -63,7 +62,7 @@ Qualitative thematic analysis of the same reflections (Theme 4, metacognitive re
 > "Looking forward, students outlined specific self-regulation strategies: drafting independently before using AI, restricting AI to defined functions such as grammar checks and vocabulary refinement, setting time limits on AI interaction, and verifying sources immediately rather than near submission."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are implausible, though not impossible: control-group self-ratings changed by M = 0.05 (SD 0.21) on a 20-100 scale over 11 weeks, alpha = 0.99, r = 0.94 between self-rated critical thinking and essay scores; the methods say raters were blind while the limitations say scoring was not blinded.
 
 ## Related Claims
 - [The most frequently cited ethical concerns about GenAI in research were hallucinated facts, fabricated references, and misleading content](hallucinated-facts-fabricated-references-top-concerns.md) — related
@@ -85,5 +84,5 @@ Qualitative thematic analysis of the same reflections (Theme 4, metacognitive re
 - [Students' principal concerns about P-A.I.R. were mismatch between AI solutions and in-class methods, and AI accuracy and trust](pair-ai-alignment-accuracy-concerns.md) — related
 - [Reflective journals show experimental-group students integrated AI routinely into study habits and used it as a metacognitive scaffold](reflective-journals-ai-routine-metacognitive-scaffold.md) — related
 - [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — a broader claim this one bears on
-- [AI use raised ethical dilemmas about empathy and academic integrity while fostering metacognitive reflection through fact-checking](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
+- [Undergraduates using ChatGPT worried about lost human connection and unclear academic-integrity rules, and a few said checking its output made them more critical](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
 - [AI-generated educational content may be imprecise, distorted, or fabricated and should be treated as preliminary drafts requiring verification and refinement](ai-outputs-require-teacher-verification.md) — related

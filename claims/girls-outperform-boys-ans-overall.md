@@ -50,4 +50,3 @@ Independent-samples t-test on the combined dataset (N = 762; 498 girls, 264 boys
 - [Under analytic phonics teaching, boys matched girls in word reading but had inferior spelling and reading comprehension](analytic-phonics-boys-inferior-spelling-comprehension.md) — related
 - [Boys outperformed girls on brace tasks in Experiment 1, with no interaction with alignment or language](gender-differences-brace-tasks-exp1.md) — related
 - [Males show a small overall advantage in mathematics performance (d = 0.083) across studies published 2010–2022](small-overall-male-advantage-mathematics-meta-analysis.md) — reports the opposite
-- Girls outperform boys in academic achievement and executive functioning across all three physical activity groups in this sample — related

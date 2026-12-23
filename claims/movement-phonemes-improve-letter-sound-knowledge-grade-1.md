@@ -67,5 +67,4 @@ Randomized controlled trial with 53 grade 1 children assigned to MOVE (n=24) or 
 - [Fine motor-enriched 'b'/'d' training improved first-grade children's letter recognition accuracy more than non-motor training, immediately and at one-day retention](fine-motor-enriched-letter-recognition-better-than-control.md) — related
 - [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](attendance-predicts-letter-sound-phoneme-blending.md) — related
 - [The study hypothesizes that both movement interventions will outperform the minimal-movement control, and that whole-body movements will induce the largest effects](playmore-hypotheses-whole-body-largest.md) — related
-- The PLAYMORE interventions are founded in embodied learning theory, coupling a specific movement to every letter sound and executing couplings left to right in the reading direction — related
 - [After 9 weeks, the intervention produced small-to-moderate effects on letter knowledge, phoneme awareness and taught vocabulary, but no effect on most language and literacy measures](rali-nine-week-small-effects-foundational-skills.md) — related

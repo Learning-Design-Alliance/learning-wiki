@@ -42,7 +42,7 @@ Analysis across both experiments (Fig 8) compared memory results for inflectiona
 > "Another point worth noting is that the same pattern of results was obtained for inflections and derivations in both Experiments 1 and 2 (see Fig 8). This demonstrates the memory advantage in the base-centric condition extends to both inflectional and derivational words."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives overall Experiment 1 recall as 28.3%, which the three printed condition means (17.6%, 24.2%, 29.0%) cannot average to; no claim uses that figure.
 
 ## Related Claims
 - [The memory advantage of base-centric matrix study extends to low-frequency and novel (zero-frequency) morphologically complex words](base-centric-advantage-extends-novel-words.md) — related

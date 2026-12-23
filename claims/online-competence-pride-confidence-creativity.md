@@ -50,7 +50,7 @@ Synthesis under the competence theme: a participant using Scratch described "It'
 ## Related Claims
 - [A meta-synthesis of 90 qualitative studies across 26 countries identifies adolescents' positive online experiences with digital flourishing](meta-synthesis-90-studies-adolescent-digital-flourishing.md) — a broader claim this one bears on
 - [Online spaces hold distinctive value for underrepresented adolescents for identity expression, supportive peer networks, and friendships](online-spaces-distinctive-value-underrepresented-adolescents.md) — related
-- [Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify](game-jams-develop-4c-skills.md) — related
+- [Adolescents in three game jams reported stronger critical thinking, creativity, communication and collaboration, though the gains are difficult to verify](game-jams-develop-4c-skills.md) — related
 - [Instructors perceive that experiential learning cultivates enjoyment, satisfaction, and self-confidence through peer and community engagement (beauty)](instructors-enjoyment-peer-community-engagement.md) — related
 - [GAI tools enriched student ideation, aesthetic development and confidence in architecture and design education, especially for lower-competency learners](gai-tools-ideation-architecture-design-lower-competency.md) — related
 - [Beyond cognitive gains, the experience increased girls' interest in computing and confidence, and fostered work ethics, perseverance, social development, digital citizenship, and independent learning](e5c-beyond-cognition-themes.md) — related

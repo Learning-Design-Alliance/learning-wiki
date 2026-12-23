@@ -48,6 +48,5 @@ Cohort mediation analysis of 6949 ALSPAC participants with clinic-measured BMI a
 - [In multivariate-adjusted phenotypic models, all measured child/adolescent health conditions except migraine and asthma are associated with poorer GCSE attainment at 16 (ALSPAC cohort)](phenotypic-health-gcse-associations-alspac.md) — related
 - [Genetic instrumental-variable analysis supports a causal negative effect of higher BMI in childhood and adolescence on GCSE attainment and school absence (ALSPAC cohort)](bmi-causal-effect-educational-attainment-mr.md) — related
 - [School absence mediates health–attainment associations, least for ADHD (7.1%) and most for migraine (72.0%) and BMI (39.9%) (ALSPAC cohort)](school-absence-mediation-health-attainment.md) — related
-- Two-sample Mendelian randomization in independent adult samples supports negative effects of BMI (and, secondarily, asthma) on years of schooling, with little evidence for migraine — related
 - [Externalizing behaviours mediate part of the BMI–attainment association in females, with weaker, inconclusive evidence in males](externalizing-behaviours-mediate-bmi-attainment.md) — related
 - [Jointly, the four mediators account for 41.9% of the BMI–attainment association in females and 23.3% in males, mostly via externalizing behaviours](joint-mediation-41-9-females-23-3-males.md) — related

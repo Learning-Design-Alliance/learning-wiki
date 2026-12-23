@@ -45,7 +45,6 @@ RSE was measured with Burrows' 14-item L2 Reading Self-Efficacy Survey, Rasch-sc
 
 
 ## Related Claims
-- Groups did not differ in pre-treatment reading amount or RSE — related
 - [Word-target participants were the only group to increase free reading after targets were removed](word-targets-increase-post-treatment-free-reading.md) — related
 - [Prompts increased learners' self-efficacy during learning within the prompted group but did not produce between-group differences at mid-learning or post-learning](prompts-increase-self-efficacy-during-learning.md) — related
 - [Weekly word-targets increased reading amount during treatment more than SSR or verbal encouragement in Japanese EFL learners](word-targets-increase-treatment-reading-amount.md) — related

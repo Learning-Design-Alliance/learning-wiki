@@ -26,7 +26,7 @@ RealTime Physics is a laboratory curriculum and manual developed for introductor
 
 - [Students in RTP labs report a stronger perceived connection between lab experiment concepts and lecture theory than students in traditional labs](../claims/rtp-students-report-lab-lecture-connection.md) [+M]
 - [Taking both ILD and RTP components did not improve the percentage of students successfully completing introductory physics with a C or better](../claims/ild-rtp-no-completion-rate-advantage.md) [-W]
-- [Real-time data collection made the momentum lab substantially more efficient, cutting lab duration from two hours to one](../claims/real-time-data-collection-increases-lab-efficiency.md) [+W]
+- [An observer recorded a momentum lab with real-time data collection lasting one hour, against two hours for the no-technology lab a year earlier](../claims/real-time-data-collection-increases-lab-efficiency.md) [+W]
 
 ## Related Products and Programmes
 -

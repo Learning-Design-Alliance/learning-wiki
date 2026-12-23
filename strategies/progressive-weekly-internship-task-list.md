@@ -38,8 +38,8 @@ The article formulates specific clinical internship objectives and detailed task
 
 ## Claims
 
-- [Learning-style-matched teaching strategies during a 4-week nursing graduation internship significantly improved holistic clinical competence (total score 114.35 ± 13.54 before vs 133.23 ± 20.54 after)](../claims/learning-style-matched-internship-strategies-improve-holistic-clinical-competence.md) [+W]
-- [All four HCAT dimensions improved significantly after the style-matched internship, with leadership and nursing management lowest before the intervention](../claims/hcat-dimensions-improved-after-internship.md) [+W]
+- [Nursing interns' self-rated holistic clinical competence rose over a 4-week internship taught with learning-style-matched strategies (114.35 ± 13.54 before vs 133.23 ± 20.54 after; no comparison group)](../claims/learning-style-matched-internship-strategies-improve-holistic-clinical-competence.md) [+W]
+- [Nursing interns rated themselves higher on all four clinical competence dimensions after a 4-week style-matched internship than before it, with leadership and nursing management lowest at the start](../claims/hcat-dimensions-improved-after-internship.md) [+W]
 
 ## Related Strategies
 

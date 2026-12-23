@@ -48,5 +48,4 @@ The commentary reports this finding from Bennett et al.'s interview study, notin
 ## Related Claims
 - [Instructors engage LLM-generated suggestions as a controllable refinement process](instructors-use-llm-suggestions-as-controllable-refinement.md) — related
 - [Instructors reported that FORAP packaging reduced the initial effort to adopt and adapt PjBL activities, based on anecdotal feedback](forap-packaging-reduced-instructor-adoption-effort.md) — related
-- A limitation of the Bennett et al. study is reliance on self-reported interview data without design artifacts for triangulation — related
 - [Bennett et al.'s qualitative study found university instructors' design process is top-down, breadth-first, iterative, responsive, and reflective](university-instructor-design-process-characteristics.md) — related

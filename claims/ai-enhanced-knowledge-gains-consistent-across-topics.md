@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Knowledge gains from AI-enhanced videos were consistent across all five pediatric surgery topics, with no single topic disproportionately driving the overall effect
-description: Knowledge gains from AI-enhanced videos were consistent across all five pediatric surgery topics, with no single topic disproportionately driving the overall effect
+title: "Viewers of AI-enhanced videos scored higher on knowledge than viewers of standard videos on all five pediatric surgery topics, with no single topic driving the overall difference"
+description: "Viewers of AI-enhanced videos scored higher on knowledge than viewers of standard videos on all five pediatric surgery topics, with no single topic driving the overall difference"
 id: ai-enhanced-knowledge-gains-consistent-across-topics
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Knowledge gains from AI-enhanced videos were consistent across all five pediatric surgery topics, with no single topic disproportionately driving the overall effect
+# Viewers of AI-enhanced videos scored higher on knowledge than viewers of standard videos on all five pediatric surgery topics, with no single topic driving the overall difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -37,13 +37,13 @@ Abdelmohsen, A., Elshehawy, N., Abdel Razek, M., Badawy, R., Sharaf, S., Abdelmo
 
 `q2 · i2` · `causal · r2`
 
-Topic-level subgroup analysis in the quasi-experiment reports significant gains on each of the five topics; the article states "No single topic disproportionately drove overall effect." Each topic used an identical 6–10 minute script across conditions.
+Topic-level subgroup analysis in the quasi-experiment reports significant between-group differences on each of the five topics; the article states "No single topic disproportionately drove overall effect." Each topic used an identical 6–10 minute script across conditions.
 
 > "functional constipation (7.6% points, p < 0.001, d = 0.71), undescended testes (7.3% points, p < 0.001, d = 0.72), bowel management (5.4% points, p = 0.001, d = 0.68), hypospadias (8.7% points, p < 0.001, d = 0.84), and ureteropelvic junction obstruction (7.4% points, p < 0.001, d = 0.78)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The clarity comparison prints t = 11.37, but its means, SDs and group sizes give about 9.5; the CI and d fit the lower value.
 
 ## Related Claims
-- [AI-enhanced videos produced significantly higher short-term knowledge acquisition than standard faculty-recorded videos (7.3 percentage points, d = 0.76)](ai-enhanced-videos-higher-knowledge-acquisition.md) — a broader claim this one bears on
-- [Educational benefits of AI-enhanced videos held across training levels, with no significant interaction between video condition and training level](ai-enhanced-benefits-consistent-across-training-levels.md) — related
+- [Trainees shown AI-enhanced videos scored higher on an immediate knowledge test than trainees shown standard faculty-recorded videos (7.3 percentage points, d = 0.76)](ai-enhanced-videos-higher-knowledge-acquisition.md) — a broader claim this one bears on
+- [Higher clarity ratings and knowledge scores among viewers of AI-enhanced videos held across training levels, with no significant interaction between video condition and training level](ai-enhanced-benefits-consistent-across-training-levels.md) — related

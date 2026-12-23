@@ -17,7 +17,7 @@ sources:
 # Hybrid Trivial-Pursuit/Millionaire game played on a repository of instructor-reviewed student-generated MCQs
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A classroom knowledge game in which teams answer multiple-choice questions drawn from a repository of student-authored, instructor-reviewed MCQs on a Trivial Pursuit board. "The game was played on a Trivial Pursuit board, each color of the spaces in the wheel-like track corresponding to a diﬀerent course chapter." Each MCQ had one correct answer and three distractors, Millionaire-style; teams of two or three competed, with a five-correct-answers-in-a-row limit and a pseudorandom question draw.
@@ -39,7 +39,6 @@ A classroom knowledge game in which teams answer multiple-choice questions drawn
 
 ### Claims
 - [Student Mcq Repository Quality](../claims/student-mcq-repository-quality.md) [+M]
-- [Survey Positive Attitudes Mcq Authoring](../claims/survey-positive-attitudes-mcq-authoring.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

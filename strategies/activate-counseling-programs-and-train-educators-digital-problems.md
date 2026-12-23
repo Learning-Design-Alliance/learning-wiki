@@ -39,8 +39,8 @@ Based on the program's demonstrated effects, the article recommends institutiona
 
 ## Claims
 
-- [A proposed counseling program reduced mind wandering among students of the experimental group compared to the control group at post-test](../claims/counseling-program-reduces-mind-wandering-versus-control.md) [+W]
-- [Digital stress and mental wandering are directly correlated among university students](../claims/direct-correlation-digital-stress-mental-wandering.md) [+W]
+- [University students who took a seven-session counseling program reported significantly less mind wandering at post-test than a control group in a quasi-experiment](../claims/counseling-program-reduces-mind-wandering-versus-control.md) [+W]
+- [Digital stress and self-reported mind wandering were weakly positively correlated among 40 university students selected for high levels of both (r = 0.311)](../claims/direct-correlation-digital-stress-mental-wandering.md) [+W]
 - [Within the experimental group, mind wandering scores decreased significantly from pre-test to post-test after the counseling program](../claims/mind-wandering-decrease-pre-to-post-experimental-group.md) [+W]
 
 ## Related Strategies

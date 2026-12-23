@@ -50,5 +50,4 @@ Observational results across the 17-consultation sample: the authors state "In 1
 
 ## Related Claims
 - [Real-life GP consultations contain 19 identifiable context factors that may explain why GPs score low on generic communication assessment yet perform adequately](19-context-factors-explain-gp-communication-deviation.md) — a broader claim this one bears on
-- All previously identified context factors of GP consultations were observed again in the new sample, spanning doctor-, patient- and consultation-related categories — a broader claim this one bears on
 - [GP-initiated protocol and preventive consultations differ essentially from patient-initiated problem consultations in the communication required](gp-initiated-consultations-differ-in-required-communication.md) — related

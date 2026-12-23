@@ -62,4 +62,4 @@ Randomized controlled trial of 50 residents (n=25 per group) at a single centre.
 - [Both case-based learning and traditional lecture significantly increase residents' knowledge of research integrity, with no significant difference between the two methods](cbl-and-lecture-both-improve-residents-research-integrity-knowledge.md) — reports the opposite
 - [No significant difference among CBL, lecture, and reflection groups in patient safety knowledge after the intervention](no-between-group-knowledge-difference-patient-safety.md) — related
 - [Both intervention groups (interactive and reproductive) outperform a no-intervention control group on the anatomy post-test](intervention-groups-outperform-control-anatomy.md) — related
-- [AI-assisted microlearning produced significantly higher overall student engagement than traditional online instruction in a higher-education multimedia course.](ai-microlearning-overall-engagement.md) — related
+- [Students given AI-assisted microlearning reported higher overall engagement than students given traditional online materials in a higher-education multimedia course](ai-microlearning-overall-engagement.md) — related

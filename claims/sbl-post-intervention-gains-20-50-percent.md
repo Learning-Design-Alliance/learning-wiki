@@ -69,6 +69,5 @@ Quasi-experimental pre/post study of 89 fourth-year nursing students in Turkey u
 - [Simulation-based learning improves practical skill test scores in endocrinology education compared with non-simulation-based learning](sbl-improves-endocrinology-practical-skills.md) — a narrower finding that bears on this claim
 - [The long-term impact of simulation-based learning on knowledge retention and clinical practice remains uncertain](sbl-long-term-retention-uncertain.md) — related
 - [Post-test means favoured the prior knowledge questions group over the control group](prior-knowledge-questions-posttest-means.md) — a narrower finding that bears on this claim
-- Pre-training CPR skills were virtually zero and post-training gain was 92.0%, indicating training was highly effective — a narrower finding that bears on this claim
 - [Students' template-scored problem-solving skills improved over the term, with overall scores rising from 45% to 55%](problem-solving-scores-improved-45-to-55.md) — related
 - [Before-and-after studies of labor and partograph training report significant skill gains, including competency rising from 0% to 77.2% and 0% to 55% in virtual-classroom interventions](partograph-labor-elearning-prepost-competency-gains.md) — a narrower finding that bears on this claim

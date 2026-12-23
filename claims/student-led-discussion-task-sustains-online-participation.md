@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A student-led small-group discussion assessment sustained online participation and produced denser peer interaction than a standard teacher-led discussion board
-description: A student-led small-group discussion assessment sustained online participation and produced denser peer interaction than a standard teacher-led discussion board
+title: "In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board"
+description: "In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board"
 id: student-led-discussion-task-sustains-online-participation
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-12-23
 sources:
   - id: pittaway-2014
     resource: "https://doi.org/10.14221/ajte.2014v39n7.10"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# A student-led small-group discussion assessment sustained online participation and produced denser peer interaction than a standard teacher-led discussion board
+# In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` SNAPP network maps showed the discussion group task produced connections between every individual and exchanges of up to 28 posts, unlike the standard board where interaction converged on teaching staff and few students posted more than twice. [→ Pittaway 2014](#pittaway-2014)
@@ -59,7 +58,6 @@ Observational analysis of SNAPP visualisations of discussion-board interactions 
 - [Danmaku questions elicit rapid co-answering and co-confusion, while discussion-board questions often go unanswered or support multi-round elaboration](co-answering-co-confusion-versus-lonely-confusion.md) — related
 - [Learning happens across formal, non-formal and informal settings, face-to-face and online](formal-non-formal-informal-learning-settings-interplay.md) — a broader claim this one bears on
 - [Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — related
-- Peer-led learning is associated with higher post-secondary cognitive achievement than non-peer-led learning, with a moderate pooled effect of g = 0.36 — related
 - [Gas exchange question scores did not differ between small groups led by study coauthors versus nonauthors (74.7% vs. 75.8%)](no-facilitator-author-effect-on-gas-exchange-scores.md) — related
 - [Moving the activity to an online forum with task-based prompts produced no student-to-student interaction and an assessment-centered discussion](online-forum-implementation-no-interaction-assessment-centered.md) — reports the opposite
 - [The article reports, citing prior work, that asynchronous forums and discussion boards can cause too much interaction, student overload, dissatisfaction, and backwardness](asynchronous-forums-overload-dissatisfaction.md) — related

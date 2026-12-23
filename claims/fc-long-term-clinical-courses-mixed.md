@@ -1,7 +1,7 @@
 ---
 type: claim
-title: FC physiology teaching yields higher scores in diagnostics and internal medicine but not surgery pandect
-description: FC physiology teaching yields higher scores in diagnostics and internal medicine but not surgery pandect
+title: "A class taught physiology with a flipped classroom later scored higher than a lecture-taught class in diagnostics and internal medicine but not in surgery pandect"
+description: "A class taught physiology with a flipped classroom later scored higher than a lecture-taught class in diagnostics and internal medicine but not in surgery pandect"
 id: fc-long-term-clinical-courses-mixed
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# FC physiology teaching yields higher scores in diagnostics and internal medicine but not surgery pandect
+# A class taught physiology with a flipped classroom later scored higher than a lecture-taught class in diagnostics and internal medicine but not in surgery pandect
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -45,6 +45,6 @@ Comparison of final exam scores in three clinical courses in semesters 6 and 7 b
 
 
 ## Related Claims
-- [FC physiology teaching yields higher scores in follow-up basic medical courses (pathophysiology, pathology, pharmacology) one semester later](fc-long-term-basic-courses.md) — related
-- [FC teaching in physiology does not significantly affect performance in other courses conducted in the same semester](fc-no-impact-concurrent-courses.md) — reports the opposite
+- [A class taught physiology with a flipped classroom scored higher than a lecture-taught class in follow-up basic medical courses (pathophysiology, pathology, pharmacology) one semester later](fc-long-term-basic-courses.md) — related
+- [A class taught physiology with a flipped classroom did not differ significantly from a lecture-taught class in other courses taken the same semester](fc-no-impact-concurrent-courses.md) — reports the opposite
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — a broader claim this one bears on

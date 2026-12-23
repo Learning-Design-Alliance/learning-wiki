@@ -51,4 +51,3 @@ Interview study of 26 Dutch primary-school staff. The barriers theme found "a ga
 - [Nearly all respondents said inadequate school time and opportunities for collaboration made cross-sector collaboration more difficult](inadequate-time-and-opportunities-hinder-collaboration.md) — related
 - [Implementing collaborative argumentation is challenged by time constraints, curriculum fit, teacher training, and system-level support](argumentation-implementation-challenges.md) — related
 - [Competing priorities for instructional time (environmental context) was the most salient barrier to teachers' implementation of a supplemental language curriculum](competing-time-priorities-dominant-barrier-language-curriculum.md) — related
-- Pilot-project teacher interviews reported benefits on the learning and social performance of students who helped each other, alongside implementation barriers of low teacher confidence, lack of time, and school demands. — related

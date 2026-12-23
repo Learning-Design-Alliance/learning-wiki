@@ -49,6 +49,5 @@ Correlation analysis of each student's total school days to master the selected 
 - [Students' content-area anxiety is stable across the year, with within- and cross-content-area positive correlations](student-anxiety-stability-correlations.md) — related
 - [Ninth-grade teachers' grade effects are stable across years](teacher-grade-effects-stable-across-years.md) — related
 - [Inter-year stability of children's mathematics achievement increases with age in the ECLS-K, consistent with accumulating stable-factor effects](increasing-math-stability-with-age.md) — related
-- Current and future GPA are highly stable across the college years (r = 0.758) — related
 - [Parents' praise styles were stable across child ages 14-38 months, with person praise declining and other praise increasing](praise-style-stability-toddlerhood.md) — related
 - [Achievement goal endorsement shows high rank-order stability (differential continuity) across a sequence of course exams](achievement-goals-high-differential-continuity.md) — related

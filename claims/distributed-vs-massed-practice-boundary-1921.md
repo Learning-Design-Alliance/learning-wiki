@@ -69,7 +69,6 @@ Conference report of maze-learning experiments with human and animal learners: m
 - [The longer and more difficult the motor problem, the more advisable it is to break it into units and learn both the units and their connections under massed conditions](difficult-problems-part-method-massed.md) — related
 - [The massed-versus-distributed question is tied to the whole-versus-part question: the hard problem remains hard unless learned in parts under massed conditions](massed-distribution-tied-to-whole-part.md) — related
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — related
-- Animal neuroscience studies show spaced stimulation produces greater long-term potentiation than massed stimulation — related
 - [Learning can occur while acquisition performance shows no gains, as demonstrated by latent-learning experiments in rats and humans](latent-learning-without-performance.md) — related
 - [In Experiment 1, spaced practice led to higher working memory test scores and higher fraction-addition post-test scores than massed practice](exp1-spaced-beats-massed-wm-and-posttest.md) — related
 - [In Experiment 2, spaced practice produced more correctly classified equations and higher post-test scores than massed practice, but no significant difference in memorized digits](exp2-spacing-effect-equations-posttest-null-digits.md) — related

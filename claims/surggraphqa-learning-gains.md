@@ -64,7 +64,7 @@ Same pretest-posttest study, CVS section, n=17 medical students graded against r
 
 
 ## Related Claims
-- [Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment](escape-room-knowledge-gain-medical.md) — related
+- [Undergraduate medical students scored higher on a knowledge test after an interdisciplinary escape room than before it (Cohen's d = 1.29, one group, no comparison group)](escape-room-knowledge-gain-medical.md) — related
 - [Medical officers' knowledge scores rose significantly from a mean of 2.86 pre-training to 3.89 post-training after a three-day MASLD training programme, in one uncontrolled pre-post study](masld-tot-training-significant-knowledge-gain.md) — related
 - [Classroom expository CVS instruction dramatically increased fourth graders' CVS performance in individual hands-on interviews](classroom-cvs-instruction-interview-gains.md) — related
 - [Instruction increased robust CVS use — designing unconfounded experiments plus providing a CVS rationale — in individual interviews](robust-cvs-use-interview-gains.md) — related

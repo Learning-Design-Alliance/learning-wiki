@@ -50,4 +50,4 @@ Frequency analysis of Kyrgyzstani students' response language (Table 3): English
 ## Related Claims
 - [The EFL group with the lowest initial target-language proficiency (Group 4) made the largest SOLO improvement without explicit literacy instruction](group4-lowest-proficiency-largest-gains.md) — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — related
-- [Explicit instruction of four reading comprehension strategies with short stories yields higher reading comprehension post-test scores than regular syllabus instruction in EFL preparatory students](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
+- [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related

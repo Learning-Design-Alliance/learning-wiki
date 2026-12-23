@@ -53,4 +53,4 @@ Quasi-experiment in Madrid public 1st-grade classes (three experimental, two con
 - [In Experiment 2, verbal problem-solving gains were statistically significant for both first- and second-grade PEIM groups on the Mann-Whitney test](peim-experiment2-problem-solving-gains-significant.md) — related
 - [In Experiment 2, the PEIM and control groups differed significantly on the TEDI-MATH test for both measurement time and group](peim-experiment2-tedimath-main-effects.md) — related
 - [Learning evolution under PEIM was similar across IQ categories, though higher-ability students scored slightly higher](peim-learning-evolution-similar-across-iq.md) — related
-- [Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite
+- [Undergraduates taught with a scenario-based, Polya-integrated Go approach did not score significantly higher on a problem-solving posttest than those given conventional instruction](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite

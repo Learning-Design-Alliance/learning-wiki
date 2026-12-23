@@ -45,4 +45,3 @@ Cross-sectional survey of 1745 students; Table 2 reports Kendall tau = 0.073 (N 
 
 
 ## Related Claims
-- Nighttime sleep awakening frequency is negatively correlated with future GPA in college students, but not with current-semester GPA — related

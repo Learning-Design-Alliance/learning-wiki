@@ -42,7 +42,7 @@ Anonymous 5-point Likert satisfaction survey administered before release of asse
 > "the distribution of satisfaction levels differed significantly between the SBL and LBL groups in terms of teaching method, professional skills, and overall evaluation (χ² = 37.49, 23.58, and 12.76, respectively; P < 0.01; Cramér’s V = 0.395, 0.313, and 0.231, respectively)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1's final-exam t = 2.271, P = 0.027 and d = 0.586 cannot follow from the printed 90.01 ± 5.74 and 87.53 ± 4.57 with 30 per group, which give t of about 1.85 (P about 0.07) and d of about 0.48.
 
 ## Related Claims
 - [SBL rated more effective than LBL for theoretical knowledge, practical skills, self-directed learning, and overall effectiveness, but not for professional literacy or patient communication](sbl-higher-perceived-effectiveness-mixed-domains.md) — related

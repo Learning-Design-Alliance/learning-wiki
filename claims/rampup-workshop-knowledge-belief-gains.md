@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Among 21 matched teacher respondents, a three-day professional learning workshop for the RAMPUP program raised average knowledge-item accuracy by 37 percentage points and shifted beliefs about English Learners
-description: Among 21 matched teacher respondents, a three-day professional learning workshop for the RAMPUP program raised average knowledge-item accuracy by 37 percentage points and shifted beliefs about English Learners
+title: "Among 21 matched teacher respondents, average knowledge-item accuracy rose from 44% to 81% and beliefs about English Learners shifted from before to after a three-day RAMPUP professional learning workshop, with no comparison group"
+description: "Among 21 matched teacher respondents, average knowledge-item accuracy rose from 44% to 81% and beliefs about English Learners shifted from before to after a three-day RAMPUP professional learning workshop, with no comparison group"
 id: rampup-workshop-knowledge-belief-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Among 21 matched teacher respondents, a three-day professional learning workshop for the RAMPUP program raised average knowledge-item accuracy by 37 percentage points and shifted beliefs about English Learners
+# Among 21 matched teacher respondents, average knowledge-item accuracy rose from 44% to 81% and beliefs about English Learners shifted from before to after a three-day RAMPUP professional learning workshop, with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

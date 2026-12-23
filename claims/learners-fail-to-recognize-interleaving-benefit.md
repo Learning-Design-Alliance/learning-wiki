@@ -47,7 +47,7 @@ The review reports, citing Kornell and Bjork (2008), that after a final test in 
 ## Related Claims
 - [Interleaving exposures to similar concepts produces higher final test scores than blocking for category identification tasks](interleaving-beats-blocking-similar-concepts.md) — related
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — possibly the same claim (merge candidate)
-- [Learners overwhelmingly judge blocking more effective than interleaving even when their test performance favors interleaving](metacognitive-illusion-blocking-interleaving.md) — related
+- [About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance](metacognitive-illusion-blocking-interleaving.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — a broader claim this one bears on
 - [Learners systematically misjudge which practice conditions benefit them, judging blocking more effective than interleaving and being overconfident after blocked practice](metacognitive-illusion-blocked-practice-overconfidence.md) — a broader claim this one bears on
 - [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) — a broader claim this one bears on

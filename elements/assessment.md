@@ -18,7 +18,7 @@ sources:
 # Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 53 claims (24 for, 26 mixed, 3 against) · 45 studies (11 causal, 9 design, 8 review, 7 associational, 6 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 51 claims rest on one study
+> **Evidence** · 52 claims (24 for, 25 mixed, 3 against) · 44 studies (10 causal, 9 design, 8 review, 7 associational, 6 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 6 of 44 report an effect size · 50 claims rest on one study
 
 ## Description
 Assessment is the structured collection of evidence about learner understanding, performance, or progress for the purposes of feedback, decision making, grading, or revision.
@@ -72,8 +72,6 @@ Assessment is the structured collection of evidence about learner understanding,
 - [Few EBP intervention studies used high-quality instruments, and no high-quality instrument covers all five EBP steps](../claims/few-high-quality-ebp-instruments-used.md) [~W] — attached 2026-11-01 from Albarqouni Loai et al. (2018), which proposed "Six high-quality EBP assessment instruments (Fresno Test, Berlin Questionnaire, ACE tool, Taylor et al., Utrecht questionnaire, MacRae et al.)".
 - [Mini-CEX shows a positive effect of feedback and perceived positive educational impact, with most specialists recording strengths, improvement areas and agreed actions](../claims/mini-cex-positive-feedback-effect-educational-impact.md) [+W] — attached 2026-11-01 from Saedon H et al. (2012), which proposed "Mini-clinical evaluation exercise (mini-CEX) as a workplace based assessment method".
 - [Systematic review identifies 11 studies yielding 12 heterogeneous procedural assessment tools for medical students, none designed for final certification](../claims/systematic-review-12-procedural-assessment-tools-medical-students.md) [+W]
-- CBMs detected intervention gains that standardized test scores and teacher grades did not reach significance on [+W] — attached 2026-11-02 from Heather Erwin et al. (2012), which proposed "Curriculum-based measurements (CBMs) of reading and mathematics fluency".
-- [CLIL students scored high marks on teacher continuous assessment integrating language and mathematics elements](../claims/clil-teacher-continuous-assessment-high-marks.md) [~W]
 - [In an exploratory blinded comparison of five double-marked submissions, no statistically significant differences were detected between AI-generated and faculty-generated feedback across rated domains](../claims/blinded-comparison-no-significant-difference-ai-vs-faculty-feedback.md) [~W]
 - [Classic Mini-CEX systematically overlooks OHL communication practices in pediatric pneumonia education](../claims/mini-cex-blind-spot-ohl-communication.md) [-W]
 - [Faculty preparedness gaps and psychometric subjectivity are key barriers to implementing OHL-Mini-CEX](../claims/ohl-mini-cex-implementation-barriers.md) [~W]

@@ -46,4 +46,3 @@ Evaluation section reporting the 13-question post-event survey; Table IV prints 
 
 ## Related Claims
 - [Students rated the peer-assisted simulation workshops highly, with mean satisfaction scores above 4 of 5](high-satisfaction-peer-simulation-workshops.md) — a broader claim this one bears on
-- [Attendees rate the streamlined train-the-trainer workshop highly satisfactory](ft-workshop-satisfaction-ratings.md) — related

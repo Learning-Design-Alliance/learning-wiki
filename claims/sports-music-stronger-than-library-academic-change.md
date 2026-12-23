@@ -48,4 +48,3 @@ Model comparison within the latent change score analysis: equality constraints w
 - [Supplementary domain-specific analyses indicated sports participation was more strongly related to numeracy, whereas library and music/dance participation were more strongly related to literacy](domain-specific-eca-literacy-numeracy-links.md) — related
 - [Grade 1 participation in music/dance, library and sports each contributed to academic achievement in Grade 1 and to its improvement over time through Grade 5](eca-grade1-predicts-academic-gains-primary-school.md) — related
 - [Music/dance and library activities significantly mediated the association between family SES and Grade 5 achievement, whereas the indirect effect of sports was not significant](library-music-mediate-ses-achievement.md) — related
-- Family SES showed positive correlations with Grade 1 participation in music/dance, library and sports — related

@@ -52,4 +52,3 @@ Descriptive SES-quintile analysis of ECLS-K theta scores graphed in Figure 2. Th
 - [Black–White achievement gaps widen during the school year in both rural and nonrural schools](black-white-gaps-widen-during-school-year-rural-and-nonrural.md) — related
 - [Black-White achievement gaps widen during school periods and shrink during summers among kindergarten through eighth-grade students](black-white-gaps-widen-school-shrink-summer.md) — related
 - [Prior summer learning findings on SES, black-white, and gender gaps are mixed across studies, with some showing summer gap growth and others showing none or the opposite](mixed-gap-findings-prior-literature.md) — related
-- The seasonal analysis of racial/ethnic disparities spans kindergarten through eighth grade — related

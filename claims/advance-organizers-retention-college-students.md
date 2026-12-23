@@ -42,7 +42,7 @@ Peer-reviewed journal experiment in which two groups of 40 undergraduates, equat
 > "The learning material was then presented. Comparison of mean retention scores of the 2 groups unequivocably supported the hypothesis."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Advance organizers facilitate conceptual retention and far transfer of unfamiliar technical material for learners lacking relevant prior knowledge](advance-organizers-far-transfer-unfamiliar-technical-material.md) — a broader claim this one bears on

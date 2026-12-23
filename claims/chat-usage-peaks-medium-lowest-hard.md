@@ -47,4 +47,3 @@ Quantitative analysis of platform user logs (July 2024 to January 2025) covering
 ## Related Claims
 - [Higher-engagement user quartiles show greater chat reliance, with Q3 users showing the highest chat reliance and strong success rates](engagement-quartiles-chat-reliance.md) — related
 - [Students rarely request on-demand hints in this tutor, with no significant differences between conditions or proficiency groups](on-demand-hint-requests-rare-and-equivalent.md) — related
-- College-wise log analysis shows large differences in problem-solving efficiency and chat reliance across institutions — related

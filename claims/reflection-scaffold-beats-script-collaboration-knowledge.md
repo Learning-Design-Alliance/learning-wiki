@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners who reflected collaboratively on their prior collaboration gained more knowledge about effective collaboration than learners guided by an external collaboration script or unsupported learners
-description: Learners who reflected collaboratively on their prior collaboration gained more knowledge about effective collaboration than learners guided by an external collaboration script or unsupported learners
+title: "Learners who reflected collaboratively on their prior collaboration gained more knowledge about effective collaboration than unsupported learners; their gain did not differ significantly from that of learners guided by an external script"
+description: "Learners who reflected collaboratively on their prior collaboration gained more knowledge about effective collaboration than unsupported learners; their gain did not differ significantly from that of learners guided by an external script"
 id: reflection-scaffold-beats-script-collaboration-knowledge
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Learners who reflected collaboratively on their prior collaboration gained more knowledge about effective collaboration than learners guided by an external collaboration script or unsupported learners
+# Learners who reflected collaboratively on their prior collaboration gained more knowledge about effective collaboration than unsupported learners; their gain did not differ significantly from that of learners guided by an external script
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -29,7 +29,7 @@ sources:
 > **Design limits** · Sebastian Strauß 2025: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i?` University students in the reflection condition gained more knowledge about effective collaboration (mid-test) than those in the script and control conditions, per multilevel modeling. [→ Sebastian Strauß 2025](#sebastian-strau-2025)
+`q3 i?` University students in the reflection condition gained more knowledge about effective collaboration (mid-test) than those in the control condition (b = 1.39, p = .03); the difference from the script condition was not significant (b = -0.68, p = .25). [→ Sebastian Strauß 2025](#sebastian-strau-2025)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Sebastian Strauß, Isis Tunnigkeit, Julia Eberle, Arlind Avdullahu, Nikol Rummel
 
 `q3 · i?` · `causal · r2`
 
-In the group-randomized laboratory experiment with 150 university students in 50 groups of three, multilevel modeling of pre-test and mid-test knowledge found "learners in the reflection condition gained more knowledge about effective collaboration" than the other two conditions. No effect size is printed in the available text.
+In the group-randomized laboratory experiment with 150 university students in 50 groups of three, multilevel modeling of pre-test and mid-test knowledge found a larger gain in the reflection condition than in control (b = 1.39, 95% CI 0.16 to 2.61). The abstract says the same of the script condition, but the model shows no significant difference there (b = -0.68, 95% CI -1.83 to 0.47). No standardized effect size is printed.
 
 > "Multilevel modeling suggests that learners in the reflection condition gained more knowledge about effective collaboration than learners who collaborated guided by an external collaboration script or learners who did not receive any support."
 

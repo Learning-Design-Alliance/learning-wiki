@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Game-based learning resolved more misconceptions than baseline while the interactive simulation showed only a trending improvement, with no difference between the two interventions
-description: Game-based learning resolved more misconceptions than baseline while the interactive simulation showed only a trending improvement, with no difference between the two interventions
+title: "Students who played a learning game resolved more misconceptions than a non-randomised baseline group, simulation users only tended to, and the randomised game and simulation groups did not differ"
+description: "Students who played a learning game resolved more misconceptions than a non-randomised baseline group, simulation users only tended to, and the randomised game and simulation groups did not differ"
 id: cl-gbl-immediate-misconception-resolution
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Game-based learning resolved more misconceptions than baseline while the interactive simulation showed only a trending improvement, with no difference between the two interventions
+# Students who played a learning game resolved more misconceptions than a non-randomised baseline group, simulation users only tended to, and the randomised game and simulation groups did not differ
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`

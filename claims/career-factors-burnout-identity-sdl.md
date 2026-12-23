@@ -51,7 +51,6 @@ Focus group theme on occupation-related factors. Conversely, "a more robust prof
 - [Interpersonal and social factors — mentors, peers, leaders, living pressure, social consensus and life goals — influence trainees' SDL](interpersonal-social-factors-sdl.md) — related
 - [Supportive organizational cultures enhance self-directed learning practices among healthcare professionals, whereas restrictive policies hinder them](organizational-culture-enhances-sdl-hcp.md) — related
 - [Family encouragement, educational atmosphere and support are reported facilitators of trainees' SDL](family-factors-facilitate-sdl.md) — related
-- All participating trainees acknowledged the importance of SDL while most rated their own SDL competence as lacking — related
 - [Teamwork, collaborative work, interactivity, and networking are the most frequently reported physician facilitators of SDL, while medicine's on-the-job learning culture is the most cited social-influences barrier](social-influences-teamwork-facilitates-sdl.md) — related
 - [Fear of appearing incompetent acts as both a barrier and a facilitator to physicians' engagement in feedback-related SDL](fear-of-incompetence-dual-role-sdl-feedback.md) — related
 - [Most SDL-in-CPD behavior-change factors fall in four TDF domains: environmental context and resources, social influences, beliefs about consequences, and behavioral regulation](sdl-cpd-four-key-tdf-domains.md) — a broader claim this one bears on

@@ -45,9 +45,7 @@ Correlational analysis of forum activity among U.S. students who reported ideolo
 
 
 ## Related Claims
-- Upvote assortativity by ideology appeared in American Government but not Saving Schools, with sorting stronger among conservatives — related
 - [Forum comments show little evidence of ideology-based sorting, indicating engagement across political difference](little-ideological-sorting-in-comments.md) — related
 - [Structural topic models show partisan differences in topic use amount to less than 2% of all MOOC forum posts](topic-use-converges-across-partisans.md) — related
-- Partisan language is only weakly predictive of ideology in MOOC forum posts, suggesting linguistic convergence — related
 - [Course-created forum threads in these MOOCs showed balanced ideological contribution, with only small conservative-leaning exceptions](threads-ideologically-balanced.md) — related
 - [Politically-themed MOOCs attract U.S. students representing a diverse range of political beliefs across the ideological spectrum](moocs-attract-ideologically-diverse-students.md) — related

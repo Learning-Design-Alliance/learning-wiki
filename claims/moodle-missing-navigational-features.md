@@ -43,9 +43,8 @@ Conclusions drawn from survey results across generic questionnaire responses fro
 > "The navigation factors of proposed framework that are not provided in Moodle are back to top link, site map, proper help and documentation, powerful search function, and shortcut key facility."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed tables are unreliable: Table XX, given as the 10 teachers' difficulty ratings, repeats the 140 students' ratings in Table XV figure for figure, so the claim teachers-quiz-creation-difficult rests on the text only; Table IX counts more respondents (for example 83 students at U1) than the 72 reported; and r = 0.989 between two single Likert items is implausibly high.
 
 ## Related Claims
-- [Some missing checklist items represented important usability aspects, notably the absence of search functionality on the site](missing-search-functionality-usability-gap.md) — related
 - [Users identified seven unique navigation problems in Moodle through subjective feedback](moodle-seven-unique-navigation-problems.md) — possibly the same claim (merge candidate)
 - [All seven navigation factors of the framework correlate positively with ease of navigation and satisfaction about navigation design](seven-navigation-factors-correlate-ease-satisfaction.md) — related

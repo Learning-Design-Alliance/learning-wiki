@@ -49,4 +49,3 @@ Correlational analysis of pre- and post-test scores for the full sample of 194 s
 - [Spanish Math and Reading scores show high marginal reliability and moderate-to-strong test-retest stability, lowest for fall–spring and kindergarten](spanish-reliability-marginal-test-retest.md) — related
 - [Between-term score correlations are moderate and lowest for Phonological Awareness](spanish-foundational-skills-between-term-correlations.md) — related
 - [RRRP scores were fairly stable across fall to spring in third grade, with a slight decrease in Part 1 and no change in Part 2](rrrp-scores-stable-fall-to-spring.md) — related
-- Pre–post score stability diverged by teaching approach: Connecting scores were strongly stable in the experimental group but uncorrelated in the control group — related

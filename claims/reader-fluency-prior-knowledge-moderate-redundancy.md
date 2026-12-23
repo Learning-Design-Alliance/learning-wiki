@@ -79,4 +79,4 @@ Meta-analytic moderator analysis of participant characteristics (Table 4): readi
 - [Poorly fluent readers use context clues more heavily than fluent readers, as a compensatory device](struggling-readers-use-context-clues-compensatorily.md) — related
 - [Sample characteristics (immigrant/minority status, L2 status, age) show no significant moderator effects, and several program and delivery features are also nonsignificant](flp-nonsignificant-moderators.md) — related
 - [The largest positive effects of Word Generation occur for students starting with low vocabulary scores, particularly in generally low-scoring schools](word-generation-largest-effects-low-vocabulary-students.md) — related
-- [Format B's advantage over Format A held significantly for low and mid proficiency readers but was not statistically significant for high proficiency readers](proficiency-moderates-format-b-advantage.md) — related
+- [Format B readers had higher median scores than Format A readers at low, mid and high proficiency; the authors call the high-proficiency difference non-significant although its p-value was .013](proficiency-moderates-format-b-advantage.md) — related

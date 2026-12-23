@@ -31,7 +31,6 @@ The article recommends analyzing RCTs with grouped administrative data "to help 
 
 ### Claims
 - [Design effects from aggregation are tolerable with moderate numbers of groups and few covariates](../claims/aggregation-design-effects-tolerable-moderate-groups-few-covariates.md) [+M]
-- Ecological inference methods for subgroup analyses yield large design effects [~M] — (also cited [+W])
 - [Empirical examples using real-world education RCT data demonstrate the design-based grouped-data theory](../claims/empirical-examples-education-rct-data-demonstrate-theory.md) [+W]
 
 ## Related Research Methods

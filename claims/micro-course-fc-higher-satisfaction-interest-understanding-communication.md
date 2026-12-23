@@ -81,7 +81,7 @@ Questionnaire item on help with communication skills: "74.51 (76/102)" experimen
 > "Q3 Help with communication skills 74.51 (76/102) 11.76 (12/102) 13.73 (14/102) 51.92 (54/104) 30.77 (32/104) 17.31 (18/104) 7.41 0.025"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t for the theory examination (3.122) does not follow from the printed means, SDs and group sizes (77.64 ± 7.56, n = 102, against 72.70 ± 8.45, n = 104), which give t of about 4.4.
 
 ## Related Claims
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — related

@@ -46,7 +46,6 @@ Review synthesis of six studies relating physical activity to cognitive performa
 
 ## Related Claims
 - [Physical activity is positively associated with cognition in adolescents, with 70% of reviewed associations positive and 10% negative](pa-cognition-adolescent-association-majority-positive.md) — possibly the same claim (merge candidate)
-- Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement — reports the opposite
 - [Higher physical activity and fitness are linked to better cognition and academic achievement in children in some but not all studies, with possibly stronger effects in children with ADHD, low fitness, or overweight](physical-activity-cognition-children-mixed.md) — a broader claim this one bears on
 - [Fitness mediates the association between vigorous physical activity and academic performance, although the direct VPA–grades association was not significant and the test was post hoc](fitness-mediation-vpa-grades.md) — related
 - [Physical activity is positively associated with academic performance in adolescents, with eleven studies positive, four null, and one negative](pa-academic-performance-adolescents-majority-positive.md) — possibly the same claim (merge candidate)

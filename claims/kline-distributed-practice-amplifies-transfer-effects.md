@@ -8,12 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-23
 evidence_strength: weak
-newest_evidence: 1909
+newest_evidence: 1914
 sources:
-  - id: linus-w-kline-1909
-    resource: "https://www.google.com/search?q=%22Some+experimental+evidence+in+regard+to+formal+discipline%22+Kline"
-    title: "Linus W. Kline, Ph.D. (1909). Some Experimental Evidence in Regard to Formal Discipline. The Journal of Educational Psychology. https://www.google.com/search?q=%22Some+experimental+evidence+in+regard+to+formal+discipline%22+Kline"
-    author: Linus W. Kline, Ph.D.
+  - id: kline-1914
+    resource: "https://doi.org/10.1037/h0073911"
+    title: "Kline, L. W. (1914). Some experimental evidence in regard to formal discipline. *Journal of Educational Psychology, 5*(5), 259-266. [doi:10.1037/h0073911](https://doi.org/10.1037/h0073911)"
+    author: Kline, L. W.
     q: 2
     i: "?"
     kind: causal
@@ -24,16 +24,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 1909 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1914 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Passing from 1 day to 20 days of practice distribution, average improvement rose from 193.6 to 273.5 per cent, and negative transfer values tended to grow larger. [→ Linus W. Kline 1909](#linus-w-kline-1909)
+`q2 i?` Passing from 1 day to 20 days of practice distribution, average improvement rose from 193.6 to 273.5 per cent, and negative transfer values tended to grow larger. [→ Kline 1914](#kline-1914)
 
 ## Evidence
 
-### Linus W. Kline 1909
+### Kline 1914
 
-Linus W. Kline, Ph.D. (1909). Some Experimental Evidence in Regard to Formal Discipline. The Journal of Educational Psychology. https://www.google.com/search?q=%22Some+experimental+evidence+in+regard+to+formal+discipline%22+Kline
+Kline, L. W. (1914). Some experimental evidence in regard to formal discipline. *Journal of Educational Psychology, 5*(5), 259-266. [doi:10.1037/h0073911](https://doi.org/10.1037/h0073911)
 
 `q2 · i?` · `causal · r1`
 
@@ -45,6 +45,4 @@ Table 2 groups subjects by days of practice (1 to 20); improvement in the practi
 
 
 ## Related Claims
-- Practice in substituting digits for letters transferred positively to writing symbols for digits but interfered with writing digits for symbols — related
 - [The optimal interstudy interval increases as the retention interval increases](optimal-isi-increases-with-retention-interval.md) — related
-- Practice produced large within-task speed gains: averaging 89 per cent for letter cancellation and over 200 per cent for digit-for-letter substitution — related

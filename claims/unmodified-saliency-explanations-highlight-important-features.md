@@ -46,6 +46,3 @@ Survey responses to predictions with unmodified simple gradient explanations; th
 
 
 ## Related Claims
-- Survey participants averaged 6.43 out of 10 in correctly accepting unmodified saliency explanations and rejecting fabricated ones — a broader claim this one bears on
-- Simple gradient explanations in NLP are not effective for people assessing the accuracy of a model or understanding its internals — related
-- Participants often agreed with predictions justified by fabricated (randomly highlighted) saliency explanations — related

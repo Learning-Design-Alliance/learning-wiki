@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Only individual performance feedback, not general instruction about the testing effect, produced long-term increases in retrieval practice use, and only for students who benefited from retrieval practice
-description: Only individual performance feedback, not general instruction about the testing effect, produced long-term increases in retrieval practice use, and only for students who benefited from retrieval practice
+title: "On day 15 only students whose individual feedback showed a retrieval practice benefit still chose it more often than at baseline; students given general instruction did not, though the two groups did not differ directly"
+description: "On day 15 only students whose individual feedback showed a retrieval practice benefit still chose it more often than at baseline; students given general instruction did not, though the two groups did not differ directly"
 id: individual-feedback-superior-to-general-instruction-long-term
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Only individual performance feedback, not general instruction about the testing effect, produced long-term increases in retrieval practice use, and only for students who benefited from retrieval practice
+# On day 15 only students whose individual feedback showed a retrieval practice benefit still chose it more often than at baseline; students given general instruction did not, though the two groups did not differ directly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` In the short term both general feedback (d = .29) and the retrieval-benefit subgroup receiving individual feedback (d = .34) increased retrieval practice choice. [→ Luotong Hui 2021](#luotong-hui-2021)
-`q3 i2` In the long term only the retrieval-benefit group increased retrieval practice choice (d = .44); the general-feedback group did not (p = .08). [→ Luotong Hui 2021 (2)](#luotong-hui-2021-2)
+`q3 i1` In the short term both the general-feedback group (d = .29) and the retrieval-benefit subgroup receiving individual feedback (d = .34) chose retrieval practice more often than at baseline. [→ Luotong Hui 2021](#luotong-hui-2021)
+`q3 i2` In the long term only the retrieval-benefit group chose retrieval practice more often than at baseline (d = .44); the general-feedback group did not (p = .08), but the two groups did not differ on day 15 (p = .50). [→ Luotong Hui 2021 (2)](#luotong-hui-2021-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Luotong Hui, Anique B. H. de Bruin, Jeroen Donkers, & Jeroen J. G. van Merriënb
 
 `q3 · i2` · `causal · r2`
 
-Experiment 2 day-15 comparisons against baseline: only the retrieval-benefit group still chose retrieval practice more often (d = .44), while the general-feedback group's increase was no longer significant (p = .08). No direct day-15 difference between the groups (t(88) = .68, p = .50).
+Experiment 2 day-15 comparisons against baseline: only the retrieval-benefit group still chose retrieval practice more often (d = .44), while the general-feedback group's increase was no longer significant (p = .08). No direct day-15 difference between the groups (t(88) = .68, p = .50), nor between the two feedback types when the individual-feedback group was not split by benefit (t(116) = .04, p = .97).
 
 > "In the long term, however, only the retrieval-benefit group chose retrieval practice more often on day 15 compared to the baseline ( t(30) = 2.49, p =. 0 2 , d = .44), which was not the case for the general-feedback group (t(58) = 1.80, p = .08)."
 
@@ -64,6 +64,6 @@ Experiment 2 day-15 comparisons against baseline: only the retrieval-benefit gro
 
 
 ## Related Claims
-- [Individual performance feedback increased retrieval practice choice only among students who had actually benefited from retrieval practice (Experiment 1)](individual-feedback-increases-retrieval-practice-choice-only-for-beneficiaries.md) — a narrower finding that bears on this claim
+- [After individual performance feedback, retrieval practice choice rose only among students who had actually benefited from retrieval practice (Experiment 1, no comparison group)](individual-feedback-increases-retrieval-practice-choice-only-for-beneficiaries.md) — a narrower finding that bears on this claim
 - [Individual performance feedback leads to more long-term choices for retrieval practice than general instruction on its benefits](performance-feedback-retrieval-practice-choices.md) — possibly the same claim (merge candidate)
-- [Individual feedback impacted perceived utility only to a limited extent, and general feedback lowered perceived utility of retrieval practice (Experiment 2)](perceived-utility-limited-impact-individual-feedback.md) — related
+- [Individual feedback impacted perceived utility of retrieval practice only to a limited extent, and perceived utility was lower after general feedback than before it (Experiment 2)](perceived-utility-limited-impact-individual-feedback.md) — related

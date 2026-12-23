@@ -46,4 +46,4 @@ Online questionnaire survey of 623 of 647 students who viewed one of two cathete
 
 ## Related Claims
 - [More than half of surveyed students report better recall of critical hygiene practices after viewing instructional videos](videos-improve-hygiene-recall-self-report.md) — related
-- [The video-based 4-step Approach's short-term advantage is confined to the more complex subparts of both skills](video-4-step-complex-subparts-item-analysis.md) — related
+- [The video-based 4-step Approach's short-term advantage appeared in most subparts of both skills, including the more complex ones, but not in the extraoral examination or tamponade fixation](video-4-step-complex-subparts-item-analysis.md) — related

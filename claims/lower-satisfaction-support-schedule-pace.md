@@ -45,7 +45,6 @@ Descriptive results from the post-program evaluation questionnaire (Table 2, N=1
 
 
 ## Related Claims
-- Students' expectations of the virtual exchange program were met in academic experience, scientific learning skills, and group interactions, with mean evaluation scores from 3.8 to 4.9 (SD 0.67) — related
 - [Students judged the module's time scope appropriate and prior knowledge sufficient, but rated content difficulty as slightly too high](time-difficulty-ratings-radiotherapy-module.md) — related
 - [Students reported implementation challenges with flipped learning: technical difficulties, workload, and deadlines](fl-implementation-challenges-technical-workload-deadlines.md) — related
 - [Overall course ratings correlated with math preparation, attendance, reading completion, interest, and homework timeliness, but appeared independent of GPA and only weakly correlated with perceived pace](course-overall-correlates-with-engagement.md) — related

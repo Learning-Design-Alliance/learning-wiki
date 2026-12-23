@@ -47,5 +47,4 @@ Pre-/post-test written responses of Electron Sink group classrooms (20 students 
 ## Related Claims
 - [Electron Sink group students showed large significant gains in macro-micro complementary explanations of electric current](electron-sink-model-gains-macro-micro-complementary-explanations.md) — related
 - [After using the Electron Sink model, significantly more students correctly explained that current is the same everywhere in a closed circuit](electron-sink-model-increases-closed-circuit-explanations.md) — related
-- Before instruction, Pilot and Electron Sink groups showed no statistically significant difference in mean performance in either grade — related
 - [Fifth and 7th graders using the Electron Sink model developed mental models relating electron speed to accumulation time, including number-speed compensation](students-develop-number-speed-compensation-mental-models.md) — related

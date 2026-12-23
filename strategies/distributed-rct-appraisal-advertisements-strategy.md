@@ -17,7 +17,7 @@ sources:
 # Distributed critical appraisal of real trials from drug advertisements as an early authentic research activity
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The course strategy has each student in a large class rate two of 150 preselected RCTs that were cited in pharmaceutical advertisements, using the JAMA Users' Guides on effects of therapy, after introductory lectures on RCTs, bias, confounding, regression and critical reading. With "four students per RCT, a class of 300 students rated 150 RCTs"; students entered ratings in an online database and statistically analysed the pooled results, concluding that a solid RCT does not automatically support the advertised claim.
@@ -48,7 +48,6 @@ The course strategy has each student in a large class rate two of 150 preselecte
 
 ## Claims
 
-- [Student ratings of constructivist aspects were lower for relating assignments to future practice and for knowing end-of-course expectations than for other items](../claims/constructivist-aspects-lower-ratings-practice-relevance.md) [+W]
 - [A research-intensive constructivist course can be implemented early in the curriculum with a large cohort of 300 students per year](../claims/large-cohort-early-research-course-feasibility.md) [+W]
 - [Student research in the course led to publications in journals, with participating medical students as first authors](../claims/student-research-course-publication-output.md) [+W]
 - [Journal club activities are reported to enhance critical appraisal skills and confidence among pharmacy students](../claims/journal-clubs-enhance-critical-appraisal-pharmacy-students.md) [+W]

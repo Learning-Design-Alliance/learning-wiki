@@ -48,5 +48,4 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Visual style and voice type show no significant main effects or interactions on user engagement](no-engagement-effects-visual-style-voice-type.md) — related
 - [In VR cultural heritage, stylized 3D raised self-rated pleasure, an emotional voice raised pleasure and arousal, and a soundscape raised arousal but slightly lowered pleasure](outcome-specific-emotional-responses-vr-heritage.md) — related
 - [In VR cultural heritage, a background soundscape lowered immediate knowledge scores, and an emotional voice raised them with stylized 3D but lowered them with realistic 3D plus soundscape](outcome-specific-immediate-learning-vr-heritage.md) — related
-- [Users reported high overall engagement (UES-SF median 4.02), with Reward highest and Focused Attention lowest and most dispersed](ues-engagement-profile-gesture-totem.md) — related
 - [Realistic 3D and a background soundscape raised perceived presence in VR cultural heritage experiences, and an emotional voice did so only when no soundscape was playing](realistic-3d-emotional-voice-raise-presence.md) — related

@@ -39,8 +39,8 @@ The authors recommend that Extension administrators consider piloting domain-gro
 
 ## Claims
 
-- [The combined Course + GPT condition produced the smallest self-efficacy gain among treatment groups, with post-test means below both single-modality groups](../claims/combined-condition-smallest-self-efficacy-gain.md) [-W]
-- [Course access significantly increased evaluation self-efficacy, with GPT access alone showing a marginal, non-significant effect](../claims/course-access-increased-evaluation-self-efficacy.md) [+W]
+- [In a randomized pilot, the combined Course + GPT group had the smallest self-efficacy gain of the three treatment groups, but differences among those groups were not statistically significant](../claims/combined-condition-smallest-self-efficacy-gain.md) [-W]
+- [Course access significantly increased evaluation self-efficacy; the overall effect of GPT access was marginally non-significant, and an interaction qualified both](../claims/course-access-increased-evaluation-self-efficacy.md) [+W]
 - [Course access and GPT access each significantly increased objective evaluation knowledge, with no statistically significant additive effect of combining them](../claims/course-and-gpt-access-each-increased-evaluation-knowledge.md) [+W]
 - [A statistically significant three-way interaction for self-efficacy: GPT access raised self-efficacy only among participants without course access](../claims/three-way-self-efficacy-interaction-gpt-helps-only-without-course.md) [~W]
 

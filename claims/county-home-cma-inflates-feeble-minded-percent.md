@@ -47,6 +47,5 @@ The printed distributions give C. M. A.: 22 feeble-minded (20.8%), 27 backward; 
 
 ## Related Claims
 - [The Three Per Cent. Hypothesis produced a distribution of children's home cases closer to the normal curve than the C. M. A. method, skewed left with most cases in the backward group](three-percent-hypothesis-closer-to-normal-curve.md) — related
-- State charity dependent cases contained a much larger percentage of feeble-minded children than the county home cases, 19.5% versus 5.7% by the conservative estimate — related
 - [If the lowest half of the home children as ranked by class tests had been individually tested, all feeble-minded cases and almost all definitely backward cases would have been detected](testing-lowest-half-detects-all-feeble-minded.md) — related
 - [About a quarter of eighteen-year-old working children fall below the Yerkes normal-adult range on the Yerkes Point Scale](quarter-working-youth-below-yerkes-normal-range.md) — related

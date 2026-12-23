@@ -58,7 +58,7 @@ Restricted to CEQ36 survey responders, the comparison of final exam MCQ scores "
 > "Comparison of the final exam MCQ score for survey responders between the OFC and BL found no evidence of a statistical difference in the score achieved."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: On the Good Teaching scale the text says only Q33 survived Bonferroni correction, but Table 3 prints corrected p values of 0.004 for Q4 and 0.019 for Q20 as well as 0.033 for Q33.
 
 ## Related Claims
 - [Fourth-year ophthalmology students reported significantly greater satisfaction with Good Teaching items under blended learning than under a fully remote online flipped classroom, with the course trying to get the best out of its students remaining significant after Bonferroni correction](good-teaching-satisfaction-higher-blended-ophthalmology.md) — related

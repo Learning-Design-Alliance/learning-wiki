@@ -64,6 +64,5 @@ Same ANCOVA model; the Clinical Adaptation Scale also showed a "statistically si
 Problems in the article itself, found on checking this page against it: Printed results cannot all be right: the text reports no significant effect on clinical success while Table 2 prints 79.00 vs 69.11 (SDs under 5), p < .001, η² = 0.11, though those means imply a far larger effect; p = .02 does not fit η² = 0.08 and 0.11 with 195 students; and the number randomised is given as both 218 and 211.
 
 ## Related Claims
-- No statistically significant between-group effect was observed for clinical success evaluation, and baseline clinical success scores were not available — related
 - [Nursing students who spent 10–15 minutes in a VR game or relaxation app before clinical practice reported lower state anxiety than those with usual preparation, though their own anxiety did not fall significantly](ivr-lowers-state-anxiety-nursing-students.md) — related
 - [Nursing students' mean heart rate fell and several heart rate variability measures changed during a short VR game or relaxation session, with no comparison group](ivr-ecg-hrv-relaxed-state.md) — related

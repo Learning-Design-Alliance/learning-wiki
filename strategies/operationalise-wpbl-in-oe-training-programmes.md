@@ -39,7 +39,7 @@ The review's top policy recommendation in table 4 is to "Explore approaches to o
 ## Claims
 
 - [Workplace-based learning from real-patient encounters is sparse in the obstetric emergency literature and remains a significant gap](../claims/wpbl-real-patient-encounters-sparse-gap.md) [+W]
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 - [Supervision is critical for applying obstetric emergency knowledge, with increased complications during periods of reduced oversight](../claims/supervision-critical-reduced-oversight-complications.md) [+W]
 
 ## Related Strategies

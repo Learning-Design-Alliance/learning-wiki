@@ -45,6 +45,5 @@ This is the authors' own stated limitation (interpretation, not a tested result)
 
 
 ## Related Claims
-- The benchmarking cohort comprised 40 male, mostly right-handed sports medicine fellowship–trained faculty averaging 10.5 years in practice and 277 arthroscopic cases per year — related
 - [Expert-derived benchmarks for 5 FAST arthroscopic skills modules are established as time-and-error thresholds from aggregated two-hand faculty performance](fast-five-module-proficiency-benchmarks.md) — related
 - [Dominant-nondominant hand performance differed significantly on Ring Transfer, Maze, and Suture Passing but not on Probing or Meniscectomy among expert faculty](expert-hand-asymmetry-varies-by-fast-module.md) — related

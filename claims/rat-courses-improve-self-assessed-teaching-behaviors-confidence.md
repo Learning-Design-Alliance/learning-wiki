@@ -45,4 +45,3 @@ The review reports, citing Wamsley et al. (2004), a literature review of 13 stud
 
 
 ## Related Claims
-- Prevalence of RaT programs in US residency programs rose from 55% to 80.54% over 15 years — related

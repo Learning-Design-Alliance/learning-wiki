@@ -46,5 +46,3 @@ Paired-samples t-test comparison of each subject's total CENVE score before and 
 
 ## Related Claims
 - [Participants exposed to the intervention for 5–7 days showed a greater descriptive reduction in negative stereotypes than those who participated for 3–4 days](sustained-engagement-greater-cenve-reduction-trend.md) — related
-- Descriptive subgroup trends in CENVE score reductions: the youngest age group and participants with significant grandparent relationships showed larger mean decreases — related
-- No sociodemographic variable was associated with pre-intervention CENVE scores or with the pre-post differences in scores — related

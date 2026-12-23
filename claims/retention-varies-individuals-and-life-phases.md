@@ -46,5 +46,4 @@ Observational argument in Section 2: one person retains and reproduces well, ano
 
 
 ## Related Claims
-- Exact parallelism between physical and mental development cannot be demonstrated; correlations vary enormously from individual to individual — related
 - [One month after learning, retention rank remains roughly stable: students maintain immediate-reproduction rank at least three out of four times](one-month-retention-rank-stability.md) — related

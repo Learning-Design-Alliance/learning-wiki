@@ -46,5 +46,4 @@ End-of-pilot administration of the written strategy survey, analysed with the Ma
 
 
 ## Related Claims
-- EFL students taught writing through a WhatsApp group outperformed textbook-taught controls on a sentence-structure post-test — related
 - [Adult ESL students who read a short story could use incidentally acquired words in sentences, while students who learned word meanings in isolation could not](incidental-reading-enables-productive-word-use.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A six-session PET-based parent training program significantly increases parents' active mediation of adolescents' smartphone use relative to no intervention"
-description: "A six-session PET-based parent training program significantly increases parents' active mediation of adolescents' smartphone use relative to no intervention"
+title: "A six-session PET-based parent training program increased parents' self-reported active mediation of adolescents' smartphone use relative to no intervention"
+description: "A six-session PET-based parent training program increased parents' self-reported active mediation of adolescents' smartphone use relative to no intervention"
 id: parent-training-increases-active-mediation
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# A six-session PET-based parent training program significantly increases parents' active mediation of adolescents' smartphone use relative to no intervention
+# A six-session PET-based parent training program increased parents' self-reported active mediation of adolescents' smartphone use relative to no intervention
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Parents who completed a six-session PET-based training program showed significantly higher active mediation than control parents at posttest. [→ Yan Chen 2026](#yan-chen-2026)
+`q3 i2` Parents who completed a six-session PET-based training program reported significantly higher active mediation than control parents at posttest (partial η2 = 0.09). [→ Yan Chen 2026](#yan-chen-2026)
 `q3 i3` Among parents with the same initial level of active mediation, trained parents were significantly higher than controls at the two-month follow-up. [→ Yan Chen 2026](#yan-chen-2026)
 
 ## Evidence
@@ -65,4 +65,3 @@ Simple effects analyses from the same repeated measures ANOVA, from the Results 
 
 ## Related Claims
 - [Active mediation scores in the trained group continued rising from posttest to follow-up, a pattern the authors call a sleeper effect](parent-training-sleeper-effect.md) — related
-- Generalization of the training effect is limited by self-selected, mostly-mother, urban samples — related

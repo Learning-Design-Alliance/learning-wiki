@@ -68,9 +68,7 @@ The same correlational analysis tested teacher and child characteristics as mode
 - [Pre-kindergarten attendance yields small positive impacts on social-emotional development, executive functioning, and emotion recognition](prek-small-positive-social-emotional-executive-emotion.md) — related
 - [Children with lower growth mindset before training showed greater growth-mindset gains during cognitive training](lower-baseline-mindset-greater-training-gains.md) — a narrower finding that bears on this claim
 - [Teacher-judged science ability repeatedly predicts gain in understanding, while age does not and gender effects are weak and non-replicable](ability-predicts-gain-age-gender-do-not.md) — related
-- Baseline externalizing symptoms moderated the social-cognitive outcome, with children lower in externalizing showing larger improvement in emotion recognition — related
 - [Initial EF and VS skill levels do not significantly moderate intervention effects on classroom behavior](no-moderation-by-initial-ef-vs-skills.md) — related
-- Neither sex nor age was significantly associated with executive function scores in the 6–9-year-old sample — related
 - [Baseline social competence and executive functioning moderated treatment effects, with lower-baseline KC children showing larger social competence gains](kc-baseline-functioning-moderates-gains.md) — related
 - [At pretest, social cognition measures correlated positively with individual characteristics and with social adjustment in pre-schoolers](pretest-positive-correlations-social-cognition-adjustment.md) — related
 - [Cognitive training produces a significant low-to-medium overall improvement in executive functions in preschoolers aged 3–6 years](cognitive-training-overall-ef-effect-preschoolers.md) — related

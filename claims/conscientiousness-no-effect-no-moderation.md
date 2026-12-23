@@ -51,9 +51,8 @@ Exploratory moderation analysis in the randomized sample; the camera × conscien
 - [Camera condition predicts stress and performance after covariate adjustment, explaining 38.1% and 29.7% additional variance](camera-condition-covariate-adjusted-regression.md) — related
 - [Camera-on teaching elicits higher perceived stress than camera-off teaching in online microteaching (d = 1.67)](camera-on-higher-perceived-stress-microteaching.md) — related
 - [Neuroticism shows a small positive association with perceived stress but does not moderate camera-condition effects](neuroticism-stress-main-effect-no-moderation.md) — related
-- High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'. — related
 - [All five Big Five personality traits significantly predict academic achievement among medical master's students](big-five-traits-predict-achievement-medical-postgraduates.md) — related
 - [Neuroticism, Conscientiousness, Agreeableness, and Extraversion did not significantly moderate the stress–achievement relationship](other-big-five-traits-no-moderation-stress-achievement.md) — related
 - [Extraversion, Agreeableness, and Conscientiousness are positively associated with non-performance and performance components of academic achievement](personality-traits-academic-achievement-paths.md) — related
 - [Camera-on teaching receives higher expert-rated performance than camera-off teaching (d = 1.32), but raters could not be blinded to condition](camera-on-higher-expert-rated-performance.md) — related
-- [The intervention effect on self-leadership remains significant after controlling for baseline self-efficacy, trait anxiety, neuroticism, and conscientiousness, with no covariate moderation](intervention-effect-robust-to-covariates.md) — related
+- [The effect of digital literacy training on self-rated self-leadership remained after controlling for baseline self-efficacy, trait anxiety, neuroticism and conscientiousness, none of which moderated it](intervention-effect-robust-to-covariates.md) — related

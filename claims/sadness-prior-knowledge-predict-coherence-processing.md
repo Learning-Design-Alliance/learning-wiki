@@ -49,7 +49,6 @@ Standard multiple regression with coherence-based processing during other-side t
 
 ## Related Claims
 - [Cognitive processing differs by text type: participants engaged in more epistemic processing, meta-comprehension, and coherence-based processing when reading the other-side text than the own-side text](differential-processing-own-other-side-texts.md) — related
-- Emotions reported during think-aloud reading were mostly negative (anger, sadness) for both texts, in contrast to positive questionnaire-reported emotions toward the other ethnic group — related
 - [Epistemic beliefs, prior knowledge, and the think-aloud emotion of anger jointly predict low-epistemic processing during reading of the other-side text](epistemic-beliefs-anger-predict-low-epistemic-processing.md) — related
 - [Greater anger, hopelessness, and negative emotions overall during reading are associated with poorer text comprehension, while positive emotions show no relation](negative-achievement-emotions-poorer-text-comprehension.md) — related
 - [The frequency of associations produced during think-aloud reading predicts sentence reading times during silent reading](associations-predict-reading-times.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Solving problems with graphs increased mental effort, shown by a higher proportion of silence in think-aloud data
-description: Solving problems with graphs increased mental effort, shown by a higher proportion of silence in think-aloud data
+title: "Students solving problems with graphs were silent slightly more of the time while thinking aloud, but the difference was not significant (p = .07)"
+description: "Students solving problems with graphs were silent slightly more of the time while thinking aloud, but the difference was not significant (p = .07)"
 id: graphs-increase-mental-effort-silence
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Solving problems with graphs increased mental effort, shown by a higher proportion of silence in think-aloud data
+# Students solving problems with graphs were silent slightly more of the time while thinking aloud, but the difference was not significant (p = .07)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Participants spoke less when problems included a graph; the proportion of silence rose from 62.3% to 66.3% in the multimedia condition. [→ Ögren 2017](#ogren-2017)
+`q2 i?` The proportion of silence was 66.3% with graphs and 62.3% without, a difference that did not reach significance (p = .07); the authors read silence as a sign of mental effort. [→ Ögren 2017](#ogren-2017)
 
 ## Evidence
 
@@ -50,4 +50,4 @@ Verbal-data measure across eight problems; a multi-level regression on the propo
 - [No overall multimedia effect on problem-solving performance in vector calculus: graphs did not significantly improve correctness](no-overall-multimedia-effect-vector-calculus.md) — related
 - [Performance was unrelated to dwell time on the graph but increased with dwell time on the problem statement](statement-dwell-predicts-performance.md) — related
 - [Picture bias: graphs made students more likely to confirm problem statements, irrespective of whether the statements were true](picture-bias-graphs-confirm-statements.md) — related
-- [Think-aloud self-monitoring increased the time taken to complete the problem-solving session](think-aloud-monitoring-increases-completion-time.md) — related
+- [Students who thought aloud and rated their own performance after each problem took longer to complete the study session than control students (d = 0.66)](think-aloud-monitoring-increases-completion-time.md) — related

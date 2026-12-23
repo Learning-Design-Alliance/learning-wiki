@@ -46,6 +46,6 @@ Prospective randomized controlled trial: 42 second-year Doctor of Physical Thera
 
 ## Related Claims
 - [No significant interaction between class format and repeated review on exam scores](no-format-review-interaction-exam-scores.md) — possibly the same claim (merge candidate)
-- [Repeated review raised exam scores by about a letter grade, with an exception on the first exam](repeated-review-raises-exam-scores-letter-grade.md) — related
-- [Additional review questions raised exam scores within the same class format](additional-review-questions-raise-scores-within-format.md) — related
+- [Students scored about a letter grade higher on exam questions linked to review or quiz questions than on unreviewed questions, except on the first exam](repeated-review-raises-exam-scores-letter-grade.md) — related
+- [Cohorts given more review questions scored higher on exams than earlier cohorts taught in the same class format](additional-review-questions-raise-scores-within-format.md) — related
 - [A flipped cohort with repeated review outperformed a lecture cohort without review in retrospective comparison](flipped-cohort-review-outperformed-lecture-cohort.md) — related

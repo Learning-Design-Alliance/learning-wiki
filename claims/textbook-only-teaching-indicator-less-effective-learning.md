@@ -46,7 +46,4 @@ Correlational analysis of teaching-aid use across the four schools (Table 7, N=4
 
 ## Related Claims
 - [Degree of use of active learning methods is positively correlated with environmental knowledge test grades, while the dogmatic method is negatively correlated](active-methods-positive-correlation-knowledge-grades.md) — related
-- School type is significantly correlated with the learning methods used: active methods cluster in the private school and the dogmatic method in the three public schools — related
-- Teaching with teaching aids produced higher post-test interest among elementary school children than teaching without teaching aids — related
 - [Multimedia motivational introductory messages produce better immediate knowledge-test outcomes than traditional teaching aids in elementary Nature and Society lessons](multimedia-introductory-message-better-immediate-tests.md) — related
-- First-grade students taught with tablet e-textbooks showed significant pre-test to post-test improvement in core curriculum achievement — related

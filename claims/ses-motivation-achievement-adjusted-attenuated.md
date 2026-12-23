@@ -15,7 +15,7 @@ sources:
     title: "Sarah Grünthal, Lena Keller, Julia Kretschmann, Hanna Dumont, and Martin Brunner. (2026). The Association Between SES and Students’ Achievement Motivation in Secondary School: An Individual Participant Data Meta-Analysis Spanning Two Decades of PISA Data. Journal of Educational Psychology. https://doi.org/10.1037/edu0001083"
     author: Sarah Grünthal, Lena Keller, Julia Kretschmann, Hanna Dumont, and Martin Brunner
     q: 3
-    i: "?"
+    i: 0
     kind: quant-synthesis
     rigour: "?"
 ---
@@ -23,11 +23,11 @@ sources:
 # The SES–achievement motivation association remains statistically significant but smaller after adjusting for academic achievement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After controlling for academic achievement, the meta-analytic average association between family SES and achievement motivation remains significant but is attenuated. [→ Sarah Grünthal 2026](#sarah-grunthal-2026)
+`q3 i0` After controlling for academic achievement, the meta-analytic average association between family SES and achievement motivation remains significant but is attenuated from β = .10 to βadj = .04 (95% CI [.03, .04]). [→ Sarah Grünthal 2026](#sarah-grunthal-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Sarah Grünthal, Lena Keller, Julia Kretschmann, Hanna Dumont, and Martin Brunner. (2026). The Association Between SES and Students’ Achievement Motivation in Secondary School: An Individual Participant Data Meta-Analysis Spanning Two Decades of PISA Data. Journal of Educational Psychology. https://doi.org/10.1037/edu0001083
 
-`q3 · i?` · `quant-synthesis · r?`
+`q3 · i0` · `quant-synthesis · r?`
 
-Stage 1 multiple regressions added domain-specific achievement to estimate adjusted coefficients (βadj), pooled in Stage 2 across 485 PISA samples. No adjusted effect size value is printed in the excerpt provided, so impact is coded i? (no magnitude reported; not a null effect).
+Stage 1 multiple regressions added domain-specific achievement to estimate adjusted coefficients (βadj), pooled in Stage 2 across 485 PISA samples. The average adjusted association was βadj = .04 (95% CI [.03, .04]), against β = .10 unadjusted.
 
 > "After controlling for academic achievement, the meta-analytic average association between family SES and achievement motivation remained statistically significant, but its magnitude was attenuated."
 

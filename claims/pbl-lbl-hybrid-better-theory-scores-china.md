@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2020 · checked against its sources 2026-11-01 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students taught with PBL+LBL scored significantly higher on clinical theory assessments than students taught with LBL alone (RR = 4.84, 95% CI 2.92–6.76, P < .00001). [→ Liu CX 2020](#liu-cx-2020)
+`q3 i?` Students taught with PBL+LBL scored significantly higher on clinical theory assessments than students taught with LBL alone (pooled estimate 4.84, 95% CI 2.92–6.76, P < .00001; the article labels it RR, but for a score it looks like a mean difference). [→ Liu CX 2020](#liu-cx-2020)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Liu CX, Ouyang WW, Wang XW, Chen D, Jiang ZL. (2020). Comparing hybrid problem-b
 
 `q3 · i?` · `quant-synthesis · r3`
 
-Meta-analysis of the 20 included RCTs reporting the clinical theory assessment score, analyzed with a random effects model due to high heterogeneity (I2 = 97%). The pooled result favored PBL+LBL: "RR = 4.84, 95% CI: 2.92∼6.76, P < .00001".
+Meta-analysis of the 20 included RCTs reporting the clinical theory assessment score, analyzed with a random effects model due to high heterogeneity (I2 = 97%). The pooled estimate, which the article labels a relative risk although the outcome is a score, favored PBL+LBL: "RR = 4.84, 95% CI: 2.92∼6.76, P < .00001".
 
 > "Meta-analysis results showed that the theoretical examination performance of students in PBL + LBL group was significantly better than that in LBL group (RR = 4.84, 95% CI: 2.92∼6.76, P < .00001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The pooled score outcomes are printed as relative risks (4.84, 1.60, 3.44, 9.13), which test scores cannot give; their intervals are symmetric on the raw scale, so they are almost certainly mean differences mislabelled as RR.
 
 ## Related Claims
 
@@ -58,7 +58,6 @@ Meta-analysis of the 20 included RCTs reporting the clinical theory assessment s
 - [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md) — possibly the same claim (merge candidate)
 - [Effects of PBL+LBL differ between practical and theoretical courses for some outcomes](pbl-lbl-subgroup-practical-theoretical-courses.md) — related
 - [PBL+LBL combination does not produce a significantly higher pass rate than LBL alone](pbl-lbl-combination-no-significant-pass-rate-gain.md) — related
-- Experiment-based learning is most effective when adopted as the dominant course strategy rather than an occasional technique — related
 - [Medical statistics teaching in Chinese medical schools is dominated by large-class lecture-based instruction with limited practical training](lecture-dominated-statistics-teaching-limited-practicals.md) — related
 - [Fourth-year medical students taught with SPOC+PBL scored higher on a closed-book neurology unit test than students taught with LBL](spoc-pbl-higher-neurology-unit-test-scores.md) — a narrower finding that bears on this claim
 - [Fourth-year medical students taught DDH with 3D-printed models plus CBL scored higher on post-course theoretical knowledge than students taught with conventional CBL alone](3d-cbl-higher-post-course-theory-scores-ddh.md) — related

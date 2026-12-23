@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Jigsaw learning produced significantly higher immediate total post-test scores than student-generated flip flashcard learning among Phase I MBBS students
-description: Jigsaw learning produced significantly higher immediate total post-test scores than student-generated flip flashcard learning among Phase I MBBS students
+title: "Phase I MBBS students taught by jigsaw scored significantly higher on an immediate post-test than students who made and used their own flip flashcards"
+description: "Phase I MBBS students taught by jigsaw scored significantly higher on an immediate post-test than students who made and used their own flip flashcards"
 id: jigsaw-beats-student-flashcards-immediate-posttest-mbbs
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Jigsaw learning produced significantly higher immediate total post-test scores than student-generated flip flashcard learning among Phase I MBBS students
+# Phase I MBBS students taught by jigsaw scored significantly higher on an immediate post-test than students who made and used their own flip flashcards
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -46,7 +46,6 @@ Quasi-experimental comparison among 75 consenting Phase I MBBS students (jigsaw 
 
 ## Related Claims
 - [Student-generated flip flashcards were valued as a self-paced revision aid despite lower post-test scores, and learners saw the two methods as complementary](flashcards-valued-revision-aid-complementary.md) — related
-- [The jigsaw and flip flashcard groups were comparable in baseline academic performance before the intervention](comparable-baseline-formative-scores-groups.md) — related
 - [Students rated jigsaw learning more favourably than flip flashcard learning and preferred it for participation, peer teaching and conceptual understanding](jigsaw-preferred-perceptions-likert.md) — related
 - [The jigsaw post-test advantage held for fill-in-the-blank and short-answer items but not for multiple-choice items](jigsaw-advantage-constructed-response-not-mcqs.md) — a narrower finding that bears on this claim
 - [Collaborative learning (Jigsaw) produces higher immediate post-test enteral nutrition knowledge than individual practice in first-year nursing students](collaborative-learning-higher-posttest-knowledge-enteral-nutrition.md) — related

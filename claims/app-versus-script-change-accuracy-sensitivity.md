@@ -45,7 +45,6 @@ Between-group Mann–Whitney U comparison of change scores in the randomized coh
 
 
 ## Related Claims
-- [Script-based self-study decreased sensitivity while increasing specificity, with no significant accuracy change](script-learning-sensitivity-decreased-specificity-increased.md) — related
+- [After script-based self-study, medical students' pneumothorax detection sensitivity was lower and specificity higher than before, on a post-test the authors found to be harder, with no significant accuracy change](script-learning-sensitivity-decreased-specificity-increased.md) — related
 - [Specificity change did not differ significantly between the app and script groups](specificity-change-no-between-group-difference.md) — related
-- [App-based gamified training increased medical students' pneumothorax detection accuracy and sensitivity from pre- to post-test](lulurad-app-improves-accuracy-sensitivity-within-group.md) — related
-- [The post-test radiograph set was intrinsically more difficult than the pre-test set in an independent no-intervention sample](post-test-set-intrinsically-more-difficult.md) — related
+- [Medical students' pneumothorax detection accuracy and sensitivity were higher after brief training with a gamified app than before it](lulurad-app-improves-accuracy-sensitivity-within-group.md) — related

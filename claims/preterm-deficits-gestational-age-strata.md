@@ -72,7 +72,6 @@ Subgroup meta-analyses by gestational age. Very preterm children showed signific
 - [Preterm children show deficits in all mathematics subskills, with the higher-order skill of applied problems most associated with preterm birth](preterm-mathematics-subskill-deficits.md) — related
 - [Each decreasing week of gestation is associated with a higher proportion of very preterm children not achieving expected educational levels, persisting after adjustment](gestational-age-dose-response-attainment.md) — related
 - [More than half of very preterm children do not meet expected school readiness or attainment levels at ages 5 to 7 years](half-very-preterm-below-expected-attainment.md) — related
-- Birth weights of 2.5–3.9 kg and ≥ 4.0 kg were associated with reduced odds of good academic performance compared with < 2.5 kg — related
 - [Children born at 35-36 6/7 weeks gestation show no significant difference in academic test scores from term children in reading, mathematics, or science](late-preterm-no-score-difference.md) — related
 - [Children born at 32-34 6/7 weeks gestation have significantly lower test scores than term children in reading, mathematics, and science at multiple grades kindergarten through fifth grade](moderately-preterm-lower-academic-scores-multiple-grades.md) — related
 - [In the full cohort, very preterm children had more problems with reading, text production, mathematics, independent work and persistency than controls, but not with social skills or group work](preterm-academic-classroom-problems-cohort.md) — related
@@ -81,7 +80,6 @@ Subgroup meta-analyses by gestational age. Very preterm children showed signific
 - [The impact of maternal social factors on achievement-test scores is similar across all gestational-age groups (no GA × social factors interaction)](social-factor-effect-similar-across-ga-groups.md) — related
 - [Preterm birth is associated with lower total and core subject GPA in lower secondary education, with the largest disparity in mathematics (0.71 grade points higher for term vs. extremely preterm)](preterm-lower-lse-gpa-mathematics.md) — related
 - [Gestational age, PVL and IQ differences explain heterogeneity, but GA and PVL effects hinge on one extreme study](meta-regression-ga-pvl-iq-moderators.md) — related
-- Negative effects of prematurity on academic outcomes appear unchanged despite increased survival in the antenatal steroids and surfactant era — a broader claim this one bears on
 - [Preterm children score 0.71 SD below full-term peers in arithmetic](preterm-arithmetic-deficit-0-71-sd.md) — related
 - [Preterm children score 0.44 and 0.52 SD lower on reading and spelling](preterm-reading-spelling-deficits.md) — related
 - [Very preterm and/or VLBW children score 0.60 SD lower on mathematics, 0.48 SD on reading, and 0.76 SD on spelling tests than term-born peers](vpt-vlbw-academic-achievement-deficits.md) — related

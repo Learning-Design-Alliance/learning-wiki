@@ -13,7 +13,7 @@ generated:
 # Technology Integration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 201 claims (106 for, 81 mixed, 14 against) · 171 studies (48 causal, 28 review, 27 associational, 25 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 32 of 171 report an effect size · 197 claims rest on one study
+> **Evidence** · 201 claims (106 for, 81 mixed, 14 against) · 171 studies (48 causal, 28 review, 27 associational, 25 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 33 of 171 report an effect size · 197 claims rest on one study
 
 ## Description
 Technology integration is the element in which digital tools are used in direct service of learning goals, feedback, access, or collaboration.
@@ -195,7 +195,6 @@ Technology integration is the element in which digital tools are used in direct 
 - [Treatment but not control instructors reported an increase in their ability to use technology for teaching mathematics after a practice semester, though not statistically significant](../claims/treatment-instructor-technology-ability-increase-nonsignificant.md) [+W]
 - [Writing achievement decreased significantly in the control group but did not change significantly in the Facebook experimental group over the 14-week course](../claims/facebook-writing-achievement-control-decreased-experimental-unchanged.md) [+W]
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](../claims/corpus-tools-improve-collocation-production-writing.md) [+W] — attached 2026-11-02 from Galip Kartal (2018), which proposed "COCA and BNC corpora as free concordancing tools for collocation learning"; tests this page's relationship.
-- Preschool pupils taught science and mathematics with ICT scored significantly higher than traditionally taught pupils at post-test [+W] — attached 2026-11-02 from Oluwadare (2015), which proposed "Flash CS3 Edumode counting and science software for preschool ICT instruction"; tests this page's relationship.
 - [Instructional software alone significantly improved general pronunciation quality over two weeks for young Chinese EFL learners](../claims/software-alone-improves-pronunciation-young-efl.md) [+W]
 - [Geogebra-assisted instruction improves overall post-test scores on applications of derivative](../claims/geogebra-improves-overall-scores-applications-derivative.md) [+W]
 - [Computer-assisted elaborative feedback with partner exchange sharpened Japanese EFL majors' reading skills](../claims/computer-assisted-feedback-reading-skills.md) [+W]

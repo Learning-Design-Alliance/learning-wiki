@@ -63,6 +63,7 @@ Independent-sample t-test comparing signaled written plus spoken text versus wri
 > "there was not a significant difference between the mean achievement scores of Sg+Sp-A group and of the W+Sp-A group; t (158) = .76, p = .441"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Some printed statistics disagree with each other: t(178) = .47 is given with p = .967 (it implies about .64), and t(148) = 2.49 with d = .35 (it implies about .41); no claim's direction or significance changes.
 
 ## Related Claims
 
@@ -70,7 +71,7 @@ Independent-sample t-test comparing signaled written plus spoken text versus wri
 - [Abstract and concrete animation representations do not differ significantly in middle school students' electricity achievement under any of the five text-representation conditions](abstract-concrete-representation-no-difference.md) — related
 - [In one middle-school quasi-experiment on electricity, spoken-text groups outperform written-text groups with both abstract and concrete animation (d = .35)](modality-effect-holds-middle-school-electricity.md) — related
 - [In one middle-school quasi-experiment, adding written text to spoken narration makes no significant difference to achievement with either abstract or concrete animation](redundancy-effect-not-significant-middle-school.md) — related
-- [The signaling effect holds only for abstract animation representations: signaling significantly improved achievement over written text with abstract animation but not with concrete animation](signaling-effect-abstract-only.md) — related
+- [In one middle-school quasi-experiment, signaling written text went with higher achievement with abstract animation (d = .35), while the difference with concrete animation did not reach significance (p = .074)](signaling-effect-abstract-only.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — a broader claim this one bears on
 - [Combining more modalities does not always improve detection of learner mental states](more-modalities-not-always-better-mental-state-detection.md) — related
 - [Modality principle: graphics with spoken text beat graphics with printed text for transfer](modality-principle-mayer-2008.md) — related

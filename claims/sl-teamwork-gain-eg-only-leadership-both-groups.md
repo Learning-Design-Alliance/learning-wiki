@@ -83,10 +83,9 @@ Between-group posttest comparison on the civic and social competence scale: "no 
 ## Related Claims
 - [The authors interpret that after the clinical practice period, control-group scores increased while experimental-group scores decreased, mainly in communication, leadership, teamwork, and safety-culture competencies](post-practice-score-divergence-control-up-maes-down.md) — related
 - [Both SL and non-SL students increase their involvement in social outreach and volunteering during the academic year, but SL students show higher participation at posttest](sl-eg-higher-social-participation-posttest.md) — related
-- [Participation in service-learning significantly improves students' perception of the connection between the studied subject and real life](sl-eg-improved-subject-real-life-connection.md) — related
+- [Service-learning students rated the connection between the studied subject and real life slightly higher after their projects than before, but no higher than conventional-methodology peers at posttest](sl-eg-improved-subject-real-life-connection.md) — related
 - [SL outcomes vary by study cycle, area of study, and prior participation in university service activities](sl-outcome-moderators-cycle-area-prior-service.md) — related
 - [Within the SL group, women appraise the subject–real-life connection, pro-social behavior, intercultural competence and teamwork more positively than men](sl-gender-differences-within-eg.md) — related
 - [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](service-learning-improves-civic-and-personal-outcomes.md) — related
 - [The course produced no measurable increase in civic engagement or political action, and scores on both were low](sis-course-no-civic-engagement-effect.md) — related
 - [Service-Learning in higher education is reported to foster pro-social attitudes, civic engagement, well-being, and competences beyond mastery of a body of knowledge](sl-pathways-attitudes-competences-wellbeing.md) — related
-- [Descriptive outcomes of service-learning diverge by country: Chilean experimental group higher than controls on all six dimensions, Ecuadorian results mixed](sl-descriptive-outcomes-diverge-by-country.md) — related

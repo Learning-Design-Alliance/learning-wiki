@@ -65,4 +65,4 @@ Wilcoxon tests on the six ethno-didactic task-posing items found "a significant 
 
 ## Related Claims
 - [A 3-h mixed interactive and didactic diabetic foot workshop significantly increased rural and remote health professionals' knowledge scores](diabetic-foot-workshop-knowledge-score-increase.md) — related
-- [Project-based ethno-didactics of mathematics learning significantly improved pre-service elementary teachers' mathematical knowledge overall, but not on the geometry task](pbedm-significant-effect-mathematical-knowledge.md) — related
+- [Pre-service elementary teachers scored higher on mathematical knowledge after a project-based ethno-didactics of mathematics unit than before it, but not on the geometry task](pbedm-significant-effect-mathematical-knowledge.md) — related

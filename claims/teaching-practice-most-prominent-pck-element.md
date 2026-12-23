@@ -46,4 +46,3 @@ Quantitative tracking of discussion frequencies across the five PCK elements ove
 
 
 ## Related Claims
-- Curriculum and subject content knowledge gained prominence from Week 3, while student diversity remained consistent throughout — related

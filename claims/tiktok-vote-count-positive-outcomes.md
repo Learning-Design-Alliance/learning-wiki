@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Vote-count across 14 studies without extractable effect sizes shows twelve reporting significant positive outcomes, two mixed or non-significant, and none reporting negative learning effects
-description: Vote-count across 14 studies without extractable effect sizes shows twelve reporting significant positive outcomes, two mixed or non-significant, and none reporting negative learning effects
+title: "A review counts twelve of 14 TikTok studies as reporting significant positive outcomes and none as negative, although seven of its 15 quantitative studies are surveys or audits that measured no change"
+description: "A review counts twelve of 14 TikTok studies as reporting significant positive outcomes and none as negative, although seven of its 15 quantitative studies are surveys or audits that measured no change"
 id: tiktok-vote-count-positive-outcomes
 status: review
 generated:
@@ -24,14 +24,14 @@ sources:
     rigour: 2
 ---
 
-# Vote-count across 14 studies without extractable effect sizes shows twelve reporting significant positive outcomes, two mixed or non-significant, and none reporting negative learning effects
+# A review counts twelve of 14 TikTok studies as reporting significant positive outcomes and none as negative, although seven of its 15 quantitative studies are surveys or audits that measured no change
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Twelve studies reported statistically significant improvements in learning outcomes, motivation, digital literacy, environmental responsibility, or emotional intelligence following TikTok-based interventions. [→ Rodas-Coloma A 2026](#rodas-coloma-a-2026)
+`q2 i?` The review classed twelve studies as reporting statistically significant improvements in learning outcomes, motivation, digital literacy, environmental responsibility, or emotional intelligence, but its own tables show that several of them were surveys or audits that tested no intervention. [→ Rodas-Coloma A 2026](#rodas-coloma-a-2026)
 `q2 i?` Two studies reported mixed or non-significant findings, particularly for associations between TikTok use and academic performance, and none reported negative learning effects. [→ Rodas-Coloma A 2026 (2)](#rodas-coloma-a-2026-2)
 
 ## Evidence
@@ -42,7 +42,7 @@ Rodas-Coloma A, Cabezas-González M, Casillas-Martín S and Nevado-Batalla Moren
 
 `q2 · i?` · `quant-synthesis · r2`
 
-Structured vote-count applied by the review to the 14 quantitative studies lacking descriptive data needed for effect-size calculation; outcomes spanned learning, motivation, literacy, environmental responsibility and emotional intelligence.
+Structured vote-count applied by the review to the 14 quantitative studies lacking descriptive data needed for effect-size calculation; outcomes spanned learning, motivation, literacy, environmental responsibility and emotional intelligence. The article also states that seven of its 15 quantitative studies are cross-sectional surveys or analytics audits without a pre/post structure.
 
 > "Twelve reported statistically signiﬁcant improvements in learningoutcomes,motivation,digitalliteracy,environmental responsibility, or emotional intelligence following TikTok-based interventions."
 
@@ -57,7 +57,7 @@ The same vote-count classified two studies as mixed or non-significant, notably 
 > "Two studies reported mixed or non-signiﬁcant ﬁndings, particularly in associations between TikTok use and academicperformance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review contradicts itself: it reports a pre/post Wilcoxon gain in emotional-intelligence clarity from a one-time survey, and counts twelve studies with significant gains although its tables show seven of 15 are surveys or audits with no change scores.
 
 ## Related Claims
 - [Across the 16 included studies, 9 reported significant improvement for online learning and 7 reported no significant difference; none found online learning less effective](nine-of-sixteen-studies-favor-online.md) — related
